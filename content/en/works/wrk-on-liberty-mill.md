@@ -4,6 +4,7 @@ id: "WRK-0653"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "On Liberty by John Stuart Mill"
 en: "On Liberty by John Stuart Mill"
 crumb: "Philosophy ← Works ← On Liberty"
@@ -34,13 +35,13 @@ Mill does not build this principle on the idea of "natural rights" but on utilit
 
 The book consists of five chapters. The first is introductory, setting out the principle and showing that the modern danger to liberty has shifted from the despotic ruler to society itself, so that the **tyranny of the majority** appears, an expression Mill borrowed from Tocqueville: public opinion and custom impose stifling restraints on individuality in the name of public morality without any need for law. The second chapter concerns freedom of thought and discussion, in which he presents four arguments: the suppressed opinion may be true; it may contain a part of the truth; even if the prevailing opinion is wholly true, if it is not contested it becomes a dead dogma; and the very force of its meaning is thereby lost. He cites the execution of Socrates and the crucifixion of Christ as examples of the persecution of a truth by a society that thinks itself virtuous.
 
-The third chapter concerns **individuality** as an element of well-being, and calls for varied "experiments in living", drawing on Wilhelm von Humboldt's idea of the free development of human powers, from whom comes the quotation with which he prefaced the book. The fourth chapter concerns the limits of the authority of society over the individual, where he distinguishes what concerns the individual alone from what affects others. The fifth chapter concerns applications: freedom of trade, the sale of poisons, intoxicants, marriage and compulsory education, and the question of the Mormons and polygamy.
+The third chapter concerns **individuality** as an element of well-being, and calls for varied "experiments in living", drawing on Wilhelm von Humboldt's idea of the free development of human powers, from whom comes the quotation with which he prefaced the book. The fourth chapter concerns the limits of the authority of society over the individual, where he distinguishes what concerns the individual alone from what affects others, including the question of the Mormons and polygamy. The fifth chapter concerns applications: freedom of trade, the sale of poisons, intoxicants, marriage and compulsory education.
 
 Mill excepts from the principle children and minors, and also excepts the societies he calls "backward", and holds that enlightened despotism is a legitimate means of governing them so long as its end is their improvement, an exception that has remained the object of sharp criticism because Mill worked for the East India Company for thirty-five years (1823–1858).
 
 ## Historical Context of Publication
 
-The book was published in 1859 in London, and Mill dedicated it to his wife **Harriet Taylor Mill**, who died in Avignon in November 1858, months before its publication, and he ascribed to her a major contribution to the formation of his ideas. He mentions in the *Autobiography* that the seed of the book was a short essay he wrote in 1854 and that the two decided to expand and revise it together. His own "mental crisis" of 1826, described in the *Autobiography*, had led him to value individuality, feeling, and the cultivation of the self, themes that run through the third chapter of the book. The book came in the context of anxiety over the Victorian society's tendency to moral control, and over the expansion of the franchise and the debate on the limits of the authority of public opinion in the mid-nineteenth century. Mill had by then ended his work at the Company after Parliament dissolved it following the 1857 revolt in India.
+The book was published in 1859 in London, and Mill dedicated it to his wife **Harriet Taylor Mill**, who died in Avignon in November 1858, months before its publication, and he ascribed to her a major contribution to the formation of his ideas. He mentions in the *Autobiography* that the seed of the book was a short essay he wrote in 1854 and that the two decided to expand and revise it together. His own "mental crisis" of 1826, described in the *Autobiography*, had led him to value individuality, feeling, and the cultivation of the self, themes that run through the third chapter of the book. The book came in the context of anxiety over the Victorian society's tendency to moral control, and over the expansion of the franchise and the debate on the limits of the authority of public opinion in the mid-nineteenth century. Mill had by then ended his work at the Company after Parliament abolished its governing powers following the 1857 revolt in India.
 
 ## Reception and Critique
 

@@ -4,6 +4,7 @@ id: "THK-0306"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Miguel de Unamuno"
 en: "Miguel de Unamuno"
 crumb: "Existential Philosophy ← People ← Miguel de Unamuno"
@@ -25,7 +26,7 @@ Miguel de Unamuno y Jugo (1864–1936) was a Spanish essayist, novelist, poet, a
 
 Unamuno was born on September 29, 1864 in Bilbao, Basque Country, Spain. He studied philosophy and letters at the University of Madrid, completing his doctorate in 1884 with a thesis on the origins and prehistory of the Basque people. In 1891 he was appointed to the chair of Greek language and literature at the University of Salamanca, and in 1900 he became the university's rector, an institution with which his intellectual life was permanently identified.
 
-A passionate and outspoken public intellectual, Unamuno repeatedly confronted Spain's political establishments. In February 1924, his fierce opposition to the military dictatorship of General Miguel Primo de Rivera led to his removal from the rectorate and exile to the island of Fuerteventura in the Canary Islands. He escaped to France, living in Paris and then Hendaye near the Spanish border until Primo de Rivera's fall in 1930. He returned to Spain in triumph and was reinstated as rector under the Second Spanish Republic in 1931.
+A passionate and outspoken public intellectual, Unamuno repeatedly confronted Spain's political establishments. In February 1924, his fierce opposition to the military dictatorship of General Miguel Primo de Rivera led to his dismissal from his university posts (including the vice-rectorship) and exile to the island of Fuerteventura in the Canary Islands. He escaped to France, living in Paris and then Hendaye near the Spanish border until Primo de Rivera's fall in 1930. He returned to Spain in triumph in 1930 and was reinstated as rector under the Second Spanish Republic in 1931.
 
 At the outbreak of the Spanish Civil War in 1936, Unamuno initially expressed ambivalence toward the Republic and cautious hope that military intervention might restore order. However, he quickly became appalled by Nationalist brutality. On October 12, 1936, during the Día de la Raza ceremony in the grand hall of the University of Salamanca, Unamuno publicly confronted Nationalist General José Millán-Astray (founder of the Spanish Legion). Rebuking the militarist slogans, Unamuno is reported to have said that the Nationalists would win but not convince; the exact wording of his speech is uncertain, since accounts differ. Following the confrontation, Unamuno was stripped of his rectorate and confined to his home under house arrest by Francoist authorities, dying in Salamanca on December 31, 1936.
 
@@ -62,7 +63,7 @@ While Unamuno is rarely included in the traditional canon of existential psychot
 
 - Unamuno, M. de (1913). *Del sentimiento trágico de la vida en los hombres y en los pueblos*. Madrid: Renacimiento.
 - Unamuno, M. de (1914). *Niebla*. Madrid: Renacimiento.
-- Unamuno, M. de (1925). *La agonía del cristianismo*. Paris: F. Rieder (first published in French as *L'Agonie du christianisme*).
+- Unamuno, M. de (1925). *L'Agonie du christianisme* (trans. Jean Cassou). Paris: F. Rieder. Spanish edition: *La agonía del cristianismo*, Madrid: Renacimiento, 1931.
 - Unamuno, M. de (1933). *San Manuel Bueno, mártir, y tres historias más*. Madrid: Espasa-Calpe.
 - Nozick, M. (1982). *Miguel de Unamuno: The Agony of Belief*. Princeton: Princeton University Press.
 - Rudd, M. T. (1963). *The Lone Heretic: A Biography of Miguel de Unamuno y Jugo*. Austin: University of Texas Press.

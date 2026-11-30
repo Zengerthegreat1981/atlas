@@ -3,6 +3,7 @@ slug: "rel-trauma-psychoanalysis"
 id: "REL-0152"
 type: "علاقة بين مدرستين"
 level: "متوسط"
+quality: "unverified"
 title: "Trauma-Focused Therapy and Psychoanalysis: From Neglect to Recognition"
 en: "Trauma-Focused Therapy and Psychoanalysis: From Neglect to Recognition"
 crumb: "Bridges ← Relations ← Trauma-Focused Therapy and Psychoanalysis"
@@ -41,7 +42,7 @@ Psychological trauma stands at the origin of psychoanalysis. In the 1880s and 18
 
 ## Wars and Psychoanalysis (1914-1950)
 
-- **World War I:** "shell shock" (a term associated with Charles Myers, 1915) was first thought to be physical and then understood as psychological. At the 1918 Budapest congress, Freud's circle (Ferenczi, Abraham, Simmel, Jones) discussed war neuroses, and Freud wrote on the subject in 1919-1920.
+- **World War I:** "shell shock" (a term associated with Charles Myers, 1915) was first thought to be physical and then understood as psychological. At the 1918 Budapest congress, Ferenczi, Abraham and Simmel spoke in a symposium on war neuroses (Ernest Jones later translated the lectures into English), and Freud wrote on the subject in 1919-1920.
 - **Interwar and Ferenczi:** Sándor Ferenczi's late paper "Confusion of Tongues Between Adults and the Child" (1932/1933) emphasized the reality of child abuse and was received with hostility in the psychoanalytic community.
 - **World War II:** Abram Kardiner's *The Traumatic Neuroses of War* (1941) and Grinker and Spiegel's *Men Under Stress* (1945) drew on psychoanalytic thinking to describe combat stress. Treatment used brief, sometimes pharmacologically assisted abreaction.
 - Psychoanalysis therefore contributed to the understanding of trauma throughout the century, though classical theory emphasized internal conflict and the mainstream of psychiatry later underweighted trauma until the 1970s.
@@ -83,7 +84,7 @@ Psychological trauma stands at the origin of psychoanalysis. In the 1880s and 18
 - **Dissociation and structural theory:** Onno van der Hart (born 1941), Ellert Nijenhuis and Kathy Steele (*The Haunted Self*, 2006) developed a theory of structural dissociation that builds on Janet's work and on Herman's phase-oriented model (safety and stabilization, processing of traumatic memories, reintegration).
 - **Relational psychoanalysis:** Philip Bromberg (*Standing in the Spaces*, 1998) and others emphasized dissociation and multiple self-states, bringing trauma theory into psychoanalytic work.
 - **Sensorimotor psychotherapy and Somatic Experiencing:** body-oriented approaches (see the entries on trauma and somatic therapy).
-- **Internal Family Systems** (Richard Schwartz, 1990s): a model of "parts" developed within family therapy and widely used with trauma survivors; it can be compared with psychoanalytic ideas of self-states, though it is a distinct approach with limited controlled evidence.
+- **Internal Family Systems** (Richard Schwartz, 1980s): a model of "parts" developed within family therapy and widely used with trauma survivors; it can be compared with psychoanalytic ideas of self-states, though it is a distinct approach with limited controlled evidence.
 - **Mentalization-based and other psychodynamic treatments** are used with people whose trauma involves attachment disruption.
 
 ## Timeline
@@ -107,7 +108,7 @@ Psychological trauma stands at the origin of psychoanalysis. In the 1880s and 18
 
 - **Is trauma a sufficient cause?** Trauma-focused models emphasize the external event. Psychoanalytic models emphasize how the event interacts with prior vulnerability and meaning. In practice both factors are usually considered.
 - **How reliable are traumatic memories?** Memory research (Elizabeth Loftus and colleagues, for example Loftus and Pickrell, 1995) shows that memory is reconstructive and open to suggestion. Traumatic memories may also be vivid and intrusive. Neither the claim that memory is simply accurate nor the claim that it is simply malleable captures the evidence.
-- **Recovered memories:** the 1980s and 1990s "memory wars" involved cases of memories reported to be recovered in therapy and, in some, wrongful accusations (for example the McMartin preschool case). Professional consensus holds that the accuracy of recovered memories cannot be assumed and that therapists should avoid suggestive methods.
+- **Recovered memories:** the 1980s and 1990s "memory wars" involved cases of memories reported to be recovered in therapy and, in some, wrongful accusations. The McMartin preschool case of the same period is a related example of a different kind: it rested on young children's allegations obtained through suggestive interviews, not on adults' memories recovered in therapy. Professional consensus holds that the accuracy of recovered memories cannot be assumed and that therapists should avoid suggestive methods.
 - **Personal or political?** Herman and others stress the social and political context of trauma, including abuse of power. Psychoanalysis tends to emphasize the individual's inner world, although relational and social-trauma analysts address collective trauma.
 
 ## Complex PTSD

@@ -4,6 +4,7 @@ id: "WRK-0805"
 type: "عمل / كتاب"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Phenomenology of Perception - Merleau-Ponty"
 en: "Phenomenology of Perception - Merleau-Ponty"
 crumb: "Bridges ← Works ← Phenomenology of Perception"
@@ -34,7 +35,7 @@ The principal work of **Maurice Merleau-Ponty** (1908–1961), and the text of h
 
 ## Structure of the Work
 
-A long methodological introduction (on the "phenomenon," and on the critique of both descriptive psychology and intellectualism) is followed by three major parts:
+A long methodological introduction (on the "phenomenon," and on the critique of both empiricism and intellectualism) is followed by three major parts:
 1. **The body** (Le corps): treats the body as an object of mechanical physiology, the experience of the body and classical psychology, the spatiality and motility of the body, and the body as expression, speech, and sexual body.
 2. **The perceived world** (Le monde perçu): sensation, space, the thing and the natural world, the other and the human world.
 3. **Being-for-itself and being-in-the-world** (Être-pour-soi et être-au-monde): the cogito, temporality, and freedom.
@@ -45,7 +46,7 @@ Merleau-Ponty built his argument on cases from clinical neurology and Gestalt ps
 
 ## The Historical Context of Publication
 
-The book was published in 1945 by **Gallimard** (Paris), in the same year Merleau-Ponty helped found the journal *Les Temps modernes* with Sartre and Simone de Beauvoir. The book is the product of his double formation: his study with **Edmund Husserl** (he examined Husserl's unpublished manuscripts in the Leuven archive in 1939) and his parallel reading of **Heidegger**, of Gestalt psychology, and of the clinical neurology of his time. Merleau-Ponty did not republish the book with substantial revisions before his sudden death in 1961.
+The book was published in 1945 by **Gallimard** (Paris), in the same year Merleau-Ponty helped found the journal *Les Temps modernes* with Sartre and Simone de Beauvoir. The book is the product of his double formation: his study of **Edmund Husserl** (he examined Husserl's unpublished manuscripts in the Leuven archive in 1939) and his parallel reading of **Heidegger**, of Gestalt psychology, and of the clinical neurology of his time. Merleau-Ponty did not republish the book with substantial revisions before his sudden death in 1961.
 
 ## Comparative Roots in Arab Philosophy
 

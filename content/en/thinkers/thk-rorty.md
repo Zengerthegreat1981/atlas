@@ -3,6 +3,7 @@ slug: "thk-rorty"
 id: "THK-0526"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Richard Rorty"
 en: "Richard Rorty"
 crumb: "Philosophy ← Thinkers ← Richard Rorty"
@@ -43,7 +44,7 @@ In the essays *Consequences of Pragmatism* (1982) and *Objectivity, Relativism, 
 
 ## His influence on politics and literature
 
-In *Achieving Our Country* (1998) and *Philosophy and Social Hope* (1999) he called on the American left to take pride in the tradition of reform from Walt Whitman to John Dewey, and criticized what he called the "cultural left" for its preoccupation with contempt and theorizing at the expense of concrete reformist action. In *Contingency, Irony, and Solidarity* he read Nabokov, Orwell and Proust philosophically, and in *Essays on Heidegger and Others* (1991) he read Heidegger, Derrida, Foucault and Davidson in a deliberately literary way, and held that philosophy is one literary genre among others. This orientation made his books a reference in literary studies and critical theory as well as in philosophy.
+In *Achieving Our Country* (1998) and *Philosophy and Social Hope* (1999) he called on the American left to take pride in the tradition of reform from Walt Whitman to John Dewey, and criticized what he called the "cultural left" for its preoccupation with contempt and theorizing at the expense of concrete reformist action. In *Contingency, Irony, and Solidarity* he read Nabokov, Orwell and Proust philosophically, and in *Essays on Heidegger and Others* (1991) he read Heidegger, Derrida and Foucault in a deliberately literary way, and held that philosophy is one literary genre among others. This orientation made his books a reference in literary studies and critical theory as well as in philosophy.
 
 ## His place in the current
 

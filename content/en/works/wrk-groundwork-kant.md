@@ -4,6 +4,7 @@ id: "WRK-10323"
 type: "عمل / كتاب"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "Groundwork for the Metaphysics of Morals"
 en: "Groundwork for the Metaphysics of Morals"
 crumb: "Ethics ← Works ← Groundwork for the Metaphysics of Morals"
@@ -38,7 +39,7 @@ In the third chapter, Kant faces a difficult question: how do we know that the c
 
 ## Reception and Critical Interpretations
 
-The book provoked wide debate from the moment it appeared. Friedrich Schiller objected that Kant's ethics is harsh and dry and despises emotion, since on this view an act seems to lose its moral worth if it arises from spontaneous love rather than from strict duty. Kant later made clarifications in *Religion within the Boundaries of Mere Reason* (1793), which some readers take to soften this impression. Benjamin Constant raised a famous ethical objection: must lying be forbidden even to save an innocent person from a murderer who asks where he is hiding? Kant answered in a later essay ("On a Supposed Right to Lie from Philanthropy," 1797) that lying remains wrong even then. This position is among the most controversial points of his ethical system. In the twentieth century, the philosopher Philippa Foot offered a deeper structural critique in her essay "Morality as a System of Hypothetical Imperatives" (1972), asking whether the categorical imperative is truly "categorical" (not conditional on desire), or whether it is in fact implicitly conditional on the agent's desire to be rational and consistent.
+The book provoked wide debate from the moment it appeared. Friedrich Schiller objected that Kant's ethics is harsh and dry and despises emotion, since on this view an act seems to lose its moral worth if it arises from spontaneous love rather than from strict duty. Kant later made clarifications in *Religion within the Boundaries of Mere Reason* (1793), which some readers take to soften this impression. Benjamin Constant raised a famous ethical objection: must lying be forbidden even to save an innocent person from a murderer who asks where he is hiding? Kant answered in a later essay ("On a Supposed Right to Lie from Philanthropy," 1797) that lying remains wrong even then. This position is among the most controversial points of his ethical system. In the twentieth century, the philosopher Philippa Foot offered a deeper structural critique in her essay "Morality as a System of Hypothetical Imperatives" (1972). She questioned whether moral judgments are truly "categorical," arguing that they have no better claim to be categorical imperatives than statements of etiquette, and that moral "ought" statements are best understood as hypothetical, resting on the agent's commitment to moral ends such as justice and charity.
 
 ## Illustrative Example: The False Promise to Avoid Embarrassment
 

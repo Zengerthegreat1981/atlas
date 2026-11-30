@@ -3,6 +3,7 @@ slug: "thk-ricoeur"
 id: "THK-0525"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Paul Ricœur"
 en: "Paul Ricœur"
 crumb: "Philosophy ← Thinkers ← Paul Ricœur"
@@ -71,8 +72,8 @@ Time and Narrative (Temps et Récit, 1983–1985) · Oneself as Another (Soi-mê
 ## Sources
 
 - Zeenati, George (trans.) (2005). Paul Ricœur, *Oneself as Another*. Beirut: Arab Organization for Translation.
-- Al-Ghanimi, Saeed (trans.) (2003). Paul Ricœur, *Interpretation Theory: Discourse and the Surplus of Meaning*. Beirut: al-Markaz al-Thaqafi al-Arabi.
+- Al-Ghanimi, Saeed (trans.) (2003). Paul Ricœur, *Interpretation Theory: Discourse and the Surplus of Meaning*. Casablanca and Beirut: al-Markaz al-Thaqafi al-Arabi.
 - Ricœur, Paul (1950). *Le volontaire et l'involontaire*. Paris: Aubier.
 - Ricœur, Paul (1965). *De l'interprétation: essai sur Freud*. Paris: Éditions du Seuil. (Eng. trans. Denis Savage, *Freud and Philosophy*, Yale University Press, 1970).
-- Ricœur, Paul (1983–1985). *Temps et récit*, 3 vols. Paris: Éditions du Seuil. (Eng. trans. McLaughlin & Pellauer, *Time and Narrative*, University of Chicago Press, 1984–1988).
+- Ricœur, Paul (1983–1985). *Temps et récit*, 3 vols. Paris: Éditions du Seuil. (Eng. trans. McLaughlin & Pellauer, vols. 1–2; Blamey & Pellauer, vol. 3, *Time and Narrative*, University of Chicago Press, 1984–1988).
 - Ricœur, Paul (1990). *Soi-même comme un autre*. Paris: Éditions du Seuil. (Eng. trans. Kathleen Blamey, *Oneself as Another*, University of Chicago Press, 1992).

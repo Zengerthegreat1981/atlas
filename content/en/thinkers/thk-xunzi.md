@@ -4,6 +4,7 @@ id: "THK-2131"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Xunzi (Xun Kuang)"
 en: "Xunzi (Xun Kuang)"
 crumb: "Philosophy ← Thinkers ← Xunzi"
@@ -25,7 +26,7 @@ gaps: []
 
 # Xunzi (Xun Kuang)
 
-Xunzi (c. 310 – c. 235 BCE), personal name Xun Kuang and was a leading Confucian philosopher of the late Warring States period. Alongside Confucius and Mencius, he is counted among the major early Confucian thinkers. Xunzi developed an encyclopedic and naturalistic system that emphasized the necessity of ritual (*li*), social order, moral cultivation, and linguistic precision. Unlike Mencius, who held that human nature is innately good, Xunzi famously argued that human nature is fundamentally bad (*xing'e*), requiring deliberate cultural artifice and ritual practice to attain moral goodness.
+Xunzi (c. 310 – c. 235 BCE), personal name Xun Kuang, was a leading Confucian philosopher of the late Warring States period. Alongside Confucius and Mencius, he is counted among the major early Confucian thinkers. Xunzi developed an encyclopedic and naturalistic system that emphasized the necessity of ritual (*li*), social order, moral cultivation, and linguistic precision. Unlike Mencius, who held that human nature is innately good, Xunzi famously argued that human nature is fundamentally bad (*xing'e*), requiring deliberate cultural artifice and ritual practice to attain moral goodness.
 
 ## Life and Historical Context
 
@@ -68,7 +69,7 @@ Xunzi's text was compiled into thirty-two chapters by the Han dynasty librarian 
 
 However, during the Song dynasty Neo-Confucian renaissance, Zhu Xi and the Cheng brothers elevated Mencius into the orthodox Confucian lineage (*daotong*), establishing the "Four Books" and relegating Xunzi to a secondary, suspect status. Neo-Confucians faulted Xunzi for his pessimistic anthropology and for having taught the Legalists Han Feizi and Li Si. They argued that if human nature were completely bad, Xunzi could not explain how the original sage-kings invented morality and ritual in the first place.
 
-In the nineteenth and twentieth centuries, scholars such as Liang Qichao and later philosophers reassessed Xunzi, praising his empirical realism, linguistic sophistication, and naturalistic epistemology as a vital rationalist counterweight within Chinese philosophy.
+Around the turn of the twentieth century, reformist intellectuals such as Kang Youwei, Tan Sitong, and Liang Qichao still criticized Xunzi as the source of a Confucian scholastic legacy that they believed had derailed the tradition. Later scholars and philosophers reassessed Xunzi, praising his empirical realism, linguistic sophistication, and naturalistic epistemology as a vital rationalist counterweight within Chinese philosophy.
 
 ## Major Works
 

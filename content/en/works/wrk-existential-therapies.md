@@ -4,6 +4,7 @@ id: "WRK-0214"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Existential Therapies"
 en: "Existential Therapies"
 crumb: "Philosophy ← Works ← Existential Therapies"
@@ -35,7 +36,7 @@ The book has an introductory section, a chapter on the shared philosophical grou
 
 ## Evidence
 
-One of the book's most discussed contributions is its treatment of research evidence. Cooper has pursued this question beyond the book itself; notably, the meta-analysis conducted by Joel Vos, Mick Craig, and Cooper (2015) found that existential therapies show moderate positive effects compared with no treatment, with stronger effects for people with cancer and chronic illness, while cautioning that the quality of the underlying studies is limited. The book is frank that existential therapy still lacks the base of randomised controlled trials that cognitive-behavioural therapy can point to, and that this remains the field's most persistent vulnerability. The discussion is even-handed: Cooper neither dismisses the demand for evidence nor pretends that the evidence already settles the question. The debate belongs to the field as a whole, but the book is where most students first meet it in a form they can use.
+One of the book's most discussed contributions is its treatment of research evidence. Cooper has pursued this question beyond the book itself; notably, the meta-analysis conducted by Joël Vos, Meghan Craig, and Cooper (2015) found large effects of meaning therapies on positive meaning in life and moderate effects on psychopathology and self-efficacy, small effects of supportive-expressive therapy on psychopathology, and no significant effects for experiential-existential or cognitive-existential therapies; support was strongest for structured, meaning-focused interventions with physically ill patients, and the authors cautioned that the studies were few and of low quality. The book is frank that existential therapy still lacks the base of randomised controlled trials that cognitive-behavioural therapy can point to, and that this remains the field's most persistent vulnerability. The discussion is even-handed: Cooper neither dismisses the demand for evidence nor pretends that the evidence already settles the question. The debate belongs to the field as a whole, but the book is where most students first meet it in a form they can use.
 
 ## Reception and Limits
 
@@ -45,7 +46,7 @@ One of the book's most discussed contributions is its treatment of research evid
 
 - Cooper, Mick. *Existential Therapies*. London: Sage Publications, 2003. (2nd edition, 2017.)
 - Cooper, Mick. *Existential Psychotherapy and Counselling: Contributions to a Pluralistic Practice*. London: Sage Publications, 2015.
-- Vos, Joel, Mick Craig, and Mick Cooper. "Existential Therapies: A Meta-Analysis of Their Effects on Psychological Outcomes." *Journal of Consulting and Clinical Psychology* 83, no. 1 (2015): 115–128.
+- Vos, Joël, Meghan Craig, and Mick Cooper. "Existential Therapies: A Meta-Analysis of Their Effects on Psychological Outcomes." *Journal of Consulting and Clinical Psychology* 83, no. 1 (2015): 115–128.
 - Yalom, Irvin D. *Existential Psychotherapy*. New York: Basic Books, 1980.
 - Schneider, Kirk J., and Orah T. Krug. *Existential-Humanistic Therapy*. Washington, DC: American Psychological Association, 2010.
 - van Deurzen, Emmy. *Existential Counselling and Psychotherapy in Practice*. 3rd edition. London: Sage Publications, 2012.

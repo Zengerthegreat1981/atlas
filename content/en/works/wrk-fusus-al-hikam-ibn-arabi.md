@@ -4,6 +4,7 @@ id: "WRK-0596"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Bezels of Wisdom (Fusus al-Hikam) by Muhyi al-Din Ibn Arabi"
 en: "Fusus Al Hikam Ibn Arabi"
 crumb: "Philosophy ← Works ← The Bezels of Wisdom (Fusus al-Hikam) by Muhyi al-Din Ibn Arabi"
@@ -33,7 +34,7 @@ That the One Real discloses itself in all the ranks of being, and that each prop
 
 ## The Structure of the Work
 
-Twenty-seven chapters (bezels), each with a prophet and a wisdom attributed to him: it opens with the bezel of Adam ("the divine wisdom") and closes with the bezel of Muhammad ("the singular wisdom"). Some chapters are devoted to prophets seldom mentioned in the books of the theologians, such as Khalid ibn Sinan, Luqman, and Uzayr. The title itself rests on a metaphor: the bezel is the stone of the ring, and the prophet is a ring in which a meaning is engraved. The chapters are very short, and their language is allusive and implicit, which has made the book **practically unreadable except with a commentary** since the seventh century AH. In the introduction the author sets out the question of the seal of the saints who draws from the niche of the seal of the prophets, a question that later led to great controversy.
+Twenty-seven chapters (bezels), each with a prophet and a wisdom attributed to him: it opens with the bezel of Adam ("the divine wisdom") and closes with the bezel of Muhammad ("the singular wisdom"). Some chapters are devoted to prophets seldom mentioned in the books of the theologians, such as Khalid ibn Sinan, Luqman, and Uzayr. The title itself rests on a metaphor: the bezel is the stone of the ring, and the prophet is a ring in which a meaning is engraved. The chapters are very short, and their language is allusive and implicit, which has made the book **practically unreadable except with a commentary** since the seventh century AH. In the bezel of Seth the author sets out the question of the seal of the saints and the niche from which prophets and saints draw, a question that later led to great controversy.
 
 ## The History of the Text and Its Transmission
 
@@ -55,7 +56,7 @@ Besides the disagreement over content, a disagreement was raised over **authenti
 
 ## Modern Readings
 
-In modern scholarship Abu al-Ala Afifi produced the edition of the text and the study "The Mystical Philosophy of Muhyid Din-Ibnul Arabi" in English (1939), and Henry Corbin wrote his reading of the creative imagination in the Sufism of Ibn Arabi (1958), making imagination the key to the doctrine. Titus Burckhardt translated the *Fusus* into French (1955) and R. W. J. Austin translated it into English under the title "The Bezels of Wisdom" (1980). In Arabic, Nasr Hamid Abu Zayd presented "The Philosophy of Interpretation: A Study of Quranic Interpretation in Muhyi al-Din Ibn Arabi" (1983), reading Ibn Arabi as the holder of a theory of interpretation.
+In modern scholarship Abu al-Ala Afifi produced the edition of the text and the study "The Mystical Philosophy of Muhyid Din-Ibnul Arabi" in English (1939), and Henry Corbin wrote his reading of the creative imagination in the Sufism of Ibn Arabi (1958), making imagination the key to the doctrine. Titus Burckhardt published a partial French translation of the *Fusus* (1955) and R. W. J. Austin translated it into English under the title "The Bezels of Wisdom" (1980). In Arabic, Nasr Hamid Abu Zayd presented "The Philosophy of Interpretation: A Study of Quranic Interpretation in Muhyi al-Din Ibn Arabi" (1983), reading Ibn Arabi as the holder of a theory of interpretation.
 
 ## Language and Editions
 

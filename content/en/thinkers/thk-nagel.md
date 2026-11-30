@@ -24,7 +24,7 @@ gaps: []
 
 # Thomas Nagel
 
-An American philosopher, born in Belgrade (formerly Yugoslavia) on 4 July 1937, who received his doctorate from Harvard University in 1963 under the supervision of John Rawls, and has been professor of philosophy and law at New York University (NYU) since 1980. He is among the best-known philosophers of mind and ethics in contemporary analytic philosophy.
+An American philosopher, born in Belgrade (formerly Yugoslavia) on 4 July 1937, who received his doctorate from Harvard University in 1963 under the supervision of John Rawls, and joined New York University (NYU) as professor of philosophy in 1980, becoming professor of philosophy and law in 1986; he retired from teaching in 2013 and is now emeritus. He is among the best-known philosophers of mind and ethics in contemporary analytic philosophy.
 
 ## Biography and Formation
 

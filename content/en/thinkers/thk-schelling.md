@@ -30,7 +30,7 @@ A German philosopher (1775–1854), one of the pillars of German Idealism togeth
 
 ## His Life
 
-He was born in Leonberg in the province of Württemberg on 27 January 1775, and entered the Tübingen theological seminary (Tübinger Stift) at the age of fifteen, where he befriended Hegel and Hölderlin and lived with them in an atmosphere of enthusiasm for the French Revolution and the philosophy of Kant. He published his first works under the influence of Fichte, and was appointed professor at Jena in 1798 at the age of twenty-three, where he came into contact with Goethe and the circle of the Romantics, and after leaving it married Caroline Schlegel. He then taught in Würzburg and Munich, then in Erlangen, then at the University of Munich from 1827 until 1841, when King Friedrich Wilhelm IV summoned him to Berlin to confront the influence of Hegelianism. He died in Bad Ragaz in Switzerland on 20 August 1854.
+He was born in Leonberg in the province of Württemberg on 27 January 1775, and entered the Tübingen theological seminary (Tübinger Stift) at the age of fifteen, where he befriended Hegel and Hölderlin and lived with them in an atmosphere of enthusiasm for the French Revolution and the philosophy of Kant. He published his first works under the influence of Fichte, and was appointed professor at Jena in 1798 at the age of twenty-three, where he came into contact with Goethe and the circle of the Romantics, and after leaving it married Caroline Schlegel. He then taught in Würzburg, held academy posts in Munich from 1806, lectured in Erlangen (1820–1827), and then taught at the University of Munich from 1827 until 1841, when King Friedrich Wilhelm IV summoned him to Berlin to confront the influence of Hegelianism. He died in Bad Ragaz in Switzerland on 20 August 1854.
 
 ## Stages of His Thought
 
@@ -40,7 +40,7 @@ Schelling began with the philosophy of nature ("Ideas for a Philosophy of Nature
 
 In his major treatise on "Human Freedom" (1809), Schelling moved philosophy from logic to living being, saying that in God Himself there is a "ground" (Grund) that is not God but is the condition of His existence, and from it springs the darkness and blind impulse that aspires to appear. In the human being this appears in the possibility of separation between the particular will and the universal will, and this possibility is the origin of evil. For him evil is not merely a deficiency or an absence of good as the Platonic and Augustinian tradition wished, but a positive realization of a freedom capable of overturning the order. Thus he presented a conception of freedom as the capacity for good and evil together, not a calm rational choice, and from this the existentialists were influenced by him.
 
-In the drafts of "The Ages of the World" (1811–1815) he tried to sketch the history of God and the world as a life taking shape in time, and in his late lectures "Philosophy of Mythology" and "Philosophy of Revelation" (1841–1854) he distinguished between "negative philosophy," which deduces by concept what can be, and "positive philosophy," which begins from the actual real existence that cannot be deduced, and understands history, myths and revelation as real events, not conceptual truths. He held that pure reason cannot explain why there is something rather than nothing.
+In the drafts of "The Ages of the World" (1811–1815) he tried to sketch the history of God and the world as a life taking shape in time, and in his late lectures "Philosophy of Mythology" and "Philosophy of Revelation" (given in Berlin from 1841 and published after his death) he distinguished between "negative philosophy," which deduces by concept what can be, and "positive philosophy," which begins from the actual real existence that cannot be deduced, and understands history, myths and revelation as real events, not conceptual truths. He held that pure reason cannot explain why there is something rather than nothing.
 
 ## His Place in the Current
 
@@ -56,7 +56,7 @@ His complex metaphysical language and mystical ontology make him belong to the d
 - System of Transcendental Idealism (System des transzendentalen Idealismus, 1800).
 - Philosophical Investigations into the Essence of Human Freedom (Philosophische Untersuchungen über das Wesen der menschlichen Freiheit, 1809).
 - The Ages of the World (Die Weltalter, drafts 1811–1815).
-- Philosophy of Mythology and Revelation (lectures 1841–1854).
+- Philosophy of Mythology and Revelation (Berlin lectures from 1841; published posthumously, 1856–1861).
 
 ## Sources
 

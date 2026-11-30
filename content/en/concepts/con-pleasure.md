@@ -4,6 +4,7 @@ id: "CON-1122"
 type: "مفهوم"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Pleasure"
 en: "Pleasure"
 crumb: "Bridges ← Concepts ← Pleasure"
@@ -24,7 +25,7 @@ The subjective positive experience of sensory or psychological comfort that acco
 
 ## Pleasure in the Arab Heritage
 
-Ibn Sina, in *Remarks and Admonitions* (*al-Isharat wa-al-Tanbihat*), defined pleasure as the perception of the agreeable as agreeable, and pain as the perception of the incompatible as incompatible; pleasure is thus a relation between a perceiving power and a perfection suited to it, not merely a bodily state. From this he concluded that intellectual pleasures are higher than sensory ones, because what is apprehended in them is more noble and more lasting. Abu Bakr al-Razi, in *The Spiritual Physick* (c. 920), took a different view, regarding pleasure as a return to the natural state after pain, a position that brings him close to Plato in the *Philebus* and to Epicurus's definition of pleasure as the absence of pain. This was translated by Arberry in *The Spiritual Physick of Rhazes* (1950). Al-Ghazali, in *The Revival of the Religious Sciences* (*Ihya' 'Ulum al-Din*), placed the highest pleasures in knowing God and gazing upon His face, and warned that sensory pleasure is brief and is followed by regret, thus adopting the same hierarchy between transient and enduring pleasure.
+Ibn Sina, in *Remarks and Admonitions* (*al-Isharat wa-al-Tanbihat*), defined pleasure as the perception and attainment of what is, for the perceiver, a perfection and a good, in so far as it is so, and pain as the perception of what is harmful and evil, in so far as it is so; pleasure is thus a relation between a perceiving power and a perfection suited to it, not merely a bodily state. From this he concluded that intellectual pleasures are higher than sensory ones, because what is apprehended in them is more noble and more lasting. Abu Bakr al-Razi, in *The Spiritual Physick* (presented to his patron al-Mansur, governor of Rayy, who died in 914), took a different view, regarding pleasure as a return to the natural state after pain, a position that brings him close to Plato in the *Philebus* and to Epicurus's definition of pleasure as the absence of pain. This was translated by Arberry in *The Spiritual Physick of Rhazes* (1950). Al-Ghazali, in *The Revival of the Religious Sciences* (*Ihya' 'Ulum al-Din*), placed the highest pleasures in knowing God and gazing upon His face, and warned that sensory pleasure is brief and is followed by regret, thus adopting the same hierarchy between transient and enduring pleasure.
 
 ## Pleasure in Greek and Modern Philosophy
 
@@ -40,7 +41,7 @@ The loss of the capacity for pleasure (anhedonia) is a central symptom of depres
 
 ## The Distinction from Neighbouring Concepts
 
-Pleasure differs from happiness and flourishing (eudaimonia): pleasure is a momentary experience tied to a stimulus, whereas happiness is an evaluation of a whole, meaningful life. Epicurus built his preference between transient and stable pleasures on this very distinction. It also differs from the "hedonic principle," which is an explanatory rule attributing every behaviour to the pursuit of pleasure, whereas pleasure itself is an experience.
+Pleasure differs from happiness and flourishing (eudaimonia): pleasure is a momentary experience tied to a stimulus, whereas happiness is an evaluation of a whole, meaningful life. Epicurus did not draw the line in this way: for him happiness consists in the stable ("katastematic") pleasure of freedom from bodily pain and mental disturbance, which he contrasted with "kinetic" pleasures tied to processes. It also differs from the "hedonic principle," which is an explanatory rule attributing every behaviour to the pursuit of pleasure, whereas pleasure itself is an experience.
 
 ## Limits of the Concept
 
@@ -52,8 +53,8 @@ Pleasure suffers from the difficulty of subjective measurement, and from the fac
 - Arberry, A. J., trans. *The Spiritual Physick of Rhazes*. London: John Murray, 1950.
 - Goodman, Lenn E. *Avicenna*. London: Routledge, 1992.
 - Berridge, Kent C., and Terry E. Robinson. "What Is the Role of Dopamine in Reward: Hedonic Impact, Reward Learning, or Incentive Salience?" *Brain Research Reviews* 28 (1998).
-- Berridge, Kent C., and Morten L. Kringelbach. "Affective Neuroscience of Pleasure." *Psychopharmacology* 199 (2008).
-- Olds, James, and Peter Milner. "Positive Reinforcement Produced by Electrical Stimulation of Septal Area." *Journal of Comparative and Physiological Psychology* 47 (1954).
+- Berridge, Kent C., and Morten L. Kringelbach. "Affective Neuroscience of Pleasure: Reward in Humans and Animals." *Psychopharmacology* 199 (2008).
+- Olds, James, and Peter Milner. "Positive Reinforcement Produced by Electrical Stimulation of Septal Area and Other Regions of Rat Brain." *Journal of Comparative and Physiological Psychology* 47 (1954).
 - Brickman, Philip, and Donald T. Campbell. "Hedonic Relativism and Planning the Good Society." In *Adaptation-Level Theory*, ed. M. H. Appley. New York: Academic Press, 1971.
 - Brickman, Philip, Dan Coates, and Ronnie Janoff-Bulman. "Lottery Winners and Accident Victims." *Journal of Personality and Social Psychology* 36 (1978).
 - Freud, Sigmund. "Formulierungen über die zwei Prinzipien des psychischen Geschehens," 1911.

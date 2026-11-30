@@ -4,6 +4,7 @@ id: "REL-0137"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Early Existential Philosophy (Kierkegaard and Nietzsche) and Existential Psychotherapy: From Anxiety to Frankl and Yalom"
 en: "Early Existential Philosophy (Kierkegaard and Nietzsche) and Existential Psychotherapy: From Anxiety to Frankl and Yalom"
 crumb: "Bridges ← Relations ← Early Existential Philosophy (Kierkegaard and Nietzsche) and Existential Psychotherapy"
@@ -100,7 +101,7 @@ Atlas entries connected to this entry (from the `related` field): these are inte
 - Rollo May, *The Meaning of Anxiety* (Ronald Press, 1950).
 - Rollo May, Ernest Angel, and Henri F. Ellenberger (eds.), *Existence* (Basic Books, 1958).
 - Irvin D. Yalom, *Existential Psychotherapy* (Basic Books, 1980).
-- Emmy van Deurzen, *Existential Counselling and Psychotherapy in Practice* (Sage, 1997; later editions).
+- Emmy van Deurzen, *Existential Counselling and Psychotherapy in Practice* (2nd ed., Sage, 2002; later editions).
 - Ernesto Spinelli, *The Interpreted World: An Introduction to Phenomenological Psychology* (Sage, 1989).
 - Mick Cooper, *Existential Therapies* (Sage, 2003).
 - "Jaspers, Karl," *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/jaspers/>

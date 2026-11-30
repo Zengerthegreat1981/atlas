@@ -4,6 +4,7 @@ id: "WRK-0534"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Plato's Apology of Socrates (Apologia)"
 en: "Plato's Apology of Socrates"
 crumb: "Philosophy ← Works ← Plato's Apology of Socrates (Apologia)"
@@ -35,7 +36,7 @@ Among his moral claims in the defense are that the good man suffers no real harm
 Three successive speeches rather than chapters:
 
 1. **The first defense speech** before the jury (about 500 jurors), in which he answers the old accusations (Aristophanes' caricature of him in the play *The Clouds*) and the new official charges (Meletus, Anytus and Lycon), and introduces the idea of "self-examination" as a service to the city and not subversion of it, and cross-examines Meletus in a way that exposes the contradiction of the charge.
-2. **The speech on the alternative penalty**, after the vote of conviction by a narrow margin, in which Socrates proposes, as provocation rather than abasement, that he be honored with meals in the Prytaneion at the city's expense, and then accepts a small fine with the guarantee of Plato and his friends.
+2. **The speech on the alternative penalty**, after the vote of conviction by a narrow margin, in which Socrates proposes, as provocation rather than abasement, that he be honored with meals in the Prytaneion at the city's expense, and then, after offering the little he could pay himself, proposes a fine of thirty minae with Plato and other friends standing surety (38b).
 3. **The final speech** after the death sentence, in which he addresses those who convicted him and those who acquitted him separately, reflecting on death: either a nothingness resembling sleep without dreams, or a passage to a place where he will meet the earlier dead, and he has no certainty about either.
 
 ## Historical Context

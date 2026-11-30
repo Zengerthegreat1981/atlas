@@ -4,6 +4,7 @@ id: "WRK-0205"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Lived Time: Phenomenological and Psychopathological Studies"
 en: "Le Temps vécu"
 crumb: "Philosophy ← Works ← Lived Time"
@@ -35,7 +36,7 @@ The clinical heart of the book is the contrast between two temporal breakdowns. 
 
 ## Author and Context
 
-Minkowski was born in St Petersburg in 1885, grew up in Warsaw, studied medicine in Munich and then in Zurich, where he worked in Eugen Bleuler's clinic. After settling in France he became one of the founders of the group *L'Évolution psychiatrique*, in whose series *Le Temps vécu* appeared. The book was published in 1933 in the middle of a wider European movement to bring phenomenology — Husserl, then Heidegger — into psychiatry, a movement that also included Ludwig Binswanger and Erwin Straus. Its influence was direct on the next generation of French phenomenological psychiatrists, notably Arthur Tatossian and Henri Ey, but it spread slowly outside francophone circles compared with Binswanger's German works.
+Minkowski was born in St Petersburg in 1885, grew up in Warsaw, studied medicine in Warsaw and then in Germany, taking his degree in Munich in 1909; during the First World War he worked in Zurich as an assistant at Eugen Bleuler's clinic. After settling in France he became one of the founders of the group *L'Évolution psychiatrique*, in whose series *Le Temps vécu* appeared. The book was published in 1933 in the middle of a wider European movement to bring phenomenology — Husserl, then Heidegger — into psychiatry, a movement that also included Ludwig Binswanger and Erwin Straus. Its influence was direct on the next generation of French phenomenological psychiatrists, notably Arthur Tatossian and Henri Ey, but it spread slowly outside francophone circles compared with Binswanger's German works.
 
 ## Later Influence
 

@@ -4,6 +4,7 @@ id: "THK-2540"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Voltaire"
 en: "Voltaire"
 crumb: "Philosophy ← Thinkers ← Voltaire"
@@ -34,7 +35,7 @@ In 1750 Voltaire accepted the invitation of King Frederick II ("the Great") of P
 ## Major Contributions
 
 ### Defense of Tolerance and the Calas Affair
-Voltaire's moral philosophy culminated in his advocacy for legal reform and religious tolerance. Following the execution in 1762 of Jean Calas—a Protestant merchant from Toulouse falsely accused of murdering his son to prevent his conversion to Catholicism—Voltaire initiated an international campaign that achieved Calas's posthumous exoneration by the Royal Council in 1765. In his *Traité sur la tolérance* (*Treatise on Tolerance*, 1763), Voltaire denounced religious fanaticism, and in his wider campaigning and correspondence he used the battle cry *"Écrasez l'infâme"* ("Crush the infamous thing") against the eradication of intolerance, superstition, and ecclesiastical tyranny. He similarly intervened in the judicial vindication of Pierre-Paul Sirven and the posthumous defense of the Chevalier de La Barre.
+Voltaire's moral philosophy culminated in his advocacy for legal reform and religious tolerance. Following the execution in 1762 of Jean Calas—a Protestant merchant from Toulouse falsely accused of murdering his son to prevent his conversion to Catholicism—Voltaire initiated an international campaign that achieved Calas's posthumous exoneration by the Royal Council in 1765. In his *Traité sur la tolérance* (*Treatise on Tolerance*, 1763), Voltaire denounced religious fanaticism, and in his wider campaigning and correspondence he used the battle cry *"Écrasez l'infâme"* ("Crush the infamous thing") for the eradication of intolerance, superstition, and ecclesiastical tyranny. He similarly intervened in the judicial vindication of Pierre-Paul Sirven and the posthumous defense of the Chevalier de La Barre.
 
 ### Critique of Metaphysical Optimism and *Candide*
 In the satirical novella *Candide, ou l'Optimisme* (1759), written in the wake of the devastating 1755 Lisbon earthquake and the Seven Years' War, Voltaire dismantled Gottfried Wilhelm Leibniz's doctrine of philosophical optimism (the view that ours is the "best of all possible worlds"). Parodying Leibnizian rationalism through the character of Pangloss, Voltaire exposed the reality of human suffering and catastrophic evil, concluding with the practical moral injunction that "we must cultivate our garden" (*il faut cultiver notre jardin*)—a call to purposeful, pragmatic human labor in place of fatalistic metaphysical rationalization.
@@ -71,7 +72,7 @@ Modern scholars have criticized anti-Semitic remarks appearing in several articl
 - Voltaire (1734). *Lettres philosophiques*.
 - Voltaire (1759). *Candide, ou l'Optimisme*. Geneva: Cramer.
 - Voltaire (1763). *Traité sur la tolérance*. Geneva: Cramer.
-- Voltaire (1764). *Dictionnaire philosophique portatif*. London [Geneva: Cramer].
+- Voltaire (1764). *Dictionnaire philosophique portatif*. London [Geneva: Gabriel Grasset].
 - Pomeau, R. (1995). *Voltaire en son temps* (nouvelle éd., 2 vols.). Paris: Fayard.
 - Gay, P. (1988). *Voltaire's Politics: The Poet as Realist* (2nd ed.). New Haven: Yale University Press.
 - Davidson, I. (2010). *Voltaire: A Life*. New York: Pegasus Books.

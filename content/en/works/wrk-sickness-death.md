@@ -4,6 +4,7 @@ id: "WRK-0203"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "The Sickness unto Death (Sygdommen til Døden)"
 en: "Sygdommen til Døden · The Sickness unto Death"
 crumb: "Philosophy ← Works ← The Sickness unto Death"
@@ -24,7 +25,7 @@ gaps: []
 
 ## The Self as a Relation
 
-The book opens with what became the most famous sentence in the philosophy of the self: the self is a relation that relates itself to itself. The human being is not one side of a synthesis — the infinite and the finite, possibility and necessity, the eternal and the temporal — but the relation between them, turned back upon itself. Despair is that relation going wrong, and it takes exactly two forms: not wanting to be oneself, the despair of weakness; and wanting to be oneself apart from the power that established it, the despair of defiance. The analysis is then developed in two intersecting classifications. Despair is sorted by the elements of the synthesis — the despair of infinitude and of finitude, of possibility and of necessity — and by the degree of consciousness of it, from despair that does not know it is despair, through the despair of weakness, to the despair of defiance. What matters is not the intensity of a feeling but the structure of a misrelated self.
+The book opens with what became the most famous sentence in the philosophy of the self: the self is a relation that relates itself to itself. The human being is not one side of a synthesis — the infinite and the finite, freedom and necessity, the eternal and the temporal — but the relation between them, turned back upon itself. Despair is that relation going wrong, and in the strict sense it takes two forms (set apart from the despair, improperly so called, of not being conscious of having a self): not wanting to be oneself, the despair of weakness; and wanting to be oneself apart from the power that established it, the despair of defiance. The analysis is then developed in two intersecting classifications. Despair is sorted by the elements of the synthesis — the despair of infinitude and of finitude, of possibility and of necessity — and by the degree of consciousness of it, from despair that does not know it is despair, through the despair of weakness, to the despair of defiance. What matters is not the intensity of a feeling but the structure of a misrelated self.
 
 ## The Despair That Is Not Felt
 

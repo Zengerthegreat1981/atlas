@@ -4,6 +4,7 @@ id: "CON-18098"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Compassion Ethics"
 en: "Compassion Ethics"
 crumb: "Ethics ← Concepts ← Compassion Ethics"
@@ -32,6 +33,6 @@ Compassion as the foundation of ethics is objected to as selective and limited i
 
 - al-Ghazali, Abu Hamid. *Ihya' 'Ulum al-Din*. Multiple editions.
 - Miskawayh, Abu 'Ali. *Tahdhib al-Akhlaq*. Edited by Constantine Zurayk. American University of Beirut, 1966.
-- Aristotle. *Rhetoric*. Translated by George A. Kennedy. 2nd ed. Oxford University Press, 2007.
-- Schopenhauer, Arthur. *On the Basis of Morality*. Hackett Publishing, 1995.
+- Aristotle. *On Rhetoric: A Theory of Civic Discourse*. Translated by George A. Kennedy. 2nd ed. Oxford University Press, 2007.
+- Schopenhauer, Arthur. *On the Basis of Morality*. Hackett Publishing, 1996.
 - Nussbaum, Martha. *Upheavals of Thought: The Intelligence of Emotions*. Cambridge University Press, 2001.

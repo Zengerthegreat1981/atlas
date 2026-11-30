@@ -23,7 +23,7 @@ Paul Johannes Tillich (1886–1965) was a German-American theologian, Christian 
 
 ## Life and Career
 
-Tillich was born on August 20, 1886 in Starzeddel (now Starosiedle, Poland), in the Province of Brandenburg, Prussia, the son of a conservative Lutheran pastor. He studied theology and philosophy at the universities of Berlin, Tübingen, and Halle, earning his doctorate in philosophy at Breslau in 1910 with a dissertation on F. W. J. Schelling's philosophy of religion, followed by a licentiate in theology at Halle in 1912. 
+Tillich was born on August 20, 1886 in Starzeddel (now Starosiedle, Poland), in the Province of Brandenburg, Prussia, the son of a conservative Lutheran pastor. He studied theology and philosophy at the universities of Berlin, Tübingen, and Halle, earning his doctorate in philosophy at Breslau in 1911 with a dissertation on F. W. J. Schelling's philosophy of religion, followed by a licentiate in theology at Halle in 1912. 
 
 During World War I, Tillich served from 1914 to 1918 as a military chaplain in the German Imperial Army on the Western Front. The slaughter he witnessed on the Western Front profoundly altered his worldview, permanently shattering his trust in nineteenth-century bourgeois cultural optimism and Hegelian historical teleology. 
 
@@ -41,7 +41,7 @@ In the Weimar Republic, Tillich taught at Berlin (1919–1924), Marburg (1924–
 Tillich maintained a rigorous distinction between fear and anxiety: fear has a definite, determinate object that can be faced, analyzed, and negotiated, whereas existential anxiety (*Angst*) has no specific object because its threat is non-being (*Nichtsein*) itself—the permanent awareness of radical finitude and contingency.
 
 In *The Courage to Be*, Tillich classified existential anxiety into three fundamental forms:
-1. **The anxiety of fate and death** (ontological anxiety): The awareness that one's biological and temporal existence is contingent and will perish. This form was culturally dominant in the Greco-Roman world of late antiquity.
+1. **The anxiety of fate and death** (ontic anxiety): The awareness that one's biological and temporal existence is contingent and will perish. This form was culturally dominant in the Greco-Roman world of late antiquity.
 2. **The anxiety of guilt and condemnation** (moral anxiety): The awareness of profound estrangement from one's authentic moral potential and moral accountability. This form was culturally dominant in the late medieval period and Reformation.
 3. **The anxiety of emptiness and meaninglessness** (spiritual anxiety): The threat of the collapse of all ultimate meaning, purpose, and foundational values. This form characterizes modern and contemporary secular culture.
 
@@ -69,7 +69,7 @@ Tillich faced criticism from multiple traditions. Karl Barth and neo-orthodox th
 - Tillich, P. (1948). *The Shaking of the Foundations*. New York: Charles Scribner's Sons.
 - Tillich, P. (1951–1963). *Systematic Theology* (3 vols.). Chicago: University of Chicago Press.
 - Tillich, P. (1952). *The Courage to Be*. New Haven: Yale University Press.
-- Tillich, P. (1957). *Dynamics of Faith*. New York: Harper & Row.
+- Tillich, P. (1957). *Dynamics of Faith*. New York: Harper & Brothers.
 - May, R. (1950). *The Meaning of Anxiety*. New York: Ronald Press.
 - May, R. (1973). *Paulus: Reminiscences of a Friendship*. New York: Harper & Row.
 - Pauck, W., & Pauck, M. (1976). *Paul Tillich: His Life and Thought*. New York: Harper & Row.

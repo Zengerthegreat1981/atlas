@@ -49,7 +49,7 @@ In logic, Peirce developed the logic of relations in his essay "Description of a
 
 ## Influence
 
-William James and John Dewey took up Peirce's pragmatism and developed it in broader directions, and in 1905 Peirce renamed his own doctrine "pragmaticism" to distinguish it from other interpretations of pragmatism. In the twentieth century Rorty reread him from a postmodern perspective, while Umberto Eco and Thomas Sebeok drew on his theory of signs. His theory of signs has found its way into Arabic studies in semiotics and interpretation, among them Said Benkrad's book on Peirce's semiotics.
+William James and John Dewey took up Peirce's pragmatism and developed it in broader directions, and in 1905 Peirce renamed his own doctrine "pragmaticism" to distinguish it from other interpretations of pragmatism. In the twentieth century Richard Rorty came to play down his importance for pragmatism, a judgement other pragmatists such as Susan Haack have contested, while Umberto Eco and Thomas Sebeok drew on his theory of signs. His theory of signs has found its way into Arabic studies in semiotics and interpretation, among them Said Benkrad's book on Peirce's semiotics.
 
 ## Limits
 
@@ -57,7 +57,7 @@ Peirce's writings are scattered and incomplete, and most were published after hi
 
 ## Major works
 
-On a New List of Categories (1868) · Description of a Notation for the Logic of Relatives (1870) · The Fixation of Belief (1877) · How to Make Our Ideas Clear (1878) · The Logic of Mathematics in Relation to Education (1898) · The Harvard Lectures on Pragmatism (1903) · Collected Papers of Charles Sanders Peirce, published posthumously (1931-1958, eight volumes, edited by Hartshorne and Weiss).
+On a New List of Categories (1868) · Description of a Notation for the Logic of Relatives (1870) · The Fixation of Belief (1877) · How to Make Our Ideas Clear (1878) · The Logic of Mathematics in Relation to Education (1898) · The Harvard Lectures on Pragmatism (1903) · Collected Papers of Charles Sanders Peirce, published posthumously (1931-1958, eight volumes; vols. 1-6 edited by Hartshorne and Weiss, vols. 7-8 by Burks).
 
 ## Sources
 

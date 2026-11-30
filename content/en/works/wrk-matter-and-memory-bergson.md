@@ -4,6 +4,7 @@ id: "WRK-0804"
 type: "عمل / كتاب"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Matter and Memory (Matière et Mémoire) - Bergson"
 en: "Matter and Memory - Henri Bergson"
 crumb: "Bridges ← Works ← Matter and Memory"
@@ -38,11 +39,11 @@ The book offers a solution to the problem of the interaction of mind and body by
 
 ## Structure of the Work
 
-Four chapters: (1) on the selection of images for representation, where matter is a "collection of images" and perception is a selection from them according to possible action; (2) on the recognition of images, which distinguishes the two memories and their relation to the brain; (3) on the survival of images, which contains the theory of the "cone," representing the superposition of memories in levels that widen from the apex of the effective present to the base of pure past; (4) on the determination and fixation of images: perception, matter, the soul, and the body, and a critique of the mechanist and finalist accounts of matter.
+Four chapters: (1) on the selection of images for representation, where matter is a "collection of images" and perception is a selection from them according to possible action; (2) on the recognition of images, which distinguishes the two memories and their relation to the brain; (3) on the survival of images, which contains the theory of the "cone," representing the superposition of memories in levels that widen from the apex of the effective present to the base of pure past; (4) on the determination and fixation of images: perception, matter, the soul, and the body, and the problem of dualism.
 
 ## Historical Context of Publication
 
-The book came seven years after his first major work, *Essai sur les données immédiates de la conscience* (1889, translated into English as *Time and Free Will* in 1910), and in the midst of a sharp French and European debate over the place of neurophysiology (especially aphasia) in the philosophy of mind. Bergson discussed the research of Broca, Wernicke, and Charcot, and the law of regression of Théodule Ribot in *Les maladies de la mémoire* (1881), which holds that recent memories fade before old ones in disease. He used it as an argument that the matter concerns retrieval rather than erasure of memory. The book was translated into English by N. M. Paul and W. S. Palmer (Allen & Unwin, 1911).
+The book came seven years after his first major work, *Essai sur les données immédiates de la conscience* (1889, translated into English as *Time and Free Will* in 1910), and in the midst of a sharp French and European debate over the place of neurophysiology (especially aphasia) in the philosophy of mind. Bergson discussed the research of Broca, Wernicke, and Charcot, and the law of regression of Théodule Ribot in *Les maladies de la mémoire* (1881), which holds that recent memories fade before old ones in disease. He used it as an argument that the matter concerns retrieval rather than erasure of memory. The book was translated into English by N. M. Paul and W. S. Palmer (London, 1911; later printings carry the imprint of Allen & Unwin, a firm formed in 1914).
 
 ## Reception and Criticism
 
@@ -60,7 +61,7 @@ The book offers, from within philosophy and decades before the rise of cognitive
 
 - Rahman, Fazlur. *Avicenna's Psychology*. Oxford: Oxford University Press, 1952.
 - Henri Bergson, *Matière et Mémoire: Essai sur la relation du corps à l'esprit*, Paris: Félix Alcan, 1896 (first edition).
-- Bergson, Henri. *Matter and Memory*. Translated by N. M. Paul and W. S. Palmer. London: George Allen & Unwin, 1911.
+- Bergson, Henri. *Matter and Memory*. Translated by N. M. Paul and W. S. Palmer. London, 1911 (later printings: George Allen & Unwin).
 - Squire, Larry R. "Declarative and Nondeclarative Memory: Multiple Brain Systems Supporting Learning and Memory." *Journal of Cognitive Neuroscience*, 1992.
 - Scoville, William B., and Brenda Milner. "Loss of Recent Memory after Bilateral Hippocampal Lesions." *Journal of Neurology, Neurosurgery and Psychiatry*, 1957.
 - Liu, Xu, et al. "Optogenetic Stimulation of a Hippocampal Engram Activates Fear Memory Recall." *Nature*, 2012.

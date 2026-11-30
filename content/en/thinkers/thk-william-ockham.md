@@ -4,6 +4,7 @@ id: "THK-2108"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "William of Ockham"
 en: "William of Ockham"
 crumb: "Philosophy ← Thinkers ← William of Ockham"
@@ -29,7 +30,7 @@ Ockham was born around 1287 in the village of Ockham in Surrey, England. He join
 
 In 1324, Pope John XXII summoned Ockham to the papal curia at Avignon to answer charges of heresy concerning his theological commentaries. While awaiting the findings of the examining commission, Ockham met Michael of Cesena, the Minister General of the Franciscan Order. Ockham was drawn into the fierce apostolic poverty controversy between the Franciscans and the papacy. The Franciscans held that Christ and the Apostles owned no personal or communal property, an ideal declared heretical by Pope John XXII in the bull *Cum inter nonnullos* (1323).
 
-Convinced that the pope had fallen into formal heresy, Ockham, Michael of Cesena, and several companions fled Avignon in May 1328, taking refuge in Pisa with Emperor Louis IV of Bavaria. Excommunicated by John XXII, Ockham moved to Munich under imperial protection. For the remainder of his life, he resided at the Franciscan friary in Munich, producing extensive political and ecclesiological treatises defending imperial sovereignty against papal overreach. Ockham died in Munich in 1347, possibly of the Black Death.
+Convinced that the pope had fallen into formal heresy, Ockham, Michael of Cesena, and several companions fled Avignon in May 1328, taking refuge in Pisa with Emperor Louis IV of Bavaria. Excommunicated by John XXII, Ockham moved to Munich under imperial protection. For the remainder of his life, he resided at the Franciscan friary in Munich, producing extensive political and ecclesiological treatises defending imperial sovereignty against papal overreach. Ockham died in Munich in April 1347. An older tradition placed his death in 1349, during the Black Death, but he appears to have died before the plague reached the city.
 
 ## Core Philosophical Contributions
 
@@ -37,7 +38,7 @@ Convinced that the pope had fallen into formal heresy, Ockham, Michael of Cesena
 Ockham's foundational metaphysical thesis is that only singular, individual things exist (*nihil existit nisi singulare*). He rejected both Platonic realism and moderate realism (such as that of Thomas Aquinas and John Duns Scotus), denying that "common natures" or "universals" have any extra-mental reality. Universals are not real essences shared by multiple things; they are signs (*signa*) that refer to many individuals. In Ockham's mature conceptualist view, a universal is a mental concept naturally signifying distinct particulars that resemble one another, or a conventional spoken or written term used to designate them.
 
 ### The Principle of Economy (Ockham's Razor)
-The famous formulation "entities must not be multiplied without necessity" (*Entia non sunt multiplicanda praeter necessitatem*) was popularized by seventeenth-century commentators, but Ockham consistently applied equivalent principles of methodological parsimony, stating that "plurality is not to be posited without necessity" (*Pluralitas non est ponenda sine necessitate*) and "it is futile to do with more what can be done with fewer." For Ockham, this razor was an ontological and explanatory criterion designed to eliminate superfluous metaphysical entities—such as substantial forms, real relations, and separate intelligible species—that scholastic thinkers had posited between the mind and reality.
+The famous formulation "entities must not be multiplied without necessity" (*Entia non sunt multiplicanda praeter necessitatem*) was popularized by seventeenth-century commentators, but Ockham consistently applied equivalent principles of methodological parsimony, stating that "plurality is not to be posited without necessity" (*Pluralitas non est ponenda sine necessitate*) and "it is futile to do with more what can be done with fewer." For Ockham, this razor was an ontological and explanatory criterion designed to eliminate superfluous metaphysical entities—such as distinct real relations and intelligible species—that scholastic thinkers had posited between the mind and reality.
 
 ### Intuitive and Abstractive Cognition
 Ockham reshaped epistemological foundations through his account of cognition:

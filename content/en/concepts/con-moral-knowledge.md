@@ -4,6 +4,7 @@ id: "CON-2436"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Moral Knowledge"
 en: "Moral Knowledge"
 crumb: "Ethics ← Concepts ← Moral Knowledge"
@@ -24,7 +25,7 @@ Those who hold intuitionist knowledge face a difficult epistemological objection
 
 An example: the knowledge that "torturing an innocent child for amusement is wrong" appears to be immediate and certain knowledge that requires no complex inference. Intuitionists use it as a paradigm example of the existence of direct moral knowledge.
 
-This debate is also linked to the question of the method of moral inquiry itself. Should the philosopher begin from abstract general principles and deduce particular judgments from them (a deductive method), or should he begin from clear intuitive judgments about particular cases and formulate general principles consistent with them (the method of "reflective equilibrium" formulated by John Rawls)? Many contemporary moral philosophers favor the second method as more realistic in confronting the complexity of actual moral cases, and more capable of dealing with conflicts among initial intuitions, compared with a strict deduction from a single higher principle that may collide with concrete cases whose certainty we find difficult to give up.
+This debate is also linked to the question of the method of moral inquiry itself. Should the philosopher begin from abstract general principles and deduce particular judgments from them (a deductive method), or should he begin from considered intuitive judgments about particular cases and general principles, mutually adjusting both until they cohere (the method of "reflective equilibrium" formulated by John Rawls)? Many contemporary moral philosophers favor the second method as more realistic in confronting the complexity of actual moral cases, and more capable of dealing with conflicts among initial intuitions, compared with a strict deduction from a single higher principle that may collide with concrete cases whose certainty we find difficult to give up.
 
 ## Sources
 

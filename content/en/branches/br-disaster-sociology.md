@@ -4,6 +4,7 @@ id: SOC-14444
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Disaster Sociology
 en: Disaster Sociology
 crumb: Sociology ← Branches ← Disaster Sociology

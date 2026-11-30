@@ -4,6 +4,7 @@ id: "REL-0139"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Postmodern Constructivism and Family Systems: Born from Opposition"
 en: "Postmodern Constructivism and Family Systems: Born from Opposition"
 crumb: "Bridges ← Relations ← Postmodern Constructivism and Family Systems: Born from Opposition"

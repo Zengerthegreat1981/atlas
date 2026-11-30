@@ -4,6 +4,7 @@ id: "CON-2464"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Evolutionary Ethics"
 en: "Evolutionary Ethics"
 crumb: "Ethics ← Concepts ← Evolutionary Ethics"
@@ -32,7 +33,7 @@ Researchers distinguish between two positions: a moderate "explanatory" position
 - Darwin, C. *The Descent of Man*. John Murray, 1871.
 - Wilson, E. O. *Sociobiology: The New Synthesis*. Harvard University Press, 1975.
 - Ruse, M., and E. O. Wilson. "Moral Philosophy as Applied Science." *Philosophy* 61, no. 236 (1986): 173-192.
-- Hamilton, W. D. "The Genetical Evolution of Social Behaviour." *Journal of Theoretical Biology* 7, no. 1 (1964): 1-16 (parts I and II).
+- Hamilton, W. D. "The Genetical Evolution of Social Behaviour." *Journal of Theoretical Biology* 7, no. 1 (1964): 1-16, 17-52 (parts I and II).
 - Moore, G. E. *Principia Ethica*. Cambridge University Press, 1903.
 - Fehr, Ernst, and Simon Gächter. "Altruistic Punishment in Humans." *Nature* 415 (2002): 137-140.
 - Trivers, Robert L. "The Evolution of Reciprocal Altruism." *Quarterly Review of Biology* 46, no. 1 (1971): 35-57.

@@ -4,6 +4,7 @@ id: "WRK-0647"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Aristotle's Nicomachean Ethics"
 en: "Nicomachean Ethics"
 crumb: "Philosophy ← Works ← Nicomachean Ethics"
@@ -43,7 +44,7 @@ It is the founding text of the "virtue ethics" tradition in its contemporary sen
 
 ## Arabic Translations
 
-It was transmitted into Arabic in the Abbasid period within the Aristotelian translation movement from Greek, and Muslim commentators such as Ibn Rushd relied on it. Among modern Arabic translations is that of Ahmad Lutfi al-Sayyid titled "*'Ilm al-akhlaq ila Nicomachus*" (Egyptian University, Cairo, 1924), one of the earliest complete modern Arabic versions, for which he relied on the French translation of Barthélemy Saint-Hilaire.
+It was transmitted into Arabic in the Abbasid period within the Aristotelian translation movement from Greek, and Muslim commentators such as Ibn Rushd relied on it. Among modern Arabic translations is that of Ahmad Lutfi al-Sayyid titled "*'Ilm al-akhlaq ila Nicomachus*" (Dar al-Kutub al-Misriyya Press, Cairo, 1924), one of the earliest complete modern Arabic versions, for which he relied on the French translation of Barthélemy Saint-Hilaire.
 
 ## The Function Argument and the Definition of Virtue
 
@@ -67,7 +68,7 @@ Aristotle has a parallel book, the *Eudemian Ethics*, which shares three books w
 
 ## The Book's Influence on Arabic Thought
 
-Ishaq ibn Hunayn transmitted it into Arabic, and thinkers circulated the text and drew from it the theory of the virtues. Its influence appears in Miskawayh's *Tahdhib al-akhlaq*, which combined the doctrine of the mean with Persian and Islamic wisdom in an original synthesis, and in al-Tusi's *Akhlaq-i Nasiri*. Among the most notable things preserved by the Hebrew and Latin translation is Ibn Rushd's Middle Commentary, whose Arabic original was lost. Al-Farabi in *Tahsil al-sa'ada* presented a conception of happiness derived from Aristotle and Plato.
+Ishaq ibn Hunayn had a part in transmitting it into Arabic (in the surviving Arabic version Books I to IV are attributed to him and Books V to X to Eustathius), and thinkers circulated the text and drew from it the theory of the virtues. Its influence appears in Miskawayh's *Tahdhib al-akhlaq*, which combined the doctrine of the mean with Persian and Islamic wisdom in an original synthesis, and in al-Tusi's *Akhlaq-i Nasiri*. Among the most notable things preserved by the Hebrew and Latin translation is Ibn Rushd's Middle Commentary, whose Arabic original was lost. Al-Farabi in *Tahsil al-sa'ada* presented a conception of happiness derived from Aristotle and Plato.
 
 ## Limits of the Book
 
@@ -79,7 +80,7 @@ Ishaq ibn Hunayn transmitted it into Arabic, and thinkers circulated the text an
 ## Sources
 
 - The Greek critical edition: Ingram Bywater (ed.), *Aristotelis Ethica Nicomachea*, Oxford Classical Texts, 1894.
-- Arabic translation: Ahmad Lutfi al-Sayyid (trans.), *'Ilm al-akhlaq ila Nicomachus*, Egyptian University (Cairo), 1924.
+- Arabic translation: Ahmad Lutfi al-Sayyid (trans.), *'Ilm al-akhlaq ila Nicomachus*, Cairo: Dar al-Kutub al-Misriyya Press, 1924.
 - Aristotle. *Nicomachean Ethics*. Translated by Terence Irwin. 2nd ed. Indianapolis: Hackett, 1999.
 - Aristotle. *The Nicomachean Ethics*. Translated by W. D. Ross. Oxford: Clarendon Press, 1925.
 - Kraut, Richard. *Aristotle on the Human Good*. Princeton: Princeton University Press, 1989.

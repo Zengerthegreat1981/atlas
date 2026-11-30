@@ -4,6 +4,7 @@ id: SOC-14449
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Critical Spatial Sociology"
 en: Critical Spatial Sociology
 crumb: Sociology ← Critical Spatial Sociology

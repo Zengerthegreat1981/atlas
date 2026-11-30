@@ -4,6 +4,7 @@ id: "WRK-0211"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "The Divided Self: An Existential Study in Sanity and Madness"
 en: "The Divided Self"
 crumb: "Philosophy ← Works ← The Divided Self"
@@ -23,7 +24,7 @@ gaps: []
 
 ## Ontological Insecurity and the Divided Self
 
-The book's key concept is ontological insecurity: not being sure of the reality, continuity, and identity of one's own existence. A person who lacks this basic security lives under the permanent threat of three dangers Laing names engulfment, implosion, and petrification — being swallowed up by the other, being invaded and destroyed from within, or being turned into a thing. In response, the person divides. A false-self system is constructed to face the world and deal with others, while the inner self withdraws and separates itself from the body and from action, until the body becomes something owned by others rather than an expression of the person. When the division finally breaks down, what is called psychosis appears. Laing's point is not that this account explains the causes of schizophrenia. It is that the experience has a structure that can be described from the inside, and that without such a description psychiatry is working blind.
+The book's key concept is ontological insecurity: not being sure of the reality, continuity, and identity of one's own existence. A person who lacks this basic security lives under the permanent threat of three dangers Laing names engulfment, implosion, and petrification — being swallowed up by the other, being invaded and obliterated by a reality that rushes in, or being turned into a thing. In response, the person divides. A false-self system is constructed to face the world and deal with others, while the inner self withdraws and separates itself from the body and from action, until the body becomes something owned by others rather than an expression of the person. When the division finally breaks down, what is called psychosis appears. Laing's point is not that this account explains the causes of schizophrenia. It is that the experience has a structure that can be described from the inside, and that without such a description psychiatry is working blind.
 
 ## Philosophical Sources
 
@@ -35,7 +36,7 @@ The book falls into two interwoven parts: a theoretical section on why clinical 
 
 ## Aftermath: Family, Kingsley Hall, and Anti-Psychiatry
 
-Laing followed the book with *Sanity, Madness and the Family* (1964, with Aaron Esterson), which read schizophrenia in the light of family communication, and with *The Politics of Experience* (1967). In 1965 he founded the Philadelphia Association with colleagues and opened Kingsley Hall, a residential therapeutic community run without medical hierarchy, which operated until 1970 and attracted wide attention and controversy. The phrase "anti-psychiatry" was coined by David Cooper in 1967, and Laing refused to be placed under it.
+Laing followed the book with *Sanity, Madness and the Family* (1964, with Aaron Esterson), which read schizophrenia in the light of family communication, and with *The Politics of Experience* (1967). In 1965 he founded the Philadelphia Association with colleagues and opened Kingsley Hall, a residential therapeutic community run without medical hierarchy, which operated until 1970 and attracted wide attention and controversy. The phrase "anti-psychiatry" was popularised by David Cooper in 1967, and Laing refused to be placed under it.
 
 ## Reception and Criticism
 

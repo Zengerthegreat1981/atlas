@@ -4,6 +4,7 @@ id: "REL-0207"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "American Pragmatism and Humanistic Psychology: From William James to Rogers"
 en: "American Pragmatism and Humanistic Psychology: From William James to Rogers"
 crumb: "Bridges ← Relations ← American Pragmatism and Humanistic Psychology: From William James to Rogers"

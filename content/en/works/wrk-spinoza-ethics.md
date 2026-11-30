@@ -4,6 +4,7 @@ id: "WRK-0798"
 type: "عمل / كتاب"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Ethics, Demonstrated in Geometrical Order by Baruch Spinoza (1677)"
 en: "Ethics, Demonstrated in Geometrical Order by Baruch Spinoza"
 crumb: "Philosophy ← Works ← Ethics, Demonstrated in Geometrical Order by Baruch Spinoza (1677)"

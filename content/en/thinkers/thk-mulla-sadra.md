@@ -4,6 +4,7 @@ id: "THK-1643"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Mulla Sadra (Sadr al-Din Shirazi)"
 en: "Mulla Sadra (Sadr al-Din Shirazi)"
 crumb: "Philosophy ← Thinkers ← Mulla Sadra (Sadr al-Din Shirazi)"
@@ -49,7 +50,7 @@ The affirmation of the primacy of existence is the central doctrine that disting
 
 - **Principal figure of Transcendent Wisdom** (al-Hikma al-Muta'aliya) as an independent Islamic philosophical current.
 - **His opponents**: literalist jurists in Isfahan and Shiraz in his time, who accused him of Sufism and of departing from the literal sense.
-- **Impact**: on all later Muslim philosophers (Abd al-Razzaq Lahiji, Mulla Hadi Sabzawari, Tabataba'i), and on twentieth-century Iranian religious thought (Khomeini, for example, studied and taught in the school of Transcendent Wisdom).
+- **Impact**: on much later Islamic philosophy, above all in Iran and the Shi'i seminaries (his student Abd al-Razzaq Lahiji, who nonetheless defended Avicennan positions; later Mulla Hadi Sabzawari and Tabataba'i), and on twentieth-century Iranian religious thought (Khomeini, for example, studied and taught in the school of Transcendent Wisdom).
 
 ## Reception and Influence in the Arab World
 

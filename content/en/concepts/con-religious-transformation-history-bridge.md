@@ -4,6 +4,7 @@ id: "CON-12561"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Religious Transformation and History"
 en: "Religious Transformation and History"
 crumb: "Bridges ← Concepts ← Religious Transformation and History"

@@ -3,6 +3,7 @@ slug: "thk-rousseau"
 id: "THK-0527"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Jean-Jacques Rousseau"
 en: "Jean-Jacques Rousseau"
 crumb: "Philosophy ← Thinkers ← Jean-Jacques Rousseau"
@@ -57,7 +58,7 @@ Edmund Burke accused him of inspiring revolutionary madness, and Jacob Talmon, i
 
 ## His Principal Works
 
-*The Social Contract* (Du contrat social, 1762) · *Émile, or On Education* (Émile, ou De l'éducation, 1762) · *The Confessions* (Les Confessions, written 1765–1770, published posthumously 1782) · *Reveries of the Solitary Walker* (Les Rêveries du promeneur solitaire, written 1776–1778, published posthumously 1782).
+*The Social Contract* (Du contrat social, 1762) · *Émile, or On Education* (Émile, ou De l'éducation, 1762) · *The Confessions* (Les Confessions, written about 1764–1770, published posthumously in two parts, 1782 and 1789) · *Reveries of the Solitary Walker* (Les Rêveries du promeneur solitaire, written 1776–1778, published posthumously 1782).
 
 ## Selected Quotations
 
@@ -66,7 +67,7 @@ Edmund Burke accused him of inspiring revolutionary madness, and Jacob Talmon, i
 ## Sources
 
 - Rousseau, J.-J., *Du contrat social*, Amsterdam: Marc-Michel Rey, 1762.
-- Rousseau, J.-J., *Les Confessions* (published posthumously), 1782.
+- Rousseau, J.-J., *Les Confessions* (published posthumously), 1782–1789.
 - Rousseau, J.-J. (1997). *The Social Contract and Other Later Political Writings*, ed. V. Gourevitch. Cambridge University Press.
 - Cranston, M. (1983). *Jean-Jacques: The Early Life and Work of Jean-Jacques Rousseau 1712–1754*. London: Allen Lane.
 - Talmon, J. L. (1952). *The Origins of Totalitarian Democracy*. London: Secker & Warburg.

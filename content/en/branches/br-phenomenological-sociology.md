@@ -4,6 +4,7 @@ id: SOC-14403
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Phenomenological Sociology
 en: Phenomenological Sociology
 crumb: Sociology ← Phenomenological Sociology

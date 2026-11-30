@@ -4,6 +4,7 @@ id: SOC-14450
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Evolutionary Sociology
 en: Evolutionary Sociology
 crumb: Sociology ← Evolutionary Sociology

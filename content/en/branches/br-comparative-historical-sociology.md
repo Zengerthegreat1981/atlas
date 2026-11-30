@@ -4,6 +4,7 @@ id: SOC-14408
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Comparative Historical Sociology"
 en: Comparative Historical Sociology
 crumb: Sociology ← Comparative Historical Sociology
@@ -46,7 +47,7 @@ The branch's influence reaches across sociology, political science, and history.
 - Skocpol, Theda. *States and Social Revolutions: A Comparative Analysis of France, Russia, and China*. 1979.
 - Evans, Peter B., Dietrich Rueschemeyer, and Theda Skocpol, eds. *Bringing the State Back In*. 1985.
 - Mann, Michael. *The Sources of Social Power, Volume 1: A History of Power from the Beginning to AD 1760*. 1986.
-- Tilly, Charles. *Coercion, Capital, and European States, AD 990–1992*. 1990.
+- Tilly, Charles. *Coercion, Capital, and European States, AD 990–1990*. 1990. Revised edition: *AD 990–1992*, 1992.
 - Wallerstein, Immanuel. *The Modern World-System I: Capitalist Agriculture and the Origins of the European World-Economy in the Sixteenth Century*. 1974.
 - Anderson, Perry. *Lineages of the Absolutist State*. 1974.
 - Mahoney, James, and Dietrich Rueschemeyer, eds. *Comparative Historical Analysis in the Social Sciences*. 2003.

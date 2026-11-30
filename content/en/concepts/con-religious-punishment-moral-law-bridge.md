@@ -4,6 +4,7 @@ id: "CON-12556"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Religious Punishment and Moral Law"
 en: "Religious Punishment and Moral Law"
 crumb: "Bridges (Religious Studies ↔ Law) ← Concepts ← Religious Punishment and Moral Law"

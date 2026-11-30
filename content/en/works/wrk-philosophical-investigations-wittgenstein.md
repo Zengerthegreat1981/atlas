@@ -4,6 +4,7 @@ id: "WRK-0670"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Philosophical Investigations by Ludwig Wittgenstein"
 en: "Philosophical Investigations Wittgenstein"
 crumb: "Philosophy ← Works ← Philosophical Investigations by Ludwig Wittgenstein"
@@ -44,7 +45,7 @@ Subsequent editorial scholarship, culminating in the critical investigation of t
 
 ## Reception and critique
 
-The book formed, together with Oxford philosophy, Ryle and Austin, what became known as "ordinary language philosophy", although that school developed partly independently of it. It provoked a deep interpretive debate over the rule-following argument: **Saul Kripke** presented in *Wittgenstein on Rules and Private Language* (1982) a skeptical reading known as "Kripkenstein", which has remained a matter of dispute and not of consensus. G. P. Baker and P. M. S. Hacker presented an extended analytical commentary on the book (1980–1990), and saw in it a critique of the traditional philosophy of meaning. Commentators divided between a traditional reading that takes the book to be an alternative philosophical theory, and a "therapeutic" reading associated with Cora Diamond and James Conant (whose "resolute" approach was first developed for the *Tractatus*) that sees in it a rejection of the very idea of philosophical theory. A. J. Ayer criticized the private language argument in 1954, saying that Robinson Crusoe can build a private language.
+The book formed, together with Oxford philosophy, Ryle and Austin, what became known as "ordinary language philosophy", although that school developed partly independently of it. It provoked a deep interpretive debate over the rule-following argument: **Saul Kripke** presented in *Wittgenstein on Rules and Private Language* (1982) a skeptical reading known as "Kripkenstein", which has remained a matter of dispute and not of consensus. G. P. Baker and P. M. S. Hacker initiated an extended analytical commentary on the book (1980–1996, completed by Hacker), and saw in it a critique of the traditional philosophy of meaning. Commentators divided between a traditional reading that takes the book to be an alternative philosophical theory, and a "therapeutic" reading associated with Cora Diamond and James Conant (whose "resolute" approach was first developed for the *Tractatus*) that sees in it a rejection of the very idea of philosophical theory. A. J. Ayer criticized the private language argument in 1954, saying that Robinson Crusoe can build a private language.
 
 ## The Arab reader
 

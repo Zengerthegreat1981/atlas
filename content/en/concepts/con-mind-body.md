@@ -33,7 +33,7 @@ The modern formulation of the problem goes back to René Descartes, *Meditations
 
 - **Dualism**: substance dualism (Descartes), or **property dualism**, which holds that the brain has mental properties that are not reducible to its physical properties.
 - **Physicalism / materialism**: the mind is the brain, as in the mind-brain identity theory (U. T. Place, J. J. C. Smart, 1950s), or mental states are defined by their functional roles, as in **functionalism** (Putnam and others), or ordinary mental concepts are mistaken and should be eliminated, as in **eliminative materialism** (P. M. and P. S. Churchland).
-- **Monism and idealism**: Spinoza, in the *Ethics* (1677), held that mind and body are two attributes (aspects) of one substance, with each mode of thought corresponding to a mode of extension (parallelism); idealism holds that mind or experience is fundamental and matter depends on it.
+- **Monism and idealism**: Spinoza, in the *Ethics* (1677), held that thought and extension are two attributes of one substance and that a mind and its body are one and the same thing expressed in these two ways, each mode of thought corresponding to a mode of extension (parallelism); idealism holds that mind or experience is fundamental and matter depends on it.
 - **Phenomenology and embodiment**: Merleau-Ponty (*Phenomenology of Perception*, 1945) rejected the separation of mind and lived body and regarded perception as rooted in bodily movement and engagement with the world.
 
 ## The Hard Problem and Neuroscience

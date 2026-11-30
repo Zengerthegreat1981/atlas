@@ -12,7 +12,7 @@ br-body-sociology,SOC-14440,تيار,sociology,explicit,review-candidate,,919,co
 br-british,BRN-0104,تيار,psychology,explicit,review-candidate,,854,content/en/branches/br-british.md
 br-classical-psychoanalysis,BRN-0127,تيار,psychology,explicit,review-candidate,,727,content/en/branches/br-classical-psychoanalysis.md
 br-cliometrics-new-economic-history,BRN-1114,تيار,political-economy,explicit,review-candidate,,1230,content/en/branches/br-cliometrics-new-economic-history.md
-br-comparative-historical-sociology,SOC-14408,تيار,sociology,explicit,review-candidate,,1040,content/en/branches/br-comparative-historical-sociology.md
+br-comparative-historical-sociology,SOC-14408,تيار,sociology,explicit,review-candidate,,1045,content/en/branches/br-comparative-historical-sociology.md
 br-computational-linguistics,BRN-1118,فرع,linguistics,explicit,review-candidate,,773,content/en/branches/br-computational-linguistics.md
 br-consumption-sociology,SOC-14446,تيار,sociology,explicit,review-candidate,,545,content/en/branches/br-consumption-sociology.md
 br-corpus-linguistics,BRN-1119,فرع,linguistics,explicit,review-candidate,,827,content/en/branches/br-corpus-linguistics.md
@@ -45,7 +45,7 @@ br-logotherapy,BRN-0102,تيار,psychology,explicit,review-candidate,,925,conte
 br-market-socialism,BRN-1073,تيار,political-economy,explicit,review-candidate,,868,content/en/branches/br-market-socialism.md
 br-media-sociology,SOC-14437,تيار,sociology,explicit,review-candidate,,980,content/en/branches/br-media-sociology.md
 br-medical-anthropology-subfield,BRN-1128,فرع,anthropology,explicit,review-candidate,,546,content/en/branches/br-medical-anthropology-subfield.md
-br-medical-sociology,SOC-14420,تيار,sociology,explicit,review-candidate,,1048,content/en/branches/br-medical-sociology.md
+br-medical-sociology,SOC-14420,تيار,sociology,explicit,review-candidate,,1050,content/en/branches/br-medical-sociology.md
 br-mena-political-economy,BRN-1111,تيار,political-economy,explicit,review-candidate,,1366,content/en/branches/br-mena-political-economy.md
 br-migration-diaspora,SOC-14442,تيار,sociology,explicit,review-candidate,,1045,content/en/branches/br-migration-diaspora.md
 br-military-sociology,SOC-14415,تيار,sociology,explicit,review-candidate,,1051,content/en/branches/br-military-sociology.md
@@ -59,26 +59,26 @@ br-phenomenological-sociology,SOC-14403,تيار,sociology,explicit,review-candi
 br-political-anthropology-subfield,BRN-1126,مدرسة,anthropology,explicit,review-candidate,,1346,content/en/branches/br-political-anthropology-subfield.md
 br-political-sociology,SOC-14412,تيار,sociology,explicit,review-candidate,,553,content/en/branches/br-political-sociology.md
 br-popular-culture-studies,SOC-14436,تيار,sociology,explicit,review-candidate,,1016,content/en/branches/br-popular-culture-studies.md
-br-postcolonial-sociology,SOC-14406,تيار,sociology,explicit,review-candidate,,918,content/en/branches/br-postcolonial-sociology.md
+br-postcolonial-sociology,SOC-14406,تيار,sociology,explicit,review-candidate,,923,content/en/branches/br-postcolonial-sociology.md
 br-psycholinguistics,BRN-1116,فرع,linguistics,explicit,review-candidate,,958,content/en/branches/br-psycholinguistics.md
 br-public-sociology,SOC-14456,تيار,sociology,explicit,review-candidate,,509,content/en/branches/br-public-sociology.md
 br-radical-behaviorism,BRN-0198,تيار,psychology,explicit,review-candidate,,505,content/en/branches/br-radical-behaviorism.md
 br-rational-choice-sociology,SOC-14451,تيار,sociology,explicit,review-candidate,,1022,content/en/branches/br-rational-choice-sociology.md
 br-real-business-cycle-theory,BRN-1075,تيار,political-economy,explicit,review-candidate,,750,content/en/branches/br-real-business-cycle-theory.md
 br-refugee-studies,SOC-14443,تيار,sociology,explicit,review-candidate,,963,content/en/branches/br-refugee-studies.md
-br-risk-sociology,SOC-14445,تيار,sociology,explicit,review-candidate,,887,content/en/branches/br-risk-sociology.md
+br-risk-sociology,SOC-14445,تيار,sociology,explicit,review-candidate,,897,content/en/branches/br-risk-sociology.md
 br-rural-sociology,SOC-14411,تيار,sociology,explicit,review-candidate,,1206,content/en/branches/br-rural-sociology.md
 br-self-actualization-maslow,BRN-0207,تيار,psychology,explicit,review-candidate,,607,content/en/branches/br-self-actualization-maslow.md
-br-sexuality-studies,SOC-14429,تيار,sociology,explicit,review-candidate,,1197,content/en/branches/br-sexuality-studies.md
+br-sexuality-studies,SOC-14429,تيار,sociology,explicit,review-candidate,,1202,content/en/branches/br-sexuality-studies.md
 br-social-learning-theory,BRN-0215,تيار,psychology,explicit,review-candidate,,707,content/en/branches/br-social-learning-theory.md
 br-sociolinguistics,BRN-1115,فرع,linguistics,explicit,review-candidate,,1128,content/en/branches/br-sociolinguistics.md
-br-sociology-of-art,SOC-14434,تيار,sociology,explicit,review-candidate,,1104,content/en/branches/br-sociology-of-art.md
-br-sociology-of-culture,SOC-14433,تيار,sociology,explicit,review-candidate,,1018,content/en/branches/br-sociology-of-culture.md
+br-sociology-of-art,SOC-14434,تيار,sociology,explicit,review-candidate,,1114,content/en/branches/br-sociology-of-art.md
+br-sociology-of-culture,SOC-14433,تيار,sociology,explicit,review-candidate,,1023,content/en/branches/br-sociology-of-culture.md
 br-sociology-of-education,SOC-14424,تيار,sociology,explicit,review-candidate,,630,content/en/branches/br-sociology-of-education.md
 br-sociology-of-emotion,SOC-14441,تيار,sociology,explicit,review-candidate,,1003,content/en/branches/br-sociology-of-emotion.md
 br-sociology-of-family,SOC-14427,تيار,sociology,explicit,review-candidate,,1062,content/en/branches/br-sociology-of-family.md
-br-sociology-of-gender,SOC-14428,تيار,sociology,explicit,review-candidate,,993,content/en/branches/br-sociology-of-gender.md
-br-sociology-of-health-medicine,SOC-14419,تيار,sociology,explicit,review-candidate,,1098,content/en/branches/br-sociology-of-health-medicine.md
+br-sociology-of-gender,SOC-14428,تيار,sociology,explicit,review-candidate,,1006,content/en/branches/br-sociology-of-gender.md
+br-sociology-of-health-medicine,SOC-14419,تيار,sociology,explicit,review-candidate,,1103,content/en/branches/br-sociology-of-health-medicine.md
 br-sociology-of-law,SOC-14421,تيار,sociology,explicit,review-candidate,,1196,content/en/branches/br-sociology-of-law.md
 br-sociology-of-literature,SOC-14435,تيار,sociology,explicit,review-candidate,,1018,content/en/branches/br-sociology-of-literature.md
 br-sociology-of-religion,SOC-14417,تيار,sociology,explicit,review-candidate,,1069,content/en/branches/br-sociology-of-religion.md
@@ -223,7 +223,7 @@ con-cognatic,ANT-13156,مفهوم,anthropology,explicit,review-candidate,,866,co
 con-cognitive-dissonance,CON-0941,مفهوم,psychology,explicit,review-candidate,,1096,content/en/concepts/con-cognitive-dissonance.md
 con-cognitive-distortion,CON-0480,مفهوم,psychology,explicit,review-candidate,,744,content/en/concepts/con-cognitive-distortion.md
 con-collective-action-frames-snow-benford,CON-9997,مفهوم,sociology,explicit,review-candidate,,653,content/en/concepts/con-collective-action-frames-snow-benford.md
-con-collective-responsibility,CON-2448,مفهوم,ethics,explicit,review-candidate,,638,content/en/concepts/con-collective-responsibility.md
+con-collective-responsibility,CON-2448,مفهوم,ethics,explicit,review-candidate,,639,content/en/concepts/con-collective-responsibility.md
 con-collective-unconscious,CON-3019,مفهوم,psychology,explicit,review-candidate,,823,content/en/concepts/con-collective-unconscious.md
 con-colonialism,ANT-13321,مفهوم,anthropology,explicit,review-candidate,,1000,content/en/concepts/con-colonialism.md
 con-colonialism-psychology,ANT-13340,مفهوم,anthropology,explicit,review-candidate,,912,content/en/concepts/con-colonialism-psychology.md
@@ -235,7 +235,7 @@ con-communities-of-practice-sociolinguistics,CON-11310,مفهوم,linguistics,ex
 con-community,SOC-14216,مفهوم,sociology,explicit,review-candidate,,608,content/en/concepts/con-community.md
 con-community-mental-health,CON-18299,مفهوم,psychiatry,explicit,review-candidate,,628,content/en/concepts/con-community-mental-health.md
 con-comparative-method,SOC-14270,مفهوم,sociology,explicit,review-candidate,,870,content/en/concepts/con-comparative-method.md
-con-comparative-religious-law-bridge,CON-12527,مفهوم,bridges,explicit,review-candidate,,784,content/en/concepts/con-comparative-religious-law-bridge.md
+con-comparative-religious-law-bridge,CON-12527,مفهوم,bridges,explicit,review-candidate,,797,content/en/concepts/con-comparative-religious-law-bridge.md
 con-competency-evaluation,CON-18306,مفهوم,psychiatry,explicit,review-candidate,,626,content/en/concepts/con-competency-evaluation.md
 con-complex,CON-0485,مفهوم,psychology,explicit,review-candidate,,923,content/en/concepts/con-complex.md
 con-conflict,ANT-13124,مفهوم,anthropology,explicit,review-candidate,,827,content/en/concepts/con-conflict.md
@@ -260,7 +260,7 @@ con-credit,ANT-13189,مفهوم,anthropology,explicit,review-candidate,,915,cont
 con-creolization,ANT-13311,مفهوم,anthropology,explicit,review-candidate,,1340,content/en/concepts/con-creolization.md
 con-criminalization-theory,CON-20360,مفهوم,legal-theory,explicit,review-candidate,,913,content/en/concepts/con-criminalization-theory.md
 con-critical-period-hypothesis,CON-9901,مفهوم,linguistics,explicit,review-candidate,,572,content/en/concepts/con-critical-period-hypothesis.md
-con-cross-cultural-morality,CON-2463,مفهوم,ethics,explicit,review-candidate,,608,content/en/concepts/con-cross-cultural-morality.md
+con-cross-cultural-morality,CON-2463,مفهوم,ethics,explicit,review-candidate,,609,content/en/concepts/con-cross-cultural-morality.md
 con-crossing-dwelling-theory-tweed,CON-11999,مفهوم,religious-studies,explicit,review-candidate,,512,content/en/concepts/con-crossing-dwelling-theory-tweed.md
 con-cudos-norms-science,CON-4220,مفهوم,sociology,explicit,review-candidate,,545,content/en/concepts/con-cudos-norms-science.md
 con-cultivation,ANT-13236,مفهوم,anthropology,explicit,review-candidate,,1026,content/en/concepts/con-cultivation.md
@@ -284,8 +284,8 @@ con-curse,ANT-13174,مفهوم,anthropology,explicit,review-candidate,,961,conte
 con-custom,ANT-13128,مفهوم,anthropology,explicit,review-candidate,,1013,content/en/concepts/con-custom.md
 con-dance,ANT-13223,مفهوم,anthropology,explicit,review-candidate,,746,content/en/concepts/con-dance.md
 con-dao,CON-0500,مفهوم,philosophy,explicit,review-candidate,,732,content/en/concepts/con-dao.md
-con-dasein-being-there,CON-1271,مفهوم,bridges,explicit,review-candidate,,832,content/en/concepts/con-dasein-being-there.md
-con-data-privacy-ethics,CON-2468,مفهوم,ethics,explicit,review-candidate,,497,content/en/concepts/con-data-privacy-ethics.md
+con-dasein-being-there,CON-1271,مفهوم,bridges,explicit,review-candidate,,833,content/en/concepts/con-dasein-being-there.md
+con-data-privacy-ethics,CON-2468,مفهوم,ethics,explicit,review-candidate,,513,content/en/concepts/con-data-privacy-ethics.md
 con-deafferentation-hypothesis-neurotheology,CON-6805,مفهوم,religious-studies,explicit,review-candidate,,549,content/en/concepts/con-deafferentation-hypothesis-neurotheology.md
 con-death,CON-0401,مفهوم,philosophy,explicit,review-candidate,,1773,content/en/concepts/con-death.md
 con-debt,ANT-13188,مفهوم,anthropology,explicit,review-candidate,,905,content/en/concepts/con-debt.md
@@ -326,7 +326,7 @@ con-dissociation-trauma,CON-18255,مفهوم,psychiatry,explicit,review-candidat
 con-distinctive-features-phonology,CON-11004,مفهوم,linguistics,explicit,review-candidate,,656,content/en/concepts/con-distinctive-features-phonology.md
 con-distributional-semantics-word-embeddings,CON-11263,مفهوم,linguistics,explicit,review-candidate,,628,content/en/concepts/con-distributional-semantics-word-embeddings.md
 con-divination,ANT-13168,مفهوم,anthropology,explicit,review-candidate,,950,content/en/concepts/con-divination.md
-con-divine-being-metaphysics-bridge,CON-12528,مفهوم,bridges,explicit,review-candidate,,825,content/en/concepts/con-divine-being-metaphysics-bridge.md
+con-divine-being-metaphysics-bridge,CON-12528,مفهوم,bridges,explicit,review-candidate,,824,content/en/concepts/con-divine-being-metaphysics-bridge.md
 con-divine-knowledge-future,CON-18346,مفهوم,arab-thought,explicit,review-candidate,,682,content/en/concepts/con-divine-knowledge-future.md
 con-divorce,ANT-13204,مفهوم,anthropology,explicit,review-candidate,,1075,content/en/concepts/con-divorce.md
 con-document-analysis,CON-12674,مفهوم,historiography,explicit,review-candidate,,514,content/en/concepts/con-document-analysis.md
@@ -370,7 +370,7 @@ con-ethics-of-interest-riba-bridge,CON-20634,مفهوم,bridges,explicit,review-
 con-ethics-virtues-35,CON-18091,مفهوم,ethics,explicit,review-candidate,,621,content/en/concepts/con-ethics-virtues-35.md
 con-ethics-virtues-36,CON-18092,مفهوم,ethics,explicit,review-candidate,,583,content/en/concepts/con-ethics-virtues-36.md
 con-ethics-virtues-40,CON-18096,مفهوم,ethics,explicit,review-candidate,,568,content/en/concepts/con-ethics-virtues-40.md
-con-ethics-virtues-42,CON-18098,مفهوم,ethics,explicit,review-candidate,,563,content/en/concepts/con-ethics-virtues-42.md
+con-ethics-virtues-42,CON-18098,مفهوم,ethics,explicit,review-candidate,,569,content/en/concepts/con-ethics-virtues-42.md
 con-ethics-virtues-44,CON-18100,مفهوم,ethics,explicit,review-candidate,,529,content/en/concepts/con-ethics-virtues-44.md
 con-ethics-virtues-46,CON-18102,مفهوم,ethics,explicit,review-candidate,,536,content/en/concepts/con-ethics-virtues-46.md
 con-ethics-virtues-50,CON-18106,مفهوم,ethics,explicit,review-candidate,,549,content/en/concepts/con-ethics-virtues-50.md
@@ -385,7 +385,7 @@ con-ethnopsychiatry,CON-18295,مفهوم,psychiatry,explicit,review-candidate,,6
 con-eudaimonia-wellbeing,CON-0987,مفهوم,philosophy,explicit,review-candidate,,786,content/en/concepts/con-eudaimonia-wellbeing.md
 con-european-engagement,CON-18382,مفهوم,arab-thought,explicit,review-candidate,,726,content/en/concepts/con-european-engagement.md
 con-euthanasia-physician-assisted-suicide,CON-2215,مفهوم,ethics,explicit,review-candidate,,883,content/en/concepts/con-euthanasia-physician-assisted-suicide.md
-con-evolutionary-ethics,CON-2464,مفهوم,ethics,explicit,review-candidate,,760,content/en/concepts/con-evolutionary-ethics.md
+con-evolutionary-ethics,CON-2464,مفهوم,ethics,explicit,review-candidate,,761,content/en/concepts/con-evolutionary-ethics.md
 con-exceptional-normal-ginzburg,CON-9565,مفهوم,historiography,explicit,review-candidate,,647,content/en/concepts/con-exceptional-normal-ginzburg.md
 con-exchange,ANT-13104,مفهوم,anthropology,explicit,review-candidate,,968,content/en/concepts/con-exchange.md
 con-exchange-rate-regimes,CON-20462,مفهوم,political-economy,explicit,review-candidate,,702,content/en/concepts/con-exchange-rate-regimes.md
@@ -571,7 +571,7 @@ con-kula-exchange,CON-12604,مفهوم,anthropology,explicit,review-candidate,,8
 con-kuznets-curve,CON-20442,مفهوم,political-economy,explicit,review-candidate,,597,content/en/concepts/con-kuznets-curve.md
 con-labeling-theory-becker,CON-3150,مفهوم,sociology,explicit,review-candidate,,569,content/en/concepts/con-labeling-theory-becker.md
 con-labor-division,ANT-13184,مفهوم,anthropology,explicit,review-candidate,,791,content/en/concepts/con-labor-division.md
-con-labour-process-braverman-bridge,CON-20630,مفهوم,bridges,explicit,review-candidate,,945,content/en/concepts/con-labour-process-braverman-bridge.md
+con-labour-process-braverman-bridge,CON-20630,مفهوم,bridges,explicit,review-candidate,,957,content/en/concepts/con-labour-process-braverman-bridge.md
 con-labour-theory-of-value,CON-20395,مفهوم,political-economy,explicit,review-candidate,,552,content/en/concepts/con-labour-theory-of-value.md
 con-land-tenure,ANT-13192,مفهوم,anthropology,explicit,review-candidate,,809,content/en/concepts/con-land-tenure.md
 con-language-bioprogram-hypothesis,CON-11309,مفهوم,linguistics,explicit,review-candidate,,565,content/en/concepts/con-language-bioprogram-hypothesis.md
@@ -643,7 +643,7 @@ con-metaphor-language,CON-18371,مفهوم,arab-thought,explicit,review-candidat
 con-metaphysics-islam,CON-18341,مفهوم,arab-thought,explicit,review-candidate,,767,content/en/concepts/con-metaphysics-islam.md
 con-metonym,ANT-13103,مفهوم,anthropology,explicit,review-candidate,,883,content/en/concepts/con-metonym.md
 con-migration-mental-health,CON-18297,مفهوم,psychiatry,explicit,review-candidate,,783,content/en/concepts/con-migration-mental-health.md
-con-mind-body,CON-1078,مفهوم,bridges,explicit,review-candidate,,655,content/en/concepts/con-mind-body.md
+con-mind-body,CON-1078,مفهوم,bridges,explicit,review-candidate,,671,content/en/concepts/con-mind-body.md
 con-mindfulness,CON-0843,مفهوم,psychology,explicit,review-candidate,,977,content/en/concepts/con-mindfulness.md
 con-minimally-counterintuitive-concepts,CON-9903,مفهوم,religious-studies,explicit,review-candidate,,470,content/en/concepts/con-minimally-counterintuitive-concepts.md
 con-modern-monetary-theory,CON-20423,مفهوم,political-economy,explicit,review-candidate,,570,content/en/concepts/con-modern-monetary-theory.md
@@ -665,15 +665,15 @@ con-moral-conscience-legal-philosophy-bridge,CON-12529,مفهوم,bridges,explic
 con-moral-development-gilligan,CON-2202,مفهوم,psychology,explicit,review-candidate,,884,content/en/concepts/con-moral-development-gilligan.md
 con-moral-economy-subsistence-bridge,CON-20636,مفهوم,bridges,explicit,review-candidate,,896,content/en/concepts/con-moral-economy-subsistence-bridge.md
 con-moral-emotion,CON-2237,مفهوم,ethics,explicit,review-candidate,,859,content/en/concepts/con-moral-emotion.md
-con-moral-externalism,CON-2458,مفهوم,ethics,explicit,review-candidate,,582,content/en/concepts/con-moral-externalism.md
-con-moral-facts,CON-2437,مفهوم,ethics,explicit,review-candidate,,599,content/en/concepts/con-moral-facts.md
+con-moral-externalism,CON-2458,مفهوم,ethics,explicit,review-candidate,,591,content/en/concepts/con-moral-externalism.md
+con-moral-facts,CON-2437,مفهوم,ethics,explicit,review-candidate,,611,content/en/concepts/con-moral-facts.md
 con-moral-foundations,CON-2462,مفهوم,ethics,explicit,review-candidate,,581,content/en/concepts/con-moral-foundations.md
 con-moral-internalism,CON-2457,مفهوم,ethics,explicit,review-candidate,,618,content/en/concepts/con-moral-internalism.md
-con-moral-knowledge,CON-2436,مفهوم,ethics,explicit,review-candidate,,631,content/en/concepts/con-moral-knowledge.md
-con-moral-luck-concept,CON-2446,مفهوم,ethics,explicit,review-candidate,,704,content/en/concepts/con-moral-luck-concept.md
+con-moral-knowledge,CON-2436,مفهوم,ethics,explicit,review-candidate,,633,content/en/concepts/con-moral-knowledge.md
+con-moral-luck-concept,CON-2446,مفهوم,ethics,explicit,review-candidate,,708,content/en/concepts/con-moral-luck-concept.md
 con-moral-motivation,CON-2239,مفهوم,ethics,explicit,review-candidate,,825,content/en/concepts/con-moral-motivation.md
 con-moral-patience,CON-2486,مفهوم,ethics,explicit,review-candidate,,588,content/en/concepts/con-moral-patience.md
-con-moral-realism-debate,CON-2454,مفهوم,ethics,explicit,review-candidate,,510,content/en/concepts/con-moral-realism-debate.md
+con-moral-realism-debate,CON-2454,مفهوم,ethics,explicit,review-candidate,,519,content/en/concepts/con-moral-realism-debate.md
 con-moral-responsibility,CON-2243,مفهوم,ethics,explicit,review-candidate,,821,content/en/concepts/con-moral-responsibility.md
 con-moral-subjectivism,CON-2208,مفهوم,ethics,explicit,review-candidate,,843,content/en/concepts/con-moral-subjectivism.md
 con-moral-understanding,CON-2453,مفهوم,ethics,explicit,review-candidate,,494,content/en/concepts/con-moral-understanding.md
@@ -691,7 +691,7 @@ con-nag-hammadi-lost-christianities,CON-11909,مفهوم,religious-studies,expli
 con-nahda-movement,CON-18373,مفهوم,arab-thought,explicit,review-candidate,,527,content/en/concepts/con-nahda-movement.md
 con-narcissistic-personality,CON-18281,مفهوم,psychiatry,explicit,review-candidate,,730,content/en/concepts/con-narcissistic-personality.md
 con-narrative,ANT-13225,مفهوم,anthropology,explicit,review-candidate,,881,content/en/concepts/con-narrative.md
-con-narrative-identity,CON-1286,مفهوم,bridges,explicit,review-candidate,,784,content/en/concepts/con-narrative-identity.md
+con-narrative-identity,CON-1286,مفهوم,bridges,explicit,review-candidate,,796,content/en/concepts/con-narrative-identity.md
 con-narrative-identity-ethics,CON-2442,مفهوم,ethics,explicit,review-candidate,,631,content/en/concepts/con-narrative-identity-ethics.md
 con-narrative-identity-religious,CON-12355,مفهوم,religious-studies,explicit,review-candidate,,597,content/en/concepts/con-narrative-identity-religious.md
 con-nasserism-nationalism,CON-18383,مفهوم,arab-thought,explicit,review-candidate,,706,content/en/concepts/con-nasserism-nationalism.md
@@ -749,7 +749,7 @@ con-phenomenology-ethics,CON-2459,مفهوم,ethics,explicit,review-candidate,,5
 con-phillips-curve,CON-20420,مفهوم,political-economy,explicit,review-candidate,,599,content/en/concepts/con-phillips-curve.md
 con-phoneme,CON-3601,مفهوم,linguistics,explicit,review-candidate,,1605,content/en/concepts/con-phoneme.md
 con-phratry,ANT-13159,مفهوم,anthropology,explicit,review-candidate,,833,content/en/concepts/con-phratry.md
-con-pleasure,CON-1122,مفهوم,bridges,explicit,review-candidate,,887,content/en/concepts/con-pleasure.md
+con-pleasure,CON-1122,مفهوم,bridges,explicit,review-candidate,,953,content/en/concepts/con-pleasure.md
 con-poetry,ANT-13226,مفهوم,anthropology,explicit,review-candidate,,875,content/en/concepts/con-poetry.md
 con-poetry-spirituality,CON-18362,مفهوم,arab-thought,explicit,review-candidate,,838,content/en/concepts/con-poetry-spirituality.md
 con-political-authority-islam,CON-18349,مفهوم,arab-thought,explicit,review-candidate,,1019,content/en/concepts/con-political-authority-islam.md
@@ -805,7 +805,7 @@ con-qualia,CON-1290,مفهوم,bridges,explicit,review-candidate,,1045,content/e
 con-qualitative-research,SOC-14267,مفهوم,sociology,explicit,review-candidate,,955,content/en/concepts/con-qualitative-research.md
 con-quantitative-research,SOC-14268,مفهوم,sociology,explicit,review-candidate,,935,content/en/concepts/con-quantitative-research.md
 con-quantity-theory-of-money-monetarism,CON-20422,مفهوم,political-economy,explicit,review-candidate,,586,content/en/concepts/con-quantity-theory-of-money-monetarism.md
-con-quasi-realism-ethics,CON-2455,مفهوم,ethics,explicit,review-candidate,,521,content/en/concepts/con-quasi-realism-ethics.md
+con-quasi-realism-ethics,CON-2455,مفهوم,ethics,explicit,review-candidate,,517,content/en/concepts/con-quasi-realism-ethics.md
 con-quran-tafsir,CON-18318,مفهوم,arab-thought,explicit,review-candidate,,738,content/en/concepts/con-quran-tafsir.md
 con-quranic-ethics-virtue,CON-18347,مفهوم,arab-thought,explicit,review-candidate,,764,content/en/concepts/con-quranic-ethics-virtue.md
 con-r-greater-than-g-piketty,CON-20443,مفهوم,political-economy,explicit,review-candidate,,562,content/en/concepts/con-r-greater-than-g-piketty.md
@@ -859,7 +859,7 @@ con-rule-of-recognition-hart,CON-9852,مفهوم,legal-theory,explicit,review-ca
 con-sacred,ANT-13092,مفهوم,anthropology,explicit,review-candidate,,1987,content/en/concepts/con-sacred.md
 con-sacred-sound-sonic-theology,CON-12460,مفهوم,religious-studies,explicit,review-candidate,,745,content/en/concepts/con-sacred-sound-sonic-theology.md
 con-sacred-space-anthropology-bridge,CON-12567,مفهوم,bridges,explicit,review-candidate,,701,content/en/concepts/con-sacred-space-anthropology-bridge.md
-con-sacred-time-historical-periods-bridge,CON-12568,مفهوم,bridges,explicit,review-candidate,,755,content/en/concepts/con-sacred-time-historical-periods-bridge.md
+con-sacred-time-historical-periods-bridge,CON-12568,مفهوم,bridges,explicit,review-candidate,,775,content/en/concepts/con-sacred-time-historical-periods-bridge.md
 con-sacrifice,ANT-13169,مفهوم,anthropology,explicit,review-candidate,,932,content/en/concepts/con-sacrifice.md
 con-sacrifice-theory-hubert-mauss,CON-9954,مفهوم,religious-studies,explicit,review-candidate,,780,content/en/concepts/con-sacrifice-theory-hubert-mauss.md
 con-sadness,CON-0413,مفهوم,psychology,explicit,review-candidate,,1331,content/en/concepts/con-sadness.md
@@ -939,7 +939,7 @@ con-status,SOC-14204,مفهوم,sociology,explicit,review-candidate,,1135,conten
 con-steady-state-economy,CON-20445,مفهوم,political-economy,explicit,review-candidate,,601,content/en/concepts/con-steady-state-economy.md
 con-stereotypes,SOC-14240,مفهوم,sociology,explicit,review-candidate,,916,content/en/concepts/con-stereotypes.md
 con-stratification,SOC-14209,مفهوم,sociology,explicit,review-candidate,,823,content/en/concepts/con-stratification.md
-con-stream-of-consciousness,CON-1295,مفهوم,bridges,explicit,review-candidate,,614,content/en/concepts/con-stream-of-consciousness.md
+con-stream-of-consciousness,CON-1295,مفهوم,bridges,explicit,review-candidate,,635,content/en/concepts/con-stream-of-consciousness.md
 con-strong-programme-ssk-bloor,CON-3181,مفهوم,sociology,explicit,review-candidate,,763,content/en/concepts/con-strong-programme-ssk-bloor.md
 con-structural-analysis,SOC-14280,مفهوم,sociology,explicit,review-candidate,,991,content/en/concepts/con-structural-analysis.md
 con-structural-opposition,ANT-13099,مفهوم,anthropology,explicit,review-candidate,,993,content/en/concepts/con-structural-opposition.md
@@ -950,7 +950,7 @@ con-subthreshold-symptoms,CON-19007,مفهوم,psychiatry,explicit,review-candid
 con-succession,ANT-13122,مفهوم,anthropology,explicit,review-candidate,,954,content/en/concepts/con-succession.md
 con-sufi-orders,CON-18357,مفهوم,arab-thought,explicit,review-candidate,,768,content/en/concepts/con-sufi-orders.md
 con-suicidality-risk,CON-18259,مفهوم,psychiatry,explicit,review-candidate,,492,content/en/concepts/con-suicidality-risk.md
-con-supererogation-ethics,CON-2447,مفهوم,ethics,explicit,review-candidate,,598,content/en/concepts/con-supererogation-ethics.md
+con-supererogation-ethics,CON-2447,مفهوم,ethics,explicit,review-candidate,,601,content/en/concepts/con-supererogation-ethics.md
 con-survey,SOC-14262,مفهوم,sociology,explicit,review-candidate,,1630,content/en/concepts/con-survey.md
 con-sustainability-ethics,CON-2225,مفهوم,ethics,explicit,review-candidate,,905,content/en/concepts/con-sustainability-ethics.md
 con-symbol,ANT-13101,مفهوم,anthropology,explicit,review-candidate,,2130,content/en/concepts/con-symbol.md
@@ -1030,7 +1030,7 @@ con-women-poets-preislamic,CON-18392,مفهوم,arab-thought,explicit,review-can
 con-women-scholars-islamic,CON-18393,مفهوم,arab-thought,explicit,review-candidate,,674,content/en/concepts/con-women-scholars-islamic.md
 con-womens-epistemology,CON-18397,مفهوم,arab-thought,explicit,review-candidate,,637,content/en/concepts/con-womens-epistemology.md
 con-working-memory-sentence-parsing,CON-20684,مفهوم,psychology,explicit,review-candidate,,724,content/en/concepts/con-working-memory-sentence-parsing.md
-con-world-hypotheses-pepper,CON-1303,مفهوم,bridges,explicit,review-candidate,,605,content/en/concepts/con-world-hypotheses-pepper.md
+con-world-hypotheses-pepper,CON-1303,مفهوم,bridges,explicit,review-candidate,,616,content/en/concepts/con-world-hypotheses-pepper.md
 con-worldview,ANT-13242,مفهوم,anthropology,explicit,review-candidate,,887,content/en/concepts/con-worldview.md
 con-yin-yang,CON-0792,مفهوم,philosophy,explicit,review-candidate,,752,content/en/concepts/con-yin-yang.md
 crt-feminist-critique-heidegger,CRT-0001,نقد خارجي موثَّق,philosophy,explicit,review-candidate,,1268,content/en/critiques/crt-feminist-critique-heidegger.md
@@ -1163,7 +1163,7 @@ fld-comparative-islamic-law,LAW-30004,مجال,legal-theory,explicit,review-cand
 fld-critique-of-arab-reason,ARB-30003,مجال,arab-thought,explicit,review-candidate,,1056,content/en/fields/fld-critique-of-arab-reason.md
 fld-development-political-economy,POL-30003,مجال,political-economy,explicit,review-candidate,,1131,content/en/fields/fld-development-political-economy.md
 fld-epistemology,PHL-30003,مجال,philosophy,explicit,review-candidate,,1018,content/en/fields/fld-epistemology.md
-fld-ethics,ETH-30001,مجال,ethics,explicit,review-candidate,,1419,content/en/fields/fld-ethics.md
+fld-ethics,ETH-30001,مجال,ethics,explicit,review-candidate,,1424,content/en/fields/fld-ethics.md
 fld-ethics-overview,PHL-30010,مجال,philosophy,explicit,review-candidate,,976,content/en/fields/fld-ethics-overview.md
 fld-ethnography-fieldwork-ethics,ANT-30002,مجال,anthropology,explicit,review-candidate,,963,content/en/fields/fld-ethnography-fieldwork-ethics.md
 fld-historical-method-sources,HIS-30002,مجال,historiography,explicit,review-candidate,,1398,content/en/fields/fld-historical-method-sources.md
@@ -1307,29 +1307,29 @@ ins-wais,INS-0086,أداة قياس,psychology,explicit,review-candidate,,630,co
 ins-wisc,INS-0090,أداة قياس,psychology,explicit,review-candidate,,757,content/en/instruments/ins-wisc.md
 met-sisyphus-camus,MET-0001,استعارة/مجاز مؤسِّس,philosophy,explicit,review-candidate,,1029,content/en/metaphors/met-sisyphus-camus.md
 que-what-is-authentic-existence,QUE-0001,سؤال مولِّد,philosophy,explicit,review-candidate,,1011,content/en/questions/que-what-is-authentic-existence.md
-que-what-is-consciousness,QUE-0107,سؤال توليدي,bridges,explicit,review-candidate,,737,content/en/questions/que-what-is-consciousness.md
-que-what-is-forgiveness,QUE-0108,سؤال توليدي,bridges,explicit,review-candidate,declared-gaps,853,content/en/questions/que-what-is-forgiveness.md
+que-what-is-consciousness,QUE-0107,سؤال توليدي,bridges,explicit,review-candidate,,756,content/en/questions/que-what-is-consciousness.md
+que-what-is-forgiveness,QUE-0108,سؤال توليدي,bridges,explicit,review-candidate,declared-gaps,868,content/en/questions/que-what-is-forgiveness.md
 que-what-is-language,QUE-0112,سؤال توليدي,bridges,explicit,review-candidate,declared-gaps,816,content/en/questions/que-what-is-language.md
-que-what-is-love,QUE-0113,سؤال توليدي,bridges,explicit,review-candidate,,839,content/en/questions/que-what-is-love.md
+que-what-is-love,QUE-0113,سؤال توليدي,bridges,explicit,review-candidate,,837,content/en/questions/que-what-is-love.md
 rel-act,REL-0119,علاقة بين مدرستين,philosophy,explicit,review-candidate,,1130,content/en/relations/rel-act.md
 rel-addiction-cbt,REL-0123,علاقة بين مدرستين,bridges,explicit,review-candidate,,1172,content/en/relations/rel-addiction-cbt.md
 rel-advaita-vedanta-transpersonal,REL-0156,علاقة بين مدرستين,bridges,explicit,review-candidate,,928,content/en/relations/rel-advaita-vedanta-transpersonal.md
-rel-aristotle-positive-psychology,NOD-0001,علاقة بين مدرستين,bridges,explicit,review-candidate,,724,content/en/relations/rel-aristotle-positive-psychology.md
+rel-aristotle-positive-psychology,NOD-0001,علاقة بين مدرستين,bridges,explicit,review-candidate,,725,content/en/relations/rel-aristotle-positive-psychology.md
 rel-behaviorism-cognitive,REL-0124,علاقة بين مدرستين,bridges,explicit,review-candidate,,977,content/en/relations/rel-behaviorism-cognitive.md
-rel-bourdieu-habitus-sociology-philosophy-bridge,REL-1033,علاقة بين مدرستين,bridges,explicit,review-candidate,,652,content/en/relations/rel-bourdieu-habitus-sociology-philosophy-bridge.md
-rel-british-empiricism-behaviorism,REL-0125,علاقة بين مدرستين,bridges,explicit,review-candidate,,788,content/en/relations/rel-british-empiricism-behaviorism.md
-rel-buber-i-thou-humanistic-counseling,REL-0158,علاقة بين مدرستين,bridges,explicit,review-candidate,,653,content/en/relations/rel-buber-i-thou-humanistic-counseling.md
-rel-buddhism-thirdwave,REL-0126,علاقة بين مدرستين,bridges,explicit,review-candidate,,1116,content/en/relations/rel-buddhism-thirdwave.md
+rel-bourdieu-habitus-sociology-philosophy-bridge,REL-1033,علاقة بين مدرستين,bridges,explicit,review-candidate,,688,content/en/relations/rel-bourdieu-habitus-sociology-philosophy-bridge.md
+rel-british-empiricism-behaviorism,REL-0125,علاقة بين مدرستين,bridges,explicit,review-candidate,,807,content/en/relations/rel-british-empiricism-behaviorism.md
+rel-buber-i-thou-humanistic-counseling,REL-0158,علاقة بين مدرستين,bridges,explicit,review-candidate,,670,content/en/relations/rel-buber-i-thou-humanistic-counseling.md
+rel-buddhism-thirdwave,REL-0126,علاقة بين مدرستين,bridges,explicit,review-candidate,,1126,content/en/relations/rel-buddhism-thirdwave.md
 rel-cbt-nonwestern,REL-0127,علاقة بين مدرستين,bridges,explicit,review-candidate,,958,content/en/relations/rel-cbt-nonwestern.md
-rel-cbt-thirdwave,REL-0128,علاقة بين مدرستين,bridges,explicit,review-candidate,,1025,content/en/relations/rel-cbt-thirdwave.md
-rel-confucian-self-cultivation-family-systems,REL-0164,علاقة بين مدرستين,bridges,explicit,review-candidate,,688,content/en/relations/rel-confucian-self-cultivation-family-systems.md
+rel-cbt-thirdwave,REL-0128,علاقة بين مدرستين,bridges,explicit,review-candidate,,1037,content/en/relations/rel-cbt-thirdwave.md
+rel-confucian-self-cultivation-family-systems,REL-0164,علاقة بين مدرستين,bridges,explicit,review-candidate,,701,content/en/relations/rel-confucian-self-cultivation-family-systems.md
 rel-confucianism-positive-psychology,REL-0165,علاقة بين مدرستين,bridges,explicit,review-candidate,,816,content/en/relations/rel-confucianism-positive-psychology.md
-rel-damasio-spinoza-somatic-markers-neuroscience,REL-0166,علاقة بين مدرستين,bridges,explicit,review-candidate,,747,content/en/relations/rel-damasio-spinoza-somatic-markers-neuroscience.md
+rel-damasio-spinoza-somatic-markers-neuroscience,REL-0166,علاقة بين مدرستين,bridges,explicit,review-candidate,,761,content/en/relations/rel-damasio-spinoza-somatic-markers-neuroscience.md
 rel-daoism-systemic,REL-0129,علاقة بين مدرستين,bridges,explicit,review-candidate,,769,content/en/relations/rel-daoism-systemic.md
 rel-daseinsanalysis-heideggerian-phenomenology,REL-0168,علاقة بين مدرستين,bridges,explicit,review-candidate,,831,content/en/relations/rel-daseinsanalysis-heideggerian-phenomenology.md
 rel-durkheim-suicide-sociology-vs-shneidman-psychache-psychology-bridge,REL-1031,علاقة بين مدرستين,bridges,explicit,review-candidate,,664,content/en/relations/rel-durkheim-suicide-sociology-vs-shneidman-psychache-psychology-bridge.md
 rel-elyn-saks-mental-health-law-bridge,REL-1042,علاقة بين مدرستين,bridges,explicit,review-candidate,,634,content/en/relations/rel-elyn-saks-mental-health-law-bridge.md
-rel-foucault-power-knowledge-discipline-sociology-philosophy-bridge,REL-1034,علاقة بين مدرستين,bridges,explicit,review-candidate,,645,content/en/relations/rel-foucault-power-knowledge-discipline-sociology-philosophy-bridge.md
+rel-foucault-power-knowledge-discipline-sociology-philosophy-bridge,REL-1034,علاقة بين مدرستين,bridges,explicit,review-candidate,,674,content/en/relations/rel-foucault-power-knowledge-discipline-sociology-philosophy-bridge.md
 rel-goffman-stigma-total-institutions-sociology-psychology-bridge,REL-1032,علاقة بين مدرستين,bridges,explicit,review-candidate,,661,content/en/relations/rel-goffman-stigma-total-institutions-sociology-psychology-bridge.md
 rel-hegelianism-psychoanalysis,NOD-0003,علاقة بين مدرستين,bridges,explicit,review-candidate,,586,content/en/relations/rel-hegelianism-psychoanalysis.md
 rel-humanistic,REL-0120,علاقة بين مدرستين,philosophy,explicit,review-candidate,,1065,content/en/relations/rel-humanistic.md
@@ -1337,16 +1337,16 @@ rel-humanistic-existential-gestalt,REL-0131,علاقة بين مدرستين,bri
 rel-humanistic-positive,REL-0132,علاقة بين مدرستين,bridges,explicit,review-candidate,,850,content/en/relations/rel-humanistic-positive.md
 rel-hume-bundle-self-dissociation,REL-0187,علاقة بين مدرستين,bridges,explicit,review-candidate,,646,content/en/relations/rel-hume-bundle-self-dissociation.md
 rel-hypnosis-psychoanalysis,REL-0133,علاقة بين مدرستين,bridges,explicit,review-candidate,,706,content/en/relations/rel-hypnosis-psychoanalysis.md
-rel-integrative-cbt-common-factors,REL-0134,علاقة بين مدرستين,bridges,explicit,review-candidate,,935,content/en/relations/rel-integrative-cbt-common-factors.md
+rel-integrative-cbt-common-factors,REL-0134,علاقة بين مدرستين,bridges,explicit,review-candidate,,937,content/en/relations/rel-integrative-cbt-common-factors.md
 rel-integrative-humanistic-common-factors,REL-0135,علاقة بين مدرستين,bridges,explicit,review-candidate,,1231,content/en/relations/rel-integrative-humanistic-common-factors.md
 rel-integrative-psychoanalysis-common-factors,REL-0136,علاقة بين مدرستين,bridges,explicit,review-candidate,,794,content/en/relations/rel-integrative-psychoanalysis-common-factors.md
 rel-kant-cognitive-schemas,NOD-0004,علاقة بين مدرستين,bridges,explicit,review-candidate,,774,content/en/relations/rel-kant-cognitive-schemas.md
-rel-kierkegaardianism-nietzscheanism-existential-therapy,REL-0137,علاقة بين مدرستين,bridges,explicit,review-candidate,,931,content/en/relations/rel-kierkegaardianism-nietzscheanism-existential-therapy.md
+rel-kierkegaardianism-nietzscheanism-existential-therapy,REL-0137,علاقة بين مدرستين,bridges,explicit,review-candidate,,933,content/en/relations/rel-kierkegaardianism-nietzscheanism-existential-therapy.md
 rel-marx-alienation-sociology-philosophy-bridge,REL-1030,علاقة بين مدرستين,bridges,explicit,review-candidate,,947,content/en/relations/rel-marx-alienation-sociology-philosophy-bridge.md
 rel-mead-symbolic-interactionism-sociology-philosophy-bridge,REL-1041,علاقة بين مدرستين,bridges,explicit,review-candidate,,609,content/en/relations/rel-mead-symbolic-interactionism-sociology-philosophy-bridge.md
 rel-phenomenology-existential-therapy,REL-0138,علاقة بين مدرستين,bridges,explicit,review-candidate,,907,content/en/relations/rel-phenomenology-existential-therapy.md
 rel-phenopath,REL-0121,علاقة بين مدرستين,philosophy,explicit,review-candidate,,1072,content/en/relations/rel-phenopath.md
-rel-post-structuralism-antipsychiatry,REL-0204,علاقة بين مدرستين,bridges,explicit,review-candidate,,947,content/en/relations/rel-post-structuralism-antipsychiatry.md
+rel-post-structuralism-antipsychiatry,REL-0204,علاقة بين مدرستين,bridges,explicit,review-candidate,,951,content/en/relations/rel-post-structuralism-antipsychiatry.md
 rel-postmodern-systemic,REL-0139,علاقة بين مدرستين,bridges,explicit,review-candidate,,912,content/en/relations/rel-postmodern-systemic.md
 rel-pragmatism-humanistic,REL-0207,علاقة بين مدرستين,bridges,explicit,review-candidate,,985,content/en/relations/rel-pragmatism-humanistic.md
 rel-psychedelic-transpersonal,REL-0140,علاقة بين مدرستين,bridges,explicit,review-candidate,,941,content/en/relations/rel-psychedelic-transpersonal.md
@@ -1355,14 +1355,14 @@ rel-psychoanalysis-behaviorism,REL-0141,علاقة بين مدرستين,bridges
 rel-psychoanalysis-cbt,REL-0142,علاقة بين مدرستين,bridges,explicit,review-candidate,,1226,content/en/relations/rel-psychoanalysis-cbt.md
 rel-psychoanalysis-humanistic,REL-0143,علاقة بين مدرستين,bridges,explicit,review-candidate,,1656,content/en/relations/rel-psychoanalysis-humanistic.md
 rel-psychoanalysis-jungian,REL-0144,علاقة بين مدرستين,bridges,explicit,review-candidate,,1238,content/en/relations/rel-psychoanalysis-jungian.md
-rel-psychoanalysis-somatic,REL-0145,علاقة بين مدرستين,bridges,explicit,review-candidate,,1687,content/en/relations/rel-psychoanalysis-somatic.md
+rel-psychoanalysis-somatic,REL-0145,علاقة بين مدرستين,bridges,explicit,review-candidate,,1676,content/en/relations/rel-psychoanalysis-somatic.md
 rel-somatic-existential,REL-0146,علاقة بين مدرستين,bridges,explicit,review-candidate,,1263,content/en/relations/rel-somatic-existential.md
 rel-stoicism-cbt,REL-0147,علاقة بين مدرستين,bridges,explicit,review-candidate,,1511,content/en/relations/rel-stoicism-cbt.md
 rel-systemic-behavioral,REL-0148,علاقة بين مدرستين,bridges,explicit,review-candidate,,1403,content/en/relations/rel-systemic-behavioral.md
 rel-systemic-psychoanalysis,REL-0149,علاقة بين مدرستين,bridges,explicit,review-candidate,,1373,content/en/relations/rel-systemic-psychoanalysis.md
 rel-szasz-existential-freedom-guilt,REL-0150,علاقة بين مدرستين,bridges,explicit,review-candidate,,1172,content/en/relations/rel-szasz-existential-freedom-guilt.md
 rel-transpersonal-humanistic,REL-0151,علاقة بين مدرستين,bridges,explicit,review-candidate,,1536,content/en/relations/rel-transpersonal-humanistic.md
-rel-trauma-psychoanalysis,REL-0152,علاقة بين مدرستين,bridges,explicit,review-candidate,,1755,content/en/relations/rel-trauma-psychoanalysis.md
+rel-trauma-psychoanalysis,REL-0152,علاقة بين مدرستين,bridges,explicit,review-candidate,,1792,content/en/relations/rel-trauma-psychoanalysis.md
 rel-trauma-somatic,REL-0153,علاقة بين مدرستين,bridges,explicit,review-candidate,,1542,content/en/relations/rel-trauma-somatic.md
 rel-weber-bureaucracy-sociology-milgram-agentic-state-psychology-bridge,REL-1040,علاقة بين مدرستين,bridges,explicit,review-candidate,,985,content/en/relations/rel-weber-bureaucracy-sociology-milgram-agentic-state-psychology-bridge.md
 sch-academic-buddhist-indic-studies,SCH-6813,مدرسة,religious-studies,explicit,review-candidate,,1190,content/en/schools/sch-academic-buddhist-indic-studies.md
@@ -1470,7 +1470,7 @@ sch-dbt,SCH-0081,مدرسة,psychology,explicit,review-candidate,,910,content/en
 sch-death-ritual-religious-studies,SCH-12009,مدرسة,religious-studies,explicit,review-candidate,,1165,content/en/schools/sch-death-ritual-religious-studies.md
 sch-decolonial-philosophy,SCH-0083,مدرسة,philosophy,explicit,review-candidate,,990,content/en/schools/sch-decolonial-philosophy.md
 sch-deconstruction,SCH-0084,مدرسة,philosophy,explicit,review-candidate,,992,content/en/schools/sch-deconstruction.md
-sch-deontological-ethics-kant,SCH-12419,مدرسة,ethics,explicit,review-candidate,,737,content/en/schools/sch-deontological-ethics-kant.md
+sch-deontological-ethics-kant,SCH-12419,مدرسة,ethics,explicit,review-candidate,,748,content/en/schools/sch-deontological-ethics-kant.md
 sch-descent-theory,SCH-1091,مدرسة,anthropology,explicit,review-candidate,,1229,content/en/schools/sch-descent-theory.md
 sch-development-economics,SCH-13267,مدرسة,political-economy,explicit,review-candidate,,1034,content/en/schools/sch-development-economics.md
 sch-developmental,SCH-0351,مدرسة,psychology,explicit,review-candidate,,1008,content/en/schools/sch-developmental.md
@@ -1558,7 +1558,7 @@ sch-latin-american-dependency-theory,SCH-0992,مدرسة,sociology,explicit,revi
 sch-latin-american-structuralism-cepal,SCH-13268,مدرسة,political-economy,explicit,review-candidate,,855,content/en/schools/sch-latin-american-structuralism-cepal.md
 sch-law-and-economics,SCH-8901,مدرسة,legal-theory,explicit,review-candidate,,944,content/en/schools/sch-law-and-economics.md
 sch-law-society-studies,SCH-12428,مدرسة,legal-theory,explicit,review-candidate,,813,content/en/schools/sch-law-society-studies.md
-sch-legal-ethics-profession,SCH-12443,مدرسة,ethics,explicit,review-candidate,,1196,content/en/schools/sch-legal-ethics-profession.md
+sch-legal-ethics-profession,SCH-12443,مدرسة,ethics,explicit,review-candidate,,1198,content/en/schools/sch-legal-ethics-profession.md
 sch-legal-history-non-western,SCH-12431,مدرسة,legal-theory,explicit,review-candidate,,909,content/en/schools/sch-legal-history-non-western.md
 sch-legal-history-western,SCH-12430,مدرسة,legal-theory,explicit,review-candidate,,994,content/en/schools/sch-legal-history-western.md
 sch-legal-pluralism,SCH-8902,مدرسة,legal-theory,explicit,review-candidate,,1026,content/en/schools/sch-legal-pluralism.md
@@ -2024,7 +2024,7 @@ thk-carl-menger,THK-20456,مفكر,political-economy,explicit,review-candidate,,
 thk-carl-schmitt,THK-9993,مفكر,legal-theory,explicit,review-candidate,,1134,content/en/thinkers/thk-carl-schmitt.md
 thk-carlo-ginzburg,THK-9506,مفكر,historiography,explicit,review-candidate,,677,content/en/thinkers/thk-carlo-ginzburg.md
 thk-carlos-castaneda,ANT-13258,مفكر,psychology,explicit,review-candidate,,1056,content/en/thinkers/thk-carlos-castaneda.md
-thk-cassirer,THK-2818,مفكر,bridges,explicit,review-candidate,,962,content/en/thinkers/thk-cassirer.md
+thk-cassirer,THK-2818,مفكر,bridges,explicit,review-candidate,,970,content/en/thinkers/thk-cassirer.md
 thk-catherine-bell,THK-8005,مفكر,religious-studies,explicit,review-candidate,,789,content/en/thinkers/thk-catherine-bell.md
 thk-charles-cooley,SOC-14109,مفكر,sociology,explicit,review-candidate,,850,content/en/thinkers/thk-charles-cooley.md
 thk-charles-fillmore,THK-11012,مفكر,linguistics,explicit,review-candidate,,825,content/en/thinkers/thk-charles-fillmore.md
@@ -2292,8 +2292,8 @@ thk-lucy-mair,ANT-13078,مفكر,anthropology,explicit,review-candidate,,945,con
 thk-ludwig-von-mises,THK-20484,مفكر,political-economy,explicit,review-candidate,,938,content/en/thinkers/thk-ludwig-von-mises.md
 thk-luhmann,THK-8530,مفكر,sociology,explicit,review-candidate,,859,content/en/thinkers/thk-luhmann.md
 thk-lukas,THK-0319,مفكر,philosophy,explicit,review-candidate,,576,content/en/thinkers/thk-lukas.md
-thk-lwittgenstein,THK-1484,مفكر,philosophy,explicit,review-candidate,,931,content/en/thinkers/thk-lwittgenstein.md
-thk-macintyre,THK-1487,مفكر,philosophy,explicit,review-candidate,,790,content/en/thinkers/thk-macintyre.md
+thk-lwittgenstein,THK-1484,مفكر,philosophy,explicit,review-candidate,,944,content/en/thinkers/thk-lwittgenstein.md
+thk-macintyre,THK-1487,مفكر,philosophy,explicit,review-candidate,,799,content/en/thinkers/thk-macintyre.md
 thk-mahavira,THK-1494,مفكر,philosophy,explicit,review-candidate,,903,content/en/thinkers/thk-mahavira.md
 thk-maimonides-rambam,THK-12582,مفكر,historiography,explicit,review-candidate,,855,content/en/thinkers/thk-maimonides-rambam.md
 thk-malik-ibn-anas,THK-13534,مفكر,legal-theory,explicit,review-candidate,,1400,content/en/thinkers/thk-malik-ibn-anas.md
@@ -2318,42 +2318,42 @@ thk-may,THK-0109,مفكر,psychology,explicit,review-candidate,,725,content/en/t
 thk-mbowen,THK-2244,مفكر,psychology,explicit,review-candidate,,1115,content/en/thinkers/thk-mbowen.md
 thk-mbuber,THK-1538,مفكر,philosophy,explicit,review-candidate,,1127,content/en/thinkers/thk-mbuber.md
 thk-mencius,THK-1556,مفكر,philosophy,explicit,review-candidate,,1325,content/en/thinkers/thk-mencius.md
-thk-merleau-ponty,THK-0328,مفكر,philosophy,explicit,review-candidate,,1031,content/en/thinkers/thk-merleau-ponty.md
+thk-merleau-ponty,THK-0328,مفكر,philosophy,explicit,review-candidate,,1055,content/en/thinkers/thk-merleau-ponty.md
 thk-meyer-fortes,ANT-13250,مفكر,anthropology,explicit,review-candidate,,943,content/en/thinkers/thk-meyer-fortes.md
 thk-michael-halliday,THK-9801,مفكر,linguistics,explicit,review-candidate,,842,content/en/thinkers/thk-michael-halliday.md
 thk-michael-tomasello,THK-13197,مفكّر,linguistics,explicit,review-candidate,,609,content/en/thinkers/thk-michael-tomasello.md
 thk-michels,THK-6369,مفكر,sociology,explicit,review-candidate,,478,content/en/thinkers/thk-michels.md
-thk-mill,THK-1582,مفكر,philosophy,explicit,review-candidate,,1340,content/en/thinkers/thk-mill.md
+thk-mill,THK-1582,مفكر,philosophy,explicit,review-candidate,,1355,content/en/thinkers/thk-mill.md
 thk-milton-friedman,THK-20477,مفكر,political-economy,explicit,review-candidate,,966,content/en/thinkers/thk-milton-friedman.md
-thk-minkowski,THK-0107,مفكر,philosophy,explicit,review-candidate,,543,content/en/thinkers/thk-minkowski.md
+thk-minkowski,THK-0107,مفكر,philosophy,explicit,review-candidate,,553,content/en/thinkers/thk-minkowski.md
 thk-mircea-eliade,THK-8001,مفكر,religious-studies,explicit,review-candidate,,840,content/en/thinkers/thk-mircea-eliade.md
 thk-mlinehan,THK-1599,مفكر,psychology,explicit,review-candidate,,1081,content/en/thinkers/thk-mlinehan.md
-thk-mohammed-abed-al-jabri,THK-2452,مفكر,philosophy,explicit,review-candidate,,1244,content/en/thinkers/thk-mohammed-abed-al-jabri.md
+thk-mohammed-abed-al-jabri,THK-2452,مفكر,philosophy,explicit,review-candidate,,1246,content/en/thinkers/thk-mohammed-abed-al-jabri.md
 thk-moojan-momen,THK-11801,مفكر,religious-studies,explicit,review-candidate,,1035,content/en/thinkers/thk-moojan-momen.md
 thk-mseligman,THK-2247,مفكر,psychology,explicit,review-candidate,,1263,content/en/thinkers/thk-mseligman.md
 thk-muhammad-mustafa-al-azami,THK-8025,مفكر,religious-studies,explicit,review-candidate,,804,content/en/thinkers/thk-muhammad-mustafa-al-azami.md
-thk-mulla-sadra,THK-1643,مفكر,philosophy,explicit,review-candidate,,1072,content/en/thinkers/thk-mulla-sadra.md
+thk-mulla-sadra,THK-1643,مفكر,philosophy,explicit,review-candidate,,1089,content/en/thinkers/thk-mulla-sadra.md
 thk-mustafa-al-zarqa,THK-20011,مفكر,legal-theory,explicit,review-candidate,declared-gaps,1006,content/en/thinkers/thk-mustafa-al-zarqa.md
 thk-mwhite,THK-2248,مفكر,psychology,explicit,review-candidate,,920,content/en/thinkers/thk-mwhite.md
-thk-nagarjuna,THK-1659,مفكر,philosophy,explicit,review-candidate,,948,content/en/thinkers/thk-nagarjuna.md
-thk-nagel,THK-0504,مفكر,philosophy,explicit,review-candidate,,880,content/en/thinkers/thk-nagel.md
+thk-nagarjuna,THK-1659,مفكر,philosophy,explicit,review-candidate,,957,content/en/thinkers/thk-nagarjuna.md
+thk-nagel,THK-0504,مفكر,philosophy,explicit,review-candidate,,895,content/en/thinkers/thk-nagel.md
 thk-nancy-andreasen,THK-13122,مفكر,psychiatry,explicit,review-candidate,,1027,content/en/thinkers/thk-nancy-andreasen.md
 thk-nancy-fraser,THK-6443,مفكر,sociology,explicit,review-candidate,,982,content/en/thinkers/thk-nancy-fraser.md
 thk-nancy-scheper-hughes,ANT-13261,مفكر,anthropology,explicit,review-candidate,,1019,content/en/thinkers/thk-nancy-scheper-hughes.md
 thk-natalie-zemon-davis,ANT-13069,مفكر,historiography,explicit,review-candidate,,842,content/en/thinkers/thk-natalie-zemon-davis.md
 thk-nawal-el-saadawi,THK-13180,مفكر,arab-thought,explicit,review-candidate,,736,content/en/thinkers/thk-nawal-el-saadawi.md
 thk-nicola-machiavelli,THK-12682,مفكر,historiography,explicit,review-candidate,,596,content/en/thinkers/thk-nicola-machiavelli.md
-thk-nietzsche,THK-0302,مفكر,philosophy,explicit,review-candidate,,1022,content/en/thinkers/thk-nietzsche.md
+thk-nietzsche,THK-0302,مفكر,philosophy,explicit,review-candidate,,1040,content/en/thinkers/thk-nietzsche.md
 thk-nikolai-kondratiev,THK-20555,مفكر,political-economy,explicit,review-candidate,,707,content/en/thinkers/thk-nikolai-kondratiev.md
-thk-nishida,THK-0508,مفكر,philosophy,explicit,review-candidate,,867,content/en/thinkers/thk-nishida.md
+thk-nishida,THK-0508,مفكر,philosophy,explicit,review-candidate,,873,content/en/thinkers/thk-nishida.md
 thk-nozick,THK-1685,مفكر,philosophy,explicit,review-candidate,,758,content/en/thinkers/thk-nozick.md
 thk-oliver-wendell-holmes-jr,THK-9199,مفكر,legal-theory,explicit,review-candidate,,912,content/en/thinkers/thk-oliver-wendell-holmes-jr.md
-thk-ortega,THK-0316,مفكر,philosophy,explicit,review-candidate,,647,content/en/thinkers/thk-ortega.md
+thk-ortega,THK-0316,مفكر,philosophy,explicit,review-candidate,,651,content/en/thinkers/thk-ortega.md
 thk-oswald-spengler,THK-9517,مفكر,historiography,explicit,review-candidate,,768,content/en/thinkers/thk-oswald-spengler.md
 thk-panini,THK-11004,مفكر,linguistics,explicit,review-candidate,,742,content/en/thinkers/thk-panini.md
 thk-panksepp,THK-2249,مفكر,psychology,explicit,review-candidate,,821,content/en/thinkers/thk-panksepp.md
 thk-pareto,THK-6367,مفكر,sociology,explicit,review-candidate,,508,content/en/thinkers/thk-pareto.md
-thk-parmenides,THK-2471,مفكر,philosophy,explicit,review-candidate,,993,content/en/thinkers/thk-parmenides.md
+thk-parmenides,THK-2471,مفكر,philosophy,explicit,review-candidate,,1005,content/en/thinkers/thk-parmenides.md
 thk-parsons,THK-7350,مفكر,sociology,explicit,review-candidate,,700,content/en/thinkers/thk-parsons.md
 thk-pascal-boyer,THK-9986,مفكر,religious-studies,explicit,review-candidate,,688,content/en/thinkers/thk-pascal-boyer.md
 thk-paul-bohannan,ANT-13075,مفكر,anthropology,explicit,review-candidate,,890,content/en/thinkers/thk-paul-bohannan.md
@@ -2363,7 +2363,7 @@ thk-paul-rabinow,ANT-13351,مفكر,anthropology,explicit,review-candidate,decla
 thk-paul-salkovskis,THK-13140,مفكر,psychiatry,explicit,review-candidate,declared-gaps,1314,content/en/thinkers/thk-paul-salkovskis.md
 thk-paul-samuelson,THK-20471,مفكر,political-economy,explicit,review-candidate,,787,content/en/thinkers/thk-paul-samuelson.md
 thk-paul-waldau,THK-12018,مفكر,religious-studies,explicit,review-candidate,,544,content/en/thinkers/thk-paul-waldau.md
-thk-peirce,THK-2203,مفكر,philosophy,explicit,review-candidate,,874,content/en/thinkers/thk-peirce.md
+thk-peirce,THK-2203,مفكر,philosophy,explicit,review-candidate,,893,content/en/thinkers/thk-peirce.md
 thk-penelope-brown,THK-11666,مفكر,linguistics,explicit,review-candidate,,731,content/en/thinkers/thk-penelope-brown.md
 thk-penelope-eckert,THK-13182,مفكّر,linguistics,explicit,review-candidate,,627,content/en/thinkers/thk-penelope-eckert.md
 thk-peter-berger,THK-6375,مفكر,sociology,explicit,review-candidate,,822,content/en/thinkers/thk-peter-berger.md
@@ -2375,7 +2375,7 @@ thk-piaget,THK-2252,مفكر,psychology,explicit,review-candidate,,1244,content/
 thk-piero-sraffa,THK-20476,مفكر,political-economy,explicit,review-candidate,,807,content/en/thinkers/thk-piero-sraffa.md
 thk-pierre-nora,THK-9507,مفكر,historiography,explicit,review-candidate,,709,content/en/thinkers/thk-pierre-nora.md
 thk-plato,THK-2482,مفكر,philosophy,explicit,review-candidate,,1358,content/en/thinkers/thk-plato.md
-thk-plotinus,THK-0518,مفكر,philosophy,explicit,review-candidate,,1069,content/en/thinkers/thk-plotinus.md
+thk-plotinus,THK-0518,مفكر,philosophy,explicit,review-candidate,,1086,content/en/thinkers/thk-plotinus.md
 thk-priscian,THK-11717,مفكر,linguistics,explicit,review-candidate,,895,content/en/thinkers/thk-priscian.md
 thk-qasim-amin,THK-13178,مفكر,arab-thought,explicit,review-candidate,,935,content/en/thinkers/thk-qasim-amin.md
 thk-quentin-skinner,THK-13104,thinker,historiography,explicit,review-candidate,,699,content/en/thinkers/thk-quentin-skinner.md
@@ -2384,14 +2384,14 @@ thk-radcliffe-brown,ANT-13011,مفكر,anthropology,explicit,review-candidate,,1
 thk-raewyn-connell,SOC-14145,مفكر,sociology,explicit,review-candidate,,538,content/en/thinkers/thk-raewyn-connell.md
 thk-ralf-dahrendorf,SOC-14124,مفكر,sociology,explicit,review-candidate,,702,content/en/thinkers/thk-ralf-dahrendorf.md
 thk-randall-collins,SOC-14126,مفكر,sociology,explicit,review-candidate,,482,content/en/thinkers/thk-randall-collins.md
-thk-rank,THK-0321,مفكر,philosophy,explicit,review-candidate,,825,content/en/thinkers/thk-rank.md
-thk-rawls,THK-1780,مفكر,philosophy,explicit,review-candidate,,960,content/en/thinkers/thk-rawls.md
-thk-rcarnap,THK-1790,مفكر,philosophy,explicit,review-candidate,,918,content/en/thinkers/thk-rcarnap.md
+thk-rank,THK-0321,مفكر,philosophy,explicit,review-candidate,,829,content/en/thinkers/thk-rank.md
+thk-rawls,THK-1780,مفكر,philosophy,explicit,review-candidate,,982,content/en/thinkers/thk-rawls.md
+thk-rcarnap,THK-1790,مفكر,philosophy,explicit,review-candidate,,934,content/en/thinkers/thk-rcarnap.md
 thk-reinhart-koselleck,THK-13112,thinker,historiography,explicit,review-candidate,,773,content/en/thinkers/thk-reinhart-koselleck.md
 thk-rene-david,THK-20364,مفكر,legal-theory,explicit,review-candidate,,1170,content/en/thinkers/thk-rene-david.md
 thk-richard-posner-law-economics,THK-10405,مفكر,legal-theory,explicit,review-candidate,,819,content/en/thinkers/thk-richard-posner-law-economics.md
 thk-richard-sennett,THK-10326,مفكر,sociology,explicit,review-candidate,,603,content/en/thinkers/thk-richard-sennett.md
-thk-ricoeur,THK-0525,مفكر,philosophy,explicit,review-candidate,,1027,content/en/thinkers/thk-ricoeur.md
+thk-ricoeur,THK-0525,مفكر,philosophy,explicit,review-candidate,,1036,content/en/thinkers/thk-ricoeur.md
 thk-robert-fogel,THK-9518,مفكر,historiography,explicit,review-candidate,,711,content/en/thinkers/thk-robert-fogel.md
 thk-robert-lowie,ANT-13065,مفكر,anthropology,explicit,review-candidate,,839,content/en/thinkers/thk-robert-lowie.md
 thk-robert-lucas-jr,THK-20478,مفكر,political-economy,explicit,review-candidate,,838,content/en/thinkers/thk-robert-lucas-jr.md
@@ -2405,13 +2405,13 @@ thk-roberto-damatta,THK-12767,مفكر,anthropology,explicit,review-candidate,,1
 thk-robin-collingwood,THK-12636,مفكر,historiography,explicit,review-candidate,,828,content/en/thinkers/thk-robin-collingwood.md
 thk-roger-bastide,THK-12796,مفكر,anthropology,explicit,review-candidate,,926,content/en/thinkers/thk-roger-bastide.md
 thk-rogers,THK-0366,مفكر,psychology,explicit,review-candidate,,1367,content/en/thinkers/thk-rogers.md
-thk-roland-barthes,THK-2499,مفكر,bridges,explicit,review-candidate,,1323,content/en/thinkers/thk-roland-barthes.md
+thk-roland-barthes,THK-2499,مفكر,bridges,explicit,review-candidate,,1328,content/en/thinkers/thk-roland-barthes.md
 thk-roman-jakobson,THK-7401,مفكر,linguistics,explicit,review-candidate,,994,content/en/thinkers/thk-roman-jakobson.md
 thk-ronald-coase,THK-10404,مفكر,legal-theory,explicit,review-candidate,,887,content/en/thinkers/thk-ronald-coase.md
 thk-ronald-dworkin,THK-9990,مفكر,legal-theory,explicit,review-candidate,,1083,content/en/thinkers/thk-ronald-dworkin.md
-thk-rorty,THK-0526,مفكر,philosophy,explicit,review-candidate,,1111,content/en/thinkers/thk-rorty.md
+thk-rorty,THK-0526,مفكر,philosophy,explicit,review-candidate,,1110,content/en/thinkers/thk-rorty.md
 thk-rosa-luxemburg,THK-20434,مفكر,political-economy,explicit,review-candidate,,803,content/en/thinkers/thk-rosa-luxemburg.md
-thk-rousseau,THK-0527,مفكر,philosophy,explicit,review-candidate,,1235,content/en/thinkers/thk-rousseau.md
+thk-rousseau,THK-0527,مفكر,philosophy,explicit,review-candidate,,1241,content/en/thinkers/thk-rousseau.md
 thk-rputnam,THK-6336,مفكر,sociology,explicit,review-candidate,,1190,content/en/thinkers/thk-rputnam.md
 thk-rudolf-otto,THK-8000,مفكر,religious-studies,explicit,review-candidate,,906,content/en/thinkers/thk-rudolf-otto.md
 thk-rudolf-steiner,THK-11732,مفكر,religious-studies,explicit,review-candidate,,833,content/en/thinkers/thk-rudolf-steiner.md
@@ -2421,16 +2421,16 @@ thk-ruth-benedict,ANT-13061,مفكر,anthropology,explicit,review-candidate,,100
 thk-samir-amin,THK-20442,مفكر,political-economy,explicit,review-candidate,,804,content/en/thinkers/thk-samir-amin.md
 thk-sandel,THK-1903,مفكر,philosophy,explicit,review-candidate,,873,content/en/thinkers/thk-sandel.md
 thk-sanjay-subrahmanyam,THK-9532,مفكر,historiography,explicit,review-candidate,,710,content/en/thinkers/thk-sanjay-subrahmanyam.md
-thk-sartre,THK-0303,مفكر,philosophy,explicit,review-candidate,,1004,content/en/thinkers/thk-sartre.md
+thk-sartre,THK-0303,مفكر,philosophy,explicit,review-candidate,,1010,content/en/thinkers/thk-sartre.md
 thk-saskia-sassen,SOC-14135,مفكر,sociology,explicit,review-candidate,,573,content/en/thinkers/thk-saskia-sassen.md
-thk-schelling,THK-0530,مفكر,philosophy,explicit,review-candidate,,1010,content/en/thinkers/thk-schelling.md
+thk-schelling,THK-0530,مفكر,philosophy,explicit,review-candidate,,1032,content/en/thinkers/thk-schelling.md
 thk-schneider,THK-0117,مفكر,psychology,explicit,review-candidate,,773,content/en/thinkers/thk-schneider.md
 thk-schopenhauer,THK-0532,مفكر,philosophy,explicit,review-candidate,,989,content/en/thinkers/thk-schopenhauer.md
 thk-scott-atran,THK-8021,مفكر,religious-studies,explicit,review-candidate,,862,content/en/thinkers/thk-scott-atran.md
 thk-sdeshacer,THK-2508,مفكر,psychology,explicit,review-candidate,,1005,content/en/thinkers/thk-sdeshacer.md
 thk-seignobos-langlois,THK-9515,مفكر,historiography,explicit,review-candidate,,633,content/en/thinkers/thk-seignobos-langlois.md
 thk-shams-al-aimma-al-sarakhsi,THK-20006,مفكر,legal-theory,explicit,review-candidate,,945,content/en/thinkers/thk-shams-al-aimma-al-sarakhsi.md
-thk-shankara,THK-1937,مفكر,philosophy,explicit,review-candidate,,1025,content/en/thinkers/thk-shankara.md
+thk-shankara,THK-1937,مفكر,philosophy,explicit,review-candidate,,1044,content/en/thinkers/thk-shankara.md
 thk-sherry-ortner,THK-13386,مفكر,anthropology,explicit,review-candidate,,1155,content/en/thinkers/thk-sherry-ortner.md
 thk-shestov,THK-0317,مفكر,philosophy,explicit,review-candidate,,543,content/en/thinkers/thk-shestov.md
 thk-shihab-al-din-al-qarafi,THK-20001,مفكر,legal-theory,explicit,review-candidate,,877,content/en/thinkers/thk-shihab-al-din-al-qarafi.md
@@ -2444,12 +2444,12 @@ thk-socrates,THK-7073,مفكر,philosophy,explicit,review-candidate,,888,content
 thk-solomon-snyder,THK-13124,مفكر,psychiatry,explicit,review-candidate,,811,content/en/thinkers/thk-solomon-snyder.md
 thk-spencer,THK-1970,مفكر,sociology,explicit,review-candidate,,727,content/en/thinkers/thk-spencer.md
 thk-spinelli,THK-0114,مفكر,psychology,explicit,review-candidate,,743,content/en/thinkers/thk-spinelli.md
-thk-spinoza,THK-1974,مفكر,philosophy,explicit,review-candidate,,1193,content/en/thinkers/thk-spinoza.md
+thk-spinoza,THK-1974,مفكر,philosophy,explicit,review-candidate,,1199,content/en/thinkers/thk-spinoza.md
 thk-stathis-gourgouris,ANT-13263,مفكر,anthropology,explicit,review-candidate,,585,content/en/thinkers/thk-stathis-gourgouris.md
 thk-stephen-levinson,THK-11641,مفكر,linguistics,explicit,review-candidate,,747,content/en/thinkers/thk-stephen-levinson.md
 thk-stephen-porges,THK-1993,مفكر,psychology,explicit,review-candidate,,1212,content/en/thinkers/thk-stephen-porges.md
 thk-stephen-stahl,THK-13128,مفكر,psychiatry,explicit,review-candidate,,872,content/en/thinkers/thk-stephen-stahl.md
-thk-straus,THK-0318,مفكر,philosophy,explicit,review-candidate,,650,content/en/thinkers/thk-straus.md
+thk-straus,THK-0318,مفكر,philosophy,explicit,review-candidate,,651,content/en/thinkers/thk-straus.md
 thk-stryker,THK-7200,مفكر,sociology,explicit,review-candidate,,683,content/en/thinkers/thk-stryker.md
 thk-suhrawardi,THK-2520,مفكر,philosophy,explicit,review-candidate,,849,content/en/thinkers/thk-suhrawardi.md
 thk-sullivan,THK-0549,مفكر,psychology,explicit,review-candidate,,1017,content/en/thinkers/thk-sullivan.md
@@ -2474,15 +2474,15 @@ thk-tillich,THK-0311,مفكر,philosophy,explicit,review-candidate,,1144,content
 thk-titchener,THK-2855,مفكر,bridges,explicit,review-candidate,,1183,content/en/thinkers/thk-titchener.md
 thk-ulf-hannersson,ANT-13084,مفكر,anthropology,explicit,review-candidate,,995,content/en/thinkers/thk-ulf-hannersson.md
 thk-ulrich-beck,SOC-14132,مفكر,sociology,explicit,review-candidate,,519,content/en/thinkers/thk-ulrich-beck.md
-thk-unamuno,THK-0306,مفكر,philosophy,explicit,review-candidate,,1070,content/en/thinkers/thk-unamuno.md
+thk-unamuno,THK-0306,مفكر,philosophy,explicit,review-candidate,,1079,content/en/thinkers/thk-unamuno.md
 thk-vaihinger,THK-2856,مفكر,bridges,explicit,review-candidate,,932,content/en/thinkers/thk-vaihinger.md
-thk-vandeurzen,THK-0113,مفكر,philosophy,explicit,review-candidate,,881,content/en/thinkers/thk-vandeurzen.md
+thk-vandeurzen,THK-0113,مفكر,philosophy,explicit,review-candidate,,886,content/en/thinkers/thk-vandeurzen.md
 thk-vankaam,THK-0310,مفكر,psychology,explicit,review-candidate,,773,content/en/thinkers/thk-vankaam.md
 thk-veblen,THK-6371,مفكر,sociology,explicit,review-candidate,,859,content/en/thinkers/thk-veblen.md
 thk-victor-turner,THK-6561,مفكر,anthropology,explicit,review-candidate,,2405,content/en/thinkers/thk-victor-turner.md
 thk-vine-deloria-jr,THK-11687,مفكر,religious-studies,explicit,review-candidate,,882,content/en/thinkers/thk-vine-deloria-jr.md
 thk-vladimir-lenin,THK-20436,مفكر,political-economy,explicit,review-candidate,,931,content/en/thinkers/thk-vladimir-lenin.md
-thk-voltaire,THK-2540,مفكر,philosophy,explicit,review-candidate,,1044,content/en/thinkers/thk-voltaire.md
+thk-voltaire,THK-2540,مفكر,philosophy,explicit,review-candidate,,1045,content/en/thinkers/thk-voltaire.md
 thk-vygotsky,THK-2264,مفكر,psychology,explicit,review-candidate,,1112,content/en/thinkers/thk-vygotsky.md
 thk-w-arthur-lewis,THK-20511,مفكر,political-economy,explicit,review-candidate,,841,content/en/thinkers/thk-w-arthur-lewis.md
 thk-wael-hallaq,THK-10729,مفكر,legal-theory,explicit,review-candidate,,751,content/en/thinkers/thk-wael-hallaq.md
@@ -2501,20 +2501,20 @@ thk-william-f-whyte,SOC-14113,مفكر,sociology,explicit,review-candidate,,545,
 thk-william-i-thomas,SOC-14111,مفكر,sociology,explicit,review-candidate,,484,content/en/thinkers/thk-william-i-thomas.md
 thk-william-kraepelin,THK-13142,مفكر,psychiatry,explicit,review-candidate,,1195,content/en/thinkers/thk-william-kraepelin.md
 thk-william-labov,THK-9901,مفكر,linguistics,explicit,review-candidate,,746,content/en/thinkers/thk-william-labov.md
-thk-william-ockham,THK-2108,مفكر,philosophy,explicit,review-candidate,,1054,content/en/thinkers/thk-william-ockham.md
+thk-william-ockham,THK-2108,مفكر,philosophy,explicit,review-candidate,,1072,content/en/thinkers/thk-william-ockham.md
 thk-william-rivers,ANT-13066,مفكر,anthropology,explicit,review-candidate,,905,content/en/thinkers/thk-william-rivers.md
 thk-william-robertson-smith,THK-8004,مفكر,religious-studies,explicit,review-candidate,,949,content/en/thinkers/thk-william-robertson-smith.md
 thk-william-stokoe,THK-11015,مفكر,linguistics,explicit,review-candidate,,765,content/en/thinkers/thk-william-stokoe.md
 thk-winnicott,THK-2110,مفكر,psychology,explicit,review-candidate,,961,content/en/thinkers/thk-winnicott.md
 thk-wong,THK-0309,مفكر,psychology,explicit,review-candidate,,934,content/en/thinkers/thk-wong.md
 thk-wquine,THK-2122,مفكر,philosophy,explicit,review-candidate,,1050,content/en/thinkers/thk-wquine.md
-thk-wundt,THK-2840,مفكر,bridges,explicit,review-candidate,,881,content/en/thinkers/thk-wundt.md
-thk-xunzi,THK-2131,مفكر,philosophy,explicit,review-candidate,,1027,content/en/thinkers/thk-xunzi.md
+thk-wundt,THK-2840,مفكر,bridges,explicit,review-candidate,,882,content/en/thinkers/thk-wundt.md
+thk-xunzi,THK-2131,مفكر,philosophy,explicit,review-candidate,,1052,content/en/thinkers/thk-xunzi.md
 thk-yalom,THK-0112,مفكر,psychology,explicit,review-candidate,,956,content/en/thinkers/thk-yalom.md
 thk-yosef-karo,THK-12585,مفكر,historiography,explicit,review-candidate,,549,content/en/thinkers/thk-yosef-karo.md
 thk-zellig-harris,THK-11010,مفكر,linguistics,explicit,review-candidate,,770,content/en/thinkers/thk-zellig-harris.md
-thk-zhu-xi,THK-2148,مفكر,philosophy,explicit,review-candidate,,1069,content/en/thinkers/thk-zhu-xi.md
-thk-zhuangzi,THK-7168,مفكر,philosophy,explicit,review-candidate,,1024,content/en/thinkers/thk-zhuangzi.md
+thk-zhu-xi,THK-2148,مفكر,philosophy,explicit,review-candidate,,1086,content/en/thinkers/thk-zhu-xi.md
+thk-zhuangzi,THK-7168,مفكر,philosophy,explicit,review-candidate,,1063,content/en/thinkers/thk-zhuangzi.md
 thk-znaniecki,THK-6411,مفكر,sociology,explicit,review-candidate,,665,content/en/thinkers/thk-znaniecki.md
 thk-zora-neale-hurston,THK-8950,مفكر,anthropology,explicit,review-candidate,,1317,content/en/thinkers/thk-zora-neale-hurston.md
 thk-zuhayr-abi-sulma,THK-13156,مفكر,arab-thought,explicit,review-candidate,,1097,content/en/thinkers/thk-zuhayr-abi-sulma.md
@@ -2535,14 +2535,14 @@ wrk-al-muqaddimah-ibn-khaldun,WRK-0520,عمل / كتاب,philosophy,explicit,rev
 wrk-al-mustasfa-ghazali,WRK-2401,عمل / كتاب,legal-theory,explicit,review-candidate,declared-gaps,1192,content/en/works/wrk-al-mustasfa-ghazali.md
 wrk-al-muwafaqat-shatibi,WRK-2201,عمل / كتاب,legal-theory,explicit,review-candidate,declared-gaps,959,content/en/works/wrk-al-muwafaqat-shatibi.md
 wrk-al-risala-shafii,WRK-10800,عمل / كتاب,legal-theory,explicit,review-candidate,declared-gaps,812,content/en/works/wrk-al-risala-shafii.md
-wrk-al-shifa-avicenna,WRK-0525,عمل / كتاب,philosophy,explicit,review-candidate,,1043,content/en/works/wrk-al-shifa-avicenna.md
+wrk-al-shifa-avicenna,WRK-0525,عمل / كتاب,philosophy,explicit,review-candidate,,1080,content/en/works/wrk-al-shifa-avicenna.md
 wrk-al-tashri-al-jinai-al-islami-awda,WRK-20324,عمل / كتاب,legal-theory,explicit,review-candidate,declared-gaps,858,content/en/works/wrk-al-tashri-al-jinai-al-islami-awda.md
 wrk-along-the-archival-grain-stoler,WRK-9508,عمل / كتاب,historiography,explicit,review-candidate,,506,content/en/works/wrk-along-the-archival-grain-stoler.md
 wrk-ambivalence-of-the-sacred-appleby,WRK-11946,عمل / كتاب,religious-studies,explicit,review-candidate,,984,content/en/works/wrk-ambivalence-of-the-sacred-appleby.md
 wrk-an-evolutionary-theory-of-economic-change-nelson-winter,WRK-20407,عمل / كتاب,political-economy,explicit,review-candidate,,986,content/en/works/wrk-an-evolutionary-theory-of-economic-change-nelson-winter.md
 wrk-an-inquiry-into-the-good-nishida,WRK-0529,عمل / كتاب,philosophy,explicit,review-candidate,,924,content/en/works/wrk-an-inquiry-into-the-good-nishida.md
 wrk-anthropology-now,ANT-13132,عمل / كتاب,anthropology,explicit,review-candidate,,889,content/en/works/wrk-anthropology-now.md
-wrk-apology-plato,WRK-0534,عمل / كتاب,philosophy,explicit,review-candidate,,943,content/en/works/wrk-apology-plato.md
+wrk-apology-plato,WRK-0534,عمل / كتاب,philosophy,explicit,review-candidate,,953,content/en/works/wrk-apology-plato.md
 wrk-argonauts-western-pacific-malinowski,WRK-2115,عمل / كتاب,anthropology,explicit,review-candidate,,1297,content/en/works/wrk-argonauts-western-pacific-malinowski.md
 wrk-ashtadhyayi,WRK-10379,عمل,linguistics,explicit,review-candidate,,777,content/en/works/wrk-ashtadhyayi.md
 wrk-asrar-al-balagha-jurjani,WRK-11913,أثر,linguistics,explicit,review-candidate,,939,content/en/works/wrk-asrar-al-balagha-jurjani.md
@@ -2551,7 +2551,7 @@ wrk-attachment-loss-volume1,WRK-0496,عمل / كتاب,psychology,explicit,revie
 wrk-babyloniaca-berossus,WRK-12604,عمل,historiography,explicit,review-candidate,,598,content/en/works/wrk-babyloniaca-berossus.md
 wrk-beck-cognitive-therapy-depression,WRK-0765,عمل / كتاب,psychology,explicit,review-candidate,,800,content/en/works/wrk-beck-cognitive-therapy-depression.md
 wrk-being-nothingness,WRK-0206,عمل / كتاب,philosophy,explicit,review-candidate,,1014,content/en/works/wrk-being-nothingness.md
-wrk-being-time,WRK-0201,عمل / كتاب,philosophy,explicit,review-candidate,,1025,content/en/works/wrk-being-time.md
+wrk-being-time,WRK-0201,عمل / كتاب,philosophy,explicit,review-candidate,,1033,content/en/works/wrk-being-time.md
 wrk-beyond-good-evil,WRK-10324,عمل / كتاب,ethics,explicit,review-candidate,,1016,content/en/works/wrk-beyond-good-evil.md
 wrk-bipolar-disorder-research,WRK-13303,عمل / كتاب,psychiatry,explicit,review-candidate,,1205,content/en/works/wrk-bipolar-disorder-research.md
 wrk-bowling-alone,SOC-14331,عمل,sociology,explicit,review-candidate,,1100,content/en/works/wrk-bowling-alone.md
@@ -2560,7 +2560,7 @@ wrk-capability-approach-sen,WRK-10069,عمل / كتاب,ethics,explicit,review-c
 wrk-capital,SOC-14308,عمل,sociology,explicit,review-candidate,,968,content/en/works/wrk-capital.md
 wrk-capital-in-the-twenty-first-century-piketty,WRK-20408,عمل / كتاب,political-economy,explicit,review-candidate,,888,content/en/works/wrk-capital-in-the-twenty-first-century-piketty.md
 wrk-capitalism-socialism-and-democracy-schumpeter,WRK-20405,عمل / كتاب,political-economy,explicit,review-candidate,,793,content/en/works/wrk-capitalism-socialism-and-democracy-schumpeter.md
-wrk-caring-noddings,WRK-10058,عمل / كتاب,ethics,explicit,review-candidate,,872,content/en/works/wrk-caring-noddings.md
+wrk-caring-noddings,WRK-10058,عمل / كتاب,ethics,explicit,review-candidate,,874,content/en/works/wrk-caring-noddings.md
 wrk-causation-in-the-law-hart-honore,WRK-20351,عمل / كتاب,legal-theory,explicit,review-candidate,declared-gaps,822,content/en/works/wrk-causation-in-the-law-hart-honore.md
 wrk-coming-of-age-samoa-mead,WRK-2119,عمل / كتاب,anthropology,explicit,review-candidate,,1958,content/en/works/wrk-coming-of-age-samoa-mead.md
 wrk-communion-of-subjects-waldau-patton,WRK-12013,عمل / كتاب,religious-studies,explicit,review-candidate,,963,content/en/works/wrk-communion-of-subjects-waldau-patton.md
@@ -2573,17 +2573,17 @@ wrk-cours-de-linguistique-generale,WRK-1001,عمل / كتاب,linguistics,explic
 wrk-craft-of-history-bloch,WRK-13167,عمل / كتاب,historiography,explicit,review-candidate,,598,content/en/works/wrk-craft-of-history-bloch.md
 wrk-crime-custom-savage-society-malinowski,WRK-8721,عمل / كتاب,anthropology,explicit,review-candidate,,553,content/en/works/wrk-crime-custom-savage-society-malinowski.md
 wrk-critique-of-practical-reason-kant,WRK-0555,عمل / كتاب,philosophy,explicit,review-candidate,,1338,content/en/works/wrk-critique-of-practical-reason-kant.md
-wrk-critique-of-pure-reason-kant,WRK-0556,عمل / كتاب,philosophy,explicit,review-candidate,,1313,content/en/works/wrk-critique-of-pure-reason-kant.md
-wrk-critique-practical-reason,WRK-10325,عمل / كتاب,ethics,explicit,review-candidate,,986,content/en/works/wrk-critique-practical-reason.md
+wrk-critique-of-pure-reason-kant,WRK-0556,عمل / كتاب,philosophy,explicit,review-candidate,,1333,content/en/works/wrk-critique-of-pure-reason-kant.md
+wrk-critique-practical-reason,WRK-10325,عمل / كتاب,ethics,explicit,review-candidate,,1000,content/en/works/wrk-critique-practical-reason.md
 wrk-crossing-and-dwelling-tweed,WRK-12005,عمل / كتاب,religious-studies,explicit,review-candidate,,687,content/en/works/wrk-crossing-and-dwelling-tweed.md
 wrk-cultural-critique,ANT-13273,عمل / كتاب,anthropology,explicit,review-candidate,,1053,content/en/works/wrk-cultural-critique.md
 wrk-dalail-al-ijaz-jurjani,WRK-11781,أثر,linguistics,explicit,review-candidate,,809,content/en/works/wrk-dalail-al-ijaz-jurjani.md
-wrk-daodejing,WRK-0494,عمل / كتاب,philosophy,explicit,review-candidate,,1127,content/en/works/wrk-daodejing.md
+wrk-daodejing,WRK-0494,عمل / كتاب,philosophy,explicit,review-candidate,,1136,content/en/works/wrk-daodejing.md
 wrk-debt-first-5000-years-graeber,WRK-8843,عمل / كتاب,anthropology,explicit,review-candidate,,987,content/en/works/wrk-debt-first-5000-years-graeber.md
-wrk-deep-ecology,WRK-10062,عمل / كتاب,ethics,explicit,review-candidate,,998,content/en/works/wrk-deep-ecology.md
+wrk-deep-ecology,WRK-10062,عمل / كتاب,ethics,explicit,review-candidate,,1031,content/en/works/wrk-deep-ecology.md
 wrk-democracy-and-distrust-ely,WRK-20106,عمل / كتاب,legal-theory,explicit,review-candidate,,853,content/en/works/wrk-democracy-and-distrust-ely.md
 wrk-discipline-and-punish,SOC-14323,عمل,sociology,explicit,review-candidate,,1097,content/en/works/wrk-discipline-and-punish.md
-wrk-divided-self,WRK-0211,عمل / كتاب,philosophy,explicit,review-candidate,,971,content/en/works/wrk-divided-self.md
+wrk-divided-self,WRK-0211,عمل / كتاب,philosophy,explicit,review-candidate,,975,content/en/works/wrk-divided-self.md
 wrk-diwan-rumi,WRK-13203,عمل / كتاب,arab-thought,explicit,review-candidate,,938,content/en/works/wrk-diwan-rumi.md
 wrk-doing-gender-west-zimmerman,WRK-10051,عمل / كتاب,sociology,explicit,review-candidate,,559,content/en/works/wrk-doing-gender-west-zimmerman.md
 wrk-dreaming-in-the-worlds-religions-bulkeley,WRK-12340,عمل / كتاب,religious-studies,explicit,review-candidate,,695,content/en/works/wrk-dreaming-in-the-worlds-religions-bulkeley.md
@@ -2595,15 +2595,15 @@ wrk-empire,ANT-13274,عمل / كتاب,anthropology,explicit,review-candidate,,1
 wrk-environmental-ethics-rolston,WRK-13161,عمل / كتاب,ethics,explicit,review-candidate,,836,content/en/works/wrk-environmental-ethics-rolston.md
 wrk-environmental-sociology-new-paradigm-catton-dunlap,WRK-10035,عمل / كتاب,sociology,explicit,review-candidate,,629,content/en/works/wrk-environmental-sociology-new-paradigm-catton-dunlap.md
 wrk-epic-of-sundiata-griots,WRK-12606,عمل,historiography,explicit,review-candidate,,699,content/en/works/wrk-epic-of-sundiata-griots.md
-wrk-essay-on-man-cassirer,WRK-0803,عمل / كتاب,bridges,explicit,review-candidate,,1058,content/en/works/wrk-essay-on-man-cassirer.md
-wrk-ethics-ambiguity,WRK-0207,عمل / كتاب,philosophy,explicit,review-candidate,,966,content/en/works/wrk-ethics-ambiguity.md
+wrk-essay-on-man-cassirer,WRK-0803,عمل / كتاب,bridges,explicit,review-candidate,,1075,content/en/works/wrk-essay-on-man-cassirer.md
+wrk-ethics-ambiguity,WRK-0207,عمل / كتاب,philosophy,explicit,review-candidate,,975,content/en/works/wrk-ethics-ambiguity.md
 wrk-ethics-inventing-right-wrong,WRK-10059,عمل / كتاب,ethics,explicit,review-candidate,,854,content/en/works/wrk-ethics-inventing-right-wrong.md
 wrk-ethnographic-fieldwork,ANT-13272,عمل / كتاب,anthropology,explicit,review-candidate,,903,content/en/works/wrk-ethnographic-fieldwork.md
 wrk-exchange-and-power-social-life-blau,WRK-13136,عمل / كتاب,sociology,explicit,review-candidate,,448,content/en/works/wrk-exchange-and-power-social-life-blau.md
-wrk-existence,WRK-0210,عمل / كتاب,philosophy,explicit,review-candidate,,965,content/en/works/wrk-existence.md
+wrk-existence,WRK-0210,عمل / كتاب,philosophy,explicit,review-candidate,,964,content/en/works/wrk-existence.md
 wrk-existential-psychotherapy,WRK-0213,عمل / كتاب,philosophy,explicit,review-candidate,,846,content/en/works/wrk-existential-psychotherapy.md
-wrk-existential-therapies,WRK-0214,عمل / كتاب,philosophy,explicit,review-candidate,,967,content/en/works/wrk-existential-therapies.md
-wrk-fear-of-freedom-1941,WRK-0498,عمل / كتاب,bridges,explicit,review-candidate,,1049,content/en/works/wrk-fear-of-freedom-1941.md
+wrk-existential-therapies,WRK-0214,عمل / كتاب,philosophy,explicit,review-candidate,,992,content/en/works/wrk-existential-therapies.md
+wrk-fear-of-freedom-1941,WRK-0498,عمل / كتاب,bridges,explicit,review-candidate,,1048,content/en/works/wrk-fear-of-freedom-1941.md
 wrk-feminist-theory-from-margin-to-center,SOC-14336,عمل,sociology,explicit,review-candidate,,1004,content/en/works/wrk-feminist-theory-from-margin-to-center.md
 wrk-fighting-back,SOC-14335,عمل,sociology,explicit,review-candidate,,719,content/en/works/wrk-fighting-back.md
 wrk-finance-capital-hilferding,WRK-20370,عمل / كتاب,political-economy,explicit,review-candidate,,923,content/en/works/wrk-finance-capital-hilferding.md
@@ -2612,7 +2612,7 @@ wrk-forest-of-symbols-turner,WRK-9806,عمل / كتاب,anthropology,explicit,re
 wrk-forms-of-capital-bourdieu,WRK-10053,عمل / كتاب,sociology,explicit,review-candidate,declared-gaps,545,content/en/works/wrk-forms-of-capital-bourdieu.md
 wrk-frame-alignment-processes-snow-benford,WRK-10044,عمل / كتاب,sociology,explicit,review-candidate,,496,content/en/works/wrk-frame-alignment-processes-snow-benford.md
 wrk-freud-interpretation-of-dreams,WRK-0772,عمل / كتاب,psychology,explicit,review-candidate,,776,content/en/works/wrk-freud-interpretation-of-dreams.md
-wrk-fusus-al-hikam-ibn-arabi,WRK-0596,عمل / كتاب,philosophy,explicit,review-candidate,,1288,content/en/works/wrk-fusus-al-hikam-ibn-arabi.md
+wrk-fusus-al-hikam-ibn-arabi,WRK-0596,عمل / كتاب,philosophy,explicit,review-candidate,,1291,content/en/works/wrk-fusus-al-hikam-ibn-arabi.md
 wrk-gender-of-the-gift-strathern,WRK-8805,عمل / كتاب,anthropology,explicit,review-candidate,,761,content/en/works/wrk-gender-of-the-gift-strathern.md
 wrk-gender-trouble,SOC-14337,عمل,sociology,explicit,review-candidate,,1263,content/en/works/wrk-gender-trouble.md
 wrk-genealogies-of-religion-asad,WRK-9304,عمل / كتاب,anthropology,explicit,review-candidate,,884,content/en/works/wrk-genealogies-of-religion-asad.md
@@ -2623,7 +2623,7 @@ wrk-goffman-presentation-self,WRK-0328,عمل,sociology,explicit,review-candidat
 wrk-governance-mawardi,WRK-13202,عمل / كتاب,arab-thought,explicit,review-candidate,,1189,content/en/works/wrk-governance-mawardi.md
 wrk-governing-the-commons-ostrom,WRK-20404,عمل / كتاب,political-economy,explicit,review-candidate,,758,content/en/works/wrk-governing-the-commons-ostrom.md
 wrk-great-transformation-polanyi,WRK-10037,عمل / كتاب,sociology,explicit,review-candidate,,605,content/en/works/wrk-great-transformation-polanyi.md
-wrk-groundwork-kant,WRK-10323,عمل / كتاب,ethics,explicit,review-candidate,,1192,content/en/works/wrk-groundwork-kant.md
+wrk-groundwork-kant,WRK-10323,عمل / كتاب,ethics,explicit,review-candidate,,1209,content/en/works/wrk-groundwork-kant.md
 wrk-hawaiian-kinship,ANT-13344,عمل / كتاب,anthropology,explicit,review-candidate,,784,content/en/works/wrk-hawaiian-kinship.md
 wrk-hayes-acceptance-commitment-therapy,WRK-0775,عمل / كتاب,psychology,explicit,review-candidate,,922,content/en/works/wrk-hayes-acceptance-commitment-therapy.md
 wrk-head-driven-phrase-structure-grammar-pollard-sag,WRK-12219,أثر,linguistics,explicit,review-candidate,,737,content/en/works/wrk-head-driven-phrase-structure-grammar-pollard-sag.md
@@ -2663,23 +2663,23 @@ wrk-les-lieux-de-memoire-nora,WRK-9507,عمل / كتاب,historiography,explicit
 wrk-liberation-women,WRK-13206,عمل / كتاب,arab-thought,explicit,review-candidate,,885,content/en/works/wrk-liberation-women.md
 wrk-liquid-modernity-bauman,WRK-9889,عمل,sociology,explicit,review-candidate,,1452,content/en/works/wrk-liquid-modernity-bauman.md
 wrk-lisan-al-arab-ibn-manzur,WRK-20517,عمل,linguistics,explicit,review-candidate,,875,content/en/works/wrk-lisan-al-arab-ibn-manzur.md
-wrk-lived-time,WRK-0205,عمل / كتاب,philosophy,explicit,review-candidate,,1009,content/en/works/wrk-lived-time.md
+wrk-lived-time,WRK-0205,عمل / كتاب,philosophy,explicit,review-candidate,,1025,content/en/works/wrk-lived-time.md
 wrk-lunyu,WRK-0381,عمل / كتاب,philosophy,explicit,review-candidate,,816,content/en/works/wrk-lunyu.md
 wrk-maani-al-quran-farra,WRK-10834,أثر,linguistics,explicit,review-candidate,,806,content/en/works/wrk-maani-al-quran-farra.md
 wrk-mahabharata-itihasa,WRK-12607,عمل,historiography,explicit,review-candidate,,618,content/en/works/wrk-mahabharata-itihasa.md
 wrk-majallat-al-ahkam-al-adliyya,WRK-20304,عمل / كتاب,legal-theory,explicit,review-candidate,,1024,content/en/works/wrk-majallat-al-ahkam-al-adliyya.md
 wrk-mama-lola-mccarthy-brown,WRK-11705,عمل / كتاب,religious-studies,explicit,review-candidate,,785,content/en/works/wrk-mama-lola-mccarthy-brown.md
 wrk-manias-panics-and-crashes-kindleberger,WRK-20464,عمل / كتاب,political-economy,explicit,review-candidate,,1054,content/en/works/wrk-manias-panics-and-crashes-kindleberger.md
-wrk-mans-search,WRK-0208,عمل / كتاب,philosophy,explicit,review-candidate,,913,content/en/works/wrk-mans-search.md
-wrk-matter-and-memory-bergson,WRK-0804,عمل / كتاب,bridges,explicit,review-candidate,,1011,content/en/works/wrk-matter-and-memory-bergson.md
-wrk-meditations-on-first-philosophy-descartes,WRK-0633,عمل / كتاب,philosophy,explicit,review-candidate,,1225,content/en/works/wrk-meditations-on-first-philosophy-descartes.md
+wrk-mans-search,WRK-0208,عمل / كتاب,philosophy,explicit,review-candidate,,931,content/en/works/wrk-mans-search.md
+wrk-matter-and-memory-bergson,WRK-0804,عمل / كتاب,bridges,explicit,review-candidate,,1019,content/en/works/wrk-matter-and-memory-bergson.md
+wrk-meditations-on-first-philosophy-descartes,WRK-0633,عمل / كتاب,philosophy,explicit,review-candidate,,1231,content/en/works/wrk-meditations-on-first-philosophy-descartes.md
 wrk-metaphysics-aristotle,WRK-0636,عمل / كتاب,philosophy,explicit,review-candidate,,871,content/en/works/wrk-metaphysics-aristotle.md
 wrk-metaphysics-ibn-sina,WRK-13200,عمل / كتاب,arab-thought,explicit,review-candidate,,988,content/en/works/wrk-metaphysics-ibn-sina.md
 wrk-mind-of-primitive-man-boas,WRK-9201,عمل / كتاب,anthropology,explicit,review-candidate,,1103,content/en/works/wrk-mind-of-primitive-man-boas.md
 wrk-model-penal-code,WRK-10078,عمل / كتاب,legal-theory,explicit,review-candidate,,1190,content/en/works/wrk-model-penal-code.md
 wrk-modernity-and-the-holocaust-bauman,WRK-9890,عمل / كتاب,sociology,explicit,review-candidate,,1169,content/en/works/wrk-modernity-and-the-holocaust-bauman.md
 wrk-modernity-at-large,SOC-14330,عمل,sociology,explicit,review-candidate,,1047,content/en/works/wrk-modernity-at-large.md
-wrk-monadology-leibniz,WRK-0639,عمل / كتاب,philosophy,explicit,review-candidate,,1189,content/en/works/wrk-monadology-leibniz.md
+wrk-monadology-leibniz,WRK-0639,عمل / كتاب,philosophy,explicit,review-candidate,,1186,content/en/works/wrk-monadology-leibniz.md
 wrk-montaillou-le-roy-ladurie,WRK-9501,عمل / كتاب,historiography,explicit,review-candidate,,559,content/en/works/wrk-montaillou-le-roy-ladurie.md
 wrk-moral-development-kohlberg,WRK-10066,عمل / كتاب,ethics,explicit,review-candidate,,1005,content/en/works/wrk-moral-development-kohlberg.md
 wrk-moral-emotions-prinz,WRK-13165,عمل / كتاب,ethics,explicit,review-candidate,,870,content/en/works/wrk-moral-emotions-prinz.md
@@ -2687,21 +2687,21 @@ wrk-morphology-of-the-folktale-propp,WRK-12227,أثر,linguistics,explicit,revie
 wrk-nanook-of-the-north-flaherty,WRK-8913,عمل / كتاب,anthropology,explicit,review-candidate,,784,content/en/works/wrk-nanook-of-the-north-flaherty.md
 wrk-narrative-constitution-identity-somers,WRK-13146,عمل / كتاب,sociology,explicit,review-candidate,,629,content/en/works/wrk-narrative-constitution-identity-somers.md
 wrk-negara,ANT-13142,عمل / كتاب,anthropology,explicit,review-candidate,,1068,content/en/works/wrk-negara.md
-wrk-nicomachean-ethics,WRK-0647,عمل / كتاب,philosophy,explicit,review-candidate,,1743,content/en/works/wrk-nicomachean-ethics.md
+wrk-nicomachean-ethics,WRK-0647,عمل / كتاب,philosophy,explicit,review-candidate,,1771,content/en/works/wrk-nicomachean-ethics.md
 wrk-normal-accidents-perrow,WRK-10056,عمل / كتاب,sociology,explicit,review-candidate,,1016,content/en/works/wrk-normal-accidents-perrow.md
-wrk-on-liberty-mill,WRK-0653,عمل / كتاب,philosophy,explicit,review-candidate,,1004,content/en/works/wrk-on-liberty-mill.md
+wrk-on-liberty-mill,WRK-0653,عمل / كتاب,philosophy,explicit,review-candidate,,1006,content/en/works/wrk-on-liberty-mill.md
 wrk-on-suicide,SOC-14313,عمل,sociology,explicit,review-candidate,,949,content/en/works/wrk-on-suicide.md
-wrk-on-the-genealogy-of-morals-nietzsche,WRK-0655,عمل / كتاب,philosophy,explicit,review-candidate,,1006,content/en/works/wrk-on-the-genealogy-of-morals-nietzsche.md
+wrk-on-the-genealogy-of-morals-nietzsche,WRK-0655,عمل / كتاب,philosophy,explicit,review-candidate,,1015,content/en/works/wrk-on-the-genealogy-of-morals-nietzsche.md
 wrk-orientalism-said,WRK-0414,عمل,sociology,explicit,review-candidate,,1429,content/en/works/wrk-orientalism-said.md
 wrk-our-lady-of-the-exile-tweed,WRK-12004,عمل / كتاب,religious-studies,explicit,review-candidate,,757,content/en/works/wrk-our-lady-of-the-exile-tweed.md
 wrk-outline-theory-practice-bourdieu,WRK-13169,عمل,sociology,explicit,review-candidate,,1254,content/en/works/wrk-outline-theory-practice-bourdieu.md
 wrk-parallel-lives-plutarch,WRK-12387,عمل,historiography,explicit,review-candidate,,555,content/en/works/wrk-parallel-lives-plutarch.md
 wrk-patterns-of-culture-benedict,WRK-2118,عمل / كتاب,anthropology,explicit,review-candidate,,1992,content/en/works/wrk-patterns-of-culture-benedict.md
-wrk-phenomenology-perception-merleau-ponty,WRK-0805,عمل / كتاب,bridges,explicit,review-candidate,,1168,content/en/works/wrk-phenomenology-perception-merleau-ponty.md
+wrk-phenomenology-perception-merleau-ponty,WRK-0805,عمل / كتاب,bridges,explicit,review-candidate,,1167,content/en/works/wrk-phenomenology-perception-merleau-ponty.md
 wrk-philadelphia-negro-dubois,WRK-0813,عمل / كتاب,sociology,explicit,review-candidate,,1032,content/en/works/wrk-philadelphia-negro-dubois.md
 wrk-philosophical-investigations,SOC-14310,عمل,sociology,explicit,review-candidate,,1245,content/en/works/wrk-philosophical-investigations.md
-wrk-philosophical-investigations-wittgenstein,WRK-0670,عمل / كتاب,philosophy,explicit,review-candidate,,1164,content/en/works/wrk-philosophical-investigations-wittgenstein.md
-wrk-philosophy-mirror-nature,WRK-0421,عمل / كتاب,philosophy,explicit,review-candidate,,970,content/en/works/wrk-philosophy-mirror-nature.md
+wrk-philosophical-investigations-wittgenstein,WRK-0670,عمل / كتاب,philosophy,explicit,review-candidate,,1167,content/en/works/wrk-philosophical-investigations-wittgenstein.md
+wrk-philosophy-mirror-nature,WRK-0421,عمل / كتاب,philosophy,explicit,review-candidate,,974,content/en/works/wrk-philosophy-mirror-nature.md
 wrk-playing-with-religion-in-digital-games-campbell-grieve,WRK-12024,عمل / كتاب,religious-studies,explicit,review-candidate,,607,content/en/works/wrk-playing-with-religion-in-digital-games-campbell-grieve.md
 wrk-politics-anthropology,ANT-13269,عمل / كتاب,anthropology,explicit,review-candidate,,507,content/en/works/wrk-politics-anthropology.md
 wrk-politics-of-piety-mahmood,WRK-12220,عمل / كتاب,religious-studies,explicit,review-candidate,,817,content/en/works/wrk-politics-of-piety-mahmood.md
@@ -2719,7 +2719,7 @@ wrk-purity-and-danger-douglas,WRK-9204,عمل / كتاب,anthropology,explicit,r
 wrk-question-of-the-animal-and-religion-gross,WRK-12016,عمل / كتاب,religious-studies,explicit,review-candidate,,790,content/en/works/wrk-question-of-the-animal-and-religion-gross.md
 wrk-realist-social-theory-archer,WRK-9884,عمل / كتاب,sociology,explicit,review-candidate,,824,content/en/works/wrk-realist-social-theory-archer.md
 wrk-religion-and-film-plate,WRK-12080,عمل / كتاب,religious-studies,explicit,review-candidate,,633,content/en/works/wrk-religion-and-film-plate.md
-wrk-republic-plato,WRK-0684,عمل / كتاب,philosophy,explicit,review-candidate,,1045,content/en/works/wrk-republic-plato.md
+wrk-republic-plato,WRK-0684,عمل / كتاب,philosophy,explicit,review-candidate,,1048,content/en/works/wrk-republic-plato.md
 wrk-residence-kinship,ANT-13343,عمل / كتاب,anthropology,explicit,review-candidate,,837,content/en/works/wrk-residence-kinship.md
 wrk-rihla-ibn-battuta,WRK-13080,عمل,historiography,explicit,review-candidate,,776,content/en/works/wrk-rihla-ibn-battuta.md
 wrk-risk-society,SOC-14326,عمل,sociology,explicit,review-candidate,,1306,content/en/works/wrk-risk-society.md
@@ -2734,7 +2734,7 @@ wrk-schooling-in-capitalist-america-bowles-gintis,WRK-13148,عمل / كتاب,so
 wrk-second-sex,WRK-0447,عمل,sociology,explicit,review-candidate,,1440,content/en/works/wrk-second-sex.md
 wrk-sex-gender-society-oakley,WRK-10023,عمل / كتاب,sociology,explicit,review-candidate,,902,content/en/works/wrk-sex-gender-society-oakley.md
 wrk-sexual-life,ANT-13036,عمل / كتاب,anthropology,explicit,review-candidate,,976,content/en/works/wrk-sexual-life.md
-wrk-sickness-death,WRK-0203,عمل / كتاب,philosophy,explicit,review-candidate,,942,content/en/works/wrk-sickness-death.md
+wrk-sickness-death,WRK-0203,عمل / كتاب,philosophy,explicit,review-candidate,,961,content/en/works/wrk-sickness-death.md
 wrk-social-exchange-power-networks-cook,WRK-10039,عمل / كتاب,sociology,explicit,review-candidate,,685,content/en/works/wrk-social-exchange-power-networks-cook.md
 wrk-social-origins-dictatorship-democracy-moore,WRK-9509,عمل / كتاب,historiography,explicit,review-candidate,,617,content/en/works/wrk-social-origins-dictatorship-democracy-moore.md
 wrk-social-system-parsons,WRK-2500,عمل,sociology,explicit,review-candidate,,1457,content/en/works/wrk-social-system-parsons.md
@@ -2749,7 +2749,7 @@ wrk-sumerian-king-list-text,WRK-12605,عمل,historiography,explicit,review-cand
 wrk-summa-theologiae-aquinas,WRK-0707,عمل / كتاب,philosophy,explicit,review-candidate,,1351,content/en/works/wrk-summa-theologiae-aquinas.md
 wrk-symbolic-forms-cassirer,WRK-0806,عمل / كتاب,bridges,explicit,review-candidate,,1023,content/en/works/wrk-symbolic-forms-cassirer.md
 wrk-syntactic-structures,WRK-1910,عمل / كتاب,linguistics,explicit,review-candidate,,1080,content/en/works/wrk-syntactic-structures.md
-wrk-tahafut-al-falasifa-ghazali,WRK-0714,عمل / كتاب,philosophy,explicit,review-candidate,,1394,content/en/works/wrk-tahafut-al-falasifa-ghazali.md
+wrk-tahafut-al-falasifa-ghazali,WRK-0714,عمل / كتاب,philosophy,explicit,review-candidate,,1436,content/en/works/wrk-tahafut-al-falasifa-ghazali.md
 wrk-talkhis-al-miftah-qazwini,WRK-10833,أثر,linguistics,explicit,review-candidate,declared-gaps,924,content/en/works/wrk-talkhis-al-miftah-qazwini.md
 wrk-that-noble-dream-novick,WRK-9504,عمل / كتاب,historiography,explicit,review-candidate,,600,content/en/works/wrk-that-noble-dream-novick.md
 wrk-the-accumulation-of-capital-luxemburg,WRK-20369,عمل / كتاب,political-economy,explicit,review-candidate,,870,content/en/works/wrk-the-accumulation-of-capital-luxemburg.md
@@ -2772,7 +2772,7 @@ wrk-the-polish-peasant,SOC-14317,عمل,sociology,explicit,review-candidate,,139
 wrk-the-poverty-of-philosophy,SOC-14311,عمل,sociology,explicit,review-candidate,,1207,content/en/works/wrk-the-poverty-of-philosophy.md
 wrk-the-prince-machiavelli,WRK-0729,عمل / كتاب,philosophy,explicit,review-candidate,,1153,content/en/works/wrk-the-prince-machiavelli.md
 wrk-the-rentier-state-beblawi-luciani,WRK-20415,عمل / كتاب,political-economy,explicit,review-candidate,,799,content/en/works/wrk-the-rentier-state-beblawi-luciani.md
-wrk-the-social-contract-rousseau,WRK-0732,عمل / كتاب,philosophy,explicit,review-candidate,,1096,content/en/works/wrk-the-social-contract-rousseau.md
+wrk-the-social-contract-rousseau,WRK-0732,عمل / كتاب,philosophy,explicit,review-candidate,,1101,content/en/works/wrk-the-social-contract-rousseau.md
 wrk-the-sociological-condition,SOC-14320,عمل,sociology,explicit,review-candidate,declared-gaps,227,content/en/works/wrk-the-sociological-condition.md
 wrk-the-sociological-imagination,SOC-14303,عمل,sociology,explicit,review-candidate,,767,content/en/works/wrk-the-sociological-imagination.md
 wrk-the-stranger,SOC-14315,عمل,sociology,explicit,review-candidate,,1234,content/en/works/wrk-the-stranger.md
@@ -2780,17 +2780,17 @@ wrk-the-theory-of-economic-development-schumpeter,WRK-20406,عمل / كتاب,po
 wrk-the-use-of-knowledge-in-society-hayek,WRK-20395,عمل / كتاب,political-economy,explicit,review-candidate,,769,content/en/works/wrk-the-use-of-knowledge-in-society-hayek.md
 wrk-the-way-we-think-fauconnier-turner,WRK-12051,أثر,linguistics,explicit,review-candidate,,738,content/en/works/wrk-the-way-we-think-fauconnier-turner.md
 wrk-the-wealth-of-nations-smith,WRK-20366,عمل / كتاب,political-economy,explicit,review-candidate,,1052,content/en/works/wrk-the-wealth-of-nations-smith.md
-wrk-theory-of-justice-rawls,WRK-13166,عمل / كتاب,ethics,explicit,review-candidate,,955,content/en/works/wrk-theory-of-justice-rawls.md
+wrk-theory-of-justice-rawls,WRK-13166,عمل / كتاب,ethics,explicit,review-candidate,,986,content/en/works/wrk-theory-of-justice-rawls.md
 wrk-theory-of-leisure-class-veblen,WRK-0812,عمل / كتاب,sociology,explicit,review-candidate,,752,content/en/works/wrk-theory-of-leisure-class-veblen.md
 wrk-theses-1929-prague-circle,WRK-12224,أثر,linguistics,explicit,review-candidate,,750,content/en/works/wrk-theses-1929-prague-circle.md
 wrk-thinking-fast-slow,WRK-0468,عمل / كتاب,psychology,explicit,review-candidate,,862,content/en/works/wrk-thinking-fast-slow.md
 wrk-tiwi,ANT-13266,عمل / كتاب,anthropology,explicit,review-candidate,,1008,content/en/works/wrk-tiwi.md
 wrk-tiwi-wives,ANT-13138,عمل / كتاب,anthropology,explicit,review-candidate,,604,content/en/works/wrk-tiwi-wives.md
 wrk-totemism,ANT-13140,عمل / كتاب,anthropology,explicit,review-candidate,,1927,content/en/works/wrk-totemism.md
-wrk-tractatus,WRK-0473,عمل / كتاب,philosophy,explicit,review-candidate,,1117,content/en/works/wrk-tractatus.md
+wrk-tractatus,WRK-0473,عمل / كتاب,philosophy,explicit,review-candidate,,1128,content/en/works/wrk-tractatus.md
 wrk-tristes-tropiques,ANT-13139,عمل / كتاب,anthropology,explicit,review-candidate,,1058,content/en/works/wrk-tristes-tropiques.md
 wrk-trumpet-shall-sound-worsley,WRK-11820,عمل / كتاب,religious-studies,explicit,review-candidate,,508,content/en/works/wrk-trumpet-shall-sound-worsley.md
-wrk-two-dogmas,WRK-0476,عمل / مقالة,philosophy,explicit,review-candidate,,810,content/en/works/wrk-two-dogmas.md
+wrk-two-dogmas,WRK-0476,عمل / مقالة,philosophy,explicit,review-candidate,,812,content/en/works/wrk-two-dogmas.md
 wrk-urban-culture,ANT-13271,عمل / كتاب,anthropology,explicit,review-candidate,declared-gaps,687,content/en/works/wrk-urban-culture.md
 wrk-virtues-professions,WRK-10065,عمل / كتاب,ethics,explicit,review-candidate,,995,content/en/works/wrk-virtues-professions.md
 wrk-visual-piety-morgan,WRK-11959,عمل / كتاب,religious-studies,explicit,review-candidate,,698,content/en/works/wrk-visual-piety-morgan.md
@@ -2799,4 +2799,4 @@ wrk-why-we-dance-lamothe,WRK-12318,عمل / كتاب,religious-studies,explicit,
 wrk-womans-evolution,ANT-13032,عمل / كتاب,anthropology,explicit,review-candidate,,489,content/en/works/wrk-womans-evolution.md
 wrk-womens-liberation-saadawi,WRK-13207,عمل / كتاب,arab-thought,explicit,review-candidate,,897,content/en/works/wrk-womens-liberation-saadawi.md
 wrk-works-lives,ANT-13143,عمل / كتاب,anthropology,explicit,review-candidate,,1087,content/en/works/wrk-works-lives.md
-wrk-zollikon,WRK-0212,عمل / كتاب,philosophy,explicit,review-candidate,,1049,content/en/works/wrk-zollikon.md
+wrk-zollikon,WRK-0212,عمل / كتاب,philosophy,explicit,review-candidate,,1053,content/en/works/wrk-zollikon.md

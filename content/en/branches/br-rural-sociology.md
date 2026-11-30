@@ -4,6 +4,7 @@ id: SOC-14411
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Rural Sociology
 en: Rural Sociology
 crumb: Sociology ← Branches ← Rural Sociology

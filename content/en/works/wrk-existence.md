@@ -4,6 +4,7 @@ id: "WRK-0210"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Existence: A New Dimension in Psychiatry and Psychology"
 en: "Existence: A New Dimension in Psychiatry and Psychology"
 crumb: "Philosophy ← Works ← Existence"
@@ -33,7 +34,7 @@ The volume consists of a theoretical introduction followed by translated selecti
 
 ## Historical Context
 
-The book appeared in 1958, at a time when the works of Binswanger and Minkowski were simply not available in English at all. It preceded the founding of the Association for Humanistic Psychology in 1961 and helped prepare the intellectual ground for what was called the third force, after psychoanalysis and behaviourism. May followed it with *Existential Psychology* (1961), and Ellenberger later published *The Discovery of the Unconscious* (1970), which mapped the history of dynamic psychiatry and pointed to its existential roots.
+The book appeared in 1958, at a time when most clinical works of Binswanger and Minkowski were not yet available in English. It preceded the founding of the Association for Humanistic Psychology in 1961 and helped prepare the intellectual ground for what was called the third force, after psychoanalysis and behaviourism. May followed it with *Existential Psychology* (1961), and Ellenberger later published *The Discovery of the Unconscious* (1970), which mapped the history of dynamic psychiatry and pointed to its existential roots.
 
 ## Reception and Influence
 
@@ -41,7 +42,7 @@ The volume was received as the principal gateway through which European existent
 
 ## Limits and Standing Today
 
-The volume offers no complete therapeutic method: it is a theoretical introduction and a display of cases, and it was later completed by works such as Yalom's *Existential Psychotherapy* (1980), which formulated a clearer therapeutic frame. Its value today is as a historical document — the record of the moment a tradition changed language. In the Arabic-speaking world, existential philosophy was introduced largely through Abd al-Rahman Badawi, in *Existential Time* (1943) and *Studies in Existential Philosophy* (1961). As a document, *Existence* remains a key source for anyone who wants to see the moment of transfer.
+The volume offers no complete therapeutic method: it is a theoretical introduction and a display of cases, and it was later completed by works such as Yalom's *Existential Psychotherapy* (1980), which formulated a clearer therapeutic frame. Its value today is as a historical document — the record of the moment a tradition changed language. In the Arabic-speaking world, existential philosophy was introduced largely through Abd al-Rahman Badawi, in *Existential Time* (1945) and *Studies in Existential Philosophy* (1961). As a document, *Existence* remains a key source for anyone who wants to see the moment of transfer.
 
 ## Sources
 

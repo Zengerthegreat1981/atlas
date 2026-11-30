@@ -20,7 +20,7 @@ gaps: []
 ---
 # Stream of Consciousness: The Continuous Flow of Experience
 
-The description of consciousness as a continuous flow, without sharp breaks, with each moment shading into the next. William James introduced the term in *The Principles of Psychology* (1890, Chapter IX, "The Stream of Thought") to argue that consciousness is not a chain of separate mental "states" but a continuous **stream**, interrupted only by gaps such as sleep. In the same work he described the "fringe" of vague relations surrounding focal experience and (in Chapter XV, borrowing the phrase from E. R. Clay) the "specious present," the short duration that is directly experienced as present.
+The description of consciousness as a continuous flow, without sharp breaks, with each moment shading into the next. William James gave the idea its classic formulation in *The Principles of Psychology* (1890, Chapter IX, "The Stream of Thought"), although the phrase "stream of consciousness" had been used earlier, by Alexander Bain in 1855. James used it to argue that consciousness is not a chain of separate mental "states" but a continuous **stream**, interrupted only by gaps such as sleep. In the same work he described the "fringe" of vague relations surrounding focal experience and (in Chapter XV, borrowing the phrase from E. R. Clay) the "specious present," the short duration that is directly experienced as present.
 
 ## The Philosophical Meaning
 

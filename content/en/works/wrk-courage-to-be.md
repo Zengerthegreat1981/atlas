@@ -4,6 +4,7 @@ id: "WRK-0209"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "The Courage to Be"
 en: "The Courage to Be"
 crumb: "Philosophy ← Works ← The Courage to Be"

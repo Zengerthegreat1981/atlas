@@ -4,6 +4,7 @@ id: SOC-14437
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Media Sociology
 en: Media Sociology
 crumb: Sociology ← Branches ← Media Sociology

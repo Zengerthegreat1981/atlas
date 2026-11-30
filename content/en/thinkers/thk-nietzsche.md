@@ -39,7 +39,7 @@ Nietzsche's mature work falls into a clear sequence. *Human, All Too Human* (187
 
 The will to power is Nietzsche's central psychological and metaphysical idea, and it is widely misunderstood. It is not the drive to dominate other people but the drive to grow, to overcome one's present condition, to become more than one is. Every living thing, on this view, seeks not mere self-preservation but expansion and self-overcoming.
 
-The eternal recurrence, introduced in *The Gay Science*, is a thought experiment rather than a cosmological doctrine: suppose you had to live this life, exactly as it is, again and again for eternity — would you curse the demon who told you, or bless it? The question tests whether one can affirm one's life unconditionally. From it comes *amor fati*, love of fate: acceptance of what was and what is, not as resignation but as an active affirmation of life. In *Zarathustra*, Nietzsche presents the Übermensch, the "overman", as the figure who creates values after the death of God — not a biologically superior type, as later misreadings claimed, but a human possibility: one who gives form to one's own life rather than inheriting it.
+The eternal recurrence, introduced in *The Gay Science*, is often read today as a thought experiment rather than a cosmological doctrine, although some scholars defend a cosmological reading. The thought runs: suppose you had to live this life, exactly as it is, again and again for eternity — would you curse the demon who told you, or bless it? The question tests whether one can affirm one's life unconditionally. From it comes *amor fati*, love of fate: acceptance of what was and what is, not as resignation but as an active affirmation of life. In *Zarathustra*, Nietzsche presents the Übermensch, the "overman", as the figure who creates values after the death of God — not a biologically superior type, as later misreadings claimed, but a human possibility: one who gives form to one's own life rather than inheriting it.
 
 ## Genealogy of Morals and Perspectivism
 
@@ -47,7 +47,7 @@ In *On the Genealogy of Morals*, Nietzsche traces the history of moral values an
 
 ## Influence and Critique
 
-Nietzsche's influence runs through twentieth-century philosophy, literature, psychology and political thought: existentialism, psychoanalysis, post-structuralism and modernist art all bear his mark. Within the existential tradition he stands in contrast to Frankl within the existential tradition, since Frankl insists that meaning is discovered rather than created.
+Nietzsche's influence runs through twentieth-century philosophy, literature, psychology and political thought: existentialism, psychoanalysis, post-structuralism and modernist art all bear his mark. Within the existential tradition he stands in contrast to Frankl, since Frankl insists that meaning is discovered rather than created.
 
 His legacy is complicated by the political misuse of his work. His sister's editing, her nationalist sympathies, and the Nazi appropriation of slogans like the Übermensch and the will to power attached his name to a politics he explicitly attacked — he denounced German nationalism and antisemitism in print. That history of distortion is displayed openly and is not used to dismiss his thought. Critics also note that his aphoristic, fragmentary style invites contradictory readings, and that his attacks on Christian and democratic morality can feed an elitism that despises the weak — a use Nietzsche himself rejected.
 
@@ -55,7 +55,7 @@ His legacy is complicated by the political misuse of his work. His sister's edit
 
 - Nietzsche, F. (1872). *The Birth of Tragedy*. Leipzig: E. W. Fritzsch.
 - Nietzsche, F. (1882). *The Gay Science*. Chemnitz: Ernst Schmeitzner.
-- Nietzsche, F. (1883–1885). *Thus Spoke Zarathustra*. Chemnitz: Ernst Schmeitzner.
+- Nietzsche, F. (1883–1885). *Thus Spoke Zarathustra*. Parts 1–3: Chemnitz: Ernst Schmeitzner, 1883–1884; part 4 privately printed, 1885.
 - Nietzsche, F. (1886). *Beyond Good and Evil*. Leipzig: C. G. Naumann.
 - Nietzsche, F. (1887). *On the Genealogy of Morals*. Leipzig: C. G. Naumann.
 - Kaufmann, W. (1950). *Nietzsche: Philosopher, Psychologist, Antichrist*. Princeton: Princeton University Press.

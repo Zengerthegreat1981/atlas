@@ -4,6 +4,7 @@ id: "THK-2851"
 type: "مفكر"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Gustav Theodor Fechner"
 en: "Gustav Theodor Fechner"
 crumb: "Bridges ← Thinkers ← Gustav Theodor Fechner"

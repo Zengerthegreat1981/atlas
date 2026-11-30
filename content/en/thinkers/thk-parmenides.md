@@ -23,7 +23,7 @@ gaps: []
 
 # Parmenides of Elea
 
-A Greek philosopher of Elea (Magna Graecia, southern Italy), founder of the **Eleatic School** and often called the **father of ontology** (the study of being) in Western philosophy. His dates are inferred: Diogenes Laertius places his prime in the 69th Olympiad (504–501 BCE), which yields a birth around 515 BCE, while Plato's dialogue *Parmenides* imagines him, aged about sixty-five, visiting Athens around 450 BCE.
+A Greek philosopher of Elea (Magna Graecia, southern Italy), founder of the **Eleatic School** and often called the **father of ontology** (the study of being) in Western philosophy. His dates are inferred and the evidence conflicts: Diogenes Laertius places his prime in the 69th Olympiad (504–501 BCE), which would put his birth around 540 BCE, while Plato's dialogue *Parmenides* imagines him, aged about sixty-five, visiting Athens around 450 BCE, which yields a birth around 515 BCE.
 
 ## His Contribution
 
@@ -69,7 +69,7 @@ The goddess distinguishes three ways: the way that "is" (and cannot not be), the
 
 ## His Life
 
-Reliable biography is sparse. Elea was a colony founded by Phocaeans around the middle of the sixth century BCE. Later reports preserved by Diogenes Laertius (drawing on Speusippus) say that Parmenides gave laws to his city, and that he was associated with a Pythagorean circle; these reports are of uncertain reliability. The exact year of his death is unknown.
+Reliable biography is sparse. Elea was a colony founded by Phocaeans around the middle of the sixth century BCE. Later reports preserved by Diogenes Laertius say that Parmenides gave laws to his city (citing Speusippus) and that he associated with a Pythagorean, Ameinias (citing Sotion); these reports are of uncertain reliability. The exact year of his death is unknown.
 
 ## His Legacy
 

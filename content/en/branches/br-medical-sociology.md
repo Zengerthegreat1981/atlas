@@ -4,6 +4,7 @@ id: SOC-14420
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Medical Sociology
 en: Medical Sociology
 crumb: Sociology ← Medical Sociology
@@ -29,7 +30,7 @@ Talcott Parsons supplied the field's early theoretical core with the sick role a
 
 ## Key Works
 
-Parsons's *The Social System* (1951) remains the starting point, above all for the sick role and the doctor-patient relationship. Straus's article "The Nature and Status of Medical Sociology" (1957) is an early programmatic statement. Freidson's *Profession of Medicine* (1970) is the classic study of medical dominance, arguing that the profession's authority is a social achievement maintained through licensing, control of training, and the power to define illness. Strauss and colleagues' studies of hospital life in the 1960s established the negotiated-order approach to medical organisations. Kleinman's *Patients and Healers in the Cultural Context* (1980) showed how cultural frameworks shape the experience and treatment of illness. Charmaz's *Good Days, Bad Days: The Self in Chronic Illness and Time* (1991) is the landmark study of how chronic illness reshapes identity over time. Conrad's *The Medicalization of Society* (2007) synthesised decades of research on how medicine expands into new areas of life, from hyperactivity to ageing.
+Parsons's *The Social System* (1951) remains the starting point, above all for the sick role and the doctor-patient relationship. Straus's article "The Nature and Status of Medical Sociology" (1957) is an early programmatic statement. Freidson's *Profession of Medicine* (1970) is the classic study of medical dominance, arguing that the profession's authority is a social achievement maintained through licensing, control of training, and the power to define illness. Strauss and colleagues' studies of hospital life in the 1960s established the negotiated-order approach to medical organisations. Kleinman's *Patients and Healers in the Context of Culture* (1980) showed how cultural frameworks shape the experience and treatment of illness. Charmaz's *Good Days, Bad Days: The Self in Chronic Illness and Time* (1991) is the landmark study of how chronic illness reshapes identity over time. Conrad's *The Medicalization of Society* (2007) synthesised decades of research on how medicine expands into new areas of life, from hyperactivity to ageing.
 
 ## Method
 
@@ -44,6 +45,6 @@ Medical sociology has had a large influence both inside and outside sociology. I
 - Parsons, Talcott (1951). *The Social System*. Free Press.
 - Straus, Robert (1957). "The Nature and Status of Medical Sociology." *American Sociological Review*, 22(2), 200–204.
 - Freidson, Eliot (1970). *Profession of Medicine: A Study of the Sociology of Applied Knowledge*. Dodd, Mead.
-- Kleinman, Arthur (1980). *Patients and Healers in the Cultural Context*. University of California Press.
+- Kleinman, Arthur (1980). *Patients and Healers in the Context of Culture*. University of California Press.
 - Charmaz, Kathy (1991). *Good Days, Bad Days: The Self in Chronic Illness and Time*. Rutgers University Press.
 - Conrad, Peter (2007). *The Medicalization of Society: On the Transformation of Human Conditions into Treatable Disorders*. Johns Hopkins University Press.

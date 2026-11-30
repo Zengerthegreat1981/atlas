@@ -4,6 +4,7 @@ id: "CON-20630"
 type: "مفهوم"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Labour Process Theory and Deskilling"
 en: "Labour Process Theory and Deskilling"
 crumb: "Bridges ← Concepts ← Labour Process Theory and Deskilling"
@@ -18,7 +19,7 @@ gaps: []
 
 # Labour Process Theory and Deskilling
 
-Adam Smith, in **The Division of Labour**, describes the breakdown of the production process into specialized tasks as a source of efficiency and productivity growth, citing his famous example of the pin factory, where output multiplies many times over when the work is divided among ten specialized workers rather than each worker producing a complete pin alone. This economic-technical description appears neutral in principle, since it is presented as a purely engineering benefit. But Harry Braverman, a Marxist writer and former metalworker, re-read this same process in *Labor and Monopoly Capital* (1974), from the angle of power relations within the workplace rather than from engineering efficiency alone.
+Adam Smith, in his account of **the division of labour** in the first chapter of *The Wealth of Nations*, describes the breakdown of the production process into specialized tasks as a source of efficiency and productivity growth, citing his famous example of the pin factory, where output multiplies many times over when the work is divided among ten specialized workers rather than each worker producing a complete pin alone. This economic-technical description appears neutral in principle, since it is presented as a purely engineering benefit. But Harry Braverman, a Marxist writer and former metalworker, re-read this same process in *Labor and Monopoly Capital* (1974), from the angle of power relations within the workplace rather than from engineering efficiency alone.
 
 ## Braverman's Thesis: Deskilling as a Tool of Control
 
@@ -38,7 +39,7 @@ Braverman's thesis has regained renewed relevance with the rise of the digital p
 
 ## Algorithmic Management in Arab Platform Work
 
-Studies of app-based work in Arab labour markets describe software that assigns, monitors and rates tasks. They do not measure a decline in occupational skill of the kind Braverman traced in factory craft. Rania Magdi Fawzy's reading of the Uber driver interface in Cairo (*Journal of Labor and Society*, 2025) treats the app as labour governance: reminders, status gauges, ratings and game-like rewards direct drivers while presenting compliance as chosen flexibility. She argues that this blurs autonomy and control where informal work and economic insecurity are already widespread. A survey of 378 couriers on delivery platforms in Saudi Arabia (Elsayed, Saleh and Mahgoub, *SAGE Open*, 2026) reports that monitoring, goal setting, scheduling, ratings and pay rules are associated with lower job autonomy, and that this loss of autonomy is linked with lower proactivity, adaptability and resilience. The design of the task sits in the software rather than in the courier's discretion. That is the setting in which Braverman's separation of conception from execution is now discussed for these markets, without a direct estimate of deskilling.
+Studies of app-based work in Arab labour markets describe software that assigns, monitors and rates tasks. They do not measure a decline in occupational skill of the kind Braverman traced in factory craft. Rania Magdi Fawzy's reading of the Uber driver interface in Cairo (*Journal of Labor and Society*, 2026) treats the app as labour governance: reminders, status gauges, ratings and game-like rewards direct drivers while presenting compliance as chosen flexibility. She argues that this blurs autonomy and control where informal work and economic insecurity are already widespread. A survey of 378 couriers on delivery platforms in Saudi Arabia (Elsayed, Saleh and Mahgoub, *SAGE Open*, 2026) reports that monitoring, goal setting, scheduling, ratings and pay rules are associated with lower job autonomy, and that this loss of autonomy is linked with lower proactivity, adaptability and resilience. The design of the task sits in the software rather than in the courier's discretion. That is the setting in which Braverman's separation of conception from execution is now discussed for these markets, without a direct estimate of deskilling.
 
 ## Sources
 
@@ -48,5 +49,5 @@ Studies of app-based work in Arab labour markets describe software that assigns,
 - Edwards, Richard. *Contested Terrain: The Transformation of the Workplace in the Twentieth Century*. Basic Books, 1979.
 - Friedman, Andrew L. *Industry and Labour*. Macmillan, 1977.
 - Burawoy, Michael. *Manufacturing Consent: Changes in the Labor Process Under Monopoly Capitalism*. University of Chicago Press, 1979.
-- Fawzy, Rania Magdi. "The Invisible Hand of Uber in Cairo: Greimas' Semiotics and Neoliberal Nudging in Egypt's Platform Labour Economy." *Journal of Labor and Society* 29, no. 1 (2025): 100–124. https://doi.org/10.1163/24714607-bja10181
+- Fawzy, Rania Magdi. "The Invisible Hand of Uber in Cairo: Greimas' Semiotics and Neoliberal Nudging in Egypt's Platform Labour Economy." *Journal of Labor and Society* 29, no. 1 (2026): 100–124. https://doi.org/10.1163/24714607-bja10181
 - Elsayed, Ahmed M., Saleh, Saleh M., and Mahgoub, Ibrahim G. "How Algorithmic Management Shapes Agility in the Gig Economy: The Role of Job Autonomy." *SAGE Open*, 2026.

@@ -4,6 +4,7 @@ id: "WRK-13166"
 type: "عمل / كتاب"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "A Theory of Justice"
 en: "A Theory of Justice"
 crumb: "Ethics ← Works ← A Theory of Justice"
@@ -42,7 +43,7 @@ The book had a major influence on political philosophy and restored the standing
 
 ## Later Development: From "Comprehensive Theory" to "Political Liberalism"
 
-In response to the communitarian critique, Rawls later refined his position in *Political Liberalism* (1993). He retreated from the claim that his theory rests on a comprehensive metaphysical conception of the human self. He proposed instead that the principles of justice could attain an **overlapping consensus** among adherents of different comprehensive doctrines, whether religious or secular. Each of them would endorse the same basic political principles for his own internal reasons, without any of them adopting the doctrine of the others.
+Rawls later refined his position in *Political Liberalism* (1993). Some readers see the revision as a move prompted by the communitarian critique, while Rawls's own concern was a serious problem in the earlier book's account of stability, given the lasting plurality of doctrines in free societies. He retreated from the claim that his theory rests on a comprehensive metaphysical conception of the human self. He proposed instead that the principles of justice could attain an **overlapping consensus** among adherents of different comprehensive doctrines, whether religious or secular. Each of them would endorse the same basic political principles for his own internal reasons, without any of them adopting the doctrine of the others.
 
 ## Priority of Liberty and the Just Savings Principle
 

@@ -42,7 +42,7 @@ Baruch (Benedictus) Spinoza was born on 24 November 1632 in Amsterdam to a famil
 - **The theory of the affects**: he counted joy, sadness and desire as the primary affects, and formed the remaining affects from their combination. He made the "striving to persevere" (conatus) the essence of every existing thing, and explained bondage as the human being's subjection to affects he does not understand, and freedom as knowledge of their causes.
 - **Freedom as knowledge of necessity**: the human being reaches the highest degrees of perfection through the third kind of knowledge, which links him to God rationally and yields the "intellectual love of God", a happiness not tied to reward after death.
 - **Historical criticism of the Bible**: in the *Theological-Political Treatise* (1670) he held that the Bible is a historical and moral text, to be read as any text is read, according to its language and circumstances, that Moses did not write the whole Torah, and that miracles do not violate the order of nature. From here he is counted among the forerunners of higher criticism. He defended freedom of philosophy as a condition of the health of the state.
-- **Political thought**: in the *Political Treatise* he holds that democracy is the form of government closest to nature, that the right of the state rests on its power, and that intellectual freedom may not be suppressed.
+- **Political thought**: in the *Theological-Political Treatise* he describes democracy as the most natural form of government and argues that intellectual freedom should not be suppressed, and in the *Political Treatise* he holds that the right of the state rests on its power.
 
 ## The *Ethics* and the *Treatise*
 

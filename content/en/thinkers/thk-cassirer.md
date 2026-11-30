@@ -4,6 +4,7 @@ id: "THK-2818"
 type: "مفكر"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Ernst Cassirer"
 en: "Ernst Cassirer"
 crumb: "Bridges ← Thinkers ← Ernst Cassirer"
@@ -57,7 +58,7 @@ In the third volume of *The Philosophy of Symbolic Forms*, Cassirer drew on the 
 
 ## His Major Works
 
-*Leibniz' System in seinen wissenschaftlichen Grundlagen* (1902) · *Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit* (three volumes, 1906–1920; the fourth volume, written in exile, appeared posthumously in 1957) · *Die Philosophie der symbolischen Formen* (3 volumes, 1923–1929) · *Die Platonische Renaissance in England und die Schule von Cambridge* (1932) · *Zur Logik der Kulturwissenschaften* (1942) · *An Essay on Man* (1944) · *The Myth of the State*, published posthumously in 1946.
+*Leibniz' System in seinen wissenschaftlichen Grundlagen* (1902) · *Das Erkenntnisproblem in der Philosophie und Wissenschaft der neueren Zeit* (three volumes, 1906–1920; the fourth volume, written in exile, appeared posthumously, in English translation in 1950 and in German in 1957) · *Die Philosophie der symbolischen Formen* (3 volumes, 1923–1929) · *Die Platonische Renaissance in England und die Schule von Cambridge* (1932) · *Zur Logik der Kulturwissenschaften* (1942) · *An Essay on Man* (1944) · *The Myth of the State*, published posthumously in 1946.
 
 ## Sources
 

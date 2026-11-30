@@ -4,6 +4,7 @@ id: "NOD-0004"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Kantian Epistemology and Cognitive Schemas: A Priori Categories to Mental Models"
 en: "Kantian Epistemology and Cognitive Schemas: A Priori Categories to Mental Models"
 crumb: "Bridges ← Relations ← Kantian Epistemology and Cognitive Schemas: A Priori Categories to Mental Models"

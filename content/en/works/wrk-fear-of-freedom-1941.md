@@ -4,6 +4,7 @@ id: "WRK-0498"
 type: "عمل / كتاب"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "The Fear of Freedom (1941)"
 en: "The Fear of Freedom"
 crumb: "Bridges ← Works ← The Fear of Freedom (1941)"
@@ -28,7 +29,7 @@ gaps: []
 
 # The Fear of Freedom (1941)
 
-The first major book that **Erich Fromm** wrote in English. It appeared in 1941 in New York from Farrar & Rinehart under the title *Escape from Freedom*, and in Britain in 1942 under the title *The Fear of Freedom* (Routledge & Kegan Paul). It is regarded as one of the founding texts of the attempt to combine psychoanalysis with social-historical analysis in explaining the rise of totalitarian regimes.
+The first major book that **Erich Fromm** wrote in English. It appeared in 1941 in New York from Farrar & Rinehart under the title *Escape from Freedom*, and in Britain in 1942 under the title *The Fear of Freedom* (Kegan Paul, Trench, Trubner). It is regarded as one of the founding texts of the attempt to combine psychoanalysis with social-historical analysis in explaining the rise of totalitarian regimes.
 
 ## An Echo of the Idea in the Arabic Heritage
 
@@ -44,7 +45,7 @@ The book begins with a historical review of the birth of modern individualism fr
 
 ## Historical Context of Publication
 
-Fromm wrote the work after emigrating from Germany to the United States following the rise of the Nazis, and after his separation from the Frankfurt Institute for Social Research in 1939; he had worked in its inner circle close to Horkheimer, Löwenthal, and Pollock. Between 1929 and 1931 he led within the Institute a survey of roughly a thousand German workers and employees, which showed that many who declared leftist sympathies had an authoritarian psychic structure; its results were published decades later under the title *Die Arbeiter und Angestellten am Vorabend des Dritten Reiches* (*Workers and Employees on the Eve of the Third Reich*). The book appeared in 1941, in the midst of the Second World War, and the question that moves it is a thoroughly contemporary one: how a modern European society surrendered to an authoritarian leader.
+Fromm wrote the work after emigrating from Germany to the United States following the rise of the Nazis, and after his separation from the Frankfurt Institute for Social Research in 1939; he had worked in its inner circle close to Horkheimer, Löwenthal, and Pollock. Between 1929 and 1931 he led within the Institute a survey of roughly a thousand German workers and employees, which showed that many who declared leftist sympathies had an authoritarian psychic structure; its results were published decades later under the title *Arbeiter und Angestellte am Vorabend des Dritten Reiches* (*Workers and Employees on the Eve of the Third Reich*). The book appeared in 1941, in the midst of the Second World War, and the question that moves it is a thoroughly contemporary one: how a modern European society surrendered to an authoritarian leader.
 
 ## Reception and Criticism
 
@@ -58,7 +59,7 @@ The book stands as a bridge between Freudian psychoanalysis, social critique (th
 
 - Ibn Khaldun. *The Muqaddimah: An Introduction to History*. Translated by Franz Rosenthal. New York: Pantheon Books, 1958.
 - al-Kawakibi, Abd al-Rahman. *Taba'i al-Istibdad wa-Masari' al-Istib'ad* [*The Characteristics of Despotism and the Ends of Enslavement*]. Cairo, 1900.
-- Fromm, Erich. *Escape from Freedom*. New York: Farrar & Rinehart, 1941 (published in Britain in 1942 as *The Fear of Freedom*, Routledge & Kegan Paul).
+- Fromm, Erich. *Escape from Freedom*. New York: Farrar & Rinehart, 1941 (published in Britain in 1942 as *The Fear of Freedom*, Kegan Paul, Trench, Trubner).
 - Adorno, T. W. et al. *The Authoritarian Personality*. New York: Harper & Brothers, 1950.
 - Marcuse, Herbert. "The Social Implications of Freudian 'Revisionism'." *Dissent* 2(3), 1955.
 - Fromm, Erich. *The Working Class in Weimar Germany: A Psychological and Sociological Study*. Leamington Spa: Berg, 1984.

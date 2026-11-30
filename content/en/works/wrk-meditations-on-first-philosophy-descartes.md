@@ -4,6 +4,7 @@ id: "WRK-0633"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Meditations on First Philosophy (Descartes)"
 en: "Meditations on First Philosophy (Descartes)"
 crumb: "Philosophy ← Works ← Meditations on First Philosophy (Descartes)"
@@ -37,7 +38,7 @@ The work was published in Latin in 1641 (the language of science and philosophy 
 
 ## Reception and Criticism
 
-From its appearance the work provoked sharp philosophical and theological controversy documented by the objections and replies attached to it: Gassendi objected to the ontological argument and described it as proving no more than that the idea of perfection logically includes existence, not that a perfect being actually exists; and Hobbes doubted the real distinction between soul and body from a materialist perspective. The "Cartesian circle" (using clear and distinct certainty to prove God's existence, then using God's truthfulness to guarantee clear and distinct certainty) has remained a subject of renewed philosophical discussion to this day.
+From its appearance the work provoked sharp philosophical and theological controversy documented by the objections and replies attached to it: Caterus objected that the ontological argument proves no more than that the concept of a supremely perfect being includes existence, not that such a being actually exists; Gassendi held that existence is not a perfection; and Hobbes doubted the real distinction between soul and body from a materialist perspective. The "Cartesian circle" (using clear and distinct certainty to prove God's existence, then using God's truthfulness to guarantee clear and distinct certainty) has remained a subject of renewed philosophical discussion to this day.
 
 ## The Two Editions and the Title
 

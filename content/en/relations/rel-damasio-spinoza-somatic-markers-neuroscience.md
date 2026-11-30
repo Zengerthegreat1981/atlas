@@ -4,6 +4,7 @@ id: "REL-0166"
 type: "علاقة بين مدرستين"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Damasio's Somatic Markers and Spinoza's Theory of the Emotions"
 en: "Damasio's Somatic Markers and Spinoza's Theory of the Emotions"
 crumb: "Bridges ← Relations ← Damasio's Somatic Markers and Spinoza's Theory of the Emotions"
@@ -23,7 +24,7 @@ The relationship turns on the idea that emotions and bodily signals are not an o
 
 ## Emotions and the Body in the Arabic Heritage
 
-The view that emotion affects the body was not foreign to Islamic medicine and philosophy. Ibn Sina, in *al-Qanun fi al-Tibb* (Book I), devoted a section to the "psychic symptoms," namely anger, joy, sorrow, and fear, and showed their effect on the temperament of the body and on the preservation of health. He also divided the movement of the spirit during emotion between expansion and contraction. Miskawayh, in *Tahdhib al-Akhlaq*, presents the emotions as powers of the soul that need to be corrected by reason rather than eradicated. This does not mean identity with Spinoza or Damasio, but it shows that linking emotion to body and mind is old in Islamic thought.
+The view that emotion affects the body was not foreign to Islamic medicine and philosophy. Ibn Sina, in *al-Qanun fi al-Tibb* (Book I), devoted a section to the "psychic symptoms," namely anger, joy, sorrow, and fear, and showed their effect on the temperament of the body and on the preservation of health. He also described the movement of the spirit that accompanies the emotions as directed either outward (as in anger and joy) or inward (as in fear and grief). Miskawayh, in *Tahdhib al-Akhlaq*, presents the emotions as powers of the soul that need to be corrected by reason rather than eradicated. This does not mean identity with Spinoza or Damasio, but it shows that linking emotion to body and mind is old in Islamic thought.
 
 ## Spinoza
 

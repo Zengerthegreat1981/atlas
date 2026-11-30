@@ -41,7 +41,7 @@ The Arab reader came to know logical positivism in the 1950s through Zaki Naguib
 
 ## Limits of the Project and Its Critique
 
-Carnap's programme faced criticism from within the analytic tradition itself. Quine, in "Two Dogmas of Empiricism" (1951), attacked the analytic-synthetic distinction on which Carnap's division between internal and external questions rests, and held that the sensory reduction Carnap sought is an illusion. Thomas Kuhn and other researchers argued that science changes through revolutions in frameworks, which Carnap's conception of a fixed language does not easily accommodate. The verification criterion itself remained exposed to unresolved difficulties, among them that general laws are never finally verified, and that the criterion does not satisfy its own condition. As for Carnap, he gradually softened the criterion to confirmability.
+Carnap's programme faced criticism from within the analytic tradition itself. Quine, in "Two Dogmas of Empiricism" (1951), attacked the analytic-synthetic distinction on which Carnap's division between internal and external questions rests, and held that the sensory reduction Carnap sought is an illusion. Thomas Kuhn's account of scientific revolutions was widely read as a challenge to logical empiricism, although historians such as George Reisch have since stressed affinities between it and Carnap's linguistic frameworks, and Carnap wrote to Kuhn welcoming the work. The verification criterion itself remained exposed to unresolved difficulties, among them that general laws are never finally verified, and that the criterion does not satisfy its own condition. As for Carnap, he gradually softened the criterion to confirmability.
 
 ## What He Contributed
 
@@ -64,7 +64,7 @@ Carnap is considered an important bridge between European logical positivism and
 
 ## Sources
 
-- Zaki Naguib Mahmoud (1953). *The Myth of Metaphysics* [in Arabic]. Cairo: Anglo-Egyptian Bookshop.
+- Zaki Naguib Mahmoud (1953). *The Myth of Metaphysics* [in Arabic]. Cairo: Maktabat al-Nahda al-Misriyya.
 - Carnap, R. (1928). *Der logische Aufbau der Welt*. Berlin: Weltkreis-Verlag.
 - Carnap, R. (1934). *Logische Syntax der Sprache*. Vienna: Springer.
 - Carnap, R. (1947). *Meaning and Necessity*. Chicago: University of Chicago Press.

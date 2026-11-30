@@ -4,6 +4,7 @@ id: "CON-2446"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Concept of Moral Luck"
 en: "Concept of Moral Luck"
 crumb: "Ethics ← Concepts ← Concept of Moral Luck"
@@ -22,7 +23,7 @@ This term was not formulated as such in the theological (*kalam*) or jurispruden
 
 ## Origins of the Concept in Western Philosophy
 
-The term was coined by Bernard Williams and Thomas Nagel in two essays published together in 1976 (*Proceedings of the Aristotelian Society*, Supplementary Volume 50), both entitled "Moral Luck." Williams gave the example of the painter Gauguin, who abandoned his family to devote himself to art in Tahiti. Our final moral judgment on his decision depends partly on his later artistic success, which was not guaranteed at the time he made the choice. Nagel classified moral luck into four types: outcome luck (for example, the difference between a careless driver who hits a child and an equally careless driver who encounters no one); circumstance luck (for example, someone who lived in Nazi Germany and faced a moral test that someone living elsewhere did not face); constitutive luck (the individual's temperament and inherited disposition); and causal luck (the determination of our actions by a chain of causes preceding our existence).
+The term was introduced by Bernard Williams and developed by him and Thomas Nagel in two essays published together in 1976 (*Proceedings of the Aristotelian Society*, Supplementary Volume 50), both entitled "Moral Luck." Williams gave the example of the painter Gauguin, who abandoned his family to devote himself to art in Tahiti. Our final moral judgment on his decision depends partly on his later artistic success, which was not guaranteed at the time he made the choice. Nagel classified moral luck into four types: outcome luck (for example, the difference between a careless driver who hits a child and an equally careless driver who encounters no one); circumstance luck (for example, someone who lived in Nazi Germany and faced a moral test that someone living elsewhere did not face); constitutive luck (the individual's temperament and inherited disposition); and causal luck (the determination of our actions by a chain of causes preceding our existence).
 
 ## The Philosophical Problem and Objections
 

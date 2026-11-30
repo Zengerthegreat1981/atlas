@@ -4,6 +4,7 @@ id: SOC-14433
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Culture
 en: Sociology of Culture
 crumb: Sociology ← Sociology of Culture
@@ -50,8 +51,8 @@ Debates continue over the autonomy of culture, the relative weight of production
 ## Sources
 
 - Durkheim, Emile. *The Elementary Forms of Religious Life*. 1912.
-- Weber, Max. *The Protestant Ethic and the Spirit of Capitalism*. 1905.
-- Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. 1979.
+- Weber, Max. *The Protestant Ethic and the Spirit of Capitalism*. 1904–1905.
+- Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. French original 1979; English translation 1984.
 - Swidler, Ann. "Culture in Action: Symbols and Strategies." *American Sociological Review* 51, no. 2 (1986): 273–286.
 - Lamont, Michele. *Money, Morals, and Manners: The Culture of the French and the American Upper-Middle Class*. 1992.
 - Griswold, Wendy. *Cultures and Societies in a Changing World*. 1994.

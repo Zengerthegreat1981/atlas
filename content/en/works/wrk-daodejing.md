@@ -4,6 +4,7 @@ id: "WRK-0494"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "مبتدئ"
+quality: "unverified"
 title: "Dao De Jing (Tao Te Ching)"
 en: "Dao De Jing (Tao Te Ching)"
 crumb: "Philosophy ← Works ← Dao De Jing (Tao Te Ching)"
@@ -62,7 +63,7 @@ The book takes a critical position toward Confucian virtues in chapter 18: "When
 
 ## Modern Reception and Criticism
 
-The text moved to the West in multiple translations, and popular Orientalism reused it in simplified forms, such as *The Tao of Physics* by Fritjof Capra (1975) and *The Tao of Pooh* by Benjamin Hoff (1982), which turned the Dao into a general spiritual wisdom. Academics have criticized this tendency because it detaches the book from its political context and turns it into a recipe for individual tranquility. Some specialists, among them Harold Roth in *Original Tao* (1999), have also called for reading the text as the product of a practice of breath and spiritual meditation in practical circles, not merely a written philosophy. In Arabic, the specialized scholarly presence has not gone beyond intermediary translations, and direct Arabic study from classical Chinese is still scarce.
+The text moved to the West in multiple translations, and popular Orientalism reused it in simplified forms, such as *The Tao of Physics* by Fritjof Capra (1975) and *The Tao of Pooh* by Benjamin Hoff (1982), which turned the Dao into a general spiritual wisdom. Academics have criticized this tendency because it detaches the book from its political context and turns it into a recipe for individual tranquility. Some specialists, among them Harold Roth in *Original Tao* (1999), have also called for reading the text as the product of a practice of breath and spiritual meditation in practical circles, not merely a written philosophy. In Arabic, many widely read renderings rely on intermediary translations, though direct translations from Chinese exist (such as Mohsen Ferjani's *Kitab al-Tao*), while direct Arabic scholarship from classical Chinese remains scarce.
 
 ## Methodological Caution
 

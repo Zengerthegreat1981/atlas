@@ -4,6 +4,7 @@ id: SOC-14453
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Network Sociology
 en: Network Sociology
 crumb: Sociology ← Branches ← Network Sociology

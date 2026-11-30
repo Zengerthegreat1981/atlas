@@ -4,6 +4,7 @@ id: "WRK-0473"
 type: "عمل / كتاب"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Tractatus Logico-Philosophicus"
 en: "Tractatus Logico-Philosophicus (1921)"
 crumb: "Philosophy ← Works ← Tractatus Logico-Philosophicus"
@@ -30,17 +31,17 @@ gaps: []
 
 # Tractatus Logico-Philosophicus
 
-The only book Wittgenstein published in his lifetime. It was written between 1914 and 1918 during his service in the Austro-Hungarian army, completed in 1918, and its final form reached Russell from the Italian prisoner-of-war camp at Cassino in 1919.
+The only philosophical book Wittgenstein published in his lifetime. It was written between 1914 and 1918 during his service in the Austro-Hungarian army, completed in 1918, and its final form reached Russell from the Italian prisoner-of-war camp at Cassino in 1919.
 
 ## The central thesis
 
-A meaningful proposition is a logical picture (logisches Bild) of reality: it corresponds in its structure to what it depicts, and for this reason it can be true or false. What cannot be pictured in this way, that is, logic itself, ethics, meaning and the metaphysical subject, cannot be said but "shows itself" (zeigt sich). Proposition 7, the shortest in the book: "What we cannot speak about we must pass over in silence." And the propositions of the book itself are described at its end as nonsensical (unsinnig) and as a ladder to be thrown away after one has climbed up it.
+A meaningful proposition is a logical picture (logisches Bild) of reality: it corresponds in its structure to what it depicts, and for this reason it can be true or false. What cannot be pictured in this way, that is, logic itself, ethics, meaning and the metaphysical subject, cannot be said but "shows itself" (zeigt sich). Proposition 7, the last in the book: "What we cannot speak about we must pass over in silence." And the propositions of the book itself are described at its end as nonsensical (unsinnig) and as a ladder to be thrown away after one has climbed up it.
 
 ## The structure of the work
 
 Seven main propositions numbered from 1 to 7, each branching by decimal numbering that indicates logical weight: 2.1 is a comment on 2, and 2.11 a comment on 2.1. Only proposition 7 carries no branching.
 
-- 1: The world is the totality of facts, not of things.
+- 1: The world is everything that is the case (1.1 adds that it is the totality of facts, not of things).
 - 2: What is the case, the fact, is the existence of states of affairs (Sachverhalte), which are combinations of objects (Gegenstände).
 - 3: The logical picture of the facts is the thought (Gedanke).
 - 4: The thought is the significant proposition (Satz).

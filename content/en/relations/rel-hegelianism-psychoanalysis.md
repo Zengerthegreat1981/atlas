@@ -4,6 +4,7 @@ id: "NOD-0003"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Hegelianism and Psychoanalysis: Dialectics of Desire and the Unconscious"
 en: "Hegelianism and Psychoanalysis: Dialectics of Desire and the Unconscious"
 crumb: "Bridges ← Relations ← Hegelianism and Psychoanalysis: Dialectics of Desire and the Unconscious"

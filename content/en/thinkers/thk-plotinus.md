@@ -3,6 +3,7 @@ slug: "thk-plotinus"
 id: "THK-0518"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Plotinus"
 en: "Plotinus"
 crumb: "Philosophy ← Thinkers ← Plotinus"
@@ -30,7 +31,7 @@ A prominent Hellenistic philosopher of Egyptian origin (204–270 CE), born in 2
 
 ## Plotinus in the Arabic Heritage
 
-Plotinus held a special place in Arab-Islamic philosophy, but an indirect one: he reached the Arabs in the form of a text attributed to Aristotle. In the ninth century CE Ibn Na'ima al-Himsi translated into Arabic for al-Kindi the book "The Theology of Aristotle" (or "Rububiyyat Aristatalis"), a summary and commentary on parts of the fourth, fifth and sixth Enneads, with additions of unknown origin. From this the Arabs gave Plotinus the name "the Greek Sage" (al-Shaykh al-Yunani) and attributed his sayings to Aristotle, so that Aristotle's image among them changed through the introduction of the theory of emanation and the transcendent First Principle. Al-Farabi reconciled the views of the "two sages," Plato and Aristotle, in the light of this text; Ibn Sina read it and commented on it; Isma'ili, Sufi and Illuminationist philosophy were influenced by it, and Mulla Sadra al-Shirazi was among its readers. Abd al-Rahman Badawi collected the Arabic texts attributed to Plotinus in his book "Plotinus among the Arabs" and showed that they include a "Letter on Divine Science" and "Sayings of the Greek Sage." The Arabs did not know the Enneads in full, and did not know the name of Plotinus as the author of the text except in later reports.
+Plotinus held a special place in Arab-Islamic philosophy, but an indirect one: he reached the Arabs in the form of a text attributed to Aristotle. In the ninth century CE Ibn Na'ima al-Himsi translated into Arabic for al-Kindi the book "The Theology of Aristotle" (or "Rububiyyat Aristatalis"), a summary and commentary on parts of the fourth, fifth and sixth Enneads, with additions of unknown origin. Fragments derived from the same Arabic version also circulated as sayings of "the Greek Sage" (al-Shaykh al-Yunani), while the Theology itself passed under Aristotle's name, so that Aristotle's image among them changed through the introduction of the theory of emanation and the transcendent First Principle. Al-Farabi reconciled the views of the "two sages," Plato and Aristotle, in the light of this text; Ibn Sina read it and commented on it; Isma'ili, Sufi and Illuminationist philosophy were influenced by it, and Mulla Sadra al-Shirazi was among its readers. Abd al-Rahman Badawi collected the Arabic texts attributed to Plotinus in his book "Plotinus among the Arabs" and showed that they include a "Letter on Divine Science" and "Sayings of the Greek Sage." The Arabs did not know the Enneads in full, and did not know the name of Plotinus as the author of the text except in later reports.
 
 ## Life and Context
 
@@ -49,7 +50,7 @@ His most important theses:
 
 ## Emanation and Return
 
-Plotinus describes the procession of beings from the One not as creation in time nor by will, but as a necessary emanation resembling the flow of light from the sun: the One does not change or diminish by what flows from it, so Intellect flows from it, which contemplates the One and becomes multiple through the Forms, and from Intellect flows Soul, which governs the sensible world. Then every rank turns toward its principle with longing and return (epistrophe), so every being is formed in proportion to its contemplation of what is above it. In this conception matter is the lowest degree, an absence of form and of the Good rather than an independent evil principle, and evil is a deficiency in the soul's aspiring toward its origin. His biography records that Porphyry testified that he attained union with the One four times in the years in which he knew him.
+Plotinus describes the procession of beings from the One not as creation in time nor by will, but as a necessary emanation resembling the flow of light from the sun: the One does not change or diminish by what flows from it, so Intellect flows from it, which contemplates the One and becomes multiple through the Forms, and from Intellect flows Soul, which governs the sensible world. Then every rank turns toward its principle with longing and return (epistrophe), so every being is formed in proportion to its contemplation of what is above it. In this conception matter is the lowest degree, a complete privation of form and of the Good; Plotinus treats it as the primary source of evil, which shows itself in the soul's wickedness, although, as non-being, matter is not an independent power rivalling the Good. His biography records that Porphyry testified that he attained union with the One four times in the years in which he knew him.
 
 ## His Place in the Current
 

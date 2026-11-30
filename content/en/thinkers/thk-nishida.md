@@ -31,7 +31,7 @@ A leading modern Japanese philosopher, the central founding figure of the "Kyoto
 
 ## Biography and Formation
 
-Kitaro Nishida was born in 1870 in a village near Kanazawa in Ishikawa Prefecture, and studied philosophy at Tokyo Imperial University. He then taught at the Gakushuin school in Tokyo and from there moved to Kyoto University as professor of philosophy from 1910, where he remained until his retirement in 1928. In his youth he practiced Zen meditation in the temples of Kyoto, so his philosophy came out of an attempt to connect this experience with the language of the European philosophy he had received. He died in June 1945, weeks before Japan's surrender.
+Kitaro Nishida was born in 1870 in a village near Kanazawa in Ishikawa Prefecture, and studied philosophy at Tokyo Imperial University. He then taught at the Gakushuin school in Tokyo and from there moved to Kyoto Imperial University in 1910, becoming professor of philosophy there in 1914; he remained until his retirement in 1928. In his youth he practiced Zen meditation in the temples of Kyoto, so his philosophy came out of an attempt to connect this experience with the language of the European philosophy he had received. He died in June 1945, weeks before Japan's surrender.
 
 ## What He Gave
 
@@ -47,7 +47,7 @@ He is often regarded as the most important modern Japanese philosopher, cited by
 
 ## Reception and Criticism
 
-Nishida influenced his students Nishitani, Tanabe, and Miki, and Western studies of Japanese philosophy. He is usually criticized because his language is dense and closer to esoteric discourse, and because the influence of Zen leads some to see his project as more religious than philosophical. In the war years his political writings, especially a text on the "principle of the new world order" (1943), took part in the controversy over the Kyoto School's position on Japanese nationalism and imperialism, a controversy that remains open between those who read his texts as veiled opposition and those who see them as complicit.
+Nishida influenced his younger colleague Tanabe, his students Nishitani and Miki, and Western studies of Japanese philosophy. He is usually criticized because his language is dense and closer to esoteric discourse, and because the influence of Zen leads some to see his project as more religious than philosophical. In the war years his political writings, especially a text on the "principle of the new world order" (1943), took part in the controversy over the Kyoto School's position on Japanese nationalism and imperialism, a controversy that remains open between those who read his texts as veiled opposition and those who see them as complicit.
 
 ## Stages of Thought and the Kyoto School
 
@@ -57,7 +57,7 @@ Around him in Kyoto a circle of students and colleagues formed, among them Hajim
 
 ## Absolute Nothingness and Religion
 
-In his last writings Nishida tied the idea of absolute nothingness to the religious question, holding that the relation between the human being and the Absolute is neither a relation between two separate beings nor a total dissolution, but an "inverse correspondence": the human being is realized to the degree that he empties himself, and the Absolute manifests to the degree that it is embodied in the concrete individual. He cites the saying of the Zen master Daito Kokushi that human beings and the Buddha have been separated for thousands of years yet are not separated for a moment. In this way Nishida offers a philosophical formula for what may be called unity in difference, the formula his students would deepen in studies of the philosophy of religion.
+In his last writings Nishida tied the idea of absolute nothingness to the religious question, holding that the relation between the human being and the Absolute is neither a relation between two separate beings nor a total dissolution, but an "inverse correspondence": the human being is realized to the degree that he empties himself, and the Absolute manifests to the degree that it is embodied in the concrete individual. He cites the saying of the Zen master Daito Kokushi that human beings and the Buddha have been separated for countless aeons (kalpas) yet are not separated for a moment. In this way Nishida offers a philosophical formula for what may be called unity in difference, the formula his students would deepen in studies of the philosophy of religion.
 
 ## Limits
 

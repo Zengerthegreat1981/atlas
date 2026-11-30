@@ -4,6 +4,7 @@ id: "REL-0164"
 type: "علاقة بين مدرستين"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Confucian Self-Cultivation and Bowen Family Systems Therapy"
 en: "Confucian Self-Cultivation and Bowen Family Systems Therapy"
 crumb: "Bridges ← Relations ← Confucian Self-Cultivation and Bowen Family Systems Therapy"
@@ -28,7 +29,7 @@ The Arabic term *tazkiyah* (purification of the soul) points to a similar meanin
 
 ## Self-Cultivation in Confucius
 
-Confucianism makes self-cultivation (*xiushen*, 修身) the first step in a sequence that ends with peace in the world, as in the *Great Learning* (Daxue): cultivate the self, then order the family (*qijia*, 齊家), then govern the state, then bring peace to the world. The self is not cultivated in isolation but by performing its relational roles: filial piety, brotherhood, and loyalty. Tu Wei-ming, in *Confucian Thought: Selfhood as Creative Transformation* (1985), studied how the Confucian self is a process of opening onto circles of relationships rather than an independent atom.
+Confucianism makes self-cultivation (*xiushen*, 修身) the root of a sequence that ends with peace in the world, as in the *Great Learning* (Daxue): after investigating things, extending knowledge, making the intentions sincere, and rectifying the mind, one cultivates the self, then orders the family (*qijia*, 齊家), then governs the state, then brings peace to the world. The self is not cultivated in isolation but by performing its relational roles: filial piety, brotherhood, and loyalty. Tu Wei-ming, in *Confucian Thought: Selfhood as Creative Transformation* (1985), studied how the Confucian self is a process of opening onto circles of relationships rather than an independent atom.
 
 ## Differentiation of Self in Bowen
 

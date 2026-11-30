@@ -4,6 +4,7 @@ id: "WRK-0714"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Incoherence of the Philosophers by Abu Hamid al-Ghazali"
 en: "The Incoherence of the Philosophers (Tahafut al-Falasifa)"
 crumb: "Philosophy ← Works ← The Incoherence of the Philosophers"
@@ -36,7 +37,7 @@ A methodological introduction declaring the aim (showing the incoherence of the 
 
 ## Historical context (manuscript and editions)
 
-It was composed in Baghdad in about 488 AH/1095 CE, in the last period of al-Ghazali's teaching at the Nizamiyya and shortly before his well-known spiritual crisis and withdrawal. It represents the culmination of his critical project against the philosophy of the Muslim Peripatetics (al-Farabi and Ibn Sina especially), after he had presented their views faithfully in his earlier book *Maqasid al-Falasifa*. It circulated in manuscripts and later printed editions in various forms, and there are several modern editions, the best known of which are Maurice Bouyges's edition in Beirut in 1927 and Sulayman Dunya's edition in Cairo.
+It was composed in Baghdad in about 488 AH/1095 CE, in the last period of al-Ghazali's teaching at the Nizamiyya and shortly before his well-known spiritual crisis and withdrawal. It represents the culmination of his critical project against the philosophy of the Muslim Peripatetics (al-Farabi and Ibn Sina especially), and is linked to his book *Maqasid al-Falasifa*, a loosely adapted Arabic rendering of Ibn Sina's philosophy that was long read as a preparatory study for this work, a view recent scholarship rejects. It circulated in manuscripts and later printed editions in various forms, and there are several modern editions, the best known of which are Maurice Bouyges's edition in Beirut in 1927 and Sulayman Dunya's edition in Cairo.
 
 ## Reception and criticism
 
@@ -52,7 +53,7 @@ Al-Ghazali prefaces the work with four introductions that define what he wants, 
 
 ## Eternity, God's attributes and His knowledge
 
-In the first four questions he presents the philosophers' proofs of the eternity of the world, among them that the eternal divine will necessitates an eternal effect, and he replies that the will specifies the time from among similar times, and that action is from will and not from necessitation. In the thirteenth question he presents the question of God's knowledge of particulars: it was attributed to Ibn Sina that God knows particulars in a universal way, and al-Ghazali holds that this comes down to denying God's knowledge of what happens, and says that knowledge relates to the known even if it changes. Ibn Rushd, however, claims in his reply that Ibn Sina's position is not to be understood so. Between these two questions he criticizes the philosophers on the proof of the Maker, on the denial of attributes, and on the claim that God has no quiddity other than existence.
+In the first two questions he takes up the philosophers' claims that the world is eternal in the past and everlasting, presenting in the first their proofs of its eternity, among them that the eternal divine will necessitates an eternal effect, and he replies that the will specifies the time from among similar times, and that action is from will and not from necessitation. In the thirteenth question he presents the question of God's knowledge of particulars: it was attributed to Ibn Sina that God knows particulars in a universal way, and al-Ghazali holds that this comes down to denying God's knowledge of what happens, and says that knowledge relates to the known even if it changes. Ibn Rushd, however, claims in his reply that Ibn Sina's position is not to be understood so. Between these two questions he criticizes the philosophers on the proof of the Maker, on the denial of attributes, and on the claim that God has no quiddity other than existence.
 
 ## Causation and the miracle
 
@@ -69,7 +70,7 @@ Scholars point out that al-Ghazali sometimes presents the philosophical proofs i
 ## Sources
 
 - al-Ghazali, Abu Hamid. *Tahafut al-Falasifa*. Edited by Maurice Bouyges. Beirut: Catholic Press, 1927.
-- al-Ghazali, Abu Hamid. *Tahafut al-Falasifa*. Edited by Sulayman Dunya. Cairo: Dar al-Ma'arif, 1947.
+- al-Ghazali, Abu Hamid. *Tahafut al-Falasifa*. Edited by Sulayman Dunya. Cairo: Dar Ihya' al-Kutub al-'Arabiyya, 1947 (later ed. Cairo: Dar al-Ma'arif, 1955).
 - Ibn Rushd (Averroes). *Tahafut al-Tahafut (The Incoherence of the Incoherence)*. Translated by Simon van den Bergh. 2 vols. London: Luzac & Co., 1954.
 - Marmura, Michael E. (trans.). *Al-Ghazali, The Incoherence of the Philosophers*. Provo: Brigham Young University Press, 1997.
 - Griffel, Frank. *Al-Ghazali's Philosophical Theology*. Oxford: Oxford University Press, 2009.

@@ -30,7 +30,7 @@ Quasi-realism faces what is known as the "Frege-Geach problem," which asks: how 
 
 ## Illustrative Example
 
-When a speaker says, "Enslaving human beings may have been socially accepted in the past, but it was nonetheless a real wrong," quasi-realism seeks to explain how this statement can be "true" in a strong sense resembling objective truth, even though its philosophical root is nothing more than a general attitude of disapproval shared by most people today.
+When a speaker says, "Enslaving human beings may have been socially accepted in the past, but it was nonetheless a real wrong," quasi-realism seeks to explain how this statement can be "true" in a strong sense resembling objective truth, even though its philosophical root is nothing more than the speaker's own attitude of disapproval.
 
 ## Sources
 

@@ -4,6 +4,7 @@ id: SOC-14454
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Goffmanian Microsociology"
 en: Goffmanian Microsociology
 crumb: Sociology ← Goffmanian Microsociology

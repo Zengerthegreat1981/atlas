@@ -4,6 +4,7 @@ id: "WRK-0213"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Existential Psychotherapy: The Four Ultimate Concerns"
 en: "Existential Psychotherapy"
 crumb: "Existential Philosophy ← Works ← Existential Psychotherapy"

@@ -4,6 +4,7 @@ id: "REL-0138"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Philosophical Phenomenology and Existential Psychotherapy: From Husserl to Binswanger and Boss"
 en: "Philosophical Phenomenology and Existential Psychotherapy: From Husserl to Binswanger and Boss"
 crumb: "Bridges ← Relations ← Philosophical Phenomenology and Existential Psychotherapy: From Husserl to Binswanger and Boss"

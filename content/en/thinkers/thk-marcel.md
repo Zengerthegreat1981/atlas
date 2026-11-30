@@ -4,6 +4,7 @@ id: "THK-0305"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Gabriel Marcel"
 en: "Gabriel Marcel"
 crumb: "Existential Philosophy ← People ← Gabriel Marcel"
@@ -61,7 +62,7 @@ The limits are real. Marcel wrote in journals and scattered reflections, not in 
 - Marcel, Gabriel. *Being and Having*. Paris: Aubier, 1935.
 - Marcel, Gabriel. *Homo Viator: Prolegomena to a Metaphysics of Hope*. Paris: Aubier, 1944.
 - Marcel, Gabriel. *The Mystery of Being*. Paris: Aubier, 1951.
-- Badawi, Abd al-Rahman. *Studies in Existential Philosophy*. Cairo: Nahda Misr Library, 1961.
+- Badawi, Abd al-Rahman. *Studies in Existential Philosophy*. Cairo: Maktabat al-Nahda al-Misriyya, 1961.
 - Gallagher, Kenneth T. *The Philosophy of Gabriel Marcel*. New York: Fordham University Press, 1962.
 - Schilpp, Paul Arthur, and Lewis Edwin Hahn, eds. *The Philosophy of Gabriel Marcel*. La Salle: Open Court, 1984.
 - Treanor, Brian. *Aspects of Alterity: Levinas, Marcel, and the Contemporary Debate*. New York: Fordham University Press, 2006.

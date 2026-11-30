@@ -4,6 +4,7 @@ id: "WRK-0476"
 type: "عمل / مقالة"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Two Dogmas of Empiricism"
 en: "Two Dogmas of Empiricism (1951)"
 crumb: "Philosophy ← Works ← Two Dogmas of Empiricism"
@@ -35,7 +36,7 @@ Quine's alternative to reductionism is confirmation holism: our scientific propo
 
 ## The Structure of the Work
 
-A short, tightly built essay that proceeds in six sections: the background of analyticity, then definition, then interchangeability, then semantical rules, then the verification theory and reductionism, and finally a sixth section titled "Empiricism without the Dogmas" that presents the alternative of confirmational holism. In the early sections Quine uses familiar examples, such as our saying that "all bachelors are unmarried," where truth seems to be by meaning alone, and then shows that the synonymy of "bachelor" and "unmarried man" requires a criterion of synonymy that does not depend on analyticity. He ends with a famous image: science as a field of force that touches experience only at its edges, and no result compels any particular proposition to be revised.
+A short, tightly built essay that proceeds in six sections: the background of analyticity, then definition, then interchangeability, then semantical rules, then the verification theory and reductionism, and finally a sixth section titled "Empiricism without the Dogmas" that presents the alternative of confirmational holism. In the early sections Quine uses familiar examples, such as our saying that "all bachelors are unmarried," where truth seems to be by meaning alone, and then shows that the synonymy of "bachelor" and "unmarried man" requires a criterion of synonymy that does not depend on analyticity. His final section opens with a famous image: science as a field of force that touches experience only at its edges, and no result compels any particular proposition to be revised.
 
 ## The Historical Context of Publication
 

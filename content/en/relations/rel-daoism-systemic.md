@@ -4,6 +4,7 @@ id: "REL-0129"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Philosophical Daoism and Systemic/Family Therapy: From Wu-wei to Circularity"
 en: "Philosophical Daoism and Systemic/Family Therapy: From Wu-wei to Circularity"
 crumb: "Bridges ← Relations ← Philosophical Daoism and Systemic/Family Therapy: From Wu-wei to Circularity"

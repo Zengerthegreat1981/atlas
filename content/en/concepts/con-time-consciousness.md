@@ -4,6 +4,7 @@ id: "CON-1298"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Time-Consciousness: The Present That Holds Past and Future"
 en: "Time-Consciousness: The Present That Holds Past and Future"
 crumb: "Bridges ← Concepts ← Time-Consciousness: The Present That Holds Past and Future"

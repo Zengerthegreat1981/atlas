@@ -4,6 +4,7 @@ id: SOC-14442
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Migration and Diaspora
 en: Migration and Diaspora
 crumb: Sociology ← Migration and Diaspora

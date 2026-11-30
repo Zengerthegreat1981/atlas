@@ -25,7 +25,7 @@ gaps: []
 
 # Deontological Ethics
 
-Deontological ethics is a current in moral philosophy holding that whether an act is right or wrong is determined by the properties of the act itself (whether it conforms to a duty or a correct rule), not by its consequences. This contrasts with utilitarianism and consequentialism, which judge an act by its outcome. The name derives from the Greek *deon* (duty); the term "deontological" entered English moral philosophy through C. D. Broad's *Five Types of Ethical Theory* (1930).
+Deontological ethics is a current in moral philosophy holding that whether an act is right or wrong is determined by the properties of the act itself (whether it conforms to a duty or a correct rule), not by its consequences. This contrasts with utilitarianism and consequentialism, which judge an act by its outcome. The name derives from the Greek *deon* (duty); Jeremy Bentham had already coined "deontology" in English in a different sense, and "deontological" acquired its modern meaning through C. D. Broad's *Five Types of Ethical Theory* (1930).
 
 ## Intellectual Foundations
 

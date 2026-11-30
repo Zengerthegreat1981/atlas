@@ -4,6 +4,7 @@ id: "WRK-0655"
 type: "عمل / كتاب"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "On the Genealogy of Morals by Friedrich Nietzsche"
 en: "On The Genealogy Of Morals Nietzsche"
 crumb: "Philosophy ← Works ← On the Genealogy of Morals by Friedrich Nietzsche"
@@ -40,7 +41,7 @@ Nietzsche wrote the book in the summer of 1887 and it was published in Leipzig b
 
 ## Editions
 
-The standard critical edition of the German text is the Colli–Montinari edition (*Kritische Gesamtausgabe*, from 1967, and the paperback *Kritische Studienausgabe*, 1980, in which the *Genealogy* appears in volume 5). A widely used English translation is Walter Kaufmann's (1967).
+The standard critical edition of the German text is the Colli–Montinari edition (*Kritische Gesamtausgabe*, from 1967, and the paperback *Kritische Studienausgabe*, 1980, in which the *Genealogy* appears in volume 5). A widely used English translation is Walter Kaufmann and R. J. Hollingdale's (1967).
 
 ## Reception and influence
 
@@ -57,7 +58,7 @@ Historians fault Nietzsche for weak historical and philological accuracy: his de
 ## Sources
 
 - Nietzsche, F. *Zur Genealogie der Moral: Eine Streitschrift*. Leipzig: C. G. Naumann, 1887.
-- Kaufmann, W. (trans. & ed.). *On the Genealogy of Morals and Ecce Homo*. New York: Vintage Books, 1967.
+- Kaufmann, W. (trans. & ed.) & Hollingdale, R. J. (trans.). *On the Genealogy of Morals and Ecce Homo*. New York: Vintage Books, 1967.
 - Foucault, Michel. "Nietzsche, la généalogie, l'histoire", in: *Hommage à Jean Hyppolite*. Paris: Presses Universitaires de France, 1971.
 - Nietzsche, F. *Kritische Studienausgabe*. Edited by Giorgio Colli and Mazzino Montinari. Berlin: de Gruyter, 1980 (vol. 5).
 - Leiter, Brian. *Nietzsche on Morality*. London: Routledge, 2002.

@@ -30,7 +30,7 @@ Jean-Paul Sartre (1905–1980) was a leading figure of existential philosophy wh
 
 ## Life and Career
 
-Sartre was born in Paris on 21 June 1905. His father, a naval officer, died the following year, and he grew up in the house of his maternal grandfather, Charles Schweitzer, reading the great books in his library from childhood. He entered the École Normale Supérieure in 1924 and passed the agrégation in 1929, ranked first; Simone de Beauvoir came second, beginning an intellectual and personal partnership that lasted until his death. He taught in Le Havre, spent a year in Berlin (1933–1934) studying Husserl, and was mobilised in the Second World War, captured in 1940 and released in 1941. After the Liberation he founded the journal *Les Temps Modernes* (1945), campaigned against colonialism, supported the Algerian revolution, and wrote the preface to Frantz Fanon's *The Wretched of the Earth* (1961). He visited Egypt with Beauvoir in the spring of 1967, shortly before the June War. He died in Paris on 15 April 1980, and tens of thousands followed his funeral procession.
+Sartre was born in Paris on 21 June 1905. His father, a naval officer, died the following year, and he grew up in the house of his maternal grandfather, Charles Schweitzer, reading the great books in his library from childhood. He entered the École Normale Supérieure in 1924 and passed the agrégation in 1929, ranked first; Simone de Beauvoir came second, beginning an intellectual and personal partnership that lasted until his death. He taught in Le Havre, spent a year in Berlin (1933–1934) studying Husserl, and was mobilised in the Second World War, captured in 1940 and released in 1941. After the Liberation he founded the journal *Les Temps Modernes* (1945), campaigned against colonialism, supported the Algerian revolution, and wrote the preface to Frantz Fanon's *The Wretched of the Earth* (1961). He visited Egypt with Beauvoir in February and March 1967, a few months before the June War. He died in Paris on 15 April 1980, and tens of thousands followed his funeral procession.
 
 ## Existence Precedes Essence
 
@@ -50,7 +50,7 @@ After the war Sartre moved from an ontology of individual freedom to an analysis
 
 ## Influence and Critique
 
-Sartre's influence in the Arab world was enormous: in the 1950s and 1960s the Beirut journal *Al-Adab*, founded by Suhayl Idris in 1953, made "commitment" its slogan, drawn from Sartre, and Abd al-Rahman Badawi introduced existential philosophy to Arabic readers and translated *Being and Nothingness*. Writers and critics such as Mahmoud Amin al-Alim and Georges Tarabishi were marked by it, while others attacked it as an individualism unsuited to the causes of liberation.
+Sartre's influence in the Arab world was enormous: in the 1950s and 1960s the Beirut journal *Al-Adab*, founded by Suhayl Idris in 1953, made "commitment" its slogan, drawn from Sartre, and Abd al-Rahman Badawi introduced existential philosophy to Arabic readers and translated *Being and Nothingness*. Writers such as Georges Tarabishi were marked by it, while others, among them the Marxist critic Mahmoud Amin al-Alim in the 1950s, attacked its individualism as unsuited to the causes of liberation.
 
 The criticisms run deep. Merleau-Ponty argued that his freedom ignores the weight of the body and history; the structuralists, Lévi-Strauss among them, charged that the centrality of the conscious self ignores structures; and his formula of freedom is close to absolute, so that carrying it into the clinic without the cautions of Beauvoir can produce blame rather than liberation. Ronald Laing, however, was influenced by him in reading psychosis as a response to a relational situation rather than a mere symptom. What survives is a vocabulary — bad faith, the gaze, being condemned to be free — that still shapes how people, in and out of therapy, talk about freedom, shame, and responsibility.
 
@@ -67,7 +67,7 @@ The criticisms run deep. Merleau-Ponty argued that his freedom ignores the weigh
 
 - Sartre, Jean-Paul. *Being and Nothingness*. Paris: Gallimard, 1943.
 - Sartre, Jean-Paul. *Nausea*. Paris: Gallimard, 1938.
-- Sartre, Jean-Paul. *Huis clos*. Paris: Gallimard, 1944.
+- Sartre, Jean-Paul. *Huis clos*. Paris: Gallimard, 1945.
 - Sartre, Jean-Paul. *Existentialism Is a Humanism*. Paris: Nagel, 1946.
 - Sartre, Jean-Paul. *Critique of Dialectical Reason*. Paris: Gallimard, 1960.
 - Cohen-Solal, Annie. *Sartre: A Life*. New York: Pantheon Books, 1987.

@@ -4,6 +4,7 @@ id: SOC-14415
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Military Sociology
 en: Military Sociology
 crumb: Sociology ← Military Sociology

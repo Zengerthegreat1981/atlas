@@ -25,7 +25,7 @@ Willard Van Orman Quine (1908–2000) was an American philosopher and mathematic
 
 ## Life and Intellectual Formation
 
-Quine was born on June 25, 1908 in Akron, Ohio. He studied mathematics and philosophy at Oberlin College, completing his doctorate at Harvard in 1932 under the supervision of Alfred North Whitehead. Awarded a Sheldon Traveling Fellowship (1932–1933), Quine traveled to Europe, where he attended meetings of the Vienna Circle in Austria, met Polish logicians Alfred Tarski, Stanisław Leśniewski, and Jan Łukasiewicz in Warsaw, and spent several formative months in Prague with Rudolf Carnap, who became his lifelong friend and chief intellectual interlocutor.
+Quine was born on June 25, 1908 in Akron, Ohio. He studied mathematics and philosophy at Oberlin College, completing his doctorate at Harvard in 1932 under the supervision of Alfred North Whitehead. Awarded a Sheldon Traveling Fellowship (1932–1933), Quine traveled to Europe, where he attended meetings of the Vienna Circle in Austria, met Polish logicians Alfred Tarski, Stanisław Leśniewski, and Jan Łukasiewicz in Warsaw, and spent several formative weeks in Prague with Rudolf Carnap, who became his lifelong friend and chief intellectual interlocutor.
 
 Quine joined the Harvard faculty in 1936, becoming Edgar Pierce Professor of Philosophy in 1956 and teaching until his retirement in 1978. In mathematical logic, he developed New Foundations (NF) and Mathematical Logic (ML), publishing *A System of Logistic* (1934) and *Mathematical Logic* (1940). He died in Boston on December 25, 2000.
 

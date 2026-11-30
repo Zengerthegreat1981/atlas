@@ -8,7 +8,7 @@ EN counts come from `check_en_release.py`; AR counts are an inventory of existin
 | psychology | 309 | 0 | 0 | 309 | 3522 | source review + close drafts |
 | philosophy | 323 | 0 | 0 | 323 | 2846 | source review + close drafts |
 | sociology | 440 | 0 | 0 | 440 | 1262 | source review + close drafts |
-| anthropology | 446 | 0 | 0 | 446 | 1201 | source review + close drafts |
+| anthropology | 446 | 0 | 0 | 446 | 1186 | source review + close drafts |
 | linguistics | 158 | 0 | 0 | 158 | 1200 | source review + close drafts |
 | political-economy | 161 | 0 | 0 | 161 | 1101 | source review + close drafts |
 | historiography | 221 | 0 | 0 | 221 | 1007 | source review + close drafts |

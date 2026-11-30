@@ -4,6 +4,7 @@ id: "WRK-10062"
 type: "عمل / كتاب"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "Deep Ecology"
 en: "Deep Ecology"
 crumb: "Ethics ← Works ← Deep Ecology"
@@ -20,7 +21,7 @@ gaps: []
 
 The Norwegian philosopher Arne Naess coined the term "Deep Ecology" for the first time in his seminal article "The Shallow and the Deep, Long-Range Ecology Movement: A Summary" (1973). In it he distinguished between two currents in environmental thought. "Shallow ecology" fights pollution and the depletion of resources because they harm human health, welfare, and economic interests; it is conservation for the sake of humans. "Deep ecology," by contrast, rejects this "anthropocentrism" (Anthropocentrism) at its root. It proceeds from a metaphysical-ethical premise: living beings and entire ecological systems have intrinsic value (Intrinsic Value) independent of any utility to humans, and the human being is not the master of nature but one part of the wider cosmic web of life, not superior in worth to the rest of creation.
 
-Naess did not present deep ecology as a single closed ethical theory, but as a flexible general "platform" (Platform) of principles that can be derived from different philosophical or religious foundations (Buddhist, Christian mystical, Spinozist, or purely secular). All of these converge on an eight-point platform that he formulated with the American philosopher George Sessions in 1984 (published in Devall and Sessions, 1985). The most important of them are: that the flourishing of human and non-human life has value in itself, regardless of its usefulness to humans; that the diversity and richness of life forms are values in themselves; that humans have no right to reduce this diversity except to meet vital needs; and that the flourishing of human and non-human life requires a substantial decline in population and in excessive economic growth.
+Naess did not present deep ecology as a single closed ethical theory, but as a flexible general "platform" (Platform) of principles that can be derived from different philosophical or religious foundations (Buddhist, Christian mystical, Spinozist, or purely secular). All of these converge on an eight-point platform that he formulated with the American philosopher George Sessions in 1984 (published in Devall and Sessions, 1985). The most important of them are: that the flourishing of human and non-human life has value in itself, regardless of its usefulness to humans; that the diversity and richness of life forms are values in themselves; that humans have no right to reduce this diversity except to meet vital needs; and that the flourishing of human life and cultures is compatible with a substantially smaller human population, while the flourishing of non-human life requires a smaller human population. Further points call for changes to basic economic, technological and ideological structures and for valuing quality of life over an ever higher standard of living.
 
 ## The "Greater Ecological Self" and Self-Realization
 

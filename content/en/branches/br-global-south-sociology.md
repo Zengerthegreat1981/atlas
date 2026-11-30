@@ -4,6 +4,7 @@ id: SOC-14407
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Global South Sociology
 en: Global South Sociology
 crumb: Sociology ← Global South Sociology

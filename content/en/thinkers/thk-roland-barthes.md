@@ -4,6 +4,7 @@ id: "THK-2499"
 type: "مفكر"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Roland Barthes"
 en: "Roland Barthes"
 crumb: "Bridges ← Thinkers ← Roland Barthes"
@@ -40,7 +41,7 @@ Barthes was one of the pillars of **structuralism** and then one of the first to
 
 ## Life and Career
 
-Roland Barthes was born in Cherbourg on 12 November 1915. His father, a naval officer, was killed in a naval engagement in 1916 when Barthes was a baby, and he grew up with his mother Henriette, who remained the centre of his emotional life. In his youth he contracted tuberculosis, which disrupted his conventional university career. He worked as a teacher abroad (in Romania and Egypt) before turning to criticism. His first book, *Writing Degree Zero* (1953), was an attempt to describe a neutral writing that carries no style or commitment. He then published *Elements of Semiology* (1964-65), *The Fashion System* (1967), and *Empire of Signs* (1970), about Japan, and in 1976 he took up the chair of literary semiology at the Collège de France. He died on 26 March 1980, a month after being struck by a van in Paris.
+Roland Barthes was born in Cherbourg on 12 November 1915. His father, a naval officer, was killed in a naval engagement in 1916 when Barthes was a baby, and he grew up with his mother Henriette, who remained the centre of his emotional life. In his youth he contracted tuberculosis, which disrupted his conventional university career. He worked as a teacher abroad (in Romania and Egypt) before turning to criticism. His first book, *Writing Degree Zero* (1953), was an attempt to describe a neutral writing that carries no style or commitment. He then published *Elements of Semiology* (1964-65), *The Fashion System* (1967), and *Empire of Signs* (1970), about Japan, and in 1977 he took up the chair of literary semiology at the Collège de France. He died on 26 March 1980, a month after being struck by a van in Paris.
 
 ## Text and Author in the Arab Heritage
 
@@ -48,7 +49,7 @@ The idea of "the death of the author" carries a paradox when read alongside clas
 
 ## Criticism and Reception
 
-Barthes faced resistance from the start. Raymond Picard attacked him in *New Criticism or New Fraud?* (1965), and Barthes replied in *Criticism and Truth* (1966) that criticism has the right to state multiple meanings. Michel Foucault, in "What Is an Author?" (1969), argued that the death of the author is not enough, and that analysis must study the function of the author in discourse. Seán Burke, in *The Death and Return of the Author* (Edinburgh University Press, 1992), criticized the outright abolition of intention. A standing objection to *Mythologies* is that it analyzes cleverly but assumes that the critical reader stands outside the myth. Louis-Jean Calvet, in *Roland Barthes: A Biography* (1990), and the more recent study by Tiphaine Samoyault (Seuil, 2015), present a life story that shows how his personal life intersected with his theories.
+Barthes faced resistance from the start. Raymond Picard attacked him in *New Criticism or New Fraud?* (1965), and Barthes replied in *Criticism and Truth* (1966) that criticism has the right to state multiple meanings. Michel Foucault, in "What Is an Author?" (1969), argued that the death of the author is not enough, and that analysis must study the function of the author in discourse. Seán Burke, in *The Death and Return of the Author* (Edinburgh University Press, 1992), criticized the outright abolition of intention. A standing objection to *Mythologies* is that it analyzes cleverly but assumes that the critical reader stands outside the myth. Louis-Jean Calvet, in *Roland Barthes: A Biography* (French original 1990; English translation 1994), and the more recent study by Tiphaine Samoyault (Seuil, 2015), present a life story that shows how his personal life intersected with his theories.
 
 ## Major Works
 

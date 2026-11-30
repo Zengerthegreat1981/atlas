@@ -1,0 +1,8 @@
+thk-lwittgenstein: confirmed [Stanford Encyclopedia of Philosophy - Ludwig Wittgenstein; National Library of Tunisia - Risala mantiqiyya falsafiyya; Cambridge University Press - Philosophical Investigations]
+thk-macintyre: confirmed [University of Notre Dame - In Memoriam: Alasdair MacIntyre; The Guardian - Alasdair MacIntyre obituary; Stanford Encyclopedia of Philosophy - Alasdair MacIntyre]
+thk-mahavira: confirmed [Encyclopaedia Britannica - Mahavira; Routledge - The Jains (Paul Dundas); University of California Press - The Jaina Path of Purification (Padmanabh S. Jaini)]
+thk-marcel: confirmed [Stanford Encyclopedia of Philosophy - Gabriel Marcel; Académie française - Gabriel Marcel; Friedenspreis des Deutschen Buchhandels - Gabriel Marcel 1964]
+thk-marcus-aurelius: confirmed [Encyclopaedia Britannica - Marcus Aurelius; Harvard University Press - The Inner Citadel (Pierre Hadot); Stanford Encyclopedia of Philosophy - Marcus Aurelius]
+thk-mbuber: confirmed [Stanford Encyclopedia of Philosophy - Martin Buber; Encyclopaedia Britannica - Martin Buber; Yale University Press - Martin Buber: A Life of Faith and Dissent]
+thk-mencius: confirmed [Stanford Encyclopedia of Philosophy - Mencius; Harvard University Press - The Sage Learning of Liu Zhi; Hackett Publishing - Mengzi (Bryan W. Van Norden)]
+thk-merleau-ponty: confirmed [Stanford Encyclopedia of Philosophy - Maurice Merleau-Ponty; Routledge - Merleau-Ponty (Taylor Carman); Routledge - Phenomenology of Perception (trans. Donald A. Landes)]

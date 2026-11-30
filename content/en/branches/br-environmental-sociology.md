@@ -4,6 +4,7 @@ id: SOC-14425
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Environmental Sociology
 en: Environmental Sociology
 crumb: Sociology ← Environmental Sociology

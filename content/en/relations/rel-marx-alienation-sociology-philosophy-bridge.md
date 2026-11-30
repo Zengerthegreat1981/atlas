@@ -4,6 +4,7 @@ id: "REL-1030"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Marxian Alienation: From Philosophical Concept to Sociological Class-Conflict Theory"
 en: "Marxian Alienation: From Philosophical Concept to Sociological Class-Conflict Theory"
 crumb: "Bridges ← Relations ← Marxian Alienation: Between the Two Fields"

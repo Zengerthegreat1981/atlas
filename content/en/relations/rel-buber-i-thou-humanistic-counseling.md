@@ -23,7 +23,7 @@ In *I and Thou* (*Ich und Du*, 1923), Martin Buber set out a fundamental distinc
 
 ## The Dialogue with Rogers
 
-Buber met Carl Rogers, the originator of client-centered therapy, in a public dialogue at the University of Michigan in Ann Arbor in April 1957, moderated by Maurice Friedman. The text was later published within Friedman's book *The Knowledge of Man* (1965). Buber's essay "Distance and Relation," on the I-Thou relation and its bearing on psychotherapy, had appeared in the journal *Psychiatry* in 1957. This encounter is among the most famous dialogues between a philosopher and a therapist.
+Buber met Carl Rogers, the originator of client-centered therapy, in a public dialogue at the University of Michigan in Ann Arbor in April 1957, moderated by Maurice Friedman. The text was later published as an appendix to Buber's book *The Knowledge of Man* (1965), edited by Friedman. Buber's essay "Distance and Relation," on the I-Thou relation and its bearing on psychotherapy, appeared in the journal *Psychiatry* in May 1957, after an earlier English publication in the *Hibbert Journal* in 1951. This encounter is among the most famous dialogues between a philosopher and a therapist.
 
 ## Philosophical Roots and Psychological Application
 

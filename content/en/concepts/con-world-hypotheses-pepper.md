@@ -4,6 +4,7 @@ id: "CON-1303"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Pepper's World Hypotheses"
 en: "Pepper's World Hypotheses"
 crumb: "Bridges ← Concepts ← Pepper's World Hypotheses"
@@ -40,7 +41,7 @@ Pepper's scheme has been applied to the philosophical assumptions behind psychol
 
 - **Mechanism** is commonly used to characterise stimulus-response and other machine-like models of behaviour.
 - **Organicism** and **mechanism** have been contrasted as models of human development, as in Reese and Overton's paper "Models of Development and Theories of Development" (1970).
-- **Contextualism** has been developed explicitly in contextual behaviour science. Hayes, Hayes, and Reese (1988) argued that functional contextualism provides the philosophical core of behaviour analysis, and Hayes's work on Acceptance and Commitment Therapy draws on this lineage.
+- **Contextualism** has been developed explicitly in contextual behaviour science. Hayes, Hayes, and Reese (1988) reviewed Pepper's book in a behaviour-analytic journal in support of a contextualist reading of behaviour analysis, Hayes (1993) later proposed functional contextualism, and Hayes's work on Acceptance and Commitment Therapy draws on this lineage.
 - Rosnow and Georgoudi (eds.), *Contextualism and Understanding in Behavioral Science* (1986), collected contextualist treatments across the field.
 
 ## The Place of the Concept in the Bridge

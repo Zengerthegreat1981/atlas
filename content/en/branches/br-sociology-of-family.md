@@ -4,6 +4,7 @@ id: SOC-14427
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Family
 en: Sociology of Family
 crumb: Sociology ← Sociology of Family
@@ -45,7 +46,7 @@ The sociology of family has shaped public debate more directly than most branche
 - Goode, William J. (1963). *World Revolution and Family Patterns*. Free Press.
 - Bernard, Jessie (1972). *The Future of Marriage*. World Publishing.
 - Oakley, Ann (1974). *The Sociology of Housework*. Martin Robertson.
-- Hochschild, Arlie Russell, with Anne Machung (1989). *The Second Shift: Working Families and the Revolution at Home*. Viking.
+- Hochschild, Arlie Russell, with Anne Machung (1989). *The Second Shift: Working Parents and the Revolution at Home*. Viking.
 - Giddens, Anthony (1992). *The Transformation of Intimacy: Sexuality, Love and Eroticism in Modern Societies*. Polity Press.
 - Cherlin, Andrew J. (1996). *Public and Private Families: An Introduction*. McGraw-Hill.
 - Stacey, Judith (1996). *In the Name of the Family: Rethinking Family Values in the Postmodern Age*. Beacon Press.

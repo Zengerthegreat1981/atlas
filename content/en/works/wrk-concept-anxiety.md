@@ -4,6 +4,7 @@ id: "WRK-0202"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "The Concept of Anxiety: Freedom, Dread, and the Possibility of Sin"
 en: "Begrebet Angest · The Concept of Anxiety"
 crumb: "Existential Philosophy ← Works ← The Concept of Anxiety"

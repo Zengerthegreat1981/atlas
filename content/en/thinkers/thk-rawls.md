@@ -25,7 +25,7 @@ gaps: []
 
 # John Rawls
 
-An American political philosopher, born in Baltimore in 1921 and died in 2002 in Massachusetts. He was a professor at Harvard University from 1962 until his retirement from teaching in 1991, and is regarded as one of the most important political philosophers of the twentieth century and a leading modern theorist of the social contract tradition.
+An American political philosopher, born in Baltimore in 1921 and died in 2002 in Massachusetts. He was a professor at Harvard University from 1962, formally retiring in 1991 but continuing to teach there for several more years, and is regarded as one of the most important political philosophers of the twentieth century and a leading modern theorist of the social contract tradition.
 
 ## Origins and Formation
 
@@ -43,7 +43,7 @@ Rawls's theory begins from a question about the principles that free and equal p
 
 ## From the Theory to Political Liberalism
 
-After the criticism of the communitarians and others, Rawls came to see that "A Theory of Justice" had assumed that citizens share a comprehensive philosophical conception, an unrealistic assumption in a pluralist society in which opposing religions and philosophies compete. In "Political Liberalism" (1993) he therefore re-presented justice as fairness as a "political" conception, not a comprehensive doctrine, on which the adherents of various doctrines can converge in an "overlapping consensus," and which can be discussed in public life through public reason. In "The Law of Peoples" (1999) he extended the idea to international relations, outlining principles governing liberal peoples and decent peoples, proposing that other states respect basic human rights without being alike in their systems.
+Working on the problem of how a just society could remain stable (he himself denied that the change was a reply to communitarian critics), Rawls came to see that "A Theory of Justice" had assumed that citizens share a comprehensive philosophical conception, an unrealistic assumption in a pluralist society in which opposing religions and philosophies compete. In "Political Liberalism" (1993) he therefore re-presented justice as fairness as a "political" conception, not a comprehensive doctrine, on which the adherents of various doctrines can converge in an "overlapping consensus," and which can be discussed in public life through public reason. In "The Law of Peoples" (1999) he extended the idea to international relations, outlining principles governing liberal peoples and decent peoples, proposing that other states respect basic human rights without being alike in their systems.
 
 ## Impact
 

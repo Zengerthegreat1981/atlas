@@ -4,6 +4,7 @@ id: SOC-14429
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sexuality Studies
 en: Sexuality Studies
 crumb: Sociology ← Branches ← Sexuality Studies
@@ -58,7 +59,7 @@ Research on sexuality across the life course has shown that sexual activity and 
 - Kinsey, Alfred C., et al. *Sexual Behavior in the Human Male*. Saunders, 1948.
 - Kinsey, Alfred C., et al. *Sexual Behavior in the Human Female*. Saunders, 1953.
 - Gagnon, John H., and William Simon. *Sexual Conduct: The Social Sources of Human Sexuality*. Aldine, 1973.
-- Foucault, Michel. *The History of Sexuality, Volume 1: An Introduction*. 1976.
+- Foucault, Michel. *The History of Sexuality, Volume 1: An Introduction*. French original 1976; English translation 1978.
 - Weeks, Jeffrey. *Coming Out: Homosexual Politics in Britain from the Nineteenth Century to the Present*. Quartet, 1977.
 - Rubin, Gayle S. "Thinking Sex: Notes for a Radical Theory of the Politics of Sexuality." 1984.
 - Butler, Judith. *Gender Trouble: Feminism and the Subversion of Identity*. Routledge, 1990.

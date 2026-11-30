@@ -4,6 +4,7 @@ id: "WRK-0212"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Zollikon Seminars: Protocols — Conversations — Letters"
 en: "Zollikoner Seminare"
 crumb: "Philosophy ← Works ← Zollikon Seminars"
@@ -36,7 +37,7 @@ Four themes in the seminars matter most for clinical work. The first is the crit
 
 ## Boss, Binswanger, and the Dispute
 
-Boss built on the seminars in his own formulation of *Daseinsanalyse*, presented in *Grundriss der Medizin und Psychologie* (1971), translated into English as *Existential Foundations of Medicine and Psychology* (1979). The seminars are the document appealed to in his dispute with Binswanger, who had been an early pioneer in carrying *Being and Time* into psychiatry. Heidegger objected that Binswanger read *Dasein* as an anthropological theory of the subject, adding care (*Sorge*) and then love and the I–Thou relation as if they belonged to the analysis. Heidegger regarded Binswanger's use of his work as a misunderstanding of it. The seminars are thus not only a philosophical text but a piece of evidence in the genealogy of existential therapy: they show where Boss's version of the tradition comes from, and why it differs from Binswanger's.
+Boss built on the seminars in his own formulation of *Daseinsanalyse*, presented in *Grundriss der Medizin* (1971), translated into English as *Existential Foundations of Medicine and Psychology* (1979). The seminars are the document appealed to in his dispute with Binswanger, who had been an early pioneer in carrying *Being and Time* into psychiatry. Heidegger objected that Binswanger read *Dasein* as an anthropological theory of the subject, supplementing care (*Sorge*) with love and the I–Thou relation without seeing that care has an ontological sense. Heidegger regarded Binswanger's use of his work as a misunderstanding of it. The seminars are thus not only a philosophical text but a piece of evidence in the genealogy of existential therapy: they show where Boss's version of the tradition comes from, and why it differs from Binswanger's.
 
 ## Reception and Limits
 
@@ -47,6 +48,6 @@ The text is late and limited in its effect compared with Heidegger's major works
 - Heidegger, Martin. *Zollikoner Seminare: Protokolle — Gespräche — Briefe*. Edited by Medard Boss. Frankfurt am Main: Vittorio Klostermann, 1987.
 - Heidegger, Martin. *Zollikon Seminars: Protocols — Conversations — Letters*. Translated by Franz Mayr and Richard Askay. Evanston: Northwestern University Press, 2001.
 - Heidegger, Martin. *Being and Time*. Translated by John Macquarrie and Edward Robinson. New York: Harper & Row, 1962. (First published in German, 1927.)
-- Boss, Medard. *Grundriss der Medizin und Psychologie: Ansätze zu einer phänomenologischen Physiologie, Psychologie, Pathologie und Therapie*. Bern: Hans Huber, 1971.
+- Boss, Medard. *Grundriss der Medizin: Ansätze zu einer phänomenologischen Physiologie, Psychologie, Pathologie, Therapie und zu einer daseinsgemässen Präventiv-Medizin in der modernen Industrie-Gesellschaft*. Bern: Hans Huber, 1971.
 - Boss, Medard. *Existential Foundations of Medicine and Psychology*. Translated by Stephen Conway and Anne Cleaves. New York: Jason Aronson, 1979.
 - Askay, Richard, and Jensen Farquhar. *Apprehending the Inaccessible: Freudian Psychoanalysis and Existential Phenomenology*. Evanston: Northwestern University Press, 2006.

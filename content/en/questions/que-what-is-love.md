@@ -25,7 +25,7 @@ Ibn Hazm of al-Andalus (d. 1064) wrote *The Ring of the Dove* (*Tawq al-Hamama*)
 
 ## The Types Among the Greeks and in Christianity
 
-The Greeks distinguished several words: *eros*, desire and longing for beauty, as in Plato's *Symposium* (c. 380 BCE), where the lover ascends from the beauty of bodies to the beauty of the Form; *philia*, love between equal friends, as in Books Eight and Nine of Aristotle's *Nicomachean Ethics*, where it rests on reciprocity and virtue (Aristotle also discusses self-love, *philautia*, in Book Nine); and *agape*, unconditional love, as in 1 Corinthians 13. Then John Alan Lee, in *The Colors of Love* (1973), proposed six styles of love: *eros*, *ludus*, *storge*, *pragma*, *mania* and *agape*. These are Greek names, but the classification is modern. In the *Confessions* (c. 400), Augustine made love the soul's inclination towards God until it "rests in Him."
+The Greeks distinguished several words: *eros*, desire and longing for beauty, as in Plato's *Symposium* (c. 380 BCE), where the lover ascends from the beauty of bodies to the beauty of the Form; *philia*, love between equal friends, as in Books Eight and Nine of Aristotle's *Nicomachean Ethics*, where it rests on reciprocity and virtue (Aristotle also discusses self-love, *philautia*, in Book Nine); and *agape*, unconditional love, as in 1 Corinthians 13. Then John Alan Lee, in *Colours of Love* (1973), proposed six styles of love: *eros*, *ludus*, *storge*, *pragma*, *mania* and *agape*. These are Greek names, but the classification is modern. In the *Confessions* (c. 400), Augustine made love the soul's inclination towards God until it "rests in Him."
 
 ## Philosophical and Psychological Debate
 
@@ -47,4 +47,4 @@ Love is the foundation of human relationships, and much research points to a lin
 - Aristotle, *Nicomachean Ethics*, Books VIII-IX.
 - Augustine, *Confessions*.
 - Arthur Schopenhauer, *Die Welt als Wille und Vorstellung*, vol. 2, 1844.
-- John Alan Lee, *The Colors of Love: An Exploration of the Ways of Loving*, New Press, 1973.
+- John Alan Lee, *Colours of Love: An Exploration of the Ways of Loving*, New Press, 1973.

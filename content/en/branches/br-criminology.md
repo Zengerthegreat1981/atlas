@@ -4,6 +4,7 @@ id: SOC-14423
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Criminology
 en: Criminology
 crumb: Sociology ← Branches ← Criminology

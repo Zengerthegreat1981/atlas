@@ -4,6 +4,7 @@ id: "CON-12563"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Revelation and Religious Epistemology"
 en: "Revelation and Religious Epistemology"
 crumb: "Bridges (Religious Studies ↔ Philosophy) ← Concepts ← Revelation and Religious Epistemology"

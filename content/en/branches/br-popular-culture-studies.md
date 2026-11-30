@@ -4,6 +4,7 @@ id: SOC-14436
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Popular Culture Studies
 en: Popular Culture Studies
 crumb: Sociology ← Popular Culture Studies

@@ -4,6 +4,7 @@ id: "THK-1937"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Shankara (Advaita Vedanta)"
 en: "Shankaracharya"
 dates: "India · c. 8th century CE (traditional 788–820)"
@@ -28,13 +29,13 @@ An Indian philosopher and teacher, the best-known representative of "Advaita Ved
 
 ## His life and history
 
-Tradition places his birth in 788 and his death in 820 CE, in the village of Kaladi in the state of Kerala in southern India, but modern studies consider it more likely that he lived in the eighth century CE, about 700–750 CE. Traditional biographical writings such as the "Shankara Digvijaya", attributed to Madhava (Vidyaranya) and Anandagiri, are centuries later (roughly the fourteenth century, and their attributions are themselves doubtful), and so are not relied on as a trustworthy historical source, and many of the reports of his journeys and debates are legendary. Traditions mention that he studied under Govinda Bhagavatpada, a student of Gaudapada, author of the "Mandukya Karika", which influenced his formulation. It is told that he debated a thinker of the Mimamsa school, Mandana Mishra, and convinced him, and that he argued with Buddhists and other followers of the sects.
+Tradition places his birth in 788 and his death in 820 CE, in the village of Kaladi in the state of Kerala in southern India, but modern studies consider it more likely that he lived in the eighth century CE, about 700–750 CE. Traditional biographical writings, such as the "Shankara Digvijaya" attributed to Madhava (Vidyaranya) and the "Shankara Vijaya" attributed to Anandagiri, are centuries later (modern scholars date the former as late as the seventeenth century, and the attributions are themselves doubtful), and so are not relied on as a trustworthy historical source, and many of the reports of his journeys and debates are legendary. Traditions mention that he studied under Govinda Bhagavatpada, a student of Gaudapada, author of the "Mandukya Karika", which influenced his formulation. It is told that he debated a thinker of the Mimamsa school, Mandana Mishra, and convinced him, and that he argued with Buddhists and other followers of the sects.
 
 ## What he contributed
 
 **Brahman alone is the truth.** Ultimate reality is "Brahman", the absolute indivisible principle, and the "self" (atman) in the depths of every being is Brahman itself. The slogan "Brahman is real, the world is false" is a later summary of the school and is traditionally ascribed to him through works whose authorship is uncertain; it should not be treated as a quotation from his commentaries. The world for him is not nothingness but is what appears because of "maya", that is, primal ignorance (avidya), which confuses the self with the non-self.
 
-**Superimposition (adhyasa).** In the introduction to his commentary on the "Brahma Sutra" he defines ignorance as "superimposition" of the attributes of one thing on another, as nacre is mistaken for silver (the rope-and-snake example belongs to the later tradition). This superimposition is not removed by good works or by ritual but by direct knowledge that realizes the unity of the self and the Absolute.
+**Superimposition (adhyasa).** In the introduction to his commentary on the "Brahma Sutra" he defines ignorance as "superimposition" of the attributes of one thing on another, as nacre is mistaken for silver (the rope-and-snake example, already used in Gaudapada's Karika, is also prominent in the later tradition). This superimposition is not removed by good works or by ritual but by direct knowledge that realizes the unity of the self and the Absolute.
 
 **Two levels of reality.** Shankara distinguishes between the perspective of "absolute truth" (paramarthika), which is Brahman, and the perspective of "practical life" (vyavaharika), in which the world, experience, ethics and ritual are valid. Later followers added a third level, the "apparent illusory" (pratibhasika) of dreams and individual illusions, and for this reason the full threefold division should not be attributed to Shankara himself.
 

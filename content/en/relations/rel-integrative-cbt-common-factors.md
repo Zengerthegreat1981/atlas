@@ -3,6 +3,7 @@ slug: "rel-integrative-cbt-common-factors"
 id: "REL-0134"
 type: "علاقة بين مدرستين"
 level: "متوسط"
+quality: "unverified"
 title: "Integrative Therapy (Common Factors) and CBT: A Challenge to the Specificity Claim"
 en: "Integrative Therapy (Common Factors) and CBT: A Challenge to the Specificity Claim"
 crumb: "Bridges ← Relations ← Integrative Therapy (Common Factors) and CBT"
@@ -88,7 +89,7 @@ Evidence on relative efficacy differs by disorder (for example, strong support f
 
 - Saul Rosenzweig, "Some Implicit Common Factors in Diverse Methods of Psychotherapy," *American Journal of Orthopsychiatry* 6(3) (1936).
 - Lester Luborsky, Barton Singer, and Lise Luborsky, "Comparative Studies of Psychotherapies: Is It True That 'Everyone Has Won and All Must Have Prizes'?", *Archives of General Psychiatry* 32 (1975).
-- Michael J. Lambert, "Implications of Outcome Research for Psychotherapy Integration," in J. C. Norcross and M. R. Goldfried (eds.), *Handbook of Psychotherapy Integration* (Basic Books, 1992).
+- Michael J. Lambert, "Psychotherapy Outcome Research: Implications for Integrative and Eclectic Therapists," in J. C. Norcross and M. R. Goldfried (eds.), *Handbook of Psychotherapy Integration* (Basic Books, 1992).
 - John C. Norcross and Marvin R. Goldfried (eds.), *Handbook of Psychotherapy Integration* (Basic Books, 1992).
 - Bruce E. Wampold, *The Great Psychotherapy Debate* (Erlbaum, 2001); Wampold and Zac E. Imel, 2nd ed. (Routledge, 2015).
 - David F. Tolin, "Is Cognitive-Behavioral Therapy More Effective Than Other Therapies? A Meta-Analytic Review," *Clinical Psychology Review* 30(6) (2010).

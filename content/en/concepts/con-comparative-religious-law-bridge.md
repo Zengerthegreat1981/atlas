@@ -4,6 +4,7 @@ id: "CON-12527"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Comparative Religious Legal Systems"
 en: "Comparative Religious Law Systems"
 crumb: "Bridges ← Concepts ← Comparative Religious Law Systems"
@@ -24,7 +25,7 @@ The Islamic world anticipated the comparison between schools within a single tra
 
 ## The Modern Beginning
 
-Comparative law in its modern sense began at the International Congress of Comparative Law in Paris in 1900, on the initiative of Édouard Lambert and Raymond Saleilles, and had been preceded by the work of Henry Maine, who drew on Roman, Indian and early Irish law in *Ancient Law* (1861). Then came Joseph Schacht, with his *An Introduction to Islamic Law* (1964), which offered a history of the development of Islamic jurisprudence and provoked a wide and continuing debate. In recent decades, H. Patrick Glenn, in *Legal Traditions of the World* (2000, 4th edition 2010), attempted a classification placing religious traditions alongside civil and customary ones, and Wael Hallaq, in *Sharia: Theory, Practice, Transformations* (2009), stressed that the Sharia was a moral-legal system whose structure differed fundamentally from that of the modern state.
+Comparative law in its modern sense began at the International Congress of Comparative Law in Paris in 1900, on the initiative of Édouard Lambert and Raymond Saleilles, and had been preceded by the work of Henry Maine, who drew on Roman and Indian law in *Ancient Law* (1861) and later on early Irish law in *Lectures on the Early History of Institutions* (1875). Then came Joseph Schacht, with his *An Introduction to Islamic Law* (1964), which offered a history of the development of Islamic jurisprudence and provoked a wide and continuing debate. In recent decades, H. Patrick Glenn, in *Legal Traditions of the World* (2000, 4th edition 2010), attempted a classification placing religious traditions alongside civil and customary ones, and Wael Hallaq, in *Sharia: Theory, Practice, Transformations* (2009), stressed that the Sharia was a moral-legal system whose structure differed fundamentally from that of the modern state.
 
 ## Aspects of Comparison
 

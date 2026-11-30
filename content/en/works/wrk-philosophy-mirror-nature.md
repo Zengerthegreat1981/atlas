@@ -4,6 +4,7 @@ id: "WRK-0421"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Philosophy and the Mirror of Nature"
 en: "Philosophy and the Mirror of Nature (1979)"
 crumb: "Philosophy ← Works ← Philosophy and the Mirror of Nature"
@@ -42,7 +43,7 @@ The book appeared from Princeton University Press in 1979, and Rorty was then pr
 
 ## Reception and critique
 
-Reception was sharply divided. **Hilary Putnam** criticized it in his later writings, including "Renewing Philosophy" (1992), refusing that giving up correspondence should lead to saying that there is no difference between truth and social acceptability. **Jurgen Habermas** criticized, in "Richard Rorty's Pragmatic Turn" in "Truth and Justification" (2003), that Rorty's radicalism drops any unconditional claim, such as truth or moral validity, that guides our practices from within, whereas Habermas holds that the pragmatic linguistic turn does not entail this renunciation. **Richard Bernstein** in "Beyond Objectivism and Relativism" (1983) presented an independent critique of the charge of implicit relativism against Rorty. On the other hand **John McDowell** drew an avowed inspiration from the book in "Mind and World" (1994), but rejected Rorty's conclusion and tried to rescue the idea of the "openness of the mind to the world".
+Reception was sharply divided. **Hilary Putnam** criticized it in his later writings, including "Renewing Philosophy" (1992), refusing that giving up correspondence should lead to saying that there is no difference between truth and social acceptability. **Jurgen Habermas** criticized, in the essay "Richard Rorty's Pragmatic Turn" (printed in "Rorty and His Critics", 2000), that Rorty's radicalism drops any unconditional claim, such as truth or moral validity, that guides our practices from within, whereas Habermas holds that the pragmatic linguistic turn does not entail this renunciation. **Richard Bernstein** in "Beyond Objectivism and Relativism" (1983) presented an independent critique of the charge of implicit relativism against Rorty. On the other hand **John McDowell** drew an avowed inspiration from the book in "Mind and World" (1994), but rejected Rorty's conclusion and tried to rescue the idea of the "openness of the mind to the world".
 
 Robert Brandom and others conducted an extended dialogue with Rorty in "Rorty and His Critics" (2000). The book remained a subject of controversy between those who see it as a necessary dismantling of the illusions of foundationalist philosophy and those who see it as a surrender to relativism.
 

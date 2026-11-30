@@ -5,6 +5,7 @@ type: "مفكر"
 part: "philosophy"
 register: "academic"
 level: "متقدم"
+quality: "unverified"
 title: "Zhuangzi"
 en: "Zhuangzi"
 crumb: "Philosophy ← Thinkers ← Zhuangzi"
@@ -22,7 +23,7 @@ Zhuang Zhou, revered as Zhuangzi ("Master Zhuang," traditionally c. 369–286 BC
 
 ## Life and Context
 
-Biographical information regarding Zhuangzi is sparse. The earliest biographical record appears in chapter 63 of Sima Qian's *Records of the Grand Historian* (*Shiji*), compiled in the early first century BCE. Sima Qian records that Zhuang Zhou was a native of Meng in the state of Song (modern Henan/Anhui), where he held a minor administrative post as an official in charge of a royal lacquer garden (*qiyuan li*). Living during an era of ceaseless interstate conflict and intellectual rivalry among the "Hundred Schools of Thought," he reportedly declined an invitation from King Wei of Chu to serve as prime minister, preferring to remain independent "like a turtle dragging its tail in the mud" rather than being honored in captivity. The text contains lively anecdotes recounting debates between Zhuangzi and his close friend, the logician Hui Shi (Huizi), representing the School of Names (*Mingjia*).
+Biographical information regarding Zhuangzi is sparse. The earliest biographical record appears in chapter 63 of Sima Qian's *Records of the Grand Historian* (*Shiji*), compiled in the early first century BCE. Sima Qian records that Zhuang Zhou was a native of Meng in the state of Song (modern Henan/Anhui), where he held a minor administrative post as an official in charge of a royal lacquer garden (*qiyuan li*). Living during an era of ceaseless interstate conflict and intellectual rivalry among the "Hundred Schools of Thought," he reportedly declined an invitation from King Wei of Chu to serve as prime minister, preferring independence to the fate of a pampered ox fattened for sacrifice, as Sima Qian tells it. A parallel anecdote in chapter 17 of the *Zhuangzi* has him choose to be "like a turtle dragging its tail in the mud" rather than hold office in Chu. The text contains lively anecdotes recounting debates between Zhuangzi and his close friend, the logician Hui Shi (Huizi), representing the School of Names (*Mingjia*).
 
 ## Core Philosophical Themes
 
@@ -61,7 +62,7 @@ Zhuangzi exerted an enduring influence across East Asian philosophy, aesthetics,
 - Zhuangzi deeply shaped the development of Chan (Zen) Buddhism in China, which adopted his suspicion of linguistic dogma, his embrace of paradoxical parables, and his emphasis on direct awakening.
 - Poets such as Tao Yuanming, Li Bai, and Su Shi drew on his imagery, while traditional Chinese landscape painting and calligraphy embodied his aesthetic of spontaneous emptiness (*kong*).
 
-Critically, early Confucian master Xunzi argued that Zhuangzi was "obsessed by the thoughts of Heaven and did not know humanity," warning that radical quietism and withdrawal from public life undermined social responsibility. Modern scholars continue to debate whether Zhuangzi's radical questioning of fixed norms constitutes epistemological skepticism, relativism, or a mystical philosophy of liberation.
+Critically, early Confucian master Xunzi argued that Zhuangzi was "obsessed by the thoughts of Heaven and did not know humanity," arguing that a Way defined by Heaven alone comes down to merely going along with things and grasps only one corner of the whole. Modern scholars continue to debate whether Zhuangzi's radical questioning of fixed norms constitutes epistemological skepticism, relativism, or a mystical philosophy of liberation.
 
 ## Sources
 

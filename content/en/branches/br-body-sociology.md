@@ -4,6 +4,7 @@ id: SOC-14440
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Body Sociology
 en: Body Sociology
 crumb: Sociology ← Branches ← Body Sociology

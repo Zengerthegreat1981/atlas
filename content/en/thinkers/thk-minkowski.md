@@ -4,6 +4,7 @@ id: "THK-0107"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Eugène Minkowski"
 en: "Eugène Minkowski"
 crumb: "Existential Philosophy ← People ← Eugène Minkowski"
@@ -23,7 +24,7 @@ Eugène Minkowski (1885–1972) was a Russian-born, French-based psychiatrist an
 
 ## Life and Formation
 
-Minkowski was born in 1885 in Saint Petersburg. He studied medicine in Germany and Switzerland and trained in psychiatry in Zurich under Eugen Bleuler, the psychiatrist who introduced the terms "schizophrenia" and "autism." He settled in France and worked as a psychiatrist in Paris, where he took part in the circle around the journal *L'Évolution psychiatrique*, which brought together French psychiatrists open to psychoanalysis and phenomenology. He died in Paris in 1972.
+Minkowski was born in 1885 in Saint Petersburg. He studied medicine in Warsaw and in Germany, taking his degree in Munich in 1909, and later worked in Zurich as an assistant to Eugen Bleuler, the psychiatrist who introduced the terms "schizophrenia" and "autism." He settled in France and worked as a psychiatrist in Paris, where he took part in the circle around the journal *L'Évolution psychiatrique*, which brought together French psychiatrists open to psychoanalysis and phenomenology. He died in Paris in 1972.
 
 ## What He Gave
 

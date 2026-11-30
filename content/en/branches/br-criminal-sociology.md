@@ -4,6 +4,7 @@ id: SOC-14422
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Criminal Sociology
 en: Criminal Sociology
 crumb: Sociology ← Branches ← Criminal Sociology

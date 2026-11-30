@@ -4,6 +4,7 @@ id: SOC-14451
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Rational Choice Sociology"
 en: Rational Choice Sociology
 crumb: Sociology ← Rational Choice Sociology

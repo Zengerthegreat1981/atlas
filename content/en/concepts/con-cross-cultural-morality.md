@@ -4,6 +4,7 @@ id: "CON-2463"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Cross-Cultural Morality"
 en: "Cross-Cultural Morality"
 crumb: "Ethics ← Concepts ← Cross-Cultural Morality"
@@ -38,6 +39,6 @@ The hardest methodological question remains: who has the right to decide what is
 
 - Sumner, William Graham. *Folkways*. Ginn, 1906.
 - Benedict, Ruth. *Patterns of Culture*. Houghton Mifflin, 1934.
-- Rachels, James. *The Elements of Moral Philosophy*. McGraw-Hill, 1986.
+- Rachels, James. *The Elements of Moral Philosophy*. Random House, 1986.
 - Nussbaum, Martha. *Women and Human Development: The Capabilities Approach*. Cambridge University Press, 2000.
 - al-Shatibi, Ibrahim ibn Musa. *al-Muwafaqat fi Usul al-Shari'a*. Dar Ibn Affan, 1997.

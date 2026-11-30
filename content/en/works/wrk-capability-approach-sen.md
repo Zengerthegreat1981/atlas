@@ -4,10 +4,11 @@ id: "WRK-10069"
 type: "عمل / كتاب"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "Capability Approach"
 en: "Capability Approach"
 crumb: "Ethics ← Works ← Capability Approach"
-active_start: 1900
+active_start: 1979
 active_end: "مستمر"
 edges: []
 related: []

@@ -4,6 +4,7 @@ id: "REL-0142"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Psychoanalysis and CBT: From Reaction to Hybrid"
 en: "Psychoanalysis and CBT: From Reaction to Hybrid"
 crumb: "Bridges ← Relations ← Psychoanalysis and CBT: From Reaction to Hybrid"

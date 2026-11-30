@@ -4,6 +4,7 @@ id: "CON-2454"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Moral Realism Debate"
 en: "Moral Realism Debate"
 crumb: "Ethics ← Concepts ← Moral Realism Debate"
@@ -24,7 +25,7 @@ The debate over *al-husn wa-l-qubh* (good and evil) between the Mu'tazila and th
 
 ## The Contemporary Philosophical Context
 
-In contemporary analytic philosophy, the debate is divided between naturalist realism, which reduces moral properties to natural properties observable by science, as in the work of Philippa Foot, and non-naturalist realism, such as the position of G. E. Moore, who regarded "good" as a simple property that cannot be reduced to anything else, warning against what he called the "naturalistic fallacy." On the opposing side stand the anti-realists of various kinds: the error theory of J. L. Mackie, which holds that all moral judgments are false because they presuppose "queer" properties that do not exist in the universe, and emotivism, which regards moral judgments as emotional expressions rather than propositions. Realists argue from the "argument from moral convergence" (the agreement of humans on the prohibition of injustice across cultures), while their opponents argue from the wide "moral disagreement" observed in practice.
+In contemporary analytic philosophy, the debate is divided between naturalist realism, which treats moral properties as natural facts (ranging from scientifically observable properties to facts about human life and flourishing, as in the work of Philippa Foot), and non-naturalist realism, such as the position of G. E. Moore, who regarded "good" as a simple property that cannot be reduced to anything else, warning against what he called the "naturalistic fallacy." On the opposing side stand the anti-realists of various kinds: the error theory of J. L. Mackie, which holds that all moral judgments are false because they presuppose "queer" properties that do not exist in the universe, and emotivism, which regards moral judgments as emotional expressions rather than propositions. Realists argue from the "argument from moral convergence" (the agreement of humans on the prohibition of injustice across cultures), while their opponents argue from the wide "moral disagreement" observed in practice.
 
 ## An Applied Example
 

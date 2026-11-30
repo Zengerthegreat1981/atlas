@@ -24,7 +24,7 @@ José Ortega y Gasset (1883–1955) was a Spanish philosopher, essayist and publ
 
 ## Life and Career
 
-Ortega was born in Madrid on 9 May 1883 into a family of journalists and publishers. He studied in Madrid and spent periods in Germany, notably in Marburg, where he absorbed Neo-Kantianism through the school of Hermann Cohen and Paul Natorp. In 1910 he became professor of metaphysics at the University of Madrid, and he founded the influential journal *Revista de Occidente* in 1923, which introduced Husserl, Heidegger and other European thinkers to the Spanish-speaking world. He left Spain during the Civil War (1936), lived in exile in Argentina and Portugal, returned to Spain in the 1940s, and founded the Institute of Humanities in Madrid in 1948 with his pupil Julián Marías. He died in Madrid on 18 October 1955.
+Ortega was born in Madrid on 9 May 1883 into a family of journalists and publishers. He studied in Madrid and spent periods in Germany, notably in Marburg, where he absorbed Neo-Kantianism through the school of Hermann Cohen and Paul Natorp. In 1910 he became professor of metaphysics at the University of Madrid, and he founded the influential journal *Revista de Occidente* in 1923, which introduced Husserl, Heidegger and other European thinkers to the Spanish-speaking world. He left Spain during the Civil War (1936), lived in exile in France, Argentina and Portugal, returned to Spain in the 1940s, and founded the Institute of Humanities in Madrid in 1948 with his pupil Julián Marías. He died in Madrid on 18 October 1955.
 
 ## What He Gave
 
@@ -53,5 +53,5 @@ Much of his writing consists of essays, lectures and newspaper articles rather t
 - Ortega y Gasset, José. *Meditaciones del Quijote*. Madrid: Residencia de Estudiantes, 1914.
 - Ortega y Gasset, José. *La rebelión de las masas*. Madrid: Revista de Occidente, 1930.
 - Ortega y Gasset, José. *The Revolt of the Masses*. New York: W. W. Norton, 1932.
-- Marías, Julián. *Ortega: Circumstance and Vocation*. Norman: University of Oklahoma Press, 1970.
+- Marías, Julián. *José Ortega y Gasset: Circumstance and Vocation*. Norman: University of Oklahoma Press, 1970.
 - Graham, John T. *A Pragmatist Philosophy of Life in Ortega y Gasset*. Columbia: University of Missouri Press, 1994.

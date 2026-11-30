@@ -4,6 +4,7 @@ id: "WRK-0732"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Social Contract by Jean-Jacques Rousseau"
 en: "The Social Contract by Jean-Jacques Rousseau"
 crumb: "Philosophy ← Works ← The Social Contract by Jean-Jacques Rousseau"
@@ -41,7 +42,7 @@ Rousseau began to think about politics from his stay in Venice as secretary to t
 
 ## Historical Context of Publication
 
-The book and *Émile* were published in the same year (1762), and this fact was the most consequential in its history: both books were condemned and burned in Paris and Geneva, and a warrant for arrest was issued against Rousseau, who fled France. Publication outside the borders in Amsterdam was no coincidence but a customary precaution for texts that would not pass the French censorship. Thus the text entered European circulation as a banned text, printed in Holland and smuggled into France and Geneva.
+The book and *Émile* were published in the same year (1762), and this fact was the most consequential in its history: *Émile* was condemned in Paris, while in Geneva both books were condemned and publicly burned, and a warrant for arrest was issued against Rousseau, who fled France. Publication outside the borders in Amsterdam was no coincidence but a customary precaution for texts that would not pass the French censorship. Thus the text entered European circulation as a banned text, printed in Holland and smuggled into France and Geneva.
 
 ## Reception and Critique
 

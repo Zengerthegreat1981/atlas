@@ -4,6 +4,7 @@ id: "REL-0123"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Addiction, Behaviour Change and CBT: Motivational Interviewing and Relapse Prevention"
 en: "Addiction Treatment and CBT: Motivational Interviewing and Relapse Prevention"
 crumb: "Bridges ← Relations ← Addiction Treatment and CBT: Motivational Interviewing and Relapse Prevention"

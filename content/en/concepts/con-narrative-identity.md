@@ -4,6 +4,7 @@ id: "CON-1286"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Narrative Identity: The Self as a Story I Tell About Myself"
 en: "Narrative Identity: The Self as a Story I Tell About Myself"
 crumb: "Bridges ← Concepts ← Narrative Identity: The Self as a Story I Tell About Myself"
@@ -46,7 +47,7 @@ Ricœur's narrative identity belongs to philosophical hermeneutics: interpretati
 - Paul Ricœur, *Soi-même comme un autre*, Paris: Seuil, 1990; *Oneself as Another*, Chicago: University of Chicago Press, 1992.
 - Alasdair MacIntyre, *After Virtue*, London: Duckworth, 1981.
 - Daniel C. Dennett, "The Self as a Center of Narrative Gravity," in F. Kessel, P. Cole and D. Johnson (eds.), *Self and Consciousness: Multiple Perspectives*, Hillsdale, NJ: Erlbaum, 1992.
-- Dan P. McAdams, *The Stories We Live By*, New York: Guilford Press, 1993.
+- Dan P. McAdams, *The Stories We Live By: Personal Myths and the Making of the Self*, New York: William Morrow, 1993 (Guilford Press paperback, 1997).
 - Michael White and David Epston, *Narrative Means to Therapeutic Ends*, New York: Norton, 1990.
 - Galen Strawson, "Against Narrativity," *Ratio* 17(4), 2004.
 - "Ricoeur, Paul," *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/ricoeur/>

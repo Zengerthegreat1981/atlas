@@ -25,7 +25,7 @@ An English philosopher and economist, a leading theorist of classical **utilitar
 
 ## His Life and Formation
 
-Mill was born in London on 20 May 1806 to a Scottish father, the historian and economist James Mill, who subjected him from childhood to a strict education: Greek at three, and logic and political economy in his boyhood years. At seventeen he joined the East India Company, in the office for the management of correspondence, and remained an employee there until the Company was dissolved in 1858. In 1820 he lived in France as the guest of Sir Samuel Bentham, brother of Jeremy Bentham, and became acquainted with French culture. After his psychological breakdown in 1826 he read the poetry of Wordsworth and encountered Coleridge, Carlyle and Saint-Simon, which softened the rigor of his original utilitarianism. In 1830 he met Harriet Taylor, who became his wife in 1851 after the death of her first husband, and who is regarded as an intellectual partner in *On Liberty*. He was elected a Member of the British Parliament between 1865 and 1868 and called for granting women the vote. He died in Avignon on 8 May 1873.
+Mill was born in London on 20 May 1806 to a Scottish father, the historian and economist James Mill, who subjected him from childhood to a strict education: Greek at three, and logic and political economy in his boyhood years. At seventeen he joined the East India Company, in the office for the management of correspondence, and remained an employee there until the Company was dissolved in 1858. In 1820 he lived in France as the guest of Sir Samuel Bentham, brother of Jeremy Bentham, and became acquainted with French culture. After his psychological breakdown in 1826 he read the poetry of Wordsworth and encountered Coleridge, Carlyle and the ideas of the Saint-Simonians, which softened the rigor of his original utilitarianism. In 1830 he met Harriet Taylor, who became his wife in 1851 after the death of her first husband, and who is regarded as an intellectual partner in *On Liberty*. He was elected a Member of the British Parliament between 1865 and 1868 and called for granting women the vote. He died in Avignon on 7 May 1873.
 
 ## What He Contributed
 
@@ -83,7 +83,7 @@ More serious in the balance of postcolonial studies is that *On Liberty* exempts
 - **Considerations on Representative Government** (1861).
 - **Utilitarianism** (1863).
 - **The Subjection of Women** (1869).
-- **Three Essays on Religion**: published after his death (1874), edited by his stepdaughter Helen Taylor from manuscripts he wrote late in life.
+- **Three Essays on Religion**: published after his death (1874), edited by his stepdaughter Helen Taylor from manuscripts written between 1850 and 1858 ("Nature" and "Utility of Religion") and between 1868 and 1870 ("Theism").
 - **An Examination of Sir William Hamilton's Philosophy** (1865).
 
 ## Sources

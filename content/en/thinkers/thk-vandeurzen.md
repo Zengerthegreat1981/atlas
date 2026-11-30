@@ -4,6 +4,7 @@ id: "THK-0113"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Emmy van Deurzen"
 en: "Emmy van Deurzen"
 crumb: "Existential Philosophy ← People ← Emmy van Deurzen"
@@ -30,7 +31,7 @@ In the 1980s she developed university-level training in existential psychotherap
 
 ## Key Works
 
-- *Existential Counselling in Practice* (1988; 3rd ed. retitled *Existential Counselling and Psychotherapy in Practice*, 2012), the standard textbook for existential clinical training.
+- *Existential Counselling in Practice* (1988; retitled *Existential Counselling and Psychotherapy in Practice* from the 2nd ed., 2002; 3rd ed. 2012), the standard textbook for existential clinical training.
 - *Everyday Mysteries: Existential Dimensions of Psychotherapy* (1997; 2nd ed. 2010), her primary theoretical work on the dimensions of human existence.
 - *Paradox and Passion in Psychotherapy: An Existential Approach to Therapy and Counselling* (1998; 2nd ed. 2015), examining the dialectical tensions and contradictions of human experience.
 - *Existential Perspectives on Human Issues: A Handbook for Therapeutic Practice* (co-edited with Claire Arnold-Baker, 2005).

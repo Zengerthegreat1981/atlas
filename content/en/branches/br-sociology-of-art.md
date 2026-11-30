@@ -4,6 +4,7 @@ id: SOC-14434
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Art
 en: Sociology of Art
 crumb: Sociology ← Branches ← Sociology of Art
@@ -48,11 +49,11 @@ Several studies show how the approach works in practice. Harrison and Cynthia Wh
 ## Sources
 
 - Hauser, Arnold. *The Social History of Art*. 1951.
-- Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. 1979.
+- Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. French original 1979; English translation 1984.
 - Wolff, Janet. *The Social Production of Art*. 1981.
 - Becker, Howard S. *Art Worlds*. 1982.
 - Zolberg, Vera L. *Constructing a Sociology of the Arts*. 1990.
-- Bourdieu, Pierre. *The Rules of Art: Genesis and Structure of the Literary Field*. 1992.
+- Bourdieu, Pierre. *The Rules of Art: Genesis and Structure of the Literary Field*. French original 1992; English translation 1996.
 - Adorno, Theodor W. *The Culture Industry: Selected Essays on Mass Culture*. 1991.
 - White, Harrison C., and Cynthia A. White. *Canvases and Careers: Institutional Change in the French Painting World*. 1965.
 - Bourdieu, Pierre, and Alain Darbel. *The Love of Art: European Art Museums and Their Public*. 1966 (French original; English translation 1990).

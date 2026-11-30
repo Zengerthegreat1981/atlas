@@ -4,6 +4,7 @@ id: "WRK-0639"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Monadology by Gottfried Wilhelm Leibniz"
 en: "The Monadology by Gottfried Wilhelm Leibniz"
 crumb: "Philosophy ← Works ← The Monadology by Gottfried Wilhelm Leibniz"
@@ -32,7 +33,7 @@ A short, condensed text divided into 90 consecutively numbered paragraphs (not c
 
 ## Historical Context of Publication
 
-Leibniz wrote the text in 1714, two years before his death, in French in Vienna, where he stayed between 1712 and 1714, as a summary of his final metaphysical position, and its addressee is not known with certainty. He gave it no title, so the name "Monadology" was supplied by later editors. **Leibniz did not publish it in his lifetime** — it remained a manuscript circulated only among his acquaintances. It was first published **in a German translation in 1720** (titled *Lehrsätze über die Monadologie*), and then **in the original French text for the first time in 1840** in Erdmann's complete edition of Leibniz's works — a gap of more than a century and a half between writing and publication in its original language, and a gap that is essential, not an incidental detail, in the history of the text's reception.
+Leibniz wrote the text in 1714, two years before his death, in French in Vienna, where he stayed between 1712 and 1714, as a summary of his final metaphysical position, and its addressee is not known with certainty. He gave it no title, so the name "Monadology" was supplied by later editors. **Leibniz did not publish it in his lifetime** — it remained a manuscript circulated only among his acquaintances. It was first published **in a German translation in 1720** (titled *Lehrsätze über die Monadologie*), and then **in the original French text for the first time in 1840** in Erdmann's complete edition of Leibniz's works — a gap of more than a century between writing and publication in its original language, and a gap that is essential, not an incidental detail, in the history of the text's reception.
 
 ## Reception and Critique
 
@@ -48,7 +49,7 @@ Leibniz holds that every monad reflects the whole universe from its own perspect
 
 ## Publication and Sources
 
-The text was translated into German by Heinrich Köhler and published in 1720 under the title "Principles of the Monadology", then a Latin summary of it was published in the journal *Acta Eruditorum* in 1721. The first publication of the French original came in Erdmann's edition in 1840. It is complemented by another short text the philosopher wrote in the same period, the "Principles of Nature and Grace", and the two are often read together.
+The text was translated into German by Heinrich Köhler and published in 1720 under the title "Principles of the Monadology", then a Latin translation of it was published in the journal *Acta Eruditorum* in 1721. The first publication of the French original came in Erdmann's edition in 1840. It is complemented by another short text the philosopher wrote in the same period, the "Principles of Nature and Grace", and the two are often read together.
 
 ## Comparisons with Islamic Thought
 

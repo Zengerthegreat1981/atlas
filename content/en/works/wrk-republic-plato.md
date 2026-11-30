@@ -4,6 +4,7 @@ id: "WRK-0684"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Republic of Plato (Politeia)"
 author: "Plato"
 author_slug: "thk-plato"
@@ -27,7 +28,7 @@ Justice (dikaiosynē) is not a utilitarian social agreement but an **inner harmo
 
 ## The Structure of the Work
 
-Ten books, a dialogue in Socrates' voice with Thrasymachus, Glaucon, Adeimantus, and others, in the house of Cephalus in the Piraeus, narrated by Socrates himself:
+Ten books, a dialogue in Socrates' voice with Thrasymachus, Glaucon, Adeimantus, and others, in the house of Polemarchus, son of Cephalus, in the Piraeus, narrated by Socrates himself:
 
 - **Book One**: the debate over the common definitions of justice (Cephalus: returning what is owed; Polemarchus: benefiting friends and harming enemies; Thrasymachus: the interest of the stronger) and their collapse.
 - **Books Two and Three**: the challenge of Glaucon and Adeimantus, and the building of a city in speech that arises from need, then a luxurious city that requires guardians, the education of the guardians through music and gymnastics, the supervision of poetry, and the "noble lie" about the origin of the classes.

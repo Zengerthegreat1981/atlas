@@ -30,7 +30,7 @@ Straus studied medicine and philosophy in Berlin, Munich, Göttingen, and Zurich
 
 - *Geschehnis und Erlebnis* (1930), a foundational study distinguishing between causal, external occurrences (*Geschehnis*) and meaningful, biographical lived experiences (*Erlebnis*) in psychopathology.
 - *Vom Sinn der Sinne* (1935; 2nd ed. 1956), translated into English by Jacob Needleman as *The Primary World of Senses: A Vindication of Sensory Experience* (1963).
-- "The Upright Posture" (first formulated in *Die Formen des Räumlichen*, 1930; revised English version in *Psychiatric Quarterly*, 1952), his celebrated phenomenological essay on human bipedalism.
+- "The Upright Posture" (first published as *Die aufrechte Haltung*, 1949; revised and enlarged English version in *Psychiatric Quarterly*, 1952), his celebrated phenomenological essay on human bipedalism.
 - *Phenomenological Psychology: Selected Papers* (1966), gathering his major methodological and anthropological essays.
 
 ## Core Contributions

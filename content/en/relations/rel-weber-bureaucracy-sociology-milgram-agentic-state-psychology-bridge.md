@@ -4,6 +4,7 @@ id: "REL-1040"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "From Weber's Bureaucratic Rationalisation to Milgram's Psychological Agentic State"
 en: "From Weberian Bureaucratic Rationalization to Milgram's Psychological Agentic State"
 crumb: "Bridges ← Relations ← From Weberian Bureaucratic Rationalization to Milgram's Psychological Agentic State"

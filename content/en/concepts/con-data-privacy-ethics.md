@@ -4,6 +4,7 @@ id: "CON-2468"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Data Privacy Ethics"
 en: "Data Privacy Ethics"
 crumb: "Ethics ← Concepts ← Data Privacy Ethics"
@@ -20,11 +21,11 @@ Data privacy ethics is a branch of digital applied ethics. It examines the moral
 
 ## Origins of the Sanctity of Privacy in Islamic Jurisprudence
 
-The principle of the sanctity of privacy was rooted in Islamic jurisprudence from an early period, through explicit texts. The most prominent is the Qur'anic prohibition of spying, in the words "and do not spy." On this principle, jurists built a broad domain known as the sanctity of intruding on people's private affairs. They required seeking permission before entering homes, and prohibited pursuing people's private faults. A report in the collection of Abu Dawud has Ibn Mas'ud declining to pursue a man whose wrongdoing had come to light, saying that they had been forbidden to spy. Some contemporary scholars extend these texts by analogy to the collection of personal data without the owner's consent or a compelling legitimate need.
+The principle of the sanctity of privacy was rooted in Islamic jurisprudence from an early period, through explicit texts. The most prominent is the Qur'anic prohibition of spying, in the words "and do not spy." On this principle, jurists built a broad domain known as the sanctity of intruding on people's private affairs. They required seeking permission before entering homes, and prohibited pursuing people's private faults. A report in the collection of Abu Dawud has Ibn Mas'ud, when told that wine was dripping from a man's beard, answering that they had been forbidden to spy but would act on whatever became openly evident to them. Some contemporary scholars extend these texts by analogy to the collection of personal data without the owner's consent or a compelling legitimate need.
 
 ## Historical Context in Western Thought
 
-The modern legal concept of privacy crystallized with the article by Samuel Warren and Louis Brandeis, "The Right to Privacy" (1890), which described privacy as the "right to be let alone." The digital ethicist Luciano Floridi reformulated this right within the framework of the philosophy of information. He argued that personal identity itself has become an "informational entity" (the infosphere) that extends digitally, and that a data breach is an assault on part of the self, not merely on external information about it. Helen Nissenbaum formulated the concept of "contextual integrity." It holds that the morality of information flows is not measured by whether information is absolutely secret or public, but by the extent to which its use conforms to the norms of the context in which it was collected. For example, medical information disclosed to a physician is not authorized to be shared with an employer.
+The modern legal concept of privacy crystallized with the article by Samuel Warren and Louis Brandeis, "The Right to Privacy" (1890), which described privacy as the "right to be let alone." The digital ethicist Luciano Floridi reformulated this right within the framework of the philosophy of information. He argued that persons are constituted by their information and live as informational organisms ("inforgs") in a shared environment he calls the infosphere, and that a data breach is an assault on part of the self, not merely on external information about it. Helen Nissenbaum formulated the concept of "contextual integrity." It holds that the morality of information flows is not measured by whether information is absolutely secret or public, but by the extent to which its use conforms to the norms of the context in which it was collected. For example, medical information disclosed to a physician is not authorized to be shared with an employer.
 
 ## Applications and Contemporary Problems
 

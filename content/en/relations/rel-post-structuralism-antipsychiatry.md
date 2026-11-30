@@ -4,6 +4,7 @@ id: "REL-0204"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Post-Structuralism and Anti-Psychiatry: From Foucault to Szasz"
 en: "Post-Structuralism and Anti-Psychiatry: From Foucault to Szasz"
 crumb: "Bridges ← Relations ← Post-Structuralism and Anti-Psychiatry: From Foucault to Szasz"
@@ -66,7 +67,7 @@ Foucault's central claims concern the historical constitution of categories and 
 
 ## The Derrida-Foucault Exchange
 
-Derrida's "Cogito et histoire de la folie" (a 1963 lecture, published 1964 and reprinted in *L'écriture et la différence*, 1967) criticized Foucault's reading of Descartes's treatment of madness in the *First Meditation*, and questioned whether a history of madness could be written without remaining within the language of reason. Foucault replied in 1971 in "Mon corps, ce papier, ce feu," an appendix to later editions of *Histoire de la folie*, accusing Derrida of reducing discourse to texts. The exchange is a landmark dispute over method and not directly about psychiatry.
+Derrida's "Cogito et histoire de la folie" (a 1963 lecture, published 1964 and reprinted in *L'écriture et la différence*, 1967) criticized Foucault's reading of Descartes's treatment of madness in the *First Meditation*, and questioned whether a history of madness could be written without remaining within the language of reason. Foucault replied in 1972 in "Mon corps, ce papier, ce feu," an appendix to the 1972 edition of *Histoire de la folie*, accusing Derrida of reducing discourse to texts. The exchange is a landmark dispute over method and not directly about psychiatry.
 
 ## Influence
 
@@ -80,7 +81,7 @@ Both currents have been criticized for romanticizing madness, for lacking clinic
 
 ## Sources
 
-- Michel Foucault, *Histoire de la folie à l'âge classique* (Plon, 1961).
+- Michel Foucault, *Folie et déraison: Histoire de la folie à l'âge classique* (Plon, 1961).
 - Michel Foucault, *Surveiller et punir* (Gallimard, 1975).
 - Michel Foucault, *La Volonté de savoir* (Gallimard, 1976).
 - Michel Foucault, *Le Pouvoir psychiatrique* (Gallimard/Seuil, 2003).

@@ -4,10 +4,11 @@ id: "WRK-10058"
 type: "عمل / كتاب"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "Caring"
 en: "Caring"
 crumb: "Ethics ← Works ← Caring"
-active_start: 1900
+active_start: 1984
 active_end: "مستمر"
 edges: []
 related: []
@@ -30,7 +31,7 @@ Noddings distinguishes between two kinds of caring. "Natural caring" is the spon
 
 ## Educational Application
 
-Noddings devotes a large part of the book to applying her theory to education. She proposes that schools be organized around "centers of care" (for example, caring for self, intimate others, strangers, animals, plants and the physical environment, and ideas) rather than an exclusive focus on abstract academic achievement. She also proposes that teachers be trained in "receptive engrossment" toward the needs of each student, rather than applying uniform, rigid standards. She later developed these ideas in subsequent books, such as *Caring: A Relational Approach to Ethics and Moral Education* (revised edition, 2003) and *The Challenge to Care in Schools* (1992). Through them she became a leading figure in the educational thought known as the "ethic of care" in schooling, which has influenced discussion of teacher education.
+Noddings devotes a large part of the book to applying her theory to education. She proposes that teachers be trained in "receptive engrossment" toward the needs of each student rather than applying uniform, rigid standards. She later developed these ideas in subsequent books: in *The Challenge to Care in Schools* (1992), she proposes that schools be organized around "centers of care" (for example, caring for self, intimate others, strangers, animals, plants and the physical environment, and ideas) rather than an exclusive focus on abstract academic achievement, and she published an updated edition retitled *Caring: A Relational Approach to Ethics and Moral Education* (2013). Through them she became a leading figure in the educational thought known as the "ethic of care" in schooling, which has influenced discussion of teacher education.
 
 ## Reception and Criticism
 

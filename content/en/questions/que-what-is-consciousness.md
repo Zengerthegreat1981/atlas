@@ -27,7 +27,7 @@ In the book on the soul of *al-Shifa'* (and in *al-Isharat wa al-Tanbihat*), Ibn
 
 ## Consciousness as a Thinking Substance in Descartes (1641)
 
-In *Meditations on First Philosophy* (*Meditationes de Prima Philosophia*, 1641), especially the Second Meditation, Descartes concludes from methodical doubt that he cannot doubt his existence while he is thinking (*Cogito, ergo sum*). For him consciousness is *res cogitans*, a thinking substance distinct from *res extensa*, the extended material substance. It is therefore not a property of matter but an independent substance. This position remains the origin of the dualism that philosophy inherited, and the origin of the question of how mind and body interact.
+In *Meditations on First Philosophy* (*Meditationes de Prima Philosophia*, 1641), especially the Second Meditation, Descartes concludes from methodical doubt that he cannot doubt his existence while he is thinking (the argument commonly summed up as *cogito, ergo sum*, although the *Meditations* themselves do not state the formula in that standard form). For him consciousness is *res cogitans*, a thinking substance distinct from *res extensa*, the extended material substance. It is therefore not a property of matter but an independent substance. This position remains the origin of the dualism that philosophy inherited, and the origin of the question of how mind and body interact.
 
 ## Consciousness as Subjective Experience in Nagel (1974)
 

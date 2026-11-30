@@ -4,6 +4,7 @@ id: "CON-1285"
 type: "مفهوم"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Lifeworld (Lebenswelt): The Lived World Before the Objective"
 en: "Lifeworld: The Pre-Reflective World of Lived Experience"
 crumb: "Bridges ← Concepts ← Lifeworld"
@@ -27,7 +28,7 @@ The lifeworld is the world as it is lived before and beneath theoretical or scie
 
 For Husserl the lifeworld is the pre-given ground from which every science and theory arises: the world of perceived things, practical purposes and shared meanings, in which things appear as useful, threatening or beautiful before they are treated as measurable physical objects. The crisis he diagnoses is a "forgetting" of this origin, so that the idealized constructs of science are taken for reality itself. Access to the lifeworld as a theme of philosophical inquiry requires a suspension (*epoché*) of the scientific and theoretical presuppositions. For Husserl, the lifeworld is thereby also a topic of transcendental phenomenology.
 
-Heidegger's analysis of "being-in-the-world" (*In-der-Welt-sein*) in *Being and Time* (1927) is earlier than the *Crisis* and developed independently. It shares the emphasis on practical, pre-theoretical involvement in a world but rejects Husserl's transcendental subject and his method of reduction, so the two notions should not be equated. Maurice Merleau-Ponty, in *Phenomenology of Perception* (1945), draws on both and treats the lived body as the medium through which the world is experienced. Alfred Schutz transferred the concept into sociology, analysing the everyday life-world (*Alltagswelt*) as constituted in intersubjective interaction (see Schutz and Luckmann, *The Structures of the Life-World*, 1973-83). Jürgen Habermas, in *The Theory of Communicative Action* (1981), uses "lifeworld" for the shared background of communicative action, set against the "systems" of economy and administration.
+Heidegger's analysis of "being-in-the-world" (*In-der-Welt-sein*) in *Being and Time* (1927) is earlier than the *Crisis* and developed independently. It shares the emphasis on practical, pre-theoretical involvement in a world but rejects Husserl's transcendental subject and his method of reduction, so the two notions should not be equated. Maurice Merleau-Ponty, in *Phenomenology of Perception* (1945), draws on both and treats the lived body as the medium through which the world is experienced. Alfred Schutz transferred the concept into sociology, analysing the everyday life-world (*Alltagswelt*) as constituted in intersubjective interaction (see Schutz and Luckmann, *The Structures of the Life-World*, 1973-89). Jürgen Habermas, in *The Theory of Communicative Action* (1981), uses "lifeworld" for the shared background of communicative action, set against the "systems" of economy and administration.
 
 ## Psychological and Therapeutic Meaning
 
@@ -42,6 +43,6 @@ The lifeworld differs from the **environment** as studied in behavioral psycholo
 - Edmund Husserl, *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*, Husserliana VI, The Hague: Nijhoff, 1954; *The Crisis of European Sciences and Transcendental Phenomenology*, trans. David Carr, Evanston: Northwestern University Press, 1970.
 - Martin Heidegger, *Sein und Zeit*, 1927.
 - Maurice Merleau-Ponty, *Phénoménologie de la perception*, Paris: Gallimard, 1945.
-- Alfred Schutz and Thomas Luckmann, *The Structures of the Life-World*, 2 vols., Evanston: Northwestern University Press, 1973-83.
+- Alfred Schutz and Thomas Luckmann, *The Structures of the Life-World*, 2 vols., Evanston: Northwestern University Press, 1973-89.
 - Jürgen Habermas, *The Theory of Communicative Action*, 1981.
 - Havi Carel, *Illness*, Stocksfield: Acumen, 2008.

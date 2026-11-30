@@ -4,6 +4,7 @@ id: "THK-2148"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Zhu Xi (Chu Hsi)"
 en: "Zhu Xi (Chu Hsi)"
 crumb: "Philosophy ← Thinkers ← Zhu Xi (Chu Hsi)"
@@ -47,7 +48,7 @@ Zhu Xi grounded Confucian anthropology in his metaphysics:
 - **Heart-Mind (*Xin*)**: The uniting locus of Principle and *qi*. Drawing upon the *Book of Documents*, Zhu Xi distinguished between the "Mind of Dao" (*Daoxin*), which spontaneously heeds moral principle, and the "Human Mind" (*Renxin*), which responds to bodily impulses and requires vigilant self-governance.
 
 ### The Investigation of Things (*Gewu*) and Cultivation
-In his commentary on the *Great Learning* (*Daxue*), Zhu Xi interpreted the phrase *gewu* ("investigation of things") as the tireless intellectual and moral inquiry into the principle inhering in all external affairs, classical texts, and natural events. This intellectual investigation must be coupled with an internal spiritual attitude of "abiding in reverence" (*juzhi yi jing*)—a quiet, focused mindfulness that maintains the uprightness of the heart-mind.
+In his commentary on the *Great Learning* (*Daxue*), Zhu Xi interpreted the phrase *gewu* ("investigation of things") as the tireless intellectual and moral inquiry into the principle inhering in all external affairs, classical texts, and natural events. This intellectual investigation must be coupled with an internal spiritual attitude of "abiding in reverence" (*jujing*)—a quiet, focused mindfulness that maintains the uprightness of the heart-mind.
 
 ## The Canon of the Four Books
 
@@ -63,7 +64,7 @@ His monumental commentary, *Sishu Zhangju Jizhu* (*Collected Commentaries on the
 
 Zhu Xi's Neo-Confucianism shaped intellectual life throughout East Asia:
 - In Korea, the Joseon dynasty established Cheng-Zhu Neo-Confucianism as state ideology, sparking profound philosophical debates among scholars such as Yi Hwang (Toegye) and Yi I (Yulgok).
-- In Japan, the Tokugawa shogunate established Zhu Xi's philosophy (*Shushigaku*) as the authorized doctrine under Hayashi Razan.
+- In Japan, Hayashi Razan, a scholar in the service of the early Tokugawa shogunate, championed Zhu Xi's philosophy (*Shushigaku*), which the shogunate formally made the orthodox teaching of its academy in the Kansei reform of 1790.
 
 Critics frequently challenged Zhu Xi's system. Wang Yangming (1472–1529) argued that searching for principle in external objects was an exhausting, alienated detour, insisting that the mind itself is principle. In the Qing dynasty, evidential scholars like Dai Zhen (1724–1777) argued that Zhu Xi's separation of principle from physical desire had imported Buddhist asceticism and Daoist quietism into Confucianism, transforming "principle" into a weapon of social repression.
 

@@ -4,6 +4,7 @@ id: SOC-14419
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Sociology of Health and Medicine"
 en: Sociology of Health and Medicine
 crumb: Sociology ← Sociology of Health and Medicine
@@ -43,7 +44,7 @@ The sociology of health and medicine has shaped health policy, medical education
 
 - Parsons, Talcott. *The Social System*. 1951.
 - Becker, Howard S., Blanche Geer, Everett C. Hughes, and Anselm L. Strauss. *Boys in White: Student Culture in Medical School*. 1961.
-- Foucault, Michel. *The Birth of the Clinic: An Archaeology of Medical Perception*. 1963.
+- Foucault, Michel. *The Birth of the Clinic: An Archaeology of Medical Perception*. French original 1963; English translation 1973.
 - Freidson, Eliot. *Profession of Medicine: A Study of the Sociology of Applied Knowledge*. 1970.
 - Illich, Ivan. *Medical Nemesis: The Expropriation of Health*. 1975.
 - Conrad, Peter, and Joseph W. Schneider. *Deviance and Medicalization: From Badness to Sickness*. 1980.

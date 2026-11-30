@@ -4,6 +4,7 @@ id: "WRK-0803"
 type: "عمل / كتاب"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "An Essay on Man - Ernst Cassirer"
 en: "An Essay on Man - Ernst Cassirer"
 crumb: "Bridges ← Works ← An Essay on Man"
@@ -41,7 +42,7 @@ The book was published by Yale University Press in 1944, a year before Cassirer'
 
 ## Reception and Criticism
 
-The book influenced Susanne Langer, who was not his direct pupil: she read his work, translated *Language and Myth* (1946), and in *Philosophy in a New Key* (1942) developed a philosophy of the symbol close to his project, although her book predates *An Essay on Man*. The book is generally classified as an accessible English extension of the programme of the Marburg Neo-Kantian school: extending Kant's question about the conditions of possibility of scientific knowledge to include the conditions of possibility of meaning in all cultural systems. Later work in cognitive science addresses questions close to Cassirer's: Terrence Deacon's *The Symbolic Species* (1997) treats symbolic reference as what distinguishes human cognition, and Michael Tomasello's *Origins of Human Communication* (2008) traces human uniqueness to shared intentionality. Neither derives from Cassirer (Deacon draws on Peirce's semiotics, for example), and both rely on evidence from primates and children rather than on the philosophical method Cassirer adopted, so the relation is one of thematic kinship and not of documented influence.
+Susanne Langer, who was not his direct pupil, drew on Cassirer's earlier work: in *Philosophy in a New Key* (1942), which predates *An Essay on Man*, she developed a philosophy of the symbol close to his project, and she translated his *Language and Myth* (1946). The Stanford Encyclopedia of Philosophy's entry on Langer reports that she apparently influenced *An Essay on Man* itself. The book is generally classified as an accessible English extension of the programme of the Marburg Neo-Kantian school: extending Kant's question about the conditions of possibility of scientific knowledge to include the conditions of possibility of meaning in all cultural systems. Later work in cognitive science addresses questions close to Cassirer's: Terrence Deacon's *The Symbolic Species* (1997) treats symbolic reference as what distinguishes human cognition, and Michael Tomasello's *Origins of Human Communication* (2008) traces human uniqueness to shared intentionality. Neither derives from Cassirer (Deacon draws on Peirce's semiotics, for example), and both rely on evidence from primates and children rather than on the philosophical method Cassirer adopted, so the relation is one of thematic kinship and not of documented influence.
 
 ## The Limits of the Book
 

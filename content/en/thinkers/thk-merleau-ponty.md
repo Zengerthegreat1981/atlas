@@ -3,6 +3,7 @@ slug: "thk-merleau-ponty"
 id: "THK-0328"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Maurice Merleau-Ponty"
 en: "Maurice Merleau-Ponty"
 crumb: "Philosophy ← Thinkers ← Maurice Merleau-Ponty"
@@ -46,7 +47,7 @@ A colleague of Sartre's generation and intellectually close to him, but he diffe
 
 ## Political philosophy and its transformations
 
-Merleau-Ponty's interests were not confined to perception: in "Humanism and Terror" (1947) he discussed the Moscow trials and spoke of revolutionary violence and history, trying to understand Soviet Marxism without justifying it. Then in "Adventures of the Dialectic" (1955) he announced his retreat from his relative support for communism, criticizing Sartre for his rapprochement with it, and their friendship ended in a political and intellectual rupture. This course reveals a constant theme in his philosophy: history has no complete prior meaning but is made by actions in ambiguous situations, so political action cannot properly be reduced either to absolute determinism or to abstract choice.
+Merleau-Ponty's interests were not confined to perception: in "Humanism and Terror" (1947) he discussed the Moscow trials and spoke of revolutionary violence and history, adopting a wait-and-see stance toward Marxism that questioned both blanket condemnations of Soviet communism and defences of liberal democracy; whether the book amounts to a justification of Soviet violence is disputed. Then in "Adventures of the Dialectic" (1955) he announced his retreat from his relative support for communism, criticizing Sartre for his rapprochement with it, and their friendship ended in a political and intellectual rupture. This course reveals a constant theme in his philosophy: history has no complete prior meaning but is made by actions in ambiguous situations, so political action cannot properly be reduced either to absolute determinism or to abstract choice.
 
 ## On perception, art and language
 
@@ -54,7 +55,7 @@ In "Phenomenology of Perception" he starts from the view that perception is not 
 
 ## His influence and reception
 
-His influence passed to cognitive psychology and embodiment-based cognitive science, to feminist studies of the body, and to the applied philosophy of phenomenological treatment, as appears in the work of Francisco Varela and Hubert Dreyfus. In postcolonial thought his name was linked with Fanon, who used the concept of the "bodily schema" in analyzing the experience of the battered body in "Black Skin, White Masks" (1952). He is read in Arab universities within circles of phenomenology and existentialism, though his presence is less than that of Sartre and Heidegger.
+His influence passed to cognitive psychology and embodiment-based cognitive science, to feminist studies of the body, and to the applied philosophy of phenomenological treatment, as appears in the work of Francisco Varela and Hubert Dreyfus. In postcolonial thought his name was linked with Fanon, who used the concept of the "bodily schema" in analyzing the lived experience of the racialized body in "Black Skin, White Masks" (1952). He is read in Arab universities within circles of phenomenology and existentialism, though his presence is less than that of Sartre and Heidegger.
 
 ## Limits of his philosophy and its critique
 

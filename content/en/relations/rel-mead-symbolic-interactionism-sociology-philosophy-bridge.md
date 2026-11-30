@@ -4,6 +4,7 @@ id: "REL-1041"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "George Herbert Mead Between Pragmatist Philosophy and Sociological Symbolic Interactionism"
 en: "George Herbert Mead Between Pragmatist Philosophy and Sociological Symbolic Interactionism"
 crumb: "Bridges ← Relations ← George Herbert Mead Between Pragmatism and Symbolic Interactionism"

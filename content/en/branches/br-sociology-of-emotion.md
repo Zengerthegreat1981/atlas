@@ -4,6 +4,7 @@ id: SOC-14441
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Emotion
 en: Sociology of Emotion
 crumb: Sociology ← Sociology of Emotion

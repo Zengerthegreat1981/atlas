@@ -4,6 +4,7 @@ id: "THK-2840"
 type: "مفكر"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Wilhelm Wundt"
 en: "Wilhelm Wundt"
 crumb: "Bridges ← Thinkers ← Wilhelm Wundt"
@@ -31,7 +32,7 @@ A German scientist and philosopher, founder of the first formal laboratory of ex
 
 ## Life and career
 
-Wundt was born on 16 August 1832 in Neckarau near Mannheim. He studied medicine at Tübingen and Heidelberg and earned his medical degree at Heidelberg in 1855. He worked as assistant to Hermann von Helmholtz in Heidelberg (1858-1864), and wrote *Contributions to the Theory of Sensory Perception* (*Beiträge zur Theorie der Sinneswahrnehmung*, 1862), in which he announced a project for an experimental psychology. He was appointed professor of inductive philosophy at Zurich (1874), and then at Leipzig (1875), where he remained until his retirement in 1917. He died on 31 August 1920 in Großbothen near Leipzig.
+Wundt was born on 16 August 1832 in Neckarau near Mannheim. He studied medicine at Tübingen and Heidelberg and earned his medical degree at Heidelberg in 1856. He worked as assistant to Hermann von Helmholtz in Heidelberg (1858-1864), and wrote *Contributions to the Theory of Sensory Perception* (*Beiträge zur Theorie der Sinneswahrnehmung*, 1862), in which he announced a project for an experimental psychology. He was appointed professor of inductive philosophy at Zurich (1874), and then at Leipzig (1875), where he remained until his retirement in 1917. He died on 31 August 1920 in Großbothen near Leipzig.
 
 ## What he gave
 
@@ -51,7 +52,7 @@ He represents the formal point of separation between psychology and philosophy i
 
 ## The qualification
 
-The historical debate about "father of psychology" deserves clarification: Wundt founded **experimental psychology**, but he himself distinguished it from "formal philosophy," which he regarded as more comprehensive and methodologically deeper, which places experimental psychology, in his own view, in the position of a **branch** of philosophy rather than its opposite. Arthur Blumenthal, in "A Reappraisal of Wilhelm Wundt" (*American Psychologist*, 1975), showed that the image of Wundt in American textbooks (as racist and introspectionist) is the image of Titchener, not his own. Kurt Danziger, in *Constructing the Subject* (Cambridge University Press, 1990), adds that Wundt's laboratory produced data under particular social conditions (the experimenter and the subject) that were not neutral. After his death his influence receded before behaviorism and Gestalt psychology.
+The historical debate about "father of psychology" deserves clarification: Wundt founded **experimental psychology**, but he himself distinguished it from "formal philosophy," which he regarded as more comprehensive and methodologically deeper, which places experimental psychology, in his own view, in the position of a **branch** of philosophy rather than its opposite. Arthur Blumenthal, in "A Reappraisal of Wilhelm Wundt" (*American Psychologist*, 1975), showed that the image of Wundt in American textbooks (as an elementist and introspectionist) is the image of Titchener, not his own. Kurt Danziger, in *Constructing the Subject* (Cambridge University Press, 1990), adds that Wundt's laboratory produced data under particular social conditions (the experimenter and the subject) that were not neutral. After his death his influence receded before behaviorism and Gestalt psychology.
 
 ## His major works
 

@@ -38,7 +38,7 @@ No documented biography of Nagarjuna exists in the historical sense; everything 
 
 ## Influence in Asian cultures and the link to the Arabic heritage
 
-The school's works passed to China when Kumarajiva translated works attributed to Nagarjuna and his school at the beginning of the fifth century CE, giving rise to the Chinese Sanlun school; the tradition then passed to Japan and Tibet, where Madhyamaka became the official theory of most schools. In the medieval Islamic world the name "Nagarjuna" appears in al-Biruni's *Tahqiq ma li-l-Hind* (Researches on India), which mentions him as an Indian alchemist from a region near Somnath, and he is most likely connected with the tradition of the Siddhas and Indian alchemy, not with the disputing philosopher, although the two names were mixed in later accounts. This Arabic mention is therefore a witness to the name's reaching Muslims, not to the transmission of his philosophical method.
+The school's works passed to China when Kumarajiva translated works attributed to Nagarjuna and his school at the beginning of the fifth century CE, giving rise to the Chinese Sanlun school; the tradition then passed to Japan and to Tibet, where Madhyamaka (in its Prāsaṅgika reading) came to be regarded as the highest and official philosophical position. In the medieval Islamic world the name "Nagarjuna" appears in al-Biruni's *Tahqiq ma li-l-Hind* (Researches on India), which mentions him as an Indian alchemist from a region near Somnath, and he is most likely connected with the tradition of the Siddhas and Indian alchemy, not with the disputing philosopher, although the two names were mixed in later accounts. This Arabic mention is therefore a witness to the name's reaching Muslims, not to the transmission of his philosophical method.
 
 ## His place in the current
 
@@ -61,7 +61,7 @@ Another matter deserves notice: the attribution of works to Nagarjuna is a subje
 
 - *Mūlamadhyamakakārikā* (Fundamental Verses of the Middle Way, the foundational text).
 - *Vigrahavyāvartanī* (Averting the Arguments, a reply to objections of realist logicians of the Nyāya type).
-- *Vaidalyaprakaraṇa* (The Critical Chapters).
+- *Vaidalyaprakaraṇa* (Treatise on Pulverization).
 - *Yuktiṣaṣṭikā* (Sixty Verses on Reasoning).
 - *Suhṛllekha* (Letter to a Friend, a letter of advice; attribution sometimes debated).
 - *Ratnāvalī* (The Jewel Garland, a text on ethics and the path; attribution sometimes debated).

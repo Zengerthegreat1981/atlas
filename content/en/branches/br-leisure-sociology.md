@@ -4,6 +4,7 @@ id: SOC-14447
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Leisure Sociology
 en: Leisure Sociology
 crumb: Sociology ← Branches ← Leisure Sociology

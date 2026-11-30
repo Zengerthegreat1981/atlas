@@ -4,6 +4,7 @@ id: SOC-14438
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Digital Sociology
 en: Digital Sociology
 crumb: Sociology ← Digital Sociology

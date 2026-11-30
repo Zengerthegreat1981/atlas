@@ -4,6 +4,7 @@ id: "CON-1271"
 type: "مفهوم"
 part: "bridges"
 level: "متقدم"
+quality: "unverified"
 title: "Dasein: The Being for Whom Its Own Being Is an Issue"
 en: "Dasein: The Entity for Whom Its Own Being is an Issue"
 crumb: "Bridges ← Concepts ← Dasein"
@@ -24,7 +25,7 @@ Heidegger's central term in *Being and Time* (Sein und Zeit, 1927): "Dasein" (Da
 
 ## In the Arabic reception
 
-Abd al-Rahman Badawi introduced the Arab reader to existential philosophy and Heidegger in *al-Zaman al-Wujudi* (Existential Time, 1943). Arab translators have rendered the German term in several ways, among them "al-wujud huna" (being-here) and "al-kaynuna" (a coinage from *kayna*, "to be"), and no single rendering is universally accepted. Fathi al-Meskini published the complete book under the title *al-Kaynuna wa al-Zaman* (Being and Time, 2012). The expression "being-there" recalls the expressions of the mystics about "presence," but this is a linguistic comparison that goes no further than analogy: Heidegger does not speak of divine presence, and in *Being and Time* he noted that the existential analysis of Dasein decides nothing for or against a possible relation to God.
+Abd al-Rahman Badawi introduced the Arab reader to existential philosophy and Heidegger in *al-Zaman al-Wujudi* (Existential Time, 1945). Arab translators have rendered the German term in several ways, among them "al-wujud huna" (being-here) and "al-kaynuna" (from *kana*, "to be"), and no single rendering is universally accepted. Fathi al-Meskini published the complete book under the title *al-Kaynuna wa al-Zaman* (Being and Time, 2012). The expression "being-there" recalls the expressions of the mystics about "presence," but this is a linguistic comparison that goes no further than analogy: Heidegger does not speak of divine presence, and in *On the Essence of Ground* (1929) he noted that the ontological interpretation of Dasein decides nothing for or against a possible relation to God.
 
 ## Philosophical meaning
 
@@ -53,5 +54,5 @@ Sartre and Levinas faulted Heidegger for neglecting the ethical dimension and th
 - Binswanger, Ludwig. *Grundformen und Erkenntnis menschlichen Daseins*. Zürich: Max Niehans, 1942.
 - Boss, Medard. *Grundriss der Medizin und der Psychologie*. Bern: Hans Huber, 1971.
 - Heidegger, Martin. *Zollikoner Seminare*, ed. Medard Boss. Frankfurt: Klostermann, 1987.
-- Badawi, Abd al-Rahman. *al-Zaman al-wujudi*. Cairo, 1943.
+- Badawi, Abd al-Rahman. *al-Zaman al-wujudi*. Cairo, 1945.
 - Dreyfus, Hubert L. *Being-in-the-World: A Commentary on Heidegger's Being and Time, Division I*. Cambridge, MA: MIT Press, 1991.

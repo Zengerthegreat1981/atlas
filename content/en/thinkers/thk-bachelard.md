@@ -4,6 +4,7 @@ id: "THK-2815"
 type: "مفكر"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Gaston Bachelard"
 en: "Gaston Bachelard"
 crumb: "Bridges ← Thinkers ← Gaston Bachelard"

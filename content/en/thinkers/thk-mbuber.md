@@ -4,6 +4,7 @@ id: "THK-1538"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Martin Buber"
 en: "Martin Buber"
 crumb: "Philosophy ← Thinkers ← Martin Buber"
@@ -31,7 +32,7 @@ An Austrian-born Jewish philosopher and scholar, professor of social philosophy 
 
 Martin Buber was born in Vienna on 8 February 1878 and, after his parents' separation, moved as a child to the home of his grandfather Solomon Buber in Lemberg (present-day Lviv). His grandfather was a great scholar of the Midrash and a publisher of its texts, so the grandson grew up in a world that combined the Hasidic traditions of Eastern Europe with German culture. He studied philosophy and art history in Vienna, Leipzig, Berlin and Zurich, and joined the Zionist movement early, editing the journal "Die Welt" in 1901, then founding the journal "Der Jude", which he published between 1916 and 1924. But he distanced himself from the political line of the Zionist leadership and called for a "cultural Zionism" that sees Palestine as a center of spiritual renewal and not merely a state project.
 
-In the 1920s he began, with Franz Rosenzweig, to translate the Hebrew Bible into German, a project that lasted decades and that Buber completed alone after Rosenzweig's death in 1929, until 1961, in a style that imitates the rhythm and repetition of the original text. He taught religion at the University of Frankfurt from 1923 until 1933, when he was forced out by the Nazi regime, then emigrated to Palestine in 1938 and worked as professor of social philosophy at the Hebrew University in Jerusalem until his retirement in 1951. He died in Jerusalem on 13 June 1965.
+In the 1920s he began, with Franz Rosenzweig, to translate the Hebrew Bible into German, a project that lasted decades and that Buber completed alone after Rosenzweig's death in 1929, until 1961, in a style that imitates the rhythm and repetition of the original text. He taught religion at the University of Frankfurt from 1923 until 1933, when, under the new Nazi regime, he gave up the post to pre-empt a forced dismissal, then emigrated to Palestine in 1938 and worked as professor of social philosophy at the Hebrew University in Jerusalem until his retirement in 1951. He died in Jerusalem on 13 June 1965.
 
 ## What he gave
 
@@ -39,7 +40,7 @@ In the 1920s he began, with Franz Rosenzweig, to translate the Hebrew Bible into
   - "I-Thou": a direct, whole, present relation, which cannot be exploited or analyzed.
   - "I-It": an objective, analytic relation that can be exploited, which treats the other as a thing.
   - "The Eternal Thou": God is present in every genuine "I-Thou" relation.
-- **"Dialogue" (Zwiesprache, 1930)**: in his later works he expanded the philosophy of dialogue, and his dialogical essays appeared in English in the collection "Between Man and Man" (1947).
+- **"Dialogue" (Zwiesprache, 1929)**: in his later works he expanded the philosophy of dialogue, and his dialogical essays appeared in English in the collection "Between Man and Man" (1947).
 - **"The Prophetic Faith" (Torat ha-Nevi'im, 1942; English 1949)**: a study of the Hebrew prophets.
 
 ## The philosophy of dialogue and its meaning
@@ -61,7 +62,7 @@ Emmanuel Levinas criticized him for making the relation reciprocal and symmetric
 - *Die Geschichten des Rabbi Nachman* (1906).
 - *Die Legende des Baalschem* (1908).
 - *Ich und Du* (1923).
-- *Zwiesprache* (1930).
+- *Zwiesprache* (1929).
 - *Torat ha-Nevi'im* (1942; English: *The Prophetic Faith*, 1949).
 - *Der Weg des Menschen nach der chassidischen Lehre* (1948).
 
@@ -80,4 +81,4 @@ Buber stands beside philosophical existentialism more than inside it. He never f
 - Friedman, Maurice. *Martin Buber: The Life of Dialogue*. Chicago: University of Chicago Press, 1955.
 - Mendes-Flohr, Paul. *Martin Buber: A Life of Faith and Dissent*. New Haven: Yale University Press, 2019.
 - Cissna, Kenneth N., and Rob Anderson. *Moments of Meeting: Buber, Rogers, and the Potential for Public Dialogue*. Albany: State University of New York Press, 2002.
-- Scott, Sarah. "Martin Buber." *The Stanford Encyclopedia of Philosophy*, edited by Edward N. Zalta, 2021.
+- Scott, Sarah. "Martin Buber." *Internet Encyclopedia of Philosophy*.

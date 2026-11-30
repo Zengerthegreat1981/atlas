@@ -46,7 +46,7 @@ Sartre disagrees with Heidegger on death, and the disagreement matters for thera
 
 - Sartre, Jean-Paul. *L'Être et le Néant: Essai d'ontologie phénoménologique*. Paris: Gallimard, 1943.
 - Sartre, Jean-Paul. *Being and Nothingness*, translated by Hazel E. Barnes. New York: Philosophical Library, 1956.
-- Catalano, Joseph S. *A Commentary on Jean-Paul Sartre's Being and Nothingness*. Chicago: University of Chicago Press, 1974.
+- Catalano, Joseph S. *A Commentary on Jean-Paul Sartre's Being and Nothingness*. New York: Harper & Row, 1974.
 - Flynn, Thomas R. *Sartre: A Philosophical Biography*. Cambridge: Cambridge University Press, 2014.
 - Detmer, David. *Sartre Explained: From Bad Faith to Authenticity*. Chicago: Open Court, 2008.
 - Webber, Jonathan. *Rethinking Existentialism*. Oxford: Oxford University Press, 2018.

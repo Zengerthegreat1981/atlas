@@ -4,6 +4,7 @@ id: "WRK-0525"
 type: "عمل / كتاب"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "The Book of Healing (al-Shifa') by Avicenna (Encyclopedia of Philosophy)"
 en: "The Book of Healing (al-Shifa') by Avicenna"
 crumb: "Philosophy ← Works ← The Book of Healing (al-Shifa') by Avicenna (Encyclopedia of Philosophy)"
@@ -63,17 +64,17 @@ The encyclopedia is organized into four expansive divisions (*jumal*), covering 
 
 ## Historical Composition and Transmission
 
-Avicenna composed *al-Shifa'* in turbulent circumstances while in the service of the Kakuyid ruler Ala al-Dawla, traveling between Hamadan and Isfahan. Sections were often drafted during evenings following state duties or while in hiding during military campaigns.
+Avicenna composed *al-Shifa'* in turbulent circumstances, beginning it in Hamadan, where he served the Buyid ruler Shams al-Dawla, and completing it in Isfahan in the service of the Kakuyid ruler Ala al-Dawla. Sections were often drafted during evenings following state duties or while in hiding during military campaigns.
 
-In twelfth-century Toledo, Spain, Archbishop Raymond sponsored the translation of key sections of *al-Shifa'* into Latin. The philosophical translation team of **Dominicus Gundissalinus** and **Avendauth** (the Jewish philosopher Abraham ibn Daud) translated the psychological book as *Liber de anima seu Sextus de naturalibus* and major parts of the Metaphysics as *Liber de philosophia prima*. These translations ignited the thirteenth-century intellectual revival in Western Europe, becoming foundational authorities for **Albertus Magnus**, **Thomas Aquinas**, and **John Duns Scotus**. In particular, the ontological distinction between essence and existence that underpins Aquinas's *De Ente et Essentia* (c. 1256) was strongly influenced by Avicenna's *Ilahiyyat*.
+In twelfth-century Toledo, Spain, key sections of *al-Shifa'* were translated into Latin; the translation of the psychological book was dedicated to Archbishop John of Toledo. The philosophical translation team of **Dominicus Gundissalinus** and **Avendauth** (a Jewish philosopher often, though not certainly, identified with Abraham ibn Daud) translated the psychological book as *Liber de anima seu Sextus de naturalibus*. The Metaphysics was also translated at Toledo, as *Liber de philosophia prima*, with Gundissalinus named as translator in some manuscripts. These translations ignited the thirteenth-century intellectual revival in Western Europe, becoming foundational authorities for **Albertus Magnus**, **Thomas Aquinas**, and **John Duns Scotus**. In particular, the ontological distinction between essence and existence that underpins Aquinas's *De Ente et Essentia* (c. 1256) was strongly influenced by Avicenna's *Ilahiyyat*.
 
 ## Psychological Foundation: The Internal Senses and the Flying Man
 
 The primary psychological significance of *al-Shifa'* resides in the *Kitab al-Nafs* (Book VI of Natural Philosophy), which became the cornerstone of medieval Islamic and Latin faculty psychology:
 - **Taxonomy of the Internal Senses (*al-hawas al-batina*)**: Avicenna developed from Aristotle's remarks a model of five distinct internal faculties located in the brain:
   1. *Common Sense (al-hiss al-mushtarak / sensus communis)*: Integrates disparate external sensory impressions (color, sound, texture) into a unified perceptual object.
-  2. *Retentive Imagination (al-khayal / formativa)*: Stores the sensible forms received by the common sense after the external object is no longer present.
-  3. *Compositive Imagination (al-mutakhayyila / imaginatio)*: Actively combines and divides stored images (termed *al-mufakkira* or the cogitative faculty when directed by the rational intellect).
+  2. *Retentive Imagination (al-khayal / imaginatio or formans)*: Stores the sensible forms received by the common sense after the external object is no longer present.
+  3. *Compositive Imagination (al-mutakhayyila / imaginativa)*: Actively combines and divides stored images (termed *al-mufakkira* or the cogitative faculty when directed by the rational intellect).
   4. *Estimative Faculty (al-wahm / aestimatio)*: Intuitively perceives non-sensible, immaterial intentions (*ma'ani*) inhering in particulars—such as the sheep perceiving the hostility of a wolf.
   5. *Memory and Recollection (al-dhakira / memoria)*: Stores and retrieves the non-sensory intentions perceived by the *wahm*.
 - **The Flying Man Argument (*al-Rajul al-Mu'allaq*)**: Avicenna formulated a celebrated thought experiment to demonstrate the immateriality and self-subsistence of the soul. He asked the reader to imagine a human being created all at once in adulthood, completely formed, and suspended in an absolute void or air. The individual's eyes are covered, the limbs are separated so that they do not touch, and no sensory stimulus reaches the body. Avicenna argued that even while completely deprived of bodily sensations, sensory perception, and limb awareness, this person would maintain an unmediated, immediate awareness of their own existence and selfhood (*dhatuhu*). Avicenna took this to show that the soul is an immaterial substance distinct from the body; the argument is often compared with Descartes's *cogito*.

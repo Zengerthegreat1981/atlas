@@ -4,6 +4,7 @@ id: SOC-14401
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Ethnomethodological Microsociology"
 en: Ethnomethodological Microsociology
 crumb: Sociology ← Ethnomethodological Microsociology

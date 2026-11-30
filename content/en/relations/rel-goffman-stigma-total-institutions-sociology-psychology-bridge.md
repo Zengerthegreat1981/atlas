@@ -4,6 +4,7 @@ id: "REL-1032"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Goffman Between Sociological Stigma/Total-Institution Analysis and Clinical Psychology"
 en: "Goffman Between Sociological Stigma/Total-Institution Analysis and Clinical Psychology"
 crumb: "Bridges ← Relations ← Goffman Between Sociological Stigma/Total-Institution Analysis and Clinical Psychology"

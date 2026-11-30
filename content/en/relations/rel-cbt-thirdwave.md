@@ -64,7 +64,7 @@ Critics from Buddhist traditions argue that secular mindfulness loses its ethica
 ## Clinical Evidence (in Outline)
 
 - **Borderline personality disorder**: DBT has the strongest randomized-trial evidence among the third-wave approaches; other treatments, including schema-focused and mentalization-based therapies, also have support.
-- **Recurrent depression**: an individual-patient-data meta-analysis (Kuyken et al., 2016) found MBCT reduced relapse risk compared with usual care, with benefit similar to maintenance antidepressant treatment. Cognitive therapy also has relapse-prevention effects.
+- **Recurrent depression**: an individual-patient-data meta-analysis (Kuyken et al., 2016) found MBCT reduced relapse risk compared with those not receiving MBCT; comparisons with active treatments, including maintenance antidepressants, also suggested a lower risk of relapse with MBCT. Cognitive therapy also has relapse-prevention effects.
 - **Anxiety disorders**: standard CBT remains the best-established treatment; ACT has encouraging results, with a less extensive evidence base.
 
 ## Positions on "Evolution or Schism"
@@ -102,6 +102,6 @@ Atlas entries related to this one (from the `related` field), which are internal
 - Zindel V. Segal, J. Mark G. Williams, and John D. Teasdale, *Mindfulness-Based Cognitive Therapy for Depression* (2002).
 - Stefan G. Hofmann and Gordon J. G. Asmundson, "Acceptance and mindfulness-based therapy: New wave or old hat?", *Clinical Psychology Review* (2008).
 - Steven C. Hayes, "Acceptance and Commitment Therapy, Relational Frame Theory, and the Third Wave of Behavioral and Cognitive Therapies," *Behavior Therapy* 35(4), 2004.
-- Steven C. Hayes and Stefan G. Hofmann, *Process-Based CBT*, New Harbinger, 2018.
+- Steven C. Hayes and Stefan G. Hofmann (eds.), *Process-Based CBT*, New Harbinger, 2018.
 - Albert Ellis, *Reason and Emotion in Psychotherapy*, Lyle Stuart, 1962.
 - Willem Kuyken et al., "Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse," *JAMA Psychiatry* (2016).

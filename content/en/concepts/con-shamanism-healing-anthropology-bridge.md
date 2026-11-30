@@ -4,6 +4,7 @@ id: "CON-12571"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Shamanism and Spiritual Healing Practices"
 en: "Shamanism and Spiritual Healing Practices"
 crumb: "Bridges ← Concepts ← Shamanism and Spiritual Healing Practices"
