@@ -4,18 +4,35 @@ id: "WRK-13239"
 type: "عمل / كتاب"
 part: "anthropology"
 level: "متقدم"
-title: "أحياءُ أسبن الفقيرة"
-en: "The Slums of Aspen: Immigrant Poverty in the Richest Place in America"
-author: "Dunn, L."
-publication_year: 2018
+title: "أحياءُ أسبن العشوائية: المهاجرون في مواجهة البيئة في جنة أمريكا"
+en: "The Slums of Aspen: Immigrants vs. the Environment in America's Eden"
+author: "Lisa Sun-Hee Park; David Pellow"
+publication_year: "2011"
 original_language: "الإنجليزية"
-active_start: 2018
-active_end: 2018
+active_start: "2011"
+active_end: "2011"
 edges: []
 related: []
 gaps: []
 ---
 
-# أحياءُ أسبن الفقيرة (The Slums of Aspen: Immigrant Poverty in the Richest Place in America)
+# أحياءُ أسبن العشوائية: المهاجرون في مواجهة البيئة في جنة أمريكا (The Slums of Aspen: Immigrants vs. the Environment in America's Eden)
 
-دراسة الفقر والهجرة في واحدة من أغنى مدن الولايات المتحدة.
+كتابُ ليزا سون-هي بارك وديفيد بيلو (NYU Press، 2011)، يدرس مدينة أسبن في كولورادو بوصفها حالةً حدّيةً في تقاطع **العدالة البيئية** و**سياسة الهجرة** والفخامة الأمريكية.
+
+## الحالة
+
+أسبن من أغنى تجمّعات سكنية في الولايات المتحدة، ويعتمد نمطُ حياتها على جيشٍ من عمّال المهاجرين اللاتينيين الذين يخدمون صناعةَ الترفيه والخدمات، بينما لا يستطيعون السكنَ في المدينة التي يبنونها ويخدمونها. يوثّق الكتاب حملاتٍ محليةً لتشريح المهاجرين من الخدمات والسكن بذريعة «حماية البيئة».
+
+## الإطار التحليلي
+
+يستخدم المؤلفان عدسةَ **العنصرية البيئية** (environmental racism): كيف تُستَثمَر الخطابُ البيئيّ («حماية الطبيعة») لتبرير إقصاءٍ عرقي-طبقيّ، فيما تستهلك الأثرياءُ مواردَ بيئيةً هائلة. العنوانُ مقصودٌ بمفارقته: «الأحياءُ العشوائية» ليست في المدينة الفقيرة بل في ظروف عمّالها الخفيين.
+
+## الأثر
+
+أصبح الكتاب مرجعاً في دراسات العدالة البيئية وعلم اجتماع الهجرة، لكونه يكشف كيف يمكن لسياسات «الاستدامة» ذاتها أن تصبح أداةَ تنقيةٍ اجتماعية في البلدات الأثرياء.
+
+## المصادر
+
+- Park, Lisa Sun-Hee & Pellow, David. *The Slums of Aspen: Immigrants vs. the Environment in America's Eden*. NYU Press, 2011.
+

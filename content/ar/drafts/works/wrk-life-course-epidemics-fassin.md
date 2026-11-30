@@ -4,13 +4,13 @@ id: "WRK-13242"
 type: "عمل / كتاب"
 part: "anthropology"
 level: "متقدم"
-title: "مسارُ الحياة والأوبئة"
-en: "The Life Course of Epidemics: Disease, Society and History"
+title: "الحياة: دليلُ استخدامٍ نقدي"
+en: "Life: A Critical User's Manual"
 author: "Fassin, D."
-publication_year: 2021
+publication_year: "2018"
 original_language: "الإنجليزية"
-active_start: 2021
-active_end: 2021
+active_start: "2018"
+active_end: "2018"
 edges: []
 related: []
 gaps: []
