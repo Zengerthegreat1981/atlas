@@ -4,6 +4,7 @@ id: "REL-0119"
 type: "علاقة بين مدرستين"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "ACT and the Third Wave"
 en: "ACT and the third wave"
 crumb: "Existential Philosophy ← Relations ← ACT and the Third Wave"

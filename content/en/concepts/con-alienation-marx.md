@@ -4,6 +4,7 @@ id: "CON-0434"
 type: "مفهوم"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Marxist Alienation (Entfremdung)"
 en: "Alienation (Marxist concept)"
 crumb: "Philosophy ← Concepts ← Alienation"

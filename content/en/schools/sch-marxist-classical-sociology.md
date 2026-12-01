@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: marxian
 sociological_paradigm: macro
 level: متوسط
+quality: "unverified"
 title: Marxist Classical Sociology
 en: Marxist Classical Sociology
 crumb: Sociology ← Marxism and Conflict
@@ -30,7 +31,7 @@ Historical materialism rests on a distinction between the forces of production, 
 
 ## Key Works and Method
 
-Marx's method, a materialist version of Hegelian dialectic (the label "dialectical materialism" is not Marx's own and was adopted by later writers), treats social forms as historical and contradictory rather than natural and permanent. *The German Ideology* (written 1845–1846, published 1932) states the materialist conception of history in its first systematic form. *The Communist Manifesto* (1848) applies it as a political programme. The *Grundrisse* (written 1857–1858, published 1939) contains Marx's most searching notebooks on method, money, and pre-capitalist societies. *Capital*, Volume 1 (1867), is the school's central work: it analyses the commodity, the labour theory of value, the working day, machinery, and the accumulation of capital, arguing that capitalism's contradictions, overproduction, falling rates of profit, and the growth of a reserve army of labour, drive it toward crisis. Engels's *Anti-Dühring* (1878) popularised the system, and *The Origin of the Family, Private Property and the State* (1884) extended materialism to kinship and the state.
+Marx's method, a materialist version of Hegelian dialectic (the label "dialectical materialism" is not Marx's own and was adopted by later writers), treats social forms as historical and contradictory rather than natural and permanent. *The German Ideology* (written 1845–1846, published 1932) states the materialist conception of history in its first systematic form. *The Communist Manifesto* (1848) applies it as a political programme. The *Grundrisse* (written 1857–1858, published 1939–1941) contains Marx's most searching notebooks on method, money, and pre-capitalist societies. *Capital*, Volume 1 (1867), is the school's central work: it analyses the commodity, the labour theory of value, the working day, machinery, and the accumulation of capital, arguing that capitalism's contradictions, such as the growth of a reserve army of labour, drive it toward crisis; the analysis of the tendency of the rate of profit to fall belongs to the manuscripts of Volume 3. Engels's *Anti-Dühring* (1878) popularised the system, and *The Origin of the Family, Private Property and the State* (1884) extended materialism to kinship and the state.
 
 ## Case Studies
 
@@ -56,7 +57,7 @@ Marxist classical sociology stands in productive tension with the other classica
 
 - Marx, Karl, and Friedrich Engels. *The Communist Manifesto*. London, 1848.
 - Marx, Karl, and Friedrich Engels. *The German Ideology*. Written 1845–1846; published 1932.
-- Marx, Karl. *Grundrisse*. Written 1857–1858; published 1939.
+- Marx, Karl. *Grundrisse*. Written 1857–1858; published 1939–1941.
 - Marx, Karl. *Capital*, Volume 1. Hamburg: Otto Meissner, 1867.
 - Engels, Friedrich. *The Condition of the Working Class in England*. Leipzig: Otto Wigand, 1845.
 - Engels, Friedrich. *The Origin of the Family, Private Property and the State*. Hottingen-Zurich, 1884.

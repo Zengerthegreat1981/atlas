@@ -32,7 +32,7 @@ Despite detailed differences among the legislation of the various Arab states, t
 
 ## National Differences
 
-The statutes diverge sharply on particular points. Tunisia's code of 1956 abolished polygamy and made divorce effective only through the courts. Syria (1953) and Iraq (1959) instead subjected polygamy to judicial permission, while many other states continue to allow it with fewer controls. Minimum marriage ages and the scope for judicial exceptions vary, as do the guardian's role in an adult woman's marriage and the rules on custody. Lebanon has no single code for all citizens: religious communities apply their own laws through their own courts. Kuwait legislated in 1984, the United Arab Emirates in 2005, Qatar in 2006, and Saudi Arabia in 2022.
+The statutes diverge sharply on particular points. Tunisia's code of 1956 abolished polygamy and made divorce effective only through the courts. Syria (1953) and Iraq (1959) instead subjected polygamy to judicial permission, while many other states continue to allow it with fewer controls. Minimum marriage ages and the scope for judicial exceptions vary, as do the guardian's role in an adult woman's marriage and the rules on custody. Lebanon has no single code for all citizens: religious communities apply their own laws through their own courts. Kuwait legislated in 1984, the United Arab Emirates in 2005, Qatar in 2006, and Saudi Arabia in 2022. The UAE replaced its 2005 law with a 2024 decree-law.
 
 ## Amendments over the Decades
 

@@ -4,6 +4,7 @@ id: "CON-0911"
 type: "مفهوم"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Ataraxia and Peace of Mind"
 en: "Ataraxia"
 crumb: "Philosophy ← Concepts ← Ataraxia"
@@ -41,9 +42,9 @@ What best sums this up is the "fourfold remedy" (tetrapharmakos), a formula pres
 
 For Pyrrho (c. 360-270 BCE) and the later Pyrrhonian skeptics, as reported chiefly by Sextus Empiricus, ataraxia is the result of epoché — the suspension of judgment. The logic is exactly the opposite of the Epicurean:
 
-Anxiety for the skeptics does not disappear through correct knowledge but by ceasing to seek knowledge. As long as every argument has an equal argument against it (isostheneia), the seeker of truth is in perpetual torment. And whoever concedes that nothing tips the balance stops judging, and tranquility comes to him by accident, not by pursuit — on the model of the painter Apelles, who could not paint the foam of the horse and threw the sponge in anger, and the foam appeared.
+Anxiety for the skeptics does not disappear through settled doctrine but through suspension of judgment, although Sextus describes the skeptic as one who goes on investigating. As long as every argument has an equal argument against it (isostheneia), the seeker of truth is in perpetual torment. And whoever concedes that nothing tips the balance stops judging, and tranquility comes to him by accident, not by pursuit — on the model of the painter Apelles, who could not paint the foam of the horse and threw the sponge in anger, and the foam appeared.
 
-The difference is thus fundamental: the Epicurean reassures with the answer, and the Pyrrhonist reassures by abandoning the question. This makes the Epicurean, in the skeptics' view, a partisan of a doctrine (dogmatikos), that is, he did not rid himself of the source of anxiety but replaced it with another doctrine.
+The difference is thus fundamental: the Epicurean reassures with the answer, and the Pyrrhonist reassures by leaving the question undecided. This makes the Epicurean, in the skeptics' view, a partisan of a doctrine (dogmatikos), that is, he did not rid himself of the source of anxiety but replaced it with another doctrine.
 
 ## In Contrast with Stoicism
 

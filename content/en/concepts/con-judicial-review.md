@@ -4,6 +4,7 @@ id: "CON-2105"
 type: "مفهوم"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Judicial Review"
 en: "Judicial Review"
 crumb: "Legal Theory ← Concepts ← Judicial Review"
@@ -29,7 +30,7 @@ Marshall and the supporters of judicial review relied on the idea that the will 
 
 ## Global Spread and Multiple Models
 
-Judicial review developed worldwide in two main models. The **decentralized model** (such as the American one) gives every ordinary court the power of constitutional review. The **European centralized model** (first established in Austria's constitution of 1920, whose design Hans Kelsen influenced) entrusts constitutional review to a specialized constitutional court. Many democratic states adopted some form of judicial review after the Second World War (for example Italy and Germany, whose Federal Constitutional Court began work in 1951), often as a safeguard against a recurrence of authoritarian rule through legislative majorities. Some Commonwealth systems, such as the United Kingdom under the Human Rights Act 1998, use weaker forms of review in which courts may declare incompatibility without invalidating legislation.
+Judicial review developed worldwide in two main models. The **decentralized model** (such as the American one) gives every ordinary court the power of constitutional review. The **European centralized model** (developed under Austria's constitution of 1920, whose design Hans Kelsen influenced) entrusts constitutional review to a specialized constitutional court. Many democratic states adopted some form of judicial review after the Second World War (for example Italy and Germany, whose Federal Constitutional Court began work in 1951), often as a safeguard against a recurrence of authoritarian rule through legislative majorities. Some Commonwealth systems, such as the United Kingdom under the Human Rights Act 1998, use weaker forms of review in which courts may declare incompatibility without invalidating legislation.
 
 ## Limitation
 

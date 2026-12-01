@@ -4,6 +4,7 @@ id: "SOC-14262"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Survey: Asking Questions to Measure a Population"
 en: "Survey"
 crumb: "Sociology ← Survey"

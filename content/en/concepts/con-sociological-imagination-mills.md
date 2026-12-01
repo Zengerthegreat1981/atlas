@@ -4,6 +4,7 @@ id: CON-10001
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Sociological Imagination
 en: The Sociological Imagination
 crumb: Sociology ← The Sociological Imagination

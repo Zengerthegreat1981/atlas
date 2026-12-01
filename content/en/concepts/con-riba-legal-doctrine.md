@@ -29,7 +29,7 @@ Classical jurists distinguish between two main types. **Riba al-nasi'a** is the 
 
 ## The Juristic Rationale for the Prohibition
 
-Jurists explain the prohibition of riba by several causes, ranging from the moral dimension (preventing the exploitation of the borrower's need) to the economic dimension (encouraging productive investment based on shared risk, rather than lending that guarantees a return without risk). The alternative model that Islamic jurisprudence proposes, such as *mudaraba* (profit-sharing partnership) and *musharaka* (joint venture), rests on the principle of sharing profit and loss between the two parties to the financing, instead of guaranteeing a fixed return to the capital owner regardless of the actual outcome of the investment project.
+Jurists explain the prohibition of riba by several causes, ranging from the moral dimension (preventing the exploitation of the borrower's need) to the economic dimension (encouraging productive investment based on shared risk, rather than lending that guarantees a return without risk). The alternative model that Islamic jurisprudence proposes, such as *mudaraba* (profit-sharing partnership) and *musharaka* (joint venture), rests on the principle that both parties to the financing share the risk and any profit (in a *mudaraba* a financial loss falls on the capital provider, while the working partner loses his time and effort unless guilty of misconduct or negligence), instead of guaranteeing a fixed return to the capital owner regardless of the actual outcome of the investment project.
 
 ## The Contemporary Debate on Bank Interest
 

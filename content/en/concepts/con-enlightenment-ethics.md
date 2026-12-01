@@ -4,6 +4,7 @@ id: "CON-2255"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Enlightenment Ethics"
 en: "Enlightenment Ethics"
 crumb: "Ethics ← Concepts ← Enlightenment Ethics"
@@ -24,7 +25,7 @@ Before this European turning point, the Islamic civilization had conducted a sim
 
 ## Historical Context
 
-In Europe, Descartes laid the foundations of a rigorous rationalist method, which was later transferred to ethics. Spinoza, in his *Ethics* (published posthumously in 1677), developed a geometric system that deduces virtue from the rational nature of the human being. The decisive moment, however, came with Immanuel Kant. In *Foundations of the Metaphysics of Morals* (1785), he established the principle of the categorical imperative. It holds that the moral act is what the agent can will as a universal law without contradiction, and that the human being is an end in themselves and not a means.
+In Europe, Descartes laid the foundations of a rigorous rationalist method, which was later transferred to ethics. Spinoza, in his *Ethics* (published posthumously in 1677), developed a geometric system that deduces virtue from the rational nature of the human being. The decisive moment, however, came with Immanuel Kant. In *Foundations of the Metaphysics of Morals* (1785), he established the principle of the categorical imperative. It holds that the moral act is what the agent can will as a universal law without contradiction, and that the human being must be treated as an end in themselves and never merely as a means.
 
 On the other side, David Hume developed an opposing empirical position. He affirmed that reason serves the passions and that the basis of moral judgment is sympathy, not abstract inference. Adam Smith developed a related account of sympathy in *The Theory of Moral Sentiments* (1759). In parallel, Jean-Jacques Rousseau developed a theory of the general will and of the natural goodness of humans before society corrupted them. Toward the end of this period, Jeremy Bentham, in *An Introduction to the Principles of Morals and Legislation* (1789), gave classical utilitarianism its best-known early systematic statement; it evaluates an act by its tendency to promote the greatest happiness of the greatest number.
 

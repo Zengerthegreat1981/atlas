@@ -4,6 +4,7 @@ id: SOC-14276
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Regression Analysis
 en: Regression Analysis
 crumb: Sociology ← Regression Analysis

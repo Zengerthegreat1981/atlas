@@ -4,6 +4,7 @@ id: "CON-2136"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Hedonistic vs Preference Utilitarianism"
 en: "Hedonistic vs Preference Utilitarianism"
 crumb: "Ethics ← Concepts ← Hedonistic vs Preference Utilitarianism"
@@ -23,7 +24,7 @@ This concept sits at the core point of disagreement within utilitarianism about 
 
 ## Historical Context
 
-This distinction is tied to the school of consequentialism and utilitarianism (sch-consequentialism-utilitarianism). Jeremy Bentham's formulation in *An Introduction to the Principles of Morals and Legislation* is the purest model of hedonistic utilitarianism, in which pleasure and pain are the "sovereign masters" governing every human act. John Stuart Mill then introduced a qualitative distinction between pleasures (higher and lower), which opened the way beyond pure hedonism. Preference utilitarianism is associated chiefly with R. M. Hare (*Moral Thinking*, 1981) and, in his earlier work, Peter Singer (*Practical Ethics*, 1979), and with the economist John Harsanyi. Singer held in that work that the criterion of moral rightness is the maximal satisfaction of the actual preferences of beings with interests, rather than the production of a particular state of consciousness. There is no ethical tradition in Islamic thought that matches this modern distinction exactly. However, the criticism by Ibn Miskawayh and al-Ghazali of sensual pleasure as a lowly, bestial end, and their preference for intellectual and spiritual pleasure connected with knowledge of God, partly parallels Mill's critical stance toward pure hedonism.
+This distinction is tied to the school of consequentialism and utilitarianism (sch-consequentialism-utilitarianism). Jeremy Bentham's formulation in *An Introduction to the Principles of Morals and Legislation* is the purest model of hedonistic utilitarianism, in which pleasure and pain are the "sovereign masters" governing every human act. John Stuart Mill then introduced a qualitative distinction between pleasures (higher and lower), while continuing to treat pleasure as the good. Preference utilitarianism is associated chiefly with R. M. Hare (*Moral Thinking*, 1981) and, in his earlier work, Peter Singer (*Practical Ethics*, 1979), and with the economist John Harsanyi. Singer held in that work that the criterion of moral rightness is the maximal satisfaction of the actual preferences of beings with interests, rather than the production of a particular state of consciousness. There is no ethical tradition in Islamic thought that matches this modern distinction exactly. However, the criticism by Ibn Miskawayh and al-Ghazali of sensual pleasure as a lowly, bestial end, and their preference for intellectual and spiritual pleasure connected with knowledge of God, partly parallels Mill's critical stance toward pure hedonism.
 
 ## Positions and Debates
 
@@ -35,7 +36,7 @@ The importance of this distinction appears in health policy. The hedonistic appr
 
 ## The Question of Non-Human Beings
 
-This disagreement has a practical consequence for the treatment of animals. The hedonistic approach includes animals within the circle of moral consideration simply by virtue of their capacity to feel pleasure and pain, which fits Singer's argument in *Animal Liberation* (1975) that sentience is the relevant criterion for equal consideration of interests. The preference approach, by contrast, faces a problem in determining whether animals have "preferences" in the fully rational sense that the theory requires. This makes the distinction between the two formulations practically consequential beyond the abstract theory.
+This disagreement has a practical consequence for the treatment of animals. The hedonistic approach includes animals within the circle of moral consideration simply by virtue of their capacity to feel pleasure and pain, which fits Singer's argument in *Animal Liberation* (1975) that sentience is the relevant criterion for equal consideration of interests. Preference-based approaches can also include animals, though identifying their preferences and applying theories that idealize preferences raise difficult questions. This makes the distinction between the two formulations practically consequential beyond the abstract theory.
 
 ## Formal Arguments: Harsanyi and Hare
 

@@ -4,6 +4,7 @@ id: "CON-2244"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Justice (Rawls)"
 en: "Justice (Rawls)"
 crumb: "Ethics ← Concepts ← Justice (Rawls)"
@@ -26,7 +27,7 @@ In Islam, justice is a central value that precedes any later philosophical theor
 
 ## Philosophical Context: Rawls's Theory
 
-In *A Theory of Justice* (1971), Rawls proposed a thought experiment: the "original position" behind a "veil of ignorance." Here, the parties choosing the principles of justice do not know their social position, talents or religion in advance. According to Rawls, they would tend to choose two principles. The first gives priority to equal basic liberties for all. The second permits economic inequality only if it benefits the most disadvantaged groups (the "difference principle"), and only when it is joined with fair equality of opportunity.
+In *A Theory of Justice* (1971), Rawls proposed a thought experiment: the "original position" behind a "veil of ignorance." Here, the parties choosing the principles of justice do not know their social position, talents or religion in advance. According to Rawls, they would tend to choose two principles. The first gives priority to equal basic liberties for all. The second permits economic inequality only if it works to the greatest benefit of the least advantaged members of society (the "difference principle"), and only when it is joined with fair equality of opportunity.
 
 Robert Nozick raised a radical objection in *Anarchy, State, and Utopia* (1974). He argued that Rawls's theory is "patterned," imposing a particular distribution regardless of how wealth was acquired. For Nozick, true justice is procedural. It concerns the legitimacy of acquisition and exchange, not the final outcome. Communitarians, such as Michael Sandel, also criticized the "unencumbered self" which, in his reading, the veil of ignorance presupposes (*Liberalism and the Limits of Justice*, 1982). They argued that human identity cannot be separated from its actual communal affiliations.
 

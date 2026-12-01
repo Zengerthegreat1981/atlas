@@ -4,6 +4,7 @@ id: SOC-14273
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Statistical Significance
 en: Statistical Significance
 crumb: Sociology ← Statistical Significance

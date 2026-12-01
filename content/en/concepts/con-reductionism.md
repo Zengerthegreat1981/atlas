@@ -4,6 +4,7 @@ id: "CON-1142"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Reductionism"
 en: "Reductionism"
 crumb: "Bridges ← Concepts ← Reductionism"

@@ -4,6 +4,7 @@ id: THK-7350
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Talcott Parsons
 en: Talcott Parsons
 crumb: "Sociology ← Talcott Parsons"

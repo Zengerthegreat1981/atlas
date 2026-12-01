@@ -1,0 +1,6 @@
+content/en/debates/dbt-advaita-vs-dvaita.md
+content/en/debates/dbt-boss-binswanger.md
+content/en/debates/dbt-british-yalom.md
+content/en/debates/dbt-evidence.md
+content/en/debates/dbt-extended-mind-clark-chalmers.md
+content/en/debates/dbt-free-will-vs-determinism.md

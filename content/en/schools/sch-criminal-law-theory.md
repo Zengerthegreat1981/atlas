@@ -4,6 +4,7 @@ id: "SCH-12421"
 type: "مدرسة"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Criminal Law Theory"
 en: "Criminal Law Theory"
 crumb: "Legal Theory ← Schools ← Criminal Law Theory"
@@ -32,7 +33,7 @@ Criminal law theory revolves around a central question: **what justifies the sta
 
 ## Key Thinkers
 
-Alongside Beccaria and Bentham, **H.L.A. Hart** stands out for his analytical contribution in *Punishment and Responsibility* (1968). That work dismantled the common confusion between justifying the institution of punishment in general (utilitarian) and distributing it onto particular individuals (retributive), proposing a hybrid compromise between deterrence and retribution. **Gary Becker** stands out in the economic analysis of law with his founding article "Crime and Punishment: An Economic Approach" (1968), which treats the offender as a rational actor who compares the benefit of the crime with its expected cost (the probability of arrest multiplied by the severity of the penalty). This model has been highly influential in law and economics. **Michel Foucault** also contributed, in *Discipline and Punish* (1975), a radical critique of the modern prison as a machine of social discipline rather than a neutral punitive instrument.
+Alongside Beccaria and Bentham, **H.L.A. Hart** stands out for his analytical contribution in *Punishment and Responsibility* (1968). That work dismantled the common confusion between justifying the institution of punishment in general (utilitarian) and distributing it among particular individuals according to principles of responsibility, proposing a hybrid account in which a consequentialist general aim is limited by non-consequentialist constraints, as an alternative to retributive thinking. **Gary Becker** stands out in the economic analysis of law with his founding article "Crime and Punishment: An Economic Approach" (1968), which treats the offender as a rational actor who compares the benefit of the crime with its expected cost (the probability of arrest multiplied by the severity of the penalty). This model has been highly influential in law and economics. **Michel Foucault** also contributed, in *Discipline and Punish* (1975), a radical critique of the modern prison as a machine of social discipline rather than a neutral punitive instrument.
 
 ## Impact and Application
 

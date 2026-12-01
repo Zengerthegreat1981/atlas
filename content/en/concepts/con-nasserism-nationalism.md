@@ -4,6 +4,7 @@ id: "CON-18383"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Nasserism & Arab Nationalism"
 en: "Nasserism & Arab Nationalism"
 crumb: "Arab Thought ← Concepts ← Nasserism & Arab Nationalism"
@@ -42,4 +43,4 @@ Following Nasser's death in September 1970, his successor Anwar al-Sadat dismant
 - Dawisha, Adeed. *Arab Nationalism in the Twentieth Century: From Triumph to Despair*. Princeton: Princeton University Press, 2003.
 - Gordon, Joel. *Nasser's Blessed Movement: Egypt's Free Officers and the July Revolution*. New York: Oxford University Press, 1992.
 - Jankowski, James. *Nasser's Egypt, Arab Nationalism, and the United Arab Republic*. Boulder: Lynne Rienner Publishers, 2002.
-- Nasser, Gamal Abdel. *The Philosophy of the Revolution*. Washington, D.C.: Public Affairs Press, 1955.
+- Nasser, Gamal Abdel. *Egypt's Liberation: The Philosophy of the Revolution*. Washington, D.C.: Public Affairs Press, 1955.

@@ -4,6 +4,7 @@ id: SOC-14277
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociometric Analysis
 en: Sociometric Analysis
 crumb: Sociology ← Sociometric Analysis

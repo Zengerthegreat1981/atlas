@@ -4,6 +4,7 @@ id: "CON-1300"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Brentano's Intentionality"
 en: "Brentano's Intentionality"
 crumb: "Bridges ← Concepts ← Brentano's Intentionality"

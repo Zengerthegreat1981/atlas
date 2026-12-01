@@ -4,6 +4,7 @@ id: "CON-0402"
 type: "مفهوم"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Freedom"
 en: "Freedom"
 crumb: "Existential Philosophy ← Concepts ← Freedom"
@@ -23,7 +24,7 @@ The concept that apparently unites the whole school and in practice divides it �
 
 ## Liberating the Concept
 
-There is no dispute that the human being is free in this school. The whole dispute is over the limits of this freedom: is it absolute or constrained by the situation? Is it individual or entangled with others? And is speaking of it to someone under real pressure liberation or burdening?
+Existentialists generally hold that the human being is free. The dispute centres on the limits of this freedom: is it absolute or constrained by the situation? Is it individual or entangled with others? And is speaking of it to someone under real pressure liberation or burdening?
 
 ## The Core Disputes within the Concept
 

@@ -4,6 +4,7 @@ id: "QUE-0113"
 type: "سؤال توليدي"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "What Is Love?"
 en: "What Is Love?"
 crumb: "Bridges ← Questions ← What Is Love?"

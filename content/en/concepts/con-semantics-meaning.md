@@ -4,6 +4,7 @@ id: "CON-18367"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Arabic Semantics: al-Jurjani's Theory of Nazm"
 en: "Arabic Semantics: al-Jurjani's Theory of Nazm"
 crumb: "Arab Thought ← Concepts ← Arabic Semantics: al-Jurjani's Theory of Nazm"

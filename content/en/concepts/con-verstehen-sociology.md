@@ -4,6 +4,7 @@ id: SOC-14286
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Verstehen Sociology
 en: Verstehen Sociology
 crumb: Sociology ← Verstehen Sociology

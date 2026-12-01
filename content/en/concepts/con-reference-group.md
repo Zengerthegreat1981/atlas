@@ -4,6 +4,7 @@ id: SOC-14235
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Reference Group
 en: Reference Group
 crumb: Sociology ← Reference Group

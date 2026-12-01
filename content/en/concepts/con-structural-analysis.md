@@ -4,6 +4,7 @@ id: SOC-14280
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Structural Analysis
 en: Structural Analysis
 crumb: Sociology ← Structural Analysis

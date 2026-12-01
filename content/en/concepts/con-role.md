@@ -4,6 +4,7 @@ id: SOC-14203
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Role: Expected Behaviour and Social Position"
 en: "Role"
 crumb: "Sociology ← Role"

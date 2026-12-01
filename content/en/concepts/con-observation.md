@@ -4,6 +4,7 @@ id: SOC-14263
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Observation
 en: Observation
 crumb: Sociology ← Observation

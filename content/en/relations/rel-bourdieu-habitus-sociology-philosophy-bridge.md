@@ -4,6 +4,7 @@ id: "REL-1033"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Bourdieu's Habitus: Between Philosophical Structure/Agency Theory and Empirical Sociological Application"
 en: "Bourdieu's Habitus: Between Philosophical Structure/Agency Theory and Empirical Sociological Application"
 crumb: "Bridges ← Relations ← Bourdieu's Habitus: Between Philosophical Structure/Agency Theory and Empirical Sociological Application"

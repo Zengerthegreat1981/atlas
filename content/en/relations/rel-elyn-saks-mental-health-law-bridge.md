@@ -4,6 +4,7 @@ id: "REL-1042"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Elyn Saks: From Lived Experience of Schizophrenia to Mental Health Law Scholarship"
 en: "Elyn Saks: From Lived Experience of Schizophrenia to Mental Health Law Scholarship"
 crumb: "Bridges ← Relations ← Elyn Saks"

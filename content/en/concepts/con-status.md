@@ -4,6 +4,7 @@ id: "SOC-14204"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Status: Position, Prestige, and the Rank Order of Social Life"
 en: "Status"
 crumb: "Sociology ← Status"

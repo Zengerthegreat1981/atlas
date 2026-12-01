@@ -4,6 +4,7 @@ id: "CON-2152"
 type: "مفهوم"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Civil Law Codification"
 en: "Civil Law Codification"
 crumb: "Legal Theory ← Concepts ← Civil Law Codification"
@@ -32,7 +33,7 @@ Codification remains a subject of enduring theoretical debate. Its advocates, su
 
 ## Practical Differences Between the Two Systems in Judicial Application
 
-The choice of codification has a practical effect on the role of the judge. In codified systems (such as France and Egypt), the judge is expected to find the solution to every dispute within the texts of the code itself, even if by analogy from similar articles. In common law systems, by contrast, the judge has wider power to create a new rule through judicial precedent when no legislative text exists. This difference has historically affected how lawyers are trained: the emphasis in the civil law tradition falls on systematic mastery of the structure of the code, whereas the common law tradition focuses on analyzing prior court decisions.
+The choice of codification has a practical effect on the role of the judge. In codified systems (such as France and Egypt), the judge is expected to begin from the texts of the code, including analogy from similar articles. Article 1 of the Egyptian Civil Code, however, directs the judge, where no legislative text applies, to custom, then to the principles of Islamic law, and then to natural law and equity. In common law systems, by contrast, the judge has wider power to create a new rule through judicial precedent when no legislative text exists. This difference has historically affected how lawyers are trained: the emphasis in the civil law tradition falls on systematic mastery of the structure of the code, whereas the common law tradition focuses on analyzing prior court decisions.
 
 ## What the Primary Texts Say
 

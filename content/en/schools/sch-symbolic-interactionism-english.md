@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: interactionist
 sociological_paradigm: micro
 level: متوسط
+quality: "unverified"
 title: Symbolic Interactionism
 en: Symbolic Interactionism
 crumb: Sociology ← Symbolic Interactionism

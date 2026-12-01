@@ -4,6 +4,7 @@ id: "WRK-10078"
 type: "عمل / كتاب"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Model Penal Code"
 author: "American Law Institute"
 publication_year: 1962
@@ -22,7 +23,7 @@ gaps: []
 ---
 # Model Penal Code
 
-A model legislative text (not binding law in itself) drafted by the **American Law Institute** in 1962 with the aim of unifying and organizing American criminal law, which was then scattered across fifty states with conflicting rules. Many states later revised their criminal codes under its influence, and it became a highly influential reference in shaping contemporary American criminal law.
+A model legislative text (not binding law in itself) drafted by the **American Law Institute** in 1962 to assist legislatures in reforming American criminal law, which was then scattered across fifty states with conflicting rules. Many states later revised their criminal codes under its influence, and it became a highly influential reference in shaping contemporary American criminal law.
 
 ## The Methodological Contribution: Organizing Mens Rea
 

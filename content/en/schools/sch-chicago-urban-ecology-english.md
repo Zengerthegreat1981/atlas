@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: ecological
 sociological_paradigm: macro
 level: متوسط
+quality: "unverified"
 title: Chicago School Urban Ecology
 en: Chicago School Urban Ecology
 crumb: Sociology ← Urban Ecology

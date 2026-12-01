@@ -4,6 +4,7 @@ id: "SOC-14259"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Validity: Whether a Measure Measures What It Claims to Measure"
 en: "Validity"
 crumb: "Sociology ← Validity"

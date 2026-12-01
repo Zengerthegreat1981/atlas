@@ -4,6 +4,7 @@ id: SOC-14253
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Variable: Measurement and Variation in Social Research"
 en: "Variable"
 crumb: "Sociology ← Variable"

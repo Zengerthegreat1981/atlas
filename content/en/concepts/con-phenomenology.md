@@ -4,6 +4,7 @@ id: "CON-1287"
 type: "مفهوم"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Phenomenology: The Science of Describing Phenomena as Given"
 en: "Phenomenology: The Science of Describing Phenomena as Given"
 crumb: "Bridges ← Concepts ← Phenomenology"

@@ -54,4 +54,4 @@ Husserl's Logical Investigations (1900–1901) and Ideas I (1913) are the foundi
 - Heidegger, M. (1927). *Sein und Zeit*. Niemeyer. English ed.: *Being and Time*, trans. J. Macquarrie and E. Robinson. Blackwell, 1962.
 - Moran, D. (2000). *Introduction to Phenomenology*. Routledge.
 - Zahavi, D. (2003). *Husserl's Phenomenology*. Stanford University Press.
-- Husserl, E. (1936). *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*. Published posthumously 1954. English ed.: *The Crisis of European Sciences and Transcendental Phenomenology*, trans. D. Carr. Northwestern University Press, 1970.
+- Husserl, E. (1936). *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*. First two parts published in 1936; expanded posthumous edition 1954. English ed.: *The Crisis of European Sciences and Transcendental Phenomenology*, trans. D. Carr. Northwestern University Press, 1970.

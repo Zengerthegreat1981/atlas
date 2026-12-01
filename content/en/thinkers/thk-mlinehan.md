@@ -3,6 +3,7 @@ slug: "thk-mlinehan"
 id: "THK-1599"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Marsha M. Linehan"
 en: "Marsha M. Linehan"
 crumb: "Psychology ← Thinkers ← Marsha M. Linehan"
@@ -27,7 +28,7 @@ An American clinical psychologist (born 1943 in Tulsa, Oklahoma; died in Seattle
 
 ## Biography: From Patient to Therapist
 
-She studied psychology at Loyola University Chicago and received her doctorate there, with clinical training (1971). She taught at the Catholic University of America from 1973 to 1977 and joined the University of Washington in 1977, where she spent decades developing DBT and testing it empirically, retiring in 2019. In 2011 she announced in The New York Times (Carey, 23 June 2011) that in her youth she had spent a long period at the Institute of Living in Hartford because of severe emotional crises and self-harming behavior, beginning at the age of seventeen; she had been diagnosed with schizophrenia at the time and later said her difficulties were more consistent with borderline personality disorder. She said that this experience led her to think about a treatment out of "hell" that would bring the patient to a life worth living. In her memoir "Building a Life Worth Living" (2020, Random House) she presents this biography in detail. The disclosure drew wide attention as a rare case of a therapist who developed a treatment for a disorder she had herself experienced. She belongs to the Catholic Church, and received training in Zen meditation from the Benedictine monk Willigis Jäger and earned the title of Zen teacher.
+She studied psychology at Loyola University Chicago and received her doctorate there, with clinical training (1971). She taught at the Catholic University of America from 1973 to 1977 and joined the University of Washington in 1977, where she spent decades developing DBT and testing it empirically, retiring in 2019. In 2011 she announced in The New York Times (Carey, 23 June 2011) that in her youth she had spent a long period at the Institute of Living in Hartford because of severe emotional crises and self-harming behavior, beginning at the age of seventeen; she had been diagnosed with schizophrenia at the time and later said her difficulties were more consistent with borderline personality disorder. She said that this experience led her to think about a treatment out of "hell" that would bring the patient to a life worth living. In her memoir "Building a Life Worth Living" (2020, Random House) she presents this biography in detail. The disclosure drew wide attention as a rare case of a therapist who developed a treatment for a disorder she had herself experienced. She belonged to the Catholic Church, and received training in Zen meditation from the Benedictine monk Willigis Jäger and earned the title of Zen teacher.
 
 ## What She Gave
 

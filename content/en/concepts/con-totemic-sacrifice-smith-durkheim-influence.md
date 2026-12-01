@@ -4,6 +4,7 @@ id: "CON-11250"
 type: "مفهوم"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (comparative method)"
 study_approach: "Intellectual history of comparative religion"
 title: "Robertson Smith's Totemic Sacrifice Theory and Its Influence on Durkheim"
@@ -26,7 +27,7 @@ An account of the direct intellectual-historical connection between William Robe
 
 ## From *Lectures on the Religion of the Semites* to *The Elementary Forms*
 
-Émile Durkheim read William Robertson Smith's *Lectures on the Religion of the Semites* (1889) in the 1890s. That reading, documented by historians of social thought (especially Robert Alan Jones), was the turning point that moved Durkheim from a general sociological analysis to working directly on religion as a central social phenomenon. From Smith, Durkheim adopted two fundamental hypotheses, which he carried into his last work, *The Elementary Forms of Religious Life* (1912). The first is that ritual (not belief) is the primary unit of analysis of religion. The second is that the collective totemic sacrifice, the communal feast that renews the bond between the group and its god, is the original model from which the whole sacred/profane dichotomy and collective effervescence can later be explained.
+Émile Durkheim read William Robertson Smith's *Lectures on the Religion of the Semites* (1889) in the 1890s. That reading, documented by historians of social thought (especially Robert Alun Jones), was the turning point that moved Durkheim from a general sociological analysis to working directly on religion as a central social phenomenon. From Smith, Durkheim adopted two fundamental hypotheses, which he carried into his last work, *The Elementary Forms of Religious Life* (1912). The first is that ritual (not belief) is the primary unit of analysis of religion. The second is that the collective totemic sacrifice, the communal feast that renews the bond between the group and its god, is the original model from which the whole sacred/profane dichotomy and collective effervescence can later be explained.
 
 ## The Durkheimian Transformation: From the Semitic Totem to the Australian Totem
 

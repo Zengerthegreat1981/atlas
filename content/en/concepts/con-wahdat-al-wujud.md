@@ -73,4 +73,4 @@ Ahmad al-Sirhindi (d. 1034 AH) held that what is perceived in the station of ann
 - Sadr al-Din al-Qunawi, *Miftah al-Ghayb*, ed. Muhammad Khwajawi (Tehran: Intisharat-i Mawla, 1995).
 - William C. Chittick, *The Sufi Path of Knowledge: Ibn al-'Arabi's Metaphysics of Imagination* (Albany: State University of New York Press, 1989).
 - Alexander Knysh, *Ibn 'Arabi in the Later Islamic Tradition* (Albany: State University of New York Press, 1999).
-- Toshihiko Izutsu, *Sufism and Taoism* (Berkeley: University of California Press, 1983).
+- Toshihiko Izutsu, *Sufism and Taoism* (Berkeley: University of California Press, 1984).

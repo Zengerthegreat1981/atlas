@@ -4,7 +4,7 @@ id: "QUE-0108"
 type: "سؤال توليدي"
 part: bridges
 level: "متوسط"
-quality: "incomplete"
+quality: "incomplete unverified"
 title: "What Is Forgiveness?"
 en: "What Is Forgiveness?"
 crumb: "Bridges ← Questions ← What Is Forgiveness?"
@@ -37,7 +37,7 @@ Empirical research on forgiveness began in the 1980s. Robert Enright and his col
 
 ## Collective Dimensions
 
-In the political sphere, forgiveness has been raised within transitional justice. South Africa established the Truth and Reconciliation Commission by law in 1995, which offered amnesty in exchange for full disclosure of crimes. Desmond Tutu described the experience in *No Future Without Forgiveness* (1999). Critics argue that forgiveness may become a pressure on the victim, and that justice and forgiveness are not the same thing: they may mix, but neither can substitute for the other. The concepts also need to be kept apart: forgiveness is chiefly a response of the wronged person, reconciliation is the restoration of a relationship and requires two parties, and legal pardon or amnesty is an act of authority that does not by itself involve either.
+In the political sphere, forgiveness has been raised within transitional justice. South Africa established the Truth and Reconciliation Commission by law in 1995, which considered amnesty for politically motivated acts subject to full disclosure and other legal requirements. Desmond Tutu described the experience in *No Future Without Forgiveness* (1999). Critics argue that forgiveness may become a pressure on the victim, and that justice and forgiveness are not the same thing: they may mix, but neither can substitute for the other. The concepts also need to be kept apart: forgiveness is chiefly a response of the wronged person, reconciliation is the restoration of a relationship and requires two parties, and legal pardon or amnesty is an act of authority that does not by itself involve either.
 
 ## Limits
 

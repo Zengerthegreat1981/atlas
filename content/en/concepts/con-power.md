@@ -4,6 +4,7 @@ id: "SOC-14210"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Power: Getting Others to Do What They Would Not Otherwise Do"
 en: "Power"
 crumb: "Sociology ← Power"

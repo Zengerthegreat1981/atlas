@@ -4,6 +4,7 @@ id: "SOC-14217"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Society: The Web of Relations That Outlives Its Members"
 en: "Society"
 crumb: "Sociology ← Society"

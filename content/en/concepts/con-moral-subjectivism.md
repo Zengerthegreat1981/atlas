@@ -4,6 +4,7 @@ id: "CON-2208"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Moral Subjectivism"
 en: "Moral Subjectivism"
 crumb: "Ethics ← Concepts ← Moral Subjectivism"
@@ -22,7 +23,7 @@ Moral subjectivism is a metaethical position holding that moral judgments ("this
 
 ## Attitudes Toward the Idea in Islamic Thought
 
-Most Muslim theologians, both Mu'tazila and Ash'ari, rejected any pure form of moral subjectivism. They agreed that actions possess a stable quality of goodness or badness that does not change with shifting desires, although they differed about the source by which this quality is perceived: reason for the Mu'tazila, revelation for the Ash'aris. Some Sufi writings that stress the inner taste (*dhawq*) of the seeker may sound close to subjectivism, though they are not usually presented as such. Mainstream jurists and theologians, however, regarded the outward rulings as binding on all and resisted any subordination of morality to the changing desires of individuals.
+Most Muslim theologians, both Mu'tazila and Ash'ari, rejected any pure form of moral subjectivism. They agreed that moral standards do not change with shifting desires, although they differed about their ground: the Mu'tazila held that good and bad are objective properties of actions that reason can know, while the Ash'aris denied that these are inherent in actions and made ethical standards depend on God's command. Some Sufi writings that stress the inner taste (*dhawq*) of the seeker may sound close to subjectivism, though they are not usually presented as such. Mainstream jurists and theologians, however, regarded the outward rulings as binding on all and resisted any subordination of morality to the changing desires of individuals.
 
 ## Historical Context in Western Philosophy
 
@@ -34,7 +35,7 @@ In the twentieth century, the emotivists, such as A. J. Ayer and C. L. Stevenson
 
 A strong logical objection to subjectivism is often put as the problem of disagreement. If Zaid says "abortion is permissible" and Hind says "abortion is wrong," subjectivism makes both statements true together (each according to its own speaker), even though the disagreement appears to be a genuine contradiction. This empties moral debate of its meaning, since neither party can actually be mistaken. A further objection holds that subjectivism makes it difficult to explain moral progress in history, such as the abolition of slavery. If a moral judgment were relative to each individual or era, it would not be legitimate to say that the defenders of slavery in the past were truly wrong.
 
-An applied example: when a person says, "I believe that white lies are acceptable," subjectivism makes this statement true for that person alone. This does not mean that someone who holds the opposite view is mistaken. Consequently, a genuine moral dialogue between the two sides becomes logically impossible.
+An applied example: when a person says, "I believe that white lies are acceptable," subjectivism makes this statement true for that person alone. This does not mean that someone who holds the opposite view is mistaken. Critics argue that this makes disagreement difficult to explain; subjectivists can respond that the parties still disagree in their attitudes.
 
 ## Further Primary Sources
 

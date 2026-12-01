@@ -29,7 +29,7 @@ This concept overlaps considerably with **istihsan**, but according to many usul
 
 ## Al-Ghazali: Strict Conditions for Its Acceptance
 
-Al-Ghazali, in *al-Mustasfa*, stipulates strict conditions for adopting unregulated public interest as a proof: that it be **necessary** (not merely an embellishment or complement), **definitive** (not merely presumed), and **universal** (serving the community in general, not a particular individual). These restrictions aim to prevent arbitrary expansion in using public interest as a pretext for changing rulings without any control. His standard illustration is the case of an enemy using Muslim captives as human shields, where, if the army does not attack, the enemy will overrun the Muslim community; he regarded attacking as justified because the interest at stake is necessary, definitive and universal.
+Al-Ghazali, in *al-Mustasfa*, stipulates strict conditions for adopting unregulated public interest as a proof: that it be **necessary** (not merely an embellishment or complement), **definitive** (not merely presumed), and **universal** (serving the community in general, not a particular individual). These restrictions aim to prevent arbitrary expansion in using public interest as a pretext for changing rulings without any control. His standard illustration is the case of an enemy using Muslim captives as human shields, where, if the army does not attack, the enemy will overrun the Muslim community; he presented an argument for attacking because the interest at stake is necessary, definitive and universal, while leaving the question open to ijtihad and acknowledging that prohibition was also plausible.
 
 ## Importance in Comparative Legal Theory
 

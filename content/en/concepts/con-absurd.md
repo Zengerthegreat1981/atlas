@@ -4,6 +4,7 @@ id: "CON-0416"
 type: "مفهوم"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "The Absurd: Collision Without Resolution"
 en: "The Absurd"
 crumb: "Existentialism ← Core Concepts ← The Absurd"

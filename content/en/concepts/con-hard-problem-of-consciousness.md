@@ -4,6 +4,7 @@ id: "CON-1020"
 type: "مفهوم"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "The Hard Problem of Consciousness and Qualia"
 en: "Hard Problem Of Consciousness"
 crumb: "Philosophy ← Concepts ← The Hard Problem of Consciousness and Qualia"
@@ -25,7 +26,7 @@ gaps: []
 
 Chalmers distinguishes the hard problem from what he terms the "easy problems" of consciousness:
 - **The Easy Problems**: These concern the cognitive and neurocomputational mechanisms of perception, discrimination of environmental stimuli, integration of information, verbal reportability of internal states, focus of attention, and behavioral control. They are "easy" not because neuroscience finds them trivial, but because they are tractable via the standard methods of cognitive science and neurobiology: discovering neural mechanisms that perform computational functions.
-- **The Hard Problem**: This problem persists even if every cognitive and neural mechanism is thoroughly mapped. It asks why the execution of these functions is accompanied by felt, subjective experience (*qualia*). A purely functional or physical description specifies what mechanisms do, but remains logically compatible with the complete absence of conscious awareness.
+- **The Hard Problem**: This problem persists even if every cognitive and neural mechanism is thoroughly mapped. It asks why the execution of these functions is accompanied by felt, subjective experience (*qualia*). On Chalmers's view, a purely functional or physical description specifies what mechanisms do, but remains logically compatible with the complete absence of conscious awareness.
 
 ## Influential Arguments and Thought Experiments
 

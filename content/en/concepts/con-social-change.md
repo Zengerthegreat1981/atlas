@@ -4,6 +4,7 @@ id: SOC-14225
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Social Change
 en: Social Change
 crumb: Sociology ← Social Change

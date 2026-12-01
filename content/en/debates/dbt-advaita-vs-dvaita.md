@@ -81,6 +81,6 @@ A persistent issue in modern comparative scholarship is whether Advaita's non-du
 - Madhva. *Brahma Sutra Bhashya* and *Anuvyakhyana* (13th century CE).
 - Sharma, C. (1960). *A Critical Survey of Indian Philosophy*. Rider & Co.
 - Sharma, B. N. K. *History of the Dvaita School of Vedanta and Its Literature*. Booksellers' Publishing Co., 1960-61.
-- Deutsch, E. (1969). *Advaita Vedanta: A Philosophical Reconstruction*. University Press of Hawaii.
+- Deutsch, E. (1969). *Advaita Vedanta: A Philosophical Reconstruction*. East-West Center Press.
 - Halbfass, W. (1988). *India and Europe: An Essay in Understanding*. State University of New York Press.
 - Rambachan, A. (2006). *The Advaita Worldview: God, World, and Humanity*. State University of New York Press.

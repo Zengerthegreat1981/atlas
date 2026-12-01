@@ -4,6 +4,7 @@ id: "CON-18360"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Dhikr & Remembrance"
 en: "Dhikr & Remembrance"
 crumb: "Arab Thought ← Concepts ← Dhikr & Remembrance"
@@ -51,4 +52,4 @@ Dhikr cannot be confined to the Sufis, since it is a general act of worship in t
 - al-Suyuti, Jalal al-Din. *The Remembrance of God: The Outcome of Contemplation over Loud Dhikr*. Translated by Sajeda Maryam Poswal. Revised by Gibril Fouad Haddad. Bristol: Amal Press, 2008.
 - Gardet, Louis. "Dhikr." In *Encyclopaedia of Islam*, 2nd ed., vol. 2. Leiden: Brill, 1965.
 - Ibn 'Ata' Allah. *The Key to Salvation: A Sufi Manual of Invocation*. Translated by Mary Ann Koury Danner. Cambridge: Islamic Texts Society, 1996.
-- Ibn Qayyim al-Jawziyya. *The Invocation of God (Al-Wabil al-Sayyib)*. Translated by Michael Abdurrahman Fitzgerald and Moulay Youssef Slitine. Cambridge: Islamic Texts Society, 2000.
+- Ibn Qayyim al-Jawziyya. *Ibn Qayyim al-Jawziyya on the Invocation of God (Al-Wabil al-Sayyib)*. Translated by Michael Abdurrahman Fitzgerald and Moulay Youssef Slitine. Cambridge: Islamic Texts Society, 2000.

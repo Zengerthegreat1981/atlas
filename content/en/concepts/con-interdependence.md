@@ -4,6 +4,7 @@ id: "CON-2205"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Interdependence"
 en: "Interdependence"
 crumb: "Ethics ← Concepts ← Interdependence"
@@ -26,7 +27,7 @@ The idea of interdependence appears in the Islamic heritage in terms of social s
 
 ## In Western Philosophy
 
-Contemporary environmental ethics has extended the concept to cover the relationship between humans and nature. The most prominent formulation is that of Aldo Leopold in *A Sand County Almanac* (1949), where he called for a "Land Ethic" (Land Ethic) based on the idea that the human being is a member of a broader "biotic community" that includes soil, water, plants and animals. On this view, any act is ethically right if it preserves the integrity, stability and beauty of this community. Care ethicists (Care Ethics), foremost among them Nel Noddings, also built their ethics on the premise that the human being is necessarily a relational creature, whose moral identity is formed through relationships of interdependence from childhood, rather than through a social contract among fully independent individuals. The concept is also invoked in critiques of individualistic liberalism from the perspective of communitarians (Communitarians), such as Alasdair MacIntyre, who argued in *Dependent Rational Animals* (1999) that human beings are vulnerable and dependent animals whose flourishing requires networks of giving and receiving, and that virtues themselves can only be acquired within a community that teaches the individual, corrects them, and in turn needs them when they grow old.
+Contemporary environmental ethics has extended the concept to cover the relationship between humans and nature. The most prominent formulation is that of Aldo Leopold in *A Sand County Almanac* (1949), where he called for a "Land Ethic" (Land Ethic) based on the idea that the human being is a member of a broader "biotic community" that includes soil, water, plants and animals. On this view, acts are right insofar as they tend to preserve the integrity, stability and beauty of this community. Care ethicists (Care Ethics), foremost among them Nel Noddings, also built their ethics on the premise that the human being is necessarily a relational creature, whose moral identity is formed through relationships of interdependence from childhood, rather than through a social contract among fully independent individuals. The concept is also invoked in critiques of individualistic liberalism from the perspective of communitarians (Communitarians), such as Alasdair MacIntyre, who argued in *Dependent Rational Animals* (1999) that human beings are vulnerable and dependent animals whose flourishing requires networks of giving and receiving, and that virtues themselves can only be acquired within a community that teaches the individual, corrects them, and in turn needs them when they grow old.
 
 ## Applications and Uses
 

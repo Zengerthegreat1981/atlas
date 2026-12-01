@@ -4,6 +4,7 @@ id: SOC-14126
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Randall Collins
 en: Randall Collins
 crumb: "Sociology ← Randall Collins"

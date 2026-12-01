@@ -4,6 +4,7 @@ id: "THK-2852"
 type: "مفكر"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Hermann von Helmholtz"
 en: "Hermann von Helmholtz"
 crumb: "Bridges ← Thinkers ← Hermann von Helmholtz"

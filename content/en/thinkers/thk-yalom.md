@@ -4,6 +4,7 @@ id: "THK-0112"
 type: "مفكر"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Irvin D. Yalom"
 en: "Irvin D. Yalom"
 crumb: "Existential Psychotherapy ← People ← Irvin D. Yalom"

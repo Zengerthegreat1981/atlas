@@ -4,6 +4,7 @@ id: SOC-14275
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Standard Deviation
 en: Standard Deviation
 crumb: Sociology ← Standard Deviation

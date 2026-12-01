@@ -30,7 +30,7 @@ An experimental study published by Pascal Boyer with Charles Ramble in the journ
 
 ## The Cross-Cultural Design
 
-The two researchers tested the hypothesis in three culturally distant contexts, geographically and religiously: France (a Western secular/Catholic background), Gabon (a traditional African context, with Fang participants), and Nepal (a Himalayan context, with data gathered by Ramble, a scholar of Tibetan culture). At each site, participants were presented with lists of concepts (beings and objects) that varied in the degree to which they violated innate ontological expectations, and their recall of them was then measured.
+The two researchers tested the hypothesis in three culturally distant contexts, geographically and religiously: France (a Western secular/Catholic background), Gabon (a traditional African context, with Fang participants), and Nepal (a Himalayan context, with data gathered by Ramble, a scholar of Tibetan culture). At each site, participants were presented with narratives describing people and objects with different kinds of conceptual violations, and their recall was then measured.
 
 ## The Result
 

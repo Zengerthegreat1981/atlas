@@ -39,7 +39,7 @@ In contrast, Epicurus of Samos (341–270 BCE) rejected the strict Democritean a
 
 ## Early modern continuation: Spinoza and Kant
 
-Baruch Spinoza (1632–1677) reformulated universal determinism rationally in the *Ethics* (published posthumously in 1677; see Part I, Proposition 29 and the Appendix to Part I): everything in nature follows necessarily from the nature of God/substance, and there is no "free" will in an undetermined sense; what we call freedom is ignorance of the causes that move us. Immanuel Kant (1724–1804), in the *Critique of Pure Reason* (1781, the Third Antinomy) and the *Critique of Practical Reason* (1788), attempted a solution different from the Stoic one: he separated the world of appearances, governed by strict causal determinism, from the intelligible standpoint of the "thing in itself", where the rational agent can be a free cause in a transcendental sense that, Kant argued, does not contradict natural determinism, and he treated freedom as the condition of the moral law.
+Baruch Spinoza (1632–1677) reformulated universal determinism rationally in the *Ethics* (published posthumously in 1677; see Part I, Proposition 29 and the Appendix to Part I): everything in nature follows necessarily from the nature of God/substance, and there is no "free" will in an undetermined sense; the belief that our choices are uncaused arises from ignorance of their causes, while freedom involves acting from an adequate understanding of our nature. Immanuel Kant (1724–1804), in the *Critique of Pure Reason* (1781, the Third Antinomy) and the *Critique of Practical Reason* (1788), attempted a solution different from the Stoic one: he separated the world of appearances, governed by strict causal determinism, from the intelligible standpoint of the "thing in itself", where the rational agent can be a free cause in a transcendental sense that, Kant argued, does not contradict natural determinism, and he treated freedom as the condition of the moral law.
 
 ## Sources
 
@@ -47,5 +47,5 @@ Baruch Spinoza (1632–1677) reformulated universal determinism rationally in th
 - Bobzien, Susanne. *Determinism and Freedom in Stoic Philosophy*. Oxford University Press, 1998.
 - Kidd, I. G. *Posidonius: The Commentary*. Cambridge University Press, 1988.
 - Lucretius, *De Rerum Natura*, Book II, c. 55 BCE (the fullest surviving exposition of the Epicurean atomic swerve).
-- Spinoza, *Ethics*, Part I, 1677; ed. and trans. Edwin Curley, Princeton University Press, 1985.
+- Spinoza, *Ethics*, Part I, 1677; in *The Collected Works of Spinoza*, vol. I, ed. and trans. Edwin Curley, Princeton University Press, 1985.
 - Kant, *Critique of Practical Reason*, 1788; trans. Mary Gregor, Cambridge University Press, 1997.

@@ -4,6 +4,7 @@ id: "CON-0621"
 type: "مفهوم"
 part: philosophy
 level: "مبتدئ"
+quality: "unverified"
 title: "Li (禮) — Ritual and Propriety"
 en: "Li (Ritual / Propriety)"
 crumb: "Philosophy ← Concepts ← Li (禮) — Ritual and Propriety"

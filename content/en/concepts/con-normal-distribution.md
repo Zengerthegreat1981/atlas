@@ -45,7 +45,7 @@ The normal distribution remains central to quantitative sociology, but its role 
 
 ## Empirical Examples
 
-Adult height within one sex in a reasonably homogeneous population is approximately normal, as are many other body measurements, the kind of evidence Quetelet relied on. Intelligence test scores form a bell curve largely by design: raw results are standardised, conventionally to a mean of 100 and often a standard deviation of 15, so the shape of the reported scale is not independent proof about the underlying ability. In opinion polling, individual answers may be a simple yes or no, yet the proportion computed from repeated large random samples is approximately normal, which supports the familiar margin of error. Income and city size, by contrast, are strongly skewed and serve as standard counterexamples.
+Adult height within one sex in a reasonably homogeneous population is approximately normal, as are many other body measurements, the kind of evidence Quetelet relied on. Intelligence test scores form a bell curve largely by design: they are commonly reported as standard scores with a mean of 100 and often a standard deviation of 15, and normalised scoring converts percentile ranks into positions on the normal curve. Rescaling alone would preserve the shape of the raw score distribution, but a normalised scale is not independent proof about the shape of the underlying ability. In opinion polling, individual answers may be a simple yes or no, yet the proportion computed from repeated large random samples is approximately normal, which supports the familiar margin of error. Income and city size, by contrast, are strongly skewed and serve as standard counterexamples.
 
 ## Readings across Schools
 

@@ -4,6 +4,7 @@ id: SOC-14236
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Primary Group
 en: Primary Group
 crumb: Sociology ← Primary Group

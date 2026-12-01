@@ -4,6 +4,7 @@ id: "CON-0634"
 type: "مفهوم"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Māyā (Philosophical Illusion / Cosmic Apparition)"
 en: "Māyā (Philosophical Illusion / Cosmic Apparition)"
 crumb: "Philosophy ← Concepts ← Māyā"
@@ -27,7 +28,7 @@ A pivotal concept in [Vedanta](sch-vedanta), with different meanings depending o
 
 ## Systematic School Interpretations
 
-- **[Shankara](thk-shankara) (Advaita Vedanta)**: Māyā is intimately connected with *avidyā* (primal ignorance). Because Brahman is non-dual, changeless consciousness, the appearance of multiplicity, change, and individual selves (*jīvas*) cannot possess absolute reality (*pāramārthika sattā*). Yet the empirical world is not an utter void or non-entity (*asat* like a hare's horn); it possesses empirical, practical reality (*vyāvahārika sattā*) until metaphysical liberation occurs. Advaitins classically define māyā as **anirvacanīya**—inexpressible or indeterminable either as real (*sat*) or as unreal (*asat*). Māyā has two primary functions: the power to veil (*āvaraṇa-śakti*), concealing the non-dual reality of Brahman, and the power to project (*vikṣepa-śakti*), superimposing (*adhyāsa*) the manifold world onto Brahman, as a rope is mistaken for a snake in dim light.
+- **[Shankara](thk-shankara) (Advaita Vedanta)**: Śaṅkara himself uses the term *māyā* infrequently and centres his account on *avidyā*; the fuller theory of māyā as a creative material cause equated with beginningless ignorance was developed by later Advaitins, and how far it can be read back into him is contested. In Advaita, māyā is intimately connected with *avidyā* (primal ignorance). Because Brahman is non-dual, changeless consciousness, the appearance of multiplicity, change, and individual selves (*jīvas*) cannot possess absolute reality (*pāramārthika sattā*). Yet the empirical world is not an utter void or non-entity (*asat* like a hare's horn); it possesses empirical, practical reality (*vyāvahārika sattā*) until metaphysical liberation occurs. Advaitins classically define māyā as **anirvacanīya**—inexpressible or indeterminable either as real (*sat*) or as unreal (*asat*). Māyā has two primary functions: the power to veil (*āvaraṇa-śakti*), concealing the non-dual reality of Brahman, and the power to project (*vikṣepa-śakti*), superimposing (*adhyāsa*) the manifold world onto Brahman, as a rope is mistaken for a snake in dim light.
 - **Vācaspati Miśra and the Sub-School Debates**: Post-Shankara Advaita divided sharply over the locus (*āśraya*) and object (*viṣaya*) of *avidyā*. In his commentary *Bhāmatī*, Vācaspati Miśra (9th–10th century CE) argued that the individual soul (*jīva*) is the locus of ignorance, while Brahman is its object. Vācaspati distinguished between psychological ignorance rooted in individual memory impressions (*saṃskāras*) and objective cosmic illusion, thereby safeguarding the absolute purity and unconditioned perfection of Brahman from being the subject of ignorance. In contrast, the rival Vivaraṇa school (founded by Prakāśātman) asserted that Brahman must be both the locus and the object of *avidyā*, treating māyā as an objective, positive ontological power (*bhāvarūpa*).
 - **Ramanuja (Viśiṣṭādvaita / Qualified Non-Dualism)**: Ramanuja rejects the Advaitin doctrine of an indeterminable, illusory māyā. In his *Śrī-bhāṣya*, he formulates seven major objections (*saptavidha-anupapatti*) against Advaitin *avidyā*. For Ramanuja, the physical cosmos is utterly real, constituting the divine body (*śarīra*) of Brahman (Vishnu). Māyā signifies God's wondrous, real creative potency (*vicitra-sṛṣṭi-kāriṇī śakti*) and the primordial material matrix (*prakṛti*) utilized in cosmic manifestation, not cognitive deception.
 - **Madhva (Dvaita / Dualism)**: Madhva maintains strict realism and five fundamental, eternal dualities (*pañca-bheda*). The world and matter are completely real. Madhva interprets māyā not as illusion, but as the inscrutable will and gracious power of Vishnu, the sole independent reality (*svatantra*), upon whom all dependent beings (*paratantra*) rely.
@@ -51,6 +52,6 @@ Modern Arabic-language philosophical scholarship engaged the concept of *māyā*
 
 - Shankara, *Brahma-sūtra-bhāṣya*, translated by George Thibaut as *The Vedânta-Sûtras with the Commentary by Sankarâkârya*, Sacred Books of the East, vols. 34 and 38, Oxford University Press, 1890 and 1896.
 - Karl H. Potter (ed.), *Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta up to Śaṃkara and His Pupils*, Princeton University Press, 1981.
-- Eliot Deutsch, *Advaita Vedanta: A Philosophical Reconstruction*, University of Hawaii Press, 1969.
+- Eliot Deutsch, *Advaita Vedanta: A Philosophical Reconstruction*, East-West Center Press, 1969.
 - M. Hiriyanna, *Outlines of Indian Philosophy*, George Allen & Unwin, 1932.
 - Abu al-Ala Afifi, *The Mystical Philosophy of Muhyid Din Ibnul Arabi*, Cambridge University Press, 1939.

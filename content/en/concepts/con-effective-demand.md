@@ -4,6 +4,7 @@ id: "CON-20416"
 type: "مفهوم"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Effective Demand"
 en: "Effective Demand"
 crumb: "Political Economy ← Concepts ← Effective Demand"
@@ -29,7 +30,7 @@ The concept stands in direct opposition to the classical **Say's law of markets*
 
 ## An equilibrium point without full employment
 
-In Keynes's formulation (chapter 3 of the *General Theory*), the level of effective demand is the value of aggregate demand at the point where the aggregate supply curve (business owners' expectations of returns from different levels of employment) intersects the aggregate demand curve (their expectations of actual spending on what they produce). Unlike classical theory, which assumed this point always falls at full employment through the flexibility of wages and prices, Keynes held that it may settle at a much lower level of employment, with long-term involuntary unemployment, and that no automatic market mechanism corrects this situation quickly enough.
+In Keynes's formulation (chapter 3 of the *General Theory*), the level of effective demand is the value of aggregate demand at the point where the aggregate supply curve (the proceeds needed to make different levels of employment worthwhile) intersects the aggregate demand curve (their expectations of actual spending on what they produce). Unlike classical theory, which assumed this point always falls at full employment through the flexibility of wages and prices, Keynes held that it may settle at a much lower level of employment, with long-term involuntary unemployment, and that no automatic market mechanism corrects this situation quickly enough.
 
 ## Its relationship to the multiplier and fiscal policy
 

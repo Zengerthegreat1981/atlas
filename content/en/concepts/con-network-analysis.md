@@ -4,6 +4,7 @@ id: SOC-14272
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Network Analysis
 en: Network Analysis
 crumb: Sociology ← Network Analysis

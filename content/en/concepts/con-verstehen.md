@@ -4,6 +4,7 @@ id: SOC-14285
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Verstehen: Interpretive Understanding in Sociology"
 en: "Verstehen"
 crumb: "Sociology ← Verstehen"

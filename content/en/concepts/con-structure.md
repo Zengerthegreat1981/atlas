@@ -4,6 +4,7 @@ id: "SOC-14223"
 type: "مفهوم"
 part: "sociology"
 level: "متوسط"
+quality: "unverified"
 title: "Structure: The Patterned Relations That Shape Social Life"
 en: "Structure"
 crumb: "Sociology ← Structure"
@@ -62,7 +63,7 @@ The concept remains indispensable. Contemporary research applies it to digital p
 - Sewell, William H., Jr. "A Theory of Structure: Duality, Agency, and Transformation." *American Journal of Sociology* 98, no. 1 (1992): 1–29.
 - Alatas, Syed Farid. *Alternative Discourses in Asian Social Science: Responses to Eurocentrism*. Sage, 2006.
 - Fei Xiaotong. *From the Soil: The Foundations of Chinese Society*. Translated by Gary G. Hamilton and Wang Zheng. University of California Press, 1992 (Chinese original 1947).
-- Ibn Khaldun. *The Muqaddimah: An Introduction to History*. Translated by Franz Rosenthal. Princeton University Press, 1958.
+- Ibn Khaldun. *The Muqaddimah: An Introduction to History*. Translated by Franz Rosenthal. Pantheon Books (Bollingen Series XLIII), 1958.
 - Lessig, Lawrence. *Code and Other Laws of Cyberspace*. Basic Books, 1999.
 - Orlikowski, Wanda J. "Using Technology and Constituting Structures: A Practice Lens for Studying Technology in Organizations." *Organization Science* 11, no. 4 (2000).
 - Srinivas, M. N. *Religion and Society among the Coorgs of South India*. Clarendon Press, 1952.

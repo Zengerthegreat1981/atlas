@@ -4,6 +4,7 @@ id: "TEC-0204"
 type: "تقنية/تدخل علاجي"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Dream Analysis"
 en: "Dream Analysis"
 crumb: "Psychology ← Techniques ← Dream Analysis"
@@ -22,7 +23,7 @@ Dream analysis is the exploration of dreams as access to unconscious material, e
 
 ## What It Is
 
-The exploration of dreams as access to unconscious material, existential truths, and core conflicts is the definition this entry starts from, and it is worth pausing on each phrase. Unconscious material: the wishes, fears, and memories that waking life keeps out of awareness, and that return in the dream's disguised form. Existential truths: the facts a person knows but cannot face — mortality, freedom, isolation, the passing of time — which the dream states plainly because the defences are asleep. Core conflicts: the repeating tensions of a life, such as dependence against autonomy or loyalty against desire, which the dream stages night after night in different costumes. A dream is thus treated as a text to be read, not a symptom to be removed, and the reading is done together, therapist and client, with the client's associations as the primary guide.
+The exploration of dreams as access to unconscious material, existential truths, and core conflicts is the definition this entry starts from, and it is worth pausing on each phrase. Unconscious material: the wishes, fears, and memories that waking life keeps out of awareness, and that return in the dream's disguised form. Existential truths, in some interpretations: the facts a person knows but cannot face — mortality, freedom, isolation, the passing of time — which the dream is understood to express. Core conflicts: the repeating tensions of a life, such as dependence against autonomy or loyalty against desire, which the dream stages night after night in different costumes. A dream is thus treated as a text to be read, not a symptom to be removed, and the reading is done together, therapist and client, with the client's associations as the primary guide.
 
 ## History
 

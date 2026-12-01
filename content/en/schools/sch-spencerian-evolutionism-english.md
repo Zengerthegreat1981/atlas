@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: evolutionary
 sociological_paradigm: macro
 level: متوسط
+quality: "unverified"
 title: Spencerian Social Evolutionism
 en: Spencerian Social Evolutionism
 crumb: Sociology ← Social Evolutionism

@@ -4,6 +4,7 @@ id: "CON-2143"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Right Action"
 en: "Right Action"
 crumb: "Ethics ← Concepts ← Right Action"
@@ -23,7 +24,7 @@ gaps: []
 
 ## The Islamic Usuli Approach
 
-The science of legal theory (*usul al-fiqh*) addressed this question through the theory of the legal ruling (*hukm shar'i*) and its division into obligatory, recommended, permissible, disliked, and forbidden acts. For the majority of jurists, the criterion of the rightness of an act is its conformity with the revealed text (the Qur'an and the Sunna) or with sound analogy (*qiyas*) based on a legal cause ('illa). This criterion blends the deontological character of following a rule with the teleological consideration of achieving benefit. Al-Shatibi built his theory of the objectives of the Shariah (*maqasid*) on the premise that all legal rulings aim to realize the benefit of people in this world and the next. On this view, the right act is not right merely because of its form, but because it secures the preservation of the five essentials.
+The science of legal theory (*usul al-fiqh*) addressed this question through the theory of the legal ruling (*hukm shar'i*) and its division into obligatory, recommended, permissible, disliked, and forbidden acts. For the majority of jurists, the criterion of the rightness of an act is its conformity with the revealed text (the Qur'an and the Sunna) or with sound analogy (*qiyas*) based on a legal cause ('illa). This criterion blends the deontological character of following a rule with the teleological consideration of achieving benefit. Al-Shatibi built his theory of the objectives of the Shariah (*maqasid*) on the premise that all legal rulings aim to realize the benefit of people in this world and the next. On this view, the right act is not right merely because of its form, but because it serves those objectives, first among them the preservation of the five essentials, followed by needs and refinements.
 
 ## The Western Philosophical Context
 

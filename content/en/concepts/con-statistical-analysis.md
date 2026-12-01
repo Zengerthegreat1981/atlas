@@ -4,6 +4,7 @@ id: SOC-14266
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Statistical Analysis
 en: Statistical Analysis
 crumb: Sociology ← Statistical Analysis

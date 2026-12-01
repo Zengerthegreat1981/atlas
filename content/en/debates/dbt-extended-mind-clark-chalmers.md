@@ -27,7 +27,7 @@ Clark and Chalmers present two persons: Inga, who wants to go to the Museum of M
 
 ## Philosophical Roots
 
-The proposal proceeds from "active externalism", an extension of Putnam's and Burge's externalism about meaning: after they said that meaning is not in the head, the two authors say that some cognitive processes are not in the head. Its closest predecessors are Edwin Hutchins's *Cognition in the Wild* (1995) on distributed cognition on a naval ship, and Mark Rowlands's *The Body in Mind* (1999). The Arabic heritage is not without a discussion close to its subject though distant from its aim: scholars contrasted knowledge preserved in the breast with knowledge deposited in books, and al-Jahiz, in his well-known praise of the book in *al-Hayawan*, defended the book as a vessel of knowledge, without saying that it is part of the mind.
+The proposal proceeds from "active externalism", an extension of Putnam's and Burge's externalism about meaning: after they said that meaning is not in the head, the two authors say that some cognitive processes are not in the head. An earlier related work is Edwin Hutchins's *Cognition in the Wild* (1995) on distributed cognition on a naval ship. Mark Rowlands's *The Body in Mind* (1999) also develops an externalist account of cognition. The Arabic heritage is not without a discussion close to its subject though distant from its aim: scholars contrasted knowledge preserved in the breast with knowledge deposited in books, and al-Jahiz, in his well-known praise of the book in *al-Hayawan*, defended the book as a vessel of knowledge, without saying that it is part of the mind.
 
 ## The Internalist and Cognitive Objections (Adams & Aizawa)
 

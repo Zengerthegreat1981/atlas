@@ -4,6 +4,7 @@ id: "CON-2147"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Deontological Constraints"
 en: "Deontological Constraints"
 crumb: "Ethics ← Concepts ← Deontological Constraints"
@@ -19,7 +20,7 @@ gaps: []
 
 ## Meaning and Definition
 
-Deontological constraints are moral principles that forbid the agent from committing certain acts, such as lying, the deliberate killing of an innocent person, or betraying a trust. The prohibition is unconditional and not contingent on calculating outcomes. The act remains forbidden even if committing it would produce an overall better result than not committing it. In this sense deontological constraints form strict boundaries whose value is not weighed against the value of breaking them, however large the sought-after benefit. This contrasts with consequentialist reasoning, which subjects every rule to a continuous calculation of balance.
+Deontological constraints are moral principles that forbid the agent from committing certain acts, such as lying, the deliberate killing of an innocent person, or betraying a trust. Such prohibitions are not ordinarily overridden simply because breaking them would produce better overall outcomes; some theories treat them as absolute, while others allow exceptions above a threshold. The act remains forbidden even if committing it would produce an overall better result than not committing it. In this sense deontological constraints set boundaries on the pursuit of beneficial outcomes. Their strength and possible exceptions differ among deontological theories.
 
 ## Historical Context
 
@@ -29,7 +30,7 @@ Contemporary philosophers have reformulated this idea. Among them is Robert Nozi
 
 ## Principal Positions and Distinctions
 
-Deontologists distinguish between "causing" harm and "allowing" it to occur. Deontological constraints usually forbid directly causing harm more strictly than they forbid allowing it. On this view, killing one person to save five is typically held to be impermissible, even though letting five die without intervening may be permitted. These constraints are also distinguished from "agent-centered prerogatives," which permit the agent to give preference to their own interests. Constraints, by contrast, impose an absolute prohibition regardless of the interests of any party.
+Deontologists distinguish between "causing" harm and "allowing" it to occur. Deontological constraints usually forbid directly causing harm more strictly than they forbid allowing it. On this view, killing one person to save five is typically held to be impermissible, even though letting five die without intervening may be permitted. These constraints are also distinguished from "agent-centered prerogatives," which permit the agent to give preference to their own interests. Constraints, by contrast, restrict what the agent may do to others; some versions treat these restrictions as absolute, while others allow exceptions in extreme circumstances.
 
 The doctrine of double effect is also discussed. Traditionally traced to Thomas Aquinas in the Middle Ages (*Summa Theologiae* II-II, q. 64, a. 7), it distinguishes between intending harm directly and tolerating an unintended side effect in order to achieve a proportionate good.
 

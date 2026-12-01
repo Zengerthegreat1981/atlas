@@ -22,7 +22,7 @@ The least famous of the four concerns and the most prone to confusion, because t
 
 ## Defining the Concept
 
-There are three kinds that must be separated before anything else is said: personal isolation (between me and other people), inner isolation (between me and parts of myself), and existential isolation (the unbridgeable gulf between any two beings, however close they come). The first is treated through relationships, the second through integration, and the third is not treated at all, and this is the one that concerns the school.
+There are three kinds that must be separated before anything else is said: personal isolation (between me and other people), inner isolation (between me and parts of myself), and existential isolation (the unbridgeable gulf between any two beings, however close they come). The first is treated through relationships, the second through integration, and the third cannot be removed by treatment, only faced, and this is the one that concerns the school.
 
 ## The Core Disputes Within the Concept
 

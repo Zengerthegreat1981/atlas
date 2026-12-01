@@ -4,6 +4,7 @@ id: "CON-2200"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Ethics of Care"
 en: "Ethics of Care"
 crumb: "Ethics ← Concepts ← Ethics of Care"
@@ -18,7 +19,7 @@ gaps: []
 
 ## Meaning and Definition
 
-The ethics of care is a normative ethical theory that makes personal relationships, and the mutual responsibility of care between individuals who differ in dependency (such as a mother and her child, or a nurse and her patient), the basis of moral thinking. This replaces the general abstract principles of justice and rights, which presuppose independent, equal agents. The ethics of care criticizes the traditional frameworks (Kantian and utilitarian) for neglecting the dimension of dependency, vulnerability, and the emotional context in which actual moral decisions are made.
+The ethics of care is a normative ethical theory that makes personal relationships, and the mutual responsibility of care between individuals who differ in dependency (such as a mother and her child, or a nurse and her patient), the basis of moral thinking. Some care theorists offer this as an alternative to moral theories centered on abstract principles, while others seek to integrate care with justice and rights. The ethics of care criticizes the traditional frameworks (Kantian and utilitarian) for neglecting the dimension of dependency, vulnerability, and the emotional context in which actual moral decisions are made.
 
 ## Anticipations in Islamic Thought
 

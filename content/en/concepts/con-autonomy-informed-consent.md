@@ -4,6 +4,7 @@ id: "CON-2211"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Autonomy & Informed Consent"
 en: "Autonomy & Informed Consent"
 crumb: "Ethics ← Concepts ← Autonomy & Informed Consent"
@@ -22,7 +23,7 @@ Autonomy (Autonomy) is an individual's capacity to determine their own fate in a
 
 ## Historical and Philosophical Context
 
-In Western philosophy, John Stuart Mill, in *On Liberty* (1859), established a central principle, the "harm principle" (Harm Principle), which permits individuals to act in their own affairs so long as they do not harm others, thereby making autonomy a value protected in its own right and not merely a means. Kant developed a deeper conception linking autonomy to practical reason: a person is autonomous when they legislate the moral law for themselves, not when they submit to external desires. In the twentieth century, Beauchamp and Childress, in *Principles of Biomedical Ethics* (1979), formulated autonomy as one of four central principles of medical ethics, alongside beneficence, non-maleficence and justice. Informed consent then became a mandatory procedural element in every medical intervention and every research study on human beings, following the Nuremberg Code (1947), the Tuskegee syphilis study, and the Belmont Report (1979), which named respect for persons as a basic principle of research ethics.
+In Western philosophy, John Stuart Mill, in *On Liberty* (1859), established a central principle, the "harm principle" (Harm Principle), which permits individuals to act in their own affairs so long as they do not harm others, thereby making autonomy a value protected in its own right and not merely a means. Kant developed a deeper conception linking autonomy to practical reason: a person is autonomous when they legislate the moral law for themselves, not when they submit to external desires. In the twentieth century, Beauchamp and Childress, in *Principles of Biomedical Ethics* (1979), formulated autonomy as one of four central principles of medical ethics, alongside beneficence, non-maleficence and justice. Informed consent became a central protection in medical practice and human-subjects research, following the Nuremberg Code (1947), the Tuskegee syphilis study, and the Belmont Report (1979), which named respect for persons as a basic principle of research ethics. Requirements vary by jurisdiction and context; for example, US research regulations permit consent waivers under specified conditions ([HHS guidance](https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/informed-consent/index.html)).
 
 ## Applications and Problems
 

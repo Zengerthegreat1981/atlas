@@ -1,0 +1,15 @@
+content/en/thinkers/thk-randall-collins.md
+content/en/thinkers/thk-julius-axelrod.md
+content/en/thinkers/thk-yalom.md
+content/en/relations/rel-act.md
+content/en/thinkers/thk-parsons.md
+content/en/thinkers/thk-joel-feinberg.md
+content/en/concepts/con-totemic-sacrifice-smith-durkheim-influence.md
+content/en/schools/sch-material-religion-studies.md
+content/en/techniques/tec-dream-analysis.md
+content/en/thinkers/thk-ronald-coase.md
+content/en/thinkers/thk-macintyre.md
+content/en/thinkers/thk-mlinehan.md
+content/en/concepts/con-greco-arabic-synthesis.md
+content/en/thinkers/thk-dweck.md
+content/en/schools/sch-deontological-ethics-kant.md

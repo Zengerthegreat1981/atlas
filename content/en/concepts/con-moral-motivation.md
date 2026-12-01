@@ -31,7 +31,7 @@ This question was the focus of the disagreement between David Hume and Immanuel 
 
 ## Illustrative Example
 
-A person may theoretically acknowledge that giving to the poor is a moral obligation, yet feel no inner motive to do so. Externalists take this as evidence that judgment and motive can come apart. Internalists interpret it differently: this person does not truly hold the judgment as a complete genuine belief, but merely repeats it verbally.
+A person may theoretically acknowledge that giving to the poor is a moral obligation, yet feel no inner motive to do so. Externalists take this as evidence that judgment and motive can come apart. Some internalists interpret it as evidence that the judgment is not genuinely held; others allow that genuine judgment can lack motivation under conditions such as weakness of will.
 
 ## Further Primary Sources
 

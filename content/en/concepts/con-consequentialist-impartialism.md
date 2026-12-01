@@ -4,6 +4,7 @@ id: "CON-2139"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Consequentialist Impartiality"
 en: "Consequentialist Impartiality"
 crumb: "Ethics ← Concepts ← Consequentialist Impartiality"
@@ -19,11 +20,11 @@ gaps: []
 
 ## Meaning and Definition
 
-Impartiality in consequentialist ethics is the principle that the interests of every individual affected by an act must be counted with equal weight in the calculation of overall consequences. No preference is given to the interests of the agent, their relatives or their own kind over the interests of strangers. For consequentialist thinkers, the criterion of moral rightness is maximizing the overall good, from what Henry Sidgwick called "the point of view of the universe," rather than maximizing the good of one particular party.
+Impartiality in consequentialist ethics is the principle that the interests of every individual affected by an act must be counted with equal weight in the calculation of overall consequences. No preference is given to the interests of the agent, their relatives or their own kind over the interests of strangers. For classical utilitarian thinkers, the criterion of moral rightness is maximizing the overall good, from what Henry Sidgwick called "the point of view of the universe," rather than maximizing the good of one particular party.
 
 ## Roots and the Islamic Comparison
 
-This principle partly intersects with the Qur'anic concept of justice, as in the verse "And when you speak, be just, even if it concerns a near relative." It requires setting aside the advantages of kinship in judgment and testimony. However, Islamic jurisprudence does not treat all levels of moral priority as equal. It arranges concentric circles of benevolence (parents, close relatives, neighbors, and then Muslims in general), in accordance with the verse "And to parents, good treatment, and to relatives." For Islamic jurisprudence, justice does not cancel the priority of those nearest. Consequentialist impartiality, by contrast, systematically treats all affected parties equally in the calculation of benefit.
+This principle partly intersects with the Qur'anic concept of justice, as in the verse "And when you speak, be just, even if it concerns a near relative." It requires setting aside the advantages of kinship in judgment and testimony. However, Islamic jurisprudence does not treat all levels of moral priority as equal. It arranges concentric circles of benevolence (parents, close relatives, neighbors, and then Muslims in general), in accordance with the verse "And to parents, good treatment, and to relatives." For Islamic jurisprudence, justice does not cancel the priority of those nearest. Classical utilitarian impartiality, by contrast, treats comparable benefits to affected parties equally in the calculation of overall good. Other consequentialist theories need not share all of these commitments.
 
 ## Philosophical Context and Objections
 

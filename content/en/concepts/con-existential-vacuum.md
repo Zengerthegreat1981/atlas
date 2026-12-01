@@ -4,6 +4,7 @@ id: "CON-0420"
 type: "مفهوم"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Existential Vacuum"
 en: "Existential Vacuum"
 crumb: "Existential Psychotherapy ← Concepts ← Existential Vacuum"

@@ -4,6 +4,7 @@ id: "REL-0126"
 type: "علاقة بين مدرستين"
 part: "bridges"
 level: "متوسط"
+quality: "unverified"
 title: "Buddhism and the Third Wave of Therapies: Importing Mindfulness from Vipassana to MBSR, ACT, and DBT"
 en: "Buddhism and the Third Wave of Therapies: Importing Mindfulness from Vipassana to MBSR, ACT, and DBT"
 crumb: "Bridges ← Relations ← Buddhism and the Third Wave of Therapies"
@@ -69,7 +70,7 @@ This entry compares clinical programmes with Buddhist sources; it does not estab
 - Jon Kabat-Zinn, *Full Catastrophe Living*, Delacorte, 1990.
 - Jon Kabat-Zinn, "Mindfulness-Based Interventions in Context: Past, Present, and Future," *Clinical Psychology: Science and Practice* 10(2), 2003.
 - Zindel V. Segal, J. Mark G. Williams, and John D. Teasdale, *Mindfulness-Based Cognitive Therapy for Depression*, Guilford Press, 2002.
-- Willem Kuyken et al., "Antidepressant Medication versus Mindfulness-Based Cognitive Therapy to Prevent Depressive Relapse (PREVENT)," *The Lancet* 386, 2015.
+- Willem Kuyken et al., "Effectiveness and Cost-Effectiveness of Mindfulness-Based Cognitive Therapy Compared with Maintenance Antidepressant Treatment in the Prevention of Depressive Relapse or Recurrence (PREVENT): A Randomised Controlled Trial," *The Lancet* 386, 2015.
 - Willem Kuyken et al., "Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis from Randomized Trials," *JAMA Psychiatry* 73(6), 2016.
 - Steven C. Hayes, Kirk D. Strosahl, and Kelly G. Wilson, *Acceptance and Commitment Therapy*, Guilford Press, 1999.
 - Marsha M. Linehan, *Cognitive-Behavioral Treatment of Borderline Personality Disorder*, Guilford Press, 1993.

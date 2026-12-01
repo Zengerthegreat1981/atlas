@@ -4,6 +4,7 @@ id: "AXM-0001"
 type: "بديهية/مبدأ تأسيسي"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Existence Precedes Essence"
 en: "Existence Precedes Essence"
 crumb: "Existentialist School ← Axioms ← Existence Precedes Essence"

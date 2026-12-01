@@ -4,6 +4,7 @@ id: SOC-14202
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Socialization
 en: Socialization
 crumb: Sociology ← Socialization

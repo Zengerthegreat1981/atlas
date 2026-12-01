@@ -4,6 +4,7 @@ id: "BRG-30001"
 type: "مجال"
 part: "bridges"
 level: "متوسط"
+quality: "unverified"
 title: "Bridges Between Disciplines"
 en: "Bridges Between Disciplines"
 crumb: "Bridges ← Fields ← Bridges Between Disciplines"
@@ -130,6 +131,6 @@ This is a first version. Coverage of bridges is uneven: the family of psychother
 
 - Skinner, Quentin. "Meaning and Understanding in the History of Ideas." *History and Theory*, 1969.
 - Rosenzweig, Saul. "Some Implicit Common Factors in Diverse Methods of Psychotherapy." *American Journal of Orthopsychiatry*, 1936.
-- Frank, Jerome D. *Persuasion and Healing: A Comparative Study of Psychotherapy*. Johns Hopkins University Press, 1961.
+- Frank, Jerome D. *Persuasion and Healing: A Comparative Study of Psychotherapy*. Johns Hopkins Press, 1961.
 - Wampold, Bruce E. *The Great Psychotherapy Debate: Models, Methods, and Findings*. Lawrence Erlbaum, 2001.
 - Norcross, John C., and Marvin R. Goldfried (eds.). *Handbook of Psychotherapy Integration*. Basic Books, 1992.

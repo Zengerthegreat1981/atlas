@@ -4,6 +4,7 @@ id: "SCH-12437"
 type: "مدرسة"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "Bioethics Principles"
 en: "Bioethics Principles"
 crumb: "Ethics ← Schools ← Bioethics Principles"
@@ -34,7 +35,7 @@ Beauchamp and Childress elaborate the four principles as "midlevel principles" t
 
 ## Impact and Application
 
-The framework is applied in clinical ethics committees that evaluate the protocols of clinical trials, and in discussions of refusal of treatment, where respect for autonomy is weighed against the physician's duty of beneficence. One example is a competent adult patient who refuses a blood transfusion for religious reasons despite the risk to his life.
+The framework is applied in research ethics committees that review the protocols of clinical trials, in clinical ethics committees, and in discussions of refusal of treatment, where respect for autonomy is weighed against the physician's duty of beneficence. One example is a competent adult patient who refuses a blood transfusion for religious reasons despite the risk to his life.
 
 ## Balancing the Principles in Conflict
 

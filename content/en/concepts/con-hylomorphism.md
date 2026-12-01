@@ -4,6 +4,7 @@ id: "CON-1027"
 type: "مفهوم"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Hylomorphism: Matter and Form in Aristotle"
 en: "Hylomorphism (Matter and Form)"
 crumb: "Philosophy ← Concepts ← Hylomorphism"
@@ -38,7 +39,7 @@ When an uneducated person becomes educated, the underlying subject persists whil
 
 Aristotle's most influential application of hylomorphism occurs in his psychology. In *De Anima* (Book II, Ch. 1), Aristotle defines the soul (*psyche*) as "the first actuality (*entelecheia*) of a natural organic body having life potentially." 
 
-Under this definition, the soul is not a distinct substance trapped inside a bodily prison (as in Plato's *Phaedo*), but the formal, efficient, and final cause of the living organism—its organizing principle and vital capacity. Asking whether the soul and body are one is, for Aristotle, as unnecessary as asking whether wax and the impression stamped upon it are one. He illustrates this with the famous analogy of the eye: if the eye were an independent animal, sight would be its soul; without sight, an eye is an eye in name only (homonymously).
+Under this definition, the soul is not a distinct substance trapped inside a bodily prison (as in Plato's *Phaedo*), but the formal, efficient, and final cause of the living organism—its organizing principle and vital capacity. Asking whether the soul and body are one is, for Aristotle, as unnecessary as asking whether wax and its shape are one. He illustrates this with the famous analogy of the eye: if the eye were an independent animal, sight would be its soul; without sight, an eye is an eye in name only (homonymously).
 
 Aristotle introduces an unresolved complexity regarding the "active intellect" (*nous poietikos*, *De Anima* Book III, Ch. 5), describing it as separable, immortal, and eternal. This provoked extensive commentary: Alexander of Aphrodisias identified it with the divine Prime Mover, whereas Averroes (Ibn Rushd) conceived it as a single, separate immaterial intellect shared by all humanity.
 
@@ -55,7 +56,7 @@ Hylomorphism was transmitted into Arabic through translations by Hunayn ibn Isha
 ## Contemporary Revival in Philosophy of Mind and Metaphysics
 
 In the late twentieth century, philosophers revisited hylomorphism:
-- **Functionalist Readings**: Hilary Putnam and Martha Nussbaum (1992) suggested Aristotle anticipated functionalism by defining psychological states through organizational capacities rather than material constituents.
+- **Functionalist Readings**: Hilary Putnam and Martha Nussbaum (1992) answered Burnyeat by defending an anti-reductionist Aristotle who holds both the explanatory priority of the mental and the natural unity of mind and matter.
 - **Myles Burnyeat's Critique**: Burnyeat (1992) argued that Aristotelian psychology cannot be assimilated to modern functionalism because Aristotle's conception of physical matter is inextricably bound to natural teleology and perception as the literal realization of sensible form without matter.
 - **Neo-Aristotelian Metaphysics**: Contemporary philosophers, including David Wiggins and Kathrin Koslicki, have utilized hylomorphism to address problems of material constitution and biological unity without falling into reductive physicalism or Cartesian dualism. J. L. Ackrill's paper (1972–73) is a standard discussion of Aristotle's definitions of the soul.
 

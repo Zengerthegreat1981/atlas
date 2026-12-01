@@ -4,6 +4,7 @@ id: "REL-0133"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Hypnosis and Psychoanalysis: Historical Divergence"
 en: "Hypnosis and Psychoanalysis: Historical Divergence"
 crumb: "Bridges ← Relations ← Hypnosis and Psychoanalysis: Historical Divergence"

@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: functionalist
 sociological_paradigm: macro
 level: متوسط
+quality: "unverified"
 title: Durkheimian Structural Functionalism
 en: Durkheimian Structural Functionalism
 crumb: Sociology ← Structural Functionalism

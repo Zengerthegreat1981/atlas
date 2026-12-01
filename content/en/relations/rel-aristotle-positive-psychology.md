@@ -4,6 +4,7 @@ id: "NOD-0001"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Aristotelian Ethics and Positive Psychology: Eudaimonia and Human Virtues"
 en: "Aristotelian Ethics and Positive Psychology: Eudaimonia and Human Virtues"
 crumb: "Bridges ← Relations ← Aristotelian Ethics and Positive Psychology: Eudaimonia and Human Virtues"

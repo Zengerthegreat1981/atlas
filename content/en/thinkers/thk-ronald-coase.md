@@ -4,6 +4,7 @@ id: "THK-10404"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Ronald H. Coase"
 en: "Ronald H. Coase"
 crumb: "Legal Theory ← Thinkers ← Ronald H. Coase"
@@ -27,7 +28,7 @@ A British-American economist (1910–2013) who worked as a professor at the Univ
 
 ## "The Problem of Social Cost" (1960)
 
-In his most famous article, "The Problem of Social Cost" (1960), Coase criticized the traditional economic analysis of environmental damage and externalities (such as a factory polluting a neighbouring farmer's land). That analysis usually assumed that the solution lay in making the "party causing the harm" bear the cost (through a Pigouvian tax or legal liability). Coase argued that the problem is **reciprocal**, not unidirectional: preventing the factory from polluting harms the factory as much as pollution harms the farmer. The real question is therefore not "who is the culprit?" but **"which distribution of rights produces the highest total economic value?"**
+In his most famous article, "The Problem of Social Cost" (1960), Coase criticized the traditional economic analysis of environmental damage and externalities (such as a factory polluting a neighbouring farmer's land). That analysis usually assumed that the solution lay in making the "party causing the harm" bear the cost (through a Pigouvian tax or legal liability). Coase argued that the problem is **reciprocal**, not unidirectional: preventing the factory from polluting inflicts harm on the factory, just as pollution inflicts harm on the farmer, and the aim is to avoid the more serious harm. The real question is therefore not "who is the culprit?" but **"which distribution of rights produces the highest total economic value?"**
 
 ## The Coase Theorem and the Importance of Transaction Costs
 

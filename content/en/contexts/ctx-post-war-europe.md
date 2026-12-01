@@ -4,6 +4,7 @@ id: "CTX-0006"
 type: "سياق/تقليد"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Post-WWI/WWII European Context"
 en: "Post-WWI/WWII European Context"
 crumb: "Existential Philosophy ← Contexts ← Post-WWI/WWII European Context"
@@ -31,7 +32,7 @@ Karl Jaspers (1883–1969) lived through the First World War and the rise of Naz
 
 ## Frankl and the concentration camps
 
-Viktor Frankl's direct experience in four Nazi concentration camps — Theresienstadt, Auschwitz, and then the Kaufering and Türkheim camps of Dachau, between 1942 and 1945 — is the founding event on which logotherapy, the therapy of meaning, was built. His father died in Theresienstadt, his mother was murdered in Auschwitz, and his wife Tilly died in Bergen-Belsen. Frankl had begun formulating logotherapy in the 1930s, but the camps became the severe test of his ideas, and he recorded the experience in A Psychologist Experiences the Concentration Camp (1946), known in English as Man's Search for Meaning. This is not a metaphor but a documented lived experience, and it is the reason logotherapy's claim — that meaning can be found even in the most extreme suffering — carries the weight it does.
+Viktor Frankl's direct experience in four Nazi concentration camps — Theresienstadt, Auschwitz, and then the Kaufering and Türkheim camps of Dachau, between 1942 and 1945 — was a formative experience in the later development of logotherapy, the therapy of meaning. His father died in Theresienstadt, his mother was murdered in Auschwitz, and his wife Tilly died in Bergen-Belsen. Frankl had begun formulating logotherapy in the 1920s, but the camps became the severe test of his ideas, and he recorded the experience in A Psychologist Experiences the Concentration Camp (1946), known in English as Man's Search for Meaning. This is not a metaphor but a documented lived experience, and it is the reason logotherapy's claim — that meaning can be found even in the most extreme suffering — carries the weight it does.
 
 ## Central ideas
 

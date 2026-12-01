@@ -4,6 +4,7 @@ id: "CON-1295"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Stream of Consciousness: The Continuous Flow of Experience"
 en: "Stream of Consciousness: The Continuous Flow of Experience"
 crumb: "Bridges ← Concepts ← Stream of Consciousness"

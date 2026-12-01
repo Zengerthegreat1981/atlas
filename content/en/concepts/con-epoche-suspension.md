@@ -28,7 +28,7 @@ For the Pyrrhonists, epoché is not a doctrine that knowledge is impossible, sin
 
 1. Isostheneia (ἰσοσθένεια, equipollence): for every argument there is a counter-argument equal to it in force, which Sextus presents through the ten modes (τρόποι), traditionally credited to Aenesidemus (1st century BCE).
 2. Epoché: so long as the two sides are equal there is no way to prefer one, and judgment is suspended, not through a choice of neutrality but through the absence of anything tipping the balance.
-3. Ataraxia (ἀταραξία, freedom from disturbance): tranquility comes incidentally, not as a goal pursued. Sextus compares it to the painter Apelles, who, unable to paint the foam of a horse, angrily threw the sponge at the panel, and the foam resulted.
+3. Ataraxia (ἀταραξία, freedom from disturbance): Sextus names tranquility in matters of opinion as the Skeptic's aim (*Outlines* I 26), yet it arrives incidentally, following suspension as a shadow follows a body (I 29). Sextus compares it to the painter Apelles, who, unable to paint the foam of a horse, angrily threw the sponge at the panel, and the foam resulted.
 
 The aim is therefore practical-ethical: deliverance from the anxiety of categorical belief, not a theoretical description of cognitive faculties.
 

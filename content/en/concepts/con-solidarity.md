@@ -4,6 +4,7 @@ id: SOC-14228
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Solidarity: Social Cohesion and Mutual Obligation"
 en: "Solidarity"
 crumb: "Sociology ← Solidarity"

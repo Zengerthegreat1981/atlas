@@ -4,6 +4,7 @@ id: SOC-14255
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Correlation
 en: Correlation
 crumb: Sociology ← Correlation

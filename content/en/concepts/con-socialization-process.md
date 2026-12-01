@@ -4,6 +4,7 @@ id: SOC-14233
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Socialization Process
 en: Socialization Process
 crumb: Sociology ← Socialization Process

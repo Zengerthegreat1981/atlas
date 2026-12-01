@@ -4,6 +4,7 @@ id: "WRK-0207"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "The Ethics of Ambiguity (Pour une morale de l'ambiguïté)"
 en: "Pour une morale de l'ambiguïté"
 crumb: "Philosophy ← Works ← The Ethics of Ambiguity"

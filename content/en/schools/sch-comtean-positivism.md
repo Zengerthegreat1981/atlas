@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: positivist
 sociological_paradigm: macro
 level: متوسط
+quality: "unverified"
 title: Comtean Positivism
 en: Comtean Positivism
 crumb: Sociology ← Classical Positivism

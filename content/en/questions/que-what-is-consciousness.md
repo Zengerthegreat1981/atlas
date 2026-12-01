@@ -4,6 +4,7 @@ id: "QUE-0107"
 type: "سؤال توليدي"
 part: "bridges"
 level: "متوسط"
+quality: "unverified"
 title: "What Is Consciousness?"
 en: "What Is Consciousness?"
 crumb: "Bridges ← Questions ← What Is Consciousness?"
@@ -27,15 +28,15 @@ In the book on the soul of *al-Shifa'* (and in *al-Isharat wa al-Tanbihat*), Ibn
 
 ## Consciousness as a Thinking Substance in Descartes (1641)
 
-In *Meditations on First Philosophy* (*Meditationes de Prima Philosophia*, 1641), especially the Second Meditation, Descartes concludes from methodical doubt that he cannot doubt his existence while he is thinking (the argument commonly summed up as *cogito, ergo sum*, although the *Meditations* themselves do not state the formula in that standard form). For him consciousness is *res cogitans*, a thinking substance distinct from *res extensa*, the extended material substance. It is therefore not a property of matter but an independent substance. This position remains the origin of the dualism that philosophy inherited, and the origin of the question of how mind and body interact.
+In *Meditations on First Philosophy* (*Meditationes de Prima Philosophia*, 1641), especially the Second Meditation, Descartes concludes from methodical doubt that he cannot doubt his existence while he is thinking (the argument commonly summed up as *cogito, ergo sum*, although the *Meditations* themselves do not state the formula in that standard form). For him consciousness is *res cogitans*, a thinking substance distinct from *res extensa*, the extended material substance. It is therefore not a property of matter but an independent substance. This position became a major formulation of modern substance dualism and raised the question of how mind and body interact.
 
 ## Consciousness as Subjective Experience in Nagel (1974)
 
 In the article "What Is It Like to Be a Bat?" (*The Philosophical Review*, 1974), Thomas Nagel argues against reductive physicalist accounts of the mind: the essence of consciousness is that there is something it is **like** to be that organism. A bat that perceives the world by echolocation has a subjective point of view that no complete objective physical description can reach. On this basis David Chalmers, in "Facing Up to the Problem of Consciousness" (*Journal of Consciousness Studies*, 1995), formulated the distinction between the "easy" problems (explaining attention, reporting, and integration) and "the hard problem": why physical processing is accompanied by subjective experience at all.
 
-## Consciousness as a Narrative Produced by the Brain in Dennett (1991)
+## Consciousness and Multiple Drafts in Dennett (1991)
 
-In *Consciousness Explained* (1991), Daniel Dennett rejects the "Cartesian theater": there is no point in the brain where conscious experience comes together, only parallel competing processes, and the "multiple drafts" model, which holds that what we call consciousness is a narrative composed retrospectively. There is no entity that watches the experience from the inside.
+In *Consciousness Explained* (1991), Daniel Dennett rejects the "Cartesian theater": there is no point in the brain where conscious experience comes together, only parallel competing processes, and proposes the "multiple drafts" model, in which distributed processes produce competing versions of events without a single definitive narrative. There is no entity that watches the experience from the inside.
 
 ## Empirical Approaches
 
@@ -43,7 +44,7 @@ By contrast, scientific programs do not claim to solve the hard problem, but the
 
 ## Summary and Limits
 
-Descartes places consciousness in a separate thinking substance; Nagel places it in a subjective perspective that resists reduction; Dennett reduces it to a narrative made by the brain. The Islamic tradition adds that self-awareness is direct presence prior to sense perception. The question has not been settled. Critics of Dennett argue that he explains away the phenomenon itself, and critics of Nagel and Chalmers argue that the "hardness" may result from the limits of our conception rather than from a mystery in nature.
+Descartes places consciousness in a separate thinking substance; Nagel places it in a subjective perspective that resists reduction; Dennett describes distributed processes without a single definitive narrative. The Islamic tradition adds that self-awareness is direct presence prior to sense perception. The question has not been settled. Critics of Dennett argue that he explains away the phenomenon itself, and critics of Nagel and Chalmers argue that the "hardness" may result from the limits of our conception rather than from a mystery in nature.
 
 ## Sources
 

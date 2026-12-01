@@ -4,6 +4,7 @@ id: "CON-2252"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Ubuntu in African Ethics"
 en: "Ubuntu in African Ethics"
 crumb: "Ethics ← Concepts ← Ubuntu in African Ethics"
@@ -26,7 +27,7 @@ The roots of Ubuntu go back to ancient oral traditions among the Bantu peoples o
 
 ## Ubuntu in Contemporary Politics: Tutu and Mandela
 
-The concept gained wide international renown after the collapse of the apartheid system in South Africa, when Bishop Desmond Tutu employed it as the philosophical foundation for the work of the Truth and Reconciliation Commission, which he chaired. He called for restorative justice, based on acknowledgment and forgiveness to repair torn social bonds, in place of punitive justice seeking revenge. In *No Future Without Forgiveness* (1999), Tutu described the person with Ubuntu as open and available to others, secure in knowing that he or she belongs to a greater whole and is diminished when others are humiliated or oppressed. Nelson Mandela is also widely associated with the spirit of reconciliation that the term came to evoke, although he used the word less programmatically.
+The concept gained wide international renown after the collapse of the apartheid system in South Africa, when Archbishop Desmond Tutu employed it as the philosophical foundation for the work of the Truth and Reconciliation Commission, which he chaired. He called for restorative justice, based on acknowledgment and forgiveness to repair torn social bonds, in place of punitive justice seeking revenge. In *No Future Without Forgiveness* (1999), Tutu described the person with Ubuntu as open and available to others, secure in knowing that he or she belongs to a greater whole and is diminished when others are humiliated or oppressed. Nelson Mandela is also widely associated with the spirit of reconciliation that the term came to evoke, although he used the word less programmatically.
 
 ## Contemporary Philosophical Development: Thaddeus Metz
 
