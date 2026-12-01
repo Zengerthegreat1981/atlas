@@ -4,6 +4,7 @@ id: "CON-18385"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Islamic Modernism & Reformism"
 en: "Islamic Modernism & Reformism"
 crumb: "Arab Thought ← Concepts ← Islamic Modernism & Reformism"

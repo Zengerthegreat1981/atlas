@@ -4,6 +4,7 @@ id: SOC-14111
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: William I. Thomas
 en: William I. Thomas
 crumb: "Sociology ← William I. Thomas"

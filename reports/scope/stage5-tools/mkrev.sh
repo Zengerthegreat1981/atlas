@@ -1,0 +1,6 @@
+#!/bin/bash
+# usage: mkrev.sh LIST  -> claims review and writes brief
+S=$(dirname "$0"); cd "/Volumes/HIKVISION/AI projects/Atlas/atlas-repo" || exit 1
+L=$1; mkdir -p $S/claims/r_$L; echo -n sonnet > $S/claims/r_$L/fam
+{ python3 $S/mk.py r $L; printf '\nThese pages either declare gaps or were marked fully confirmed by an earlier review; be strict about what counts as confirmed, and in each log line say whether you found an error the first reviewer missed (write "corrected") or an unsupported claim (write "badged"). Load WebSearch and WebFetch via ToolSearch if deferred. Once any site refuses (403, 429, bot wall, empty block, sign-in redirect), note its domain and request no other page on that site or its subdomains or sister domains of the same publisher, and never retry the same URL. Fetch pages from one site one at a time, never in parallel, and check your refused list before every fetch. Never request PDF URLs, including links that look like downloads. Check that every change the first reviewer logged as fixed was actually applied. Helper scripts prefixed %sr_. Append each log line right after its page, one at a time. Keep token use lean.\n' $L; } > $S/$L.sonnet.prompt
+echo "$L review pages: $(python3 $S/left.py r $L)"

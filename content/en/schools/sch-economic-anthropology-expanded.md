@@ -4,6 +4,7 @@ id: "SCH-12382"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Economic Anthropology"
 en: "Economic Anthropology"
 crumb: "Anthropology ← Schools ← Economic Anthropology"

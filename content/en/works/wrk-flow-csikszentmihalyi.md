@@ -5,6 +5,7 @@ type: "عمل / كتاب"
 register: "popular"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Flow: The Psychology of Optimal Experience"
 en: "Flow: The Psychology of Optimal Experience"
 crumb: "Psychology ← Works ← Flow: The Psychology of Optimal Experience"
@@ -67,7 +68,7 @@ The book was instrumental in laying the groundwork for positive psychology in th
 ## Sources
 
 - Csikszentmihalyi, Mihaly. *Flow: The Psychology of Optimal Experience*. New York: Harper & Row, 1990.
-- Csikszentmihalyi, Mihaly. *Beyond Boredom and Anxiety: Experiencing Flow in Work and Play*. San Francisco: Jossey-Bass, 1975.
+- Csikszentmihalyi, Mihaly. *Beyond Boredom and Anxiety: The Experience of Play in Work and Games*. San Francisco: Jossey-Bass, 1975.
 - Csikszentmihalyi, Mihaly, and Reed Larson. "Validity and Reliability of the Experience-Sampling Method." *Journal of Nervous and Mental Disease* 175, no. 9 (1987): 526–536.
 - Csikszentmihalyi, Mihaly, and Judith LeFevre. "Optimal Experience in Work and Leisure." *Journal of Personality and Social Psychology* 56, no. 5 (1989): 815–822.
 - Jackson, Susan A., and Herbert W. Marsh. "Development and Validation of a Scale to Measure Optimal Experience: The Flow State Scale." *Journal of Sport and Exercise Psychology* 18, no. 1 (1996): 17–35.

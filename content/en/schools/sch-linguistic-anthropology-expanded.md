@@ -4,6 +4,7 @@ id: "SCH-12385"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Linguistic Anthropology"
 en: "Linguistic Anthropology"
 crumb: "Anthropology ← Schools ← Linguistic Anthropology"

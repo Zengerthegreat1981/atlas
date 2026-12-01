@@ -4,6 +4,7 @@ id: THK-6472
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Immanuel Wallerstein
 en: Immanuel Wallerstein
 crumb: "Sociology ← Immanuel Wallerstein"

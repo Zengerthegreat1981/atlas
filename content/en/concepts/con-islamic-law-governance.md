@@ -4,6 +4,7 @@ id: "CON-18351"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Islamic Law & Governance"
 en: "Islamic Law & Governance"
 crumb: "Arab Thought ← Concepts ← Islamic Law & Governance"

@@ -4,6 +4,7 @@ id: "TEC-0203"
 type: "تقنية/تدخل علاجي"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Psychodrama"
 en: "Psychodrama"
 crumb: "Psychology ← Techniques ← Psychodrama"
@@ -43,7 +44,7 @@ Psychodrama's evidence base is thinner than its clinical reputation. There are n
 ## Sources
 
 - Jacob L. Moreno, *Psychodrama, Volume 1*, 1946.
-- Jacob L. Moreno, *Who Shall Survive? Foundations of Sociometry, Group Psychotherapy and Sociodrama*, 1934 (rev. ed. 1953).
+- Jacob L. Moreno, *Who Shall Survive? A New Approach to the Problem of Human Interrelations*, 1934; rev. ed. *Who Shall Survive? Foundations of Sociometry, Group Psychotherapy and Sociodrama*, 1953.
 - Lewis Yablonsky, *Psychodrama: Resolving Emotional Problems Through Role-Playing*, 1976.
 - Peter Felix Kellermann, *Focus on Psychodrama: The Therapeutic Aspects of Psychodrama*, 1992.
 - Marcia Karp, Paul Holmes, and Kate Bradshaw Tauvon, eds., *The Handbook of Psychodrama*, 1998.

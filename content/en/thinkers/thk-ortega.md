@@ -4,6 +4,7 @@ id: "THK-0316"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "José Ortega y Gasset"
 en: "José Ortega y Gasset"
 crumb: "Existential Philosophy ← People ← José Ortega y Gasset"
@@ -24,7 +25,7 @@ José Ortega y Gasset (1883–1955) was a Spanish philosopher, essayist and publ
 
 ## Life and Career
 
-Ortega was born in Madrid on 9 May 1883 into a family of journalists and publishers. He studied in Madrid and spent periods in Germany, notably in Marburg, where he absorbed Neo-Kantianism through the school of Hermann Cohen and Paul Natorp. In 1910 he became professor of metaphysics at the University of Madrid, and he founded the influential journal *Revista de Occidente* in 1923, which introduced Husserl, Heidegger and other European thinkers to the Spanish-speaking world. He left Spain during the Civil War (1936), lived in exile in France, Argentina and Portugal, returned to Spain in the 1940s, and founded the Institute of Humanities in Madrid in 1948 with his pupil Julián Marías. He died in Madrid on 18 October 1955.
+Ortega was born in Madrid on 9 May 1883 into a family of journalists and publishers. He studied in Madrid and spent periods in Germany, notably in Marburg, where he absorbed Neo-Kantianism through the school of Hermann Cohen and Paul Natorp. In 1910 he won the chair of metaphysics at the University of Madrid (he took it up in 1912), and he founded the influential journal *Revista de Occidente* in 1923, which introduced Husserl, Heidegger and other European thinkers to the Spanish-speaking world. He left Spain during the Civil War (1936), lived in exile in France, Argentina and Portugal, returned to Spain in the 1940s, and founded the Institute of Humanities in Madrid in 1948 with his pupil Julián Marías. He died in Madrid on 18 October 1955.
 
 ## What He Gave
 

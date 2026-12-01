@@ -4,6 +4,7 @@ id: "CON-18365"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Philosophy of Arabic Grammar"
 en: "Arabic Grammar Philosophy"
 crumb: "Arab Thought ← Concepts ← Philosophy of Arabic Grammar"
@@ -25,7 +26,7 @@ The philosophy of Arabic grammar investigates the epistemological, ontological, 
 
 Following the Abbasid translation movement that rendered Aristotelian logic into Arabic, sharp intellectual friction arose between indigenous philologists and proponents of the Hellenistic philosophical sciences. Arabic grammarians maintained that the Arabic language possessed an intrinsic normative structure sufficient to ensure sound communication and reasoning. In contrast, logicians insisted that Greek formal logic provided a universal, language-independent canon for valid demonstration (*burhan*).
 
-This conflict culminated in a public debate held in Baghdad in 326 AH / 937 CE, in the salon of the Abbasid vizier Abu al-Fath al-Fadl ibn Ja'far ibn al-Furat. The confrontation pitted the Nestorian Christian logician **Abu Bishr Matta ibn Yunus** (d. 328 AH / 940 CE) against the Muslim jurist and grammarian **Abu Sa'id al-Sirafi** (d. 368 AH / 979 CE). Matta argued that logic is a tool for distinguishing truth from falsehood in any human language. Al-Sirafi replied that the Aristotelian categories carried Greek grammatical assumptions, and that Matta's logic could not claim authority over Arabic on the ground of a universal, language-free canon. The account, preserved in the eighth night of Abu Hayyan al-Tawhidi's *Kitab al-Imta' wa-l-mu'anasa*, became a standard reference for the argument that grammar and logic are not the same discipline. al-Tawhidi wrote decades after the event, on the report of others, so the dialogue should be read as a literary record of a real controversy, not as a transcript.
+This conflict culminated in a public debate held in Baghdad in 320 AH / 932 CE, in the salon of the Abbasid vizier Abu al-Fath al-Fadl ibn Ja'far ibn al-Furat. The confrontation pitted the Nestorian Christian logician **Abu Bishr Matta ibn Yunus** (d. 328 AH / 940 CE) against the Muslim jurist and grammarian **Abu Sa'id al-Sirafi** (d. 368 AH / 979 CE). Matta argued that logic is a tool for distinguishing truth from falsehood in any human language. Al-Sirafi replied that the Aristotelian categories carried Greek grammatical assumptions, and that Matta's logic could not claim authority over Arabic on the ground of a universal, language-free canon. The account, preserved in the eighth night of Abu Hayyan al-Tawhidi's *Kitab al-Imta' wa-l-mu'anasa*, became a standard reference for the argument that grammar and logic are not the same discipline. al-Tawhidi wrote decades after the event, on the report of others, so the dialogue should be read as a literary record of a real controversy, not as a transcript.
 
 ## Theoretical Formulations
 

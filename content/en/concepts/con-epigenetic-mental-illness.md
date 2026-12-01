@@ -4,6 +4,7 @@ id: "CON-18225"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Epigenetic Factors in Mental Illness"
 en: "Epigenetic Factors in Mental Illness"
 crumb: "Psychiatry ← Concepts ← Epigenetic Factors in Mental Illness"
@@ -19,7 +20,7 @@ gaps: []
 
 # Epigenetic Factors in Mental Illness
 
-**Epigenetics** studies the molecular mechanisms that change the level of **gene expression** (that is, how much of a given gene is transcribed into a protein) without any change in the DNA sequence itself. It has become central to understanding how **environmental experiences**, especially early-life adversity, are translated into relatively lasting biological changes that raise the risk of psychiatric disorders.
+**Epigenetics** studies the molecular mechanisms that change the level of **gene expression** (that is, how much of a gene product, such as RNA or protein, is made) without any change in the DNA sequence itself. It has become central to understanding how **environmental experiences**, especially early-life adversity, are translated into relatively lasting biological changes that raise the risk of psychiatric disorders.
 
 ## Molecular Mechanism
 

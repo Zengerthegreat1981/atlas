@@ -4,6 +4,7 @@ id: "SCH-13117"
 type: "مدرسة"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Medieval Islamic Philosophy (Falsafa)"
 en: "Medieval Islamic Philosophy (Falsafa)"
 crumb: "Arab Thought ← Schools ← Medieval Islamic Philosophy (Falsafa)"
@@ -30,7 +31,7 @@ gaps: []
 
 # Medieval Islamic Philosophy (Falsafa)
 
-An umbrella that gathers the current of "philosophy" (*falsafa*, from the Greek *philosophia*) in the Islamic world, from the 9th century CE, building on the translation movement, until the decline of Peripatetic philosophy in al-Andalus with the death of Ibn Rushd in 1198 CE, followed by a limited continuation in the East. The school was built on translated Greek texts (chiefly Aristotle, and Plato as mediated through Neoplatonic sources), and it sought either to reconcile them with Islamic belief or to critique them from within their own logical tools.
+An umbrella that gathers the current of "philosophy" (*falsafa*, from the Greek *philosophia*) in the Islamic world, from the 9th century CE, building on the translation movement, until the decline of Peripatetic philosophy in al-Andalus with the death of Ibn Rushd in 1198 CE, with philosophical traditions continuing and developing in the East. The school was built on translated Greek texts (chiefly Aristotle, and Plato as mediated through Neoplatonic sources), and it sought either to reconcile them with Islamic belief or to critique them from within their own logical tools.
 
 ## Central Figures
 

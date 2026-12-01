@@ -4,6 +4,7 @@ id: "THK-0301"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Edmund Husserl"
 en: "Edmund Husserl"
 crumb: "Phenomenology ← People ← Edmund Husserl"

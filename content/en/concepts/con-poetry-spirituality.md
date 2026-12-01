@@ -4,6 +4,7 @@ id: "CON-18362"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Poetry & Sufi Spirituality"
 en: "Poetry & Sufi Spirituality"
 crumb: "Arab Thought ← Concepts ← Poetry & Sufi Spirituality"

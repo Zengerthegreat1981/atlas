@@ -4,6 +4,7 @@ id: "CON-0431"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Existential Crises"
 en: "Existential Crises"
 crumb: "Existential Crises"

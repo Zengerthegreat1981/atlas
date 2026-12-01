@@ -4,6 +4,7 @@ id: SOC-14107
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: W.E.B. Du Bois
 en: W.E.B. Du Bois
 crumb: "Sociology ← W.E.B. Du Bois"

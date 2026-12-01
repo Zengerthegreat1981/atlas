@@ -4,6 +4,7 @@ id: "PSY-30102"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Personality Traits and the Big Five"
 en: "Personality Traits and the Big Five"
 crumb: "Psychology ← Concepts ← Personality Traits and the Big Five"

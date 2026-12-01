@@ -4,6 +4,7 @@ id: "ANT-13099"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Structural Opposition"
 en: "Structural Opposition"
 crumb: "Anthropology ← Concepts ← Structural Opposition"

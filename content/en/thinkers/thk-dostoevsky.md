@@ -4,6 +4,7 @@ id: "THK-0312"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "Fyodor Dostoevsky"
 en: "Fyodor Dostoevsky"
 crumb: "Existentialist School ← People ← Fyodor Dostoevsky"
@@ -38,7 +39,7 @@ Dostoevsky exerted an immense influence on modern philosophy, literature, and de
 - **Jean-Paul Sartre** took as a primary axiom of existentialism the phrase often attributed to Dostoevsky—"if God does not exist, everything is permitted"—using it to illustrate radical human abandonment and responsibility.
 - **Albert Camus** extensively analyzed Kirillov's philosophical suicide in *The Myth of Sisyphus* and adapted *Demons* for the theater.
 - **Sigmund Freud** regarded the psychological dynamics of the Karamazov family as fundamental to understanding the unconscious, devoting his 1928 paper "Dostoevsky and Parricide" to analyzing the author's neurosis, guilt, and ambivalence toward authority.
-- **Mikhail Bakhtin**, in *Problems of Dostoevsky's Poetics* (1929), argued that Dostoevsky created the "polyphonic novel," wherein characters express autonomous worldviews in unmerged dialogue, resisting reduction to a single authorial doctrine.
+- **Mikhail Bakhtin**, in *Problems of Dostoevsky's Creation* (1929), revised as *Problems of Dostoevsky's Poetics* (1963), argued that Dostoevsky created the "polyphonic novel," wherein characters express autonomous worldviews in unmerged dialogue, resisting reduction to a single authorial doctrine.
 
 ## A Caveat
 

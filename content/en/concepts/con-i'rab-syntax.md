@@ -4,6 +4,7 @@ id: "CON-18370"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "I'rab & Syntax"
 en: "I'rab & Syntax"
 crumb: "Arab Thought ← Concepts ← I'rab & Syntax"
@@ -48,7 +49,7 @@ Later biographers sharpened this contrast into two closed schools. Modern histor
 
 ## Critiques and Modern Trajectories
 
-While *i'rab* anchored classical Quranic exegesis (*tafsir*) and rhetoric (*'ilm al-ma'ani*), it provoked enduring theoretical debates. In the twelfth century CE, the Andalusian jurist-grammarian Ibn Mada' al-Qurtubi (513–592 AH / 1119–1196 CE) wrote *Kitab al-Radd 'ala al-Nuhat* (Refutation of the Grammarians), denouncing the theory of the governing agent and invisible causal ellipsis as scholastic fictions that alienated speakers from practical language.
+While *i'rab* anchored classical Quranic exegesis (*tafsir*) and rhetoric (*'ilm al-ma'ani*), it provoked enduring theoretical debates. In the twelfth century CE, the Andalusian jurist-grammarian Ibn Mada' al-Qurtubi (born 1116 or 1119 CE; d. 592 AH / 1196 CE) wrote *Kitab al-Radd 'ala al-Nuhat* (Refutation of the Grammarians), denouncing the theory of the governing agent and invisible causal ellipsis as scholastic fictions that alienated speakers from practical language.
 
 In the twentieth century, Egyptian scholar Shawqi Dayf revived Ibn Mada's treatise to advocate grammatical simplification (*taysir al-nahw*). Sociolinguistic discussion of diglossia (*al-izdiwajiyya al-lughawiyya*) notes that spoken regional Arabic has largely lost terminal case inflection, so that *i'rab* is concentrated in Modern Standard Arabic (*al-fusha*), the literary and formal register.
 

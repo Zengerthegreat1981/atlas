@@ -3,6 +3,7 @@ slug: "thk-maslow"
 id: "THK-0492"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Abraham Maslow"
 en: "Abraham Maslow"
 crumb: "Psychology ← Thinkers ← Abraham Maslow"
@@ -53,7 +54,7 @@ Maslow influenced management, education and self-help more than he influenced em
 ## Sources
 
 - Maslow, A. H. (1943). A theory of human motivation. Psychological Review, 50(4), 370–396.
-- Maslow, A. H. (1954). Motivation and Personality. Harper & Row.
+- Maslow, A. H. (1954). Motivation and Personality. Harper & Brothers.
 - Maslow, A. H. (1962). Toward a Psychology of Being. Van Nostrand.
 - Hoffman, E. (1988). The Right to Be Human: A Biography of Abraham Maslow. Jeremy P. Tarcher.
 - Wahba, M. A., & Bridwell, L. G. (1976). Maslow reconsidered: A review of research on the need hierarchy theory. Organizational Behavior and Human Performance, 15(2), 212–240.

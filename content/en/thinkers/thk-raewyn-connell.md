@@ -4,6 +4,7 @@ id: SOC-14145
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Raewyn Connell
 en: Raewyn Connell
 crumb: "Sociology ← Raewyn Connell"

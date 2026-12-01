@@ -3,6 +3,7 @@ slug: "stu-werner-kauai-resilience"
 id: "STU-0114"
 type: "دراسة وبحث"
 level: "متقدم"
+quality: "unverified"
 title: "Emmy Werner's Kauai Longitudinal Study of Resilience and Psychological Hardiness"
 en: "Werner & Smith Kauai Longitudinal Study on Resilience"
 crumb: "Psychology ← Studies ← Emmy Werner's Kauai Longitudinal Study of Resilience and Psychological Hardiness"
@@ -50,7 +51,7 @@ Werner's longitudinal research catalyzed a theoretical paradigm shift formalized
 
 ## Sources
 
-- Werner, E. E., & Smith, R. S. (1982). *Vulnerable but Invincible: A Study of Resilient Children*. McGraw-Hill.
+- Werner, E. E., & Smith, R. S. (1982). *Vulnerable but Invincible: A Longitudinal Study of Resilient Children and Youth*. McGraw-Hill.
 - Werner, E. E., & Smith, R. S. (1992). *Overcoming the Odds: High Risk Children from Birth to Adulthood*. Cornell University Press.
 - Werner, E. E., & Smith, R. S. (2001). *Journeys from Childhood to Midlife: Risk, Resilience, and Recovery*. Cornell University Press.
 - Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *American Psychologist*, 56(3), 227–238.

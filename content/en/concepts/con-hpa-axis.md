@@ -4,6 +4,7 @@ id: "CON-18228"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "The Hypothalamic-Pituitary-Adrenal (HPA) Axis and Stress"
 en: "The Hypothalamic-Pituitary-Adrenal (HPA) Axis and Stress"
 crumb: "Psychiatry ← Concepts ← The Hypothalamic-Pituitary-Adrenal (HPA) Axis and Stress"
@@ -49,6 +50,6 @@ HPA axis disturbances are not specific to depression or to any single mental dis
 - Selye, Hans. "A Syndrome Produced by Diverse Nocuous Agents." *Nature* 138 (1936): 32.
 - Pariante, Carmine M., and Stafford L. Lightman. "The HPA Axis in Major Depression: Classical Theories and New Developments." *Trends in Neurosciences* 31, no. 9 (2008): 464–468.
 - Heim, Christine, and Charles B. Nemeroff. "The Role of Childhood Trauma in the Neurobiology of Mood and Anxiety Disorders: Preclinical and Clinical Studies." *Biological Psychiatry* 49, no. 12 (2001): 1023–1039.
-- Carol M. Stetler and Gregory E. Miller, "Depression and Hypothalamic-Pituitary-Adrenal Activation: A Quantitative Summary of Four Decades of Research," *Psychosomatic Medicine* 73, no. 2 (2011): 114–126.
+- Cinnamon Stetler and Gregory E. Miller, "Depression and Hypothalamic-Pituitary-Adrenal Activation: A Quantitative Summary of Four Decades of Research," *Psychosomatic Medicine* 73, no. 2 (2011): 114–126.
 - Bruce S. McEwen, "Physiology and Neurobiology of Stress and Adaptation: Central Role of the Brain," *Physiological Reviews* 87, no. 3 (2007): 873–904.
 

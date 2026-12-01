@@ -4,6 +4,7 @@ id: "THK-0302"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Friedrich Nietzsche"
 en: "Friedrich Nietzsche"
 crumb: "Nietzscheanism ← People ← Friedrich Nietzsche"
@@ -37,7 +38,7 @@ Nietzsche's mature work falls into a clear sequence. *Human, All Too Human* (187
 
 ## Will to Power, Eternal Recurrence, and the Übermensch
 
-The will to power is Nietzsche's central psychological and metaphysical idea, and it is widely misunderstood. It is not the drive to dominate other people but the drive to grow, to overcome one's present condition, to become more than one is. Every living thing, on this view, seeks not mere self-preservation but expansion and self-overcoming.
+The will to power is an important and contested idea in Nietzsche's work. Some interpreters emphasize the drive to grow, overcome one's present condition and develop one's capacities; others give greater weight to domination or propose broader metaphysical readings. Its scope and centrality remain matters of scholarly debate.
 
 The eternal recurrence, introduced in *The Gay Science*, is often read today as a thought experiment rather than a cosmological doctrine, although some scholars defend a cosmological reading. The thought runs: suppose you had to live this life, exactly as it is, again and again for eternity — would you curse the demon who told you, or bless it? The question tests whether one can affirm one's life unconditionally. From it comes *amor fati*, love of fate: acceptance of what was and what is, not as resignation but as an active affirmation of life. In *Zarathustra*, Nietzsche presents the Übermensch, the "overman", as the figure who creates values after the death of God — not a biologically superior type, as later misreadings claimed, but a human possibility: one who gives form to one's own life rather than inheriting it.
 

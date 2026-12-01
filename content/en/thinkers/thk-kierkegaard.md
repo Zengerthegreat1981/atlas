@@ -4,6 +4,7 @@ id: "THK-0101"
 type: "مفكر"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Søren Kierkegaard"
 en: "Søren Kierkegaard"
 crumb: "Existential Psychotherapy ← People ← Søren Kierkegaard"
@@ -69,7 +70,7 @@ Fear and Trembling (Frygt og Bæven, 1843) · Either/Or (Enten – Eller, 1843) 
 ## Sources
 
 - Kierkegaard, S. (1980). *The Sickness unto Death*, ed. and trans. H. V. Hong & E. H. Hong. Princeton University Press.
-- Kierkegaard, S. (1980). *The Concept of Anxiety*, ed. and trans. R. Thomte. Princeton University Press.
+- Kierkegaard, S. (1980). *The Concept of Anxiety*, ed. and trans. R. Thomte, in collaboration with A. B. Anderson. Princeton University Press.
 - Kierkegaard, S. (1983). *Fear and Trembling*, ed. and trans. H. V. Hong & E. H. Hong. Princeton University Press.
 - Hannay, A. (2001). *Kierkegaard: A Biography*. Cambridge University Press.
 - May, R. (1950). *The Meaning of Anxiety*. Ronald Press.

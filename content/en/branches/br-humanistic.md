@@ -4,6 +4,7 @@ id: "BRN-0103"
 type: "تيار"
 part: psychology
 level: ""
+quality: "unverified"
 title: "Existential-Humanistic"
 en: "Existential-Humanistic"
 crumb: "Humanistic Psychology ← Currents ← Existential-Humanistic"

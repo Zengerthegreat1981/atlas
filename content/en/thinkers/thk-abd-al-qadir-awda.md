@@ -65,4 +65,4 @@ Abd al-Qadir Awda occupies a special place in the history of modern Arabic juris
 
 - Awda, Abd al-Qadir. *al-Tashri' al-Jina'i al-Islami Muqarana bi-l-Qanun al-Wad'i*. Beirut: Mu'assasat al-Risala (many editions).
 - Awda, Abd al-Qadir. *al-Islam wa Awda'una al-Siyasiyya*. Mu'assasat al-Risala, Beirut.
-- Peters, Rudolph. *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century*. Cambridge University Press, 2005.
+- Peters, Rudolph. *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century*. Cambridge University Press, 2006.

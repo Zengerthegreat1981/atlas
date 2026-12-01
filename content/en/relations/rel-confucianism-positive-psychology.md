@@ -4,6 +4,7 @@ id: "REL-0165"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Early Confucianism and Positive Psychology: From Ren to VIA"
 en: "Early Confucianism and Positive Psychology: From Ren to VIA"
 crumb: "Bridges ← Relations ← Early Confucianism and Positive Psychology: From Ren to VIA"

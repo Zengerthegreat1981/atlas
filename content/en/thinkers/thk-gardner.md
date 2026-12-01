@@ -4,6 +4,7 @@ id: "THK-6353"
 type: "مفكر"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Howard Gardner"
 en: "Howard Gardner"
 crumb: "Psychology ← Thinkers ← Howard Gardner"

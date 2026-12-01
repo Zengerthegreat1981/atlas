@@ -4,6 +4,7 @@ id: "THK-0842"
 type: "مفكر"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Robert B. Cialdini"
 en: "Robert B. Cialdini"
 crumb: "Psychology ← Thinkers ← Robert B. Cialdini"
@@ -62,13 +63,13 @@ Criticisms of his framework focus on two primary concerns:
 
 ## Major Works
 
-- *Influence: The Psychology of Persuasion* (1984; expanded ed., 2021).
+- *Influence: How and Why People Agree to Things* (1984; expanded as *Influence: The Psychology of Persuasion*, 2021).
 - *Yes! 50 Scientifically Proven Ways to Be Persuasive* (with Noah Goldstein and Steve Martin, 2008).
 - *Pre-Suasion: A Revolutionary Way to Influence and Persuade* (2016).
 
 ## Sources
 
-- Cialdini, R. B. (1984). *Influence: The Psychology of Persuasion*. New York: William Morrow (Expanded ed.: New York: Harper Business, 2021).
+- Cialdini, R. B. (1984). *Influence: How and Why People Agree to Things*. New York: William Morrow (Expanded ed.: New York: Harper Business, 2021).
 - Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L. (1975). "Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique." *Journal of Personality and Social Psychology*, 31(2), 206–215.
 - Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places." *Journal of Personality and Social Psychology*, 58(6), 1015–1026.
 - Cialdini, R. B., & Goldstein, N. J. (2004). "Social influence: Compliance and conformity." *Annual Review of Psychology*, 55, 591–621.

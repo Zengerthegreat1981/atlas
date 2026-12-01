@@ -4,6 +4,7 @@ id: "THK-0108"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Viktor Frankl: Will to Meaning"
 en: "Viktor Frankl"
 crumb: "Existentialism ← Logotherapy ← Viktor Frankl"
@@ -38,7 +39,7 @@ Frankl articulates three fundamental ways meaning can be actualized:
 2. **Through experience and love** — receiving the world, connecting authentically with others and nature
 3. **Through the attitude one adopts** — especially crucial when circumstances cannot be changed, finding freedom in how one chooses to meet suffering and limitation
 
-This third pathway is particularly distinctive to Frankl: even in total constraint, freedom of attitude remains. This principle emerged directly from his observations in the camps.
+This third pathway is particularly distinctive to Frankl: even in total constraint, freedom of attitude remains. Frankl developed his ideas before imprisonment and described his camp experiences as illuminating them.
 
 ## The Spiritual Dimension: Third Beyond the Somatic and Psychic
 
@@ -71,7 +72,7 @@ His work has influenced trauma therapy, grief counseling, and existential approa
 
 ## Major Works
 
-- **Man's Search for Meaning** (*...trotzdem Ja zum Leben sagen*, 1946; first English edition 1959) — Memoir and philosophical reflection on surviving concentration camps
+- **Man's Search for Meaning** (German original *Ein Psycholog erlebt das Konzentrationslager*, 1946; first English edition 1959) — Memoir and philosophical reflection on surviving concentration camps
 - **The Doctor and the Soul** (*Ärztliche Seelsorge*, 1946) — Application of logotherapy to medical practice
 - **The Will to Meaning** (English 1969; German *Der Wille zum Sinn*, 1972) — Systematic philosophical exposition of logotherapy
 - **The Unconscious God** (*Der unbewusste Gott*, 1948) — Addresses the spiritual and religious implications of logotherapy

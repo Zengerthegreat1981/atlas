@@ -5,6 +5,7 @@ type: "مدرسة"
 part: "psychology"
 anthropological_tradition: "culture-and-personality"
 level: "متوسط"
+quality: "unverified"
 title: "Culture and Personality School"
 en: "Culture and Personality School"
 crumb: "Psychology ← Schools ← Culture and Personality"
@@ -33,7 +34,7 @@ The school arose in conscious opposition to biological determinism, racial theor
 
 ## Edward Sapir and the Linguistic-Psychological Dimension
 
-A foundational yet critical voice within the school was anthropologist and linguist **Edward Sapir (1884–1939)**. Collaborating closely with interpersonal psychoanalyst Harry Stack Sullivan and psychiatrist Harold Lasswell, Sapir approached the culture-personality nexus from a distinct linguistic and communicative perspective. 
+A foundational yet critical voice within the school was anthropologist and linguist **Edward Sapir (1884–1939)**. Collaborating closely with interpersonal psychoanalyst Harry Stack Sullivan and political scientist Harold Lasswell, Sapir approached the culture-personality nexus from a distinct linguistic and communicative perspective. 
 
 Sapir cautioned against treating "culture" as a reified, external mechanical entity that unilaterally stamps individuals into uniform molds. In influential essays (such as "Cultural Anthropology and Psychiatry," 1932, and "The Emergence of the Concept of Personality in a Study of Cultures," 1934), Sapir argued that culture exists only as personal, intersubjective communication continually interpreted and re-created by living individuals. He integrated his insights into linguistic relativity (later developed into the Sapir-Whorf hypothesis) to demonstrate how symbolic forms and linguistic categories shape perceptual reality, laying the conceptual groundwork for modern psychological anthropology and sociolinguistics.
 
@@ -52,7 +53,7 @@ During World War II and the early Cold War, prominent researchers in the school 
 
 By the mid-1950s, the Culture and Personality school had largely dissolved as a distinct paradigm due to severe methodological critiques:
 - **Exaggeration of Cultural Homogeneity**: Critics argued that describing an entire culture with a single psychological archetype (e.g., "the paranoid Dobu") committed the ecological fallacy, ignoring internal social stratification, gender disparities, and individual personality variance.
-- **The Mead–Freeman Controversy**: In 1983, New Zealand anthropologist Derek Freeman published a contentious critique (*Margaret Mead and Samoa*), arguing that Mead's brief fieldwork, youth, and reliance on jesting informants led her to present an idealized, inaccurate depiction of Samoan life. While later anthropologists defended Mead against Freeman's own polemical biases, the controversy underscored the methodological vulnerabilities of early ethnography.
+- **The Mead–Freeman Controversy**: In 1983, New Zealand anthropologist Derek Freeman published a contentious critique (*Margaret Mead and Samoa*), arguing that Mead's brief fieldwork and methods led her to present an inaccurate depiction of Samoan life. In a later book (1999), he argued that two informants had misled her; other researchers challenged that claim. While later anthropologists defended Mead against Freeman's own polemical biases, the controversy underscored the methodological vulnerabilities of early ethnography.
 - **Uncritical Psychoanalytic Projection**: Anthropologists objected to uncritically mapping Western Freudian psychosexual stages onto non-Western cultures without empirical validation.
 
 Despite its decline, the Culture and Personality school contributed to the rejection of biological racism in American social science, drew attention to the cross-cultural variability of personality, and served as the direct intellectual ancestor of modern psychological anthropology, cultural psychology, and cross-cultural developmental research.

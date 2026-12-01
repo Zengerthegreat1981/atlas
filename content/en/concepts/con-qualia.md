@@ -4,6 +4,7 @@ id: "CON-1290"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Qualia: The 'What-It-Is-Likeness' of Experience"
 en: "Qualia: The 'What-It-Is-Likeness' of Experience"
 crumb: "Bridges ← Concepts ← Qualia: The 'What-It-Is-Likeness' of Experience"
@@ -29,7 +30,7 @@ The idea has counterparts in Islamic philosophy without bearing the name. Ibn Si
 
 ## The Philosophical Meaning
 
-Qualia are the qualitative dimension that cannot be reduced to physical or behavioural information. Nagel concluded that objective explanation cannot tell us how experience appears from the standpoint of the organism itself. Joseph Levine (1983) expressed this as the "explanatory gap" between a brain description and the how of experience. Chalmers supported property dualism or similar hypotheses. Daniel Dennett, in "Quining Qualia" (1988), denied that anything with these properties exists, and regarded the conception as built on illusions about introspection. Jackson himself later rejected the conclusion of his argument (see "Mind and Illusion," 2003).
+Some philosophers argue that qualia cannot be reduced to physical or behavioural information; others dispute this. Nagel concluded that objective explanation cannot tell us how experience appears from the standpoint of the organism itself. Joseph Levine (1983) expressed this as the "explanatory gap" between a brain description and the how of experience. Chalmers supported property dualism or similar hypotheses. Daniel Dennett, in "Quining Qualia" (1988), denied that anything with these properties exists, and regarded the conception as built on illusions about introspection. Jackson himself later rejected the conclusion of his argument (see "Mind and Illusion," 2003).
 
 ## The Psychological and Therapeutic Meaning
 

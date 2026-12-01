@@ -4,6 +4,7 @@ id: "THK-2252"
 type: "مفكر"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 title: "Jean Piaget"
 en: "Jean Piaget"
 crumb: "Psychology ← Thinkers ← Jean Piaget"
@@ -48,7 +49,7 @@ Piaget's classical formulation (1936, 1947, 1966/1969):
 
 | Stage | Approximate age | Essential characteristics |
 |---|---|---|
-| Sensorimotor | 0–2 years | Learning through action and sensation, absence of symbolic thought, a shift from reflexive reactions to purposeful action, and the acquisition of **object permanence** at the end of the stage |
+| Sensorimotor | 0–2 years | Learning through action and sensation, a shift from reflexive reactions to purposeful action, developing **object permanence**, and the emergence of symbolic thought toward the end of the stage |
 | Preoperational | 2–7 years | Emergence of symbols, language and imagination, but operational logic is absent; **egocentrism** prevails, and **conservation** is lacking |
 | Concrete Operational | 7–12 years | Acquisition of logic about concrete objects, conservation, classification, seriation, but logic remains confined to the concrete |
 | Formal Operational | 12 years and above | Emergence of hypothetico-deductive thinking, the ability to think about possibilities, self-reflection, abstraction |

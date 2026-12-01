@@ -4,6 +4,7 @@ id: "CON-19075"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Mortality"
 en: "Mortality"
 crumb: "Mortality"
@@ -41,7 +42,7 @@ In social psychology, Jeff Greenberg, Sheldon Solomon, and Tom Pyszczynski (1986
 - Heightened aggression toward out-group members or opposing belief systems.
 - Striving to bolster self-esteem to maintain psychological equilibrium.
 
-The robustness of these effects is debated: the multi-site Many Labs 4 project (published 2022; 21 laboratories) did not replicate a classic mortality salience finding.
+The robustness of these effects is debated: the multi-site Many Labs 4 project (published 2022; 21 teams recruited, 17 laboratories analyzed) did not replicate a classic mortality salience finding.
 
 ## Clinical Psychotherapy: Death as an Ultimate Concern
 

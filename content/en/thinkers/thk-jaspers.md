@@ -4,6 +4,7 @@ id: "THK-0103"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Karl Jaspers"
 en: "Karl Jaspers"
 crumb: "Existentialist School ← People ← Karl Jaspers"
@@ -25,7 +26,7 @@ Karl Jaspers (1883–1969) was a German psychiatrist and philosopher who introdu
 
 ## Life and Academic Career
 
-Jaspers was born in Oldenburg on 23 February 1883. He studied law briefly before turning to medicine, receiving his medical degree in 1909. From 1909 to 1915 he worked at the psychiatric clinic of Heidelberg University under the direction of Franz Nissl. In 1913 he completed his habilitation in psychology, became a professor of psychology at Heidelberg in 1916, and transitioned to the chair of philosophy in 1921. 
+Jaspers was born in Oldenburg on 23 February 1883. He studied law briefly before turning to medicine, receiving his medical degree in 1909. From 1909 to 1915 he worked at the psychiatric clinic of Heidelberg University under the direction of Franz Nissl. In 1913 he completed his habilitation in psychology, became a professor of psychology at Heidelberg in 1916, and transitioned to the chair of philosophy in 1922. 
 
 His marriage to Gertrud Mayer, who was Jewish, placed him in grave danger under the National Socialist regime. Stripped of his professorship in 1937 and placed under a total publication ban in 1938, the couple lived under constant threat of deportation until Heidelberg was liberated in 1945. Jaspers was reinstated to his chair and helped rebuild the university, before accepting a professorship at the University of Basel in Switzerland in 1948, where he taught until his retirement in 1961. He died in Basel on 26 February 1969.
 

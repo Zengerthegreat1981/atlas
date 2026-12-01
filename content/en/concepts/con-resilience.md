@@ -4,6 +4,7 @@ id: "CON-19072"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Resilience"
 en: "Resilience"
 crumb: "Resilience"

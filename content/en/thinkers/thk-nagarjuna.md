@@ -4,6 +4,7 @@ id: "THK-1659"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Nagarjuna (Founder of Madhyamaka)"
 en: "Nagarjuna (Founder of Madhyamaka)"
 dates: "India · about 150-250 CE"

@@ -4,6 +4,7 @@ id: "BRN-0165"
 type: "تيار"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Jungian Analytical Psychology"
 en: "Jungian Analytical Psychology"
 crumb: "Psychology ← Branches ← Jungian Analytical Psychology"
@@ -28,7 +29,7 @@ The current of analytical psychology founded by the Swiss psychiatrist Carl Gust
 
 ## Historical Context
 
-Jung was among Freud's most prominent early collaborators, regarded by Freud as the movement's intellectual heir and elected the first president of the International Psychoanalytical Association in 1910. However, deep theoretical disagreements regarding the nature of libido (articulated in Jung's *Symbols of Transformation*, 1912, which treated libido as undifferentiated psychic energy rather than exclusively psychosexual) culminated in their personal and professional rift around 1913. Jung resigned the IPA presidency in 1914 and subsequently established his independent framework, termed "Analytical Psychology" to distinguish it from Freudian psychoanalysis. The movement was institutionalized in Zurich through the Psychological Club (1916) and later the C. G. Jung Institute (founded in 1948).
+Jung was among Freud's most prominent early collaborators, regarded by Freud as the movement's intellectual heir and elected the first president of the International Psychoanalytical Association in 1910. However, deep theoretical disagreements regarding the nature of libido (articulated in Jung's 1911–12 work later revised as *Symbols of Transformation*, which treated libido as undifferentiated psychic energy rather than exclusively psychosexual) culminated in their personal and professional rift around 1913. Jung resigned the IPA presidency in 1914 and subsequently established his independent framework, termed "Analytical Psychology" to distinguish it from Freudian psychoanalysis. The movement was institutionalized in Zurich through the Psychological Club (1916) and later the C. G. Jung Institute (founded in 1948).
 
 ## Central Thesis
 

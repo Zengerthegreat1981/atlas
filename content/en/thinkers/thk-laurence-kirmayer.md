@@ -4,6 +4,7 @@ id: "THK-13149"
 type: "مفكر"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Laurence Kirmayer"
 en: "Laurence Kirmayer"
 crumb: "Psychiatry ← Thinkers ← Laurence Kirmayer"
@@ -49,7 +50,7 @@ Critics from the biological-neural current argue that emphasizing culture may ob
 
 ## Sources
 
-- Kirmayer, Laurence J. "Culture, Affect and Somatization." *Transcultural Psychiatry Research Review* 21 (1984): 159–188, 237–262.
+- Kirmayer, Laurence J. "Culture, Affect and Somatization." *Transcultural Psychiatric Research Review* 21 (1984): 159–188, 237–262.
 - Kirmayer, Laurence J., and Allan Young. "Culture and Somatization: Clinical, Epidemiological, and Ethnographic Perspectives." *Psychosomatic Medicine* 60, no. 4 (1998): 420–430.
 - Kirmayer, Laurence J. "Cultural Variations in the Clinical Presentation of Depression and Anxiety: Implications for Diagnosis and Treatment." *Journal of Clinical Psychiatry* 62, Suppl. 13 (2001): 22–28.
 - Kirmayer, Laurence J., Robert Lemelson, and Mark Barad, eds. *Understanding Trauma: Integrating Biological, Clinical, and Cultural Perspectives*. Cambridge: Cambridge University Press, 2007.

@@ -31,7 +31,7 @@ The tradition is also not a translation of modern psychology into older language
 
 ## Three Principal Voices
 
-Abu Hamid al-Ghazali (1058–1111) writes at length on the emotions. In the *Ihya Ulum al-Din* (*The Revival of the Religious Sciences*, composed in the late eleventh and early twelfth centuries), he devotes whole books to anger, fear, and hope, classifying emotional states in a vocabulary that mixes law, theology, and the discipline of the heart. For al-Ghazali, an emotion is a state of the heart (*qalb*) with a moral direction, to be examined and disciplined.
+Abu Hamid al-Ghazali (c. 1056–1111; some sources give 1058) writes at length on the emotions. In the *Ihya Ulum al-Din* (*The Revival of the Religious Sciences*, composed in the late eleventh and early twelfth centuries), he devotes whole books to anger, fear, and hope, classifying emotional states in a vocabulary that mixes law, theology, and the discipline of the heart. For al-Ghazali, an emotion is a state of the heart (*qalb*) with a moral direction, to be examined and disciplined.
 
 Ibn Sina (980–1037), known in Latin as Avicenna, approaches the self from philosophy and medicine. His *Kitab al-Nafs* (*Book of the Soul*), part of the *Kitab al-Shifa* (*Book of Healing*, early eleventh century), gives a systematic theory of the soul's faculties: the senses, imagination, estimation, memory, and the rational soul. Where al-Ghazali writes as a spiritual guide, Ibn Sina writes as a theorist, asking what the soul is and how it relates to the body. His "flying man" argument holds that a person aware of no body would still affirm his own existence.
 

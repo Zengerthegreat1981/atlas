@@ -4,6 +4,7 @@ id: "REL-0168"
 type: "علاقة بين مدرستين"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Daseinsanalysis and Heideggerian Phenomenology: From \"Being and Time\" to the Clinic"
 en: "Daseinsanalysis and Heideggerian Phenomenology: From \"Being and Time\" to the Clinic"
 crumb: "Bridges ← Relations ← Daseinsanalysis and Heideggerian Phenomenology"
@@ -37,7 +38,7 @@ In *Sein und Zeit* (1927; *Being and Time*), Heidegger analyzed human existence 
 
 ## Medard Boss
 
-Boss, trained in medicine and psychoanalysis, sought to reconstruct psychotherapy on Heideggerian foundations. His principal works include *Sinn und Gehalt der sexuellen Perversionen* (1947), *Der Traum und seine Auslegung* (1953; English *The Analysis of Dreams*), *Psychoanalyse und Daseinsanalytik* (1957), and *Grundriss der Medizin und der Psychologie* (1971; English *Existential Foundations of Medicine and Psychology*). Boss rejected the Freudian unconscious as a hypothesized mental entity and understood symptoms and dreams as ways of existing in the world to be understood on their own terms.
+Boss, trained in medicine and psychoanalysis, sought to reconstruct psychotherapy on Heideggerian foundations. His principal works include *Sinn und Gehalt der sexuellen Perversionen* (1947), *Der Traum und seine Auslegung* (1953; English *The Analysis of Dreams*), *Psychoanalyse und Daseinsanalytik* (1957), and *Grundriss der Medizin* (1971; expanded as *Grundriss der Medizin und der Psychologie* in 1975; English *Existential Foundations of Medicine and Psychology*). Boss rejected the Freudian unconscious as a hypothesized mental entity and understood symptoms and dreams as ways of existing in the world to be understood on their own terms.
 
 ## Ludwig Binswanger
 
@@ -89,7 +90,7 @@ Binswanger and Boss differ. Binswanger drew on Husserl and Heidegger and added d
 - Martin Heidegger, *Sein und Zeit* (1927); English: *Being and Time*, trans. Macquarrie and Robinson (1962).
 - Martin Heidegger, *Zollikoner Seminare*, ed. Medard Boss (1987); English: *Zollikon Seminars*, trans. Mayr and Askay (2001).
 - Medard Boss, *Psychoanalyse und Daseinsanalytik* (1957); English: *Psychoanalysis and Daseinsanalysis* (1963).
-- Medard Boss, *Grundriss der Medizin und der Psychologie* (1971); English: *Existential Foundations of Medicine and Psychology* (1979).
+- Medard Boss, *Grundriss der Medizin* (1971), expanded as *Grundriss der Medizin und der Psychologie* (1975); English: *Existential Foundations of Medicine and Psychology* (1979).
 - Ludwig Binswanger, *Grundformen und Erkenntnis menschlichen Daseins* (1942).
 - Ludwig Binswanger, *Being-in-the-World: Selected Papers*, trans. Jacob Needleman (1963).
 - Rollo May, Ernest Angel, and Henri F. Ellenberger (eds.), *Existence* (Basic Books, 1958).

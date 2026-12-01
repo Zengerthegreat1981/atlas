@@ -4,6 +4,7 @@ id: "CON-9952"
 type: "مفهوم"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "The Insanity Defense and the M'Naghten Rule"
 en: "The Insanity Defense and the M'Naghten Rule"
 crumb: "Legal Theory ← Concepts ← The Insanity Defense and the M'Naghten Rule"
@@ -20,7 +21,7 @@ gaps: []
 ---
 # The Insanity Defense and the M'Naghten Rule
 
-The **insanity defense** is an exception to criminal liability that acknowledges that the accused, **at the time the act was committed**, suffered from a mental disorder that deprived them of the mental element required for liability. It is closely tied to the principle of **mens rea** and to the idea that punishment presupposes responsibility: if mental illness deprives a person of the capacity for rational responsibility, the legitimacy of punishment falls away.
+The **insanity defense** is an exception to criminal liability that acknowledges that the accused, **at the time the act was committed**, suffered from a mental disease or defect that meets the jurisdiction's legal test for excusing criminal responsibility. It is closely tied to the principle of **mens rea** and to the idea that punishment presupposes responsibility: if mental illness deprives a person of the capacity for rational responsibility, the legitimacy of punishment falls away.
 
 ## The Foundational Standard: The M'Naghten Rule (1843)
 

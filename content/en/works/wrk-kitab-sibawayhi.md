@@ -4,6 +4,7 @@ id: "WRK-13204"
 type: "عمل / كتاب"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Al-Kitab (The Book)"
 en: "Al-Kitab (The Book)"
 crumb: "Arab Thought ← Works ← Al-Kitab (The Book)"
@@ -40,11 +41,11 @@ Sibawayh was a pupil of **al-Khalil ibn Ahmad al-Farahidi**, whom the tradition 
 
 ## Reception and influence
 
-Upon its appearance, the work became the reference on which almost the entire subsequent Arabic grammatical school was built. Generations of grammarians studied, explained and discussed it (such as al-Mazini, al-Mubarrad and al-Sirafi), and later works such as al-Zamakhshari's *al-Mufassal* build on its framework. It has remained to this day the primary source to which one returns in settling disputed grammatical questions. It has been regarded as an exceptional work in the history of linguistics in general, for its chronological priority and the depth of its structural analysis. Some modern linguists have compared his treatment of ellipsis and grammatical estimation (*taqdir*) with later notions of underlying and surface structure, although such comparisons should be made with caution.
+The work became a foundational reference for subsequent Arabic grammatical scholarship, though its acceptance was not immediate. Generations of grammarians studied, explained and discussed it (such as al-Mazini, al-Mubarrad and al-Sirafi), and later works such as al-Zamakhshari's *al-Mufassal* build on its framework. It has remained to this day the primary source to which one returns in settling disputed grammatical questions. It has been regarded as an exceptional work in the history of linguistics in general, for its chronological priority and the depth of its structural analysis. Some modern linguists have compared his treatment of ellipsis and grammatical estimation (*taqdir*) with later notions of underlying and surface structure, although such comparisons should be made with caution.
 
 ## Caveats
 
-The year of Sibawayh's death, and therefore of the book's completion, is disputed. Classical reports range from about 177 to 194 AH (793 to 810 CE). Many modern scholars prefer a date around 180/796. His writing is very dense and technical, so much so that his readers themselves needed extensive commentaries to understand his precise intentions (such as al-Sirafi's commentary in the tenth century CE). This made it a specialized text that is difficult to access directly without progressing through its commentaries, unlike later grammatical works written primarily for simpler teaching purposes.
+The year of Sibawayh's death, and therefore of the book's completion, is disputed. Classical reports range from from 161 to 194 AH (778 to 810 CE). Many modern scholars prefer a date around 180/796. His writing is very dense and technical, so much so that his readers themselves needed extensive commentaries to understand his precise intentions (such as al-Sirafi's commentary in the tenth century CE). This made it a specialized text that is difficult to access directly without progressing through its commentaries, unlike later grammatical works written primarily for simpler teaching purposes.
 
 ## Sources
 

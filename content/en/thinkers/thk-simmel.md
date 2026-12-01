@@ -4,6 +4,7 @@ id: THK-6365
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Georg Simmel
 en: Georg Simmel
 crumb: "Sociology ← Georg Simmel"

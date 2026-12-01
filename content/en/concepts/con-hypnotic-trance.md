@@ -3,6 +3,7 @@ slug: "con-hypnotic-trance"
 id: "CON-0592"
 type: "مفهوم"
 level: "متوسط"
+quality: "unverified"
 title: "Hypnotic Trance"
 en: "Hypnotic Trance"
 crumb: "Psychology ← Concepts ← Hypnotic Trance"
@@ -31,7 +32,7 @@ Core experiential and cognitive characteristics include:
 
 The scientific conceptualization of hypnosis evolved through critical historical controversies:
 - **Mesmerism and Animal Magnetism**: In the late 18th century, Franz Anton Mesmer claimed to cure illness by manipulating an invisible, universal magnetic fluid ("animal magnetism"). In 1784, the Royal Commission headed by Benjamin Franklin and Antoine Lavoisier discredited the physical fluid theory, attributing Mesmeric effects to imagination and suggestion.
-- **James Braid and Neuro-Hypnotism (1843)**: The Scottish surgeon James Braid rejected animal magnetism and coined the terms "neuro-hypnology" and "hypnotism" (from the Greek *hypnos*, sleep) in *Neurypnology* (1843). Braid established hypnosis as a physiological and psychological state induced by visual fixation and monoideism (sustained concentration on a single idea).
+- **James Braid and Neuro-Hypnotism (1843)**: The Scottish surgeon James Braid rejected animal magnetism and introduced the term "hypnotism" in English in 1842 (from the Greek *hypnos*, sleep), after first using "neuro-hypnology"; he set out his views in *Neurypnology* (1843). Braid established hypnosis as a physiological and psychological state induced by visual fixation and monoideism (sustained concentration on a single idea).
 - **The 19th-Century Debate**: In the 1880s, two French schools clashed over the nature of hypnosis:
   - *The Salpêtrière School* (Jean-Martin Charcot in Paris) viewed hypnosis as an artificially induced pathological condition exclusive to individuals suffering from hysteria.
   - *The Nancy School* (Ambroise-Auguste Liébeault and Hippolyte Bernheim) argued that hypnosis is a normal psychological manifestation of universal suggestibility. The Nancy School's position ultimately prevailed in psychological science. Sigmund Freud studied at both schools before abandoning hypnosis in favor of free association.

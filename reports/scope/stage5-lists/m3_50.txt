@@ -1,0 +1,8 @@
+content/en/concepts/con-exposure-therapy.md
+content/en/concepts/con-dialectical-behavior-therapy.md
+content/en/concepts/con-panic-agoraphobia.md
+content/en/concepts/con-rabia-mystic-thinker.md
+content/en/concepts/con-therapeutic-alliance.md
+content/en/concepts/con-money-happiness-easterlin-bridge.md
+content/en/concepts/con-window-of-tolerance.md
+content/en/concepts/con-mental-illness-non-western.md

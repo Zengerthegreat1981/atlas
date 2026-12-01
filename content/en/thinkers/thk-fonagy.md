@@ -4,6 +4,7 @@ id: "THK-2229"
 type: "مفكر"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Peter Fonagy"
 en: "Peter Fonagy"
 crumb: "Psychology ← Thinkers ← Peter Fonagy"

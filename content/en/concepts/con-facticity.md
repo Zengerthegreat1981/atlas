@@ -4,6 +4,7 @@ id: "CON-1279"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Facticity: The Given Reality That Cannot Be Changed"
 en: "Facticity: The Given Reality That Cannot Be Changed"
 crumb: "Bridges ← Concepts ← Facticity"

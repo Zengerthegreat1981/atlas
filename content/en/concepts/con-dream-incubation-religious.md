@@ -4,6 +4,7 @@ id: "CON-12331"
 type: "مفهوم"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 title: "Ritual Dream Incubation in Comparative Religious Practice"
 en: "Ritual Dream Incubation in Comparative Religious Practice"
 dates: "From ancient Greek times to the present"
@@ -31,7 +32,7 @@ The best-documented example is the tradition of *enkoimesis* in the temples of t
 
 ## Comparative Examples
 
-Kelly Bulkeley (see `thk-kelly-bulkeley`), in his comparative survey (`wrk-dreaming-in-the-worlds-religions-bulkeley`), examines dreaming and its ritual uses across many religious traditions. A parallel often drawn is the Islamic prayer of istikhara (seeking guidance), in which a person asks for divine guidance through a specific prayer before sleep, in hope of a dream that directs a particular decision. It can be compared with Greek dream incubation as a ritual structure, although its theological context differs radically.
+Kelly Bulkeley (see `thk-kelly-bulkeley`), in his comparative survey (`wrk-dreaming-in-the-worlds-religions-bulkeley`), examines dreaming and its ritual uses across many religious traditions. A parallel often drawn is the Islamic prayer of istikhara (seeking guidance). In some practices a person seeks guidance through a dream, although a dream is not a necessary part of the prayer or its answer. It can be compared with Greek dream incubation as a ritual structure, although its theological context differs radically.
 
 ## The Islamic Tradition: Istikhara According to Edgar
 
