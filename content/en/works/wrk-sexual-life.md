@@ -4,6 +4,7 @@ id: "ANT-13036"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Sexual Life of Savages"
 en: "The Sexual Life of Savages"
 crumb: "Anthropology ← Works ← The Sexual Life of Savages"

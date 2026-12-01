@@ -4,6 +4,7 @@ id: "CON-20488"
 type: "مفهوم"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Unequal Exchange"
 en: "Unequal Exchange"
 crumb: "Political Economy ← Concepts ← Unequal Exchange"
@@ -33,7 +34,7 @@ gaps: []
 
 ## Its Relationship to the Prebisch-Singer Hypothesis
 
-This analysis intersects with the Prebisch-Singer hypothesis on the deterioration of the terms of trade, but goes further. Whereas the Prebisch-Singer hypothesis focuses on a price decline caused by differences in demand elasticity, Emmanuel grounds the inequality in the wage gap structurally, as the deeper root that explains the price deterioration itself.
+This analysis intersects with the Prebisch-Singer hypothesis on the deterioration of the terms of trade, but goes further. The Prebisch-Singer hypothesis concerns a long-run deterioration in primary commodity prices relative to manufactures; its explanations include demand elasticities, unequal wages and the distribution of productivity gains. Emmanuel instead grounds unequal exchange structurally in wage differences, which his model treats as the main determinant of the terms of trade.
 
 ## A Critique of Comparative Advantage
 

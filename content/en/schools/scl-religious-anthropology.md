@@ -4,6 +4,7 @@ id: "ANT-13049"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Religious Anthropology"
 en: "Religious Anthropology"
 crumb: "Anthropology ← Schools ← Religious Anthropology"
@@ -22,7 +23,7 @@ Religious anthropology — the anthropology of religion — studies how people b
 
 ## Origins and History
 
-The anthropology of religion is as old as anthropology itself. Its founders were Victorian evolutionists: E. B. Tylor, in Primitive Culture (1871), defined religion as belief in spiritual beings and argued that it began in animism, the belief that nature is animated by spirits, and developed through polytheism toward monotheism. James Frazer's The Golden Bough (1890) collected the myths and rites of the world into a vast comparative scheme, arguing that magic preceded religion and religion preceded science. Émile Durkheim, in The Elementary Forms of Religious Life (1912), rejected the evolutionist program and argued that religion is society worshipping itself: the sacred is the community's own power, projected onto totems and gods, and ritual is what makes a society real to its members. Durkheim's argument made religion a sociological fact rather than a stage of intellectual development.
+The anthropology of religion is as old as anthropology itself. Its founders were Victorian evolutionists: E. B. Tylor, in Primitive Culture (1871), defined religion as belief in spiritual beings and argued that it began in animism, the belief that nature is animated by spirits, and developed through polytheism toward monotheism. James Frazer's The Golden Bough (1890) collected the myths and rites of the world into a vast comparative scheme, arguing that magic preceded religion and religion preceded science. Émile Durkheim, in The Elementary Forms of Religious Life (1912), criticized earlier evolutionary explanations of religion and argued that religion is society worshipping itself: the sacred is the community's own power, projected onto totems and gods, and ritual is what makes a society real to its members. Durkheim's argument made religion a sociological fact rather than a stage of intellectual development.
 
 The field's modern form was made by ethnography. E. E. Evans-Pritchard's Witchcraft, Oracles and Magic Among the Azande (1937) showed that Azande beliefs about witchcraft were not irrational but a coherent system for explaining misfortune: when a granary collapses, the Azande know the termites ate the supports, but they ask why it fell on that person at that moment, and witchcraft answers the question of why. Evans-Pritchard's work established the principle that religious beliefs must be judged by their internal logic, not by Western standards of rationality. In the 1960s Clifford Geertz redefined the field again, defining religion as a system of symbols that creates moods and motivations and gives an order to experience. His essay "Religion as a Cultural System" (1966) made the interpretation of meaning, rather than the explanation of function, the field's central task. The 1980s and 1990s brought the critique: Talal Asad, in Genealogies of Religion (1993), argued that the very category of "religion" was a product of Western history, shaped by the Reformation and the secular state, and that anthropologists had imposed it on peoples for whom belief, practice, and power were not separable.
 

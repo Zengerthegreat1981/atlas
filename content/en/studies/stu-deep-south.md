@@ -4,6 +4,7 @@ id: SOC-14464
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Deep South
 en: Deep South
 crumb: Sociology ← Deep South

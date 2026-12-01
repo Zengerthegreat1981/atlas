@@ -4,6 +4,7 @@ id: STU-0025
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Indigenous Community-Based Research
 en: Indigenous Community-Based Research – Collaborative Ethnography and Indigenous Methodologies
 ar: البحث المجتمعي القائم على الشعوب الأصلية - الإثنوغرافيا التعاونية والمنهجيات الأصلية

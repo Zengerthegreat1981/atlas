@@ -4,6 +4,7 @@ id: SOC-14508
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Objective versus Subjective
 en: Objective versus Subjective
 crumb: Sociology ← Debates ← Objective versus Subjective

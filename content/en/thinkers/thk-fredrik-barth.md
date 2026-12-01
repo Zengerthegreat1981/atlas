@@ -5,6 +5,7 @@ type: "مفكر"
 part: anthropology
 anthropological_tradition: "transactionalism"
 level: "متقدم"
+quality: "unverified"
 title: "Fredrik Barth"
 en: "Fredrik Barth"
 crumb: "Anthropology ← Thinkers ← Fredrik Barth"

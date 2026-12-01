@@ -4,6 +4,7 @@ id: "ANT-13052"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Foodways Anthropology"
 en: "Foodways Anthropology"
 crumb: "Anthropology ← Schools ← Foodways Anthropology"

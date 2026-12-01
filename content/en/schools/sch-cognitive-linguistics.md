@@ -4,6 +4,7 @@ id: "SCH-6301"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Cognitive Linguistics"
@@ -36,7 +37,7 @@ With the philosopher Mark Johnson, Lakoff presented the thesis of "Conceptual Me
 
 ## Langacker's Cognitive Grammar
 
-Ronald Langacker developed in parallel an alternative grammatical model, "Cognitive Grammar." It rejects the separation between lexicon and grammar, and treats all linguistic units, from the phoneme to the complete sentence, as symbols with both a phonological pole and a semantic pole. Among its central tools are **construal**, the way a speaker chooses to frame a single scene; and **profile** and **base**, respectively the highlighted part of a concept and the broader cognitive background against which it is understood.
+Ronald Langacker developed in parallel an alternative grammatical model, "Cognitive Grammar." It rejects the separation between lexicon and grammar, and treats lexical and grammatical expressions as symbolic structures with both a phonological pole and a semantic pole, while recognizing purely phonological units such as individual sounds. Among its central tools are **construal**, the way a speaker chooses to frame a single scene; and **profile** and **base**, respectively the highlighted part of a concept and the broader cognitive background against which it is understood.
 
 ## Prototype Theory, Image Schemas and Force Dynamics
 

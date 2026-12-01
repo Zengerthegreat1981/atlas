@@ -4,6 +4,7 @@ id: SOC-14332
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Strangers in Their Own Land
 en: Strangers in Their Own Land
 crumb: Sociology ← Strangers in Their Own Land

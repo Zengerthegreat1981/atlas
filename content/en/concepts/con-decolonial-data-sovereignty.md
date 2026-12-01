@@ -4,6 +4,7 @@ id: "CON-18655"
 type: "مفهوم"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Decolonial Data Sovereignty"
 en: "Decolonial Data Sovereignty"
 crumb: "Anthropology ← Concepts ← Decolonial Data Sovereignty"
@@ -22,7 +23,7 @@ A theoretical and policy framework within decolonial anthropology that demands t
 
 ## The CARE Principles
 
-In 2019, the International Indigenous Data Sovereignty Interest Group, within the Research Data Alliance, developed a normative framework known as the **CARE Principles** (Collective benefit, Authority to control, Responsibility, Ethics). It was intended to complement the technical **FAIR** principles that dominate open data management (Findable, Accessible, Interoperable, Reusable), which were criticized for their purely technical focus without regard to who holds the right to control the data. The CARE Principles rest on four pillars: **Collective Benefit**, designing data systems so that Indigenous peoples themselves benefit from them and not external parties alone; **Authority to Control**, enabling Indigenous communities to determine how their cultures, resources, knowledge and members are represented within any data system; **Responsibility**, the obligation of those working with Indigenous data to show how it is used to support Indigenous self-determination and collective benefit; and **Ethics**, the principle that Indigenous peoples' rights and wellbeing should be the primary concern at every stage of the data life cycle.
+In 2019, following a 2018 workshop in Gaborone, Botswana, the International Indigenous Data Sovereignty Interest Group, within the Research Data Alliance, released a normative framework known as the **CARE Principles** (Collective benefit, Authority to control, Responsibility, Ethics). It was intended to complement the technical **FAIR** principles that dominate open data management (Findable, Accessible, Interoperable, Reusable), which were criticized for their purely technical focus without regard to who holds the right to control the data. The CARE Principles rest on four pillars: **Collective Benefit**, designing data systems so that Indigenous peoples themselves benefit from them and not external parties alone; **Authority to Control**, enabling Indigenous communities to determine how their cultures, resources, knowledge and members are represented within any data system; **Responsibility**, the obligation of those working with Indigenous data to show how it is used to support Indigenous self-determination and collective benefit; and **Ethics**, the principle that Indigenous peoples' rights and wellbeing should be the primary concern at every stage of the data life cycle.
 
 ## The Colonial Context
 

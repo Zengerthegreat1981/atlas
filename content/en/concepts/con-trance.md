@@ -4,6 +4,7 @@ id: "ANT-13177"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Trance"
 en: "Trance"
 crumb: "Anthropology ← Trance"

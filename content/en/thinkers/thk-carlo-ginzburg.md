@@ -4,10 +4,11 @@ id: "THK-9506"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Carlo Ginzburg"
 en: "Carlo Ginzburg"
 crumb: "Historiography ← Thinkers ← Carlo Ginzburg"
-dates: "Italy · 1939–"
+dates: "Italy · 1939–2026"
 country: "Italy"
 language: "Italian"
 active_start: 1966
@@ -22,7 +23,7 @@ gaps: []
 
 # Carlo Ginzburg
 
-Carlo Ginzburg (born 1939 in Turin) is an Italian historian who taught at the University of Bologna, the University of California, Los Angeles (UCLA), and the Scuola Normale Superiore di Pisa. Alongside Giovanni Levi and Edoardo Grendi, he is a leading figure of Italian microhistory (*microstoria*), a methodology that uses intensive archival analysis of circumscribed, exceptional cases to illuminate wider cultural, social, and mental structures.
+Carlo Ginzburg (1939–2026), born in Turin, was an Italian historian who taught at the University of Bologna, the University of California, Los Angeles (UCLA), and the Scuola Normale Superiore di Pisa. Alongside Giovanni Levi and Edoardo Grendi, he was a leading figure of Italian microhistory (*microstoria*), a methodology that uses intensive archival analysis of circumscribed, exceptional cases to illuminate wider cultural, social, and mental structures.
 
 ## Core Contributions and Methodology
 

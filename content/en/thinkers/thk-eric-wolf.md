@@ -5,6 +5,7 @@ type: "مفكر"
 part: "anthropology"
 anthropological_tradition: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Eric Wolf"
 en: "Eric Wolf"
 crumb: "Anthropology ← Thinkers ← Eric Wolf"
@@ -65,5 +66,5 @@ Several important debates about Wolf's work continue. First, **the power of capi
 - Wolf, Eric R. *Envisioning Power: Ideologies of Dominance and Crisis*. University of California Press, 1999.
 - Wolf, Eric R. *Peasants*. Prentice-Hall, 1966.
 - Wolf, Eric R. *Sons of the Shaking Earth*. University of Chicago Press, 1959.
-- Wolf, Eric R., and John W. Cole. *The Hidden Frontier: Ecology and Ethnicity in an Alpine Valley*. Academic Press, 1974.
+- Cole, John W., and Eric R. Wolf. *The Hidden Frontier: Ecology and Ethnicity in an Alpine Valley*. Academic Press, 1974.
 - Taussig, Michael T. *Shamanism, Colonialism, and the Wild Man: A Study in Terror and Healing*. University of Chicago Press, 1987.

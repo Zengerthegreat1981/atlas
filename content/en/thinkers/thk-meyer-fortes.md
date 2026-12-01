@@ -4,6 +4,7 @@ id: "ANT-13250"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Meyer Fortes"
 en: "Meyer Fortes"
 crumb: "Anthropology ← Descent Theory ← Meyer Fortes"
@@ -48,7 +49,7 @@ Criticism came from several directions. From the 1960s onward, critics argued th
 
 - Fortes, Meyer, and E. E. Evans-Pritchard, eds. *African Political Systems*. Oxford University Press, 1940.
 - Fortes, Meyer. *The Dynamics of Clanship Among the Tallensi: Being the First Part of an Analysis of the Social Structure of a Trans-Volta Tribe*. Oxford University Press, 1945.
-- Fortes, Meyer. *The Web of Kinship Among the Tallensi: The Second Part of an Analysis of the Social Structure of a Trans-Volta People*. Oxford University Press, 1949.
+- Fortes, Meyer. *The Web of Kinship Among the Tallensi: The Second Part of an Analysis of the Social Structure of a Trans-Volta Tribe*. Oxford University Press, 1949.
 - Fortes, Meyer. *Oedipus and Job in West African Religion*. Cambridge University Press, 1959.
 - Fortes, Meyer. *Kinship and the Social Order: The Legacy of Lewis Henry Morgan*. Aldine, 1969.
 - Goody, Jack, ed. *The Character of Kinship*. Cambridge University Press, 1973.

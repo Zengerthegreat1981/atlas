@@ -4,6 +4,7 @@ id: SOC-14209
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Stratification
 en: Stratification
 crumb: Sociology ← Stratification

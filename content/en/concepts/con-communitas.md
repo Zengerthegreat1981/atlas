@@ -4,6 +4,7 @@ id: "ANT-13098"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Communitas: The Shared Feeling of Being Together as Equals"
 en: "Communitas"
 crumb: "Anthropology ← Core Concepts ← Communitas"

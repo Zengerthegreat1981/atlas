@@ -4,6 +4,7 @@ id: "THK-20431"
 type: "مفكر"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "David Ricardo"
 en: "David Ricardo"
 crumb: "Political Economy ← Thinkers ← David Ricardo"
@@ -47,7 +48,7 @@ It is an irony in the reception of Ricardo's thought that it later influenced tw
 
 ## Personal Wealth and the Source of His Intellectual Independence
 
-Ricardo amassed a large fortune working as a broker in the British government bond market, especially during the Napoleonic Wars, and is traditionally said to have profited from the rise in British government bond prices after the Battle of Waterloo in 1815. This wealth allowed him to retire from the stock exchange in 1814, at the age of forty-two, and devote himself fully to theoretical research and writing. This financial independence was rare among the thinkers of his time, and it enabled him to pursue his theoretical ideas to their furthest logical conclusions without regard to pressing institutional or academic interests.
+Ricardo amassed a large fortune working as a broker in the British government bond market, especially during the Napoleonic Wars, and is traditionally said to have profited from the rise in British government bond prices after the Battle of Waterloo in 1815. This wealth allowed him to gradually withdraw from the stock exchange after purchasing a country estate in 1814, and devote himself fully to theoretical research and writing. This financial independence was rare among the thinkers of his time, and it enabled him to pursue his theoretical ideas to their furthest logical conclusions without regard to pressing institutional or academic interests.
 
 ## His Scientific Correspondence: The Real Laboratory of Ideas
 

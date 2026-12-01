@@ -4,6 +4,7 @@ id: "ANT-13216"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Direct Democracy"
 en: "Direct Democracy"
 crumb: "Anthropology ← Direct Democracy"

@@ -4,6 +4,7 @@ id: "WRK-9408"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Structure and Function in Primitive Society"
 en: "Structure and Function in Primitive Society"
 crumb: "Anthropology ← Works ← Structure and Function in Primitive Society"

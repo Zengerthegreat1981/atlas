@@ -4,6 +4,7 @@ id: "SOC-30003"
 type: "مجال"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Sociological Methods"
 en: "Sociological Methods"
 crumb: "Sociology ← Fields ← Sociological Methods"
@@ -21,7 +22,7 @@ Methodological work asks how we can know something reliable about social phenome
 
 ## Foundations
 
-Methodological reflection is as old as the discipline. Harriet Martineau's *How to Observe Manners and Morals* (1838) offered an early guide to systematic observation. Durkheim, in *The Rules of Sociological Method* (1895), argued that social facts should be treated as things and used official statistics in *Suicide* (1897). Weber advocated interpretive understanding (*Verstehen*) together with causal explanation. W. E. B. Du Bois's *The Philadelphia Negro* (1899) combined a house-to-house survey with historical and ethnographic material. In the early twentieth century, Thomas and Znaniecki's *The Polish Peasant in Europe and America* (1918-20) used letters and life documents, and the Chicago School developed urban fieldwork. Paul Lazarsfeld and colleagues built quantitative survey research and panel studies from the 1930s onward, and Samuel Stouffer's wartime *The American Soldier* studies applied it at scale.
+Methodological reflection is as old as the discipline. Harriet Martineau's *How to Observe Morals and Manners* (1838) offered an early guide to systematic observation. Durkheim, in *The Rules of Sociological Method* (1895), argued that social facts should be treated as things and used official statistics in *Suicide* (1897). Weber advocated interpretive understanding (*Verstehen*) together with causal explanation. W. E. B. Du Bois's *The Philadelphia Negro* (1899) combined a house-to-house survey with historical and ethnographic material. In the early twentieth century, Thomas and Znaniecki's *The Polish Peasant in Europe and America* (1918-20) used letters and life documents, and the Chicago School developed urban fieldwork. Paul Lazarsfeld and colleagues built quantitative survey research and panel studies from the 1930s onward, and Samuel Stouffer's wartime *The American Soldier* studies applied it at scale.
 
 ## Main approaches
 

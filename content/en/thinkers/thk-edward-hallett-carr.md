@@ -4,6 +4,7 @@ id: "THK-9509"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Edward Hallett Carr"
 en: "Edward Hallett Carr"
 crumb: "Historiography ← Thinkers ← Edward Hallett Carr"
@@ -41,7 +42,7 @@ Carr's principal scholarly achievement was his monumental fourteen-volume *A His
 - *The Bolshevik Revolution, 1917–1923* (3 volumes, 1950–1953) analyzed the political, economic, and institutional mechanisms of early Soviet rule.
 - *The Interregnum, 1923–1924* (1 volume, 1954) examined the transition following Lenin's death.
 - *Socialism in One Country, 1924–1926* (4 volumes, 1958–1964) charted the consolidation of Stalin's programmatic shift.
-- *Foundations of a Planned Economy, 1926–1929* (3 volumes in 6 books, 1969–1978, written with R. W. Davies) documented the collectivization of agriculture and the establishment of centralized state planning.
+- *Foundations of a Planned Economy, 1926–1929* (3 volumes in 6 books, 1969–1978; the first volume was written with R. W. Davies) documented the collectivization of agriculture and the establishment of centralized state planning.
 
 Carr's method relied heavily on official Soviet administrative decrees, legislative records, and state economic documents. He treated the Russian Revolution not primarily as an ideological aberration, but as a vast, modernizing state-building project. While criticized by cold war contemporaries such as Leonard Schapiro and Hugh Seton-Watson for viewing Soviet development predominantly from the perspective of central state institutions rather than its victims or grassroots opposition, Carr's series remains notable for its exhaustive administrative and economic documentation of the formative decade of the Soviet state.
 

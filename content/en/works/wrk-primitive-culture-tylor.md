@@ -4,6 +4,7 @@ id: "WRK-2112"
 type: "عمل / كتاب"
 part: "anthropology"
 level: "متوسط"
+quality: "unverified"
 title: "Primitive Culture"
 en: "Primitive Culture"
 crumb: "Anthropology ← Works ← Primitive Culture"
@@ -22,7 +23,7 @@ gaps: []
 ---
 # Primitive Culture
 
-A foundational book by Edward Burnett Tylor (1871). Its full title is *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Language, Art, and Custom*. It is one of the first works that established cultural anthropology as a systematic academic discipline.
+A foundational book by Edward Burnett Tylor (1871). Its full title is *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom*. It is one of the first works that established cultural anthropology as a systematic academic discipline.
 
 ## Content and Thesis
 
@@ -70,7 +71,7 @@ Tylor's definition is still cited as a historical starting point in discussions 
 
 ## Sources
 
-- Tylor, Edward B. *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Language, Art, and Custom*. John Murray, 1871.
+- Tylor, Edward B. *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom*. John Murray, 1871.
 - Stocking, George W. *Victorian Anthropology*. Free Press, 1987.
 - Tylor, Edward B. *Researches into the Early History of Mankind and the Development of Civilization*. John Murray, 1865.
 - Boas, Franz. *The Mind of Primitive Man*. Macmillan, 1911.

@@ -5,6 +5,7 @@ type: "دراسة وبحث"
 part: "sociology"
 sociological_tradition: "applied-specialized"
 level: "متقدم"
+quality: "unverified"
 title: "The Challenger Launch Decision"
 en: "The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA"
 crumb: "Sociology ← Studies ← Vaughan's Study of the Challenger Organizational Disaster"
@@ -19,7 +20,7 @@ gaps: []
 
 # The Challenger Launch Decision
 
-An in-depth organizational study by Diane Vaughan (published 1996), based on extensive analysis of NASA and Rogers Commission documents and interviews, to explain how the decision to launch the Challenger shuttle in 1986 was made despite earlier known engineering warnings of defects in the rubber O-ring seals. The shuttle broke apart 73 seconds after liftoff, killing all seven crew members.
+An in-depth organizational study by Diane Vaughan (published 1996), based on extensive analysis of NASA and Rogers Commission documents and interviews, to explain how the decision to launch the Challenger shuttle in 1986 was made despite earlier known engineering warnings of defects in the rubber O-ring seals. The shuttle broke apart 73 seconds after liftoff; all seven crew members died in the accident.
 
 ## Method and Content
 

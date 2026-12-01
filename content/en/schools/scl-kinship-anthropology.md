@@ -4,6 +4,7 @@ id: "ANT-13040"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Kinship Studies"
 en: "Kinship Studies"
 crumb: "Anthropology ← Schools ← Kinship Studies"
@@ -42,7 +43,7 @@ Kinship studies shaped every other branch of anthropology. Its concepts — desc
 
 - Morgan, Lewis Henry. Systems of Consanguinity and Affinity of the Human Family. Washington, DC: Smithsonian Institution, 1871.
 - Radcliffe-Brown, A. R. The Social Organization of Australian Tribes. Sydney: Oceania Monographs, 1931.
-- Lévi-Strauss, Claude. The Elementary Structures of Kinship. Paris: Presses Universitaires de France, 1949.
+- Lévi-Strauss, Claude. Les Structures élémentaires de la parenté. Paris: Presses Universitaires de France, 1949.
 - Fortes, Meyer. The Web of Kinship Among the Tallensi. London: Oxford University Press, 1949.
 - Schneider, David M. A Critique of the Study of Kinship. Ann Arbor: University of Michigan Press, 1984.
 - Carsten, Janet. After Kinship. Cambridge: Cambridge University Press, 2004.

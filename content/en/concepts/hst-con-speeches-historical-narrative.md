@@ -4,6 +4,7 @@ id: "HST-0070"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Speeches in Historical Narrative"
 en: "Speeches in Historical Narrative"
 crumb: "Historiography ← Methodological Concepts ← Speeches in Historical Narrative"
@@ -33,7 +34,7 @@ Across classical and Hellenistic historiography, speeches performed distinct str
 
 Debate and Deliberation: Thucydides regularly paired opposing speeches (*dissoi logoi*) to lay bare the competing strategic and moral dilemmas confronting states. In the Mytilenean debate (Book 3), the speeches of Cleon and Diodotus contrasted naked imperial retribution with calculated political self-interest; in the Melian Dialogue (Book 5), the exchange between Athenian envoys and the Melian council dramatized the uncompromising clash between imperial power politics and appeals to divine justice.
 
-Pragmatic Instruction: Polybius mounted a vigorous defense of historical speeches in Book 12 of his *Histories*, while fiercely criticizing historians such as Timaeus and Phylarchus who invented melodramatic, implausible orations. Polybius insisted that an authentic historical speech must record the actual arguments that persuaded historical actors, thereby providing political education for future statesmen.
+Pragmatic Instruction: Polybius mounted a vigorous defense of historical speeches in Book 12 of his *Histories*, while fiercely criticizing historians who invented melodramatic, implausible orations, such as Timaeus and (in Book 2) Phylarchus. Polybius insisted that an authentic historical speech must record the actual arguments that persuaded historical actors, thereby providing political education for future statesmen.
 
 Characterization and Moral Evaluation: Roman historians used speeches to evaluate the moral psychology of political figures. In *Bellum Catilinae*, Sallust composed contrasting speeches for Julius Caesar and Cato the Younger during the senatorial debate over the execution of the Catilinarian conspirators, using the oratorical confrontation to crystallize two competing models of aristocratic virtue and constitutional philosophy.
 

@@ -5,6 +5,7 @@ type: "مفكر"
 part: anthropology
 anthropological_tradition: "anthropology-of-art"
 level: "متقدم"
+quality: "unverified"
 title: "Alfred Gell"
 en: "Alfred Gell"
 crumb: "Anthropology ← Thinkers ← Alfred Gell"

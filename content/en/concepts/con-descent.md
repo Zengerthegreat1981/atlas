@@ -4,6 +4,7 @@ id: "ANT-13152"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Descent"
 en: "Descent"
 crumb: "Anthropology ← Descent"

@@ -4,6 +4,7 @@ id: "ANT-13086"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Anna Lowenhaupt Tsing"
 en: "Anna Lowenhaupt Tsing"
 crumb: "Anthropology ← Multispecies Ethnography ← Anna Lowenhaupt Tsing"

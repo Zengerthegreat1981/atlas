@@ -4,6 +4,7 @@ id: "CON-4341"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Structural Violence"
 en: "Structural Violence"
 crumb: "Anthropology ← Concepts ← Structural Violence"

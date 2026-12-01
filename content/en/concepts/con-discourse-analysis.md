@@ -4,6 +4,7 @@ id: SOC-14278
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Discourse Analysis
 en: Discourse Analysis
 crumb: Sociology ← Discourse Analysis
@@ -27,7 +28,7 @@ The term "discourse" is used in several senses. In linguistics it refers to lang
 
 ## Origins and Development
 
-Discourse analysis emerged from several traditions that converged in the 1960s and 1970s. In linguistics, the study of conversation and text moved beyond the sentence to the structure of whole interactions. In philosophy, the later Wittgenstein and the ordinary language philosophers argued that meaning lies in use, and that language games are woven into forms of life. Foucault's *The Archaeology of Knowledge* (1969) gave the sociological tradition a central text, analysing how discourses define their objects — madness, sexuality, criminality — and regulate who may speak about them. In Britain, Jonathan Potter and Margaret Wetherell's *Discourse and Social Psychology* (1987) developed a distinctive approach that treated attitudes and identities not as inner states but as things people construct in talk, using interpretative repertoires and rhetorical devices. Norman Fairclough's *Language and Power* (1989) was an early and influential statement of what became critical discourse analysis, which explicitly connects the fine detail of texts to the workings of ideology and social power, and analyses how discourses sustain or challenge relations of domination. Teun van Dijk's work, including *Discourse and Power* (2008), extended this programme to the study of racism, news, and political discourse.
+Discourse analysis emerged from several traditions that converged in the 1960s and 1970s. In linguistics, the study of conversation and text moved beyond the sentence to the structure of whole interactions. In philosophy, the later Wittgenstein and the ordinary language philosophers argued that meaning lies in use, and that language games are woven into forms of life. Foucault's *L'archéologie du savoir* (Gallimard, 1969) gave the sociological tradition a central text, analysing how discourses define their objects — madness, sexuality, criminality — and regulate who may speak about them. In Britain, Jonathan Potter and Margaret Wetherell's *Discourse and Social Psychology* (1987) developed a distinctive approach that treated attitudes and identities not as inner states but as things people construct in talk, using interpretative repertoires and rhetorical devices. Norman Fairclough's *Language and Power* (1989) was an early and influential statement of what became critical discourse analysis, which explicitly connects the fine detail of texts to the workings of ideology and social power, and analyses how discourses sustain or challenge relations of domination. Teun van Dijk's work, including *Discourse and Power* (2008), extended this programme to the study of racism, news, and political discourse.
 
 ## Key Debates and Dimensions
 
@@ -39,7 +40,7 @@ Discourse analysis is widely used across the social sciences today because so mu
 
 ## Sources
 
-- Foucault, Michel. *The Archaeology of Knowledge*. 1969.
+- Foucault, Michel. *L'archéologie du savoir*. Gallimard, 1969.
 - Potter, Jonathan, and Margaret Wetherell. *Discourse and Social Psychology: Beyond Attitudes and Behaviour*. 1987.
 - Fairclough, Norman. *Language and Power*. 1989.
 - Wodak, Ruth, and Michael Meyer, editors. *Methods of Critical Discourse Analysis*. 2001.

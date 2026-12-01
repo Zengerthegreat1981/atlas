@@ -4,6 +4,7 @@ id: "ANT-13191"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Property Inheritance"
 en: "Property Inheritance"
 crumb: "Anthropology ← Property Inheritance"

@@ -4,6 +4,7 @@ id: "ANT-13021"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Aletta Biersack: Historical Anthropology and Highland Papua New Guinea"
 en: "Aletta Biersack"
 crumb: "Symbolic Anthropology ← Historical Anthropology ← Aletta Biersack"
@@ -19,7 +20,7 @@ gaps: []
 
 # Aletta Biersack: Historical Anthropology and Highland Papua New Guinea
 
-Aletta Biersack is an American anthropologist, long based at the University of Oregon, who works on the Papua New Guinea Highlands and on the theory of history, culture, and ecology in anthropology. She is best known for her ethnographic research among the Ipili and neighbouring peoples (such as the Paiela) of Enga Province, for editing *Clio in Oceania* (1991), a volume that helped define the "historical anthropology" of the Pacific, and for later work on political ecology.
+Aletta Biersack is an American anthropologist, long based at the University of Oregon, who works on the Papua New Guinea Highlands and on the theory of history, culture, and ecology in anthropology. She is best known for her ethnographic research among Ipili speakers in the Porgera and Paiela valleys of Enga Province, for editing *Clio in Oceania* (1991), a volume that helped define the "historical anthropology" of the Pacific, and for later work on political ecology.
 
 ## Fieldwork and Ethnographic Focus
 

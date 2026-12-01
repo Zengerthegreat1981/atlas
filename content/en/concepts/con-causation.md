@@ -4,6 +4,7 @@ id: SOC-14254
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Causation"
 en: Causation
 crumb: "Sociology ← Causation"

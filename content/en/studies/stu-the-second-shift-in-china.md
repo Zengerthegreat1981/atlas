@@ -4,6 +4,7 @@ id: SOC-14489
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "The Second Shift in China"
 en: The Second Shift in China
 crumb: "Sociology ← The Second Shift in China"
@@ -25,7 +26,7 @@ After 1949 the Chinese state promoted women's participation in paid work as part
 
 ## Research
 
-Studies of urban couples in China, such as work by Jiping Zuo and Yanjie Bian (2001), examine how housework is divided and how spouses' relative resources and ideas about fairness shape that division. They find that although urban Chinese women have long been employed, they have generally done more of the housework than men. Such research uses surveys of households and perceived fairness rather than the in-depth couple interviews used by Hochschild, and the data come from specific cities and periods, so they should not be read as describing all of China.
+Studies of urban couples in China, such as work by Jiping Zuo and Yanjie Bian (2001), examine how housework is divided and how spouses' relative resources and ideas about fairness shape that division. They find that although urban Chinese women have long been employed, they have generally done more of the housework than men. Zuo and Bian's study drew on in-depth interviews with 39 married couples in Beijing in 1998; such data come from specific cities and periods, so they should not be read as describing all of China.
 
 ## Why It Matters
 

@@ -4,6 +4,7 @@ id: "SOC-30004"
 type: "مجال"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Social Stratification and Inequality"
 en: "Social Stratification and Inequality"
 crumb: "Sociology ← Fields ← Social Stratification and Inequality"

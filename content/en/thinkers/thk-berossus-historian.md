@@ -5,6 +5,7 @@ type: "مفكر"
 part: "historiography"
 cultural_origin: "mesopotamian-hellenistic"
 level: "متقدم"
+quality: "unverified"
 title: "Berossus, Hellenistic Historian"
 en: "Berossus, Hellenistic Historian"
 crumb: "Historiography ← Thinkers ← Berossus, Hellenistic Historian"
@@ -38,8 +39,8 @@ The Seleucid rulers positioned themselves both as legitimate heirs to Macedonian
 ## Structure and Content of the *Babyloniaca*
 
 The *Babyloniaca* was organized into three books:
-- **Book 1: Cosmogony and Primordial Knowledge**: Berossus described the geography of Babylonia and recounted the cosmological creation myth, closely following the Akkadian *Enuma Elish*. Bel (Marduk) slayed the primordial water-monster Omorka (Tiamat) and formed heaven and earth. He introduced the myth of Oannes (the *apkallu* or sage Uanna/Adapa), a composite fish-man creature who emerged from the Persian Gulf to teach humans writing, arts, sciences, and city-building. He then listed ten antediluvian kings whose legendary reigns spanned 120 *saroi* (432,000 years).
-- **Book 2: The Deluge and Early Dynasties**: Recounted the Great Flood, featuring King Xisuthros (*Ziusudra* in the Sumerian tradition and *Utnapishtim* in the *Epic of Gilgamesh*), who constructed a massive vessel at the instruction of the god Ea/Enki to preserve animals and humanity. Following the flood, kingship descended again from heaven, initiating the historical dynasties down to the time of Nabonassar (747 BCE).
+- **Book 1: Cosmogony and Primordial Knowledge**: Berossus described the geography of Babylonia and recounted the cosmological creation myth, closely following the Akkadian *Enuma Elish*. Bel (Marduk) slayed the primordial water-monster Omorka (Tiamat) and formed heaven and earth. He introduced the myth of Oannes (the *apkallu* or sage Uanna/Adapa), a composite fish-man creature who emerged from the Persian Gulf to teach humans writing, arts, sciences, and city-building.
+- **Book 2: The Deluge and Early Dynasties**: Listed ten antediluvian kings whose legendary reigns spanned 120 *saroi* (432,000 years), and recounted the Great Flood, featuring King Xisuthros (*Ziusudra* in the Sumerian tradition and *Utnapishtim* in the *Epic of Gilgamesh*), who constructed a massive vessel at the instruction of the god Ea/Enki to preserve animals and humanity. Following the flood, kingship descended again from heaven, initiating the historical dynasties down to the time of Nabonassar (747 BCE).
 - **Book 3: From Nabonassar to Alexander**: Covered the Assyrian kings (including Tiglath-Pileser III and Sennacherib) and the Neo-Babylonian Empire (626–539 BCE), celebrating Nabopolassar and the magnificent architectural accomplishments of Nebuchadnezzar II (including the construction of the palace walls and the Hanging Gardens built for his Median queen Amytis). The narrative continued through Nabonidus, the Persian conquest by Cyrus the Great in 539 BCE, and terminated with the conquest of Alexander the Great.
 
 ## Historiographical Method and Cuneiform Parallels

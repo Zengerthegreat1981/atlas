@@ -4,6 +4,7 @@ id: "SOC-30002"
 type: "مجال"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Sociological Theory"
 en: "Sociological Theory"
 crumb: "Sociology ← Fields ← Sociological Theory"

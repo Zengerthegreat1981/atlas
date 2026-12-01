@@ -4,6 +4,7 @@ id: "ANT-13212"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Monarchy"
 en: "Monarchy"
 crumb: "Anthropology ← Monarchy"

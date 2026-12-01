@@ -4,6 +4,7 @@ id: SOC-14497
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Universalism versus Relativism
 en: Universalism versus Relativism
 crumb: Sociology ← Debates ← Universalism versus Relativism

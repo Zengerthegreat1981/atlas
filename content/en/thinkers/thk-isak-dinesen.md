@@ -4,6 +4,7 @@ id: "ANT-13249"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Isak Dinesen"
 en: "Isak Dinesen"
 crumb: "Anthropology ← Ethnographic Literature ← Isak Dinesen"
@@ -39,7 +40,7 @@ Dinesen's influence on the popular image of Africa is immense: for millions of r
 ## Sources
 
 - Dinesen, Isak. *Seven Gothic Tales*. Harrison Smith and Robert Haas, 1934.
-- Dinesen, Isak. *Out of Africa*. Putnam (London), 1937.
+- Blixen, Karen. *Out of Africa*. Putnam (London), 1937.
 - Dinesen, Isak. *Winter's Tales*. Random House, 1942.
 - Dinesen, Isak. *Anecdotes of Destiny*. Random House, 1958.
 - Dinesen, Isak. *Shadows on the Grass*. Michael Joseph, 1960.

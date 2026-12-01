@@ -4,6 +4,7 @@ id: SOC-14271
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Experiment: Controlled Testing in Social Research"
 en: "Experiment"
 crumb: "Sociology ← Experiment"
@@ -32,7 +33,7 @@ Three classic experiments define the method's reputation. Stanley Milgram's obed
 
 The Stanford prison experiment, conducted by Philip Zimbardo and colleagues in 1971, assigned student volunteers at random to the roles of prisoner or guard in a simulated prison. The study had to be stopped after six days because guards became abusive and prisoners distressed. Whatever the later debates about its interpretation, it became a lasting demonstration of how rapidly roles and institutional settings can reshape behaviour.
 
-In sociology proper, the most influential experiments are field experiments. Devah Pager's audit study, published as "The Mark of a Criminal Record" in 2003, sent matched pairs of young men — identical except that one had a criminal record — to apply for the same entry-level jobs in Milwaukee. The experiment showed that a criminal record sharply reduced callbacks, and that the penalty was far larger for Black applicants than for white ones, providing causal evidence of discrimination that survey data alone could not establish.
+In sociology proper, the most influential experiments are field experiments. Devah Pager's audit study, published as "The Mark of a Criminal Record" in 2003, sent matched pairs of young men to apply for entry-level jobs in Milwaukee. The pairs were matched by race on age, physical appearance, and style of self-presentation, education and work experience were made similar, and the assigned criminal record was rotated within each pair. The experiment showed that a criminal record sharply reduced callbacks, and that the penalty was far larger for Black applicants than for white ones, providing causal evidence of discrimination that survey data alone could not establish.
 
 ## Ethics, Validity, and Critique
 

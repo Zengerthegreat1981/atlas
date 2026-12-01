@@ -4,6 +4,7 @@ id: "ANT-13203"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Postmarital Residence: Where a New Couple Goes to Live"
 en: "Postmarital Residence"
 crumb: "Anthropology ← Core Concepts ← Postmarital Residence"
@@ -28,7 +29,7 @@ Murdock also proposed explanations. He argued that residence follows the divisio
 
 ## Key Theoretical Contributions
 
-Melvin Ember and Carol R. Ember, in "The Conditions Favoring Matrilocal Versus Patrilocal Residence" (1971), tested Murdock's division-of-labour hypothesis and found it wanting: worldwide, the sex that contributes most to subsistence does not reliably predict the residence rule. What did predict it was warfare. Patrilocal residence is favoured by internal warfare — fighting within a society, between its own communities — because keeping brothers together provides a ready-made fighting force. Matrilocal residence is favoured by purely external warfare — fighting only against outsiders, because the dispersal of men among their wives' villages prevents the formation of the fraternal interest groups that fight internal wars. Residence, in this account, is a political arrangement, shaped by the demands of war and peace.
+Melvin Ember and Carol R. Ember, in "The Conditions Favoring Matrilocal Versus Patrilocal Residence" (1971), tested Murdock's division-of-labour hypothesis and found it wanting: worldwide, the sex that contributes most to subsistence does not reliably predict the residence rule. What did predict it was warfare. Patrilocal residence is favoured by internal warfare — fighting within a society, between its own communities — because keeping brothers together provides a ready-made fighting force. Matrilocal residence is favoured by purely external warfare — fighting only against outsiders, because the dispersal of men among their wives' villages prevents the formation of the fraternal interest groups that fight internal wars. The Embers added a condition: purely external warfare appears to favour matrilocality only where women do at least as much subsistence work as men. Residence, in this account, is a political arrangement, shaped by the demands of war and peace.
 
 William Divale, in "Migration, External Warfare, and Matrilocal Residence" (1974), added migration to the story. Matrilocal residence, he argued, often develops when a patrilocal society migrates into an already inhabited region: the newcomers face external warfare with the indigenous population, and breaking up their fraternal groups by dispersing men among their wives' villages is an adaptive response. Divale tested the argument cross-culturally and reported support for it. Later work by Carol Ember and others refined these findings, showing that the predictors of residence differ between world regions and between subsistence systems, and that no single factor explains the pattern everywhere.
 

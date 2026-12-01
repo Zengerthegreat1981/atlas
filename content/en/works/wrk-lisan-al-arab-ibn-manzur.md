@@ -4,6 +4,7 @@ id: "WRK-20517"
 type: "عمل"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "morphology"
 cultural_origin: "other"
 title: "Lisān al-ʿArab"
@@ -68,5 +69,5 @@ In the twelfth century AH, al-Sayyid Murtada al-Zabidi (d. 1205 AH / 1791 CE) co
 
 ## Sources
 
-- Ibn Manzur, Muhammad ibn Mukarram. *Lisan al-Arab*. Beirut: Dar Sadir, 1955–1956 (15 volumes). Bulaq: al-Matba'a al-Kubra al-Amiriyya, 1883–1890 (20 volumes).
+- Ibn Manzur, Muhammad ibn Mukarram. *Lisan al-Arab*. Beirut: Dar Sadir and Dar Beirut, 1955–1956 (15 volumes). Bulaq: al-Matba'a al-Kubra al-Amiriyya, 1883–1890 (20 volumes).
 - Haywood, John A. *Arabic Lexicography: Its History and Its Place in the General History of Lexicography*. Leiden: Brill, 1965.

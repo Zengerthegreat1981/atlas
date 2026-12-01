@@ -4,6 +4,7 @@ id: "WRK-13070"
 type: "عمل"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "The Complete History (al-Kamil fi al-Tarikh) — Ibn al-Athir"
 en: "The Complete History (al-Kamil fi al-Tarikh)"
 crumb: "Historiography ← Works ← The Complete History (al-Kamil fi al-Tarikh)"
@@ -18,7 +19,7 @@ gaps: []
 
 ## Structure and Scope
 
-Ibn al-Athīr organized *al-Kāmil* chronologically, utilizing a strict annalistic framework (*ḥawliyyāt*, year-by-year narration):
+Ibn al-Athīr organized *al-Kāmil* chronologically, using an annalistic framework (*ḥawliyyāt*, year-by-year narration), while sometimes grouping connected events across several years:
 - **Universal Pre-Islamic History**: Synthesizes the history of the biblical and Qur'anic prophets, ancient empires (Achaemenid and Sasanian Persia, Rome, and Byzantium), and pre-Islamic South and North Arabian tribes.
 - **The Classical Caliphate**: Recounts the life of the Prophet Muḥammad, the Rashidun Caliphate, the Umayyad dynasty, and the rise and gradual fragmentation of the Abbasid Caliphate.
 - **Regional Dynasties and the Crusading Era**: Documents the emergence of regional dynasties across the Islamic world, devoting extraordinary detail to the Levant (Bilād al-Shām), the Jazīra (Upper Mesopotamia), Egypt, and Iraq during the Crusades and the campaigns of the Zengid and Ayyubid rulers, notably Saladin (*Ṣalāḥ al-Dīn*).
@@ -28,7 +29,7 @@ Ibn al-Athīr organized *al-Kāmil* chronologically, utilizing a strict annalist
 
 While Ibn al-Athīr adopted the annalistic model established by Muḥammad ibn Jarīr al-Ṭabarī (224–310 AH / 839–923 CE) in *Taʾrīkh al-Rusul wa-l-Mulūk*, he introduced critical historiographical innovations. Rather than reproducing repetitive, competing reports separated by exhaustive chains of transmission (*isnād*s) as al-Ṭabarī did, Ibn al-Athīr critically compared his sources, resolved chronological contradictions, and synthesized them into a continuous, elegant narrative. 
 
-For the periods prior to 300 AH, Ibn al-Athīr relied primarily on al-Ṭabarī, augmenting his account with subsequent sources such as Ibn Miskawayh's *Tajārib al-Umam*, al-ʿUtbī's *al-Taʾrīkh al-Yamīnī*, and Abū al-Faraj ibn al-Jawzī's *al-Muntaẓam*. For events from the twelfth and thirteenth centuries (his contemporary era), *al-Kāmil* transitions from a largely derivative compilation into an important contemporary source. Writing with access to officials and eyewitnesses in Mosul, Syria, and Iraq, Ibn al-Athīr provided detailed accounts of battles, sieges, and political diplomacy.
+For early periods, Ibn al-Athīr relied primarily on al-Ṭabarī; for later periods he drew on other sources, including Ibn Miskawayh's *Tajārib al-Umam*, al-ʿUtbī's *al-Taʾrīkh al-Yamīnī*, and Abū al-Faraj ibn al-Jawzī's *al-Muntaẓam*. For events from the twelfth and thirteenth centuries (his contemporary era), *al-Kāmil* transitions from a largely derivative compilation into an important contemporary source. Writing with access to officials and eyewitnesses in Mosul, Syria, and Iraq, Ibn al-Athīr provided detailed accounts of battles, sieges, and political diplomacy.
 
 ## The Witness to the Mongol Invasions
 

@@ -4,6 +4,7 @@ id: "THK-20456"
 type: "مفكر"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Carl Menger"
 en: "Carl Menger"
 crumb: "Political Economy ← Thinkers ← Carl Menger"
@@ -47,7 +48,7 @@ Menger entered into a sharp methodological confrontation with Gustav Schmoller a
 
 ## Establishing the Austrian School
 
-Menger left an institutional legacy that extended through his direct students, most notably Eugen von Böhm-Bawerk and Friedrich von Wieser, who developed his ideas on capital and interest. It then passed through a later generation (Ludwig von Mises and Friedrich Hayek) that carried the Austrian tradition into the twentieth century as a distinct current within the broader marginal economics. It is known for its insistence on the complete subjectivity of value and its relative rejection of the formal mathematical formulations preferred by Walras and his followers.
+Menger left an institutional legacy that extended through followers, most notably Eugen von Böhm-Bawerk and Friedrich von Wieser, who developed his ideas on capital and interest. It then passed through a later generation (Ludwig von Mises and Friedrich Hayek) that carried the Austrian tradition into the twentieth century as a distinct current within the broader marginal economics. It is known for its insistence on the complete subjectivity of value and its relative rejection of the formal mathematical formulations preferred by Walras and his followers.
 
 ## Independence from Jevons and Walras
 

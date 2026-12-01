@@ -3,6 +3,7 @@ slug: "thk-jennifer-silva"
 id: "THK-10300"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Jennifer M. Silva"
 en: "Jennifer M. Silva"
 crumb: "Sociology ← Thinkers ← Jennifer M. Silva"
@@ -32,7 +33,7 @@ In her pivotal book *Coming Up Short: Working-Class Adulthood in an Age of Uncer
 
 ## The Ethnographic Method
 
-Silva used the method of semi-structured in-depth interviews with about one hundred young men and women who were in their twenties and early thirties, in two American industrial cities that suffered sharp economic decline after the contraction of their traditional manufacturing industries (Richmond in Virginia and Lowell in Massachusetts). She focused specifically on those without four-year college degrees, a large share of American young adults who are underrepresented in the academic literature that traditionally tends to focus on the experience of elite university graduates. This method allowed her to reach intimate personal details about debts, intermittent romantic relationships, and struggles with addiction or psychological disorders. She thus offered a picture rich in ethnographic detail of an inner world seldom documented by quantitative statistical studies alone, documenting a lived experience that is often reduced, in political and media literature, to abstract statistical figures on unemployment and poverty.
+Silva used the method of semi-structured in-depth interviews with about one hundred young men and women who were in their twenties and early thirties, primarily in two American cities that suffered economic decline after the contraction of their traditional manufacturing industries (Richmond in Virginia and Lowell in Massachusetts). She focused specifically on those without four-year college degrees, a large share of American young adults who are underrepresented in the academic literature that traditionally tends to focus on the experience of elite university graduates. This method allowed her to reach intimate personal details about debts, intermittent romantic relationships, and struggles with addiction or psychological disorders. She thus offered a picture rich in ethnographic detail of an inner world seldom documented by quantitative statistical studies alone, documenting a lived experience that is often reduced, in political and media literature, to abstract statistical figures on unemployment and poverty.
 
 ## The Therapeutic Narrative and Individualization
 
@@ -40,7 +41,7 @@ Silva argued that the therapeutic narrative of the self is not merely a random i
 
 ## Impact and Critique
 
-The book updated the analysis of the transition to adulthood by focusing on the working class, which had been relatively marginalized in earlier literature, and it complements Frank Furstenberg's broader structural analysis with an ethnographic account of the cultural and psychological dimensions of economic uncertainty. Silva later published *We're Still Here: Pain and Politics in the Heart of America* (Oxford University Press, 2019), based on fieldwork in a post-industrial town in Pennsylvania's coal region. Some critics, however, noted that reliance on a geographically limited sample of only two cities may limit the full generalizability of her conclusions to the diversity of American working-class experiences across regions, ethnicities and economic contexts fundamentally different from the declining industrial Northeast that she studied specifically.
+The book updated the analysis of the transition to adulthood by focusing on the working class, which had been relatively marginalized in earlier literature, and it complements Frank Furstenberg's broader structural analysis with an ethnographic account of the cultural and psychological dimensions of economic uncertainty. Silva later published *We're Still Here: Pain and Politics in the Heart of America* (Oxford University Press, 2019), based on fieldwork in a post-industrial town in Pennsylvania's coal region. Some critics, however, noted that reliance on a geographically limited sample concentrated in two cities may limit the full generalizability of her conclusions to the diversity of American working-class experiences across regions, ethnicities and economic contexts fundamentally different from the declining industrial Northeast that she studied specifically.
 
 ## Sources
 

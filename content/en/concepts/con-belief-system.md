@@ -4,6 +4,7 @@ id: "ANT-13024"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Belief System"
 en: "Belief System"
 crumb: "Anthropology ← Concepts ← Belief System"

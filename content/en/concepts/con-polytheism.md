@@ -4,6 +4,7 @@ id: "ANT-13164"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Polytheism"
 en: "Polytheism"
 crumb: "Anthropology ← Polytheism"

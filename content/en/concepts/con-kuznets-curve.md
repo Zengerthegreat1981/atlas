@@ -4,6 +4,7 @@ id: "CON-20442"
 type: "مفهوم"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Kuznets Curve"
 en: "Kuznets Curve"
 crumb: "Political Economy ← Concepts ← Kuznets Curve"
@@ -20,7 +21,7 @@ gaps: []
 ---
 # Kuznets Curve
 
-The **Kuznets curve** is an economic hypothesis put forward by the economist **Simon Kuznets** in 1955. It describes a hypothetical relationship between the level of economic development and the level of inequality in income distribution, in the shape of an inverted U: inequality rises in the early stages of industrialization, then falls automatically in later stages of growth.
+The **Kuznets curve** is an economic hypothesis put forward by the economist **Simon Kuznets** in 1955. It describes a hypothetical relationship between the level of economic development and the level of inequality in income distribution, in the shape of an inverted U: inequality rises in the early stages of industrialization, then falls in later stages of growth.
 
 ## The logic behind the hypothesis
 
@@ -32,7 +33,7 @@ The hypothesis influenced development commentary for decades. It offered an impl
 
 ## A challenge from Piketty and Atkinson
 
-**Thomas Piketty** reversed this optimism using long-run historical tax data that he compiled together with **Anthony Atkinson** and others. They showed that the decline in inequality seen in many Western countries in the mid-twentieth century was not the product of an automatic and inevitable mechanism, as Kuznets had suggested. It resulted from exceptional, non-recurring shocks: the two world wars, the Great Depression, and high post-war taxation. Inequality then rose sharply again from the 1980s onward, despite continued economic growth. This contradicts the Kuznets curve's expectation that growth alone is enough to reduce inequality automatically over the long term.
+**Thomas Piketty** reversed this optimism using long-run historical tax data that he compiled together with **Anthony Atkinson** and others. They showed that the decline in inequality seen in many Western countries in the mid-twentieth century was not the product of an automatic and inevitable mechanism, as a simplified reading of the hypothesis suggests. It resulted from exceptional, non-recurring shocks: the two world wars, the Great Depression, and high post-war taxation. Inequality then rose sharply again from the 1980s onward, despite continued economic growth. This contradicts the expectation, drawn from a simplified reading of the Kuznets curve, that growth alone is enough to reduce inequality automatically over the long term.
 
 ## Later use in other contexts
 

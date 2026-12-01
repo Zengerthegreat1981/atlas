@@ -4,6 +4,7 @@ id: SOC-14473
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Second Shift
 en: The Second Shift
 crumb: Sociology ← The Second Shift

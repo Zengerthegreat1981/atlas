@@ -4,6 +4,7 @@ id: "WRK-20387"
 type: "عمل / كتاب"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "The General Theory of Employment, Interest and Money"
 author: "John Maynard Keynes"
 author_slug: "thk-john-maynard-keynes"
@@ -68,5 +69,5 @@ The book introduced several terms that entered the permanent economic vocabulary
 ## Sources
 
 - Keynes, John Maynard. *The General Theory of Employment, Interest and Money*. Macmillan, 1936.
-- Skidelsky, Robert. *John Maynard Keynes: 1883-1946: Economist, Philosopher, Statesman*. Penguin, 2003.
+- Skidelsky, Robert. *John Maynard Keynes: 1883-1946: Economist, Philosopher, Statesman*. Macmillan, 2003.
 - Blaug, Mark. *Economic Theory in Retrospect*. 5th ed., Cambridge University Press, 1997.

@@ -4,6 +4,7 @@ id: SOC-14216
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Community"
 en: Community
 crumb: "Sociology ← Community"

@@ -4,6 +4,7 @@ id: "ANT-13320"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Genocide"
 en: "Genocide"
 crumb: "Anthropology ← Genocide"

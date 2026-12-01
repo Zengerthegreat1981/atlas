@@ -4,6 +4,7 @@ id: SOC-14252
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Hypothesis: A Testable Claim About Social Life"
 en: "Hypothesis"
 crumb: "Sociology ← Hypothesis"

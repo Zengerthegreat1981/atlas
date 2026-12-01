@@ -4,6 +4,7 @@ id: SOC-14492
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Quantitative versus Qualitative
 en: Quantitative versus Qualitative
 crumb: Sociology ← Debates ← Quantitative versus Qualitative

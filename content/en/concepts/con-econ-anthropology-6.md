@@ -4,6 +4,7 @@ id: "CON-13006"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Social Capital"
 en: "Social Capital"
 crumb: "Anthropology ← Social Capital"

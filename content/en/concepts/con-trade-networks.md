@@ -4,6 +4,7 @@ id: "ANT-13186"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Trade Networks"
 en: "Trade Networks"
 crumb: "Anthropology ← Trade Networks"

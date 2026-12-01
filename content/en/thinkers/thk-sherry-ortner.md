@@ -4,6 +4,7 @@ id: "THK-13386"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Sherry Ortner: Practice Theory and Ritual Agency"
 en: "Sherry Ortner"
 crumb: "Practice Theory ← Feminist Anthropology ← Sherry Ortner"

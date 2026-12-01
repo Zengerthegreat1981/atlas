@@ -4,6 +4,7 @@ id: "HST-0118"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Religious History and Theological Narrative"
 en: "Religious History and Theological Narrative"
 crumb: "Historiography ← Specialized Concepts ← Religious History and Theological Narrative"
@@ -23,7 +24,7 @@ Religious history and theological narrative in ancient historiography encompass 
 
 In classical Greece, historical writing reflected the embedded nature of polytheistic religion. Herodotus treated sacred geography, cult sanctuaries (such as the Delphic Oracle), and foreign religious rituals as foundational elements of his ethnographic inquiry. While Herodotus analyzed how religious taboos shaped ethnic identities and documented divine warnings, Xenophon highlighted the practical integration of religion into military command, demonstrating in the *Anabasis* and *Hellenica* how sacrificial divination (*hieroscopy*) and vows determined strategic decisions. In contrast, Thucydides examined religion sociologically, recording how the devastation of the plague at Athens shattered traditional reverence for divine law and funerary rites.
 
-In the Roman Republic, religion (*religio*) was an indispensable pillar of senatorial governance. Roman historians conceived of state welfare as dependent upon maintaining the *pax deorum* (peace with the gods). Livy meticulously documented the annual election of priestly colleges (pontiffs and augurs), the expiation of unnatural portents (*prodigia*), and the consultations of the Sibylline Books. Neglect of sacred ritual was cited by Roman historians as the immediate cause of military catastrophe, as when Gaius Flaminius ignored auspices before the disaster at Lake Trasimene. Dionysius of Halicarnassus (*Roman Antiquities*) similarly identified the religious institutions founded by King Numa Pompilius as the stabilizing foundation of Roman constitutional order.
+In the Roman Republic, religion (*religio*) was an indispensable pillar of senatorial governance. Roman historians conceived of state welfare as dependent upon maintaining the *pax deorum* (peace with the gods). Livy meticulously documented appointments to priestly colleges (pontiffs and augurs), the expiation of unnatural portents (*prodigia*), and the consultations of the Sibylline Books. Neglect of sacred ritual was cited by Roman historians as the immediate cause of military catastrophe, as when Gaius Flaminius ignored auspices before the disaster at Lake Trasimene. Dionysius of Halicarnassus (*Roman Antiquities*) similarly identified the religious institutions founded by King Numa Pompilius as the stabilizing foundation of Roman constitutional order.
 
 ## The Late Antique Emergence of Ecclesiastical History
 

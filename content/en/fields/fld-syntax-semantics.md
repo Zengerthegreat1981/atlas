@@ -4,6 +4,7 @@ id: "LNG-30003"
 type: "مجال"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Syntax and Semantics"
 en: "Syntax and Semantics"
 crumb: "Linguistics ← Fields ← Syntax and Semantics"
@@ -52,7 +53,7 @@ Speakers know, without being taught, that some word strings are sentences and ot
 
 **Cognitive semantics.** George Lakoff and Mark Johnson's *Metaphors We Live By* (1980) argued that metaphor structures thought and language, not just style. Frame semantics, by Fillmore, links meanings to background knowledge.
 
-**Pragmatics.** H. P. Grice's work on conversational implicature (William James Lectures, 1967, published in 1989) distinguished what is said from what is implicated. Later neo-Gricean and relevance-theoretic accounts, by Sperber and Wilson, develop this.
+**Pragmatics.** H. P. Grice's work on conversational implicature (William James Lectures, 1967; "Logic and Conversation" published in 1975 and reprinted in 1989) distinguished what is said from what is implicated. Later neo-Gricean and relevance-theoretic accounts, by Sperber and Wilson, develop this.
 
 ## Major debates and objections
 

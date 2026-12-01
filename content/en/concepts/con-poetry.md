@@ -4,6 +4,7 @@ id: "ANT-13226"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Poetry"
 en: "Poetry"
 crumb: "Anthropology ← Poetry"

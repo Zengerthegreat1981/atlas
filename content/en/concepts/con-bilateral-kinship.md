@@ -4,6 +4,7 @@ id: "CON-12641"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Bilateral Kinship"
 en: "Bilateral Kinship"
 crumb: "Anthropology ← Bilateral Kinship"

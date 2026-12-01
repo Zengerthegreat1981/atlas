@@ -4,6 +4,7 @@ id: "ANT-13310"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Hybridity"
 en: "Hybridity"
 crumb: "Anthropology ← Hybridity"

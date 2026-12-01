@@ -4,6 +4,7 @@ id: "CON-11269"
 type: "مفهوم"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "morphology"
 cultural_origin: "anglo-european"
 title: "Grammatical Case Systems"
@@ -38,7 +39,7 @@ Case systems allow greater flexibility in word order, since the grammatical role
 
 ## Differential object and subject marking
 
-Some languages display "differential object/subject marking": the direct object (or subject) is marked with a visible case only when it meets certain semantic conditions (such as definiteness or animacy). For example, Spanish marks a specific human direct object with a special "a" (a marking resembling a case), while not marking a non-animate object.
+Some languages display "differential object/subject marking": the direct object (or subject) is marked with a visible case only when it meets certain semantic conditions (such as definiteness or animacy). For example, Spanish marks a specific human direct object with a special "a" (a marking resembling a case), while inanimate objects are usually unmarked, though exceptions occur.
 
 ## Historical loss of case
 

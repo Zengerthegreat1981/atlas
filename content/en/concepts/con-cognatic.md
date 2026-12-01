@@ -4,6 +4,7 @@ id: "ANT-13156"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cognatic Descent"
 en: "Cognatic Descent"
 crumb: "Anthropology ← Cognatic Descent"

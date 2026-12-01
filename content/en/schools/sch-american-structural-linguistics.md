@@ -4,6 +4,7 @@ id: "SCH-1955"
 type: "مدرسة"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "anglo-european"
 title: "American Structural Linguistics (Distributionalism)"
@@ -65,5 +66,5 @@ Despite the decline of its institutional dominance after 1957, the school left a
 - Hockett, Charles F. (1954). "Two Models of Grammatical Description." *Word* 10.
 - Hockett, Charles F. (1958). *A Course in Modern Linguistics*. Macmillan.
 - Hockett, Charles F. (1960). "The Origin of Speech." *Scientific American* 203(3).
-- Joos, Martin (ed., 1957). *Readings in Linguistics I*. University of Chicago Press.
+- Joos, Martin (ed., 1957). *Readings in Linguistics: The Development of Descriptive Linguistics in America since 1925*. American Council of Learned Societies.
 - Sapir, Edward (1921). *Language: An Introduction to the Study of Speech*. Harcourt, Brace and Company.

@@ -4,6 +4,7 @@ id: "ANT-13183"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Currency Systems"
 en: "Currency Systems"
 crumb: "Anthropology ← Economy and Exchange ← Currency Systems"

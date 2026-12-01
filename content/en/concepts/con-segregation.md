@@ -4,6 +4,7 @@ id: "ANT-13317"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Segregation"
 en: "Segregation"
 crumb: "Anthropology ← Segregation"

@@ -4,6 +4,7 @@ id: "HST-0102"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Presentism and Teleological History"
 en: "Presentism and Teleological History"
 crumb: "Historiography ← Specialized Concepts ← Presentism and Teleological History"
@@ -23,7 +24,7 @@ Presentism and teleological history represent related historiographical tendenci
 
 The most prominent ancient exponent of teleological history was Polybius. In his *Histories*, written during the second century BCE, Polybius explicitly structured universal history around a single teleological outcome: explaining how, and under what system of governance, almost the entire inhabited world (*oikoumene*) came under the sole rule of the Romans in less than fifty-three years (220–167 BCE). Rather than treating Mediterranean events as independent regional developments, Polybius argued that Fortune (*Tyche*) had directed the disparate historical threads of Greece, Macedonia, Carthage, and the Hellenistic kingdoms toward a single point of convergence in Roman supremacy.
 
-Polybius's constitutional theory of *anacyclosis* (the cyclical succession of regimes) similarly incorporated teleological mechanics. Societies were depicted as moving through an organic cycle of development, decay, and transformation, with Rome's mixed constitution temporarily arresting this inevitable decline. By framing Roman hegemony as the organic culmination of Mediterranean history, Polybius offered an analytical model that subordinated historical contingency to structural inevitability.
+Polybius's constitutional theory of *anacyclosis* (the cyclical succession of regimes) similarly incorporated teleological mechanics. Societies were depicted as moving through an organic cycle of development, decay, and transformation, with Rome's mixed constitution slowing this cycle of decline. By framing Roman hegemony as the organic culmination of Mediterranean history, Polybius offered an analytical model that subordinated historical contingency to structural inevitability.
 
 ## Roman Presentism and Imperial Retrospection
 

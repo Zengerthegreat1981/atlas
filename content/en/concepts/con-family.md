@@ -4,6 +4,7 @@ id: "ANT-13149"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Family"
 en: "Family"
 crumb: "Anthropology ← Family"

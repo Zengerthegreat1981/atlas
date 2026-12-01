@@ -4,6 +4,7 @@ id: SOC-14500
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Evolution versus Revolution
 en: Evolution versus Revolution
 crumb: Sociology ← Evolution versus Revolution

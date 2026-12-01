@@ -4,6 +4,7 @@ id: "ANT-13219"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Consensus Decision-Making"
 en: "Consensus Decision-Making"
 crumb: "Anthropology ← Consensus Decision-Making"

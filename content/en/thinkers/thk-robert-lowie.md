@@ -4,6 +4,7 @@ id: "ANT-13065"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Robert H. Lowie"
 en: "Robert H. Lowie"
 crumb: "Anthropology ← The American School ← Boasian Cultural Relativism ← Robert H. Lowie"
@@ -51,5 +52,5 @@ Later scholars criticised his rejection of evolutionism as too sweeping, arguing
 - Lowie, Robert H. *The Crow Indians*. Farrar and Rinehart, 1935.
 - Lowie, Robert H. *The History of Ethnological Theory*. Farrar and Rinehart, 1937.
 - Boas, Franz. *The Mind of Primitive Man*. Macmillan, 1911.
-- Kroeber, Alfred L. *Anthropology: Culture Patterns and Processes*. Harcourt, Brace, 1923.
+- Kroeber, Alfred L. *Anthropology*. Harcourt, Brace and Company, 1923.
 - Morgan, Lewis Henry. *Ancient Society*. Henry Holt, 1877.

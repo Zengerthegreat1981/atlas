@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "classical-positivist"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Robert Michels"
 en: "Robert Michels"
 dates: "Germany, Italy, Switzerland · 1876–1936"
@@ -43,7 +44,7 @@ A German-Italian sociologist (1876–1936), best known for his critical study of
 
 ## His Most Important Works
 
-- *Zur Soziologie des Parteiwesens in der modernen Demokratie* (1911; English translation by Eden and Cedar Paul, *Political Parties*, 1915).
+- *Zur Soziologie des Parteiwesens in der modernen Demokratie* (1911). The 1915 English *Political Parties*, translated by Eden and Cedar Paul, was made from the Italian edition.
 
 ## Sources
 

@@ -4,6 +4,7 @@ id: "ANT-13231"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Pottery"
 en: "Pottery"
 crumb: "Anthropology ← Pottery"

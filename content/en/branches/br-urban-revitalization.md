@@ -4,6 +4,7 @@ id: SOC-14448
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Urban Revitalization
 en: Urban Revitalization
 crumb: Sociology ← Urban Revitalization

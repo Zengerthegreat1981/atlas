@@ -4,6 +4,7 @@ id: "HST-0033"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Velleius Paterculus"
 en: "Velleius Paterculus"
 crumb: "Historiography ← Velleius Paterculus"
@@ -60,7 +61,7 @@ His account of the Teutoburg disaster (9 CE) offers a sharp indictment of Varus'
 
 ## Contemporary Relevance and Reception
 
-Velleius was largely neglected in later antiquity, surviving through a single sixteenth-century manuscript discovered by the humanist Beatus Rhenanus at Murbach Abbey in Alsace in 1515. The manuscript was subsequently lost, leaving Rhenanus's 1520 Basel edition and a transcript by Bonifacius Amerbach as our primary textual witnesses. Modern Roman historians recognize Velleius as a useful corrective to Tacitean bias, indicating that the equestrian administrative and military class held a genuinely favorable view of Tiberian governance.
+Velleius was largely neglected in later antiquity, surviving through a single eighth-century Carolingian manuscript discovered by the humanist Beatus Rhenanus at Murbach Abbey in Alsace in 1515. The manuscript was subsequently lost, leaving Rhenanus's 1520 Basel edition and a transcript by Bonifacius Amerbach as our primary textual witnesses. Modern Roman historians recognize Velleius as a useful corrective to Tacitean bias, indicating that the equestrian administrative and military class held a genuinely favorable view of Tiberian governance.
 
 ## Limitations and Critical Perspectives
 

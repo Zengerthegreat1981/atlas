@@ -4,6 +4,7 @@ id: "ANT-13109"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Mana"
 en: "Mana"
 crumb: "Anthropology ← Religion and Symbolism ← Mana"

@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "Since the 19th century, general methodological codification"
 methodological_school: "Source Criticism — General Method"
 level: "متوسط"
+quality: "unverified"
 title: "Internal and External Source Criticism (General Method)"
 en: "Internal and External Source Criticism (General Method)"
 crumb: "Historiography ← Schools ← Internal and External Source Criticism (General Method)"
@@ -61,5 +62,5 @@ This methodology finds contemporary continuity in **forensic document examinatio
 - Howell, Martha, and Walter Prevenier. *From Reliable Sources: An Introduction to Historical Methods*. Cornell University Press, 2001.
 - Bloch, Marc. *The Historian's Craft*. Translated by Peter Putnam, Manchester University Press, 1954.
 - Gilbert J. Garraghan, S.J. *A Guide to Historical Method*. Fordham University Press, 1946.
-- Bernheim, Ernst. *Lehrbuch der historischen Methode und der Geschichtsphilosophie*. Duncker & Humblot, 1889.
+- Bernheim, Ernst. *Lehrbuch der historischen Methode*. Duncker & Humblot, 1889.
 - Langlois, Charles-Victor, and Charles Seignobos. *Introduction aux études historiques*. Hachette, 1898.

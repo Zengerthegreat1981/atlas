@@ -4,6 +4,7 @@ id: "HST-0062"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Documentary Evidence in Ancient History"
 en: "Documentary Evidence in Ancient History"
 crumb: "Historiography ← Concepts ← Documentary Evidence in Ancient History"
@@ -29,7 +30,7 @@ Despite the dominance of oral testimony, documentary sources were utilized in si
 
 Thucydides made more critical and formal use of documents. In Book 5 of his *History of the Peloponnesian War*, he reproduced the texts of official diplomatic treaties, including the Peace of Nicias (421 BCE) and the subsequent alliance between Athens, Argos, Mantinea, and Elis. Thucydides reproduced these treaties with their exact stipulations, oaths, and lists of signatories, demonstrating how documentary texts could establish legal precision and expose discrepancies between formal diplomatic compacts and actual political conduct.
 
-In the Hellenistic period, Polybius placed documentary research at the heart of his historical polemics. In Book 3 of his *Histories*, Polybius refuted previous pro-Carthaginian historians (such as Philinus of Agrigentum) regarding the origins of the Punic Wars by locating and translating ancient bronze tablets preserved in the treasury of the aediles on the Capitoline Hill. These documents contained the early commercial and territorial treaties between Rome and Carthage dating back to the late sixth century BCE. Polybius criticized earlier historians who either failed to consult these primary texts or asserted that they never existed.
+In the Hellenistic period, Polybius placed documentary research at the heart of his historical polemics. In Book 3 of his *Histories*, Polybius refuted previous pro-Carthaginian historians (such as Philinus of Agrigentum) regarding the origins of the Punic Wars by locating and translating ancient bronze tablets preserved in the treasury of the aediles on the Capitoline Hill. These documents contained the early commercial and territorial treaties between Rome and Carthage dating back to the late sixth century BCE. Polybius noted that even experienced Romans and Carthaginians of his own day were unaware of these treaties, and he rejected Philinus's claim of a treaty barring the Romans from all of Sicily and the Carthaginians from Italy, stating that no such document had ever existed.
 
 ## Roman Historiography and Antiquarian Scholarship
 

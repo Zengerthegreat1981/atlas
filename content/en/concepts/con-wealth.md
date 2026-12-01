@@ -4,6 +4,7 @@ id: "ANT-13187"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Wealth"
 en: "Wealth"
 crumb: "Anthropology ← Wealth"

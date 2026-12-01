@@ -4,6 +4,7 @@ id: "ANT-13094"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Totemism: The Animal, the Plant, and the Social Order"
 en: "Totemism"
 crumb: "Anthropology ← Core Concepts ← Totemism"

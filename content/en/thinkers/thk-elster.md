@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "exchange-rational-choice"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Jon Elster"
 en: "Jon Elster"
 dates: "Norway · 1940–"
@@ -22,7 +23,7 @@ gaps: []
 
 # Jon Elster
 
-A Norwegian philosopher and sociologist (born 1940), a professor at Columbia University, and an important influence on "analytical sociology" through his emphasis on the importance of precise psychological and rational mechanisms in explaining social action.
+A Norwegian philosopher and sociologist (born 1940), a professor emeritus at Columbia University, and an important influence on "analytical sociology" through his emphasis on the importance of precise psychological and rational mechanisms in explaining social action.
 
 ## What He Contributed
 
@@ -32,7 +33,7 @@ A Norwegian philosopher and sociologist (born 1940), a professor at Columbia Uni
 
 ## Historical Context
 
-Jon Elster was born in Oslo in 1940 and studied philosophy and the social sciences in Norway before completing his studies in Paris under Raymond Aron, where he was influenced both by the Anglo-Saxon analytic philosophy tradition and by French social theory. He worked as a professor at the universities of Oslo and Chicago before settling academically at Columbia University in the United States, holding positions in both the philosophy and political science departments, and later held a chair at the Collège de France (2006-2011), which reflects the interdisciplinary nature of his intellectual project, hard to confine to a single academic field.
+Jon Elster was born in Oslo in 1940 and studied philosophy and the social sciences in Norway before completing his studies in Paris under Raymond Aron, where he was influenced both by the Anglo-Saxon analytic philosophy tradition and by French social theory. He worked as a professor at the universities of Oslo and Chicago before settling academically at Columbia University in the United States, holding positions in both the philosophy and political science departments, and later held a chair at the Collège de France (2005-2011), which reflects the interdisciplinary nature of his intellectual project, hard to confine to a single academic field.
 
 ## Main Ideas or Method
 

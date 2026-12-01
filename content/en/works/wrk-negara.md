@@ -4,6 +4,7 @@ id: "ANT-13142"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Negara: The Theatre State in Nineteenth-Century Bali"
 en: "Negara: The Theatre State in Nineteenth Century Bali"
 crumb: "Anthropology ← Works ← Negara"

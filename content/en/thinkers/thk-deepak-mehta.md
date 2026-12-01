@@ -50,7 +50,7 @@ The work has also been discussed for the limits of its scale: an intensive study
 ## Sources
 
 - Chatterji, Roma, and Deepak Mehta. *Living with Violence: An Anthropology of Events and Everyday Life*. Routledge, 2007.
-- Chatterji, Roma, and Deepak Mehta. "Boundaries, Names, Alterities: A Case Study of a 'Communal Riot' in Dharavi, Bombay." In *Remaking a World: Violence, Social Suffering, and Recovery*, edited by Veena Das, Arthur Kleinman, Margaret Lock, Mamphela Ramphele, and Pamela Reynolds. University of California Press, 2001.
+- Mehta, Deepak, and Roma Chatterji. "Boundaries, Names, Alterities: A Case Study of a 'Communal Riot' in Dharavi, Bombay." In *Remaking a World: Violence, Social Suffering, and Recovery*, edited by Veena Das, Arthur Kleinman, Margaret Lock, Mamphela Ramphele, and Pamela Reynolds. University of California Press, 2001.
 - Mehta, Deepak. *Work, Ritual, Biography: A Muslim Community in North India*. Oxford University Press, 1997.
 - Das, Veena, Arthur Kleinman, Margaret Lock, Mamphela Ramphele, and Pamela Reynolds, eds. *Remaking a World: Violence, Social Suffering, and Recovery*. University of California Press, 2001.
 - Hansen, Thomas Blom. *Wages of Violence: Naming and Identity in Postcolonial Bombay*. Princeton University Press, 2001.

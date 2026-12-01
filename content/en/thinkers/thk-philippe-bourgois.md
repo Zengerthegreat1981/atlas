@@ -4,6 +4,7 @@ id: "ANT-13085"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Philippe Bourgois"
 en: "Philippe Bourgois"
 crumb: "Anthropology ← Urban and Medical Anthropology ← Philippe Bourgois"

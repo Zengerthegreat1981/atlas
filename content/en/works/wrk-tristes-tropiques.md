@@ -4,6 +4,7 @@ id: "ANT-13139"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tristes Tropiques"
 en: "Tristes Tropiques"
 crumb: "Anthropology ← Works ← Tristes Tropiques"

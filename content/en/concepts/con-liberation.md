@@ -4,6 +4,7 @@ id: "ANT-13326"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Liberation Movements"
 en: "Liberation Movements"
 crumb: "Anthropology ← Liberation Movements"
@@ -49,4 +50,4 @@ Liberation movements have not ended with decolonisation. Indigenous movements ac
 - Frantz Fanon, *The Wretched of the Earth* (1961)
 - Paulo Freire, *Pedagogy of the Oppressed* (written 1968; English translation 1970)
 - Gustavo Gutiérrez, *A Theology of Liberation* (1971)
-- Sidney Tarrow, *Power in Movement: Social Movements and Contentious Politics* (1994)
+- Sidney Tarrow, *Power in Movement: Social Movements, Collective Action and Politics* (1994)

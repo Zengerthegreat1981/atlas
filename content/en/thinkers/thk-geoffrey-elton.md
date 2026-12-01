@@ -4,6 +4,7 @@ id: "THK-9510"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Geoffrey Elton"
 en: "Geoffrey Elton"
 crumb: "Historiography ← Thinkers ← Geoffrey Elton"
@@ -22,7 +23,7 @@ gaps: []
 
 # Geoffrey Elton
 
-Geoffrey Rudolph Elton (1921–1994) was a German-born British historian who served as Regius Professor of Modern History at the University of Cambridge from 1983 to 1988. Born Gottfried Rudolf Ehrenberg in Tübingen, Germany, into an academic family of Jewish descent, he fled Nazi Germany with his parents in 1939 and settled in the United Kingdom, becoming a naturalized British subject in 1947. Elton became one of the preeminent historians of early modern Britain, renowned both for his influential studies of the Tudor administrative state and for his vigorous defense of empirical, archive-driven historiography against philosophical relativism and theoretical abstractions.
+Geoffrey Rudolph Elton (1921–1994) was a German-born British historian who served as Regius Professor of Modern History at the University of Cambridge from 1983 to 1988. Born Gottfried Rudolf Ehrenberg in Tübingen, Germany, into an academic family of Jewish descent, he fled Prague with his parents in 1939 and settled in the United Kingdom, becoming a naturalized British subject in 1947. Elton became one of the preeminent historians of early modern Britain, renowned both for his influential studies of the Tudor administrative state and for his vigorous defense of empirical, archive-driven historiography against philosophical relativism and theoretical abstractions.
 
 ## The Tudor Revolution in Government and Cromwellian Reforms
 
@@ -51,7 +52,7 @@ The Elton-Carr debate remains a standard touchstone in Western historiography, e
 - *The Practice of History*. Sydney University Press, 1967.
 - *Reform and Renewal: Thomas Cromwell and the Common Weal*. Cambridge University Press, 1973.
 - *The Parliament of England, 1559–1581*. Cambridge University Press, 1986.
-- *Return to Essentials: Reflections on British History*. Cambridge University Press, 1991.
+- *Return to Essentials: Some Reflections on the Present State of Historical Study*. Cambridge University Press, 1991.
 
 ## Sources
 

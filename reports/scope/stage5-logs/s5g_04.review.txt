@@ -1,0 +1,20 @@
+con-descent: ok [https://www.marxists.org/reference/archive/morgan-lewis/ancient-society/ch17.htm, https://socialsci.libretexts.org/Bookshelves/Anthropology/Introductory_Anthropology/Introduction_to_Anthropology_(OpenStax)/11%3A_Forming_Family_through_Kinship/11.04%3A_Reckoning_Kinship_across_Cultures, https://archive.org/details/critiqueofstudyo0036schn_1984, https://books.google.com.eg/books/about/The_Elementary_Structures_of_Kinship.html?id=ubsIDAAAQBAJ&redir_esc=y, https://archive.org/stream/structurefunctio00radc/structurefunctio00radc_djvu.txt, https://www.taylorfrancis.com/books/mono/10.4324/9780203787700/kinship-social-order-meyer-fortes] badge retained, no text change (Fortes year not shown on opened page)
+con-diaspora: ok [https://en.wikipedia.org/wiki/Diaspora] badge retained, no text change | disagreement: logged "confirmed" source https://agorha.inha.fr/ark:/54721/f0aa077b-de01-4bf2-8ad5-70b69f7a7c1e returned 403 (not retried), so first-pass confirmation not rechecked
+con-disability-anthropology: ok [https://www.ucpress.edu/books/the-cloak-of-competence-revised-and-updated-edition/paper] badge retained, no text change (page supports Edgerton and 1967; subtitle and California not shown, already badged)
+con-divination: ok [https://wellcomecollection.org/works/ty5288gj, https://ci.nii.ac.jp/ncid/BA89900843?l=en] badge retained, no text change
+con-domestication: ok [https://en.wikipedia.org/wiki/The_Variation_of_Animals_and_Plants_Under_Domestication, https://en.wikipedia.org/wiki/Neolithic_Revolution] badge retained, no text change
+con-dowry: ok [https://en.wikipedia.org/wiki/Dowry_system_in_India] badge retained, no text change (1961 Act confirmed; amendments, Pakistan 1976, Bangladesh 1980 not on page, covered by badge)
+con-divorce: ok [https://en.wikipedia.org/wiki/No-fault_divorce] badge retained, no text change (1969 California Act first in US confirmed) | disagreement: cited latimes.com URL could not be fetched by the tool (not retried)
+con-econ-anthropology-6: ok [https://en.wikipedia.org/wiki/Social_capital] badge retained, no text change (Portes sources-versus-effects framing not shown, covered by badge)
+con-ecstasy: ok [https://en.wikipedia.org/wiki/Mircea_Eliade] badge retained, no text change (Shamanism dates not in the part read)
+con-endogamy: ok [https://en.wikipedia.org/wiki/Endogamy] badge retained, no text change ("depending" is the only match for the banned word, not a violation)
+con-epistemology: ok [https://en.wikipedia.org/wiki/Gettier_problem] badge retained, no text change
+con-equality: ok [https://en.wikipedia.org/wiki/Discourse_on_Inequality] badge retained, no text change
+con-ethnicity: ok [https://en.wikipedia.org/wiki/Fredrik_Barth] badge retained, no text change (did not reopen the logged missing-article page)
+con-exchange: ok [https://en.wikipedia.org/wiki/The_Gift_(essay)] badge retained, no text change
+con-exogamy: ok [https://en.wikipedia.org/wiki/Exogamy] badge retained, no text change (McLennan 1865 coinage not shown on page, covered by badge)
+con-family: ok [https://en.wikipedia.org/wiki/George_Murdock] badge retained, no text change
+con-fishing: ok [https://en.wikipedia.org/wiki/Raymond_Firth] badge retained, no text change (Malay Fishermen 1946 confirmed; fieldwork years not shown, covered by badge)
+con-fostering: ok [https://en.wikipedia.org/wiki/Carol_Stack] badge retained, no text change (Stack 1974 Harper and Row confirmed; Goody, Carroll, Leinaweaver, Alber still unconfirmed, covered by badge)
+con-gender-kinship-intersection: ok [https://books.google.com.eg/books/about/The_Elementary_Structures_of_Kinship.html?id=ubsIDAAAQBAJ&redir_esc=y] badge retained, no text change
+con-genocide: ok [https://en.wikipedia.org/wiki/Genocide_Convention] badge retained, no text change

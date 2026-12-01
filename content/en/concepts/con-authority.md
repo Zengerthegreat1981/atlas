@@ -4,6 +4,7 @@ id: SOC-14211
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Authority"
 en: Authority
 crumb: "Sociology ← Authority"

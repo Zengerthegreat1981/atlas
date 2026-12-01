@@ -4,6 +4,7 @@ id: SOC-14215
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Organization
 en: Organization
 crumb: Sociology ← Organization

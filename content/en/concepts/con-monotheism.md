@@ -4,6 +4,7 @@ id: "ANT-13163"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Monotheism"
 en: "Monotheism"
 crumb: "Anthropology ← Monotheism"

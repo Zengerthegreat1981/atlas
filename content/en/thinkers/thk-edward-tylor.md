@@ -5,6 +5,7 @@ type: "مفكر"
 part: "anthropology"
 anthropological_tradition: "classical-evolutionism"
 level: "متوسط"
+quality: "unverified"
 title: "Edward Burnett Tylor"
 en: "Edward Burnett Tylor"
 crumb: "Anthropology ← Thinkers ← Edward Burnett Tylor"
@@ -64,6 +65,6 @@ Tylor remains a founding father of British academic cultural anthropology. His f
 
 - Tylor, Edward B. *Researches into the Early History of Mankind and the Development of Civilization*. John Murray, 1865.
 - Tylor, Edward B. "On a Method of Investigating the Development of Institutions; Applied to Laws of Marriage and Descent." *Journal of the Anthropological Institute* 18, 1889.
-- Tylor, Edward B. *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Language, Art, and Custom*. John Murray, 1871.
+- Tylor, Edward B. *Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom*. John Murray, 1871.
 - Stocking, George W. *Victorian Anthropology*. Free Press, 1987.
 - Frazer, James George. *The Golden Bough: A Study in Comparative Religion*. Macmillan, 1890.

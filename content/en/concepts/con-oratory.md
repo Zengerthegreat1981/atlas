@@ -4,6 +4,7 @@ id: "ANT-13227"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Oratory and Rhetoric"
 en: "Oratory and Rhetoric"
 crumb: "Anthropology ← Oratory and Rhetoric"
@@ -28,7 +29,7 @@ Richard Bauman's *Verbal Art as Performance* (1977) shifted attention from the t
 
 ## Key Debates and Dimensions
 
-One debate concerns the relationship between oratory and political organisation. In egalitarian societies, oratory may be the main instrument of leadership, since leaders who cannot command obedience must persuade. Among the Samoan *fono*, the council of chiefs, oratory is the medium through which rank is displayed and disputes settled, and the speaking chiefs, the *tulafale*, hold a status distinct from the title-holders they serve. In chiefdoms and states, by contrast, oratory often becomes the voice of authority itself, with royal proclamations, sermons, and inaugural addresses ritualising power. Anthropologists ask whether rhetoric flourishes where power is contested and withers where it is secure, or whether every political order needs its speakers.
+One debate concerns the relationship between oratory and political organisation. In egalitarian societies, oratory may be the main instrument of leadership, since leaders who cannot command obedience must persuade. Among the Samoan *fono*, the council of chiefs, oratory is the medium through which rank is displayed and disputes settled, and the speaking chiefs, the *tulafale*, are themselves title-holders (*matai*), with an orator status distinct from that of the high chiefs (*aliʻi*), on whose behalf they speak. In chiefdoms and states, by contrast, oratory often becomes the voice of authority itself, with royal proclamations, sermons, and inaugural addresses ritualising power. Anthropologists ask whether rhetoric flourishes where power is contested and withers where it is secure, or whether every political order needs its speakers.
 
 A second dimension is gender. In many societies, formal oratory is a male domain, and women's speech is confined to laments, gossip, or song. Michelle Rosaldo's work among the Ilongot of the Philippines showed how the public oratory of men was linked to headhunting, anger, and the assertion of adult status, while women's knowledge was expressed in other genres. Yet women have their own oratorical traditions, such as funeral laments, which show that rhetoric is not a male monopoly, and that its gendering is itself a political fact to be explained rather than assumed.
 

@@ -4,6 +4,7 @@ id: "STU-0903"
 type: "دراسة وبحث"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Why We Post"
 en: "Why We Post"
 crumb: "Anthropology ← Studies ← Why We Post"
@@ -38,7 +39,7 @@ This project helped establish the method of multi-site comparative ethnography i
 
 Each member of the team also published a separate case study of their own site alongside the comparative book, so that readers can follow the detailed ethnographic findings for each country individually. This reinforced the methodological transparency of the project and allowed other researchers to review the evidence for each case in detail.
 
-A later volume, *Visualising Facebook* (Miller and Sinanan, 2017), examined the visual content of posts across the field sites, adding a comparative analysis of images to the ethnographic evidence for cultural diversity in the use of the same platform.
+A later volume, *Visualising Facebook* (Miller and Sinanan, 2017), compared images posted on Facebook in two of the field sites, the English village and the one in Trinidad, adding a comparative analysis of images to the ethnographic evidence for cultural diversity in the use of the same platform.
 
 ## Sources
 

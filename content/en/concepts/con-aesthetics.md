@@ -4,6 +4,7 @@ id: "ANT-13229"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Aesthetics"
 en: "Aesthetics"
 crumb: "Anthropology ← Aesthetics"

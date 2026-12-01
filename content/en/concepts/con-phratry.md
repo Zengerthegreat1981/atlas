@@ -4,6 +4,7 @@ id: "ANT-13159"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Phratry"
 en: "Phratry"
 crumb: "Anthropology ← Phratry"

@@ -4,6 +4,7 @@ id: "ANT-13272"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnographic Fieldwork: Anthropological Locations"
 en: "Ethnographic Fieldwork: Anthropological Locations"
 crumb: "Anthropology ← Works ← Ethnographic Fieldwork"

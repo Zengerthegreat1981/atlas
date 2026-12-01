@@ -4,6 +4,7 @@ id: "THK-13536"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "arab-islamic"
 title: "Abu al-Barakat Ibn al-Anbari"
@@ -66,5 +67,5 @@ The book presents the disagreement in a sharp binary form (Basrans versus Kufans
 - Ibn al-Anbari, Abu al-Barakat Abd al-Rahman. *Al-Insaf fi Masa'il al-Khilaf bayn al-Nahwiyyin al-Basriyyin wa al-Kufiyyin*. Edited by Muhammad Muhyi al-Din Abd al-Hamid. Cairo, several editions.
 - Ibn al-Anbari, Abu al-Barakat Abd al-Rahman. *Nuzhat al-Alibba' fi Tabaqat al-Udaba'*. Edited by Ibrahim al-Samarra'i. Zarqa: Maktabat al-Manar, 1985.
 - Versteegh, Kees. *Landmarks in Linguistic Thought III: The Arabic Linguistic Tradition*. London: Routledge, 1997.
-- Baalbaki, Ramzi. *The Legacy of the Kitāb: Sībawayhi's Analytical Methods within the Arabic Grammatical Tradition*. Leiden: Brill, 2008.
+- Baalbaki, Ramzi. *The Legacy of the Kitāb: Sībawayhi's Analytical Methods within the Context of the Arabic Grammatical Theory*. Leiden: Brill, 2008.
 - Bernards, Monique. *Changing Traditions: Al-Mubarrad's Refutation of Sībawayh and the Subsequent Reception of the Kitāb*. Leiden: Brill, 1997.

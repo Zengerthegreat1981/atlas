@@ -4,6 +4,7 @@ id: "ANT-13162"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Secret Societies"
 en: "Secret Societies"
 crumb: "Anthropology ← Secret Societies"

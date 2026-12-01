@@ -4,6 +4,7 @@ id: "ANT-13276"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnoecology"
 en: "Ethnoecology"
 crumb: "Anthropology ← Schools ← Ethnoecology"

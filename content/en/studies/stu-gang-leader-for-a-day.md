@@ -4,6 +4,7 @@ id: SOC-14467
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Gang Leader for a Day
 en: Gang Leader for a Day
 crumb: Sociology ← Gang Leader for a Day
@@ -26,7 +27,7 @@ Venkatesh's entry into this world was accidental and dangerous. Detained by gang
 
 ## Method: Immersion and Its Costs
 
-The method was participant observation pushed to its limit. Venkatesh spent years in and around the projects, passing his days in stairwells, apartments and street corners, taking notes in the evenings. His most famous methodological windfall came when a gang leader allowed him to see detailed written records of the gang's drug revenues and expenses — records that allowed Venkatesh, with the economist Steven Levitt, to publish a quantitative analysis of a drug gang's finances, showing that the street-level dealers at the bottom of the organisation earned less than minimum wage while the leaders at the top took the profits.
+The method was participant observation pushed to its limit. Venkatesh spent years in and around the projects, passing his days in stairwells, apartments and street corners, taking notes in the evenings. His most famous methodological windfall came when a gang insider passed him detailed written records of the gang's drug revenues and expenses — records that allowed Venkatesh, with the economist Steven Levitt, to publish a quantitative analysis of a drug gang's finances, showing that the street-level dealers at the bottom of the organisation earned less than minimum wage while the leaders at the top took the profits.
 
 But immersion had costs. Venkatesh witnessed violence and did nothing to stop it. He passed information between people in ways that put informants at risk. And on one day — the episode that gives the book its title — J.T. handed him control of the gang for a day, making him responsible for settling disputes and making decisions about other people's lives. Venkatesh writes candidly about his shame and confusion in these moments, and the book is, in part, a confession: a record of what it cost him, ethically and personally, to get the data he got.
 

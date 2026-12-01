@@ -4,6 +4,7 @@ id: "ANT-13090"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Syncretism"
 en: "Syncretism"
 crumb: "Anthropology ← Syncretism"

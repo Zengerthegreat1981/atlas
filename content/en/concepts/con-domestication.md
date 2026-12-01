@@ -4,6 +4,7 @@ id: "ANT-13235"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Domestication"
 en: "Domestication"
 crumb: "Anthropology ← Domestication"

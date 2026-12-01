@@ -4,6 +4,7 @@ id: "ANT-13087"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Karen Ho"
 en: "Karen Ho"
 crumb: "Anthropology ← Anthropology of Work and Industry ← Karen Ho"
@@ -24,7 +25,7 @@ Karen Ho is an American anthropologist best known for turning ethnography on Wal
 
 Ho studied at Stanford University and then entered the doctoral programme in anthropology at Princeton University.
 
-While a graduate student at Princeton in the mid-1990s, Ho became fascinated by the wave of corporate downsizing then sweeping the United States, above all the mass layoffs at large firms such as AT&T. Rather than studying the laid-off workers, she decided to study the people doing the laying off. She interviewed for jobs with the banks recruiting on Princeton's campus and took a leave from her studies in 1996 to work as an internal management consultant at Bankers Trust, later part of Deutsche Bank. She stayed for about a year, until her own work group was downsized — an experience that gave her first-hand knowledge of the insecurity she would later analyse. Returning to Princeton, she conducted extensive interviews with Wall Street employees and observed bankers at work and at industry gatherings, and completed her doctorate in 2003 with a dissertation on Wall Street.
+While a graduate student at Princeton in the mid-1990s, Ho became fascinated by the wave of corporate downsizing then sweeping the United States, above all the mass layoffs at large firms such as AT&T. Rather than studying the laid-off workers, she decided to study the people doing the laying off. She interviewed for jobs with the banks recruiting on Princeton's campus and took a leave from her studies in 1996 to work as an internal management consultant at Bankers Trust, later part of Deutsche Bank. She stayed for only about six months, until her own work group was downsized — an experience that gave her first-hand knowledge of the insecurity she would later analyse. Returning to Princeton, she conducted extensive interviews with Wall Street employees and observed bankers at work and at industry gatherings, and completed her doctorate in 2003 with a dissertation on Wall Street.
 
 Ho is on the faculty of the University of Minnesota, where she teaches anthropology.
 

@@ -4,6 +4,7 @@ id: "THK-20457"
 type: "مفكر"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Léon Walras"
 en: "Léon Walras"
 crumb: "Political Economy ← Thinkers ← Léon Walras"
@@ -39,7 +40,7 @@ Walras's account of price adjustment (*tâtonnement*) gave rise to one of the mo
 
 ## Walras's Law
 
-Walras proved an important mathematical result known by his name. If an economy has *n* markets and *n*−1 of them are in equilibrium, the last remaining market is also automatically in equilibrium. This reflects the fact that the sum of excess demands across all markets is always zero, by virtue of the budget constraints faced by every individual in the economy. The law became a basic analytical tool for checking the internal consistency of any later general economic model.
+Walras proved an important mathematical result known by his name. If an economy has *n* markets and *n*−1 of them are in equilibrium, the last remaining market is also in equilibrium provided its price is positive. This reflects the fact that the price-weighted sum of excess demands across all markets is zero, by virtue of the budget constraints faced by every individual in the economy. The law became a basic analytical tool for checking the internal consistency of any later general economic model.
 
 ## A Social Reformer Alongside a Mathematician
 

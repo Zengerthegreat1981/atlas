@@ -4,6 +4,7 @@ id: SOC-14503
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Rationality versus Emotion
 en: Rationality versus Emotion
 crumb: Sociology ← Debates ← Rationality versus Emotion

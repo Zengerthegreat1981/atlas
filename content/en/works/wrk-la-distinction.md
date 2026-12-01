@@ -4,6 +4,7 @@ id: SOC-14322
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: La Distinction
 en: La Distinction
 crumb: Sociology ← Works ← La Distinction

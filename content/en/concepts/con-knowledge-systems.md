@@ -4,6 +4,7 @@ id: "ANT-13245"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Indigenous Knowledge"
 en: "Indigenous Knowledge"
 crumb: "Anthropology ← Indigenous Knowledge"

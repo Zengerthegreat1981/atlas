@@ -4,6 +4,7 @@ id: "HST-0116"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Orientalism in Ancient Historiography"
 en: "Orientalism in Ancient Historiography"
 crumb: "Historiography ← Specialized Concepts ← Orientalism in Ancient Historiography"
@@ -41,6 +42,6 @@ Simultaneously, revisionist scholars note that ancient attitudes were neither mo
 
 - Gruen, E. S. (2011). *Rethinking the Other in Antiquity*. Princeton University Press.
 - Hall, E. (1989). *Inventing the Barbarian: Greek Self-Definition through Tragedy*. Oxford University Press.
-- Harrison, T. (2002). *Greeks and Barbarians*. Edinburgh University Press.
+- Harrison, T. (Ed.). (2002). *Greeks and Barbarians*. Edinburgh University Press.
 - Hartog, F. (1988). *The Mirror of Herodotus: The Representation of the Other in the Writing of History*. Translated by J. Lloyd. University of California Press.
 - Said, E. W. (1978). *Orientalism*. Pantheon Books.

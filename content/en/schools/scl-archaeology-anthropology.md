@@ -4,6 +4,7 @@ id: "ANT-13041"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Archaeology & Anthropology"
 en: "Archaeology & Anthropology"
 crumb: "Anthropology ← Schools ← Archaeology & Anthropology"

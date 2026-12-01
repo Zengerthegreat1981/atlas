@@ -4,6 +4,7 @@ id: "CON-20458"
 type: "مفهوم"
 part: "political-economy"
 level: "مبتدئ"
+quality: "unverified"
 title: "Inflation"
 en: "Inflation"
 crumb: "Political Economy ← Concepts ← Inflation"
@@ -30,7 +31,7 @@ gaps: []
 
 ## Measurement and the expectations loop
 
-Inflation is usually measured by a consumer price index, and it interacts with individuals' own expectations. If workers and producers expect prices to keep rising, they demand higher wages and raise their prices in advance, so the expectations are self-fulfilled and a wage-price loop emerges that is difficult to break without a firm monetary policy or an external shock. The hyperinflation of the **Weimar Republic in Germany (1923)** is the classic example of hyperinflation, in which a large fiscal deficit financed directly by printing money fed expectations of further price rises (the dynamics analysed by Phillip Cagan in 1956).
+Inflation is usually measured by a consumer price index, and it interacts with individuals' own expectations. If workers and producers expect prices to keep rising, they demand higher wages and raise their prices in advance, potentially reinforcing inflation through a wage-price loop. Such a spiral is not inevitable, and wages can rise while inflation falls. The hyperinflation of the **Weimar Republic in Germany (1923)** is the classic example of hyperinflation, in which a large fiscal deficit financed directly by printing money fed expectations of further price rises (the dynamics analysed by Phillip Cagan in 1956).
 
 ## Contemporary Arab examples
 

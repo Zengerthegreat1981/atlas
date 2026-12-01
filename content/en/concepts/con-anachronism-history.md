@@ -4,6 +4,7 @@ id: "CON-12684"
 type: "مفهوم"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Anachronism"
 en: "Anachronism"
 crumb: "Historiography ← Concepts ← Anachronism"
@@ -35,7 +36,7 @@ Nevertheless, contemporary theorists note that historians cannot completely esca
 
 ## Historical Criticism and Anachronism
 
-Historical criticism—the systematic evaluation of source materials through external criticism (testing authenticity, physical medium, and provenance) and internal criticism (evaluating meaning, credibility, and ideological perspective)—developed largely as a defense against anachronism. By insisting that every document reflect the vocabulary, scribal practices, and institutional forms of its purported era, critical method exposes forgeries and corruptions. A foundational example remains Lorenzo Valla's philological dissection of the *Donation of Constantine* in 1440, which argued that the document's terminology and administrative formulas was incompatible with the fourth century of Emperor Constantine and pointed to a later (traditionally eighth-century) origin.
+Historical criticism—the systematic evaluation of source materials through external criticism (testing authenticity, physical medium, and provenance) and internal criticism (evaluating meaning, credibility, and ideological perspective)—developed largely as a defense against anachronism. By insisting that every document reflect the vocabulary, scribal practices, and institutional forms of its purported era, critical method exposes forgeries and corruptions. A foundational example remains Lorenzo Valla's philological dissection of the *Donation of Constantine* in 1440, which argued that the document's terminology and administrative formulas were incompatible with the fourth century of Emperor Constantine and pointed to a later (traditionally eighth-century) origin.
 
 ## Examples and Historiographical Debates
 

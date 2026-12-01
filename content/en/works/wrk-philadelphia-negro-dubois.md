@@ -6,6 +6,7 @@ register: "academic"
 part: "sociology"
 sociological_tradition: "critical-race"
 level: "متقدم"
+quality: "unverified"
 title: "The Philadelphia Negro: A Social Study"
 en: "The Philadelphia Negro: A Social Study"
 crumb: "Sociology ← Works ← The Philadelphia Negro: A Social Study"
@@ -67,6 +68,6 @@ Du Bois documented with statistical evidence how actual residential segregation 
 
 ## Sources
 
-- Du Bois, W. E. B. *The Philadelphia Negro: A Social Study*. University of Pennsylvania Press, 1899.
+- Du Bois, W. E. B. *The Philadelphia Negro: A Social Study*. University of Pennsylvania, 1899.
 - Lewis, David Levering. *W. E. B. Du Bois: Biography of a Race, 1868–1919*. Henry Holt, 1993.
 - Morris, Aldon D. *The Scholar Denied: W. E. B. Du Bois and the Birth of Modern Sociology*. University of California Press, 2015.

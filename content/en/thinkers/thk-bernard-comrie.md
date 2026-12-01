@@ -4,6 +4,7 @@ id: "THK-11031"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "anglo-european"
 title: "Bernard Comrie"
@@ -26,7 +27,7 @@ A British linguist (born 1947 in Sunderland, England) and typologist who extende
 
 ## Historical Context
 
-Comrie studied at the University of Cambridge and turned early to typological linguistics, influenced by Joseph Greenberg's method of searching for linguistic universals through the comparison of broad samples of the world's languages. He later held posts at Cambridge and the University of Southern California, and from 1997 to 2015 was director of the Department of Linguistics at the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany, where WALS was compiled; he later moved to the University of California, Santa Barbara.
+Comrie studied at the University of Cambridge and turned early to typological linguistics, influenced by Joseph Greenberg's method of searching for linguistic universals through the comparison of broad samples of the world's languages. He later held posts at Cambridge and the University of Southern California, and from 1998 to 2015 was director of the Department of Linguistics at the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany, where WALS was compiled; he held a concurrent professorship at the University of California, Santa Barbara from 2002 to 2021.
 
 ## Central Ideas and Method
 

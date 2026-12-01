@@ -4,6 +4,7 @@ id: "ANT-13117"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Hierarchy: The Ranking of Persons, Groups, and Things"
 en: "Hierarchy"
 crumb: "Anthropology ← Core Concepts ← Hierarchy"
@@ -50,4 +51,4 @@ A second debate concerns the hierarchies of the present: the corporate ladder, t
 - Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. Translated by Richard Nice. Harvard University Press, 1984. First published in French, 1979.
 - Dumont, Louis. *Homo Hierarchicus: The Caste System and Its Implications*. Translated by Mark Sainsbury, Louis Dumont, and Basia Gulati. University of Chicago Press, 1980. First published in French, 1966.
 - Fried, Morton H. *The Evolution of Political Society: An Essay in Political Anthropology*. Random House, 1967.
-- Weber, Max. *Economy and Society: An Outline of Interpretive Sociology*. Edited by Guenther Roth and Claus Wittich. University of California Press, 1968.
+- Weber, Max. *Economy and Society: An Outline of Interpretive Sociology*. Edited by Guenther Roth and Claus Wittich. Bedminster Press, 1968.

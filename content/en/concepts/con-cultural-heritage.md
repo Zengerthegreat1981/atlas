@@ -4,6 +4,7 @@ id: "ANT-13306"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Heritage"
 en: "Cultural Heritage"
 crumb: "Anthropology ← Cultural Heritage"

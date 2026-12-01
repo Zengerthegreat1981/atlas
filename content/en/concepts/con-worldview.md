@@ -4,6 +4,7 @@ id: "ANT-13242"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Worldview"
 en: "Worldview"
 crumb: "Anthropology ← Worldview"

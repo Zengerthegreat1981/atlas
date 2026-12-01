@@ -4,6 +4,7 @@ id: "ANT-13148"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tradition and Innovation: How the Old Is Remade into the New"
 en: "Tradition and Innovation"
 crumb: "Anthropology ← Core Concepts ← Tradition and Innovation"

@@ -4,6 +4,7 @@ id: "ANT-13103"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Metonym"
 en: "Metonym"
 crumb: "Anthropology ← Metonym"

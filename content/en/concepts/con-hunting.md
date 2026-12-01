@@ -4,6 +4,7 @@ id: "ANT-13237"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Hunting Practices"
 en: "Hunting Practices"
 crumb: "Anthropology ← Subsistence and Economy ← Hunting Practices"

@@ -4,6 +4,7 @@ id: "ANT-13061"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ruth Benedict"
 en: "Ruth Benedict"
 crumb: "Anthropology ← American School ← Culture and Personality ← Ruth Benedict"

@@ -4,6 +4,7 @@ id: INS-0315
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Content Analysis
 en: Content Analysis
 crumb: Sociology ← Content Analysis
@@ -45,6 +46,6 @@ Content analysis is more widely used today than at any point in its history, bec
 - Weber, Robert Philip. *Basic Content Analysis*. 1985; 2nd ed. 1990.
 - Neuendorf, Kimberly A. *The Content Analysis Guidebook*. 2002.
 - Weber, Max. "Geschäftsbericht." In *Verhandlungen des Ersten Deutschen Soziologentages vom 19.–22. Oktober 1910 in Frankfurt a. M.* Tübingen: Mohr (Paul Siebeck), 1911.
-- Lasswell, Harold D., Nathan Leites, and associates. *Language of Politics: Studies in Quantitative Semantics*. Cambridge, MA: MIT Press, 1949.
+- Lasswell, Harold D., Nathan Leites, and associates. *Language of Politics: Studies in Quantitative Semantics*. 1949; MIT Press edition, Cambridge, MA, 1965.
 - Kracauer, Siegfried. "The Challenge of Qualitative Content Analysis." *Public Opinion Quarterly* 16, no. 4 (1952): 631–642.
 - Cohen, Jacob. "A Coefficient of Agreement for Nominal Scales." *Educational and Psychological Measurement* 20 (1960): 37–46.

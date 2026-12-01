@@ -4,6 +4,7 @@ id: SOC-14264
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Ethnography
 en: Ethnography
 crumb: Sociology ← Ethnography

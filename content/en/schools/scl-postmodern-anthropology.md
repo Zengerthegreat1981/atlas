@@ -4,6 +4,7 @@ id: "ANT-13009"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Postmodern Anthropology"
 en: "Postmodern Anthropology"
 crumb: "Anthropology ← Schools ← Postmodern Anthropology"

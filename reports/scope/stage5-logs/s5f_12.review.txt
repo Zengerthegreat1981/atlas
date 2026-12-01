@@ -1,0 +1,20 @@
+stu-the-meritocracy-trap: ok https://www.brookings.edu/articles/book-review-the-meritocracy-trap-by-daniel-markovits/ https://law.yale.edu/yls-today/news/professor-markovits-meritocracy-trap | disagreement: "Markovits notes" the 38-college figure is not on the Brookings or Yale pages opened; archive.is NYT page blocked by captcha; badge already covers that attribution
+stu-the-polish-peasant: ok https://en.wikipedia.org/wiki/The_Polish_Peasant_in_Europe_and_America | disagreement: Wikipedia dates the SSRC listing to 1937 and Blumer's commission to the next year; 1939 publication was not on that page (LOC catalog fetch returned no record text)
+stu-the-second-shift-in-china: ok https://api.crossref.org/works?query.bibliographic=Gendered+Resources+Division+of+Housework+Perceived+Fairness+Urban+China+Zuo+Bian&rows=2&select=title,author,container-title,volume,issue,page,issued,DOI,abstract https://www.bjreview.com/Current_Issue/Editor_Choice/201902/t20190218_800156831.html https://www.stats.gov.cn/english/PressRelease/202411/t20241115_1957437.html
+stu-the-second-shift: ok https://en.wikipedia.org/wiki/The_Second_Shift
+stu-the-unwinding: ok https://en.wikipedia.org/wiki/The_Unwinding
+stu-truly-disadvantaged-wilson: ok https://en.wikipedia.org/wiki/William_Julius_Wilson
+stu-urban-villagers: ok https://thewestendmuseum.org/?p=2408 | disagreement: West End Museum URL returned navigation only, not the Gans article body
+stu-whyte-street-corner-society: ok https://en.wikipedia.org/wiki/Street_Corner_Society
+stu-yankee-city: ok https://en.wikipedia.org/wiki/W._Lloyd_Warner https://api.crossref.org/works?query.bibliographic=Warner+Low+The+Social+System+of+the+Modern+Factory+The+Strike+1947&rows=3&select=title,subtitle,author,publisher,type,issued | disagreement: Warner Wikipedia prose still says "a Modern Factory"; Crossref review titles support "the Modern Factory"
+thk-alejandro-portes: ok https://en.wikipedia.org/wiki/Alejandro_Portes
+thk-ann-swidler: ok https://en.wikipedia.org/wiki/Ann_Swidler
+thk-anselm-strauss: ok https://en.wikipedia.org/wiki/Anselm_Strauss
+thk-anthony-giddens: ok https://en.wikipedia.org/wiki/Anthony_Giddens
+thk-blumer: ok https://en.wikipedia.org/wiki/Herbert_Blumer
+thk-boltanski: ok https://en.wikipedia.org/wiki/Luc_Boltanski
+thk-booth: ok https://en.wikipedia.org/wiki/Charles_Booth_(social_reformer)
+thk-c-wright-mills: ok https://en.wikipedia.org/wiki/C._Wright_Mills
+thk-cardoso: ok https://en.wikipedia.org/wiki/Fernando_Henrique_Cardoso
+thk-comte: ok https://en.wikipedia.org/wiki/Auguste_Comte
+thk-david-bloor: ok https://en.wikipedia.org/wiki/David_Bloor

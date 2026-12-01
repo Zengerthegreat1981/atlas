@@ -4,6 +4,7 @@ id: CON-18153
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Agency"
 en: Agency
 crumb: "Sociology ← Agency"

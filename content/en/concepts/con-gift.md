@@ -4,6 +4,7 @@ id: "ANT-13107"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Gift"
 en: "Gift"
 crumb: "Anthropology ← Gift"

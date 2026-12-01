@@ -4,6 +4,7 @@ id: STU-0022
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Melanesian Cosmology and Exchange
 en: Melanesian Cosmology and Exchange Systems – Wagner on Person, Relation, and Meaning
 ar: الكونية الميلانيزية وأنظمة التبادل - دراسة واغنر للشخص والعلاقة والمعنى

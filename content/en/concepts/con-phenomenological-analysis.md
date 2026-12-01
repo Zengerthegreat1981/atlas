@@ -4,6 +4,7 @@ id: SOC-14283
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Phenomenological Analysis
 en: Phenomenological Analysis
 crumb: Sociology ← Phenomenological Analysis
@@ -56,7 +57,7 @@ Its wider significance is a standing challenge to sociology's explanatory ambiti
 
 - Husserl, Edmund. *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy*. Halle: Max Niemeyer, 1913.
 - Heidegger, Martin. *Being and Time*. Tübingen: Max Niemeyer, 1927.
-- Schutz, Alfred. *The Phenomenology of the Social World*. Vienna: Julius Springer, 1932.
+- Schutz, Alfred. *Der sinnhafte Aufbau der sozialen Welt*. Vienna: Julius Springer, 1932. English translation: *The Phenomenology of the Social World*. Evanston: Northwestern University Press, 1967.
 - Merleau-Ponty, Maurice. *Phenomenology of Perception*. Paris: Gallimard, 1945.
 - van Manen, Max. *Researching Lived Experience: Human Science for an Action Sensitive Pedagogy*. Albany: State University of New York Press, 1990.
 - Smith, Jonathan A., Paul Flowers, and Michael Larkin. *Interpretative Phenomenological Analysis: Theory, Method and Research*. London: Sage, 2009.

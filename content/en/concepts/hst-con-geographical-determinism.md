@@ -4,6 +4,7 @@ id: "HST-0076"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Geography and Environmental Factors in History"
 en: "Geography and Environmental Factors in History"
 crumb: "Historiography ← Methodological Concepts ← Geography and Environmental Factors in History"
@@ -25,9 +26,9 @@ Geographical explanation in ancient historiography examined how physical environ
 
 ## Historical Context and Development
 
-The systematic incorporation of geography began with Herodotus of Halicarnassus (c. 484–c. 425 BCE). In Book II of the *Histories*, Herodotus characterized Egypt as "the gift of the Nile," arguing that river inundations created the surplus underpinning Egyptian civilization. He also described how Scythia's vast steppes enabled nomadic resistance against Darius I by denying the Persians fixed cities to conquer. In his conclusion (9.122), Herodotus had Cyrus warn that "soft lands breed soft men," linking rugged environments to martial valor.
+The systematic incorporation of geography began with Herodotus of Halicarnassus (c. 484–c. 425 BCE). In Book II of the *Histories*, Herodotus described the Egypt reached by Greek ships as land acquired by the Egyptians, given them by the river (2.5), and noted that the Nile's flood let farmers gather crops with unusually little labor (2.14). He also described how Scythia's vast steppes enabled nomadic resistance against Darius I by denying the Persians fixed cities to conquer. In his conclusion (9.122), Herodotus had Cyrus warn that "soft lands breed soft men," linking rugged environments to martial valor.
 
-Thucydides (c. 460–c. 400 BCE) applied geographical analysis to political economy in the "Archaeology" of his *History of the Peloponnesian War* (1.2). He observed that Attica's thin soil discouraged invasion, fostering civic continuity, whereas fertile plains invited strife and population displacement. Thucydides also stressed sea power as the foundation of the Athenian empire (*thalassocracy*).
+Thucydides (c. 460–c. 400 BCE) applied geographical analysis to political economy in the "Archaeology" of his *History of the Peloponnesian War* (1.2). He observed that Attica's thin soil discouraged internal strife, fostering continuity of habitation, whereas fertile plains invited strife and population displacement. Thucydides also stressed sea power as the foundation of the Athenian empire (*thalassocracy*).
 
 In the Hellenistic and Roman periods, geographical analysis encompassed the Mediterranean basin. Polybius (c. 200–c. 118 BCE) devoted Book XXXIV of his *Histories* to geography (surviving only in fragments, largely through Strabo), reflecting his view that a historian of warfare needs knowledge of terrain and distances. Strabo (c. 64 BCE–c. 24 CE) unified geography and statecraft in his *Geographica*, arguing that geography is useful to rulers and generals, and noting that Italy's central position favored Roman hegemony.
 

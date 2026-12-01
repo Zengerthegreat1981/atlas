@@ -4,6 +4,7 @@ id: "ANT-13043"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Visual Anthropology"
 en: "Visual Anthropology"
 crumb: "Anthropology ← Schools ← Visual Anthropology"

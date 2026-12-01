@@ -5,6 +5,7 @@ type: "دراسة وبحث"
 part: anthropology
 ethnographic_region: "oceania-melanesia"
 level: "متقدم"
+quality: "unverified"
 title: "Argonauts of the Western Pacific: The Kula Ring"
 en: "Argonauts of the Western Pacific: The Kula Ring"
 crumb: "Anthropology ← Studies ← Argonauts of the Western Pacific: The Kula Ring"

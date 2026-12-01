@@ -4,6 +4,7 @@ id: "ANT-13321"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Colonialism: Domination, Extraction, and Rule"
 en: "Colonialism"
 crumb: "Anthropology ← Core Concepts ← Colonialism"
@@ -52,7 +53,7 @@ Colonial rule also transformed landscapes. Alfred Crosby's *Ecological Imperiali
 ## Sources
 
 - Césaire, Aimé. *Discours sur le colonialisme*. Paris: Éditions Réclame, 1950; English translation, *Discourse on Colonialism*, Monthly Review Press, 1972.
-- Memmi, Albert. *Portrait du colonisé, précédé du portrait du colonisateur*. Paris: Corréa, 1957; English translation, *The Colonizer and the Colonized*, Beacon Press, 1967.
+- Memmi, Albert. *Portrait du colonisé, précédé du portrait du colonisateur*. Paris: Corréa, 1957; English translation, *The Colonizer and the Colonized*, Beacon Press, 1965.
 - Fanon, Frantz. *Les damnés de la terre*. Paris: Maspero, 1961; English translation, *The Wretched of the Earth*, Grove Press, 1963.
 - Said, Edward W. *Orientalism*. Pantheon Books, 1978.
 - Crosby, Alfred W. *Ecological Imperialism: The Biological Expansion of Europe, 900–1900*. Cambridge University Press, 1986.

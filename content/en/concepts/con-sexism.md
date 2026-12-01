@@ -4,6 +4,7 @@ id: SOC-14246
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sexism
 en: Sexism
 crumb: Sociology ← Sexism

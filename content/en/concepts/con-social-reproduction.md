@@ -4,6 +4,7 @@ id: "ANT-13289"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Social Reproduction"
 en: "Social Reproduction"
 crumb: "Anthropology ← Social Reproduction"

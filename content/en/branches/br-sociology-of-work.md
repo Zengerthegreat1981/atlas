@@ -4,6 +4,7 @@ id: SOC-14432
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Work
 en: Sociology of Work
 crumb: Sociology ← Branches ← Sociology of Work
@@ -29,7 +30,7 @@ Work is also where management and workers meet. Employers seek effort, predictab
 
 ## History
 
-The classical sociologists made work foundational. Durkheim's The Division of Labor in Society (1893) tied occupational specialisation to social solidarity and to anomie when regulation failed. Max Weber's The Protestant Ethic and the Spirit of Capitalism (1905) linked religious ideas to the disciplined work ethic of early capitalism, and his studies of bureaucracy mapped the rationalised organisation of modern work. Karl Marx's analysis of alienation and exploitation framed work as the site where value is created and appropriated.
+The classical sociologists made work foundational. Durkheim's The Division of Labor in Society (1893) tied occupational specialisation to social solidarity and to anomie when regulation failed. Max Weber's The Protestant Ethic and the Spirit of Capitalism (1904–1905) linked religious ideas to the disciplined work ethic of early capitalism, and his studies of bureaucracy mapped the rationalised organisation of modern work. Karl Marx's analysis of alienation and exploitation framed work as the site where value is created and appropriated.
 
 The modern field took shape in the mid-twentieth century with industrial sociology — studies of factories, bureaucracies, and occupations — and with Everett Hughes's Chicago school research on occupations and professional socialisation. Harry Braverman's Labor and Monopoly Capital (1974) revived labour process theory, arguing that scientific management deskilled craft workers and transferred knowledge from workers to managers. Michael Burawoy answered in Manufacturing Consent (1979), showing from his own factory ethnography that workers were not simply coerced but actively participated in shop-floor games that secured their consent to the labour process. Arlie Hochschild's The Managed Heart (1983) opened a new front, showing that service work requires emotional labour: the commercial management of feeling, most visibly in jobs such as flight attendant or nurse.
 
@@ -56,7 +57,7 @@ Three themes now cut across the field. Algorithmic management, in which software
 ## Sources
 
 - Durkheim, Émile. *The Division of Labor in Society*. 1893.
-- Weber, Max. *The Protestant Ethic and the Spirit of Capitalism*. 1905.
+- Weber, Max. *The Protestant Ethic and the Spirit of Capitalism*. 1904–1905.
 - Braverman, Harry. *Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century*. Monthly Review Press, 1974.
 - Burawoy, Michael. *Manufacturing Consent: Changes in the Labor Process under Monopoly Capitalism*. University of Chicago Press, 1979.
 - Hochschild, Arlie Russell. *The Managed Heart: Commercialization of Human Feeling*. University of California Press, 1983.

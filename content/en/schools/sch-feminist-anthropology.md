@@ -4,6 +4,7 @@ id: "SCH-1105"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Feminist Anthropology"
 en: "Feminist Anthropology"
 crumb: "Anthropology ← Schools ← Feminist Anthropology"
@@ -67,5 +68,5 @@ Chandra Talpade Mohanty's "Under Western Eyes" (1984) criticised writing that pr
 - MacCormack, Carol, and Marilyn Strathern, eds. Nature, Culture and Gender. Cambridge: Cambridge University Press, 1980.
 - Rosaldo, Michelle Z. "The Use and Abuse of Anthropology: Reflections on Feminism and Cross-Cultural Understanding." Signs 5, no. 3 (1980): 389–417.
 - Collier, Jane Fishburne, and Sylvia Junko Yanagisako, eds. Gender and Kinship: Essays Toward a Unified Analysis. Stanford: Stanford University Press, 1987.
-- Mohanty, Chandra Talpade. "Under Western Eyes: Feminist Scholarship and Colonial Discourses." Boundary 2 12, no. 3 (1984): 333–358.
+- Mohanty, Chandra Talpade. "Under Western Eyes: Feminist Scholarship and Colonial Discourses." Boundary 2 12, no. 3 / 13, no. 1 (1984): 333–358.
 - Butler, Judith. Gender Trouble: Feminism and the Subversion of Identity. New York: Routledge, 1990.

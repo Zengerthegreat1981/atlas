@@ -4,6 +4,7 @@ id: "THK-20502"
 type: "مفكر"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Elinor Ostrom"
 en: "Elinor Ostrom"
 crumb: "Political Economy ← Thinkers ← Elinor Ostrom"
@@ -49,7 +50,7 @@ In the early stages of her research career, Ostrom faced scepticism from fellow 
 
 ## A Model for Breaking into a Male-Dominated Field
 
-Ostrom's career is also remembered as a symbol of challenging the historical gender barriers in academic economics. Discouraged from entering doctoral economics in the 1950s, she studied political science instead. She eventually became, through an unconventional interdisciplinary path, the first woman ever to win the Nobel Prize in Economic Sciences since the prize was established in 1969. This has made her professional story itself a recurring subject in discussions of diversity in the economics profession and of the historical barriers facing women researchers.
+Ostrom's career is also remembered as a symbol of challenging the historical gender barriers in academic economics. Discouraged from entering doctoral economics in the 1950s, she studied political science instead. She eventually became, through an unconventional interdisciplinary path, the first woman ever to win the Nobel Prize in Economic Sciences since the prize was first awarded in 1969. This has made her professional story itself a recurring subject in discussions of diversity in the economics profession and of the historical barriers facing women researchers.
 
 ## Continuing Work Until Late in Life
 

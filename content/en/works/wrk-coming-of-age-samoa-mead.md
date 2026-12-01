@@ -4,6 +4,7 @@ id: "WRK-2119"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Coming of Age in Samoa: A Psychological Study of Primitive Youth for Western Civilisation"
 en: "Coming of Age in Samoa"
 crumb: "Mead · Psychological Anthropology"

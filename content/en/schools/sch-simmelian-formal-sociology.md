@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: formal
 sociological_paradigm: micro
 level: متوسط
+quality: "unverified"
 title: Simmelian Formal Sociology
 en: Simmelian Formal Sociology
 crumb: Sociology ← Formal Sociology

@@ -4,6 +4,7 @@ id: "ANT-13208"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Sororate"
 en: "Sororate"
 crumb: "Anthropology ← Sororate"

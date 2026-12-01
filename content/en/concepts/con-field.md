@@ -4,6 +4,7 @@ id: "SOC-14221"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Field: Structured Space and the Struggle for Position"
 en: "Field"
 crumb: "Sociology ← Field"

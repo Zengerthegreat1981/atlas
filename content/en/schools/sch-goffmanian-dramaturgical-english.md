@@ -6,6 +6,7 @@ part: sociology
 sociological_tradition: interactionist
 sociological_paradigm: micro
 level: متوسط
+quality: "unverified"
 title: Goffmanian Dramaturgical Sociology
 en: Goffmanian Dramaturgical Sociology
 crumb: Sociology ← Dramaturgy and Performance

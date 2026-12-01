@@ -4,6 +4,7 @@ id: "HST-0121"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Women and Gender in Ancient Historical Writing"
 en: "Women and Gender in Ancient Historical Writing"
 crumb: "Historiography ← Specialized Concepts ← Women and Gender in Ancient Historical Writing"
@@ -27,7 +28,7 @@ The ancient definition of history established by Thucydides, Polybius, and their
 
 When women appeared in classical historical narratives, their presence was rarely incidental; instead, historians deployed them to mark critical moral or political transitions:
 
-1. **Moral Exemplars (*Exempla*):** In Roman annalistic traditions, elite women frequently served as embodied moral symbols whose virtue or violation precipitated constitutional revolution. Livy used the rape and suicide of Lucretia (1.57–59) as the moral catalyst that mobilized the patriciate to overthrow the tyrannical Tarquin monarchy and establish the Roman Republic. Similarly, the attempted enslavement and murder of Verginia by the decemvir Appius Claudius (3.44–48) served as the ethical trigger for the restoration of the tribunate and plebeian rights. Later, figures like Cornelia, mother of the Gracchi, were celebrated as idealized embodiments of maternal austerity (*pudicitia*) and republican civic virtue.
+1. **Moral Exemplars (*Exempla*):** In Roman annalistic traditions, elite women frequently served as embodied moral symbols whose virtue or violation precipitated constitutional revolution. Livy used the rape and suicide of Lucretia (1.57–59) as the moral catalyst that mobilized the patriciate to overthrow the tyrannical Tarquin monarchy and establish the Roman Republic. Similarly, the attempt of the decemvir Appius Claudius to enslave Verginia, which led her father to kill her (3.44–48), served as the ethical trigger for the restoration of the tribunate and plebeian rights. Later, figures like Cornelia, mother of the Gracchi, were celebrated as idealized embodiments of maternal austerity (*pudicitia*) and republican civic virtue.
 2. **Dynastic and Imperial Scheming:** In Hellenistic and Roman imperial historiography, the shift from public civic assemblies to monarchical courts brought women into the center of power. In Tacitus, Suetonius, and Cassius Dio, imperial women—notably Livia, Messalina, the younger Agrippina, and the Severan empresses (Julia Domna, Julia Maesa)—are depicted as exercising formidable political power. However, Roman senatorial historians routinely framed female influence through hostile tropes of illegitimate ambition (*impotentia muliebris*), poison, and sexual manipulation, depicting female political agency as symptomatic of imperial despotism subverting senatorial male liberty.
 3. **Foreign Sovereigns and Barbaric Alterity:** Ancient historians often dramatized non-Greek and non-Roman queens as representations of exotic or dangerous foreign power. Herodotus featured formidable female rulers including Artemisia of Halicarnassus, who advised Xerxes at Salamis, and Queen Tomyris of the Massagetae, who defeated Cyrus the Great. Later Roman historians depicted Cleopatra VII of Egypt and Boudica of the Iceni as warrior queens whose active sovereignty stood in sharp, unsettling contrast to traditional Greco-Roman gender norms.
 

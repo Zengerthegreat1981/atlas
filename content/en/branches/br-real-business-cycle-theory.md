@@ -4,6 +4,7 @@ id: "BRN-1075"
 type: "تيار"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Real Business Cycle Theory: Technology Shocks as the Source of Fluctuation"
 en: "Real Business Cycle Theory: Technology Shocks as the Source of Fluctuation"
 crumb: "Political Economy ← Branches ← Real Business Cycle Theory"
@@ -39,6 +40,6 @@ Kydland and Prescott introduced a new quantitative method known as **calibration
 ## Sources
 
 - Kydland, Finn E., and Edward C. Prescott. "Time to Build and Aggregate Fluctuations." *Econometrica*, vol. 50, no. 6, 1982, pp. 1345–1370.
-- Long, John B., and Charles I. Plosser. "Real Business Cycles." *Journal of Political Economy*, vol. 91, no. 1, 1983, pp. 39–69.
+- Long, John B., Jr., and Charles I. Plosser. "Real Business Cycles." *Journal of Political Economy*, vol. 91, no. 1, 1983, pp. 39–69.
 - Prescott, Edward C. "Theory Ahead of Business-Cycle Measurement." *Federal Reserve Bank of Minneapolis Quarterly Review*, vol. 10, no. 4, 1986, pp. 9–22.
 - Summers, Lawrence H. "Some Skeptical Observations on Real Business Cycle Theory." *Federal Reserve Bank of Minneapolis Quarterly Review*, vol. 10, no. 4, 1986, pp. 23–27.

@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "exchange-rational-choice"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Exchange and Power in Social Life"
 en: "Exchange and Power in Social Life"
 author: "Peter Blau"
@@ -38,7 +39,7 @@ Blau then considers how power becomes legitimate authority when it is socially a
 
 ## Impact and Criticism
 
-The book influenced the sociology of organisations and later network approaches to power and exchange, notably Richard Emerson's power-dependence theory (1962) and the network exchange theory developed by Karen Cook and others. Blau later turned to a more formal structural theory in *Inequality and Heterogeneity* (1977), in which the distribution of populations across social positions shapes the probability of association.
+The book influenced the sociology of organisations and later network approaches to power and exchange, including the network exchange theory developed by Karen Cook and others. Richard Emerson's power-dependence theory (1962) preceded Blau's book. Blau later turned to a more formal structural theory in *Inequality and Heterogeneity* (1977), in which the distribution of populations across social positions shapes the probability of association.
 
 Critics have argued that the exchange framework applies an economic model to social life and neglects norms, values and symbolic meaning, and that it struggles to explain how macro structures arise from micro exchanges. Blau himself acknowledged the limits of reductionism by stressing emergent properties of social structures.
 

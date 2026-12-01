@@ -4,6 +4,7 @@ id: "DBT-12118"
 type: "جدل"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 title: "Documentation vs. Revitalization Priorities for Endangered Languages"
 en: "Documentation vs. Revitalization Priorities for Endangered Languages"
 crumb: "Linguistics ← Debates ← Documentation vs. Revitalization Priorities for Endangered Languages"
@@ -29,7 +30,7 @@ Proponents of giving priority to documentation argue that many languages endange
 
 ## The Revitalization Priority: A Language as a Living Right, Not an Archival Trace
 
-Proponents of giving priority to revitalization, most of whom are activists within the speaking communities themselves rather than outside researchers alone, argue that language is not merely archival material for scientific preservation but a living cultural and identity right of the community that speaks it. They argue that an exclusive focus on "documentation for archiving" can in practice become an implicit abandonment of the possibility of actually reviving the language. They cite the revival of Hebrew, from a language used mainly in writing and liturgy to a daily spoken language, and of Hawaiian, through immersion "language nest" schools, the Pūnana Leo, begun in 1983, as cases in which transmission was rebuilt. Both cases had unusual institutional support. Hebrew's shift was tied to immigration and state-building, and Hawaiian revitalization has produced many second-language users without restoring the language as the home language of the whole community. They are therefore weak guides to what a small field team can expect elsewhere.
+Proponents of giving priority to revitalization, most of whom are activists within the speaking communities themselves rather than outside researchers alone, argue that language is not merely archival material for scientific preservation but a living cultural and identity right of the community that speaks it. They argue that an exclusive focus on "documentation for archiving" can in practice become an implicit abandonment of the possibility of actually reviving the language. They cite the revival of Hebrew, from a language used mainly in writing and liturgy to a daily spoken language, and of Hawaiian, through immersion "language nest" schools, the Pūnana Leo, whose first preschool opened in 1984, as cases in which transmission was rebuilt. Both cases had unusual institutional support. Hebrew's shift was tied to immigration and state-building, and Hawaiian revitalization has produced many second-language users without restoring the language as the home language of the whole community. They are therefore weak guides to what a small field team can expect elsewhere.
 
 ## A Practical Rather Than Purely Theoretical Tension
 

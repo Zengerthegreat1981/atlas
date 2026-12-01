@@ -4,6 +4,7 @@ id: "CON-20396"
 type: "مفهوم"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "The Falling Rate of Profit"
 en: "The Falling Rate of Profit"
 crumb: "Political Economy ← Concepts ← The Falling Rate of Profit"
@@ -27,7 +28,7 @@ Marx builds this law on his concept of the **organic composition of capital**: t
 
 ## The basic logic of the law
 
-Since living labour — not machines — is for Marx the sole source of surplus value, a falling share of living labour in the total capital invested means, mathematically, that the ratio of surplus value to total invested capital (the rate of profit) tends to decline, even if the rate of exploitation of workers (the ratio of surplus value to wages) remains constant or rises.
+Since living labour — not machines — is for Marx the sole source of surplus value, a falling share of living labour in the total capital invested means, mathematically, that the ratio of surplus value to total invested capital (the rate of profit) tends to decline, if the rate of exploitation of workers (the ratio of surplus value to wages) remains constant. A sufficiently large rise in that rate can offset the effect.
 
 ## Counteracting factors and the crisis cycle
 

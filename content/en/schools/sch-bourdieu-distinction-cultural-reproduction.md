@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "structuralist-poststructuralist"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Bourdieu's Distinction & Cultural Reproduction"
 en: "Bourdieu's Distinction & Cultural Reproduction"
 crumb: "Sociology ← Schools ← Bourdieu's Distinction & Cultural Reproduction"
@@ -33,7 +34,7 @@ The "sociology of distinction and cultural reproduction" is the empirical and th
 
 ## Historical Context
 
-In this project Bourdieu relied on survey questionnaires conducted in France in the 1960s and early 1970s, covering a little over a thousand respondents about their cultural tastes, together with other statistical sources and observation, and whose results were published in his central book *Distinction: A Social Critique of the Judgement of Taste* (La Distinction: Critique sociale du jugement, 1979). This work followed up his earlier project on education, begun with the sociologist Jean-Claude Passeron in two books: *The Inheritors: French Students and Their Relation to Culture* (Les Héritiers, 1964) and then *Reproduction in Education, Society and Culture* (La Reproduction: Éléments pour une théorie du système d'enseignement, 1970). It arose in a French context that had seen a great expansion of university education after the Second World War, in which the question "does education achieve equality of opportunity?" was posed with renewed political urgency.
+In this project Bourdieu relied on survey questionnaires conducted in France from 1963 to 1968, covering a little over a thousand respondents about their cultural tastes, together with other statistical sources and observation, and whose results were published in his central book *Distinction: A Social Critique of the Judgement of Taste* (La Distinction: Critique sociale du jugement, 1979). This work followed up his earlier project on education, begun with the sociologist Jean-Claude Passeron in two books: *The Inheritors: French Students and Their Relations to Culture* (Les Héritiers, 1964) and then *Reproduction in Education, Society and Culture* (La Reproduction: Éléments pour une théorie du système d'enseignement, 1970). It arose in a French context that had seen a great expansion of university education after the Second World War, in which the question "does education achieve equality of opportunity?" was posed with renewed political urgency.
 
 ## Main Ideas or Method
 

@@ -4,6 +4,7 @@ id: "ANT-13243"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Epistemology"
 en: "Epistemology"
 crumb: "Anthropology ← Epistemology"

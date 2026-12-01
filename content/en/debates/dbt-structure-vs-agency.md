@@ -4,6 +4,7 @@ id: SOC-14490
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Structure versus Agency
 en: Structure versus Agency
 crumb: Sociology ← Structure versus Agency

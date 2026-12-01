@@ -4,6 +4,7 @@ id: SOC-14237
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Secondary Group
 en: Secondary Group
 crumb: Sociology ← Secondary Group

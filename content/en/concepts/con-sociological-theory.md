@@ -4,6 +4,7 @@ id: SOC-14250
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociological Theory
 en: Sociological Theory
 crumb: Sociology ← Sociological Theory

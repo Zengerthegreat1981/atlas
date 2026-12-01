@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "Since 1976 (Italy)"
 methodological_school: "Microhistory (Microstoria)"
 level: "متقدم"
+quality: "unverified"
 title: "Italian Microhistory (Ginzburg, Levi)"
 en: "Italian Microhistory (Ginzburg, Levi)"
 crumb: "Historiography ← Schools ← Italian Microhistory (Ginzburg, Levi)"
@@ -34,7 +35,7 @@ Rather than deducing individual behavior from broad demographic or socio-economi
 The school's methodological framework rests on three interrelated concepts:
 - **The "Exceptional Normal" (*L'eccezionale normale*)**: Coined by Edoardo Grendi, this principle posits that an exceptional document—such as an Inquisition trial record, an unusual land dispute, or a defamation lawsuit—does not represent a meaningless anomaly. Because deviant or conflicting behavior compelled institutions to record everyday assumptions that usually went unwritten, the exceptional case functions as an intense magnifying glass revealing the underlying cultural and normative boundaries of the society.
 - **The Evidential Paradigm (*Paradigma indiziario*)**: Elaborated by Carlo Ginzburg in the essay "Clues: Roots of an Evidential Paradigm" (1979; collected in *Clues, Myths, and the Historical Method*, 1989), this epistemological model links the historian's method to that of the medical diagnostician, the art connoisseur (Giovanni Morelli), and the detective. The historian deciphers reality through minute, marginal clues, slips of the tongue, and textual fissures that escape official censorship.
-- **Micro-Scale Agency and Social Networks**: As shown by Giovanni Levi in *Inherited Power* (*L'eredità immateriale*, 1985)—a study of an exorcist and land transactions in seventeenth-century Piedmont—historical actors are not passive automatons mechanically executing structural rules. Even under repressive political or feudal constraints, individuals navigate competing legal jurisdictions, deploy kinship networks, and exploit institutional fissures to carve out significant margins of freedom (*spazi di libertà*).
+- **Micro-Scale Agency and Social Networks**: As shown by Giovanni Levi in *Inheriting Power* (*L'eredità immateriale*, 1985)—a study of an exorcist and land transactions in seventeenth-century Piedmont—historical actors are not passive automatons mechanically executing structural rules. Even under repressive political or feudal constraints, individuals navigate competing legal jurisdictions, deploy kinship networks, and exploit institutional fissures to carve out significant margins of freedom (*spazi di libertà*).
 
 ## Canonical Works
 
@@ -54,5 +55,5 @@ Microhistory transformed historical writing by making the research process part 
 
 - Ginzburg, Carlo. *The Cheese and the Worms: The Cosmos of a Sixteenth-Century Miller*. Translated by John and Anne Tedeschi. Johns Hopkins University Press, 1980 (Italian original 1976).
 - Ginzburg, Carlo. *Clues, Myths, and the Historical Method*. Translated by John and Anne Tedeschi. Johns Hopkins University Press, 1989.
-- Levi, Giovanni. *Inherited Power: The Story of an Exorcist in Early Modern Piedmont*. Translated by Lydia G. Cochrane. University of Chicago Press, 1988 (Italian original 1985).
+- Levi, Giovanni. *Inheriting Power: The Story of an Exorcist*. Translated by Lydia G. Cochrane. University of Chicago Press, 1988 (Italian original 1985).
 - Muir, Edward, and Guido Ruggiero, eds. *Microhistory and the Lost Peoples of Europe*. Johns Hopkins University Press, 1991.

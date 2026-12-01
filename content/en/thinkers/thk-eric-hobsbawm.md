@@ -4,11 +4,12 @@ id: "THK-12638"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Eric John Ernest Hobsbawm"
 en: "Eric Hobsbawm"
 crumb: "Historiography ← Thinkers ← Eric Hobsbawm"
 dates: "1917–2012"
-birth_country: "Britain"
+birth_country: "Egypt"
 active_start: 1948
 active_end: 2012
 edges: []

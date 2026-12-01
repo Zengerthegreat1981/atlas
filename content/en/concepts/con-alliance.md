@@ -4,6 +4,7 @@ id: "ANT-13123"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Alliance"
 en: "Alliance"
 crumb: "Anthropology ← Alliance"

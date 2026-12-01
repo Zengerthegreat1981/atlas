@@ -4,6 +4,7 @@ id: "THK-9500"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Leopold von Ranke"
 en: "Leopold von Ranke"
 crumb: "Historiography ← Thinkers ← Leopold von Ranke"
@@ -40,7 +41,7 @@ In France, the methodical school of Gabriel Monod, Charles-Victor Langlois, and 
 
 - *Geschichten der romanischen und germanischen Völker von 1494 bis 1514* (1824).
 - *Fürsten und Völker von Süd-Europa im sechszehnten und siebzehnten Jahrhundert* (1827).
-- *Die römischen Päpste in den letzten vier Jahrhunderten* (The History of the Popes, 3 vols., 1834–1836).
+- *Die römischen Päpste, ihre Kirche und ihr Staat im sechszehnten und siebzehnten Jahrhundert* (The History of the Popes, 3 vols., 1834–1836; later edition titled *Die römischen Päpste in den letzten vier Jahrhunderten*, 1874).
 - *Deutsche Geschichte im Zeitalter der Reformation* (History of the Reformation in Germany, 6 vols., 1839–1847).
 - *Französische Geschichte, vornehmlich im sechzehnten und siebzehnten Jahrhundert* (5 vols., 1852–1861).
 

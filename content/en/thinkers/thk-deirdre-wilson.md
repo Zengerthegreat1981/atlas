@@ -4,6 +4,7 @@ id: "THK-9914"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "pragmatics"
 cultural_origin: "anglo-european"
 title: "Deirdre Wilson"
@@ -47,7 +48,7 @@ Wilson and Sperber criticized Paul Grice's traditional system (built on the Coop
 
 ## The Cognitive and Communicative Principles of Relevance
 
-The theory distinguishes between two principles: the "cognitive principle of relevance" (every human cognitive process tends spontaneously toward maximal relevance) and the "communicative principle of relevance" (every act of ostensive communication carries a guarantee that it is relevant enough to deserve the addressee's attention). This precise distinction makes it possible to explain how the addressee spontaneously concludes that the speaker intended a particular implicit meaning (and not some other logically possible meaning), without assuming a slow, conscious reasoning process each time; the inference is assumed to be fast and largely automatic.
+The theory distinguishes between two principles: the "cognitive principle of relevance" (human cognition tends toward the maximization of relevance) and the "communicative principle of relevance" (every act of ostensive communication communicates a presumption of optimal relevance). This precise distinction makes it possible to explain how the addressee spontaneously concludes that the speaker intended a particular implicit meaning (and not some other logically possible meaning), without assuming a slow, conscious reasoning process each time; the inference is assumed to be fast and largely automatic.
 
 ## Continuing Research
 

@@ -4,6 +4,7 @@ id: "SCH-13233"
 type: "مدرسة"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Classical Political Economy"
 en: "Classical Political Economy"
 crumb: "Political Economy ← Schools ← Classical Political Economy"
@@ -46,7 +47,7 @@ Some historians of economic thought have noted a resemblance between Smith's ide
 
 ## Decline before the Marginal Revolution
 
-By 1870, Jevons, Menger and Walras had begun replacing the concept of labour value with the concept of **marginal utility**, shifting the focus of analysis from labour and classes to the decisions of the individual consumer. Yet the school's legacy — particularly Ricardo's theory of comparative advantage and its theory of class distribution — remained a basic reference on which neoclassical economics was built on one side and Marxist critique on the other; both resumed the same question from different angles.
+In the 1870s, Jevons, Menger and Walras began replacing the concept of labour value with the concept of **marginal utility**, shifting the focus of analysis from labour and classes to the decisions of the individual consumer. Yet the school's legacy — particularly Ricardo's theory of comparative advantage and its theory of class distribution — remained a basic reference on which neoclassical economics was built on one side and Marxist critique on the other; both resumed the same question from different angles.
 
 ## Methodology: natural laws and economic liberty
 

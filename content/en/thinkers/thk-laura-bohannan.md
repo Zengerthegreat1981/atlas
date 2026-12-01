@@ -4,6 +4,7 @@ id: "ANT-13076"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Laura Bohannan"
 en: "Laura Bohannan"
 crumb: "Anthropology ← Economic Anthropology ← Laura Bohannan"

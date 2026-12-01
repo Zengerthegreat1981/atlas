@@ -4,6 +4,7 @@ id: STU-0020
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Boas's Ethnographic Methods and Fieldwork Practice
 en: Boas's Ethnographic Methods – Language Study and Fieldwork Practice
 ar: طرق بواس الإثنوغرافية - تطوير تعلم اللغة وممارسة العمل الميداني

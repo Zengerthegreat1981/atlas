@@ -4,6 +4,7 @@ id: STU-0014
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Balinese Theater and Aesthetic Performance
 en: Balinese Theater and Aesthetic Performance – Geertz on Ritual Drama and Meaning
 ar: المسرح الباليني والأداء الجمالي - دراسة غيرتس للدراما الطقسية والمعنى

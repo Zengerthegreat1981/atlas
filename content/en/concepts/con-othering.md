@@ -4,6 +4,7 @@ id: "ANT-13309"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Othering"
 en: "Othering"
 crumb: "Anthropology ← Othering"

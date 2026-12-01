@@ -4,6 +4,7 @@ id: "ANT-13236"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultivation Practices"
 en: "Cultivation Practices"
 crumb: "Anthropology ← Cultivation Practices"

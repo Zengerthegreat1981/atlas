@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "marxian-conflict"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Tilly & Tarrow's Contentious Politics & Social Movements"
 en: "Tilly & Tarrow's Contentious Politics & Social Movements"
 crumb: "Sociology ← Schools ← Tilly & Tarrow's Contentious Politics & Social Movements"
@@ -52,4 +53,4 @@ This framework offered general analytical tools that influenced the study of soc
 - McAdam, Doug, Sidney Tarrow, and Charles Tilly. *Dynamics of Contention*. Cambridge University Press, 2001.
 - McCarthy, John D., and Mayer N. Zald. "Resource Mobilization and Social Movements: A Partial Theory." *American Journal of Sociology*, vol. 82, no. 6, 1977, pp. 1212–1241.
 - Eisinger, Peter K. "The Conditions of Protest Behavior in American Cities." *American Political Science Review*, vol. 67, no. 1, 1973, pp. 11–28.
-- Tarrow, Sidney. *Power in Movement: Social Movements and Contentious Politics*. Cambridge University Press, 1994.
+- Tarrow, Sidney. *Power in Movement: Social Movements, Collective Action and Politics*. Cambridge University Press, 1994.

@@ -4,6 +4,7 @@ id: "ANT-13266"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Tiwi of North Australia"
 en: "The Tiwi of North Australia"
 crumb: "Anthropology ← Works ← The Tiwi of North Australia"

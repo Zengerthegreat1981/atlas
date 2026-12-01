@@ -4,6 +4,7 @@ id: STU-0006
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: African Political Systems
 en: African Political Systems – Evans-Pritchard and Fortes on Nuer and Tallensi
 ar: الأنظمة السياسية الأفريقية - دراسة إيفانز-بريتشارد وفورتس للنور والتاليينسي

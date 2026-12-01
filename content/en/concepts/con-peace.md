@@ -4,6 +4,7 @@ id: "ANT-13125"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Peace"
 en: "Peace"
 crumb: "Anthropology ← Peace"
@@ -22,7 +23,7 @@ Peace is commonly understood as the absence of war and violence, but anthropolog
 
 ## Definition
 
-Peace researchers distinguish between negative peace and positive peace, a distinction introduced by Johan Galtung in 1969. Negative peace is the absence of direct violence: no war, no killing, no physical assault. Positive peace is the absence of structural violence — the social arrangements, such as extreme inequality, discrimination, and exclusion, that harm people without any single person raising a hand. A society can be at negative peace while still suffering deep injustice. Anthropologists add a further dimension: peace as a lived, everyday practice. In many societies, peace is not a state that is achieved once and for all but a relationship that must be continually maintained through greetings, gift-giving, feasting, and the careful avoidance of insult. Peace can also be understood as a value: some societies, such as the Semai of Malaysia, place a strong cultural emphasis on nonviolence, restraint, and the avoidance of conflict, while others valorise martial honour.
+Peace researchers distinguish between negative peace and positive peace, a distinction set out in a 1964 editorial in the *Journal of Peace Research*, generally attributed to Johan Galtung, and developed in his 1969 essay on violence. Negative peace is the absence of direct violence: no war, no killing, no physical assault. Positive peace is the absence of structural violence — the social arrangements, such as extreme inequality, discrimination, and exclusion, that harm people without any single person raising a hand. A society can be at negative peace while still suffering deep injustice. Anthropologists add a further dimension: peace as a lived, everyday practice. In many societies, peace is not a state that is achieved once and for all but a relationship that must be continually maintained through greetings, gift-giving, feasting, and the careful avoidance of insult. Peace can also be understood as a value: some societies, such as the Semai of Malaysia, place a strong cultural emphasis on nonviolence, restraint, and the avoidance of conflict, while others valorise martial honour.
 
 ## Origins and Development
 

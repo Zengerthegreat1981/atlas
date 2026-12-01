@@ -4,6 +4,7 @@ id: "SCH-9221"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "lexicon"
 cultural_origin: "anglo-european"
 title: "Corpus Linguistics"
@@ -57,5 +58,5 @@ Alongside the large general corpora, specialized corpora have been developed for
 - Sinclair, John (1991). *Corpus, Concordance, Collocation*. Oxford University Press.
 - Biber, Douglas; Conrad, Susan; Reppen, Randi (1998). *Corpus Linguistics: Investigating Language Structure and Use*. Cambridge University Press.
 - Hoey, Michael (2005). *Lexical Priming: A New Theory of Words and Language*. Routledge.
-- Francis, W. Nelson, & Kučera, Henry (1967). *Computational Analysis of Present-Day American English*. Brown University Press.
+- Kučera, Henry, & Francis, W. Nelson (1967). *Computational Analysis of Present-Day American English*. Brown University Press.
 - Louw, Bill (1993). "Irony in the Text or Insincerity in the Writer? The Diagnostic Potential of Semantic Prosodies." In *Text and Technology*, eds. Baker, Francis & Tognini-Bonelli. John Benjamins.

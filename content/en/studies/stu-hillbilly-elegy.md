@@ -4,6 +4,7 @@ id: SOC-14478
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Hillbilly Elegy
 en: Hillbilly Elegy
 crumb: Sociology ← Hillbilly Elegy

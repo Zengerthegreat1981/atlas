@@ -4,6 +4,7 @@ id: THK-2344
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Michel Foucault
 en: Michel Foucault
 crumb: "Sociology ← Michel Foucault"

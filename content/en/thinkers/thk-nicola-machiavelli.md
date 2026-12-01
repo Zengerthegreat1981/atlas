@@ -4,6 +4,7 @@ id: "THK-12682"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Niccolò Machiavelli: The Political Historian"
 en: "Niccolò Machiavelli: The Political Historian"
 crumb: "Historiography ← Thinkers ← Niccolò Machiavelli: The Political Historian"
@@ -27,7 +28,7 @@ Niccolò Machiavelli (1469–1527) was a Florentine political theorist, diplomat
 
 ## Historical and Political Context
 
-From 1498 to 1512, Machiavelli served as Second Chancellor and Secretary to the Ten of War (*Dieci di Balìa*) of the restored Florentine Republic under Piero Soderini, undertaking high-level diplomatic missions across Italy, France, and Germany. The restoration of Medici rule in 1512 abruptly ended his diplomatic career. Deposed from office, imprisoned, and tortured under suspicion of conspiracy, Machiavelli was exiled to his estate at Sant'Andrea in Percussina. 
+From 1498 to 1512, Machiavelli served as Second Chancellor and Secretary to the Ten of War (*Dieci di Balìa*) of the restored Florentine Republic, serving under Piero Soderini after his election in 1502 and undertaking high-level diplomatic missions across Italy, France, and Germany. The restoration of Medici rule in 1512 abruptly ended his diplomatic career. Deposed from office, imprisoned, and tortured under suspicion of conspiracy, Machiavelli was exiled to his estate at Sant'Andrea in Percussina. 
 
 In November 1520, through the patronage of Cardinal Giulio de' Medici (later Pope Clement VII) and the *Studio Fiorentino*, Machiavelli received an official commission to write a comprehensive history of Florence. He presented the completed eight books of the *Florentine Histories* to Pope Clement VII in Rome in May 1525.
 
@@ -48,4 +49,4 @@ In this major work of political historiography, Machiavelli utilized the first t
 - Machiavelli, Niccolò. *Discourses on Livy*. Translated by Harvey C. Mansfield and Nathan Tarcov. University of Chicago Press, 1996.
 - Machiavelli, Niccolò. *Florentine Histories*. Translated by Laura F. Banfield and Harvey C. Mansfield. Princeton University Press, 1988.
 - Pocock, J. G. A. *The Machiavellian Moment: Florentine Political Thought and the Atlantic Republican Tradition*. Princeton University Press, 1975.
-- Skinner, Quentin. *Machiavelli: A Very Short Introduction*. Oxford University Press, 1981; 2nd ed. 2000.
+- Skinner, Quentin. *Machiavelli*. Oxford University Press, 1981; revised as *Machiavelli: A Very Short Introduction*, 2000; 2nd ed. 2019.

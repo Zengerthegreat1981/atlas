@@ -4,6 +4,7 @@ id: "ANT-13325"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Resistance Movements"
 en: "Resistance Movements"
 crumb: "Anthropology ← Resistance Movements"
@@ -40,7 +41,7 @@ Critics caution against romanticising resistance. Not all opposition to power is
 ## Sources
 
 - Antonio Gramsci — *Prison Notebooks*, 1929–1935.
-- Frantz Fanon — *Les Damnés de la terre*, François Maspero, 1961 (English translation: *The Wretched of the Earth*, 1963).
+- Frantz Fanon — *Les Damnés de la terre*, François Maspero, 1961 (English translation by Constance Farrington: *The Damned*, 1963; published as *The Wretched of the Earth* in 1965).
 - Gene Sharp — *The Politics of Nonviolent Action*, Porter Sargent, 1973.
 - James C. Scott — *Weapons of the Weak: Everyday Forms of Peasant Resistance*, Yale University Press, 1985.
 - James C. Scott — *Domination and the Arts of Resistance*, Yale University Press, 1990.

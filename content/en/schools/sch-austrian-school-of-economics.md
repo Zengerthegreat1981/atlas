@@ -4,6 +4,7 @@ id: "SCH-13257"
 type: "مدرسة"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Austrian School of Economics"
 en: "Austrian School of Economics"
 crumb: "Political Economy ← Schools ← Austrian School of Economics"
@@ -56,7 +57,7 @@ The school saw a notable revival in the 1970s, marked by Hayek's share of the 19
 
 ## Subjective method and real time
 
-Methodologically, the Austrian School is distinguished by its rejection of formal mathematical modelling and of the assumption of static general equilibrium. It insists that the economy is a dynamic process unfolding in real time through individual entrepreneurial actions that discover profit opportunities previously unknown. This is what set it methodologically apart even from other neoclassical schools that shared its belief in market mechanisms.
+Methodologically, the Austrian School is distinguished by its criticism of formal mathematical modelling and of reliance on static general equilibrium. It insists that the economy is a dynamic process unfolding in real time through individual entrepreneurial actions that discover profit opportunities previously unknown. This is what set it methodologically apart even from other neoclassical schools that shared its belief in market mechanisms.
 
 ## Criticism from the mainstream
 

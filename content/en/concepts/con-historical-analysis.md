@@ -4,6 +4,7 @@ id: SOC-14282
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Historical Analysis
 en: Historical Analysis
 crumb: Sociology ← Historical Analysis

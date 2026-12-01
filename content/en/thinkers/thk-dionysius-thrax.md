@@ -4,6 +4,7 @@ id: "THK-11664"
 type: "مفكر"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "morphology"
 cultural_origin: "anglo-european"
 title: "Dionysius Thrax"
@@ -26,7 +27,7 @@ A Greek grammarian (c. 170–c. 90 BCE), a pupil of Aristarchus of Samothrace wh
 
 ## The classification of the eight parts of speech
 
-Dionysius divided words into eight basic parts: the noun, the verb, the participle, the article, the pronoun, the preposition, the adverb and the conjunction. This eightfold classification, with minor later modifications (such as separating the adjective from the noun in some traditions), became the normative framework inherited through Latin grammar by most European languages, and it is still taught in school grammar curricula today.
+The grammar attributed to Dionysius divides words into eight basic parts: the noun, the verb, the participle, the article, the pronoun, the preposition, the adverb and the conjunction. This eightfold classification, with minor later modifications (such as separating the adjective from the noun in some traditions), became the normative framework inherited through Latin grammar by most European languages, and it is still taught in school grammar curricula today.
 
 ## Precise descriptive method
 

@@ -4,6 +4,7 @@ id: "SCH-9243"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "other"
 title: "Arabic Rhetorical Sciences"
@@ -40,7 +41,7 @@ These sciences began from the analytical vision of ʿAbd al-Qāhir al-Jurjānī 
 
 ## Al-Jurjānī's theory of naẓm in more detail
 
-More than a century before al-Sakkākī, ʿAbd al-Qāhir al-Jurjānī (d. 471 AH / 1078 CE, though 474 AH is also reported) argued in *Dalāʾil al-Iʿjāz* that the rhetorical inimitability of the Qur'an, and eloquence more generally, lie not in the beauty of isolated words but in *naẓm*: the arrangement of words according to grammatical meanings such as fronting and postponement, definiteness and indefiniteness, separation and conjunction, and emphasis. On this account, rhetorical effect comes from grammatical relations among words. Scholars such as Margaret Larkin and Kamal Abu Deeb have studied the theory in relation to later discussions of structure and meaning, while warning against reading it as a modern semantic theory.
+More than a century before al-Sakkākī, ʿAbd al-Qāhir al-Jurjānī (d. 471 AH / 1078 CE, though 474 AH is also reported) argued in *Dalāʾil al-Iʿjāz* that the rhetorical inimitability of the Qur'an, and eloquence more generally, lie not in the beauty of isolated words but in *naẓm*: the arrangement of words according to grammatical meanings such as fronting and postponement, definiteness and indefiniteness, separation and conjunction, and emphasis. On this account, rhetorical effect comes from grammatical relations among words. Scholars such as Margaret Larkin and Kamal Abu Deeb have studied the theory from different angles: Abu Deeb sought to bring it into conversation with Western discourses on language, while Larkin placed it within eleventh-century debates on theology and language.
 
 ## Ibn al-Athīr and the competition between two schools
 

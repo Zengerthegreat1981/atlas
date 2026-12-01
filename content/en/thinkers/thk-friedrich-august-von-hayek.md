@@ -4,6 +4,7 @@ id: "THK-20483"
 type: "مفكر"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Friedrich August von Hayek"
 en: "Friedrich August von Hayek"
 crumb: "Political Economy ← Thinkers ← Friedrich August von Hayek"
@@ -30,7 +31,7 @@ gaps: []
 
 ## From Vienna to London
 
-Hayek was born in Vienna in 1899, where he studied law and economics under Friedrich von Wieser, and joined the intellectual circle around Ludwig von Mises. In 1931 he moved to the London School of Economics at the invitation of Lionel Robbins, where he debated monetary theory and the business cycle with John Maynard Keynes. In 1950 he joined the University of Chicago's Committee on Social Thought (not its economics department). He then held chairs at the University of Freiburg (1962) and the University of Salzburg (1969).
+Hayek was born in Vienna in 1899, where he studied law and economics under Friedrich von Wieser, and joined the intellectual circle around Ludwig von Mises. In 1931 he moved to the London School of Economics at the invitation of Lionel Robbins, where he debated monetary theory and the business cycle with John Maynard Keynes. In 1950 he joined the University of Chicago's Committee on Social Thought (not its economics department). He then held a chair at the University of Freiburg (1962) and an honorary professorship at the University of Salzburg (1969).
 
 ## The Austrian Theory of the Business Cycle
 

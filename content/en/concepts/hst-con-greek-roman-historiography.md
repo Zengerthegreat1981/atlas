@@ -4,6 +4,7 @@ id: "HST-0053"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Greek vs. Roman Historiography"
 en: "Greek vs. Roman Historiography"
 crumb: "Historiography ← Concepts ← Greek vs. Roman Historiography"
@@ -25,7 +26,7 @@ Greek historiography originated as *historia*—an empirical, personal inquiry c
 
 ## Historical Context and Structural Evolution
 
-Greek historical writing emerged in the fifth century BCE with Herodotus of Halicarnassus and Thucydides of Athens. Because Greek city-states had no equivalent of Rome's pontifical chronicle, Greek historians prioritized contemporary or near-contemporary events where living witnesses could be interrogated. Thucydides established a rigorous standard of political and military analysis, stripping narrative of supernatural causation and focusing on the enduring mechanics of human nature (*to anthropinon*). Hellenistic historians, notably Polybius (c. 200–c. 118 BCE), expanded this framework to universal history, using pragmatic history (*pragmatike historia*) to explain how Rome conquered the Mediterranean world in less than fifty-three years.
+Greek historical writing emerged in the fifth century BCE with Herodotus of Halicarnassus and Thucydides of Athens. Because Greek city-states had no equivalent of Rome's pontifical chronicle, Greek historians prioritized contemporary or near-contemporary events where living witnesses could be interrogated. Thucydides established a rigorous standard of political and military analysis, stripping narrative of supernatural causation and focusing on the enduring mechanics of human nature (*to anthropinon*). Hellenistic historians, notably Polybius (c. 200–c. 118 BCE), expanded this framework to universal history, using pragmatic history (*pragmatike historia*) to explain how Rome brought nearly the whole inhabited world under its rule in less than fifty-three years, as Polybius characterized it.
 
 Roman historiography arose in the late third century BCE amidst Rome's emergence as an imperial power during the Second Punic War. The earliest Roman historians, the "senatorial annalists" such as Quintus Fabius Pictor, wrote in Greek to justify Roman policies to the Hellenistic world. Cato the Elder (234–149 BCE) subsequently wrote the first history in Latin prose, the *Origines*, deliberately omitting the names of individual commanders to emphasize collective Roman virtue over individual glory. Roman historical writing adopted the annalistic format—organizing events strictly year by year according to consular terms—traditionally traced to the pontifical chronicle.
 

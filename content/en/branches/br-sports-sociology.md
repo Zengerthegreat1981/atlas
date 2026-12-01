@@ -4,6 +4,7 @@ id: SOC-14416
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sports Sociology
 en: Sports Sociology
 crumb: Sociology ← Branches ← Sports Sociology

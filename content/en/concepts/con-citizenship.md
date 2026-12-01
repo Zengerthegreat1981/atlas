@@ -4,6 +4,7 @@ id: "ANT-13295"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Citizenship: Membership, Rights, and Belonging"
 en: "Citizenship"
 crumb: "Anthropology ← Core Concepts ← Citizenship"

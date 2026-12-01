@@ -4,6 +4,7 @@ id: "CON-18128"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Disability Anthropology"
 en: "Disability Anthropology"
 crumb: "Anthropology ← Schools ← Disability Anthropology"

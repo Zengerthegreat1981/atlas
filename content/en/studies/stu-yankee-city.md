@@ -4,6 +4,7 @@ id: SOC-14463
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Yankee City
 en: Yankee City
 crumb: Sociology ← Yankee City
@@ -21,7 +22,7 @@ Warner (1898–1970) was an American anthropologist and sociologist who had stud
 
 ## Method
 
-The method was ethnography on a very large scale. Warner's team collected census and tax data, interviewed residents in every occupational and ethnic group, observed church services, lodge meetings, factory routines, and funerals, and recorded the symbolic life of the town — its Memorial Day ceremonies, its gossip, and its status rituals. The team also studied the town's ethnic communities, its factory, and its class system, and the five volumes reflect that division of labour: *The Social Life of a Modern Community* (1941, with Paul S. Lunt), *The Status System of a Modern Community* (1942), *The Social Systems of American Ethnic Groups* (1945), *The Social System of a Modern Factory* (1947), and *The Living and the Dead: A Study in the Symbolic Life of Americans* (1959).
+The method was ethnography on a very large scale. Warner's team collected census and tax data, interviewed residents in every occupational and ethnic group, observed church services, lodge meetings, factory routines, and funerals, and recorded the symbolic life of the town — its Memorial Day ceremonies, its gossip, and its status rituals. The team also studied the town's ethnic communities, its factory, and its class system, and the five volumes reflect that division of labour: *The Social Life of a Modern Community* (1941, with Paul S. Lunt), *The Status System of a Modern Community* (1942), *The Social Systems of American Ethnic Groups* (1945), *The Social System of the Modern Factory* (1947), and *The Living and the Dead: A Study in the Symbolic Life of Americans* (1959).
 
 Warner's method was functionalist. Following Radcliffe-Brown, he treated the community as a system of interlocking institutions, each of which contributed to the maintenance of the whole, and he paid particular attention to the symbolic and ritual dimensions of social life — the ways in which status was displayed, deference was shown, and membership in the community was marked. The team combined interviews and observation with extensive statistical classification, and Warner insisted that a factory, a church, and a Memorial Day parade could only be understood as parts of a single system.
 
@@ -42,7 +43,7 @@ The study has also been criticised. Some scholars argued that Warner's functiona
 - Warner, W. Lloyd, and Paul S. Lunt. *The Social Life of a Modern Community*. Yale University Press, 1941.
 - Warner, W. Lloyd, and Paul S. Lunt. *The Status System of a Modern Community*. Yale University Press, 1942.
 - Warner, W. Lloyd, and Leo Srole. *The Social Systems of American Ethnic Groups*. Yale University Press, 1945.
-- Warner, W. Lloyd, and J. O. Low. *The Social System of a Modern Factory*. Yale University Press, 1947.
+- Warner, W. Lloyd, and J. O. Low. *The Social System of the Modern Factory*. Yale University Press, 1947.
 - Warner, W. Lloyd. *The Living and the Dead: A Study in the Symbolic Life of Americans*. Yale University Press, 1959.
 - Davis, Allison, Burleigh B. Gardner, and Mary R. Gardner. *Deep South: A Social Anthropological Study of Caste and Class*. University of Chicago Press, 1941.
 - Hollingshead, August B. *Elmtown's Youth: The Impact of Social Classes on Adolescents*. Wiley, 1949.

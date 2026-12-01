@@ -4,6 +4,7 @@ id: "ANT-13329"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Revolution: The Overthrow of a Social Order"
 en: "Revolution"
 crumb: "Anthropology ← Core Concepts ← Revolution"

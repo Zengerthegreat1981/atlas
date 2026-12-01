@@ -6,6 +6,7 @@ part: "historiography"
 author_slug: "thk-berossus-historian"
 author_name: "Berossus"
 level: "متقدم"
+quality: "unverified"
 title: "Babyloniaca"
 en: "Babyloniaca"
 crumb: "Historiography ← Works ← Babyloniaca"
@@ -27,7 +28,7 @@ gaps: []
 
 ## Definition
 
-The ***Babyloniaca*** (also known as the *Babylonian History* or *Chaldaica*) was an ancient historical work written in Greek by **Berossus** (active early third century BCE), a native Babylonian priest of Bel-Marduk. Composed around 281 BCE and dedicated to the Seleucid monarch Antiochus I Soter, the three-volume work aimed to present the comprehensive history, cosmology, and king lists of Mesopotamia to the Greek-speaking Hellenistic world. Although the original text is completely lost, substantial fragments and summaries have survived through indirect quotations preserved by Jewish, Christian, and pagan authors, making it a critical bridge between native cuneiform archives and Greek historiography.
+The ***Babyloniaca*** (also known as the *Babylonian History* or *Chaldaica*) was an ancient historical work written in Greek by **Berossus** (active early third century BCE), a native Babylonian priest of Bel-Marduk. Probably composed around 281 BCE and dedicated to the Seleucid monarch Antiochus I Soter, though a later date and dedication to Antiochus II have also been proposed, the three-volume work aimed to present the comprehensive history, cosmology, and king lists of Mesopotamia to the Greek-speaking Hellenistic world. Although the original text is completely lost, substantial fragments and summaries have survived through indirect quotations preserved by Jewish, Christian, and pagan authors, making it a critical bridge between native cuneiform archives and Greek historiography.
 
 ## Historical and Cultural Context
 

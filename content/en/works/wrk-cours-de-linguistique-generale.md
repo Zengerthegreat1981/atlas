@@ -5,6 +5,7 @@ type: "عمل / كتاب"
 register: "academic"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Course in General Linguistics"
@@ -41,7 +42,7 @@ Unlike most other foundational works, Saussure did not write this text himself n
 
 ## Central Concepts in Detail
 
-The theoretical system of the book rests on the principle that language is a system of signs, that each linguistic sign consists of a "signifier" (the acoustic or written image) and a "signified" (the mental concept), and that the relation between them is purely arbitrary rather than natural (there is no necessary link between the sequence of sounds "t-r-e-e" and the concept of a tree). The book also distinguishes between syntagmatic relations, which link the elements that follow one another linearly in the speech chain, and associative relations, which group elements that can be substituted for one another in a single position (later called "paradigmatic" by Hjelmslev and others). This distinction became fundamental to every subsequent structural analysis, both in linguistics and in other fields influenced by the structural method, such as anthropology (Lévi-Strauss) and psychoanalysis (Lacan).
+The theoretical system of the book rests on the principle that language is a system of signs, that each linguistic sign consists of a "signifier" (the acoustic image) and a "signified" (the mental concept), and that the relation between them is purely arbitrary rather than natural (there is no necessary link between the sequence of sounds "t-r-e-e" and the concept of a tree). The book also distinguishes between syntagmatic relations, which link the elements that follow one another linearly in the speech chain, and associative relations, which group elements that can be substituted for one another in a single position (later called "paradigmatic" by Hjelmslev and others). This distinction became fundamental to every subsequent structural analysis, both in linguistics and in other fields influenced by the structural method, such as anthropology (Lévi-Strauss) and psychoanalysis (Lacan).
 
 ## Synchrony and Diachrony
 
@@ -57,7 +58,7 @@ Another central distinction in the book is between "language" (*la langue*), the
 
 ## Arabic translations
 
-The *Cours* has circulated in Arabic chiefly through *Durūs fī al-alsuniyya al-ʿāmma* (Tunis: al-Dār al-ʿArabiyya lil-Kitāb, 1985), translated by Ṣāliḥ al-Qarmaḍī, Muḥammad al-Shāwish and Muḥammad ʿAjīna. Other Arabic versions exist; the 1985 translation is the one most often cited in Arabic linguistics.
+The *Cours* has circulated in Arabic chiefly through *Durūs fī al-alsuniyya al-ʿāmma* (Tripoli and Tunis: al-Dār al-ʿArabiyya lil-Kitāb, 1985), translated by Ṣāliḥ al-Qarmaḍī, Muḥammad al-Shāwish and Muḥammad ʿAjīna. Other Arabic versions exist; the 1985 translation is the one most often cited in Arabic linguistics.
 
 ## The Continuing Value of the Book
 
@@ -68,5 +69,5 @@ Despite more than a century since its publication, and despite later critical ed
 - de Saussure, Ferdinand (1916/1959 English trans. Wade Baskin). *Course in General Linguistics*. Philosophical Library.
 - Engler, Rudolf (ed.) (1967–1968). *Cours de linguistique générale: Édition critique*. Wiesbaden: Harrassowitz.
 - Harris, Roy (trans., 1983). *Course in General Linguistics*. Duckworth (an alternative English translation with a critical introduction).
-- de Saussure, Ferdinand (1985). *Durūs fī al-alsuniyya al-ʿāmma*. Trans. Ṣāliḥ al-Qarmaḍī, Muḥammad al-Shāwish and Muḥammad ʿAjīna. Tunis: al-Dār al-ʿArabiyya lil-Kitāb.
+- de Saussure, Ferdinand (1985). *Durūs fī al-alsuniyya al-ʿāmma*. Trans. Ṣāliḥ al-Qarmaḍī, Muḥammad al-Shāwish and Muḥammad ʿAjīna. Tripoli and Tunis: al-Dār al-ʿArabiyya lil-Kitāb.
 - Bouquet, Simon; Engler, Rudolf (eds.) (2002). *Écrits de linguistique générale*. Paris: Gallimard.

@@ -4,6 +4,7 @@ id: "HST-0108"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Exemplary History and Moral Instruction"
 en: "Exemplary History and Moral Instruction"
 crumb: "Historiography ← Specialized Concepts ← Exemplary History and Moral Instruction"
@@ -21,7 +22,7 @@ In classical Greco-Roman culture, historiography was understood primarily as an 
 
 ## Philosophical Foundations and Greek Precursors
 
-The pedagogical conception of the past originated in the epic poetry of Homer, where heroes cited ancestral precedents to instruct and admonish their peers, as when Phoenix urged Achilles to emulate the ancient warriors in Book 9 of the *Iliad*. In fifth-century BCE Athens, rhetorical education under the Sophists and Attic orators such as Isocrates formalized the use of historical paradigms (*paradeigmata*) as deliberative arguments in civic assemblies and forensic courts.
+The pedagogical conception of the past originated in the epic poetry of Homer, where heroes cited ancestral precedents to instruct and admonish their peers, as when Phoenix urged Achilles to emulate the ancient warriors in Book 9 of the *Iliad*. In fifth- and fourth-century BCE Athens, rhetorical education under the Sophists and Attic orators such as Isocrates formalized the use of historical paradigms (*paradeigmata*) as deliberative arguments in civic assemblies and forensic courts.
 
 While Thucydides rejected simplistic moralizing and sensationalism, he shared the foundational conviction that history possessed lasting instructive utility. In Book 1 (ch. 22), Thucydides famously declared that his *History of the Peloponnesian War* was composed not as a transient piece for applause, but as a "possession for all time" (*ktema es aiei*). Because human nature (*to anthropinon*) remains constant, Thucydides argued that future statesmen who study his work would understand the patterns governing political conflict, imperial overreach, and civic collapse.
 

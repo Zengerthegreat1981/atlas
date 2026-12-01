@@ -4,6 +4,7 @@ id: "THK-12628"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Hunayn ibn Ishaq and Medical-Historical Translation"
 en: "Hunayn ibn Ishaq and Medical-Historical Translation"
 birth_year: 808

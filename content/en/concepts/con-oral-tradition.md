@@ -4,6 +4,7 @@ id: "ANT-13246"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Oral Tradition"
 en: "Oral Tradition"
 crumb: "Anthropology ← Oral Tradition"

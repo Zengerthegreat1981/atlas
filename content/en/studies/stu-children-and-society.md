@@ -4,6 +4,7 @@ id: SOC-14481
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Children and Society
 en: Children and Society
 crumb: Sociology ← Children and Society

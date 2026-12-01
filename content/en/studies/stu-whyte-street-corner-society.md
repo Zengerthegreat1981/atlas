@@ -4,6 +4,7 @@ id: STU-1271
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Street Corner Society
 en: Street Corner Society
 crumb: Sociology ← Works ← Street Corner Society

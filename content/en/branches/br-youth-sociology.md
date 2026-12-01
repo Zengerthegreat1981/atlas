@@ -4,6 +4,7 @@ id: SOC-14431
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Youth Sociology
 en: Youth Sociology
 crumb: Sociology ← Branches ← Youth Sociology

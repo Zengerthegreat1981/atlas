@@ -4,6 +4,7 @@ id: "HST-0079"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Rhetoric and Persuasion in Political History"
 en: "Rhetoric and Persuasion in Political History"
 crumb: "Historiography ← Methodological Concepts ← Rhetoric and Persuasion in Political History"
@@ -27,9 +28,9 @@ In the fourth century BCE, the Athenian orator and educator Isocrates transforme
 
 ## Hellenistic Dramatization versus Polybian Pragmatism
 
-During the Hellenistic period, the tension between rhetorical entertainment and factual accuracy became a central methodological debate. The school of "tragic history," represented by writers such as Duris of Samos and Phylarchus, prioritized emotional theatricality, deploying sensational rhetoric to evoke pity (*eleos*) and terror (*phobos*) in the reader.
+During the Hellenistic period, the tension between rhetorical entertainment and factual accuracy became a central methodological debate. Writers such as Duris of Samos and Phylarchus used vivid, emotionally engaging descriptions to evoke pity; modern scholars debate the purposes of this so-called "tragic history" and whether it constituted a distinct school.
 
-Polybius (*Histories*, Book 12) mounted a fierce philosophical attack against this dramatic historiography. He argued that the purpose of tragedy is to bewilder and charm an audience for immediate pleasure (*terpsis*), whereas the sole objective of serious history is to instruct and benefit statesmen through truth (*aletheia*). While Polybius rejected sensationalist drama, he firmly preserved composed speeches as essential analytical devices to illuminate the secret motives, political options, and strategic thinking of historical figures.
+Polybius (*Histories*, Book 2) mounted a fierce philosophical attack against this dramatic historiography. He argued that the purpose of tragedy is to bewilder and charm an audience for immediate pleasure (*terpsis*), whereas the sole objective of serious history is to instruct and benefit statesmen through truth (*aletheia*). While Polybius rejected sensationalist drama, he held that a historian should not, like a tragic poet, imagine the probable utterances of his characters, but should record what was actually done and said.
 
 ## Roman Historiography: Oratory, Invective, and Imperial Decline
 

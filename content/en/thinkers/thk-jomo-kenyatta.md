@@ -4,6 +4,7 @@ id: "ANT-13248"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Jomo Kenyatta"
 en: "Jomo Kenyatta"
 crumb: "Anthropology ← African Anthropology ← Jomo Kenyatta"

@@ -4,6 +4,7 @@ id: "ANT-13336"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Heritage: The Past in the Present"
 en: "Heritage"
 crumb: "Anthropology ← Core Concepts ← Heritage"

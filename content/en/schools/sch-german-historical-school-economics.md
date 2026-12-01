@@ -4,6 +4,7 @@ id: "SCH-13266"
 type: "مدرسة"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "German Historical School of Economics"
 en: "German Historical School"
 crumb: "Political Economy ← Schools ← German Historical School"
@@ -30,7 +31,7 @@ The **German Historical School** was a current in political economy that flouris
 
 ## Roscher and the Academic Establishment of the Historical Method
 
-**Wilhelm Roscher**, at the University of Leipzig, founded what came to be known as the "older historical school" (with Bruno Hildebrand and Karl Knies), beginning with his book *Outline of Political Economy from the Historical Standpoint* (1843). He called for economics to be studied with the method of the comparative descriptive historian: collecting detailed data on economic institutions across different eras and peoples (systems of agriculture, crafts and trade) in order to derive stages of development, instead of deducing abstract laws from a few theoretical premises as Ricardo had done.
+**Wilhelm Roscher**, who taught at Göttingen and from 1848 at the University of Leipzig, founded what came to be known as the "older historical school" (with Bruno Hildebrand and Karl Knies), beginning with his book *Outline of Political Economy from the Historical Standpoint* (1843). He called for economics to be studied with the method of the comparative descriptive historian: collecting detailed data on economic institutions across different eras and peoples (systems of agriculture, crafts and trade) in order to derive stages of development, instead of deducing abstract laws from a few theoretical premises as Ricardo had done.
 
 ## Schmoller and the Great Dispute with Austrian Marginalism
 

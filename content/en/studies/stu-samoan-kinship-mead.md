@@ -4,6 +4,7 @@ id: STU-0018
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Samoan Kinship and Adolescence
 en: Samoan Kinship and Adolescence – Mead on Pacific Kinship Systems
 ar: القرابة السامية والمراهقة - دراسة ميد للأنظمة القرابية الهادئة

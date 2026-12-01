@@ -4,6 +4,7 @@ id: SOC-14257
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Sampling: Selecting Cases to Represent a Population"
 en: "Sampling"
 crumb: "Sociology ← Sampling"

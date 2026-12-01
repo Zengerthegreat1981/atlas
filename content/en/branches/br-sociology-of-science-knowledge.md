@@ -4,6 +4,7 @@ id: SOC-14418
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Sociology of Science and Knowledge"
 en: Sociology of Science and Knowledge
 crumb: Sociology ← Sociology of Science and Knowledge
@@ -41,11 +42,11 @@ The branch's influence reaches across the social sciences and into science polic
 
 ## Sources
 
-- Fleck, Ludwik. *Genesis and Development of a Scientific Fact*. 1935.
+- Fleck, Ludwik. *Genesis and Development of a Scientific Fact*. 1935 (German original); English translation, 1979.
 - Mannheim, Karl. *Ideology and Utopia: An Introduction to the Sociology of Knowledge*. 1936.
 - Merton, Robert K. *Science, Technology and Society in Seventeenth-Century England*. 1938.
 - Kuhn, Thomas S. *The Structure of Scientific Revolutions*. 1962.
 - Bloor, David. *Knowledge and Social Imagery*. 1976.
-- Latour, Bruno, and Steve Woolgar. *Laboratory Life: The Construction of Scientific Facts*. 1979.
+- Latour, Bruno, and Steve Woolgar. *Laboratory Life: The Social Construction of Scientific Facts*. 1979. Second edition, subtitled *The Construction of Scientific Facts*, 1986.
 - Shapin, Steven, and Simon Schaffer. *Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life*. 1985.
 - Collins, Harry M. *Changing Order: Replication and Induction in Scientific Practice*. 1985.

@@ -4,6 +4,7 @@ id: SOC-14421
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Law
 en: Sociology of Law
 crumb: Sociology ← Branches ← Sociology of Law

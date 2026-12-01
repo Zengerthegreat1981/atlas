@@ -4,6 +4,7 @@ id: "ANT-13092"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Sacred: Separation, Prohibition, and Transformation"
 en: "The Sacred"
 crumb: "Anthropology ← Core Concepts ← The Sacred"

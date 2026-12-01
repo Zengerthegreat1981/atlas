@@ -5,6 +5,7 @@ type: "مدرسة"
 part: "anthropology"
 anthropological_tradition: "linguistic-relativity"
 level: "متقدم"
+quality: "unverified"
 title: "Ethnography of Communication"
 en: "Ethnography of Communication"
 crumb: "Anthropology ← Schools ← Ethnography of Communication"
@@ -48,7 +49,7 @@ The framework connects from a distance with the heritage of classical Arabic rhe
 
 ## Sources
 
-- Hymes, Dell. "Toward Ethnographies of Communication." *American Anthropologist* 66 (6, Part 2), 1964, pp. 1–34.
+- Hymes, Dell. "Introduction: Toward Ethnographies of Communication." *American Anthropologist* 66 (6, Part 2), 1964, pp. 1–34.
 - Hymes, Dell. "The Ethnography of Speaking." In *Anthropology and Human Behavior*, eds. T. Gladwin & W. C. Sturtevant, Anthropological Society of Washington, 1962, pp. 13–53.
 - Hymes, Dell. "On Communicative Competence." In *Sociolinguistics: Selected Readings*, eds. J.B. Pride & J. Holmes, Penguin, 1972, pp. 269–293.
 - Bauman, Richard, & Sherzer, Joel (Eds.). *Explorations in the Ethnography of Speaking*. Cambridge University Press, 1974.

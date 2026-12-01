@@ -4,6 +4,7 @@ id: "ANT-13244"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ontology"
 en: "Ontology"
 crumb: "Anthropology ← Ontology"

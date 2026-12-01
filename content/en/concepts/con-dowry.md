@@ -4,6 +4,7 @@ id: "ANT-13202"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Dowry"
 en: "Dowry"
 crumb: "Anthropology ← Dowry"

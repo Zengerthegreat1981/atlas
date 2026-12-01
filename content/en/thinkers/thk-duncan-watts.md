@@ -3,6 +3,7 @@ slug: "thk-duncan-watts"
 id: "THK-6429"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Duncan J. Watts"
 en: "Duncan J. Watts"
 crumb: "Sociology ← Thinkers ← Duncan J. Watts"
@@ -37,12 +38,12 @@ The work helped establish computational social science as a recognized research 
 
 ## His Early Work: Small-World Networks
 
-His foundational work on "small-world networks" came a decade earlier. In his pivotal article with Steven Strogatz (his doctoral supervisor at Cornell), "Collective Dynamics of 'Small-World' Networks" (*Nature*, 1998), Watts developed a mathematical model that structurally explains the "six degrees of separation" phenomenon that Stanley Milgram had studied experimentally with his letter-forwarding experiments (1967; Travers and Milgram 1969). He showed that adding a very small number of "long-range random links" to a highly clustered local network is enough on its own to shrink the average distance between any two nodes abruptly, explaining mathematically how very large networks can be "small worlds" despite their apparent size, thereby complementing Granovetter's thesis on the strength of weak ties with a general quantitative model.
+His foundational work on "small-world networks" came a decade earlier. In his pivotal article with Steven Strogatz (his doctoral supervisor at Cornell), "Collective Dynamics of 'Small-World' Networks" (*Nature*, 1998), Watts developed a mathematical model that structurally explains the "six degrees of separation" phenomenon that Stanley Milgram had studied experimentally with his letter-forwarding experiments (1967; Travers and Milgram 1969). He showed that rewiring a small fraction of the links in a highly clustered local network into long-range random shortcuts is enough to shrink the average distance between any two nodes sharply, explaining mathematically how very large networks can be "small worlds" despite their apparent size, thereby complementing Granovetter's thesis on the strength of weak ties with a general quantitative model.
 
 ## Sources
 
 - Lazer, David, et al. "Computational Social Science." *Science*, vol. 323, no. 5915, 2009, pp. 721–723.
 - Watts, Duncan J. "A Twenty-First Century Science." *Nature* 445 (2007): 489.
 - Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." *Science* 311 (2006): 854–856.
-- Watts, Duncan J. *Everything Is Obvious: How Common Sense Fails Us*. Crown Business, 2011.
+- Watts, Duncan J. *Everything Is Obvious: Once You Know the Answer: How Common Sense Fails Us*. Crown Business, 2011.
 - Watts, Duncan J., and Steven H. Strogatz. "Collective Dynamics of 'Small-World' Networks." *Nature* 393 (1998): 440–442.

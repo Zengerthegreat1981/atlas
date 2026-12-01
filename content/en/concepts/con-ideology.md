@@ -4,6 +4,7 @@ id: SOC-14207
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Ideology
 en: Ideology
 crumb: Sociology ← Ideology

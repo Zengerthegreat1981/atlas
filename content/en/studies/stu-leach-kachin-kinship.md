@@ -4,6 +4,7 @@ id: STU-0012
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Kachin Kinship and Political Organization
 en: Kachin Kinship and Political Organization – Leach on Fluid Kinship Systems
 ar: القرابة والتنظيم السياسي لدى الكاتشين - دراسة ليتش للأنظمة القرابية المرنة

@@ -4,6 +4,7 @@ id: "HST-0105"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Genealogy and Dynastic Continuity"
 en: "Genealogy and Dynastic Continuity"
 crumb: "Historiography ← Specialized Concepts ← Genealogy and Dynastic Continuity"
@@ -31,7 +32,7 @@ In Hellenistic and Roman historiography, genealogical construction intensified a
 
 ## Cross-Cultural Parallels
 
-Genealogical historiography was equally central across the ancient Near East and the Islamic world. Ancient Near Eastern royal chronologies, such as the Sumerian King List, organized historical memory through uninterrupted dynastic successions. In Arabic-Islamic historiography, the science of genealogy (*ilm al-ansab*) formed an essential historical discipline. Chroniclers like al-Baladhuri (d. 279 AH / 892 CE) in *Ansab al-Ashraf* organized early Islamic history largely around the lineages of leading families. Ibn Khaldun (732–808 AH / 1332–1406 CE) in the *Muqaddimah* analyzed lineage (*nasab*) in relation to group solidarity (*asabiyya*), which he saw as underpinning dynastic foundation and political continuity (*dawla*).
+Genealogical historiography was equally central across the ancient Near East and the Islamic world. Ancient Near Eastern royal chronologies, such as the Sumerian King List, organized historical memory through uninterrupted dynastic successions. In Arabic-Islamic historiography, the science of genealogy (*ilm al-ansab*) formed an essential historical discipline. Chroniclers like al-Baladhuri (d. around 279 AH / 892 CE) in *Ansab al-Ashraf* organized early Islamic history largely around the lineages of leading families. Ibn Khaldun (732–808 AH / 1332–1406 CE) in the *Muqaddimah* analyzed lineage (*nasab*) in relation to group solidarity (*asabiyya*), which he saw as underpinning dynastic foundation and political continuity (*dawla*).
 
 ## Theoretical Implications and Modern Critique
 
@@ -43,4 +44,4 @@ Ancient genealogical historiography operated on the assumption that moral and po
 - Fowler, R. (2013). Early Greek Mythography: Volume 2: Commentary. Oxford University Press.
 - Ibn Khaldun. (1958). The Muqaddimah: An Introduction to History. Translated by F. Rosenthal. Pantheon Books.
 - Momigliano, A. (1966). Studies in Historiography. Harper & Row.
-- Suriano, M.J. (2010). The Politics of Dead Kings: Dynastic Ancestors in the Book of Kings and Ancient Israelite Tradition. Mohr Siebeck.
+- Suriano, M.J. (2010). The Politics of Dead Kings: Dynastic Ancestors in the Book of Kings and Ancient Israel. Mohr Siebeck.

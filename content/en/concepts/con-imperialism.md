@@ -4,6 +4,7 @@ id: "ANT-13322"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Imperialism"
 en: "Imperialism"
 crumb: "Anthropology ← Imperialism"

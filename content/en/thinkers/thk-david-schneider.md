@@ -5,6 +5,7 @@ type: "مفكر"
 part: anthropology
 anthropological_tradition: "american-kinship, kinship-symbolism, cultural-construction"
 level: "متقدم"
+quality: "unverified"
 title: "David Schneider"
 en: "David Schneider"
 crumb: "Anthropology ← Thinkers ← David Schneider"

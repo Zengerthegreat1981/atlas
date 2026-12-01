@@ -4,6 +4,7 @@ id: SOC-14426
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sustainability Sociology
 en: Sustainability Sociology
 crumb: Sociology ← Sustainability Sociology
@@ -33,7 +34,7 @@ The World Commission on Environment and Development, chaired by Gro Harlem Brund
 
 ## Key Works
 
-Catton and Dunlap's "Environmental Sociology: A New Paradigm" (1978) supplied the ecological premise on which sustainability sociology rests. Schnaiberg's *The Environment: From Surplus to Scarcity* (1980) set out the treadmill of production. Beck's *Risk Society: Towards a New Modernity* (1986) theorized manufactured risk as the defining condition of late modernity. The Brundtland Commission's *Our Common Future* (1987) defined sustainable development and launched it as a global project. Foster's "Marx's Theory of Metabolic Rift: Classical Foundations for Environmental Sociology" (1999) reconnected sustainability debates to Marx's analysis of capitalism and nature. Mol's *Globalization and Environmental Reform: The Ecological Modernization of the Global Economy* (2001) presented the strongest case for reformist green modernization. Giddens's *The Politics of Climate Change* (2009) argued that climate policy requires new institutions capable of acting on long-term risks that voters and markets discount.
+Catton and Dunlap's "Environmental Sociology: A New Paradigm" (1978) supplied the ecological premise on which sustainability sociology rests. Schnaiberg's *The Environment: From Surplus to Scarcity* (1980) set out the treadmill of production. Beck's *Risk Society: Towards a New Modernity* (German original 1986; English translation 1992) theorized manufactured risk as the defining condition of late modernity. The Brundtland Commission's *Our Common Future* (1987) defined sustainable development and launched it as a global project. Foster's "Marx's Theory of Metabolic Rift: Classical Foundations for Environmental Sociology" (1999) reconnected sustainability debates to Marx's analysis of capitalism and nature. Mol's *Globalization and Environmental Reform: The Ecological Modernization of the Global Economy* (2001) presented the strongest case for reformist green modernization. Giddens's *The Politics of Climate Change* (2009) argued that climate policy requires new institutions capable of acting on long-term risks that voters and markets discount.
 
 ## Method
 
@@ -47,7 +48,7 @@ Sustainability sociology has contributed to debates on climate policy, the Unite
 
 - Catton, William R., Jr., and Riley E. Dunlap. "Environmental Sociology: A New Paradigm." *The American Sociologist*, 1978.
 - Schnaiberg, Allan. *The Environment: From Surplus to Scarcity*. 1980.
-- Beck, Ulrich. *Risk Society: Towards a New Modernity*. 1986.
+- Beck, Ulrich. *Risk Society: Towards a New Modernity*. 1986 (German original); English translation, 1992.
 - World Commission on Environment and Development. *Our Common Future*. 1987.
 - Foster, John Bellamy. "Marx's Theory of Metabolic Rift: Classical Foundations for Environmental Sociology." *American Journal of Sociology*, 1999.
 - Mol, Arthur P. J. *Globalization and Environmental Reform: The Ecological Modernization of the Global Economy*. 2001.

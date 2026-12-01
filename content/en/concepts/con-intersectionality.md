@@ -4,6 +4,7 @@ id: SOC-14244
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Intersectionality
 en: Intersectionality
 crumb: Sociology ← Intersectionality

@@ -4,6 +4,7 @@ id: WRK-0328
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Presentation of Self in Everyday Life
 en: The Presentation of Self in Everyday Life
 crumb: Sociology ← The Presentation of Self in Everyday Life

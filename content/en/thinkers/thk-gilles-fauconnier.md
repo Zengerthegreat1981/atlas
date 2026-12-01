@@ -4,6 +4,7 @@ id: "THK-11000"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Gilles Fauconnier"
@@ -61,6 +62,6 @@ Fauconnier and Turner distinguished several types of blending networks: simplex 
 
 ## Sources
 
-- Fauconnier, Gilles (1985). *Mental Spaces*. MIT Press.
+- Fauconnier, Gilles (1985). *Mental Spaces: Aspects of Meaning Construction in Natural Language*. MIT Press.
 - Fauconnier, Gilles; Turner, Mark (1998). "Conceptual Integration Networks." *Cognitive Science* 22(2): 133-187.
 - Fauconnier, Gilles; Turner, Mark (2002). *The Way We Think: Conceptual Blending and the Mind's Hidden Complexities*. Basic Books.

@@ -4,6 +4,7 @@ id: "ANT-13091"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Taboo"
 en: "Taboo"
 crumb: "Anthropology ← Taboo"

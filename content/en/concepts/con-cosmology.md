@@ -4,6 +4,7 @@ id: "ANT-13241"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cosmology"
 en: "Cosmology"
 crumb: "Anthropology ← Religion and Symbolism ← Cosmology"

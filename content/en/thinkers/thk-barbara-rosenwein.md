@@ -4,9 +4,10 @@ id: "THK-13111"
 type: "thinker"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Barbara Rosenwein"
 en: "Barbara Rosenwein"
-dates: "1943-"
+dates: "1945-"
 crumb: "Historiography ← Thinkers ← Barbara Rosenwein"
 active_start: 1982
 active_end: "مستمر"
@@ -22,7 +23,7 @@ Barbara H. Rosenwein is an American medievalist and professor emerita of history
 
 ## Definition and Historical Significance
 
-Barbara H. Rosenwein (born 1943) began her academic career as a social and religious historian of early medieval Europe before developing new methodologies for analyzing historical affect. In her influential article "Worrying About Emotions in History" (*American Historical Review*, 2002) and her foundational monograph *Emotional Communities in the Early Middle Ages* (2006), she provided historians with an empirical framework to examine emotional expression across time.
+Barbara H. Rosenwein (born 1945) began her academic career as a social and religious historian of early medieval Europe before developing new methodologies for analyzing historical affect. In her influential article "Worrying About Emotions in History" (*American Historical Review*, 2002) and her foundational monograph *Emotional Communities in the Early Middle Ages* (2006), she provided historians with an empirical framework to examine emotional expression across time.
 
 Prior to Rosenwein's interventions, historical scholarship often treated emotions either as timeless biological constants or as the uncontrolled impulses of "primitive" societies that were only gradually tamed by modern civilization. Rosenwein challenged this teleology, arguing that emotions are socially regulated, cognitively structured, and bound to specific cultural norms within distinct social groups.
 

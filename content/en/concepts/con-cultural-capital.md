@@ -4,6 +4,7 @@ id: "ANT-13290"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Capital"
 en: "Cultural Capital"
 crumb: "Anthropology ← Cultural Capital"

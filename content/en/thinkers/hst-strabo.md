@@ -4,6 +4,7 @@ id: "HST-0007"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Strabo"
 en: "Strabo"
 crumb: "Historiography ← Strabo"
@@ -58,7 +59,7 @@ Strabo's *Geography* is a major primary source for classical archaeology, ancien
 
 ## Limitations and Critical Perspectives
 
-Strabo relied heavily on older literary texts rather than recent Roman administrative census records or surveys (such as the *Map of Agrippa*). Consequently, several of his descriptions of western Europe, particularly interior Spain and Germany, reflect conditions from earlier Hellenistic sources rather than the contemporary Augustan landscape. Furthermore, Book 7 survives only in an incomplete state through Byzantine epitomes and fragments. His pro-Roman and pro-Augustan perspective also led him to celebrate imperial conquest uncritically as a civilizing mission, minimizing provincial exploitation and local cultural resistance.
+Strabo relied heavily on older literary texts rather than recent Roman administrative census records or surveys (such as the *Map of Agrippa*). Consequently, several of his descriptions of western Europe, particularly interior Spain and Germany, reflect conditions from earlier Hellenistic sources rather than the contemporary Augustan landscape. Furthermore, Book 7 survives incomplete: its end is lost and is known through Byzantine epitomes and fragments. His pro-Roman and pro-Augustan perspective also led him to celebrate imperial conquest uncritically as a civilizing mission, minimizing provincial exploitation and local cultural resistance.
 
 ## Sources
 

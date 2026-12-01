@@ -4,6 +4,7 @@ id: "THK-12568"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Arrian"
 en: "Arrian"
 crumb: "Historiography ← Arrian"
@@ -52,7 +53,7 @@ Where Ptolemy and Aristobulus agreed, Arrian accepted their narrative as establi
 
 Beyond the *Anabasis*, Arrian composed an extensive corpus:
 - **The *Indica***: a companion monograph to the *Anabasis* written in the Ionic dialect in imitation of Herodotus, describing the geography, flora, fauna, and caste divisions of India, and preserving the journal of Alexander's admiral Nearchus detailing the fleet's voyage from the Indus delta to the mouth of the Euphrates. It also draws on Megasthenes's account of India.
-- **The *Events after Alexander* (*Ta meta Alexandron*, in ten books)**: an extensive history of the Wars of the Diadochi (Successors) down to 320 BCE, which survives only in epitomes preserved by the Byzantine patriarch Photius in his *Bibliotheca*.
+- **The *Events after Alexander* (*Ta meta Alexandron*, in ten books)**: an extensive history of the Wars of the Diadochi (Successors) down to 320 BCE, which survives in fragments and in a summary preserved by the Byzantine patriarch Photius in his *Bibliotheca*.
 - **The *Parthica* (in seventeen books)**: a contemporary history of Trajan's campaigns in Mesopotamia, preserved in fragments.
 - **The *Periplus Ponti Euxini* (Circumnavigation of the Black Sea)**: an administrative and geographical report addressed directly to Emperor Hadrian detailing ports, garrisons, and distances along the Black Sea coast.
 - **The *Techne Taktike***: a manual of military tactics.

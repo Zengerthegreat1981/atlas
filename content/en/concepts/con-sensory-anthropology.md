@@ -4,6 +4,7 @@ id: "CON-12628"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Sensory Anthropology"
 en: "Sensory Anthropology"
 crumb: "Anthropology ← Schools ← Sensory Anthropology"

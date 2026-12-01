@@ -4,6 +4,7 @@ id: "WRK-10379"
 type: "عمل"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "morphology"
 cultural_origin: "other"
 title: "Aṣṭādhyāyī"
@@ -28,7 +29,7 @@ The earliest complete formal grammar of Sanskrit that survives. It was composed 
 
 ## Structure and method
 
-The title of the book means literally "the one with eight chapters" (*Aṣṭādhyāyī*), referring to its division into eight main chapters. Its rules (*sūtras*) are formulated with extreme symbolic brevity, using a special system of phonetic abbreviations (known as the *Māheśvara Sūtras*, or "Shiva Sūtras") that allows groups of sounds to be referred to with a single letter, and a strict system of priorities for resolving conflicts when several rules apply simultaneously to the same word.
+The title of the book means literally "the one with eight chapters" (*Aṣṭādhyāyī*), referring to its division into eight main chapters. Its rules (*sūtras*) are formulated with extreme symbolic brevity, using a special system of phonetic abbreviations (known as the *Māheśvara Sūtras*, or "Shiva Sūtras") that allows groups of sounds to be referred to with compact abbreviations, and a strict system of priorities for resolving conflicts when several rules apply simultaneously to the same word.
 
 ## Derivational methodology
 

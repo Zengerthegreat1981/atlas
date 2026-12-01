@@ -4,6 +4,7 @@ id: "HST-0084"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Senate and Military Authority in Roman History"
 en: "Senate and Military Authority in Roman History"
 crumb: "Historiography ← Methodological Concepts ← Senate and Military Authority in Roman History"
@@ -29,7 +30,7 @@ Furthermore, the Senate decided whether a victorious general received a triumph�
 
 In the second and first centuries BCE, the civil-military balance unraveled under the pressures of Mediterranean empire. The Marian military reforms (c. 107 BCE) are traditionally credited with opening legionary service to the landless (*capite censi*), though modern scholars see a more gradual change. Because these soldiers depended on their generals for post-campaign land allotments and plunder, legionary loyalty transferred from the senatorial *res publica* to individual charismatic commanders.
 
-Roman historians documented this militarization of politics with analytical acuity. Sallust (*Bellum Catilinae* and *Bellum Iugurthinum*) traced the growth of factional ambition (*ambitio*), showing how military commands were exploited to achieve personal wealth and domestic dominance. In 88 BCE, Lucius Cornelius Sulla crossed the sacred civil boundary of Rome (*pomerium*) with his legions, demonstrating that military force could overthrow civil law and coerce the Senate into ratifying dictatorial powers.
+Roman historians documented this militarization of politics with analytical acuity. Sallust (*Bellum Catilinae* and *Bellum Iugurthinum*) traced the growth of factional ambition (*ambitio*), showing how military commands were exploited to achieve personal wealth and domestic dominance. In 88 BCE, Lucius Cornelius Sulla crossed the sacred civil boundary of Rome (*pomerium*) with his legions, demonstrating that military force could be used against the city. After a second march and civil war, Sulla became dictator in 82 BCE.
 
 Subsequent dynasts repeated and amplified Sulla's precedent. Gnaeus Pompeius Magnus leveraged his military commands to bypass constitutional magistracies, compelling the Senate to grant him extraordinary commissions (*imperia extraordinaria*). The final rupture occurred in 49 BCE when Julius Caesar led the Thirteenth Legion across the Rubicon, justifying his military defiance as a defense of his aristocratic dignity (*dignitas*) and the rights of the plebeian tribunes against an intransigent senatorial oligarchy (*factio paucorum*).
 

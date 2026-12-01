@@ -4,6 +4,7 @@ id: "HST-0125"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Universal Chronology and Synchronization"
 en: "Universal Chronology and Synchronization"
 crumb: "Historiography ← Specialized Concepts ← Universal Chronology and Synchronization"
@@ -41,7 +42,7 @@ Universal chronology shaped how time was perceived. It tended to replace localiz
 
 ## Sources
 
-- Burgess, R. W., and Witold Witakowski. *Studies in Eusebian and Post-Eusebian Chronography*. Franz Steiner Verlag, 1999.
+- Burgess, R. W., with Witold Witakowski. *Studies in Eusebian and Post-Eusebian Chronography*. Franz Steiner Verlag, 1999.
 - Croke, Brian. *Count Marcellinus and His Chronicle*. Oxford University Press, 2001.
 - Feeney, Denis. *Caesar's Calendar: Ancient Time and the Beginnings of History*. University of California Press, 2007.
 - Grafton, Anthony, and Megan Williams. *Christianity and the Transformation of the Book: Origen, Eusebius, and the Library of Caesarea*. Harvard University Press, 2006.

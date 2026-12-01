@@ -4,6 +4,7 @@ id: THK-0853
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Auguste Comte
 en: Auguste Comte
 crumb: "Sociology ← Auguste Comte"

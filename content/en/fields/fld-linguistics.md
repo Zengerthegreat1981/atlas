@@ -4,6 +4,7 @@ id: "LNG-30001"
 type: "مجال"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Linguistics"
 en: "Linguistics"
 crumb: "Linguistics ← Fields ← Linguistics"
@@ -94,7 +95,7 @@ The levels interact. Morphology and syntax overlap in languages with rich inflec
 
 ## Main schools and approaches
 
-**Structuralism** took shape in the early twentieth century. Ferdinand de Saussure's posthumous *Course in General Linguistics* (1916), compiled by his students, treated language as a system of signs defined by their relations to one another, and separated *langue*, the shared system, from *parole*, individual speech. Leonard Bloomfield's *Language* (1933) developed a rigorous American descriptive tradition, and the Prague School advanced the study of phonological oppositions and information structure.
+**Structuralism** took shape in the early twentieth century. Ferdinand de Saussure's posthumous *Course in General Linguistics* (1916), compiled by his colleagues from students' notes, treated language as a system of signs defined by their relations to one another, and separated *langue*, the shared system, from *parole*, individual speech. Leonard Bloomfield's *Language* (1933) developed a rigorous American descriptive tradition, and the Prague School advanced the study of phonological oppositions and information structure.
 
 **Generative linguistics** began with Noam Chomsky's *Syntactic Structures* (1957) and *Aspects of the Theory of Syntax* (1965). It treats language as a knowledge system in the individual mind, argues that its acquisition is guided by innate constraints, and uses formal rule systems to model it. Later frameworks include Government and Binding, the Principles and Parameters approach and the Minimalist Program. Optimality Theory, introduced by Prince and Smolensky in a widely circulated manuscript of 1993 and published as a book in 2004, became a major framework in phonology.
 

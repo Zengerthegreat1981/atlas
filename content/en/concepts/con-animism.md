@@ -4,6 +4,7 @@ id: "ANT-13165"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Animism"
 en: "Animism"
 crumb: "Anthropology ← Animism"

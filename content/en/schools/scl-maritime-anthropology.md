@@ -4,6 +4,7 @@ id: "ANT-13047"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Maritime Anthropology"
 en: "Maritime Anthropology"
 crumb: "Anthropology ← Schools ← Maritime Anthropology"

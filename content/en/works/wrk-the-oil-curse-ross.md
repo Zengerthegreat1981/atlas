@@ -4,6 +4,7 @@ id: "WRK-20491"
 type: "عمل / كتاب"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "The Oil Curse: How Petroleum Wealth Shapes the Development of Nations"
 author: "Michael L. Ross"
 publication_year: 2012

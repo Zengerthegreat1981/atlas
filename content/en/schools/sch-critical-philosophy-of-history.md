@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "1883–1965"
 methodological_school: "Critical philosophy of history – epistemology of historical understanding"
 level: "متقدم"
+quality: "unverified"
 title: "Critical Philosophy of History (Dilthey, Collingwood, Dray, Hempel)"
 en: "Critical Philosophy of History (Dilthey, Collingwood, Dray, Hempel)"
 crumb: "Historiography ← Schools ← Critical Philosophy of History (Dilthey, Collingwood, Dray, Hempel)"
@@ -67,7 +68,7 @@ Dray proposed the alternative concept of **"rational explanation"**: explaining 
 
 ## Narrative and Epistemological Synthesis
 
-By the mid-1960s, philosophers such as Arthur Danto (*Analytical Philosophy of History*, 1965) shifted attention toward the logic of historical narrative. Danto argued that historical descriptions rely on "narrative sentences" that explain past events by linking them to later outcomes unavailable to the original actors themselves (e.g., "Aristarchus anticipated Copernicus"). Through these debates, critical philosophy of history argued that historical reasoning possesses its own rigorous logic, independent of both speculative metaphysics and natural-scientific reductionism.
+By the mid-1960s, philosophers such as Arthur Danto (*Analytical Philosophy of History*, 1965) shifted attention toward the logic of historical narrative. Danto argued that historical descriptions rely on "narrative sentences" that explain past events by linking them to later outcomes unavailable to the original actors themselves (e.g., "Aristarchus anticipated Copernicus"). These debates produced competing accounts of historical explanation, including approaches that treat it as distinct from natural science and others that connect it with contemporary theories of scientific causation.
 
 ## Sources
 

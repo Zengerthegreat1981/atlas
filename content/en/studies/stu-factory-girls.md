@@ -4,6 +4,7 @@ id: SOC-14488
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Factory Girls
 en: Factory Girls
 crumb: Sociology ← Factory Girls

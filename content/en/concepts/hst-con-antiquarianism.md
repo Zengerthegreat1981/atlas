@@ -4,6 +4,7 @@ id: "HST-0109"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Antiquarianism and Archaeological Interest"
 en: "Antiquarianism and Archaeological Interest"
 crumb: "Historiography ← Specialized Concepts ← Antiquarianism and Archaeological Interest"
@@ -41,7 +42,7 @@ While ancient narrative historians occasionally looked down on antiquarian colle
 
 ## Sources
 
-- Alcock, Susan E., John F. Cherry, and Jaś Elsner, eds. *Pausanias: Travel and Imagination in Roman Greece*. Oxford: Oxford University Press, 2001.
+- Alcock, Susan E., John F. Cherry, and Jaś Elsner, eds. *Pausanias: Travel and Memory in Roman Greece*. Oxford: Oxford University Press, 2001.
 - Fornara, Charles William. *The Nature of History in Ancient Greece and Rome*. Berkeley: University of California Press, 1983.
 - Grafton, Anthony. *What Was History? The Art of History in Early Modern Europe*. Cambridge: Cambridge University Press, 2007.
 - Momigliano, Arnaldo. "Ancient History and the Antiquarian." *Journal of the Warburg and Courtauld Institutes* 13, no. 3/4 (1950): 285–315.

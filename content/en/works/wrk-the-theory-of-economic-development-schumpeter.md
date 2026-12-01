@@ -4,6 +4,7 @@ id: "WRK-20406"
 type: "عمل / كتاب"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "The Theory of Economic Development"
 author: "Joseph Schumpeter"
 author_slug: "thk-joseph-schumpeter"
@@ -34,7 +35,7 @@ Schumpeter distinguishes two states of the economy. The **circular flow** is a h
 
 ## The entrepreneur and the five new combinations
 
-Schumpeter identifies five possible forms of **"new combinations"** that the entrepreneur introduces. These are: the introduction of a new good that consumers are not yet familiar with; the development of a new method of production not yet tested in a particular industrial branch; the opening of a new market that the branch has not previously entered; the capture of a new source of raw materials or semi-manufactured goods; and the implementation of a new industrial organizational form, such as creating a monopoly position or breaking an existing monopoly. Schumpeter stresses that the **entrepreneur** is not necessarily the capitalist who owns capital, nor the routine manager who runs an existing business efficiently. He is a functionally distinct economic figure: the one who actually carries out these new combinations, bearing exceptional risk and uncertainty.
+Schumpeter identifies five possible forms of **"new combinations"** that the entrepreneur introduces. These are: the introduction of a new good that consumers are not yet familiar with; the development of a new method of production not yet tested in a particular industrial branch; the opening of a new market that the branch has not previously entered; the capture of a new source of raw materials or semi-manufactured goods; and the implementation of a new industrial organizational form, such as creating a monopoly position or breaking an existing monopoly. Schumpeter stresses that the **entrepreneur** is not necessarily the capitalist who owns capital, nor the routine manager who runs an existing business efficiently. He is a functionally distinct economic figure: the one who actually carries out these new combinations. Schumpeter assigns the economic risk to the lender or owner of capital, not to the entrepreneurial function itself.
 
 ## Bank credit as a condition of innovation
 
@@ -58,7 +59,7 @@ After 1911 Schumpeter was briefly Austrian finance minister in 1919 and then a p
 
 ## Delayed global circulation
 
-The work circulated mainly in German for more than two decades. The 1934 translation, after Schumpeter had moved to Harvard, carried it to English-speaking economists. Opie notes that the English text is shorter than the 1911 original chiefly because of the omitted last chapter.
+The work circulated mainly in German for more than two decades. The 1934 translation, after Schumpeter had moved to Harvard, carried it to English-speaking economists. The preface to the English edition also states that the appendices to Chapters I and III, and some passages elsewhere, were omitted in translation.
 
 ## Innovation and formal models
 

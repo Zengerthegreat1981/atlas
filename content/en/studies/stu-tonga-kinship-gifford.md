@@ -4,6 +4,7 @@ id: STU-0024
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Tongan Kinship and Social Hierarchy
 en: Tongan Kinship and Social Hierarchy – Gifford on Pacific Rank Systems
 ar: القرابة التونجية والهرمية الاجتماعية - دراسة جيفورد لأنظمة الرتبة الهادئة

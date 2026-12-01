@@ -4,6 +4,7 @@ id: "ANT-13300"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Globalization: Flows, Connections, and Uneven Worlds"
 en: "Globalization"
 crumb: "Anthropology ← Core Concepts ← Globalization"

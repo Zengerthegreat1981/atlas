@@ -4,6 +4,7 @@ id: "ANT-13307"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Identity Construction"
 en: "Identity Construction"
 crumb: "Anthropology ← Identity Construction"

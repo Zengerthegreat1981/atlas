@@ -4,6 +4,7 @@ id: "ANT-13198"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Polygyny"
 en: "Polygyny"
 crumb: "Anthropology ← Polygyny"

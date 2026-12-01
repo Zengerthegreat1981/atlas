@@ -4,6 +4,7 @@ id: "WRK-20366"
 type: "عمل / كتاب"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "The Wealth of Nations"
 author: "Adam Smith"
 author_slug: "thk-adam-smith"
@@ -29,7 +30,7 @@ gaps: []
 
 ## The Structure of the Book and Its Central Thesis
 
-The book consists of five books that successively address the sources of productivity, the nature of capital, the history of European economic development, a critique of mercantilist policy, and the role of the state and taxation. Its central thesis revolves around a single question: what actually determines a nation's wealth and growth? Smith rejects the traditional mercantilist answer (accumulating precious metals through a protected trade surplus). He proposes instead that real wealth is the **productive capacity** of society, which grows chiefly through **the division of labour** and unrestricted free exchange.
+The book consists of five books that successively address the sources of productivity, the nature of capital, the history of European economic development, a critique of mercantilist policy, and the role of the state and taxation. Its central thesis revolves around a single question: what actually determines a nation's wealth and growth? Smith rejects the traditional mercantilist answer (accumulating precious metals through a protected trade surplus). He proposes instead that real wealth is the **productive capacity** of society, which grows chiefly through **the division of labour** and free exchange.
 
 ## The Pin Factory Example
 

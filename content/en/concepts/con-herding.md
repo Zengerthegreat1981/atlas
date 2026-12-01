@@ -4,6 +4,7 @@ id: "ANT-13239"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Pastoral Herding"
 en: "Pastoral Herding"
 crumb: "Anthropology ← Pastoral Herding"

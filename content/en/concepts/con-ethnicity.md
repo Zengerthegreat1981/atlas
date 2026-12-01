@@ -4,6 +4,7 @@ id: "ANT-13089"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnicity: Shared Identity, Boundaries, and Belonging"
 en: "Ethnicity"
 crumb: "Anthropology ← Core Concepts ← Ethnicity"

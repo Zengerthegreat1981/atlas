@@ -4,6 +4,7 @@ id: "CON-20409"
 type: "مفهوم"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Walrasian General Equilibrium"
 en: "Walrasian General Equilibrium"
 crumb: "Political Economy ← Concepts ← Walrasian General Equilibrium"
@@ -46,4 +47,4 @@ The framework is mostly used as a normative tool for understanding the condition
 
 - Walras, Léon. *Éléments d'économie politique pure*. L. Corbaz, 1874.
 - Arrow, Kenneth J., and Gérard Debreu. "Existence of an Equilibrium for a Competitive Economy." *Econometrica*, vol. 22, no. 3, 1954, pp. 265-290.
-- Debreu, Gérard. *Theory of Value: An Axiomatic Analysis of Economic Equilibrium*. Yale University Press, 1959.
+- Debreu, Gérard. *Theory of Value: An Axiomatic Analysis of Economic Equilibrium*. John Wiley & Sons, 1959.

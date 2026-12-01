@@ -4,6 +4,7 @@ id: "SCH-13273"
 type: "مدرسة"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Rentier State Theory"
 en: "Rentier State Theory"
 crumb: "Political Economy ← Schools ← Rentier State Theory"
@@ -26,7 +27,7 @@ gaps: []
 ---
 # Rentier State Theory
 
-**Rentier State Theory** is an analytical framework in political economy that emerged from an attempt to explain political and economic features shared by countries that do not resemble one another geographically or historically (the oil-producing Gulf states, Egypt with its workers' remittances and Suez Canal revenues, Libya and Algeria). What they share is a single structural trait: the state depends on **external rent** (oil revenues, transit fees, workers' remittances, foreign aid) rather than on taxes levied on domestic production as the main source of income for the public treasury.
+**Rentier State Theory** is an analytical framework in political economy that emerged from an attempt to explain political and economic features shared by countries that do not resemble one another geographically or historically (the oil-producing Gulf states, Egypt with its workers' remittances and Suez Canal revenues, Libya and Algeria). What they share is a structural trait: reliance on **external rent**. The framework focuses on states in which external revenue (such as oil revenues, transit fees and foreign aid), rather than taxes levied on domestic production, is the main source of income for the public treasury; workers' remittances are another external income stream, generally received by households rather than directly by the treasury.
 
 ## Foundations in Beblawi and Luciani
 

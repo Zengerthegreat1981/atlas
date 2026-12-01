@@ -1,0 +1,20 @@
+dbt-materialism-vs-idealism: ok https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm https://en.wikipedia.org/wiki/The_German_Ideology https://en.wikipedia.org/wiki/Cultural_materialism_(anthropology) | badged: kept (Sahlins food/taboo and Williams 1977 still unopened as text)
+dbt-micro-vs-macro: ok https://en.wikipedia.org/wiki/Structuration_theory https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life https://en.wikipedia.org/wiki/Suicide_(Durkheim_book) | badged: kept (Collins situation-as-starting-point; Princeton page blocked)
+dbt-new-social-movements-vs-resource-mobilization-theory: ok https://api.crossref.org/works?query.bibliographic=Resource+Mobilization+and+Social+Movements+A+Partial+Theory+McCarthy+Zald&rows=3 https://en.wikipedia.org/wiki/New_social_movements | corrected "empirical historians" to sociologists; non-material precedents [https://en.wikipedia.org/wiki/New_social_movements] | badged: kept (Touraine Seuil, Melucci imprint, Cohen pages, Olson publisher, grievances-constant)
+dbt-objective-vs-subjective: ok https://en.wikipedia.org/wiki/Alfred_Sch%C3%BCtz | badged: added (Whitehead applied to suicide rates unopened) | disagreement: first log said confirmed with no badge
+dbt-parsons-freidson-sick-role-vs-medical-dominance: ok https://en.wikipedia.org/wiki/Sick_role | badged: kept (Freidson imprints, Professionalism Reborn, chronic-illness critique)
+dbt-parsons-giddens-functionalist-family-vs-pure-relationship: ok https://en.wikipedia.org/wiki/The_Second_Shift | badged: kept (Giddens 1992 plastic sexuality)
+dbt-positivism-vs-interpretivism: ok https://plato.stanford.edu/entries/comte/ | badged: kept (Hedström 2005, Taylor 1971)
+dbt-progress-vs-decline: ok https://en.wikipedia.org/wiki/Bowling_Alone https://plato.stanford.edu/entries/comte/ | badged: added (Spengler, Nisbet, Beck, HDI unopened) | disagreement: first log left it unbadged
+dbt-quantitative-vs-qualitative: ok https://en.wikipedia.org/wiki/Grounded_theory | badged: kept (Bryman 1988, Creswell 2003, Denzin 1978)
+dbt-rationality-vs-emotion: ok https://en.wikipedia.org/wiki/The_Managed_Heart | badged: kept (Collins emotional energy)
+dbt-skocpol-sewell-structure-vs-ideology-revolutions: ok https://en.wikipedia.org/wiki/States_and_Social_Revolutions | badged: kept (Sewell popular-sovereignty argument)
+dbt-structure-vs-agency: ok https://en.wikipedia.org/wiki/Structuration_theory | badged: kept (Sewell schemas; Emirbayer and Mische 1998)
+dbt-universalism-vs-particularism: ok https://en.wikipedia.org/wiki/Gemeinschaft_and_Gesellschaft | badged: kept (Parsons pattern variables; Eisenstadt 2000; Walzer)
+dbt-universalism-vs-relativism: ok https://en.wikipedia.org/wiki/Cultural_relativism | badged: kept (Walzer Thick and Thin; Appiah; Geertz 1973)
+fld-social-stratification: ok https://en.wikipedia.org/wiki/The_Second_Shift | badged: added (page-level specifics beyond Second Shift not rechecked) | disagreement: first log said no change
+fld-sociological-methods: ok https://en.wikipedia.org/wiki/Harriet_Martineau | badged: kept (Lareau method) | disagreement: none; Martineau title fix supported (Society in America 1837; dates 1802-1876)
+fld-sociological-theory: ok https://plato.stanford.edu/entries/comte/ | badged: kept (Ritzer 1983)
+fld-sociology: ok https://en.wikipedia.org/wiki/Harriet_Martineau https://plato.stanford.edu/entries/comte/ | badged: kept (Giddens 1989, Cardoso and Faletto 1969, Du Bois dates) | disagreement: none; Martineau title fix supported; Comte 1798-1857 and 1853 condensation supported
+ins-content-analysis-method: ok https://ci.nii.ac.jp/ncid/BA14195116?l=en | badged: kept (Weber 1910; R. P. Weber; Neuendorf) | disagreement: none; Lasswell 1949 original, MIT Press c1965 Cambridge Mass. supported
+sch-appadurai-robertson-global-culture: ok https://en.wikipedia.org/wiki/Arjun_Appadurai | badged: kept (Sage 1992; Robertson phase history) | disagreement: Minnesota Press 1996 Modernity at Large is on the opened page; living (born 1949)

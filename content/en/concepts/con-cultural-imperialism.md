@@ -4,6 +4,7 @@ id: "ANT-13303"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Imperialism"
 en: "Cultural Imperialism"
 crumb: "Anthropology ← Cultural Imperialism"

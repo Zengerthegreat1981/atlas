@@ -4,6 +4,7 @@ id: "ANT-13282"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Biocultural Anthropology"
 en: "Biocultural Anthropology"
 crumb: "Anthropology ← Schools ← Biocultural Anthropology"

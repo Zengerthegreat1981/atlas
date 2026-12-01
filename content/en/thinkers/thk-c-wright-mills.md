@@ -4,6 +4,7 @@ id: SOC-14125
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: C. Wright Mills
 en: C. Wright Mills
 crumb: "Sociology ← C. Wright Mills"

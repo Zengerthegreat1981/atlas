@@ -4,6 +4,7 @@ id: "ANT-13196"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Exogamy"
 en: "Exogamy"
 crumb: "Anthropology ← Exogamy"

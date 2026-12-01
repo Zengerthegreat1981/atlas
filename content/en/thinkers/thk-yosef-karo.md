@@ -4,6 +4,7 @@ id: "THK-12585"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Yosef Karo and Halakhic Historiography"
 en: "Yosef Karo and Halakhic Historiography"
 dates: "Ottoman Empire / Safed · 1488–1575 CE"
@@ -21,7 +22,7 @@ gaps: []
 
 ## Definition
 
-**Yosef ben Ephraim Karo** (1488–1575 CE) was a Sephardic jurist, codifier, and mystic whose comprehensive codifications of Jewish law (*halakha*)—most notably *Beit Yosef* and the *Shulchan Aruch*—represent a monumental synthesis of legal tradition. Born in Toledo shortly before the 1492 expulsion of Jews from Spain, Karo spent his mature years in Ottoman Safed (Galilee). His major writings were not merely prescriptive codes: *Beit Yosef* in particular surveys the sources and opinions of earlier authorities across centuries and regions.
+**Yosef ben Ephraim Karo** (1488–1575 CE) was a Sephardic jurist, codifier, and mystic whose comprehensive codifications of Jewish law (*halakha*)—most notably *Beit Yosef* and the *Shulchan Aruch*—represent a monumental synthesis of legal tradition. Born in 1488, probably in Toledo (some sources say only Spain or Portugal), before the 1492 expulsion of Jews from Spain, Karo spent his mature years in Ottoman Safed (Galilee). His major writings were not merely prescriptive codes: *Beit Yosef* in particular surveys the sources and opinions of earlier authorities across centuries and regions.
 
 ## Historical Context
 

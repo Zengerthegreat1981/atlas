@@ -4,6 +4,7 @@ id: "ANT-13067"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Alfred L. Kroeber"
 en: "Alfred L. Kroeber"
 crumb: "Anthropology ← American School ← Boasian Cultural Relativism ← Alfred L. Kroeber"

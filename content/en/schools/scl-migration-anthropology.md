@@ -4,6 +4,7 @@ id: "ANT-13050"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Migration Anthropology"
 en: "Migration Anthropology"
 crumb: "Anthropology ← Schools ← Migration Anthropology"

@@ -4,6 +4,7 @@ id: "CON-12007"
 type: "مفهوم"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "sociolinguistics"
 cultural_origin: "anglo-european"
 title: "The Mood System (Halliday)"
@@ -24,11 +25,11 @@ The analytical apparatus that realizes the interpersonal function within the mod
 
 ## A binary structure: Subject and Finite
 
-The mood system analyzes the clause into two essential components that together form the "mood structure": the **Subject** (the element that is made responsible for the validity or success of the proposed content) and the **Finite** (the element that links the proposition to the moment of speaking through grammatical tense or a guiding modality). The rest of the clause consists of the "Residue," which is of less interactive importance.
+The mood system analyzes the clause into two essential components that together form the "mood structure": the **Subject** (the element that is made responsible for the validity or success of the proposed content) and the **Finite** (the element that links the proposition to the moment of speaking through grammatical tense or a guiding modality). Most of the rest of the clause forms the "Residue," which is of less interactive importance.
 
 ## Mood types and speech functions
 
-The order and presence of Subject and Finite distinguish the basic mood types in English. In a **declarative**, Subject precedes Finite (*she is leaving*). In a **yes/no interrogative**, Finite precedes Subject (*is she leaving*). In a **wh-interrogative**, the wh-element is initial; if that element is the Subject, Subject still precedes Finite (*who is leaving*), and if it is not, Finite precedes Subject (*what is she reading*). An **imperative** often has no overt Subject (*leave*), and the Finite may be absent as well. These patterns are the usual realizations of the speech functions Halliday distinguishes: giving information (statement), demanding information (question), giving goods-and-services (offer), and demanding goods-and-services (command). The match is a default, not a rule. A declarative can function as a command ("You will leave now"). The rest of the clause, outside Subject and Finite, is the Residue: Predicator, Complements, and Adjuncts.
+The order and presence of Subject and Finite distinguish the basic mood types in English. In a **declarative**, Subject precedes Finite (*she is leaving*). In a **yes/no interrogative**, Finite precedes Subject (*is she leaving*). In a **wh-interrogative**, the wh-element is initial; if that element is the Subject, Subject still precedes Finite (*who is leaving*), and if it is not, Finite precedes Subject (*what is she reading*). An **imperative** often has no overt Subject (*leave*), and the Finite may be absent as well. These patterns are the usual realizations of the speech functions Halliday distinguishes: giving information (statement), demanding information (question), giving goods-and-services (offer), and demanding goods-and-services (command). The match is a default, not a rule. A declarative can function as a command ("You will leave now"). The Residue contains the Predicator, Complements, and residual Adjuncts. Not every Adjunct belongs to it: mood Adjuncts (for example of probability or usuality) are counted with the Mood element, and conjunctive Adjuncts fall outside both.
 
 ## Mood as a tool for negotiating interactional roles
 

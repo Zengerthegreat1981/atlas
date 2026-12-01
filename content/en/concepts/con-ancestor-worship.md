@@ -4,6 +4,7 @@ id: "ANT-13166"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ancestor Worship"
 en: "Ancestor Worship"
 crumb: "Anthropology ← Ancestor Worship"

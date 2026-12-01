@@ -4,6 +4,7 @@ id: THK-6440
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Herbert Blumer
 en: Herbert Blumer
 crumb: "Sociology ← Herbert Blumer"

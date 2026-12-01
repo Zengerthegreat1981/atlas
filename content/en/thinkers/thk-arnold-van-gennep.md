@@ -4,6 +4,7 @@ id: "ANT-13064"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Arnold van Gennep: Rites of Passage and Liminality"
 en: "Arnold van Gennep"
 crumb: "Ritual Theory ← Rite of Passage ← Arnold van Gennep"
@@ -51,7 +52,7 @@ The book treats rites of birth, childhood, initiation, betrothal and marriage, a
 - *Tabou et totémisme à Madagascar* (1904) and *Mythes et légendes d'Australie* (1906): early comparative studies from published sources.
 - *Les rites de passage* (1909; English translation 1960 by Monika B. Vizedom and Gabrielle L. Caffee).
 - *La formation des légendes* (1910): a study of the formation of legends.
-- *Manuel de folklore français contemporain* (1937–1958, multi-volume, completed after his death): a large systematic survey of French popular customs, in which he argued that folklore should be studied as a living, regional social science.
+- *Manuel de folklore français contemporain* (1937–1958, multi-volume, left unfinished at his death): a large systematic survey of French popular customs, in which he argued that folklore should be studied as a living, regional social science.
 - *L'état actuel du problème totémique* (1920): a critical review of theories of totemism.
 
 ## Influence and Debates

@@ -4,6 +4,7 @@ id: "THK-10726"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Algirdas Julien Greimas"
@@ -66,7 +67,7 @@ The dissemination of Greimas's work in the English-speaking world lagged behind 
 
 ## Sources
 
-- Greimas, Algirdas Julien (1966). *Sémantique structurale*. Larousse.
+- Greimas, Algirdas Julien (1966). *Sémantique structurale: recherche de méthode*. Larousse.
 - Greimas, Algirdas Julien (1983). *Du sens II*. Éditions du Seuil.
 - Greimas, Algirdas Julien; Courtés, Joseph (1979). *Sémiotique: Dictionnaire raisonné de la théorie du langage*. Hachette.
 - Greimas, Algirdas Julien; Fontanille, Jacques (1991). *Sémiotique des passions: Des états de choses aux états d'âme*. Éditions du Seuil.

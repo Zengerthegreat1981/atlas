@@ -4,6 +4,7 @@ id: "ANT-13260"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Marshall Sahlins"
 en: "Marshall Sahlins"
 crumb: "Anthropology ← Economic Anthropology ← Marshall Sahlins"

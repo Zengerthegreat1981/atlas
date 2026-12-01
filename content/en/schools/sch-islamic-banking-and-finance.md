@@ -4,6 +4,7 @@ id: "SCH-13274"
 type: "مدرسة"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Islamic Banking and Finance"
 en: "Islamic Banking and Finance"
 crumb: "Political Economy ← Schools ← Islamic Banking and Finance"
@@ -38,7 +39,7 @@ Islamic banking rests on a set of contractual forms that replace the loan bearin
 
 - **Murabaha**: the sale of a commodity at a deferred price that includes a known profit margin, instead of interest on a cash loan.
 - **Mudaraba**: a partnership in which one party provides the capital and the other provides the labour. Profit is divided at an agreed ratio, while the capital provider alone bears the financial loss.
-- **Musharaka**: a partnership in which both parties contribute capital and labour, sharing profit and loss according to each party's share.
+- **Musharaka**: a partnership in which the parties contribute capital and may, but need not all, take part in the work. Profit is divided at an agreed ratio (juristic views limit how far it may depart from capital shares, notably for a partner who agrees not to work), while loss is borne in proportion to capital.
 
 These forms seek to move the financing relationship from a creditor-debtor relation with a contractually fixed return to a partnership in the actual risk of investment. In practice, murabaha has accounted for a much larger share of bank assets than the partnership contracts.
 

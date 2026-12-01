@@ -4,6 +4,7 @@ id: "CON-9561"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Covering Law Model (Hempel)"
 en: "Covering Law Model (Hempel)"
 crumb: "Historiography ← Concepts ← Covering Law Model (Hempel)"
@@ -31,7 +32,7 @@ Under the strict deductive-nomological version, $E$ must follow logically and de
 
 ## The Inductive-Statistical Modification
 
-Recognizing that deterministic universal laws are rarely available in human affairs, Hempel subsequently developed the Inductive-Statistical (I-S) model in "Aspects of Scientific Explanation" (1965). In this form, the covering law is probabilistic or statistical rather than strictly universal (e.g., "in circumstances $C$, outcome $E$ occurs with high probability $p$"). Here, the explanans confers high inductive support rather than deductive certainty upon the explanandum, reflecting the probabilistic generalizations typical of historical analysis.
+Recognizing that deterministic universal laws are rarely available in human affairs, Hempel subsequently developed the Inductive-Statistical (I-S) model, notably in "Deductive-Nomological vs. Statistical Explanation" (1962) and in "Aspects of Scientific Explanation" (1965). In this form, the covering law is probabilistic or statistical rather than strictly universal (e.g., "in circumstances $C$, outcome $E$ occurs with high probability $p$"). Here, the explanans confers high inductive support rather than deductive certainty upon the explanandum, reflecting the probabilistic generalizations typical of historical analysis.
 
 ## Critical Debates and Philosophical Repercussions
 
@@ -39,7 +40,7 @@ Hempel's model became the central battleground in post-war analytical philosophy
 
 - **Idealist and Hermeneutic Critiques**: Drawing on Wilhelm Dilthey and R. G. Collingwood, critics argued that human actions cannot be subsumed under mechanical laws. Collingwood maintained that history seeks the internal thought of historical agents through imaginative "re-enactment," not external physical causality.
 - **Rational Explanation (William Dray)**: In *Laws and Explanation in History* (1957), Dray rejected the necessity of general laws, contending that historical explanation operates through "rational explanation": showing that an action was appropriate or intelligible from the agent's point of view, without claiming that all agents invariably act similarly under identical conditions.
-- **Narrative Philosophy of History**: Philosophers such as Maurice Mandelbaum, Patrick Gardiner, and Arthur Danto argued that historians explain events through continuous narrative sequences and contextual configurations rather than deductive subsumption under nomological generalizations.
+- **Narrative Philosophy of History**: Philosophers such as Patrick Gardiner and Arthur Danto argued that historians explain events through continuous narrative sequences and contextual configurations rather than deductive subsumption under nomological generalizations. Maurice Mandelbaum, by contrast, gave qualified support to the view that explaining particular actions presupposes law-like generalizations, and regarded narrative as primarily descriptive and distinct from explanation.
 
 ## Sources
 

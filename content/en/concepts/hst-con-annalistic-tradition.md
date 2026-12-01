@@ -4,6 +4,7 @@ id: "HST-0056"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Annalistic Tradition in Ancient Historiography"
 en: "Annalistic Tradition in Ancient Historiography"
 crumb: "Historiography ← Concepts ← Annalistic Tradition in Ancient Historiography"
@@ -45,4 +46,4 @@ The annalistic format generated persistent methodological dilemmas:
 - Frier, Bruce W. *Libri Annales Pontificum Maximorum: The Origins of the Annalistic Tradition*. Rome: American Academy in Rome, 1979.
 - Kraus, Christina S., and A. J. Woodman. *Latin Historians*. Oxford: Oxford University Press, 1997.
 - Oakley, S. P. *A Commentary on Livy, Books VI–X*. Vol. 1: Introduction and Book VI. Oxford: Clarendon Press, 1997.
-- Woodman, A. J. *Tacitus Reviewed*. Oxford: Oxford University Press, 1998.
+- Woodman, A. J. *Tacitus Reviewed*. Oxford: Clarendon Press, 1998.

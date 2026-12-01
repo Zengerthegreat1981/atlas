@@ -4,6 +4,7 @@ id: SOC-14468
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Evicted
 en: Evicted
 crumb: Sociology ← Evicted

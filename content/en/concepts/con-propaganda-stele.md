@@ -4,6 +4,7 @@ id: "CON-12708"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Royal Propaganda and Stele"
 en: "Royal Propaganda and Stele"
 crumb: "Historiography ← Concepts ← Royal Propaganda and Stele"
@@ -46,4 +47,4 @@ This concept is directly related to inscriptions and material documents in gener
 - Grayson, A. K. "Assyria and Babylonia." *Orientalia* 49, no. 2 (1980): 140–194.
 - Liverani, Mario. "Memorandum on the Approach to Historiographic Texts." *Orientalia* 42 (1973): 178–194.
 - Roth, Martha T. *Law Collections from Mesopotamia and Asia Minor*. Atlanta: Scholars Press, 1995.
-- Winter, Irene J. "After the Battle Is Over: The 'Stele of the Vultures' and the Beginning of Historical Narrative in Art of the Ancient Near East." In *Pictorial Narrative in Antiquity to the Middle Ages*, Studies in the History of Art 16: 11–32. Washington, D.C.: National Gallery of Art, 1985.
+- Winter, Irene J. "After the Battle Is Over: The 'Stele of the Vultures' and the Beginning of Historical Narrative in Art of the Ancient Near East." In *Pictorial Narrative in Antiquity and the Middle Ages*, Studies in the History of Art 16: 11–32. Washington, D.C.: National Gallery of Art, 1985.

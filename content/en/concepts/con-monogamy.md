@@ -4,6 +4,7 @@ id: "ANT-13197"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Monogamy"
 en: "Monogamy"
 crumb: "Anthropology ← Monogamy"

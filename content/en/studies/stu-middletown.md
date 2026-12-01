@@ -4,6 +4,7 @@ id: SOC-14461
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Middletown
 en: Middletown
 crumb: Sociology ← Middletown

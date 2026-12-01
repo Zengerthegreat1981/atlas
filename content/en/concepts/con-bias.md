@@ -4,6 +4,7 @@ id: SOC-14258
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Bias"
 en: Bias
 crumb: "Sociology ← Bias"

@@ -4,6 +4,7 @@ id: "THK-0628"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Gregory Bateson"
 en: "Gregory Bateson"
 crumb: "Anthropology ← Gregory Bateson"
@@ -54,7 +55,7 @@ Critics have noted the limits of his work. The double-bind theory, influential a
 ## Sources
 
 - Bateson, Gregory. *Naven: A Survey of the Problems Suggested by a Composite Picture of the Culture of a New Guinea Tribe Drawn from Three Points of View*. Cambridge: Cambridge University Press, 1936.
-- Bateson, Gregory. *Steps to an Ecology of Mind: Collected Essays in Anthropology, Psychiatry, Evolution, and Epistemology*. Chicago: University of Chicago Press, 1972.
+- Bateson, Gregory. *Steps to an Ecology of Mind: Collected Essays in Anthropology, Psychiatry, Evolution, and Epistemology*. San Francisco: Chandler Publishing Company, 1972.
 - Bateson, Gregory. *Mind and Nature: A Necessary Unity*. New York: E. P. Dutton, 1979.
 - Bateson, Gregory, Don D. Jackson, Jay Haley, and John H. Weakland. "Toward a Theory of Schizophrenia." *Behavioral Science* 1 (1956): 251–264.
 - Bateson, Gregory, and Margaret Mead. *Balinese Character: A Photographic Analysis*. New York: New York Academy of Sciences, 1942.

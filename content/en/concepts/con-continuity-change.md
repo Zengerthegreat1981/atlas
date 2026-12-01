@@ -4,6 +4,7 @@ id: "ANT-13147"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Continuity and Change"
 en: "Continuity and Change"
 crumb: "Anthropology ← Continuity and Change"

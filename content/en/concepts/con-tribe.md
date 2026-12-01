@@ -4,6 +4,7 @@ id: "ANT-13210"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tribe"
 en: "Tribe"
 crumb: "Anthropology ← Tribe"

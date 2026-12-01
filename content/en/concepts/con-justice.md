@@ -4,6 +4,7 @@ id: "ANT-13126"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Justice"
 en: "Justice"
 crumb: "Anthropology ← Justice"

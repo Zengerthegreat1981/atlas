@@ -4,6 +4,7 @@ id: "ANT-13118"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Equality"
 en: "Equality"
 crumb: "Anthropology ← Equality"

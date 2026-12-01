@@ -4,6 +4,7 @@ id: "ANT-13106"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Reciprocity"
 en: "Reciprocity"
 crumb: "Anthropology ← Concepts ← Reciprocity"
@@ -44,7 +45,7 @@ Yet reciprocity is not always benign. It can lock people into exploitative relat
 
 ## Sources
 
-1. Mauss, Marcel (1925). *The Gift: The Form and Reason for Exchange in Archaic Societies*. (English translation, 1954.)
+1. Mauss, Marcel (1925). *The Gift: The Form and Reason for Exchange in Archaic Societies*. (English translations: Ian Cunnison, 1954; W. D. Halls, Routledge, 1990.)
 2. Malinowski, Bronisław (1922). *Argonauts of the Western Pacific*. Routledge.
 3. Lévi-Strauss, Claude (1949). *The Elementary Structures of Kinship*. (English translation, 1969.)
 4. Gouldner, Alvin W. (1960). "The Norm of Reciprocity: A Preliminary Statement." *American Sociological Review* 25(2), 161–178.

@@ -4,6 +4,7 @@ id: SOC-14240
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Stereotypes
 en: Stereotypes
 crumb: Sociology ← Stereotypes

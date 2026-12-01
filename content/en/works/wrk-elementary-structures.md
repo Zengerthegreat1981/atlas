@@ -4,6 +4,7 @@ id: "ANT-13265"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Elementary Structures of Kinship"
 en: "The Elementary Structures of Kinship"
 crumb: "Lévi-Strauss · Kinship & Exchange"

@@ -4,6 +4,7 @@ id: SOC-14479
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Killers of the Flower Moon
 en: Killers of the Flower Moon
 crumb: Sociology ← Killers of the Flower Moon

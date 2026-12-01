@@ -4,6 +4,7 @@ id: "BRN-1080"
 type: "تيار"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Sraffian Neo-Ricardian Economics: Commodities Produced by Means of Commodities"
 en: "Sraffian Neo-Ricardian Economics: Commodities Produced by Means of Commodities"
 crumb: "Political Economy ← Branches ← Sraffian Neo-Ricardian Economics"
@@ -34,7 +35,7 @@ Sraffa (1898–1983), who had also edited the collected works of Ricardo, influe
 
 ## Sraffa's Standard Commodity
 
-Sraffa offered another influential technical instrument, known as the "standard commodity": a constructed composite commodity whose means of production and net product are in the same proportions in every industry, so that the ratio of its net product to its means of production does not change with prices. Measured in this standard, the relation between the wage share and the rate of profit becomes linear (r = R(1 − w), where R is the maximum rate of profit). It thus provides an invariable measure of value when distribution changes. The instrument was later used in several analyses of the relationship between wages and profits in the aggregate economy without relying on the concept of subjective marginal utility, which established Sraffa's standing as a technical bridge between classical political economy and modern forms of non-neoclassical mathematical analysis.
+Sraffa offered another influential technical instrument, known as the "standard commodity": a constructed composite commodity whose net product and aggregate means of production consist of the same commodities in the same proportions, so that the ratio of its net product to its means of production does not change with prices. Measured in this standard, the relation between the wage share and the rate of profit becomes linear (r = R(1 − w), where R is the maximum rate of profit). It thus provides an invariable measure of value when distribution changes. The instrument was later used in several analyses of the relationship between wages and profits in the aggregate economy without relying on the concept of subjective marginal utility, which established Sraffa's standing as a technical bridge between classical political economy and modern forms of non-neoclassical mathematical analysis.
 
 ## Sources
 

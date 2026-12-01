@@ -4,6 +4,7 @@ id: "ANT-13127"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Law"
 en: "Law"
 crumb: "Anthropology ← Law"

@@ -4,6 +4,7 @@ id: "ANT-13313"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Pluralism"
 en: "Cultural Pluralism"
 crumb: "Anthropology ← Cultural Pluralism"

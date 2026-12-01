@@ -4,6 +4,7 @@ id: "ANT-13122"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Succession"
 en: "Succession"
 crumb: "Anthropology ← Succession"

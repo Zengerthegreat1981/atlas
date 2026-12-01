@@ -4,6 +4,7 @@ id: "ANT-13199"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Polyandry"
 en: "Polyandry"
 crumb: "Anthropology ← Polyandry"

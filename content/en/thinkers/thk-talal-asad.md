@@ -4,6 +4,7 @@ id: "ANT-13262"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Talal Asad"
 en: "Talal Asad"
 crumb: "Anthropology ← Critique and the Reflexive Turn ← Talal Asad"

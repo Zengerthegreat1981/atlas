@@ -3,6 +3,7 @@ slug: "thk-richard-sennett"
 id: "THK-10326"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Richard Sennett"
 en: "Richard Sennett"
 crumb: "Sociology ← Thinkers ← Richard Sennett"
@@ -23,7 +24,7 @@ gaps: []
 
 # Richard Sennett
 
-An American-British sociologist, professor at New York University and the London School of Economics, and one of the best-known contemporary writers on work, the city and public life. He is known for his influential diagnosis of the effect of the new "flexible capitalism" on individual character and stable human relationships.
+An American-British sociologist, formerly a professor at New York University and the London School of Economics, and one of the best-known contemporary writers on work, the city and public life. He is known for his influential diagnosis of the effect of the new "flexible capitalism" on individual character and stable human relationships.
 
 ## Life and Context
 

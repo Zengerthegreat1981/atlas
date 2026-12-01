@@ -4,6 +4,7 @@ id: STU-0010
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Moka Exchange Among Mount Hagen Peoples
 en: Moka Exchange Among Mount Hagen Peoples – Strathern on Prestige Competition
 ar: تبادل الموكا بين شعوب جبل هاجن - دراسة ستراثيرن للمنافسة الحالية

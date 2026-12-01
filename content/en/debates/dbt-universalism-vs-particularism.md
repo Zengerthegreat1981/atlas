@@ -4,6 +4,7 @@ id: SOC-14504
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Universalism versus Particularism
 en: Universalism versus Particularism
 crumb: Sociology ← Debates ← Universalism versus Particularism

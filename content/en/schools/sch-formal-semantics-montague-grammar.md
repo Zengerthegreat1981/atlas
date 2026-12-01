@@ -4,6 +4,7 @@ id: "SCH-9216"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Formal Semantics (Montague Grammar)"
@@ -35,7 +36,7 @@ Montague used intensional logic to treat sentence meaning through **possible wor
 
 ## Generalized Quantifiers and Categorial Grammar
 
-Montague relied on **categorial grammar**, which Kazimierz Ajdukiewicz and Joachim Lambek had developed earlier, to assign each syntactic category a corresponding semantic type. In a simple extensional fragment, for example, names denote individuals and an intransitive verb is a function from individuals to truth values; in PTQ itself, noun phrases are treated uniformly as sets of properties. This mechanism enabled the treatment of quantificational expressions ("every," "some," "most") as **generalized quantifiers**. Jon Barwise and Robin Cooper later formulated this framework in a more general form, and it became a standard tool for the logical analysis of the structure of noun phrases.
+Montague assigned syntactic categories corresponding semantic types, in a relationship comparable to that found in **categorial grammar**, which Kazimierz Ajdukiewicz and Joachim Lambek had developed earlier. His syntax, however, is not itself categorial grammar. In a simple extensional fragment, for example, names denote individuals and an intransitive verb is a function from individuals to truth values; in PTQ itself, noun phrases are treated uniformly as sets of properties. This mechanism enabled the treatment of quantificational expressions ("every," "some," "most") as **generalized quantifiers**. Jon Barwise and Robin Cooper later formulated this framework in a more general form, and it became a standard tool for the logical analysis of the structure of noun phrases.
 
 ## Later Development: Heim, Kratzer and Kamp
 

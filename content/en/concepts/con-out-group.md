@@ -4,6 +4,7 @@ id: SOC-14239
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Out-group
 en: Out-group
 crumb: Sociology ← Out-group

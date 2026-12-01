@@ -4,6 +4,7 @@ id: "ANT-13193"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Usufruct Rights"
 en: "Usufruct Rights"
 crumb: "Anthropology ← Property and Land ← Usufruct Rights"

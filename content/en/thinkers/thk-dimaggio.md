@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "applied-specialized"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Paul J. DiMaggio"
 en: "Paul J. DiMaggio"
 dates: "United States · 1951–"
@@ -38,7 +39,7 @@ Through this work with Powell and others, the new institutionalism became a basi
 
 ## Work on Culture and the Arts
 
-DiMaggio also made major contributions to the sociology of culture. His 1982 article "Cultural Capital and School Success" (*American Sociological Review* 47) tested Bourdieu's idea of cultural capital on US high-school students, and he studied the arts and nonprofit cultural organizations, editing *Nonprofit Enterprise in the Arts* (1986). Later work addressed culture and cognition (a 1997 review in the *Annual Review of Sociology*), polarization of social attitudes in the United States, and social inequality in internet use.
+DiMaggio also made major contributions to the sociology of culture. His 1982 article "Cultural Capital and School Success" (*American Sociological Review* 47) tested Bourdieu's idea of cultural capital on US high-school students, and he studied the arts and nonprofit cultural organizations, editing *Nonprofit Enterprise in the Arts* (Oxford University Press, 1987). Later work addressed culture and cognition (a 1997 review in the *Annual Review of Sociology*), polarization of social attitudes in the United States, and social inequality in internet use.
 
 ## Main Works
 

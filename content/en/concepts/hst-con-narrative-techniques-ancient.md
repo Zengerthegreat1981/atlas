@@ -4,6 +4,7 @@ id: "HST-0066"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Narrative Techniques in Ancient Historiography"
 en: "Narrative Techniques in Ancient Historiography"
 crumb: "Historiography ← Concepts ← Narrative Techniques in Ancient Historiography"
@@ -29,7 +30,7 @@ Thucydides (c. 460–c. 400 BCE) articulated the foundational methodological cha
 
 Ancient rhetoric placed enormous value on *enargeia* (Latin *evidentia* or *illustratio*)—the narrative technique of describing events with such sensory detail that readers felt transported to the scene as eyewitnesses. Hellenistic "tragic historians" such as Duris of Samos and Phylarchus sought to evoke terror (*phobos*) and pity (*eleos*). In Book II of his *Histories* (2.56), Polybius launched a famous polemic against Phylarchus, arguing that the historian's duty was not to astonish readers through theatrical embellishments (*ekplēxis*) like a tragedian, but to record unvarnished truth for practical instruction.
 
-Nevertheless, Roman historians mastered disciplined *enargeia* to achieve dramatic and moral impact. In *Ab Urbe Condita* (1.29), Livy brought the destruction of Alba Longa before the reader's eyes not through administrative records, but by evoking the lamentations of women, the confusion of citizens, and the collapse of temples. Similarly, Tacitus rendered the visit of Germanicus to the Teutoburg Forest (*Annals* 1.61–62) with unforgettable gothic intensity, detailing the scattered weapons, bleaching bones and skulls nailed to tree trunks, and savage altars where Roman tribunes had been slaughtered.
+Nevertheless, Roman historians mastered disciplined *enargeia* to achieve dramatic and moral impact. In *Ab Urbe Condita* (1.29), Livy brought the destruction of Alba Longa before the reader's eyes not through administrative records, but by evoking the lamentations of women, the confusion of citizens, and the temples surrounded by armed men, which he says were spared. Similarly, Tacitus rendered the visit of Germanicus to the Teutoburg Forest (*Annals* 1.61–62) with unforgettable gothic intensity, detailing the scattered weapons, bleaching bones and skulls nailed to tree trunks, and savage altars where Roman tribunes had been slaughtered.
 
 ## Characterization and Annalistic Structure
 

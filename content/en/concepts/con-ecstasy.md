@@ -4,6 +4,7 @@ id: "ANT-13178"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ecstasy"
 en: "Ecstasy"
 crumb: "Anthropology ← Ecstasy"

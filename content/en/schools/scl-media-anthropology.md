@@ -4,6 +4,7 @@ id: "ANT-13287"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Media Anthropology"
 en: "Media Anthropology"
 crumb: "Anthropology ← Schools ← Media Anthropology"

@@ -4,6 +4,7 @@ id: "WRK-2115"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Argonauts of the Western Pacific"
 en: "Argonauts of the Western Pacific"
 crumb: "Anthropology ← Works ← Argonauts of the Western Pacific"

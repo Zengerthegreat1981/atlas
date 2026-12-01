@@ -4,6 +4,7 @@ id: "WRK-20371"
 type: "عمل / كتاب"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Imperialism, the Highest Stage of Capitalism"
 author: "Vladimir Lenin"
 author_slug: "thk-vladimir-lenin"
@@ -26,7 +27,7 @@ gaps: []
 ---
 # Imperialism, the Highest Stage of Capitalism
 
-**Vladimir Lenin** wrote this pamphlet in 1916, during the First World War, and it was published in full in 1917. Its aim was direct and political: to explain the ongoing war in economic structural terms, and to refute the position of the European socialist parties that had supported their national governments in the war as a just defensive war.
+**Vladimir Lenin** wrote this pamphlet in 1916, during the First World War, and it was first published in Petrograd in 1917, with cuts and changes of wording made by the publisher. Its aim was direct and political: to explain the ongoing war in economic structural terms, and to refute the position of the European socialist parties that had supported their national governments in the war as a just defensive war.
 
 ## Theoretical sources: Hobson and Hilferding, and the dispute with Luxemburg
 

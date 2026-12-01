@@ -4,6 +4,7 @@ id: "SCH-1115"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Psychological Anthropology"
 en: "Psychological Anthropology"
 crumb: "Anthropology ← Schools ← Psychological Anthropology"
@@ -34,7 +35,7 @@ Richard Shweder's Thinking Through Cultures (1991) is a landmark of the field, a
 
 Robert I. Levy's Tahitians: Mind and Experience in the Society Islands (1973) became a model ethnography of emotion, showing how Tahitians experience and talk about feelings in ways shaped by their cultural emphasis on self-control and social harmony. Unni Wikan's Managing Turbulent Hearts: A Balinese Formula for Living (1990) explored how Balinese people manage emotion through cultural practices of concealment and composure. Vincent Crapanzano's The Hamadsha: A Study in Moroccan Ethnopsychiatry (1973) examined healing rituals and spirit possession as forms of psychological experience. Jean Briggs's Never in Anger (1970) described emotional training in an Inuit family from the uneasy place she occupied inside it. Michelle Rosaldo treated Ilongot emotion as bound up with social relations and judgment. Catherine Lutz argued, from fieldwork on Ifaluk, that a Western split between emotion and reason shapes what researchers notice. Levy also showed that Tahitians elaborate some feelings and leave others little named. A translated emotion word does not by itself establish an identical experience, and a vocabulary list does not show what people feel. Thomas Csordas used embodiment to interpret charismatic healing.
 
-More recent work includes Tanya Luhrmann's Of Two Minds: An Anthropologist Looks at American Psychiatry (2000), an ethnography of American psychiatrists that treats biomedicine itself as a culture, and her later work on prayer, voice-hearing, and religious experience. The field has also been shaped by the study of the self and personhood, notably in the volume Culture Theory: Essays on Mind, Self, and Emotion (1984), edited by Richard Shweder and Robert LeVine, and by the anthropology of the senses and embodiment.
+More recent work includes Tanya Luhrmann's Of Two Minds: The Growing Disorder in American Psychiatry (2000), an ethnography of American psychiatrists that treats biomedicine itself as a culture, and her later work on prayer, voice-hearing, and religious experience. The field has also been shaped by the study of the self and personhood, notably in the volume Culture Theory: Essays on Mind, Self, and Emotion (1984), edited by Richard Shweder and Robert LeVine, and by the anthropology of the senses and embodiment.
 
 ## Method
 
@@ -66,7 +67,7 @@ Scholars disagree about psychic universals, the explanatory reach of psychoanaly
 - Shweder, Richard A., and Robert A. LeVine, eds. Culture Theory: Essays on Mind, Self, and Emotion. 1984.
 - Shweder, Richard A. Thinking Through Cultures: Expeditions in Cultural Psychology. 1991.
 - Wikan, Unni. Managing Turbulent Hearts: A Balinese Formula for Living. 1990.
-- Luhrmann, Tanya M. Of Two Minds: An Anthropologist Looks at American Psychiatry. 2000.
+- Luhrmann, Tanya M. Of Two Minds: The Growing Disorder in American Psychiatry. 2000.
 - Sapir, Edward. "Cultural Anthropology and Psychiatry." Journal of Abnormal and Social Psychology 27 (1932).
 - Benedict, Ruth. The Chrysanthemum and the Sword: Patterns of Japanese Culture. 1946.
 - Briggs, Jean L. Never in Anger: Portrait of an Eskimo Family. 1970.

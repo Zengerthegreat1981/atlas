@@ -4,6 +4,7 @@ id: "HST-0035"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Lucan"
 en: "Lucan"
 crumb: "Historiography ← Lucan"
@@ -57,5 +58,5 @@ While his rhetorical style embraces dark paradox, hyperbole, and visceral violen
 - Ahl, Frederick. *Lucan: An Introduction*. Cornell University Press, 1976.
 - Bartsch, Shadi. *Ideology in Cold Blood: A Reading of Lucan's Civil War*. Harvard University Press, 1997.
 - Leigh, Matthew. *Lucan: Spectacle and Engagement*. Oxford University Press, 1997.
-- Lucan. *Civil War*. Translated with an introduction and notes by Susan H. Braund, Oxford World's Classics, Oxford University Press, 1992.
+- Lucan. *Civil War*. Translated with an introduction and notes by Susan H. Braund, Clarendon Press, 1992.
 - Masters, Jamie. *Poetry and Civil War in Lucan's Bellum Civile*. Cambridge University Press, 1992.

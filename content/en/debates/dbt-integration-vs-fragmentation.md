@@ -4,6 +4,7 @@ id: SOC-14506
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Integration versus Fragmentation
 en: Integration versus Fragmentation
 crumb: Sociology ← Debates ← Integration versus Fragmentation

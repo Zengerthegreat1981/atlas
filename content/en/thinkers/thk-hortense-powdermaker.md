@@ -4,6 +4,7 @@ id: "ANT-13068"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Hortense Powdermaker"
 en: "Hortense Powdermaker"
 crumb: "Anthropology ← Boasian Cultural Relativism ← Hortense Powdermaker"
@@ -26,7 +27,7 @@ Powdermaker was born on 24 December 1896 in Philadelphia, Pennsylvania, into a J
 
 ## Key Works
 
-- *Life in Lesu: A Study of a Melanesian Society in New Ireland* (1933).
+- *Life in Lesu: The Study of a Melanesian Society in New Ireland* (1933).
 - *After Freedom: A Cultural Study in the Deep South* (1939).
 - *Hollywood, the Dream Factory: An Anthropologist Looks at the Movie-Makers* (1950).
 - *Copper Town: Changing Africa: The Human Situation on the Rhodesian Copperbelt* (1962).
@@ -48,7 +49,7 @@ Anthropologists have noted the limits of her approach: her account of the South,
 
 ## Sources
 
-- Powdermaker, Hortense. *Life in Lesu: A Study of a Melanesian Society in New Ireland*. London: Williams & Norgate, 1933.
+- Powdermaker, Hortense. *Life in Lesu: The Study of a Melanesian Society in New Ireland*. London: Williams & Norgate, 1933.
 - Powdermaker, Hortense. *After Freedom: A Cultural Study in the Deep South*. New York: Viking Press, 1939.
 - Powdermaker, Hortense. *Hollywood, the Dream Factory: An Anthropologist Looks at the Movie-Makers*. Boston: Little, Brown, 1950.
 - Powdermaker, Hortense. *Stranger and Friend: The Way of an Anthropologist*. New York: W. W. Norton, 1966.

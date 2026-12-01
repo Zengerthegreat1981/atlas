@@ -4,6 +4,7 @@ id: "ANT-13181"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Barter"
 en: "Barter"
 crumb: "Anthropology ← Barter"
@@ -36,7 +37,7 @@ Caroline Humphrey and Stephen Hugh-Jones's edited volume *Barter, Exchange and V
 
 One major debate concerns the relationship between barter and money. The conventional view treats money as a superior technology that replaces barter. Anthropologists argue the opposite: money and barter coexist, and people move between them strategically. A trader may prefer barter when cash is scarce, when prices are uncertain, or when a transaction should not look like a market sale. In times of economic crisis — hyperinflation, war, or the collapse of a currency — barter often revives, as it did in parts of the former Soviet Union in the 1990s and in Argentina after the crisis of 2001.
 
-A second debate concerns value. In market exchange, prices provide a common measure; in barter, value must be negotiated case by case. This makes barter a site of skill, rhetoric, and social knowledge: a good trader knows the going rates, the quality of goods, and the reputation of the other party. Marshall Sahlins argued that the form of exchange — whether generous, balanced, or exploitative — depends on the social distance between the parties, and barter typically sits in the middle: more calculating than gift-giving among kin, less impersonal than trade with strangers.
+A second debate concerns value. In market exchange, prices provide a common measure; in barter, value must be negotiated case by case. This makes barter a site of skill, rhetoric, and social knowledge: a good trader knows the going rates, the quality of goods, and the reputation of the other party. Marshall Sahlins argued that the form of exchange — whether generous, balanced, or exploitative — depends on the social distance between the parties, and he placed barter and haggling under negative reciprocity, the most impersonal and calculating end of the range, far from the generous giving typical among close kin.
 
 A third dimension is the moral evaluation of barter. In some societies barter is seen as honest and practical; in others it carries a stigma of greed or pettiness, because it makes calculation explicit. The Trobriand Islanders studied by Bronisław Malinowski distinguished sharply between the ceremonial exchange of valuables, which was prestigious, and barter, which was regarded as crass. Such judgements reveal how societies think about the proper relationship between people and things.
 

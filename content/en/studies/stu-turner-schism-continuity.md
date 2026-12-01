@@ -4,6 +4,7 @@ id: "STU-1106"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Schism and Continuity in an African Society"
 en: "Schism and Continuity in an African Society"
 crumb: "Anthropology ← Works ← Schism and Continuity"

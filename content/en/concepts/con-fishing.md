@@ -4,6 +4,7 @@ id: "ANT-13238"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Fishing Practices"
 en: "Fishing Practices"
 crumb: "Anthropology ← Fishing Practices"

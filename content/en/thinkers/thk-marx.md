@@ -4,6 +4,7 @@ id: THK-1516
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Karl Marx
 en: Karl Marx
 crumb: "Sociology ← Karl Marx"

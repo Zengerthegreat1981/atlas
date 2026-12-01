@@ -4,6 +4,7 @@ id: SOC-14509
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Historical versus Ahistorical
 en: Historical versus Ahistorical
 crumb: Sociology ← Debates ← Historical versus Ahistorical

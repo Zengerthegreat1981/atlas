@@ -4,6 +4,7 @@ id: "THK-0308"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ernest Becker"
 en: "Ernest Becker"
 crumb: "Anthropology ← Ernest Becker"
@@ -24,7 +25,7 @@ Ernest Becker (1924–1974) was an American cultural anthropologist whose short,
 
 Becker was born on 27 September 1924 in Springfield, Massachusetts, to Jewish immigrant parents. He served in the infantry during the Second World War and took part in the liberation of a Nazi concentration camp, an experience that left a lasting mark on his thinking about evil and human destructiveness. After the war he served in the American foreign service in Paris, then studied anthropology at Syracuse University, where he completed his doctorate in cultural anthropology in 1960. He sought a general science of man that would connect motivation and evil. His dissertation became his first book, *Zen: A Rational Critique* (1961).
 
-Becker never held a secure, settled academic post. He taught at the State University of New York Upstate Medical Center in Syracuse, where he worked alongside the psychiatrist Thomas Szasz, then at the University of California, Berkeley, and San Francisco State University, where disputes with the administrations over his teaching cost him his posts. In 1969 he moved to Simon Fraser University in Burnaby, British Columbia, where he spent the last five years of his life. There he revised *The Birth and Death of Meaning*, wrote *The Denial of Death*, and worked on the unfinished manuscript that became *Escape from Evil*. Diagnosed with colon cancer in November 1972, he died on 6 March 1974, just as his major work was reaching its audience.
+Becker never held a secure, settled academic post. He taught at the State University of New York Upstate Medical Center in Syracuse, where he worked alongside the psychiatrist Thomas Szasz, then at the University of California, Berkeley, which did not renew his contract, and at San Francisco State University, where he resigned in support of student protesters. In 1969 he moved to Simon Fraser University in Burnaby, British Columbia, where he spent the last five years of his life. There he revised *The Birth and Death of Meaning*, wrote *The Denial of Death*, and worked on the unfinished manuscript that became *Escape from Evil*. Diagnosed with colon cancer in November 1972, he died on 6 March 1974, just as his major work was reaching its audience.
 
 ## Key Works
 

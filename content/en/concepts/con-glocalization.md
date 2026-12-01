@@ -4,6 +4,7 @@ id: "ANT-13302"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Glocalization"
 en: "Glocalization"
 crumb: "Anthropology ← Glocalization"

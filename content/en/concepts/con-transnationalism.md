@@ -4,6 +4,7 @@ id: "ANT-13299"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Transnationalism"
 en: "Transnationalism"
 crumb: "Anthropology ← Transnationalism"

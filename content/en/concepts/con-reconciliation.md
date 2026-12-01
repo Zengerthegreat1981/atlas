@@ -4,6 +4,7 @@ id: "ANT-13333"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Reconciliation"
 en: "Reconciliation"
 crumb: "Anthropology ← Reconciliation"

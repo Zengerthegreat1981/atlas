@@ -4,6 +4,7 @@ id: "CON-3142"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Relativism"
 en: "Cultural Relativism"
 crumb: "Anthropology ← Schools ← Cultural Relativism"

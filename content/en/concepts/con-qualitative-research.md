@@ -4,6 +4,7 @@ id: SOC-14267
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Qualitative Research
 en: Qualitative Research
 crumb: Sociology ← Qualitative Research

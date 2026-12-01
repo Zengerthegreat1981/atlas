@@ -4,6 +4,7 @@ id: SOC-14218
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Alienation"
 en: Alienation
 crumb: "Sociology ← Alienation"

@@ -4,6 +4,7 @@ id: STU-0013
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Tallensi Descent and Social Organization
 en: Tallensi Descent Systems – Fortes on Unilineal Descent Groups
 ar: أنظمة النسب الثالينسي - دراسة فورتس للجماعات النسبية

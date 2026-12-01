@@ -4,6 +4,7 @@ id: "BRN-1116"
 type: "فرع"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Psycholinguistics: Mental Processing of Language"
 en: "Psycholinguistics"
 crumb: "Linguistics ← Branches ← Psycholinguistics"
@@ -59,6 +60,6 @@ Speech errors (such as swapping the syllables of two words by mistake, or replac
 ## Sources
 
 - Harley, Trevor A. *The Psychology of Language: From Data to Theory*. 4th ed., Psychology Press, 2014.
-- Osgood, Charles E., and Thomas A. Sebeok, eds. *Psycholinguistics: A Survey of Theory and Research Problems*. Baltimore: Waverly Press, 1954.
+- Osgood, Charles E., ed., and Thomas A. Sebeok, associate ed. *Psycholinguistics: A Survey of Theory and Research Problems*. Baltimore: Waverly Press, 1954.
 - Miller, George A. "The Magical Number Seven, Plus or Minus Two." *Psychological Review*, vol. 63, no. 2, 1956, pp. 81-97.
 - Werker, Janet F., and Richard C. Tees. "Cross-Language Speech Perception: Evidence for Perceptual Reorganization during the First Year of Life." *Infant Behavior and Development*, vol. 7, no. 1, 1984, pp. 49-63.

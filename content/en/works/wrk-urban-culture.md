@@ -4,7 +4,7 @@ id: "ANT-13271"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
-quality: "incomplete"
+quality: "incomplete, unverified"
 title: "Urban Anthropology: Cities in Their Cultural Settings"
 en: "Urban Anthropology: Cities in Their Cultural Settings"
 crumb: "Anthropology ← Works ← Urban Anthropology"
@@ -43,7 +43,7 @@ A chapter-by-chapter outline of the 1977 book is not available in the discussion
 - Hannerz, Ulf. *Exploring the City: Inquiries Toward an Urban Anthropology*. Columbia University Press, 1980.
 - Eames, Edwin, and Judith Granich Goode. *Anthropology of the City: An Introduction to Urban Anthropology*. Prentice-Hall, 1977.
 - Park, Robert E. "The City: Suggestions for the Investigation of Human Behavior in the Urban Environment." In *The City*, edited by Robert E. Park, Ernest W. Burgess, and Roderick D. McKenzie. University of Chicago Press, 1925.
-- Wiesheu, Walburga. "Variedad urbana-estatal en la secuencia mesoamericana. Una discusión de las categorías preindustriales del modelo de Fox." *Cuicuilco* 5, no. 14 (1998): 135–166.
+- Wiesheu, Walburga. "Variedad urbana-estatal en la secuencia mesoamericana. Una discusión de las categorías preindustriales del modelo de Fox." *Cuicuilco* 5, no. 14 (1998): 135–144.
 - Wirth, Louis. "Urbanism as a Way of Life." *American Journal of Sociology* 44 (1938).
 - Castells, Manuel. *The Urban Question: A Marxist Approach*. Edward Arnold, 1977.
 - Low, Setha M. "The Anthropology of Cities: Imagining and Theorizing the City." *Annual Review of Anthropology* 25 (1996).

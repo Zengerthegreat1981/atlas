@@ -4,6 +4,7 @@ id: "ANT-13044"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Historical Anthropology"
 en: "Historical Anthropology"
 crumb: "Anthropology ← Schools ← Historical Anthropology"
@@ -24,7 +25,7 @@ Historical anthropology is the study of societies across time: it brings the ant
 
 Historical anthropology took shape in the 1960s and 1970s as a reaction against the timelessness of structural-functionalism. E. E. Evans-Pritchard's 1961 lecture "Anthropology and History" argued that social anthropology was closer to historiography than to natural science, and that ethnographers should treat their societies as historical products. In Britain, the Manchester school's studies of Central Africa and the work of historians such as E. P. Thompson showed how ordinary people made history from below. In the United States, the decisive influence was Eric Wolf, whose *Europe and the People Without History* (1982) argued that the peoples anthropologists studied — peasants, tribal societies, enslaved laborers — had always been part of world history, drawn into global processes of trade, conquest, and capitalism. There were no "people without history," only people whose history had been written out of the record.
 
-The field matured in the 1980s alongside the new cultural history and the anthropological turn in history itself. Sidney Mintz's *Sweetness and Power* (1985) traced how sugar, a Caribbean plantation crop, became a staple of the English working-class diet, linking the plantation, the slave trade, and the industrial revolution in a single story of consumption and power. Marshall Sahlins's *Islands of History* (1985) showed how Hawaiians understood Captain Cook's arrival through their own cosmology — and how that understanding itself changed the course of events. Bernard Cohn's studies of colonial India demonstrated how British rule invented traditions, codified caste, and turned fluid social practices into fixed administrative categories.
+The field matured in the 1980s alongside the new cultural history and the anthropological turn in history itself. Sidney Mintz's *Sweetness and Power* (1985) traced how sugar, a Caribbean plantation crop, became a staple of the English working-class diet, linking the plantation, the slave trade, and the industrial revolution in a single story of consumption and power. Marshall Sahlins's *Islands of History* (1985) argued that Hawaiians understood Captain Cook's arrival through their own cosmology and that this understanding shaped events, an interpretation contested by Gananath Obeyesekere. Bernard Cohn's studies of colonial India demonstrated how British rule invented traditions, codified caste, and turned fluid social practices into fixed administrative categories.
 
 ## Key Figures
 

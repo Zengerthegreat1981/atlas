@@ -4,6 +4,7 @@ id: "THK-6561"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Victor Turner: Ritual, Symbol, and Social Drama"
 en: "Victor Turner"
 crumb: "Symbolic Anthropology ← Ritual Theory ← Victor Turner"

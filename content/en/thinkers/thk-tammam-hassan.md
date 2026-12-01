@@ -4,6 +4,7 @@ id: "THK-11007"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "other"
 title: "Tammam Hassan"
@@ -60,5 +61,5 @@ Tammam Hassan had a profound influence on the renewal of academic Arabic grammat
 
 - Hassan, Tammam (1955). *Manahij al-Bahth fi al-Lugha* [*Methods of Linguistic Research*]. Anglo-Egyptian Bookshop.
 - Hassan, Tammam (1973). *Al-Lugha al-Arabiya: Ma'naha wa Mabnaha* [*The Arabic Language: Its Meaning and Structure*]. Egyptian General Book Organization.
-- Hassan, Tammam (1981). *Al-Usul: Dirasa Ibistimulujiyya lil-Fikr al-Lughawi ʿind al-ʿArab: al-Nahw, Fiqh al-Lugha, al-Balagha* [*Al-Usul: An Epistemological Study of Arab Linguistic Thought*]. Egyptian General Book Organization.
+- Hassan, Tammam (1981). *Al-Usul: Dirasa Ibistimulujiyya lil-Fikr al-Lughawi ʿind al-ʿArab: al-Nahw, Fiqh al-Lugha, al-Balagha* [*Al-Usul: An Epistemological Study of Arab Linguistic Thought*]. First edition published in Morocco.
 - Daif, Shawqi (1982). *Tajdid al-Nahw* [*Renewing Grammar*]. Dar al-Ma'arif.

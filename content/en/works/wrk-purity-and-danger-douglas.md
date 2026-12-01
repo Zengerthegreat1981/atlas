@@ -4,6 +4,7 @@ id: "WRK-9204"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Purity and Danger"
 en: "Purity and Danger"
 crumb: "Anthropology ← Works ← Purity and Danger"

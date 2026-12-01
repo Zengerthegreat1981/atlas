@@ -4,6 +4,7 @@ id: "ANT-13184"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Labor Specialization"
 en: "Labor Specialization"
 crumb: "Anthropology ← Labor Specialization"

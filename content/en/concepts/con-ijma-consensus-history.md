@@ -4,6 +4,7 @@ id: "CON-12734"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Ijma (Consensus) and Its Role in Understanding Islamic History"
 en: "Ijma (Consensus) and Historical Understanding"
 crumb: "Historiography ← Concepts ← Ijma and History"
@@ -35,7 +36,7 @@ Contemporary researchers continue to disagree about how far it is possible to di
 
 ## Sources
 
-- al-Shafi'i, Muhammad ibn Idris. *al-Risala*. Edited by Ahmad Muhammad Shakir. Cairo: Mustafa al-Babi al-Halabi, 1940. Translated by Majid Khadduri as *Treatise on the Foundations of Islamic Jurisprudence*. Baltimore: Johns Hopkins Press, 1961.
+- al-Shafi'i, Muhammad ibn Idris. *al-Risala*. Edited by Ahmad Muhammad Shakir. Cairo: Mustafa al-Babi al-Halabi, 1940. Translated by Majid Khadduri as *Islamic Jurisprudence: Shafi'i's Risala*. Baltimore: Johns Hopkins Press, 1961; 2nd ed., subtitled *Treatise on the Foundations of Islamic Jurisprudence*, Cambridge: Islamic Texts Society, 1987.
 - Hallaq, Wael B. "On the Authoritativeness of Sunni Consensus." *International Journal of Middle East Studies* 18, no. 4 (1986): 427–454.
 - Hourani, George F. "The Basis of Authority of Consensus in Sunnite Islam." *Studia Islamica*, no. 21 (1964): 13–60.
 - Zysow, Aron. *The Economy of Certainty: An Introduction to the Typology of Islamic Legal Theory*. Atlanta: Lockwood Press, 2013.

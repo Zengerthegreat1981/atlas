@@ -4,6 +4,7 @@ id: "ANT-13217"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Political Representation"
 en: "Political Representation"
 crumb: "Anthropology ← Political Representation"

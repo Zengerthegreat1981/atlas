@@ -4,6 +4,7 @@ id: "ANT-13323"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Neocolonialism"
 en: "Neocolonialism"
 crumb: "Anthropology ← Neocolonialism"

@@ -4,6 +4,7 @@ id: "STU-1206"
 type: "دراسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "other"
 title: "Tok Pisin: A Classic Case Study in Creolization"
@@ -45,5 +46,5 @@ Comparisons of Tok Pisin with English and with Oceanic languages are used to wei
 
 - Mühlhäusler, Peter (1980). "Structural Expansion and the Process of Creolization." In Albert Valdman and Arnold Highfield (eds.), *Theoretical Orientations in Creole Studies*. Academic Press.
 - Mühlhäusler, Peter (1986). *Pidgin and Creole Linguistics*. Blackwell.
-- Verhaar, John W. M. (1995). *Toward a Reference Grammar of Tok Pisin*. University of Hawaiʻi Press.
+- Verhaar, John W. M. (1995). *Toward a Reference Grammar of Tok Pisin: An Experiment in Corpus Linguistics*. University of Hawaiʻi Press.
 - Romaine, Suzanne (2001). "Pidgin and Creole Languages." In Mark Aronoff and Janie Rees-Miller (eds.), *The Handbook of Linguistics*. Blackwell.

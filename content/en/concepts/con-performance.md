@@ -4,6 +4,7 @@ id: "ANT-13228"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Performance"
 en: "Performance"
 crumb: "Anthropology ← Performance"

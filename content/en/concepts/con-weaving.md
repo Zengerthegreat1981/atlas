@@ -4,6 +4,7 @@ id: "ANT-13232"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Weaving"
 en: "Weaving"
 crumb: "Anthropology ← Weaving"

@@ -4,6 +4,7 @@ id: "CON-12666"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Archival Methodology"
 en: "Archival Methodology"
 crumb: "Historiography ← Concepts ← Archival Methodology"
@@ -44,7 +45,7 @@ To interrogate archival holdings critically, historians employ several complemen
 - Cook, Terry. "What is Past is Prologue: A History of Archival Ideas Since 1898." *Archivaria* 43 (1997): 17–63.
 - Duranti, Luciana. "The Concept of Appraisal and Archival Theory." *The American Archivist* 57, no. 2 (1994): 328–344.
 - Harris, Verne. "The Archival Sliver: Power, Memory, and Archives in South Africa." *Archival Science* 2, no. 1–2 (2002): 63–86.
-- Muller, Samuel, J. A. Feith, and Robert Fruin. *Manual for the Arrangement and Description of Archives*. The Hague: Van Stockum, 1898.
+- Muller, Samuel, J. A. Feith, and Robert Fruin. *Handleiding voor het ordenen en beschrijven van archieven*. Groningen: Erven B. van der Kamp, 1898. English translation by Arthur H. Leavitt, from the second Dutch edition of 1920: *Manual for the Arrangement and Description of Archives*, 1940.
 - Schellenberg, T. R. *Modern Archives: Principles and Techniques*. Chicago: University of Chicago Press, 1956.
 - Schwartz, Joan M., and Terry Cook. "Archives, Records, and Power: The Making of Modern Memory." *Archival Science* 2, no. 1–2 (2002): 1–19.
 - Stoler, Ann Laura. *Along the Archival Grain: Epistemic Anxieties and Colonial Common Sense*. Princeton: Princeton University Press, 2009.

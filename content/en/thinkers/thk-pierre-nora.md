@@ -4,6 +4,7 @@ id: "THK-9507"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Pierre Nora"
 en: "Pierre Nora"
 crumb: "Historiography ← Thinkers ← Pierre Nora"
@@ -26,7 +27,7 @@ Pierre Nora (17 November 1931 – 2 June 2025) was a French historian, editor, a
 
 ## Intellectual Context and Publishing Trajectory
 
-Nora occupied a unique position at the intersection of French academic scholarship and literary publishing. Beginning in 1971, he directed the influential series *Bibliothèque des histoires* and *Témoins* at Gallimard, publishing landmark historical works by Michel Foucault, François Furet, Georges Duby, and Emmanuel Le Roy Ladurie. In 1980, together with philosopher Marcel Gauchet, Nora founded the quarterly review *Le Débat*, which served for forty years as one of France's premier intellectual forums for debates on history, politics, and culture.
+Nora occupied a unique position at the intersection of French academic scholarship and literary publishing. He directed the influential series *Témoins* from 1967 and *Bibliothèque des histoires* from 1970 at Gallimard, publishing landmark historical works by Michel Foucault, François Furet, Georges Duby, and Emmanuel Le Roy Ladurie. In 1980, together with philosopher Marcel Gauchet, Nora founded the quarterly review *Le Débat*, which served for forty years as one of France's premier intellectual forums for debates on history, politics, and culture.
 
 ## *Les Lieux de mémoire* and Core Concepts
 
@@ -37,7 +38,7 @@ Between 1984 and 1992, Nora directed the monumental collective enterprise *Les L
 
 ## Institutional Recognition and *Liberté pour l'histoire*
 
-In June 2001, Nora was elected to the Académie française (occupying seat 27, succeeding René Rémond). From this institutional vantage point, he became a central figure in French public debates over historical memory. In December 2005, in response to growing legislative intervention in historical interpretation, Nora co-founded and served as president of the association *Liberté pour l'histoire* (Freedom for History). 
+In June 2001, Nora was elected to the Académie française (occupying seat 27, succeeding Michel Droit). From this institutional vantage point, he became a central figure in French public debates over historical memory. In December 2005, in response to growing legislative intervention in historical interpretation, Nora co-founded and served as president of the association *Liberté pour l'histoire* (Freedom for History). 
 
 Alongside historians such as Jean-Pierre Azéma and Françoise Chandernagor, Nora published a major petition opposing French "memorial laws" (*lois mémorielles*)—including the 1990 Gayssot Act, the 1999 recognition of the Algerian War, the 2001 law recognizing the Armenian genocide, and the 2005 legislative amendment requiring school curricula to recognize the "positive role" of French colonization. Nora argued that while parliaments have a duty to honor victims, they have no legitimate authority to legislate historical truth or transform historical evaluation into a judicial offense.
 

@@ -4,6 +4,7 @@ id: "ANT-13143"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Works and Lives: The Anthropologist as Author"
 en: "Works and Lives: The Anthropologist as Author"
 crumb: "Anthropology ← Works ← Works and Lives"

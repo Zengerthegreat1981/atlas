@@ -4,6 +4,7 @@ id: SOC-14256
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Generalization
 en: Generalization
 crumb: Sociology ← Generalization
@@ -28,7 +29,7 @@ The problem of generalization is as old as the discipline. Émile Durkheim's *Ru
 
 ## Key Debates and Dimensions
 
-The most persistent debate opposes those who treat statistical representativeness as the gold standard and those who argue that case studies can generalize in a different but equally valid way. Robert Yin argued that case studies generalize to theoretical propositions, not to populations, and that multiple cases function like multiple experiments, replicating a finding under varied conditions. Bent Flyvbjerg went further, arguing that the social sciences have overvalued formal generalization and that context-dependent knowledge, gained from close study of particular cases, is often more valuable than the search for universal laws. A second debate concerns the scope of generalization: a finding about American factory workers in the 1950s may not travel to platform workers in Southeast Asia today, because the mechanisms operate in a different institutional context. This raises the question of scope conditions, the explicit statement of where a theory is expected to hold. A third debate concerns generalization across levels of analysis. A regularity observed among individuals, such as a correlation between education and income, does not automatically hold for groups or nations, and inferring group properties from individual data is the ecological fallacy. Conversely, assuming that what holds for a society holds for its members is the individualistic fallacy. Careful generalization must specify the level at which the claim is made.
+The most persistent debate opposes those who treat statistical representativeness as the gold standard and those who argue that case studies can generalize in a different but equally valid way. Robert Yin argued that case studies generalize to theoretical propositions, not to populations, and that multiple cases function like multiple experiments, replicating a finding under varied conditions. Bent Flyvbjerg went further, arguing that the social sciences have overvalued formal generalization and that context-dependent knowledge, gained from close study of particular cases, is often more valuable than the search for universal laws. A second debate concerns the scope of generalization: a finding about American factory workers in the 1950s may not travel to platform workers in Southeast Asia today, because the mechanisms operate in a different institutional context. This raises the question of scope conditions, the explicit statement of where a theory is expected to hold. A third debate concerns generalization across levels of analysis. A regularity observed among individuals, such as a correlation between education and income, does not automatically hold for groups or nations; assuming that it does is the atomistic fallacy. Conversely, assuming that an association observed among groups holds for their individual members is the ecological fallacy. Careful generalization must specify the level at which the claim is made.
 
 ## Empirical Illustrations
 

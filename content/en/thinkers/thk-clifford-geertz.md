@@ -4,6 +4,7 @@ id: "THK-6560"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Clifford Geertz: Interpretive Anthropology and Thick Description"
 en: "Clifford Geertz"
 crumb: "Interpretive Anthropology ← Cultural Semiotics ← Clifford Geertz"

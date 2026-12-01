@@ -4,6 +4,7 @@ id: "ANT-13073"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Edmund Leach: Ritual as Language and Structural Symbolism"
 en: "Edmund Leach"
 crumb: "Structural Anthropology ← Ritual Semiotics ← Edmund Leach"

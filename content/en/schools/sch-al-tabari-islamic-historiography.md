@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "9th–10th century CE"
 methodological_school: "Islamic Historiography — Isnad and Annals"
 level: "متقدم"
+quality: "unverified"
 title: "Al-Tabari and Islamic Historiography"
 en: "Al-Tabari and Islamic Historiography"
 crumb: "Historiography ← Schools ← Al-Tabari and Islamic Historiography"
@@ -33,7 +34,7 @@ Al-Tabari's historical magnum opus, *Tarikh al-Rusul wa-l-Muluk* (History of the
 Al-Tabari's historical method is defined by four structural conventions:
 
 - **The *Isnad* as Evidentiary Backbone**: Adapting the chain of human transmission (*isnad*) developed in Hadith scholarship, al-Tabari generally prefaces historical accounts with chains of named authorities, often reaching back to an eyewitness, anchoring historical authority in transmission rather than deductive speculation.
-- **Annalistic Framing (*Hawliyyat*)**: From the Prophet's Hijra to Medina (1 AH / 622 CE) onward, al-Tabari organizes events chronologically year by year. This annalistic framework disciplined historical narrative into strict sequential time, preventing retroactive teleological distortions.
+- **Annalistic Framing (*Hawliyyat*)**: From the Prophet's Hijra to Medina (1 AH / 622 CE) onward, al-Tabari organizes events chronologically year by year. The result is not a linear narrative but a conjunction of varying accounts, and al-Tabari's editorial role still allowed him to support his own positions.
 - **Narrative Multiplicity without Forced Harmonization**: When dealing with contentious political disputes—most notably the First and Second Civil Wars (*fitnas*)—al-Tabari records multiple, competing, and often mutually contradictory accounts of the same event alongside their respective chains of transmission. He deliberately refrains from synthesizing these reports into an artificial single narrative, placing the raw, competing testimonies before the reader.
 - **Preservation of Lost Early Corpuses**: By acting as a meticulous compiler, al-Tabari preserved vast excerpts from early historical collections that have not survived independently, including the works of Ibn Ishaq (d. 151 AH / 768 CE), Abu Mikhnaf (d. 157 AH / 774 CE), Sayf ibn Umar (d. 180 AH / 796 CE), al-Waqidi (d. 207 AH / 823 CE), and al-Mada'ini (d. c. 228 AH / 843 CE).
 

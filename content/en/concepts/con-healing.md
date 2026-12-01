@@ -4,6 +4,7 @@ id: "ANT-13179"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Healing Practices"
 en: "Healing Practices"
 crumb: "Anthropology ← Healing Practices"
@@ -22,7 +23,7 @@ Healing practices are the organised ways in which societies respond to sickness,
 
 ## Definition
 
-A healing practice is more than a treatment. It involves a diagnosis, a healer, a sufferer, and a community, and it unfolds in a sequence of actions — consultation, ritual, remedy, recovery — that give meaning to the experience of illness. Arthur Kleinman, in *Patients and Healers in the Cultural Context* (1980), distinguished between disease, the biological malfunction as biomedicine understands it, and illness, the lived experience of being unwell. Other scholars, such as Allan Young, developed a third term, sickness, the social meanings and roles attached to being ill. A healing practice may address all three at once, or it may address one while ignoring the others.
+A healing practice is more than a treatment. It involves a diagnosis, a healer, a sufferer, and a community, and it unfolds in a sequence of actions — consultation, ritual, remedy, recovery — that give meaning to the experience of illness. Arthur Kleinman, in *Patients and Healers in the Context of Culture* (1980), distinguished between disease, the biological malfunction as biomedicine understands it, and illness, the lived experience of being unwell. Other scholars, such as Allan Young, developed a third term, sickness, the social meanings and roles attached to being ill. A healing practice may address all three at once, or it may address one while ignoring the others.
 
 Healers take many forms: the herbalist who knows the properties of plants, the diviner who identifies the spirit or witch responsible, the shaman who journeys to retrieve a lost soul, the priest who prays, and the doctor who prescribes. In most societies these figures coexist and compete, and sufferers move between them, trying one remedy after another. Healing is therefore also a matter of choice, of trust, and of what a family can afford.
 
@@ -53,6 +54,6 @@ Recent anthropology has also turned its attention to the suffering of the healer
 - Rivers, W. H. R. *Medicine, Magic, and Religion*. 1924.
 - Evans-Pritchard, E. E. *Witchcraft, Oracles and Magic Among the Azande*. 1937.
 - Frank, Jerome D. *Persuasion and Healing*. 1961.
-- Kleinman, Arthur. *Patients and Healers in the Cultural Context*. 1980.
+- Kleinman, Arthur. *Patients and Healers in the Context of Culture*. 1980.
 - Young, Allan. "The Anthropologies of Illness and Sickness." *Annual Review of Anthropology* 11. 1982.
 - Csordas, Thomas J. *The Sacred Self: A Cultural Phenomenology of Charismatic Healing*. 1994.

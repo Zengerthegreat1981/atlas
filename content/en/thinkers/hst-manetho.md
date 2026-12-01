@@ -4,6 +4,7 @@ id: "HST-0010"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Manetho"
 en: "Manetho"
 crumb: "Historiography ← Manetho"
@@ -34,7 +35,7 @@ Manetho's literary activity occurred alongside that of his contemporary Berossus
 ## The *Aegyptiaca* and the Dynastic Framework
 
 Comprising three books written in Greek, the *Aegyptiaca* organized Egyptian history from the mythical reign of the gods, demigods, and spirits down to the flight of Nectanebo II, the last native pharaoh of the Thirtieth Dynasty, before the Persian reconquest and Alexander the Great (343–332 BCE):
-- **Book 1**: The divine dynasties, the legendary unifier Menes (Narmer), and Dynasties 1 to 11 (the Archaic Period and Old Kingdom).
+- **Book 1**: The divine dynasties, the legendary unifier Menes (sometimes identified with Narmer), and Dynasties 1 to 11 (the Archaic Period and Old Kingdom).
 - **Book 2**: Dynasties 12 to 19 (the Middle Kingdom, Second Intermediate Period, Hyksos rule, and the great pharaohs of the New Kingdom).
 - **Book 3**: Dynasties 20 to 30 (the Ramesside decline, Third Intermediate Period, Nubian and Saite dynasties, Persian conquest, and the final native pharaohs).
 
@@ -56,7 +57,7 @@ Despite distortions introduced by successive copyists, 19th- and 20th-century de
 
 ## Sources
 
-- Dillery, John. *Clio's Other Sons: Berossos and Manetho*. University of Michigan Press, 2015.
+- Dillery, John. *Clio's Other Sons: Berossus and Manetho*. University of Michigan Press, 2015.
 - Manetho. *History of Egypt and Other Works*. Translated by W. G. Waddell, Loeb Classical Library, Harvard University Press, 1940.
 - Redford, Donald B. *Pharaonic King-Lists, Annals and Day-Books: A Contribution to the Study of the Egyptian Sense of History*. Benben Publications, 1986.
 - Verbrugghe, Gerald P., and John M. Wickersham. *Berossos and Manetho, Introduced and Translated: Native Traditions in Ancient Mesopotamia and Egypt*. University of Michigan Press, 1996.

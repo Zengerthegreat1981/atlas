@@ -4,6 +4,7 @@ id: "THK-20436"
 type: "مفكر"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Vladimir Lenin"
 en: "Vladimir Lenin"
 crumb: "Political Economy ← Thinkers ← Vladimir Lenin"
@@ -32,7 +33,7 @@ Lenin's analysis drew explicitly on **John Atkinson Hobson**'s book *Imperialism
 
 ## Lenin's five features of imperialism
 
-Lenin identified five structural economic features that he considered characteristic of the imperialist stage. First, the concentration of production and capital to a degree that creates monopolies playing a decisive role in economic life. Second, the fusion of banking capital with industrial capital into a single "financial oligarchy". Third, the export of capital, not only of commodities as in the classical stage, becoming of exceptional and growing importance. Fourth, the formation of international monopolistic capitalist alliances that divide the world markets among themselves. Fifth, the completion of the territorial division of the world among the great colonial capitalist powers, which makes war over the redivision of this already fully divided world a predictable structural outcome rather than an accidental event.
+Lenin identified five structural economic features that he considered characteristic of the imperialist stage. First, the concentration of production and capital to a degree that creates monopolies playing a decisive role in economic life. Second, the merging of banking capital with industrial capital into "finance capital", and the rise on this basis of a "financial oligarchy". Third, the export of capital, not only of commodities as in the classical stage, becoming of exceptional and growing importance. Fourth, the formation of international monopolistic capitalist alliances that divide the world markets among themselves. Fifth, the completion of the territorial division of the world among the great colonial capitalist powers, which makes war over the redivision of this already fully divided world a predictable structural outcome rather than an accidental event.
 
 ## The First World War: a direct application
 

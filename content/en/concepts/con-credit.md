@@ -4,6 +4,7 @@ id: "ANT-13189"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Credit Systems"
 en: "Credit Systems"
 crumb: "Anthropology ← Credit Systems"

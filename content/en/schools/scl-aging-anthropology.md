@@ -4,6 +4,7 @@ id: "ANT-13053"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Anthropology of Aging"
 en: "Anthropology of Aging"
 crumb: "Anthropology ← Schools ← Anthropology of Aging"

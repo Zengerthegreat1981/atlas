@@ -4,6 +4,7 @@ id: "POL-30002"
 type: "مجال"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Macroeconomics, Money and Finance"
 en: "Macroeconomics, Money and Finance"
 crumb: "Political Economy ← Fields ← Macroeconomics, Money and Finance"
@@ -33,7 +34,7 @@ Macroeconomics studies the economy as a whole: total output and its growth, empl
 
 **Keynesian economics.** John Maynard Keynes's *The General Theory of Employment, Interest and Money* (1936) argued that effective demand determines employment, that investment is volatile because of uncertainty, and that wages and prices need not adjust to restore full employment. John Hicks's IS-LM interpretation (1937) and Paul Samuelson's textbook synthesis shaped the postwar mainstream. The Phillips curve (A. W. Phillips, 1958) became central to policy discussion.
 
-**Monetarism.** Milton Friedman and Anna Schwartz, in *A Monetary History of the United States, 1867-1960* (1963), argued that monetary contraction was central to the Great Depression, and Friedman's 1968 presidential address to the American Economic Association stressed the natural rate of unemployment and expectations. Monetarism emphasised rules over discretion.
+**Monetarism.** Milton Friedman and Anna Schwartz, in *A Monetary History of the United States, 1867-1960* (1963), argued that monetary contraction was central to the Great Depression, and Friedman's presidential address to the American Economic Association (delivered December 1967, published 1968) stressed the natural rate of unemployment and expectations. Monetarism emphasised rules over discretion.
 
 **New classical and new Keynesian macroeconomics.** Robert Lucas's critique (1976) challenged policy evaluation based on stable historical relationships; real business cycle models (Finn Kydland and Edward Prescott, 1982) explained fluctuations by technology shocks; New Keynesians introduced sticky prices and imperfect competition into microfounded models. The dynamic stochastic general equilibrium (DSGE) framework became standard in central banks, though criticised after 2008.
 

@@ -4,6 +4,7 @@ id: "HST-0022"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Josephus"
 en: "Josephus"
 crumb: "Historiography ← Josephus"
@@ -37,7 +38,7 @@ Adopting the Flavian family name, Josephus accompanied Vespasian's son Titus to 
 
 Josephus composed four major works in Greek:
 
-1. **The Jewish War (*Bellum Judaicum*, 7 books, c. 75–79 CE)**: Originally composed in his native Aramaic for Jewish communities in Mesopotamia and subsequently rewritten in Greek for a broader imperial audience. It offers a detailed military chronicle of the revolt, from the pre-war factional turmoil under Roman procurators to the siege and destruction of the Temple in Jerusalem and the fall of Masada.
+1. **The Jewish War (*Bellum Judaicum*, 7 books, c. 75–79 CE)**: Josephus described an earlier version written in his native language, generally assumed to be Aramaic, for an eastern audience; the relationship between that lost version and the Greek work is debated. It offers a detailed military chronicle of the revolt, from the pre-war factional turmoil under Roman procurators to the siege and destruction of the Temple in Jerusalem and the fall of Masada.
 2. **Jewish Antiquities (*Antiquitates Judaicae*, 20 books, c. 93–94 CE)**: A monumental universal history of the Jewish people from creation down to the eve of the revolt in 66 CE. Writing for Gentile Greek and Roman readers, Josephus paraphrased the Hebrew Scriptures into Greek rhetorical and historiographical forms, arguing for the antiquity and philosophical dignity of Jewish law.
 3. **Against Apion (*Contra Apionem*, 2 books)**: A polemical and apologetic defense of Judaism against Hellenistic anti-Jewish slanders, particularly those circulating in Alexandria, answering allegations about Jewish misanthropy and arguing for the antiquity of Jewish tradition relative to Greek culture.
 4. **The Life (*Vita*)**: An autobiographical defense written late in life to counter charges by a rival Jewish historian, Justus of Tiberias, who accused Josephus of inciting the Galilean revolt against Rome.

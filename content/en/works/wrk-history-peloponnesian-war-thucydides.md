@@ -4,6 +4,7 @@ id: "WRK-12385"
 type: "عمل"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "History of the Peloponnesian War (Thucydides)"
 en: "History of the Peloponnesian War (Thucydides)"
 crumb: "Historiography ← Works ← History of the Peloponnesian War (Thucydides)"
@@ -33,7 +34,7 @@ Structured chronologically by campaigning years and divided strictly between sum
 - **Books II–IV (The Archidamian War, 431–421 BCE)**: Chronicles the Spartan invasions of Attica, the democratic civic ideals articulated in Pericles' Funeral Oration, the horrifying social disintegration during the Plague of Athens (which Thucydides contracted and survived), the ethical debate over the punishment of Mytilene, the brutal civil strife (*stasis*) in Corcyra, and Athenian victory at Sphacteria.
 - **Book V (The Peace of Nicias and the Melian Dialogue)**: Examines the fragile truce of 421 BCE and culminates in the chilling philosophical confrontation between Athenian emissaries and the leaders of Melos (416 BCE), dramatizing the raw equation between imperial power and justice ("the strong do what they can and the weak suffer what they must").
 - **Books VI–VII (The Sicilian Expedition, 415–413 BCE)**: Narrates the disastrous Athenian expedition against Syracuse promoted by Alcibiades and commanded by Nicias, depicting the annihilation of Athens' expeditionary force as a tragedy of imperial hubris.
-- **Book VIII and the Incomplete Narrative**: Focuses on the Ionian War, Spartan negotiations with Persian satraps (Tissaphernes), and the anti-democratic oligarchic coup of the Four Hundred in Athens. The text breaks off abruptly in the autumn of 411 BCE following the naval battle of Cynossema. Thucydides died before completing the account down to Athens' surrender in 404 BCE; the narrative was famously resumed mid-sentence by Xenophon in the *Hellenica*, as well as by the author of the *Hellenica Oxyrhynchia*.
+- **Book VIII and the Incomplete Narrative**: Focuses on the Ionian War, Spartan negotiations with Persian satraps (Tissaphernes), and the anti-democratic oligarchic coup of the Four Hundred in Athens. The text breaks off abruptly in the autumn of 411 BCE following the naval battle of Cynossema. Thucydides died before completing the account down to Athens' surrender in 404 BCE; later accounts include Xenophon’s *Hellenica* and the fragmentary *Hellenica Oxyrhynchia*.
 
 ## Methodological Innovations
 

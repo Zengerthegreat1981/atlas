@@ -4,6 +4,7 @@ id: SOC-14231
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Bureaucracy"
 en: Bureaucracy
 crumb: "Sociology ← Bureaucracy"

@@ -5,6 +5,7 @@ type: "مدرسة"
 part: "anthropology"
 anthropological_tradition: "cultural-ecology"
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Ecology & Neo-Evolutionism"
 en: "Cultural Ecology & Neo-Evolutionism"
 crumb: "Anthropology ← Schools ← Cultural Ecology & Neo-Evolutionism"
@@ -54,7 +55,7 @@ Steward's method is sometimes criticized for its strong focus on the economic-ec
 
 ## Comparison with British Functionalism
 
-Steward's approach differs fundamentally from the British functionalism that prevailed at roughly the same time. Whereas the functionalists (Radcliffe-Brown and Malinowski) focused on how the elements of a single society integrate to produce internal social stability, with little interest in cross-cultural comparison or historical change, Steward was specifically concerned with the systematic comparison of multiple societies in different environments, and with understanding the mechanisms of change and adaptation over time rather than merely describing a static state of equilibrium at a single ethnographic moment. This interest in history and change made Steward's work an important bridge between the historical concerns of classical evolutionism and the relatively static functionalism of the British school.
+Steward's approach differs fundamentally from the British functionalism that prevailed at roughly the same time. Whereas the functionalists (Radcliffe-Brown and Malinowski) focused on how the elements of a single society integrate to produce internal social stability, with little interest in historical reconstruction (although Radcliffe-Brown did make comparison across societies central to his method), Steward was specifically concerned with the systematic comparison of multiple societies in different environments, and with understanding the mechanisms of change and adaptation over time rather than merely describing a static state of equilibrium at a single ethnographic moment. This interest in history and change made Steward's work an important bridge between the historical concerns of classical evolutionism and the relatively static functionalism of the British school.
 
 Steward's legacy remains strongly present in contemporary environmental anthropology and studies of climate change, which continue his tradition of linking local social patterns to concrete environmental constraints, although they now add a broader historical and political dimension that was not present to the same degree in Steward's original formulation of the method. The concept of the "cultural core" also remains a basic teaching tool for training students to think about the relationship between economy, environment and social organization as an interconnected system, rather than as separate elements that can each be studied in isolation.
 

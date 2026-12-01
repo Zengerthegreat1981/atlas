@@ -4,6 +4,7 @@ id: SOC-14284
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Hermeneutics
 en: Hermeneutics
 crumb: Sociology ← Hermeneutics

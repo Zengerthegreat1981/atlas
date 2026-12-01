@@ -4,6 +4,7 @@ id: "THK-9530"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Jan Vansina"
 en: "Jan Vansina"
 crumb: "Historiography ← Thinkers ← Jan Vansina"
@@ -46,7 +47,7 @@ Vansina's methodology was influential in post-independence African historiograph
 ## Major Works
 
 - *De la tradition orale: essai de méthode historique*. Musée Royal de l'Afrique Centrale, 1961 (English trans.: *Oral Tradition: A Study in Historical Methodology*, Aldine, 1965).
-- *Kingdoms of the Savanna: A History of Central African Kingdoms until European Occupation*. University of Wisconsin Press, 1966.
+- *Kingdoms of the Savanna: A History of the Central African States until European Occupation*. University of Wisconsin Press, 1966.
 - *The Children of Woot: A History of the Kuba Peoples*. University of Wisconsin Press, 1978.
 - *Oral Tradition as History*. University of Wisconsin Press, 1985.
 - *Paths in the Rainforests: Toward a History of Political Tradition in Equatorial Africa*. University of Wisconsin Press, 1990.
@@ -55,7 +56,7 @@ Vansina's methodology was influential in post-independence African historiograph
 ## Sources
 
 - Vansina, Jan. *Oral Tradition as History*. University of Wisconsin Press, 1985.
-- Vansina, Jan. *Kingdoms of the Savanna: A History of Central African Kingdoms until European Occupation*. University of Wisconsin Press, 1966.
+- Vansina, Jan. *Kingdoms of the Savanna: A History of the Central African States until European Occupation*. University of Wisconsin Press, 1966.
 - Vansina, Jan. *The Children of Woot: A History of the Kuba Peoples*. University of Wisconsin Press, 1978.
 - Henige, David. *Oral Historiography*. Longman, 1982.
 - Falola, Toyin, and Christian Jennings, eds. *Sources and Methods in African History: Spoken, Written, Unearthed*. University of Rochester Press, 2003.

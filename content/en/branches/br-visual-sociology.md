@@ -4,6 +4,7 @@ id: SOC-14455
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Visual Sociology
 en: Visual Sociology
 crumb: Sociology ← Visual Sociology

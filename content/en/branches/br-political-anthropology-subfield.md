@@ -4,6 +4,7 @@ id: "BRN-1126"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Political Anthropology"
 en: "Political Anthropology"
 crumb: "Anthropology ← Schools ← Political Anthropology"
@@ -40,7 +41,7 @@ Political anthropology transformed the study of politics by showing that statele
 
 F. G. Bailey and Fredrik Barth analysed strategy, factions, and leadership. Barth's study of Swat Pathans (1959) examined how followers choose patrons. The volume *Political Anthropology* (1966), edited by Marc Swartz, Victor Turner, and Arthur Tuden, emphasised processes, goals, and public contests. Georges Balandier published an influential French synthesis in 1967.
 
-In the United States, Morton Fried and Elman Service proposed evolutionary types such as band, tribe, chiefdom, and state. Critics questioned fixed stages and showed that mobile or decentralised peoples often took shape in relation to states. Eric Wolf's *Europe and the People without History* (1982) placed local societies inside expanding systems of trade, production, and conquest.
+In the United States, Elman Service proposed evolutionary types such as band, tribe, chiefdom, and state, while Morton Fried distinguished egalitarian, ranked, and stratified societies. Critics questioned fixed stages and showed that mobile or decentralised peoples often took shape in relation to states. Eric Wolf's *Europe and the People without History* (1982) placed local societies inside expanding systems of trade, production, and conquest.
 
 Drawing partly on Michel Foucault, ethnographers examined discipline, expertise, and governmentality. Research on nationalism, violence, democracy, humanitarianism, borders, and sovereignty treats the state as an uneven assemblage of people, documents, and practices. Access to powerful institutions is often limited. In situations of conflict, researchers have to weigh surveillance, partisanship, and the safety of people who speak. A very narrow definition of politics misses forms of authority carried by kinship or ritual, while a definition that includes every relation of influence loses precision.
 

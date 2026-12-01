@@ -4,6 +4,7 @@ id: "THK-13182"
 type: "مفكّر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 title: "Penelope Eckert"
 en: "Penelope Eckert"
 crumb: "Linguistics ← Thinkers ← Penelope Eckert"
@@ -28,7 +29,7 @@ American sociolinguist (born 1942), Albert Ray Lang Professor emerita at Stanfor
 
 ### *Jocks and Burnouts* (1989)
 
-An extensive ethnographic-linguistic study at a high school in the suburbs of Detroit, in which Eckert revealed a central social opposition between two locally defined student categories: the "Jocks," who embody middle-class values and abide by the norms of the school institution, and the "Burnouts," who embody working-class culture and resist these norms in preparation for entering manual labour. She showed that the phonetic differences between the two groups (in pronouncing certain vowels as part of the Northern Cities Vowel Shift) are not directly tied to the social class of the family. Rather, they relate to the student's actual, lived membership in a local **community of practice** within the school.
+An extensive ethnographic study at a high school in the suburbs of Detroit, in which Eckert revealed a central social opposition between two locally defined student categories: the "Jocks," who embody middle-class values and abide by the norms of the school institution, and the "Burnouts," who embody working-class culture and resist these norms in preparation for entering manual labour. She showed that the phonetic differences between the two groups (in pronouncing certain vowels as part of the Northern Cities Vowel Shift) are not directly tied to the social class of the family. Rather, they relate to the student's actual, lived membership in a local **community of practice** within the school.
 
 ### The Concept of "Community of Practice"
 

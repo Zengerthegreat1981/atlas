@@ -4,6 +4,7 @@ id: "ANT-13221"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Chieftaincy"
 en: "Chieftaincy"
 crumb: "Anthropology ← Chieftaincy"

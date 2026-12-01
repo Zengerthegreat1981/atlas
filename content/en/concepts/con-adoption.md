@@ -4,6 +4,7 @@ id: "ANT-13205"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Adoption"
 en: "Adoption"
 crumb: "Anthropology ← Adoption"

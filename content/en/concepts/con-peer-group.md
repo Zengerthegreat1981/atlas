@@ -4,6 +4,7 @@ id: SOC-14234
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Peer Group
 en: Peer Group
 crumb: Sociology ← Peer Group

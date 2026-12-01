@@ -4,6 +4,7 @@ id: "ANT-13327"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Social Movements"
 en: "Social Movements"
 crumb: "Anthropology ← Social Movements"
@@ -44,5 +45,5 @@ Critics note that the field has often been biased toward visible, Western, progr
 - Doug McAdam — *Political Process and the Development of Black Insurgency, 1930–1970*, University of Chicago Press, 1982.
 - David A. Snow, E. Burke Rochford Jr., Steven K. Worden, and Robert D. Benford — "Frame Alignment Processes, Micromobilization, and Movement Participation," *American Sociological Review*, 1986.
 - Alberto Melucci — *Nomads of the Present: Social Movements and Individual Needs in Contemporary Society*, Temple University Press, 1989.
-- Sidney Tarrow — *Power in Movement: Social Movements and Contentious Politics*, Cambridge University Press, 1994.
+- Sidney Tarrow — *Power in Movement: Social Movements, Collective Action and Politics*, Cambridge University Press, 1994.
 - Donatella della Porta and Mario Diani — *Social Movements: An Introduction*, Blackwell, 1999.

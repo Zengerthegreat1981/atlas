@@ -4,6 +4,7 @@ id: "WRK-9504"
 type: "عمل / كتاب"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "That Noble Dream: The Objectivity Question and the American Historical Profession"
 author: "Peter Novick"
 author_slug: "thk-peter-novick"
@@ -43,5 +44,5 @@ Awarded the AHA's Albert J. Beveridge Award in 1989, *That Noble Dream* incited 
 - Beard, Charles A. "That Noble Dream." *The American Historical Review* 41, no. 1 (1935): 74–87.
 - Becker, Carl L. "Everyman His Own Historian." *The American Historical Review* 37, no. 2 (1932): 221–236.
 - Haskell, Thomas L. *Objectivity Is Not Neutrality: Explanatory Schemes in History*. Baltimore: Johns Hopkins University Press, 1998.
-- "AHR Forum: Peter Novick's *That Noble Dream*: The Objectivity Question and the American Historical Profession." *The American Historical Review* 96, no. 3 (1991): 675–708.
+- "AHR Forum: Peter Novick's *That Noble Dream*: The Objectivity Question and the Future of the Historical Profession." *The American Historical Review* 96, no. 3 (1991): 675–708.
 - Novick, Peter. *That Noble Dream: The "Objectivity Question" and the American Historical Profession*. Cambridge: Cambridge University Press, 1988.

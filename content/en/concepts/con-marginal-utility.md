@@ -4,6 +4,7 @@ id: "CON-20407"
 type: "مفهوم"
 part: "political-economy"
 level: "مبتدئ"
+quality: "unverified"
 title: "Marginal Utility"
 en: "Marginal Utility"
 crumb: "Political Economy ← Concepts ← Marginal Utility"
@@ -31,7 +32,7 @@ This concept represented a radical methodological reversal of the classical labo
 
 ## The condition of consumer equilibrium
 
-Economists use the concept of marginal utility to formulate a precise mathematical equilibrium condition. A rational consumer distributes a limited income among different goods so that the marginal utility of the last unit spent on each good, divided by its price, is equal across all goods. If the utility of the last pound spent on good "A" is higher than its utility spent on good "B", the rational consumer will redistribute spending toward "A" until the relative marginal utilities are equal.
+Economists use the concept of marginal utility to formulate a precise mathematical equilibrium condition. A rational consumer distributes a limited income among different goods so that the marginal utility of each good divided by its price is equal across goods purchased, under the usual conditions for an interior optimum. If the utility of the last pound spent on good "A" is higher than its utility spent on good "B", the rational consumer will redistribute spending toward "A" until the relative marginal utilities are equal.
 
 ## From consumption to production and distribution
 

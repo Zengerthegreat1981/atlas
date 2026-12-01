@@ -4,6 +4,7 @@ id: SOC-14493
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Positivism versus Interpretivism
 en: Positivism versus Interpretivism
 crumb: Sociology ← Debates ← Positivism versus Interpretivism

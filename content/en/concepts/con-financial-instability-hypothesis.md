@@ -4,6 +4,7 @@ id: "CON-20421"
 type: "مفهوم"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Financial Instability Hypothesis"
 en: "Financial Instability Hypothesis"
 crumb: "Political Economy ← Concepts ← Financial Instability Hypothesis"
@@ -20,11 +21,11 @@ gaps: []
 
 # Financial Instability Hypothesis
 
-The **financial instability hypothesis** is an economic theory developed by the American economist **Hyman Minsky** from the mid-1970s (first set out in *John Maynard Keynes*, 1975), reaching its most mature formulation in his book *Stabilizing an Unstable Economy* (1986). It offers an alternative explanation for the origin of financial crises: they do not result from accidental external shocks striking a financial system that is stable by nature, but arise from the internal dynamics of how financial capitalism operates over time.
+The **financial instability hypothesis** is an economic theory developed by the American economist **Hyman Minsky** in work dating at least to the early 1970s and set out in *John Maynard Keynes* (1975), reaching its most mature formulation in his book *Stabilizing an Unstable Economy* (1986). It offers an alternative explanation for the origin of financial crises: they do not result from accidental external shocks striking a financial system that is stable by nature, but arise from the internal dynamics of how financial capitalism operates over time.
 
 ## Three escalating stages of financing
 
-Minsky classifies the financing structure of economic units (firms and households) into three categories of increasing danger. **Hedge finance** is where expected cash flows are sufficient to repay both the principal and the interest of the debt safely. **Speculative finance** is where cash flows are sufficient only to pay the interest, while the principal is continually refinanced through new borrowing. **Ponzi finance** is where cash flows are not even sufficient to pay the interest, and borrowers depend entirely on the continued rise in the value of their assets (such as property) to cover their accumulating obligations.
+Minsky classifies the financing structure of economic units (firms and households) into three categories of increasing danger. **Hedge finance** is where expected cash flows are sufficient to repay both the principal and the interest of the debt safely. **Speculative finance** is where cash flows are sufficient only to pay the interest, while the principal is continually refinanced through new borrowing. **Ponzi finance** is where cash flows are not even sufficient to pay the interest, and borrowers must borrow further or sell assets to meet their obligations.
 
 ## Stability is destabilizing
 

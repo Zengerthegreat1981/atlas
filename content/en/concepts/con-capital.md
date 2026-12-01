@@ -4,6 +4,7 @@ id: SOC-14220
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Capital"
 en: Capital
 crumb: "Sociology ← Capital"

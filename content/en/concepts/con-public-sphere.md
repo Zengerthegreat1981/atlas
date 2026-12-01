@@ -4,6 +4,7 @@ id: "ANT-13294"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Public Sphere"
 en: "Public Sphere"
 crumb: "Anthropology ← Public Sphere"

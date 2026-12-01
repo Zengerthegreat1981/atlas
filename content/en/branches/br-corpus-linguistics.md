@@ -4,6 +4,7 @@ id: "BRN-1119"
 type: "فرع"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Corpus Linguistics"
 en: "Corpus Linguistics"
 crumb: "Linguistics ← Branches ← Corpus Linguistics"
@@ -24,7 +25,7 @@ A methodological branch that studies language by analyzing large collections of 
 
 ## From structuralism to computing
 
-The roots of this branch go back to the American structuralist tradition in the mid-20th century, when Zellig Harris proposed formal "discovery procedures" for extracting grammatical structure directly from a limited set of actually recorded texts, without recourse to a prior intuitive judgment. The field took a more explicitly corpus-based form with large collections of running text. Randolph Quirk's Survey of English Usage began in 1959 as a structured collection of British English. The Brown Corpus, compiled in 1961 by W. Nelson Francis and Henry Kučera and made available in machine-readable form in 1964, contains about one million words of written American English and supported automatic counts of usage on a scale that hand analysis could not match.
+The roots of this branch go back to the American structuralist tradition in the mid-20th century, when Zellig Harris proposed formal "discovery procedures" for extracting grammatical structure directly from a limited set of actually recorded texts, without recourse to a prior intuitive judgment. The field took a more explicitly corpus-based form with large collections of running text. Randolph Quirk's Survey of English Usage began in 1959 as a structured collection of British English. The Brown Corpus, compiled by W. Nelson Francis and Henry Kučera from texts published in 1961 and made available in machine-readable form in 1964, contains about one million words of written American English and supported automatic counts of usage on a scale that hand analysis could not match.
 
 ## Method: frequency and statistical significance
 

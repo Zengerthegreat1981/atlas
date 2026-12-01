@@ -4,6 +4,7 @@ id: SOC-14208
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Class"
 en: Class
 crumb: "Sociology ← Class"

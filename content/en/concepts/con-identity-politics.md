@@ -4,6 +4,7 @@ id: "ANT-13308"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Identity Politics"
 en: "Identity Politics"
 crumb: "Anthropology ← Identity Politics"
@@ -39,4 +40,4 @@ Identity politics is now one of the most contested terms in public life. It shap
 - Kimberlé Crenshaw, "Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics," *University of Chicago Legal Forum* (1989)
 - Nancy Fraser, "Rethinking Recognition," *New Left Review* (2000)
 - Mary Bernstein, "Identity Politics," *Annual Review of Sociology* (2005)
-- Cressida Heyes, "Identity Politics," *Stanford Encyclopedia of Philosophy* (first published 2002; revised 2020)
+- Cressida Heyes, "Identity Politics," *Stanford Encyclopedia of Philosophy* (first published 2002; substantive revision 2024)

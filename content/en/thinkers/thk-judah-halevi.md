@@ -4,6 +4,7 @@ id: "THK-12624"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Judah Halevi and Poetic Historiography"
 en: "Judah Halevi and Poetic Historiography"
 birth_year: 1075

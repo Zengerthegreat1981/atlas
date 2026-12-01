@@ -4,6 +4,7 @@ id: "SCH-13221"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Development Anthropology"
 en: "Development Anthropology"
 crumb: "Anthropology ← Schools ← Development Anthropology"

@@ -30,7 +30,7 @@ Bailey's central question was how caste, which ranks groups ritually, related to
 
 ## Method and Later Influence
 
-The book is an example of intensive single-village fieldwork and of the attention to disputes, transactions and individual strategies associated with Bailey's circle at Manchester. Bailey developed these interests in *Tribe, Caste and Nation* (1960), a study of political change in highland Orissa, and in *Stratagems and Spoils* (1969), an analysis of politics as competition among rival actors. He also edited *Gifts and Poison: The Politics of Reputation* (1971), a collection on reputation and gossip in politics.
+The book is an example of intensive single-village fieldwork and of the attention to disputes, transactions and individual strategies associated with Bailey's circle at Manchester. Bailey developed these interests in *Tribe, Caste and Nation* (1960), a study of political change in highland Orissa, and in *Stratagems and Spoils* (1969), an analysis of politics as competition among rival actors. He also edited *Gifts and Poisons: The Politics of Reputation* (1971), a collection on reputation and gossip in politics.
 
 ## Reception
 
@@ -45,6 +45,6 @@ The contents of *Caste and the Economic Frontier* show kinship where it meets la
 - Bailey, F. G. *Caste and the Economic Frontier: A Village in Highland Orissa*. Manchester University Press, 1957.
 - Bailey, F. G. *Tribe, Caste, and Nation: A Study of Political Activity and Political Change in Highland Orissa*. Manchester University Press, 1960.
 - Bailey, F. G. *Stratagems and Spoils: A Social Anthropology of Politics*. Basil Blackwell, 1969.
-- Bailey, F. G., ed. *Gifts and Poison: The Politics of Reputation*. Basil Blackwell, 1971.
+- Bailey, F. G., ed. *Gifts and Poisons: The Politics of Reputation*. Basil Blackwell, 1971.
 - Mayer, Adrian C. *Caste and Kinship in Central India: A Village and Its Region*. Routledge and Kegan Paul, 1960.
 - Béteille, André. *Caste, Class, and Power: Changing Patterns of Stratification in a Tanjore Village*. University of California Press, 1965.

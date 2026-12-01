@@ -4,6 +4,7 @@ id: "SCH-13328"
 type: "مدرسة"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Monetary Economics Tradition"
 en: "Monetary Economics Tradition"
 crumb: "Political Economy ← Schools ← Monetary Economics Tradition"
@@ -27,7 +28,7 @@ The **monetary economics tradition** brings together a series of economists over
 
 ## Fisher and the Equation of Exchange, 1911
 
-In *The Purchasing Power of Money* (1911), the American economist **Irving Fisher** formulated the most influential mathematical statement of the quantity theory of money in the equation of exchange: MV = PT. Here M is the quantity of money in circulation, V is the velocity of circulation of this money (the number of times a single monetary unit is used in transactions over a period), P is the general price level, and T is the volume of actual transactions in the economy. Fisher held that V and T are relatively stable in the short run because of institutional and technical factors that change slowly (payment habits, the structure of the banking system). Any change in the quantity of money M would therefore translate, on this view, into a proportional change in the general price level P. This conclusion was of great practical importance for monetary policymakers.
+In *The Purchasing Power of Money* (1911), the American economist **Irving Fisher** formulated the most influential mathematical statement of the quantity theory of money in the equation of exchange: MV = PT. Here M is the quantity of money in circulation, V is the velocity of circulation of this money (the number of times a single monetary unit is used in transactions over a period), P is the general price level, and T is the volume of actual transactions in the economy. Fisher linked velocity and trade to institutional and technical factors such as payment habits and the structure of banking. In his account, a change in the quantity of money would ultimately lead to a proportional change in the price level under the stated conditions; he distinguished this long-run result from the effects during a transition, when other factors can also change. This conclusion was of great practical importance for monetary policymakers.
 
 ## Wicksell and the Natural Rate of Interest
 

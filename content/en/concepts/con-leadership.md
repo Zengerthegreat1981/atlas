@@ -4,6 +4,7 @@ id: "ANT-13220"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Leadership"
 en: "Leadership"
 crumb: "Anthropology ← Leadership"

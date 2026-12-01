@@ -1,0 +1,20 @@
+sch-sociology-of-law-social-control: ok [https://shop.elsevier.com/books/toward-a-general-theory-of-social-control/black/978-0-12-102801-5] | badged: detailed propositions remain unconfirmed
+sch-sociology-of-migration-diaspora: ok [https://ideas.repec.org/a/sae/anname/v530y1993i1p74-96.html, https://www.ucpress.edu/books/legacies/paper] | badged: Safran criteria and biography unconfirmed
+sch-sociology-of-scientific-knowledge: ok [https://press.uchicago.edu/ucp/books/book/chicago/K/bo3684600.html] | badged: Mannheim and critique details unconfirmed
+sch-subaltern-studies-guha-spivak: ok [https://www.ricorso.net/tx/Courses/UU_Ulster/ENG312/Classroom/Rsources/Authors/FullText/Spivak_GC1.htm] | badged: Guha biography and collective history unconfirmed; cscsarchive returned 520 [https://www.cscsarchive.org/dataarchive/otherfiles/PhD0010003]; Princeton page blocked
+sch-tilly-tarrow-contentious-politics: ok [https://www.cambridge.org/core/books/dynamics-of-contention/300EBD3513759BAA89184D45EF3F824A, https://catalogue.bnf.fr/ark:/12148/cb36681639t] | badged: remaining historical detail unconfirmed
+sch-urban-sociology-spatial-planning: ok [https://villagepreservation.org/oral_history/jane-jacobs/] | badged: planning and economic claims unconfirmed
+sch-wallerstein-world-systems: ok [https://www.dukeupress.edu/world-systems-analysis] | badged: biography and remaining bibliography unconfirmed
+sch-weberian-religion-capitalism: ok [https://plato.stanford.edu/entries/weber/] | badged: comparative criticism and collected-works details unconfirmed
+sch-whyte-participant-observation: ok [https://ehrafworldcultures.yale.edu/cultures/n010/documents/055] | badged: later ethnographic claims unconfirmed
+stu-american-apartheid-massey-denton: ok [https://www.nationalacademies.org/read/9599/chapter/14] | badged: comparative and edition details unconfirmed
+stu-among-schoolchildren: ok [https://www.edweek.org/education/opinion-among-schoolchildren/1989/09] | badged: desk placement and bibliography unconfirmed; EdWeek body did not load and Pulitzer page returned only a title [https://www.pulitzer.org/winners/tracy-kidder]
+stu-black-metropolis: ok [https://www.bibliovault.org/BV.book.epl?ISBN=9780226253350] | badged: field methods and class claims unconfirmed | disagreement: the logged Chicago Press URL is Making the Second Ghetto, not Drake and Cayton
+stu-bowling-alone-studies: ok [https://thinkingsociologically.com/2025/11/06/social-capital-explained-comparing-bourdieu-putnam-and-coleman-on-networks-trust-and-inequality/] | badged: causal percentages and survey numbers unconfirmed
+stu-challenger-launch-decision-vaughan: ok [https://www.nasa.gov/missions/space-shuttle/sts-51l/nasa-releases-challenger-transcript-and-report-on-cause-of-death/] | badged: chronology and affiliation unconfirmed
+stu-children-and-society: ok [https://explore.openaire.eu/search/publication?pid=10.1146/annurev.so.16.080190.001213] | badged: fieldwork dates and reception unconfirmed; National Academies URL did not return the cited book [https://uwnxt.nationalacademies.org/publications/10723]
+stu-deep-south: ok [https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=ICU.SPCL.DAVISA] | badged: detailed field methods unconfirmed; Mississippi Encyclopedia fetch failed
+stu-dream-hoarders: ok [https://www.brookings.edu/books/dream-hoarders/] | badged: demographic generalizations and critiques unconfirmed
+stu-everything-in-its-path-erikson: ok [https://time.com/archive/6840356/behavior-after-the-deluge/] | badged: book editions, community count, and legal role unconfirmed
+stu-evicted: ok [https://www.pulitzer.org/winners/matthew-desmond, https://www.penguinrandomhouse.com/books/247816/evicted-by-matthew-desmond/9780553447439/] | badged: causal and award details unconfirmed; both pages returned titles only; Princeton page blocked
+stu-factory-girls: ok [https://www.dukeupress.edu/Made-in-China, https://www.kirkusreviews.com/book-reviews/leslie-t-chang/factory-girls/] | badged: Chang fieldwork and statistics unconfirmed; Kirkus returned no review text

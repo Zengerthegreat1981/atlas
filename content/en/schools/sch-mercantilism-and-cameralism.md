@@ -4,6 +4,7 @@ id: "SCH-13245"
 type: "مدرسة"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Mercantilism and Cameralism"
 en: "Mercantilism and Cameralism"
 crumb: "Political Economy ← Schools ← Mercantilism and Cameralism"
@@ -24,7 +25,7 @@ gaps: []
 
 ## Thomas Mun and the classic formulation of the trade balance
 
-**Thomas Mun** (1571–1641), an English merchant and director of the East India Company, provides the most mature formulation of the mercantilist doctrine in his book *England's Treasure by Forraign Trade* (published posthumously in 1664). In it he argues that the ordinary means to increase national wealth is foreign trade, wherein "we must ever observe this rule; to sell more to strangers yearly than wee consume of theirs in value", and that gold sent abroad temporarily to buy cheap raw materials returns many times over when those materials are re-exported as manufactured goods. This distinction between a negative overall trade balance with a particular country and a positive general balance with the world as a whole is considered the most precise mercantilist analysis of international trade of its time.
+**Thomas Mun** (1571–1641), an English merchant and director of the East India Company, provides the most mature formulation of the mercantilist doctrine in his book *England's Treasure by Forraign Trade* (published posthumously in 1664). In it he argues that the ordinary means to increase national wealth is foreign trade, wherein "we must ever observe this rule; to sell more to strangers yearly than wee consume of theirs in value", and that gold or silver sent abroad to buy goods can bring a larger return when those goods are re-exported. This distinction between a negative overall trade balance with a particular country and a positive general balance with the world as a whole is considered the most precise mercantilist analysis of international trade of its time.
 
 ## Colbert and the directed industrial state
 

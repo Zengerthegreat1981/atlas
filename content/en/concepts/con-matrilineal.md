@@ -4,6 +4,7 @@ id: "ANT-13155"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Matrilineal"
 en: "Matrilineal"
 crumb: "Anthropology ← Kinship and Descent ← Matrilineal"

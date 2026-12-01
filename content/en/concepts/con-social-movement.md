@@ -4,6 +4,7 @@ id: SOC-14226
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Social Movement"
 en: Social Movement
 crumb: "Sociology ← Social Movement"

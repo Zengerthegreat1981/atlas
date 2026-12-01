@@ -4,6 +4,7 @@ id: "ANT-13337"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tradition: The Transmission of the Past into the Present"
 en: "Tradition"
 crumb: "Anthropology ← Core Concepts ← Tradition"

@@ -4,6 +4,7 @@ id: "CON-3601"
 type: "مفهوم"
 part: "linguistics"
 level: "مبتدئ"
+quality: "unverified"
 linguistic_level: "phonetics-phonology"
 cultural_origin: "anglo-european"
 title: "Phoneme"
@@ -28,7 +29,7 @@ A phoneme is the smallest sound unit in a language that performs a contrastive f
 
 ### Discovery of the Concept of the Phoneme
 
-Before the concept of the phoneme, linguists struggled to understand why different speakers pronounce sounds differently while still communicating successfully. Trubetzkoy and Jakobson resolved this dilemma by distinguishing between phonetics (the study of the actual production of sounds) and phonology, or phonemics (the study of meaningful sound units). A phoneme is therefore not a single sound but a class of sounds that speakers treat as functionally equivalent; in the Prague view it is a unit of contrast, while other traditions treat it as a psychological category.
+Before the concept of the phoneme, linguists struggled to understand why different speakers pronounce sounds differently while still communicating successfully. Trubetzkoy and Jakobson developed the distinction between phonetics (the study of speech sounds) and phonology (the study of sound systems); Otto Jespersen had articulated that distinction in 1924. A phoneme is therefore not a single sound but a class of sounds that speakers treat as functionally equivalent; in the Prague view it is a unit of contrast, while other traditions treat it as a psychological category.
 
 ### Historical Development
 

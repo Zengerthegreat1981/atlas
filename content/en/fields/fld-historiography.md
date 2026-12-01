@@ -4,6 +4,7 @@ id: "HIS-30001"
 type: "مجال"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Historiography"
 en: "Historiography"
 crumb: "Historiography ← Fields ← Historiography"
@@ -83,7 +84,7 @@ Arabic and Islamic historiography is among the largest and most methodologically
 
 To distinguish authentic reports (*akhbar*) from sectarian fabrication, scholars adapted the *isnad* (chain of transmitters) developed in hadith scholarship into a formal instrument of source criticism. Under *'ilm al-jarh wa-l-ta'dil* (impugning and validating transmitters), biographical dictionaries (*kutub al-rijal*) documented the moral integrity (*'adalah*), accuracy (*dabt*), and lifespans of narrators to verify whether continuous contact between transmitters was historically possible.
 
-This documentation culminated in universal chronicles, notably the *Tarikh al-Rusul wa-l-Muluk* by Muhammad ibn Jarir al-Tabari (224–310 AH / 839–923 CE). Al-Tabari arranged history annalistically year by year from Creation to 302 AH, recording multiple, sometimes conflicting *isnads* for the same event without forcibly reconciling them, placing raw evaluated testimonies before the reader.
+This documentation culminated in universal chronicles, notably the *Tarikh al-Rusul wa-l-Muluk* by Muhammad ibn Jarir al-Tabari (224–310 AH / 839–923 CE). Al-Tabari began with Creation and arranged the Islamic-era history annalistically, year by year from the Hijra to 302 AH, recording multiple, sometimes conflicting *isnads* for the same event without forcibly reconciling them, placing raw evaluated testimonies before the reader.
 
 A major theoretical development came with 'Abd al-Rahman ibn Khaldun (732–808 AH / 1332–1406 CE). In the *Muqaddimah* (779 AH / 1377 CE), Ibn Khaldun observed that transmitter criticism cannot guarantee truth if the reported content (*matn*) violates the inherent laws of human society. He developed *'ilm al-'umran* (the science of human social organization) and *naqd al-akhbar*—the internal critique of reports measured against ecological conditions, modes of production (nomadic *badawa* versus sedentary *hadara*), demographic capacities, and *'asabiyyah* (group cohesion and social solidarity). He argued that political dynasties follow recurring developmental cycles driven by cohesion and state expenditure, an approach often compared with later sociological historiography.
 

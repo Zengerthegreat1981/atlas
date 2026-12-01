@@ -4,6 +4,7 @@ id: "ANT-13305"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Preservation"
 en: "Cultural Preservation"
 crumb: "Anthropology ← Cultural Preservation"

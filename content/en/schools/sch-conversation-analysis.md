@@ -4,6 +4,7 @@ id: SCH-0929
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Conversation Analysis
 en: Conversation Analysis
 crumb: Sociology ← Branches ← Conversation Analysis

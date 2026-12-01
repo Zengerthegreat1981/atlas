@@ -4,6 +4,7 @@ id: "ANT-13215"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Theocracy"
 en: "Theocracy"
 crumb: "Anthropology ← Theocracy"
@@ -28,7 +29,7 @@ Theocracy is closely related to hierocracy, a term prominent in Max Weber's soci
 
 Theocratic claims are as old as the state itself. In ancient Egypt, the pharaoh was regarded as a god or the son of a god; in Mesopotamia, kings ruled as stewards of the city god; in imperial China, the emperor held the Mandate of Heaven.
 
-Later history supplies more sharply defined cases. Calvin's Geneva in the sixteenth century was governed by a consistory of pastors and elders enforcing a godly discipline that reached into daily life. Tibet under the Dalai Lamas combined spiritual and temporal rule in a single figure until the mid-twentieth century. The Vatican, the smallest sovereign state in the world, remains a theocracy in the strict sense: its head of state is the pope, elected by cardinals, and its legal system rests on canon law. The Iranian Revolution of 1979 produced the most discussed modern example, Ayatollah Khomeini's doctrine of *velayat-e faqih*, the guardianship of the jurist, under which a senior cleric supervises the state and can override elected institutions.
+Later history supplies more sharply defined cases. In Calvin's Geneva in the sixteenth century, a consistory of pastors and elders enforced religious discipline, while civil authority remained with the city councils. Tibet under the Dalai Lamas combined spiritual and temporal rule in a single figure until the mid-twentieth century. The Vatican, the smallest sovereign state in the world, remains a theocracy in the strict sense: its head of state is the pope, elected by cardinals, and its legal system rests on canon law. The Iranian Revolution of 1979 produced the most discussed modern example, Ayatollah Khomeini's doctrine of *velayat-e faqih*, the guardianship of the jurist, under which a senior cleric supervises the state and can override elected institutions.
 
 These cases differ enormously, and that variety is itself instructive. A theocracy may be theocratic in its personnel (priests rule), in its law (sacred texts are the constitution), or in its ideology (the state claims to enact God's will while being staffed by lay officials). The label fits each case in a different way, which is why anthropologists usually treat it as a matter of degree rather than a fixed type.
 

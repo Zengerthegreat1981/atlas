@@ -4,6 +4,7 @@ id: WRK-2320
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Protestant Ethic and the Spirit of Capitalism
 en: The Protestant Ethic and the Spirit of Capitalism
 crumb: Sociology ← The Protestant Ethic and the Spirit of Capitalism

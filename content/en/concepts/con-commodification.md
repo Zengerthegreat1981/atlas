@@ -4,6 +4,7 @@ id: "ANT-13108"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Commodification"
 en: "Commodification"
 crumb: "Anthropology ← Commodification"

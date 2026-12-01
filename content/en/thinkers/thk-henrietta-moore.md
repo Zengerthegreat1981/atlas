@@ -4,6 +4,7 @@ id: "ANT-13079"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Henrietta Moore"
 en: "Henrietta Moore"
 crumb: "Anthropology ← Feminist Anthropology ← Henrietta Moore"

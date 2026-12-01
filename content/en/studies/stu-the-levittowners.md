@@ -4,6 +4,7 @@ id: SOC-14486
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Levittowners
 en: The Levittowners
 crumb: Sociology ← The Levittowners

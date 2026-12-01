@@ -4,6 +4,7 @@ id: SOC-14491
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Micro versus Macro
 en: Micro versus Macro
 crumb: Sociology ← Micro versus Macro

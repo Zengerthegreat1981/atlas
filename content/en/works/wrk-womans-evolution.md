@@ -4,6 +4,7 @@ id: "ANT-13032"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Woman's Evolution: From Matriarchal Clan to Patriarchal Family"
 en: "Woman's Evolution"
 crumb: "Anthropology ← Works ← Woman's Evolution"

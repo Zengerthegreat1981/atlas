@@ -4,6 +4,7 @@ id: "ANT-13257"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Shulamit Reinharz"
 en: "Shulamit Reinharz"
 crumb: "Anthropology ← Shulamit Reinharz"

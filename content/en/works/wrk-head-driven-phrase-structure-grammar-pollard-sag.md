@@ -4,6 +4,7 @@ id: "WRK-12219"
 type: "أثر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "anglo-european"
 title: "Head-Driven Phrase Structure Grammar"
@@ -30,7 +31,7 @@ The book provides a precise formal apparatus built on a "type hierarchy": a laye
 
 ## The Head as the Axis of Phrase Structure
 
-The framework holds that every grammatical phrase is "head-driven": the head word in a phrase (such as the verb in a verb phrase) determines most of the grammatical and semantic properties of the whole phrase. This happens through general compatibility principles, such as the Head Feature Principle, applied uniformly across all types of phrases. The grammatical category of a mother node is derived directly from its head daughter by the same rule in every tree, which reduces the need for special rules for each phrase type.
+The framework holds that headed phrases are organised around a head: the head word in a phrase (such as the verb in a verb phrase) determines most of the grammatical and semantic properties of the whole phrase. This happens through general compatibility principles, such as the Head Feature Principle, applied to headed phrases. The grammatical category of a mother node is derived directly from its head daughter under the Head Feature Principle in headed phrases, which reduces the need for special rules for each phrase type.
 
 ## Historical Context of Composition
 

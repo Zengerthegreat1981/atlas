@@ -4,6 +4,7 @@ id: "THK-20558"
 type: "مفكر"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Alexander Chayanov"
 en: "Alexander Chayanov"
 crumb: "Political Economy ← Thinkers ← Alexander Chayanov"
@@ -51,4 +52,4 @@ Alongside his rigorous academic output, Chayanov also wrote fictional literary w
 ## Sources
 
 - Chayanov, Alexander V. *Организация крестьянского хозяйства* (Organizatsiya krestyanskogo khozyaistva). Moscow, 1925.
-- Thorner, Daniel, Kerblay, Basile, and Smith, R.E.F. (eds.). *A. V. Chayanov on the Theory of Peasant Economy*. Homewood, IL: Irwin, 1966.
+- Thorner, Daniel, Kerblay, Basile, and Smith, R.E.F. (eds.). *The Theory of Peasant Economy*. Homewood, IL: Irwin, 1966.

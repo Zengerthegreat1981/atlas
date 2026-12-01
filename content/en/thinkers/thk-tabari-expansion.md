@@ -4,6 +4,7 @@ id: "THK-12614"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Al-Tabari and Universal Chronicles"
 en: "Al-Tabari and Universal Chronicles"
 dates: "Abbasid Caliphate · 224–310 AH / 839–923 CE"
@@ -36,7 +37,7 @@ Al-Tabari flourished during the high Abbasid era in Baghdad, a period characteri
 
 ## Major Works and Reception
 
-The *Tarikh al-Rusul wa-l-Muluk* became an important benchmark for later universal chronicles in Arabic and Persian, serving as the primary source for historians such as Miskawayh, Ibn al-Athir (*al-Kamil fi al-Tarikh*), and Ibn Kathir (*al-Bidayah wa-l-Nihayah*). It was famously adapted and summarized in Persian by Bal'ami in the tenth century. In modern scholarship, the 39-volume English translation published by the State University of New York Press (1985–2007) made the entirety of al-Tabari's historical corpus accessible to international historiographical research.
+The *Tarikh al-Rusul wa-l-Muluk* became an important benchmark for later universal chronicles in Arabic and Persian, serving as the primary source for historians such as Miskawayh, Ibn al-Athir (*al-Kamil fi al-Tarikh*), and Ibn Kathir (*al-Bidayah wa-l-Nihayah*). It was famously adapted and summarized in Persian by Bal'ami in the tenth century. In modern scholarship, the 39-volume English translation published by the State University of New York Press (1985–2007) made the chronicle accessible to international historiographical research.
 
 ## Connection to the Arab-Islamic Heritage
 

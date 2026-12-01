@@ -4,6 +4,7 @@ id: "ANT-13088"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Elizabeth A. Povinelli"
 en: "Elizabeth A. Povinelli"
 crumb: "Anthropology ← Elizabeth A. Povinelli"

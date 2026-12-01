@@ -4,6 +4,7 @@ id: "BRN-1127"
 type: "فرع"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Legal Anthropology"
 en: "Legal Anthropology"
 crumb: "Anthropology ← Branches ← Legal Anthropology"

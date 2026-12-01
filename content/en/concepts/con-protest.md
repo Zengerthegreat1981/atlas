@@ -4,6 +4,7 @@ id: "ANT-13328"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Protest: Collective Dissent and the Claim to Be Heard"
 en: "Protest"
 crumb: "Anthropology ← Core Concepts ← Protest"

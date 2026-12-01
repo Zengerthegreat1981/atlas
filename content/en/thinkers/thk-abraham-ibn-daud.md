@@ -4,6 +4,7 @@ id: "THK-12584"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Abraham Ibn Daud and Spanish Jewish Historiography"
 en: "Abraham Ibn Daud and Spanish Jewish Historiography"
 dates: "Medieval Spain · c. 1110-1180 CE"
@@ -19,11 +20,11 @@ gaps: []
 
 # Abraham Ibn Daud and Spanish Jewish Historiography
 
-Abraham ibn Daud Halevi was an Andalusian-Jewish philosopher, astronomer, physician, and historian whose *Sefer ha-Qabbalah* (*The Book of Tradition*) presented a continuous account of the chain of rabbinic tradition, a landmark of medieval Jewish historical writing. Integrating Arab-Islamic historiographical forms with philosophical rationalism, his work defended the legitimacy of rabbinic Judaism against Karaite sectarianism and preserved the social and intellectual memory of Spanish Jewry.
+Abraham ibn Daud Halevi was an Andalusian-Jewish philosopher, astronomer, and historian, and possibly a physician. His *Sefer ha-Qabbalah* (*The Book of Tradition*) presented a continuous account of the chain of rabbinic tradition and is a landmark of medieval Jewish historical writing. Integrating Arab-Islamic historiographical forms with philosophical rationalism, his work defended the legitimacy of rabbinic Judaism against Karaite sectarianism and preserved the social and intellectual memory of Spanish Jewry.
 
 ## Definition and Historical Significance
 
-Abraham ibn Daud Halevi (known in rabbinic literature as *Rabad I*; c. 1110–1180 CE / c. 503–576 AH) was born in Cordoba during the Almoravid period and died in Toledo in the Kingdom of Castile. He is known for his contribution to medieval Jewish genealogical and institutional historiography through his principal historical text, *Sefer ha-Qabbalah* (*The Book of Tradition*), completed around 1161 CE (4921 in the Hebrew calendar).
+Abraham ibn Daud Halevi (known in rabbinic literature as *Rabad I*; c. 1110–1180 CE / c. 503–576 AH) was probably born in Cordoba during the Almoravid period and is reported to have died in Toledo in the Kingdom of Castile. He is known for his contribution to medieval Jewish genealogical and institutional historiography through his principal historical text, *Sefer ha-Qabbalah* (*The Book of Tradition*), completed around 1161 CE (4921 in the Hebrew calendar).
 
 Ibn Daud undertook a continuous, documented history tracing the transmission of religious authority from Biblical revelation down to his contemporary Andalusian mentors. Writing in the bilingual and interconfessional world of twelfth-century Iberia, he arguably drew on models of Arab-Islamic scholarship—such as biographical *tabaqat* works and the verification of transmission chains (*isnad*)—to argue for the historical authenticity of the Oral Law (*Torah she-be'al peh*), countering Karaite dissidents who rejected Talmudic authority.
 

@@ -4,6 +4,7 @@ id: "THK-11717"
 type: "مفكر"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "morphology"
 cultural_origin: "anglo-european"
 title: "Priscian"
@@ -40,7 +41,7 @@ His book *Institutiones Grammaticae* ("Institutes of Grammar") consists of eight
 
 ## The standard reference for a thousand years
 
-Priscian's book became the standard text for teaching Latin grammar in European schools and monasteries throughout the Middle Ages. It formed the textual basis on which the Modistae later built their philosophical reflections on the relation between grammar, logic and being. They took his text as a basis for commentary and gloss, not for criticism or replacement. It was copied widely in medieval schools and monasteries. Several hundred manuscripts survive, many of them partial copies containing either books 1–16 or books 17–18.
+Priscian's book became an influential text for teaching Latin grammar in medieval European schools and monasteries, although it was unknown in some areas until shortly before 800. It formed the textual basis on which the Modistae later built their philosophical reflections on the relation between grammar, logic and being. They took his text as a basis for commentary and gloss, not for criticism or replacement. It was copied widely in medieval schools and monasteries. Several hundred manuscripts survive, many of them partial copies containing either books 1–16 or books 17–18.
 
 ## Relation to the comparative linguistic tradition
 

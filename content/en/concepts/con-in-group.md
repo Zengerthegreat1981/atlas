@@ -4,6 +4,7 @@ id: SOC-14238
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: In-group
 en: In-group
 crumb: Sociology ← In-group
@@ -30,13 +31,13 @@ In-group favouritism is the tendency to evaluate one's own group more positively
 
 Sumner's account was shaped by evolutionary thinking: groups that cooperated internally and competed externally survived, and the habits of loyalty and suspicion were passed on as folkways. Later research qualified this picture. Gordon Allport, in *The Nature of Prejudice* (1954), argued that in-group love and out-group hate are distinct: favouring one's own group does not automatically produce hatred of others, though the two often travel together. Muzafer Sherif's Robbers Cave experiments, reported by Sherif and colleagues in *Intergroup Conflict and Cooperation* (1961), showed how quickly group identity could form. Boys at a summer camp, divided into two groups, developed loyalty, nicknames, and norms within days, and competition over prizes turned that loyalty into hostility.
 
-Henri Tajfel's minimal group experiments in the early 1970s pushed the argument further. Tajfel showed that people favoured their own group even when groups were assigned arbitrarily, for example by a coin toss, with no history, conflict, or material interest at stake. Mere categorisation was enough to produce bias. Tajfel and John Turner developed this into social identity theory in "An Integrative Theory of Intergroup Conflict" (1979), arguing that people derive self-esteem from group membership and seek positive distinctiveness for their in-groups.
+Henri Tajfel's minimal group experiments in the early 1970s pushed the argument further. Tajfel showed that people favoured their own group even when groups were assigned arbitrarily, for example by a coin toss, without prior hostility or individual gain from their allocation decisions. Mere categorisation was enough to produce bias. Tajfel and John Turner developed this into social identity theory in "An Integrative Theory of Intergroup Conflict" (1979), arguing that people derive self-esteem from group membership and seek positive distinctiveness for their in-groups.
 
 ## Key Debates and Dimensions
 
 One debate concerns the source of in-group bias. Realistic conflict theory, associated with Sherif, holds that bias arises from competition over scarce resources: groups favour their own when interests clash. Social identity theory holds that bias can arise from categorisation alone, even without competition, because people want their group to compare well with others. Later research has reconciled the two: categorisation creates a readiness for bias, and competition, threat, and inequality amplify it.
 
-A second dimension is the strength and salience of identification. Not all in-group memberships matter equally. Some are central to a person's sense of self, while others are trivial or situational. Marilynn Brewer, in her 1979 work on in-group bias, argued that the core of in-group attachment is trust and positive regard for fellow members rather than hostility toward outsiders, a distinction that matters for interventions: reducing out-group hostility may require different strategies from building in-group cohesion.
+A second dimension is the strength and salience of identification. Not all in-group memberships matter equally. Some are central to a person's sense of self, while others are trivial or situational. Marilynn Brewer, in her 1999 work on prejudice, argued that the core of in-group attachment is trust and positive regard for fellow members rather than hostility toward outsiders, a distinction that matters for interventions: reducing out-group hostility may require different strategies from building in-group cohesion.
 
 A third debate concerns multiple and overlapping memberships. People belong to many in-groups, and these can cross-cut: a colleague may be an out-group member by nationality but an in-group member by profession. Cross-cutting memberships moderate bias, because they make a simple "us versus them" division harder to sustain. Conversely, when many boundaries align, so that ethnicity, religion, and class all divide the same people, conflict becomes more likely.
 
@@ -54,3 +55,4 @@ Critics note that the concept can be used too loosely, labelling any group an in
 - Tajfel, Henri, M. G. Billig, R. P. Bundy, and Claude Flament. "Social Categorization and Intergroup Behaviour." *European Journal of Social Psychology* 1, no. 2 (1971): 149–178.
 - Tajfel, Henri, and John C. Turner. "An Integrative Theory of Intergroup Conflict." In *The Social Psychology of Intergroup Relations*, edited by William G. Austin and Stephen Worchel. Monterey: Brooks/Cole, 1979.
 - Brewer, Marilynn B. "In-Group Bias in the Minimal Intergroup Situation: A Cognitive-Motivational Analysis." *Psychological Bulletin* 86, no. 2 (1979): 307–324.
+- Brewer, Marilynn B. "The Psychology of Prejudice: Ingroup Love and Outgroup Hate?" *Journal of Social Issues* 55, no. 3 (1999): 429–444.

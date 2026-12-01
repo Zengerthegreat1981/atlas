@@ -4,6 +4,7 @@ id: "ANT-13192"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Land Tenure"
 en: "Land Tenure"
 crumb: "Anthropology ← Land Tenure"

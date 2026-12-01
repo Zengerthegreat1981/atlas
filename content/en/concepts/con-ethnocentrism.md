@@ -4,6 +4,7 @@ id: SOC-14248
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Ethnocentrism
 en: Ethnocentrism
 crumb: Sociology ← Ethnocentrism

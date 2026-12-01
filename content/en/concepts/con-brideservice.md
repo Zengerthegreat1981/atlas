@@ -4,6 +4,7 @@ id: "ANT-13201"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Bride Service"
 en: "Bride Service"
 crumb: "Anthropology ← Bride Service"

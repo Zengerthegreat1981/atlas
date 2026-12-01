@@ -4,6 +4,7 @@ id: "WRK-11722"
 type: "أثر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "other"
 title: "Al-Lugha al-Arabiyya Ma'naha wa Mabnaha (Arabic Language: Its Meaning and Its Form)"
@@ -65,5 +66,5 @@ The idea can be illustrated by a sentence in which two nouns lack visible case e
 ## Sources
 
 - Hassan, Tammam (1973). *Al-Lugha al-Arabiyya Ma'naha wa Mabnaha*. Cairo: Egyptian General Book Organization.
-- Hassan, Tammam (1981). *Al-Usul: Dirasa ibistimulujiyya lil-fikr al-lughawi 'ind al-'arab: al-nahw, fiqh al-lugha, al-balagha*. Cairo.
+- Hassan, Tammam (1981). *Al-Usul: Dirasa ibistimulujiyya lil-fikr al-lughawi 'ind al-'arab: al-nahw, fiqh al-lugha, al-balagha*. Casablanca: Dar al-Thaqafa.
 - Bohas, Georges; Guillaume, Jean-Patrick; Kouloughli, Djamel Eddine (1990). *The Arabic Linguistic Tradition*. Routledge.

@@ -4,6 +4,7 @@ id: SOC-14331
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Bowling Alone
 en: Bowling Alone
 crumb: Sociology ← Works ← Bowling Alone

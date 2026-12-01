@@ -4,6 +4,7 @@ id: "ANT-13314"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Multiculturalism"
 en: "Multiculturalism"
 crumb: "Anthropology ← Multiculturalism"

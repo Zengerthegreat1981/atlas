@@ -5,6 +5,7 @@ type: "مفكر"
 part: "anthropology"
 anthropological_tradition: "classical-evolutionism"
 level: "متوسط"
+quality: "unverified"
 title: "Lewis Henry Morgan"
 en: "Lewis Henry Morgan"
 crumb: "Anthropology ← Thinkers ← Lewis Henry Morgan"
@@ -26,7 +27,7 @@ Lewis Henry Morgan was an American lawyer and amateur anthropologist (in the sen
 
 ## Historical Context
 
-Morgan began his interest in the Iroquois (the Haudenosaunee, especially the Seneca) in the 1840s, through a Rochester, New York, fraternal society he helped found, which took Iroquois institutions as a model, and through his legal work on behalf of the Seneca in land disputes. His friendship with the young Seneca scholar Ely S. Parker gave him rare access to the details of Iroquois social life, and he was adopted into the Seneca Hawk clan in 1847. This took place in an era of strong evolutionary and progressive thinking in Europe and America. His first major book, *League of the Ho-de'-no-sau-nee, or Iroquois* (1851), is often called the first scientific ethnography of a Native American people.
+Morgan began his interest in the Iroquois (the Haudenosaunee, especially the Seneca) in the 1840s, through an Aurora, New York, fraternal society he helped reorganize, which took Iroquois institutions as a model, and through his legal work on behalf of the Seneca in land disputes. His friendship with the young Seneca scholar Ely S. Parker gave him rare access to the details of Iroquois social life, and he was adopted into the Seneca Hawk clan in 1847. This took place in an era of strong evolutionary and progressive thinking in Europe and America. His first major book, *League of the Ho-de'-no-sau-nee, or Iroquois* (1851), is often called the first scientific ethnography of a Native American people.
 
 ## Main Ideas and Method
 

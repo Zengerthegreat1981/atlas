@@ -4,6 +4,7 @@ id: "HIS-30003"
 type: "مجال"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Schools of Historical Thought"
 en: "Schools of Historical Thought"
 crumb: "Historiography ← Fields ← Schools of Historical Thought"
@@ -62,13 +63,13 @@ In the Hellenistic and Roman worlds, historians adapted these models to imperial
 
 Classical Arabic and Islamic historiography developed an independent, methodologically rigorous tradition centered on documenting the Islamic community, prophetology, and universal history. Originating in the seventh and eighth centuries CE, historical recording emerged from oral poetry, tribal genealogies (*ansab*), prophetic biography (*sirah*), and military campaigns (*maghazi*).
 
-Islamic historians developed the *isnad* (chain of transmission) and the science of transmitter criticism (*'ilm al-jarh wa-l-ta'dil*) to evaluate reports (*akhbar*). Biographical dictionaries evaluated narrators for moral probity (*'adalah*) and memory accuracy (*dabt*). This methodology enabled Muhammad ibn Jarir al-Tabari (224–310 AH / 839–923 CE) to construct his monumental *Tarikh al-Rusul wa-l-Muluk* (History of the Prophets and Kings). Al-Tabari organized world history annalistically from Creation to the early fourth century AH, systematically recording multiple, parallel transmissions for events to preserve an evidentiary record.
+Islamic historians developed the *isnad* (chain of transmission) and the science of transmitter criticism (*'ilm al-jarh wa-l-ta'dil*) to evaluate reports (*akhbar*). Biographical dictionaries evaluated narrators for moral probity (*'adalah*) and memory accuracy (*dabt*). This methodology enabled Muhammad ibn Jarir al-Tabari (224–310 AH / 839–923 CE) to construct his monumental *Tarikh al-Rusul wa-l-Muluk* (History of the Prophets and Kings). Al-Tabari's world history runs from Creation to the early fourth century AH and is arranged annalistically from the Hijra onward, systematically recording multiple, parallel transmissions for events to preserve an evidentiary record.
 
 In the fourteenth century CE, 'Abd al-Rahman ibn Khaldun (732–808 AH / 1332–1406 CE) transformed historical theory. In the *Muqaddimah* (779 AH / 1377 CE), Ibn Khaldun critiqued traditional chroniclers for relying solely on transmission (*naql*) without evaluating whether events were physically and sociologically possible. He developed *'ilm al-'umran* (the science of human social organization), arguing that reports must undergo internal critique (*naqd al-akhbar*) based on the laws of society. Analyzing the dynamic between nomadic life (*badawa*) and sedentary civilization (*hadara*), Ibn Khaldun identified *'asabiyyah* (group cohesion and social solidarity) as a central force governing the rise and decay of political dynasties.
 
 ## Rankean historicism and the professional turn
 
-Modern professional history took shape in nineteenth-century Germany under Leopold von Ranke (1795–1886). Ranke helped shape professional scholarship through his university research seminar and his insistence that historians base their work on primary archival documents. He famously declared that history should not judge the past or instruct the present, but merely show "as it essentially was" (*wie es eigentlich gewesen*).
+Modern professional history took shape in nineteenth-century Germany under Leopold von Ranke (1795–1886). Ranke helped shape professional scholarship through his university research exercises and his insistence that historians base their work on primary archival documents. He famously declared that history should not judge the past or instruct the present, but merely show "as it essentially was" (*wie es eigentlich gewesen*).
 
 Ranke's historicism (*Historismus*) held that every historical era possesses its own intrinsic value and must be judged by its own standards. However, Ranke's empiricism focused predominantly on political states, foreign policy, and elite diplomacy. The French Methodical School, codified by Charles-Victor Langlois and Charles Seignobos (1898), further formalized these documentary techniques into systematic rules of external and internal source criticism.
 

@@ -4,6 +4,7 @@ id: "ANT-13194"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Marriage Rules"
 en: "Marriage Rules"
 crumb: "Anthropology ← Kinship and Family ← Marriage Rules"

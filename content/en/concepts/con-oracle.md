@@ -4,6 +4,7 @@ id: "ANT-13173"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Oracle"
 en: "Oracle"
 crumb: "Anthropology ← Oracle"

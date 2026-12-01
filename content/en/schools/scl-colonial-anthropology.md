@@ -4,6 +4,7 @@ id: "ANT-13056"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Colonial Anthropology"
 en: "Colonial Anthropology"
 crumb: "Anthropology ← Schools ← Colonial Anthropology"

@@ -4,6 +4,7 @@ id: "SCH-9229"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "anglo-european"
 title: "Contact Linguistics: Pidgins & Creoles"
@@ -37,7 +38,7 @@ In the 1970s Derek Bickerton proposed a controversial hypothesis: creole languag
 
 ## Historical Context
 
-Early scientific interest in contact languages goes back to the German linguist Hugo Schuchardt in the late nineteenth century, who collected field data on "Creole" languages in the Portuguese and Dutch colonies. The study of language contact was given a modern framework by Uriel Weinreich's *Languages in Contact* (1953), and pidgin and creole studies took shape as a field through the conferences held in Jamaica in 1959 and 1968, and the work of scholars such as David DeCamp and, later, John Holm. Most of the well-known creole languages (Haitian Creole, Jamaican Creole, Tok Pisin in Papua New Guinea, Mauritian Creole) arose in the contexts of the slave trade and European colonialism between the seventeenth and nineteenth centuries, when enslaved speakers of multiple African languages, who were often mixed with speakers of different languages, had to communicate through a simplified intermediary language built on the vocabulary of the colonizer's language (French, English, Portuguese).
+Early scientific interest in contact languages goes back to the German linguist Hugo Schuchardt in the late nineteenth century, who collected field data on "Creole" languages in the Portuguese and Dutch colonies. The study of language contact was given a modern framework by Uriel Weinreich's *Languages in Contact* (1953), and pidgin and creole studies took shape as a field through the conferences held in Jamaica in 1959 and 1968, and the work of scholars such as David DeCamp and, later, John Holm. Many well-known creoles, including Haitian, Jamaican and Mauritian Creole, emerged in colonial settings associated with slavery between the seventeenth and nineteenth centuries, when enslaved speakers of multiple African and other languages, who were often mixed with speakers of different languages, had to communicate through a simplified intermediary language built on the vocabulary of the colonizer's language (such as French or English). Tok Pisin developed in a different colonial context, with roots in Pacific trading contacts and communication among plantation laborers in the late nineteenth century.
 
 ## Competing Hypotheses on Origins
 

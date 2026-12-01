@@ -4,6 +4,7 @@ id: "ANT-13285"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tourism Anthropology"
 en: "Tourism Anthropology"
 crumb: "Anthropology ← Schools ← Tourism Anthropology"

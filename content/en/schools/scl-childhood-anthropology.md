@@ -4,6 +4,7 @@ id: "ANT-13051"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Childhood Anthropology"
 en: "Childhood Anthropology"
 crumb: "Anthropology ← Schools ← Childhood Anthropology"
@@ -38,7 +39,7 @@ The field also owes much to the study of children's agency in difficult circumst
 
 The central methodological commitment of childhood anthropology is to take children seriously as informants and collaborators. Ethnographers spend extended time with children in their own settings — homes, playgrounds, classrooms, streets — observing peer interaction, play, and daily routines, and listening to children's own accounts of their lives. This "child-centred" ethnography requires methods adapted to children's ages and communication styles: drawing, storytelling, photography, and play-based interviews alongside participant observation.
 
-Such research raises distinctive ethical questions. Children cannot give legal consent, so researchers must negotiate assent from children themselves as well as permission from parents and institutions, protect children's privacy, and avoid exposing them to harm. These ethical demands have pushed the field toward participatory approaches in which children help shape research questions and interpretations, and toward a reflexive awareness of the power imbalance between adult researcher and child.
+Such research raises distinctive ethical questions. Consent requirements vary with children’s age, the research context, and applicable law; researchers must involve children in consent processes, protect their privacy, and avoid exposing them to harm. These ethical demands have pushed the field toward participatory approaches in which children help shape research questions and interpretations, and toward a reflexive awareness of the power imbalance between adult researcher and child.
 
 ## Influence and Contemporary Directions
 

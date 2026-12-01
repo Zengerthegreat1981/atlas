@@ -4,6 +4,7 @@ id: "SCH-13093"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Queer Anthropology"
 en: "Queer Anthropology"
 crumb: "Anthropology ← Schools ← Queer Anthropology"

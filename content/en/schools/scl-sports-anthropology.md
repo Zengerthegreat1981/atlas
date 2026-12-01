@@ -4,6 +4,7 @@ id: "ANT-13286"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Sports Anthropology"
 en: "Sports Anthropology"
 crumb: "Anthropology ← Schools ← Sports Anthropology"

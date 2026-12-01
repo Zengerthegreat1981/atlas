@@ -4,6 +4,7 @@ id: THK-6531
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Anselm L. Strauss
 en: Anselm L. Strauss
 crumb: "Sociology ← Anselm L. Strauss"

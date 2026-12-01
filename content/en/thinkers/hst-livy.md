@@ -4,6 +4,7 @@ id: "HST-0020"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Livy"
 en: "Livy"
 crumb: "Historiography ← Livy"
@@ -35,11 +36,11 @@ Livy's enterprise was deeply intertwined with the Augustan era (27 BCE–14 CE),
 
 Livy organized his massive work into groups of five (*pentads*) or ten (*decades*) books, following the annalistic method of narrating events year by year, marked by consular elections, domestic legislation, military levies, foreign campaigns, and religious prodigies.
 
-Of the original 142 books, only 35 survive in full:
+Of the original 142 books, 35 survive substantially, though parts have gaps:
 - **Books 1 to 10**: The regal period and early Republic down to the Third Samnite War (293 BCE), covering the legendary origins, the expulsion of the kings, the Struggle of the Orders, and the conquest of central Italy.
 - **Books 21 to 45**: The Hannibalic War (Second Punic War, 218–201 BCE) and the expansion of Roman hegemony into Macedonia, Greece, and the Seleucid Empire down to 167 BCE.
 
-The remaining 107 books are known through brief ancient summaries (*Periochae*) compiled in late antiquity, as well as papyrus fragments and quotations in later authors.
+The lost books are known chiefly through brief ancient summaries (*Periochae*), as well as papyrus fragments and quotations in later authors. Separate summaries for Books 136 and 137 are missing.
 
 ## Methodology and Exemplary Historiography
 

@@ -4,6 +4,7 @@ id: "THK-20474"
 type: "مفكر"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Hyman Minsky"
 en: "Hyman Minsky"
 crumb: "Political Economy ← Thinkers ← Hyman Minsky"
@@ -31,7 +32,7 @@ Minsky studied mathematics at the University of Chicago and took his doctorate a
 
 ## The financial instability hypothesis
 
-Minsky developed his best-known contribution, the **financial instability hypothesis**. It holds that long-run economic stability carries the seeds of its own instability. As a period of apparent stability lengthens, borrowers and lenders gradually come to accept higher levels of risk and leverage. The financing structure of the economy then shifts through three stages: from "hedge" financing, which is safe, to "speculative" financing, and finally to "Ponzi" financing, which depends entirely on the continued rise of asset prices to service debts. Eventually the financial system becomes fragile enough to collapse from a relatively simple shock.
+Minsky developed his best-known contribution, the **financial instability hypothesis**. It holds that long-run economic stability carries the seeds of its own instability. As a period of apparent stability lengthens, borrowers and lenders gradually come to accept higher levels of risk and leverage. The financing structure of the economy then shifts through three stages: from "hedge" financing, which is safe, to "speculative" financing, and finally to "Ponzi" financing, in which operating cash flows cannot cover interest and borrowers must borrow further or sell assets to meet obligations. Eventually the financial system becomes fragile enough to collapse from a relatively simple shock.
 
 ## Stability is destabilizing
 

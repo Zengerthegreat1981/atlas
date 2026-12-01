@@ -4,6 +4,7 @@ id: "ANT-13342"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Kinship and Marriage: An Anthropological Perspective"
 en: "Kinship and Marriage"
 crumb: "Fox · Kinship Synthesis"

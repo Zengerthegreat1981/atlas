@@ -4,6 +4,7 @@ id: "ANT-13057"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Postcolonial Anthropology"
 en: "Postcolonial Anthropology"
 crumb: "Anthropology ← Schools ← Postcolonial Anthropology"

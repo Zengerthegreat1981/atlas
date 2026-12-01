@@ -4,6 +4,7 @@ id: "ANT-13330"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Violence: Direct, Structural, and Cultural Forms"
 en: "Violence"
 crumb: "Anthropology ← Core Concepts ← Violence"
@@ -21,7 +22,7 @@ gaps:
 
 ## Definition and Development
 
-The modern social-scientific concept of violence was transformed by Johan Galtung's essay "Violence, Peace, and Peace Research" (1969). Galtung distinguished **direct violence**, in which an identifiable actor harms another, from **structural violence**, in which harm results from the social structure itself — unequal distributions of income, education, health care, and political power that cause people to die earlier or live worse lives than they otherwise would. One of his examples was stark: if people starve when food is objectively available, violence has been committed even though no one struck a blow. The definition of violence as "the cause of the difference between the potential and the actual" made poverty, racism, and preventable disease visible as forms of violence rather than as mere misfortune.
+The modern social-scientific concept of violence was transformed by Johan Galtung's essay "Violence, Peace, and Peace Research" (1969). Galtung distinguished **direct violence**, in which an identifiable actor harms another, from **structural violence**, in which harm results from the social structure itself — unequal distributions of income, education, health care, and political power that cause people to die earlier or live worse lives than they otherwise would. One of his examples was stark: if people starve when this is objectively avoidable, violence has been committed even though no one struck a blow. The definition of violence as "the cause of the difference between the potential and the actual" made poverty, racism, and preventable disease visible as forms of violence rather than as mere misfortune.
 
 In 1990 Galtung added a third term, **cultural violence**: the symbolic systems — religion, ideology, language, art, science — that legitimise direct and structural violence, making them seem natural, necessary, or deserved. The three forms reinforce one another in what Galtung called the triangle of violence: cultural violence justifies structural violence, which in turn produces direct violence, which is then justified again by culture.
 

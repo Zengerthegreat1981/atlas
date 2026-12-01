@@ -4,6 +4,7 @@ id: "ANT-13110"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Prestige"
 en: "Prestige"
 crumb: "Anthropology ← Prestige"

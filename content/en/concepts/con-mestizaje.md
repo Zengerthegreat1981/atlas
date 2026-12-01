@@ -4,6 +4,7 @@ id: "ANT-13312"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Mestizaje: Mixing, Race, and National Identity"
 en: "Mestizaje"
 crumb: "Anthropology ← Core Concepts ← Mestizaje"

@@ -4,6 +4,7 @@ id: SOC-14232
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Legitimacy
 en: Legitimacy
 crumb: Sociology ← Legitimacy

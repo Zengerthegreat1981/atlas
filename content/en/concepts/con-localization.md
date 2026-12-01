@@ -4,6 +4,7 @@ id: "ANT-13301"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Localization"
 en: "Localization"
 crumb: "Anthropology ← Localization"

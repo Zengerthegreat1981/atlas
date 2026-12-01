@@ -4,6 +4,7 @@ id: "STU-1107"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Deep Play: Notes on the Balinese Cockfight"
 en: "Deep Play: Notes on the Balinese Cockfight"
 crumb: "Anthropology ← Works ← Deep Play: Notes on the Balinese Cockfight"

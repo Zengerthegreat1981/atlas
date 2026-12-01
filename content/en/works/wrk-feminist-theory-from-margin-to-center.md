@@ -4,6 +4,7 @@ id: SOC-14336
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Feminist Theory from Margin to Center
 en: Feminist Theory from Margin to Center
 crumb: Sociology ← Feminist Theory from Margin to Center

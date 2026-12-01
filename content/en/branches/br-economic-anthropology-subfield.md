@@ -4,6 +4,7 @@ id: "BRN-1125"
 type: "فرع"
 part: "anthropology"
 level: "متوسط"
+quality: "unverified"
 title: "Economic Anthropology as a Subfield"
 en: "Economic Anthropology as a Subfield"
 crumb: "Anthropology ← Branches ← Economic Anthropology as a Subfield"
@@ -41,4 +42,4 @@ Since the 1990s the branch has expanded to study financial capitalism and econom
 - Zaloom, Caitlin. *Out of the Pits: Traders and Technology from Chicago to London*. University of Chicago Press, 2006.
 - Ho, Karen. *Liquidated: An Ethnography of Wall Street*. Duke University Press, 2009.
 - Graeber, David. *Debt: The First 5,000 Years*. Melville House, 2011.
-- Mauss, Marcel. *The Gift: Forms and Functions of Exchange in Archaic Societies*. 1925. Translated by W. D. Halls, W. W. Norton, 1990.
+- Mauss, Marcel. *The Gift: The Form and Reason for Exchange in Archaic Societies*. 1925. Translated by W. D. Halls, W. W. Norton, 1990.

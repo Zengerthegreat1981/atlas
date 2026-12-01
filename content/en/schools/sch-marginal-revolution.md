@@ -4,6 +4,7 @@ id: "SCH-13247"
 type: "مدرسة"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Marginal Revolution"
 en: "Marginal Revolution"
 crumb: "Political Economy ← Schools ← Marginal Revolution"
@@ -56,7 +57,7 @@ The legacy of the marginal revolution split into two main lines that developed o
 
 ## The effect of mathematics on the field's language
 
-The marginal revolution required mathematical tools that had not been central to the descriptive prose of Smith and Ricardo, above all the differential calculus. The definition of "marginal utility" is itself the first derivative of the total utility function with respect to the quantity consumed, and the definition of "equilibrium" is the point at which these derivatives are equalized across the consumption alternatives available to the individual. This symbolic shift at the time drew objections from historical and institutional economists, who saw the mathematical formulation as excessive abstraction that strips economic analysis of its concrete institutional and historical context. The methodological dispute continued to echo in later debates between mathematical economics and alternative institutional and historical approaches.
+The marginal revolution required mathematical tools that had not been central to the descriptive prose of Smith and Ricardo, above all the differential calculus. The definition of "marginal utility" is itself the first derivative of the total utility function with respect to the quantity consumed, and in a standard interior consumer optimum, marginal utility per unit of expenditure is equal across the goods consumed. This symbolic shift at the time drew objections from historical and institutional economists, who saw the mathematical formulation as excessive abstraction that strips economic analysis of its concrete institutional and historical context. The methodological dispute continued to echo in later debates between mathematical economics and alternative institutional and historical approaches.
 
 ## Sources
 

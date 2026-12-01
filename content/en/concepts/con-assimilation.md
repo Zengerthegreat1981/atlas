@@ -4,6 +4,7 @@ id: "ANT-13315"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Assimilation: Becoming Part of the Mainstream"
 en: "Assimilation"
 crumb: "Anthropology ← Core Concepts ← Assimilation"

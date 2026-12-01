@@ -4,6 +4,7 @@ id: SOC-14329
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Global Cities
 en: Global Cities
 crumb: Sociology ← Works ← Global Cities

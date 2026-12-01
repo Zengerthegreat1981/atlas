@@ -4,6 +4,7 @@ id: "ANT-13214"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Democracy"
 en: "Democracy"
 crumb: "Anthropology ← Democracy"

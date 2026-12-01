@@ -4,6 +4,7 @@ id: "THK-2315"
 type: "مفكر"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Claude Lévi-Strauss: Structural Anthropology and Mythological Analysis"
 en: "Claude Lévi-Strauss"
 crumb: "Anthropology ← Methods & Epistemology ← Claude Lévi-Strauss"
@@ -24,7 +25,7 @@ Claude Lévi-Strauss (1908–2009) was a French anthropologist, born in Brussels
 
 ## Life and Career
 
-Lévi-Strauss was born in Brussels on 28 November 1908 to a French Jewish family and grew up in Paris. He studied law and philosophy at the Sorbonne, passed the agrégation in philosophy in 1931, and taught briefly in secondary schools. In 1935 he took up a post in sociology at the University of São Paulo, and between 1935 and 1939 he made field expeditions in Brazil, working among the Caduveo and Bororo and later among the Nambikwara and Tupi-Kawahib. These stays were short by later standards and were not the basis of extended ethnographic monographs, but they informed his later work and his memoir *Tristes Tropiques* (1955).
+Lévi-Strauss was born in Brussels on 28 November 1908 to a French Jewish family and grew up in Paris. He studied law and philosophy at the Sorbonne, passed the agrégation in philosophy in 1931, and taught briefly in secondary schools. In 1935 he took up a post in sociology at the University of São Paulo, and between 1935 and 1939 he made field expeditions in Brazil, working among the Caduveo and Bororo and later among the Nambikwara and Tupi-Kawahib. These stays informed his 1948 monograph on Nambikwara family and social life, as well as his later work and his memoir *Tristes Tropiques* (1955).
 
 During the Second World War he was in New York, teaching at the École libre des hautes études, where he met Roman Jakobson; the encounter with structural linguistics shaped his thought. His formation also drew on Jean-Jacques Rousseau and on the Durkheimian tradition associated with Marcel Mauss. After returning to France he worked at the Musée de l'Homme and the École pratique des hautes études, held the chair of social anthropology at the Collège de France from 1959, and was elected to the Académie française in 1973. He died in Paris in 2009, a few weeks short of his 101st birthday.
 

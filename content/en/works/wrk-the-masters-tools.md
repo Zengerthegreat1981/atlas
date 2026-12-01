@@ -4,6 +4,7 @@ id: SOC-14338
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Master's Tools
 en: The Master's Tools
 crumb: Sociology ← Works ← The Master's Tools

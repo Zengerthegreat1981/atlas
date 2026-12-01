@@ -4,6 +4,7 @@ id: "CON-20431"
 type: "مفهوم"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Austrian Business Cycle Theory"
 en: "Austrian Business Cycle Theory"
 crumb: "Political Economy ← Concepts ← Austrian Business Cycle Theory"
@@ -45,7 +46,7 @@ Many mainstream economists, including Milton Friedman, who was himself close to 
 
 ## Sources
 
-- Mises, Ludwig von. *The Theory of Money and Credit*. Jonathan Cape, 1934 (English translation of the German original *Theorie des Geldes und der Umlaufsmittel*, 1912).
+- Mises, Ludwig von. *The Theory of Money and Credit*. Jonathan Cape, 1934 (English translation of the revised 1924 edition of *Theorie des Geldes und der Umlaufsmittel*, first published in 1912).
 - Hayek, Friedrich A. *Monetary Theory and the Trade Cycle*. Jonathan Cape, 1933 (German original 1929).
 - Hayek, Friedrich A. *Prices and Production*. George Routledge & Sons, 1931.
 - Friedman, Milton. "The 'Plucking Model' of Business Fluctuations Revisited." *Economic Inquiry*, vol. 31, no. 2, 1993, pp. 171–177.

@@ -4,6 +4,7 @@ id: SOC-14333
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Managed Heart
 en: The Managed Heart
 crumb: Sociology ← Works ← The Managed Heart

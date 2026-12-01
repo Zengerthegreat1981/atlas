@@ -4,6 +4,7 @@ id: "ANT-13280"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnoarchaeology"
 en: "Ethnoarchaeology"
 crumb: "Anthropology ← Schools ← Ethnoarchaeology"

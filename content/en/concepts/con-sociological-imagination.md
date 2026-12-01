@@ -4,6 +4,7 @@ id: SOC-14224
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociological Imagination
 en: Sociological Imagination
 crumb: Sociology ← Sociological Imagination

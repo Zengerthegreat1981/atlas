@@ -4,6 +4,7 @@ id: "SCH-1112"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Medical Anthropology"
 en: "Medical Anthropology"
 crumb: "Anthropology ← Schools ← Medical Anthropology"

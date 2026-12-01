@@ -4,6 +4,7 @@ id: "ANT-13275"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnobotany"
 en: "Ethnobotany"
 crumb: "Anthropology ← Schools ← Ethnobotany"

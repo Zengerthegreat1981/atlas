@@ -4,6 +4,7 @@ id: "WRK-2118"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Patterns of Culture"
 en: "Patterns of Culture"
 crumb: "Benedict · Culture as Integration"

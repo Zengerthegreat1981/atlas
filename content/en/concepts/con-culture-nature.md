@@ -4,6 +4,7 @@ id: "ANT-13144"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Culture-Nature Distinction"
 en: "Culture-Nature Distinction"
 crumb: "Anthropology ← Culture-Nature Distinction"

@@ -7,6 +7,7 @@ section: 18
 historical_period: "1960–1990 (France)"
 country: "France"
 level: "متقدم"
+quality: "unverified"
 title: "Annales School, Third Generation: History of Mentalities"
 en: "Annales - Third Generation: History of Mentalities"
 crumb: "Historiography ← Schools ← Annales School, Third Generation: History of Mentalities"

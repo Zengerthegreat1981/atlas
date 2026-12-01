@@ -3,6 +3,7 @@ slug: "thk-alejandro-portes"
 id: "THK-6463"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Alejandro Portes"
 en: "Alejandro Portes"
 crumb: "Sociology ← Thinkers ← Alejandro Portes"
@@ -25,7 +26,7 @@ A Cuban-American sociologist, a prominent theorist of "segmented assimilation," 
 
 ## Historical Context
 
-Portes was born in Havana in 1944 and emigrated to the United States in his youth in the wake of the Cuban Revolution, a direct personal experience of migration and exile that shaped his later academic interests. He received his doctorate from the University of Wisconsin-Madison taught at universities including Johns Hopkins, and later became a professor at Princeton University, where he founded the Center for Migration and Development. He developed his research in the context of the great American immigration wave after the reform of the immigration law in 1965, which ended the earlier ethnic quota system and led to an influx of immigrants from Asia and Latin America in numbers unprecedented for decades.
+Portes was born in Havana in 1944 and emigrated to the United States in his youth in the wake of the Cuban Revolution, a direct personal experience of migration and exile that shaped his later academic interests. He received his doctorate from the University of Wisconsin-Madison, taught at universities including Johns Hopkins, and later became a professor at Princeton University, where he co-founded the Center for Migration and Development. He developed his research in the context of the great American immigration wave after the reform of the immigration law in 1965, which ended the earlier ethnic quota system and led to an influx of immigrants from Asia and Latin America in numbers unprecedented for decades.
 
 ## Main Ideas or Method
 

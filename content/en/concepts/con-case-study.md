@@ -4,6 +4,7 @@ id: SOC-14269
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Case Study"
 en: Case Study
 crumb: "Sociology ← Case Study"

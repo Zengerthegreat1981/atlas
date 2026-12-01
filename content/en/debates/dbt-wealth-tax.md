@@ -4,6 +4,7 @@ id: "DBT-12077"
 type: "جدل"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "The Wealth Tax Debate"
 en: "The Wealth Tax Debate"
 crumb: "Political Economy ← Debates ← The Wealth Tax Debate"
@@ -37,7 +38,7 @@ Emmanuel Saez and Gabriel Zucman, the principal economic advisers to the Warren 
 
 ## A Practical Alternative: A Tax on Unrealised Gains for Billionaires
 
-Given the general practical difficulties of a comprehensive wealth tax, later political debate moved toward a narrower formula. It targets only a very small top group, billionaires, who are counted in the hundreds rather than the millions, which makes valuation and enforcement relatively easier. The formula proposes an annual tax on the increase in value of their publicly traded assets (such as shares in their companies), even before those assets are actually sold. This addresses a known problem: many technology wealth holders borrow against shares whose value keeps rising, without ever selling them, and so avoid the conventional income tax on realised capital gains indefinitely. A version of this approach appeared in the Biden administration's budget proposal of March 2022 (fiscal year 2023) for a minimum tax on very wealthy households, which counted unrealised gains, and in a related proposal by Senator Ron Wyden; neither was enacted.
+Given the general practical difficulties of a comprehensive wealth tax, later political debate moved toward a narrower formula. It targets only a very small top group, billionaires, who are counted in the hundreds rather than the millions, which makes valuation and enforcement relatively easier. The formula proposes an annual tax on the increase in value of their publicly traded assets (such as shares in their companies), even before those assets are actually sold. This addresses a known problem: many technology wealth holders borrow against shares whose value keeps rising, without ever selling them, and so avoid the conventional income tax on realised capital gains indefinitely. A version of this approach appeared in the Biden administration's budget proposal of March 2022 (fiscal year 2023) for a minimum tax on households with net worth above 100 million dollars (a wider group than billionaires alone), which counted unrealised gains, and in a related proposal by Senator Ron Wyden; neither was enacted.
 
 ## The Current Position
 

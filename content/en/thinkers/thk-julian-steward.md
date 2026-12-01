@@ -5,6 +5,7 @@ type: "مفكر"
 part: anthropology
 anthropological_tradition: "cultural-ecology"
 level: "متوسط"
+quality: "unverified"
 title: "Julian Steward"
 en: "Julian Steward"
 crumb: "Anthropology ← Thinkers ← Julian Steward"

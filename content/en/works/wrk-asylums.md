@@ -4,6 +4,7 @@ id: SOC-14306
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Asylums: Essays on the Social Situation of Mental Patients and Other Inmates"
 en: Asylums
 crumb: "Sociology ← Works ← Asylums"

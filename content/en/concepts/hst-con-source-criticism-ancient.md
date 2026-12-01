@@ -4,6 +4,7 @@ id: "HST-0051"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Source Criticism in Ancient Historical Practice"
 en: "Source Criticism in Ancient Historical Practice"
 crumb: "Historiography ← Concepts ← Source Criticism in Ancient Historical Practice"
@@ -33,7 +34,7 @@ Herodotus of Halicarnassus articulated a foundational principle of ethnographic 
 
 Thucydides stressed critical rigor regarding contemporary events. In Book 1.22 of the *History of the Peloponnesian War*, Thucydides explained that he did not record events based on chance informants or subjective impressions, but through painstaking, labor-intensive interrogation (*epiponos de heurisketo*) of eyewitnesses. He explicitly observed that eyewitnesses to the same engagement gave contradictory reports, influenced either by faulty memory or partisan sympathy for one side.
 
-In the Hellenistic era, Polybius established pragmatic history (*pragmatike historia*) on systematic source criticism. In Book 12 of his *Histories*, Polybius formulated a three-part historical methodology: the diligent study and comparison of memoirs and documentary records; geographical autopsy of cities, harbors, and battlegrounds; and practical political and military interrogation of actors. Polybius harshly censured book-bound historians, notably Timaeus of Tauromenium, who conducted archival research in libraries without practical experience of politics or warfare.
+In the Hellenistic era, Polybius established pragmatic history (*pragmatike historia*) on systematic source criticism. In Book 12 of his *Histories*, Polybius formulated a three-part historical methodology: the diligent study and comparison of memoirs and documentary records; geographical autopsy of cities, harbors, and battlegrounds; and the study of political events, informed by practical political and military experience. Polybius harshly censured book-bound historians, notably Timaeus of Tauromenium, who conducted archival research in libraries without practical experience of politics or warfare.
 
 Roman historians adapted source criticism within an annalistic tradition. Authors such as Licinius Macer and Livy consulted archival records, including the *Annales Maximi* (the pontifical records), the *libri lintei* (linen books of magistrates), and bronze treaty tablets. In the first century CE, Flavius Josephus (*Against Apion*) engaged in comparative source criticism, arguing that Near Eastern and Jewish priestly archival records were superior to Greek accounts because they preserved continuous written records rather than volatile oral traditions.
 

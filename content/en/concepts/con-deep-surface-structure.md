@@ -4,6 +4,7 @@ id: "CON-3910"
 type: "مفهوم"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "anglo-european"
 title: "Deep Structure and Surface Structure"
@@ -23,7 +24,7 @@ gaps: []
 
 # Deep Structure and Surface Structure
 
-A distinction in early generative grammar between two syntactic levels of the sentence. *Syntactic Structures* (Chomsky, 1957) worked with kernel sentences and transformations and did not yet use these two terms. The terms deep structure and surface structure were introduced in *Aspects of the Theory of Syntax* (Chomsky, 1965):
+A distinction in early generative grammar between two syntactic levels of the sentence. *Syntactic Structures* (Chomsky, 1957) worked with kernel sentences and transformations and did not yet use these two terms. Chomsky was already using the terms deep structure and surface structure by 1964 (*Current Issues in Linguistic Theory*), and they became central in *Aspects of the Theory of Syntax* (Chomsky, 1965):
 
 - **Deep structure**: the underlying syntactic representation that carries the basic grammatical-semantic relations among the components of the sentence (of subject, verb and object).
 - **Surface structure**: the form actually visible in the sentence after the application of **transformational rules**, such as transforming an active sentence into a passive, forming a question, or negation.

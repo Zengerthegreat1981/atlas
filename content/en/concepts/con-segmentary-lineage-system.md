@@ -4,6 +4,7 @@ id: "CON-3148"
 type: "مفهوم"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Segmentary Lineage System"
 en: "Segmentary Lineage System"
 crumb: "Anthropology ← Concepts ← Segmentary Lineage System"
@@ -45,4 +46,4 @@ Later anthropologists argued that the model presents an idealized structural bal
 - Ibn Khaldun. *Muqaddimah*. 1377.
 - Sahlins, Marshall D. "The Segmentary Lineage: An Organization of Predatory Expansion." *American Anthropologist*, vol. 63, no. 2, 1961.
 - Kuper, Adam. "Lineage Theory: A Critical Retrospect." *Annual Review of Anthropology*, vol. 11, 1982.
-- Gluckman, Max. "Analysis of a Social Situation in Modern Zululand." *Bantu Studies*, vol. 14, no. 1, 1940, pp. 1–30.
+- Gluckman, Max. "Analysis of a Social Situation in Modern Zululand." *Bantu Studies*, vol. 14, no. 1, 1940, pp. 1–30; continued on pp. 147–174.

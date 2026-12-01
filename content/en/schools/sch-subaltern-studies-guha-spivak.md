@@ -6,14 +6,15 @@ part: "sociology"
 sociological_tradition: "postcolonial-decolonial-global"
 sociological_paradigm: "macro"
 level: "متقدم"
+quality: "unverified"
 title: "Subaltern Studies: Guha & Spivak"
 en: "Subaltern Studies: Guha & Spivak"
 crumb: "Sociology ← Schools ← Subaltern Studies"
-dates: "India · 1982 to 1988"
+dates: "India · 1982 to 2005"
 country: "India"
 language: "English"
 active_start: 1982
-active_end: 1988
+active_end: 2005
 edges: []
 related:
 - id: "thk-gayatri-spivak", title: "Gayatri Spivak", type: "مفكر"

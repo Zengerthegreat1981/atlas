@@ -4,6 +4,7 @@ id: "ANT-13174"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Curse"
 en: "Curse"
 crumb: "Anthropology ← Curse"
@@ -43,7 +44,7 @@ Curses are not relics. Witchcraft accusations still lead to violence, exile and 
 
 ## Sources
 
-- Frazer, James George. *The Golden Bough: A Study in Magic and Religion*. London: Macmillan, 1890.
+- Frazer, James George. *The Golden Bough: A Study in Comparative Religion*. London: Macmillan, 1890. Later editions use the subtitle *A Study in Magic and Religion*.
 - Malinowski, Bronislaw. *Magic, Science and Religion and Other Essays*. Boston: Beacon Press, 1948 (title essay first published 1925).
 - Evans-Pritchard, E. E. *Witchcraft, Oracles and Magic Among the Azande*. Oxford: Clarendon Press, 1937.
 - Douglas, Mary. *Purity and Danger: An Analysis of Concepts of Pollution and Taboo*. London: Routledge and Kegan Paul, 1966.

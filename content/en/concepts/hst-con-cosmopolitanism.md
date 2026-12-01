@@ -4,6 +4,7 @@ id: "HST-0117"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Cosmopolitanism in the Hellenistic World"
 en: "Cosmopolitanism in the Hellenistic World"
 crumb: "Historiography ← Specialized Concepts ← Cosmopolitanism in the Hellenistic World"
@@ -35,7 +36,7 @@ The preeminent exponent of this new cosmopolitan vision was Polybius. In the ope
 
 Hellenistic cosmopolitanism also enabled non-Greek intellectuals to write histories of their native cultures in Greek (*koine*), addressing a pan-Mediterranean readership. In the early third century BCE, Berossos, a priest of Bel in Babylon, composed the *Babyloniaca* to introduce Hellenistic audiences to Mesopotamian antiquity, cuneiform records, and astronomical traditions. Simultaneously in Alexandria, the Egyptian priest Manetho authored the *Aegyptiaca*, organizing Egyptian pharaonic chronology into the thirty dynasties that still underpin modern Egyptological periodization.
 
-In the first century CE, Flavius Josephus continued this tradition in Rome, composing *Jewish Antiquities* to translate Jewish biblical history into the rhetorical and historiographical conventions of the Greco-Roman world. Later, Strabo's *Geography* synthesized regional topography, ethnographic history, and Roman imperial administration into a comprehensive survey of the entire *oikoumene*.
+In the first century CE, Flavius Josephus continued this tradition in Rome, composing *Jewish Antiquities* to translate Jewish biblical history into the rhetorical and historiographical conventions of the Greco-Roman world. Earlier, in the age of Augustus and Tiberius, Strabo's *Geography* had synthesized regional topography, ethnographic history, and Roman imperial administration into a comprehensive survey of the entire *oikoumene*.
 
 ## Limits of Hellenistic Cosmopolitanism
 

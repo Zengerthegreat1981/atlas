@@ -4,6 +4,7 @@ id: "ANT-13218"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Voting Systems"
 en: "Voting Systems"
 crumb: "Anthropology ← Voting Systems"

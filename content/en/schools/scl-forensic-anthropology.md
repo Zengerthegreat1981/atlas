@@ -4,6 +4,7 @@ id: "ANT-13281"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Forensic Anthropology"
 en: "Forensic Anthropology"
 crumb: "Anthropology ← Schools ← Forensic Anthropology"

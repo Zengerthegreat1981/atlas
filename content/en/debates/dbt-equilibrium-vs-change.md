@@ -4,6 +4,7 @@ id: SOC-14496
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Equilibrium versus Change
 en: Equilibrium versus Change
 crumb: Sociology ← Debates ← Equilibrium versus Change

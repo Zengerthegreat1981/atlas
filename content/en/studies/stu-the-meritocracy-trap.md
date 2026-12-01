@@ -4,6 +4,7 @@ id: SOC-14476
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Meritocracy Trap
 en: The Meritocracy Trap
 crumb: Sociology ← The Meritocracy Trap
@@ -28,7 +29,7 @@ The book is a work of synthesis rather than a single field study. Markovits draw
 
 ## Key Findings
 
-Three findings carry the argument. First, meritocratic inequality is driven by education rather than by inherited wealth alone. At the most selective colleges, Markovits notes, drawing on research by Raj Chetty and colleagues, there are more students from the richest 1 percent of families than from the bottom 60 percent of the income distribution. Second, the middle class is being squeezed out of the competition. Middle-class families cannot match the scale of investment that affluent families pour into their children's training, and their children are increasingly shut out of the institutions that lead to secure professional careers. Third, the winners suffer too. Elite workers now work extraordinarily long hours in high-pressure jobs, and elite children endure a childhood of relentless preparation — a competition that, in Markovits's account, leaves the affluent exhausted, anxious and estranged from the lives they were supposedly winning.
+Three findings carry the argument. First, meritocratic inequality is driven by education rather than by inherited wealth alone. At 38 colleges, including five in the Ivy League, Markovits notes, drawing on research by Raj Chetty and colleagues, there are more students from the richest 1 percent of families than from the bottom 60 percent of the income distribution. Second, the middle class is being squeezed out of the competition. Middle-class families cannot match the scale of investment that affluent families pour into their children's training, and their children are increasingly shut out of the institutions that lead to secure professional careers. Third, the winners suffer too. Elite workers now work extraordinarily long hours in high-pressure jobs, and elite children endure a childhood of relentless preparation — a competition that, in Markovits's account, leaves the affluent exhausted, anxious and estranged from the lives they were supposedly winning.
 
 Markovits calls this the trap: meritocracy justifies inequality by telling the losers they deserve to lose and the winners they deserve to win, while in practice the contest is rigged by unequal starting points. The ideology is more damaging than the old aristocratic order, he argues, because it makes inequality look legitimate.
 

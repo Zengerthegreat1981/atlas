@@ -4,6 +4,7 @@ id: SOC-14502
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Consensus versus Coercion
 en: Consensus versus Coercion
 crumb: Sociology ← Consensus versus Coercion

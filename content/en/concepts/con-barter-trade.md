@@ -4,6 +4,7 @@ id: "ANT-13182"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Barter Trade Networks"
 en: "Barter Trade Networks"
 crumb: "Anthropology ← Barter Trade Networks"

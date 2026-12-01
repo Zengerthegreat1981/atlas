@@ -4,6 +4,7 @@ id: "HST-0071"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Comparative Historiography in Antiquity"
 en: "Comparative Historiography in Antiquity"
 crumb: "Historiography ← Methodological Concepts ← Comparative Historiography in Antiquity"
@@ -27,13 +28,13 @@ In classical antiquity, comparative historiography emerged primarily through two
 
 The origins of comparative historical inquiry in the Greek world lie in the ethnographic inquiries of Herodotus. In his *Histories*, Herodotus systematically compared the customs, religious rituals, and funerary practices of Greeks, Persians, Egyptians, and Scythians. His method highlighted both the plasticity of human culture and the relative nature of custom, famously citing Pindar's dictum that "custom is king of all." Herodotus did not simply chronicle foreign exotica; he contrasted Persian monarchy with Greek political freedom in his account of the Persian Wars.
 
-In the Hellenistic period, Polybius elevated comparative analysis to an essential instrument of causal explanation in political history. In Book 6 of his *Histories*, Polybius instituted a rigorous comparison between the Roman republican constitution and the political systems of Sparta, Carthage, and Athens. By contrasting the Roman mixed constitution with the Athenian pure democracy (which he likened to a ship without a captain) and the Carthaginian oligarchy, Polybius argued why Rome possessed greater institutional resilience in times of crisis, particularly during the Second Punic War.
+In the Hellenistic period, Polybius elevated comparative analysis to an essential instrument of causal explanation in political history. In Book 6 of his *Histories*, Polybius instituted a rigorous comparison between the Roman republican constitution and the political systems of Sparta, Carthage, and Athens. By contrasting the Roman mixed constitution with the Athenian pure democracy (which he likened to a ship without a captain) and the Carthaginian constitution (in which, he held, the people had by the Hannibalic War gained the chief voice), Polybius argued why Rome possessed greater institutional resilience in times of crisis, particularly during the Second Punic War.
 
 ## Comparative Biography: Plutarch and Synkrisis
 
 The most formalized application of the comparative method in antiquity was achieved in biographical historiography, notably by Plutarch in his *Parallel Lives* (*Bioi Paralleloi*). Writing in the early Roman Empire, Plutarch paired prominent Greek statesmen and commanders with their Roman counterparts—such as Alexander the Great with Julius Caesar, Demosthenes with Cicero, and Pericles with Fabius Maximus.
 
-Each pair was followed by an explicit comparative essay (*synkrisis*) that weighed the subjects' virtues, vices, political achievements, and personal morality. Plutarch's comparative technique served a double purpose: philosophically, it explored moral character under the test of power; culturally and historiographically, it negotiated the relationship between Greek intellectual heritage and Roman political dominion, placing Greek and Roman historical achievement on equal footing.
+Most pairs were followed by an explicit comparative essay (*synkrisis*; the pair Alexander and Caesar, among a few others, has none) that weighed the subjects' virtues, vices, political achievements, and personal morality. Plutarch's comparative technique served a double purpose: philosophically, it explored moral character under the test of power; culturally and historiographically, it negotiated the relationship between Greek intellectual heritage and Roman political dominion, placing Greek and Roman historical achievement on equal footing.
 
 ## Chronological Syncrisis and Universal History
 

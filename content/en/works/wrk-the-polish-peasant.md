@@ -4,6 +4,7 @@ id: SOC-14317
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Polish Peasant
 en: The Polish Peasant
 crumb: Sociology ← Works ← The Polish Peasant
@@ -18,7 +19,7 @@ gaps: []
 
 ## Historical Context and Authors
 
-*The Polish Peasant in Europe and America*, by William I. Thomas and Florian Znaniecki, was published in five volumes between 1918 and 1920. It appeared at the end of the First World War, when Poland was regaining independence and millions of Poles had emigrated to the United States. Supported by funds from a Chicago philanthropic gift (the Helen Culver Fund), it was the most ambitious empirical study the young discipline had attempted: migration, family, and social change, built from the documents of ordinary people. Thomas (1863–1947) was a leading figure at Chicago, already known for *Sex and Society* (1907). Znaniecki (1882–1958) was a Polish philosopher who had come to Chicago at Thomas's invitation, bringing a European philosophical training and an insider's knowledge of Polish society. The collaboration was itself a product of migration: a Polish scholar and an American sociologist studying the movement of people between their two worlds. Thomas lost his Chicago position in a 1918 scandal, and the later volumes were issued by a Boston publisher.
+*The Polish Peasant in Europe and America*, by William I. Thomas and Florian Znaniecki, was published in five volumes between 1918 and 1920. It appeared at the end of the First World War, when Poland was regaining independence and millions of Poles had emigrated to the United States. Supported by funds from a Chicago philanthropic gift (the Helen Culver Fund), it was the most ambitious empirical study the young discipline had attempted: migration, family, and social change, built from the documents of ordinary people. Thomas (1863–1947) was a leading figure at Chicago, already known for *Sex and Society* (1907). Znaniecki (1882–1958) was a Polish philosopher who had come to Chicago at Thomas's invitation, bringing a European philosophical training and an insider's knowledge of Polish society. The collaboration was itself a product of migration: a Polish scholar and an American sociologist studying the movement of people between their two worlds. Thomas lost his Chicago position in a 1918 scandal, the University of Chicago Press cancelled its arrangement to print the first edition, and the book was issued by the Gorham Press in Boston.
 
 ## Core Argumentative Structure
 
@@ -50,7 +51,7 @@ Critics note that the book's evidence, for all its richness, is unsystematic: th
 
 ## Sources
 
-- Thomas, William I., and Florian Znaniecki. *The Polish Peasant in Europe and America*. 5 vols. Vols. 1–2, Chicago: University of Chicago Press, 1918; vols. 3–5, Boston: Richard G. Badger, 1919–1920; 2nd ed., 2 vols., New York: Knopf, 1927.
+- Thomas, William I., and Florian Znaniecki. *The Polish Peasant in Europe and America*. 5 vols. Boston: Gorham Press, 1918–1920 (vols. 1–2, 1918; vol. 3, 1919; vols. 4–5, 1920); 2nd ed., 2 vols., New York: Knopf, 1927.
 - Thomas, William I., and Dorothy Swaine Thomas. *The Child in America: Behavior Problems and Programs*. Knopf, 1928.
 - Thomas, William I. *The Unadjusted Girl: With Cases and Standpoint for Behavior Analysis*. Little, Brown, 1923.
 - Znaniecki, Florian. *The Method of Sociology*. Farrar and Rinehart, 1934.

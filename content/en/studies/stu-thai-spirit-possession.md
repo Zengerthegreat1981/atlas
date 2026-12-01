@@ -4,6 +4,7 @@ id: STU-0016
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Thai Spirit Possession and Cosmology
 en: Thai Spirit Possession and Buddhist Practice – Ethnographies of Cosmological Experience
 ar: حيازة الأرواح التايلاندية والممارسة البوذية - دراسات إثنوغرافية للتجربة الكونية

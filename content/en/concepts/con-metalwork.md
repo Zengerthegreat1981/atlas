@@ -4,6 +4,7 @@ id: "ANT-13233"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Metalwork"
 en: "Metalwork"
 crumb: "Anthropology ← Metalwork"
@@ -24,7 +25,7 @@ Metalwork is the working of metal — mining, smelting, casting, forging, and fi
 
 ## Origins and Development
 
-Metalworking has a long history in several parts of the world, and in some of them it probably arose independently. Copper was being smelted in western Asia and the Balkans by around 5000 BCE; bronze later became central in Mesopotamia and China; and early iron working is known from Anatolia and from sub-Saharan Africa, where the question of independent invention is still debated. V. Gordon Childe, in *Man Makes Himself* (1936), treated metallurgy as one of the great revolutions of prehistory, comparable to agriculture and the city. Metal tools made farming and warfare more effective; metal wealth could be accumulated, hoarded, and displayed in ways that perishable goods could not; and the specialist knowledge required to smelt ore helped create a new social figure, the full-time craft specialist dependent on patrons. For Childe, the Bronze Age was the moment when technology, surplus, and inequality became permanently linked.
+Metalworking has a long history in several parts of the world, and in some of them it probably arose independently. Copper was being smelted in western Asia and the Balkans by around 5000 BCE; bronze later became central in Mesopotamia and China; and early iron working is known from Anatolia and from sub-Saharan Africa, where the question of independent invention is still debated. V. Gordon Childe, in *Man Makes Himself* (1936), organised early history around great revolutions, chiefly the Neolithic (the adoption of farming) and the Urban (the rise of the first cities), and tied metalworking and its specialists to the second. Metal tools made farming and warfare more effective; metal wealth could be accumulated, hoarded, and displayed in ways that perishable goods could not; and the specialist knowledge required to smelt ore helped create a new social figure, the full-time craft specialist dependent on patrons. For Childe, the Bronze Age was the moment when technology, surplus, and inequality became permanently linked.
 
 Later research complicated Childe's story. Heather Lechtman's work on Andean metallurgy, published in "Andean Value Systems and the Development of Prehistoric Metallurgy" (1984), showed that the peoples of the Andes valued metals for their colour, brilliance, and symbolic associations — gold for the sun, silver for the moon — rather than for hardness or utility. Andean smiths developed sophisticated techniques for gilding and colouring surfaces, producing objects whose value lay in their appearance rather than their strength. The lesson was that metallurgy is not a single story of progress toward harder and sharper tools; different societies wanted different things from metal, and their technologies followed their values.
 

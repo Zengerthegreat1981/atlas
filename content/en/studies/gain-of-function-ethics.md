@@ -4,6 +4,7 @@ id: "STU-1397"
 type: "دراسة"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Gain-of-Function Ethics Ethnography"
 en: "Gain-of-Function Ethics Ethnography"
 crumb: "Anthropology ← Studies ← Gain-of-Function Ethics Ethnography"

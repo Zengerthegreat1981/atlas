@@ -4,6 +4,7 @@ id: "ANT-13140"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Totemism"
 en: "Totemism"
 crumb: "Lévi-Strauss · Classification & Symbol"

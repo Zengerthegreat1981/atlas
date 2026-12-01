@@ -4,6 +4,7 @@ id: "ANT-13190"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Savings and Storage"
 en: "Savings and Storage"
 crumb: "Anthropology ← Savings and Storage"
@@ -34,7 +35,7 @@ One debate concerns the relationship between storage and inequality. Does the ab
 
 ## Contemporary Relevance
 
-Savings and storage remain central to economic life. For billions of people without access to banks, informal savings — in livestock, jewellery, cash hidden at home, or rotating credit groups — are the main protection against illness, crop failure, and old age. Microfinance and mobile money have expanded access to formal saving, but they have also raised questions about debt, interest, and the erosion of communal safety nets. Climate change is making storage more important and more precarious: shifting rains and new pests threaten granaries, while food reserves are debated as a response to price shocks and supply disruptions. At a larger scale, the politics of saving — sovereign wealth funds, grain reserves, and pension systems — shape the security of whole nations. The anthropology of savings reminds us that setting resources aside is never purely technical: it is an expression of how people imagine the future and whom they trust to share it.
+Savings and storage remain central to economic life. For many people without access to banks, informal savings — in livestock, jewellery, cash hidden at home, or rotating credit groups — are the main protection against illness, crop failure, and old age. Microfinance and mobile money have expanded access to formal saving, but they have also raised questions about debt, interest, and the erosion of communal safety nets. Climate change is making storage more important and more precarious: shifting rains and new pests threaten granaries, while food reserves are debated as a response to price shocks and supply disruptions. At a larger scale, the politics of saving — sovereign wealth funds, grain reserves, and pension systems — shape the security of whole nations. The anthropology of savings reminds us that setting resources aside is never purely technical: it is an expression of how people imagine the future and whom they trust to share it.
 
 ## Sources
 

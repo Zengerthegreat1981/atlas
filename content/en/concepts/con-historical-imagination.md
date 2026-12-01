@@ -4,6 +4,7 @@ id: "CON-12691"
 type: "مفهوم"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Historical Imagination"
 en: "Historical Imagination"
 crumb: "Historiography ← Concepts ← Historical Imagination"
@@ -46,7 +47,7 @@ While Collingwood's formulation elevated historical thought into an autonomous p
 ## Sources
 
 - Collingwood, R. G. *The Idea of History*. Edited by T. M. Knox. Oxford: Clarendon Press, 1946; rev. ed. edited by Jan van der Dussen, 1993.
-- D'Oro, Giuseppina. "Collingwood on Historical Authority and Historical Imagination." *Journal of the Philosophy of History* 3, no. 1 (2009): 55–70.
+- Jacquette, Dale. "Collingwood on Historical Authority and Historical Imagination." *Journal of the Philosophy of History* 3, no. 1 (2009): 55–78.
 - Dray, William H. *History as Re-Enactment: R. G. Collingwood's Idea of History*. Oxford: Clarendon Press, 1995.
 - Mink, Louis O. *Mind, History, and Dialectic: The Philosophy of R. G. Collingwood*. Bloomington: Indiana University Press, 1969.
 - White, Hayden. *Metahistory: The Historical Imagination in Nineteenth-Century Europe*. Baltimore: Johns Hopkins University Press, 1973.

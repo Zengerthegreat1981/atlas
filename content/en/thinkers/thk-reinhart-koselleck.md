@@ -4,6 +4,7 @@ id: "THK-13112"
 type: "thinker"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Reinhart Koselleck"
 en: "Reinhart Koselleck"
 dates: "Görlitz, Germany · 1923–2006"
@@ -24,7 +25,7 @@ Reinhart Koselleck (1923–2006) was a German historian and philosopher of histo
 
 ## Biographical and Intellectual Context
 
-Born in Görlitz, Koselleck was drafted into the German military during the Second World War and served on the Eastern Front. In 1945 he was captured by the Soviet Red Army and held as a prisoner of war for fifteen months, including labor duty at Karaganda. This firsthand encounter with total ideological war, defeat, and catastrophe became a profound intellectual catalyst. Koselleck later argued that while victor nations tend to produce short-term, teleological historical narratives, the experience of defeat forces historians to develop deeper, more critical questions about structural historical causality.
+Born in Görlitz, Koselleck volunteered for the German military during the Second World War and served on the Eastern Front. In 1945 he was captured by the Soviet Red Army and held as a prisoner of war for fifteen months, including labor duty at Karaganda. This firsthand encounter with total ideological war, defeat, and catastrophe became a profound intellectual catalyst. Koselleck later argued that while victor nations tend to produce short-term, teleological historical narratives, the experience of defeat forces historians to develop deeper, more critical questions about structural historical causality.
 
 Following his return to Germany, Koselleck studied history and philosophy at Heidelberg and Bristol. He studied under Karl Löwith, Hans-Georg Gadamer, and Werner Conze, while engaging critically with the political philosophy of Carl Schmitt and the phenomenological temporality of Martin Heidegger. After holding professorships at Bochum and Heidelberg, Koselleck joined the faculty at the University of Bielefeld in 1973, where he helped establish the Center for Interdisciplinary Research and the Bielefeld School of historical theory.
 

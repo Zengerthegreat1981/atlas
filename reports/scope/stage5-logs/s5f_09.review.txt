@@ -1,0 +1,20 @@
+sch-berger-luckmann-social-construction: ok [https://plato.stanford.edu/entries/schutz/ https://nupress.northwestern.edu/9780810108332/the-structures-of-the-life-world/ https://www.aup-online.com/content/journals/10.5117/NTT2023.3.003.HELL https://en.wikipedia.org/wiki/The_Social_Construction_of_Reality] | badged: unconfirmed critiques, later relativism position, and bibliographic details
+sch-bourdieu-distinction-cultural-reproduction: ok [https://en.wikipedia.org/wiki/Distinction_(book) https://en.wikipedia.org/wiki/Pierre_Bourdieu https://en.wikipedia.org/wiki/Unequal_Childhoods https://www.college-de-france.fr/fr/chaire/pierre-bourdieu-sociologie-chaire-statutaire/biography] | badged: sample size, critiques, bibliographic details and DiMaggio study (ERIC timed out)
+sch-chicago-urban-ecology: ok [https://sociology.uchicago.edu/about https://en.wikipedia.org/wiki/Chicago_school_(sociology)] | badged: population figures, Park biography, Castells and bibliographic details
+sch-conversation-analysis: ok [https://en.wikipedia.org/wiki/Conversation_analysis] | badged: 1964 start, early recordings and unconfirmed bibliographic details
+sch-du-boisian-sociology: ok [https://en.wikipedia.org/wiki/W._E._B._Du_Bois] | badged: household count, editorial tenure, return dates, death and other details; Britannica biography refused access
+sch-durkheimian-sociology-of-religion: ok [https://en.wikipedia.org/wiki/The_Elementary_Forms_of_the_Religious_Life] | badged: death, applications, influences and bibliographic details including disputed Lukes edition
+sch-environmental-sociology-metabolic-rift: ok [https://en.wikipedia.org/wiki/Metabolic_rift] | badged: Schnaiberg works and Ecological Rift bibliographic details
+sch-goffmanian-dramaturgical-english: ok [https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life] | badged: biography and death, case studies and other works and bibliographic details
+sch-latin-american-dependency-theory: ok [https://en.wikipedia.org/wiki/Dependency_theory] | badged: Dos Santos death, specific biographies and bibliographic details
+sch-medicalization-biosociality: ok [https://en.wikipedia.org/wiki/Medicalization] | badged: biosociality, Conrad death and cited bibliographic details
+sch-mertonian-sociology-of-science: ok [https://en.wikipedia.org/wiki/Robert_K._Merton] | badged: original essay, reprint, counter-norms and bibliographic details
+sch-new-institutionalism-organizational: ok [https://en.wikipedia.org/wiki/Institutional_theory] | badged: Fligstein work and specific claims beyond the source
+sch-simmelian-formal-sociology: ok [https://en.wikipedia.org/wiki/Georg_Simmel] | badged: death, later studies and bibliographic details
+sch-skocpol-comparative-historical-revolutions: ok [https://en.wikipedia.org/wiki/States_and_Social_Revolutions] | badged: Sewell critique, Goldstone and Moore bibliographic details
+sch-social-network-analysis-paradigm: ok [https://en.wikipedia.org/wiki/Interpersonal_ties] | badged: book edition, Wellman and embeddedness sources
+sch-sociology-of-aging-life-course: ok [https://en.wikipedia.org/wiki/Disengagement_theory] | badged: Elder and Atchley works and life-course details
+sch-sociology-of-culture-lifestyles: ok [https://en.wikipedia.org/wiki/Ann_Swidler] | badged: Peterson death, omnivore research and Griswold bibliography
+sch-sociology-of-deviance-crime-justice: ok [https://en.wikipedia.org/wiki/Social_control_theory] | badged: Cohen study, Hirschi survey and original editions
+sch-sociology-of-education-cultural-capital: ok [https://en.wikipedia.org/wiki/Basil_Bernstein] | badged: death and publisher and other bibliographic details
+sch-sociology-of-family-gender-intimacy: ok [https://en.wikipedia.org/wiki/The_Transformation_of_Intimacy] | badged: book editions, Parsons, Stacey, Hochschild and historical claims; Giddens publisher differs by edition

@@ -4,6 +4,7 @@ id: "ANT-13171"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Sorcery"
 en: "Sorcery"
 crumb: "Anthropology ← Sorcery"

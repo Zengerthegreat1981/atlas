@@ -4,6 +4,7 @@ id: "CON-19086"
 type: "مفهوم"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Kinship Universals"
 en: "Kinship Universals"
 crumb: "Anthropology ← Concepts ← Kinship Universals"

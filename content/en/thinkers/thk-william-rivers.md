@@ -4,6 +4,7 @@ id: "ANT-13066"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "William H. R. Rivers"
 en: "William H.R. Rivers"
 crumb: "Anthropology ← British Social Anthropology ← William H. R. Rivers"

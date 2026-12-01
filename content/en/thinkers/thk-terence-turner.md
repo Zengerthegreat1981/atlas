@@ -4,6 +4,7 @@ id: "ANT-13264"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Terence Turner"
 en: "Terence Turner"
 crumb: "Anthropology ← Amazonian Anthropology ← Terence Turner"

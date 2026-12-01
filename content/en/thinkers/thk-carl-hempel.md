@@ -4,6 +4,7 @@ id: "THK-9526"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Carl Hempel"
 en: "Carl Gustav Hempel"
 crumb: "Historiography ← Thinkers ← Carl Gustav Hempel"
@@ -28,11 +29,11 @@ Carl Gustav Hempel was a major German-American philosopher of science and leadin
 
 Carl Gustav Hempel (1905–1997), long-time professor of philosophy at Yale and Princeton Universities, was a central architect of twentieth-century logical empiricism. In philosophy of history, he is renowned for introducing what William Dray later christened the **Covering Law Model** (or Deductive-Nomological [D-N] model). 
 
-Hempel insisted upon the "methodological unity of science," asserting that any genuine explanation of an event—whether in physics, biology, or the human sciences—must subsume the event under universal empirical regularities (general laws). His thesis directly challenged the prevailing historicist and idealist traditions, which maintained that human history constitutes an autonomous discipline requiring empathetic reenactment (*Verstehen*) rather than scientific causal subsumption.
+Hempel insisted upon the "methodological unity of science," asserting that explanation in physics, biology, and the human sciences involves subsuming events under empirical general laws, including statistical laws in probabilistic explanations. His thesis directly challenged the prevailing historicist and idealist traditions, which maintained that human history constitutes an autonomous discipline requiring empathetic reenactment (*Verstehen*) rather than scientific causal subsumption.
 
 ## Historical Context and Broader Contributions to Philosophy of Science
 
-Hempel studied mathematics, physics, and philosophy at the Universities of Göttingen, Heidelberg, and Berlin, studying under David Hilbert and Hans Reichenbach. Closely affiliated with both the Berlin Circle (Society for Empirical Philosophy) and the Vienna Circle (Rudolf Carnap and Moritz Schlick), Hempel left Nazi Germany in 1934 (first for Belgium) and emigrated to the United States in 1937.
+Hempel studied mathematics, physics, and philosophy at the Universities of Göttingen, Heidelberg, and Berlin, studying under David Hilbert and Hans Reichenbach. Closely affiliated with both the Berlin Circle (Society for Empirical Philosophy) and the Vienna Circle (Rudolf Carnap and Moritz Schlick), Hempel left Nazi Germany in 1934 (first for Belgium), visited the United States in 1937, and immigrated there in 1939.
 
 Beyond historiography, Hempel made foundational contributions to general philosophy of science:
 - **Confirmation Theory and the Paradox of the Ravens (1945)**: he identified a paradox of inductive confirmation, noting that an observation of a white shoe logically confirms the universal hypothesis "all ravens are black" under standard Nicod criteria and equivalence conditions.

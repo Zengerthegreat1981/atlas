@@ -4,6 +4,7 @@ id: "SOC-30001"
 type: "مجال"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Sociology"
 en: "Sociology"
 crumb: "Sociology ← Fields ← Sociology"
@@ -88,7 +89,7 @@ Reflection on society is old and not confined to Europe. The Tunisian-born schol
 Modern sociology took shape in nineteenth- and early twentieth-century Europe and North America, in response to industrialisation, urbanisation, revolution and colonial expansion. Key figures include:
 
 - **Auguste Comte** (1798-1857) proposed a "positive" science of society and named it sociology.
-- **Harriet Martineau** (1802-1876) wrote *Society in America* (1837) and *How to Observe Manners and Morals* (1838), an early methodological treatise, and translated Comte into English (1853).
+- **Harriet Martineau** (1802-1876) wrote *Society in America* (1837) and *How to Observe Morals and Manners* (1838), an early methodological treatise, and translated Comte into English (1853).
 - **Karl Marx** (1818-1883) analysed capitalism, class and historical change, notably in *Capital* (1867).
 - **Émile Durkheim** (1858-1917) argued in *The Rules of Sociological Method* (1895) that social facts are real and can be studied empirically, and applied the idea in *The Division of Labour in Society* (1893), *Suicide* (1897) and *The Elementary Forms of Religious Life* (1912).
 - **Max Weber** (1864-1920) developed interpretive sociology, centred on the subjective meaning of action, in *The Protestant Ethic and the Spirit of Capitalism* (1904-05) and the posthumous *Economy and Society*.

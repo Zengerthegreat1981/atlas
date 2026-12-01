@@ -4,6 +4,7 @@ id: "ANT-13000"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Structural Anthropology"
 en: "Structural Anthropology"
 crumb: "Anthropology ← Schools ← Structural Anthropology"
@@ -33,7 +34,7 @@ The 1960s were the school's high point. In 1959 Lévi-Strauss took the chair of 
 
 Claude Lévi-Strauss (1908–2009) is the school's founder and overwhelmingly its central figure. Edmund Leach used structural analysis in Burma and Ceylon, though he remained more concerned with history and politics. Rodney Needham developed the structural analysis of kinship and classification and translated Lévi-Strauss for English-speaking readers. In France, Louis Dumont applied structural ideas to caste in India, and Maurice Godelier combined structural analysis with Marxism.
 
-Outside anthropology, its allies were Roman Jakobson, whose phonology provided the model, and Roland Barthes, who applied structural analysis to fashion and food. Its most important interlocutors, however, were its critics: Jacques Derrida, whose 1966 lecture "Structure, Sign, and Play" challenged the idea of a fixed centre to any structure, and Pierre Bourdieu, whose Outline of a Theory of Practice (1972) argued that structuralism ignored practice, strategy, and power.
+Outside anthropology, its allies were Roman Jakobson, whose phonology provided the model, and Roland Barthes, who applied structural analysis to fashion and food. Its most important interlocutors, however, were its critics: Jacques Derrida, whose 1966 lecture "Structure, Sign, and Play" challenged the idea of a fixed centre to any structure, and Pierre Bourdieu, whose Esquisse d'une théorie de la pratique (1972; English Outline of a Theory of Practice, 1977) argued that structuralism ignored practice, strategy, and power.
 
 ## Key Works
 
@@ -68,5 +69,5 @@ The critiques are as important as the achievements. The charge of ahistoricity i
 - Lévi-Strauss, Claude. The Raw and the Cooked. Paris: Plon, 1964. English translation, New York: Harper and Row, 1969.
 - Needham, Rodney. Structure and Sentiment: A Test Case in Social Anthropology. Chicago: University of Chicago Press, 1962.
 - Leach, Edmund. Lévi-Strauss. London: Fontana, 1970.
-- Bourdieu, Pierre. Outline of a Theory of Practice. Paris: Droz, 1972. English translation, Cambridge: Cambridge University Press, 1977.
+- Bourdieu, Pierre. Esquisse d'une théorie de la pratique. Genève and Paris: Droz, 1972. English translation, Outline of a Theory of Practice, Cambridge: Cambridge University Press, 1977.
 - Derrida, Jacques. "Structure, Sign, and Play in the Discourse of the Human Sciences." Lecture delivered at Johns Hopkins University, 1966. Published in The Structuralist Controversy, 1970.

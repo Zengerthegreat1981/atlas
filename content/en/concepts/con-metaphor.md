@@ -4,6 +4,7 @@ id: "ANT-13102"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Metaphor"
 en: "Metaphor"
 crumb: "Anthropology ← Metaphor"
@@ -26,7 +27,7 @@ A metaphor links two domains: a source domain, which is relatively concrete, and
 
 ## Origins and Development
 
-For much of the twentieth century, metaphor was treated as a problem for literary criticism and rhetoric, a figure of speech to be classified and admired. Max Black's work in 1962 shifted the discussion by arguing that metaphor creates meaning rather than decorating it: calling a person a "wolf" does not merely substitute one word for another, it reorganises how we see the person. The cognitive turn of 1980, when Lakoff and Johnson published Metaphors We Live By, made metaphor a central topic in the human sciences. Anthropologists took up the idea with enthusiasm. James Fernandez, in his 1986 study of persuasion and performance, argued that metaphor is the core of religious and political rhetoric: leaders move people by offering compelling metaphors that make new social arrangements feel natural. Ethnographers documented metaphor systems in which kinship is understood through the body, the state through the family, and illness through invasion or imbalance. Metaphor became a window onto cultural worlds.
+For much of the twentieth century, metaphor was treated as a problem for literary criticism and rhetoric, a figure of speech to be classified and admired. Max Black, beginning with his 1954 essay "Metaphor", shifted the discussion by arguing that metaphor creates meaning rather than decorating it: calling a person a "wolf" does not merely substitute one word for another, it reorganises how we see the person. The cognitive turn of 1980, when Lakoff and Johnson published Metaphors We Live By, made metaphor a central topic in the human sciences. Anthropologists took up the idea with enthusiasm. James Fernandez, in his 1986 study of persuasion and performance, argued that metaphor is the core of religious and political rhetoric: leaders move people by offering compelling metaphors that make new social arrangements feel natural. Ethnographers documented metaphor systems in which kinship is understood through the body, the state through the family, and illness through invasion or imbalance. Metaphor became a window onto cultural worlds.
 
 ## Key Debates
 

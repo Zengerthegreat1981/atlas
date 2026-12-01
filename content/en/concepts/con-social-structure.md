@@ -4,6 +4,7 @@ id: SOC-14200
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Social Structure
 en: Social Structure
 crumb: Sociology ← Social Structure

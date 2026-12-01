@@ -4,6 +4,7 @@ id: STU-0021
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: African Initiation Rituals and Life Transitions
 en: African Initiation Rituals – Ethnographies of Rites of Passage and Social Transformation
 ar: طقوس البدء الأفريقية - دراسات إثنوغرافية للانتقالات الاجتماعية

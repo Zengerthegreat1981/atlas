@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "14th century CE (Maghreb, al-Andalus and Egypt)"
 methodological_school: "Internal source criticism – social-conformity analysis"
 level: "متقدم"
+quality: "unverified"
 title: "Ibn Khaldun's Method of Historical Report Criticism (The Principle of Social Conformity)"
 en: "Ibn Khaldun's Method of Historical Report Criticism"
 crumb: "Historiography ← Schools ← Ibn Khaldun's Method of Report Criticism"
@@ -52,4 +53,4 @@ Ibn Khaldun's formulation anticipated modern historical sociology, internal sour
 - Ibn Khaldun. *The Muqaddimah: An Introduction to History*. Translated by Franz Rosenthal, 3 vols. Pantheon Books, 1958 (Bollingen Series XLIII); 2nd ed., Princeton University Press, 1967.
 - Mahdi, Muhsin. *Ibn Khaldûn's Philosophy of History: A Study in the Philosophic Foundation of the Science of Culture*. George Allen & Unwin, 1957; repr. University of Chicago Press, 1964.
 - Cheddadi, Abdesselam. *Ibn Khaldûn: L'homme et le théoricien de la civilisation*. Gallimard, 2006.
-- Fischel, Walter J. *Ibn Khaldūn in Egypt (1382–1406): His Public and Scholarly Activities*. University of California Press, 1967.
+- Fischel, Walter J. *Ibn Khaldūn in Egypt: His Public Functions and His Historical Research (1382–1406): A Study in Islamic Historiography*. University of California Press, 1967.

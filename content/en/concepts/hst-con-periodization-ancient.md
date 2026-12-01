@@ -4,6 +4,7 @@ id: "HST-0065"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Periodization Schemes in Ancient History"
 en: "Periodization Schemes in Ancient History"
 crumb: "Historiography ← Concepts ← Periodization Schemes in Ancient History"
@@ -29,7 +30,7 @@ For civic and political history, Greek and Roman historians utilized annalistic 
 
 ## Philosophical and Cyclical Periodization
 
-In classical and Hellenistic Greece, periodization acquired theoretical sophistication through constitutional and cyclical models of history. Polybius (*Histories*, Book VI) formulated the doctrine of *anacyclosis* (constitutional cycle), according to which human societies progress deterministically through recurring stages of governance: primitive monarchy evolving into kingship, degenerating into tyranny, replaced by aristocracy, decaying into oligarchy, supplanted by democracy, and collapsing into ochlocracy (mob rule), which ultimately prompts the return of a monarch. Polybius viewed the Roman Republic's mixed constitution—blending monarchic, aristocratic, and democratic elements—as an institutional mechanism that arrested this cyclical degradation.
+In classical and Hellenistic Greece, periodization acquired theoretical sophistication through constitutional and cyclical models of history. Polybius (*Histories*, Book VI) formulated the doctrine of *anacyclosis* (constitutional cycle), according to which human societies progress deterministically through recurring stages of governance: primitive monarchy evolving into kingship, degenerating into tyranny, replaced by aristocracy, decaying into oligarchy, supplanted by democracy, and collapsing into ochlocracy (mob rule), which ultimately prompts the return of a monarch. Polybius viewed the Roman Republic's mixed constitution—blending monarchic, aristocratic, and democratic elements—as an institutional mechanism that slowed this cyclical degradation.
 
 Another influential model was the theory of Four World Empires, developed in Hellenistic historiography and Near Eastern apocalyptic traditions (prominently reflected in the Book of Daniel). This framework structured universal history through the succession of four hegemonic world powers—conventionally Assyria/Babylon, Media/Persia, Macedonia/Greece, and Rome. Adapted by Hellenistic and Roman historians such as Pompeius Trogus (preserved in Justin's epitome) and Dionysius of Halicarnassus, this periodization legitimized Roman dominion as the terminal, climactic phase of universal imperial history.
 

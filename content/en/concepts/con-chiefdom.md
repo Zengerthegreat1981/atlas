@@ -4,6 +4,7 @@ id: "ANT-13209"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Chiefdom"
 en: "Chiefdom"
 crumb: "Anthropology ← Chiefdom"

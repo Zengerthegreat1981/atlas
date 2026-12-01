@@ -4,6 +4,7 @@ id: "ANT-13124"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Conflict"
 en: "Conflict"
 crumb: "Anthropology ← Conflict"

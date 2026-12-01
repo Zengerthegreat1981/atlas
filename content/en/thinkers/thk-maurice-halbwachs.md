@@ -4,6 +4,7 @@ id: "THK-9508"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Maurice Halbwachs"
 en: "Maurice Halbwachs"
 crumb: "Historiography ← Thinkers ← Maurice Halbwachs"
@@ -45,7 +46,7 @@ Applying his sociological method to religious history, Halbwachs analyzed how Ch
 
 ## Arrest, Deportation, and Death at Buchenwald
 
-Halbwachs was married to Yvonne Basch, the daughter of Victor Basch, the Jewish philosopher and president of the *Ligue des droits de l'homme* (who, along with his wife, had been murdered by the collaborationist French Milice in January 1944). In July 1944, the Gestapo raided Halbwachs's home in Paris and arrested his elder son, Pierre, for active participation in the French Resistance. When Halbwachs protested vigorously against his son's arrest, he was himself taken into custody.
+Halbwachs was married to Yvonne Basch, the daughter of Victor Basch, the Jewish philosopher and president of the *Ligue des droits de l'homme* (who, along with his wife, had been murdered by the collaborationist French Milice in January 1944). In July 1944, the Gestapo raided Halbwachs's home in Paris and arrested his younger son, Pierre, for active participation in the French Resistance. When Halbwachs protested vigorously against his son's arrest, he was himself taken into custody.
 
 Deported to Buchenwald concentration camp in late August 1944, Halbwachs endured harsh forced labor and starvation. Suffering from extreme exhaustion and dysentery, he died in the camp infirmary on 16 March 1945, less than a month before American forces liberated Buchenwald. His tragic end as a victim of Nazi deportation gave a poignant historical resonance to his work on collective trauma and remembering.
 

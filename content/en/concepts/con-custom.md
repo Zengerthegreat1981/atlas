@@ -4,6 +4,7 @@ id: "ANT-13128"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Custom: The Binding Force of What Is Done"
 en: "Custom"
 crumb: "Anthropology ← Core Concepts ← Custom"

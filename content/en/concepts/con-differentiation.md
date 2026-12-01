@@ -4,6 +4,7 @@ id: SOC-14229
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Differentiation
 en: Differentiation
 crumb: Sociology ← Differentiation

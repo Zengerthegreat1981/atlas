@@ -4,6 +4,7 @@ id: "HST-0104"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Geography, Climate, and Cultural Development"
 en: "Geography, Climate, and Cultural Development"
 crumb: "Historiography ← Specialized Concepts ← Geography, Climate, and Cultural Development"
@@ -29,7 +30,7 @@ The foundational text of ancient climatic ethnography is the Hippocratic treatis
 
 Aristotle (384–322 BCE) codified this schema into political theory in the *Politics* (Book VII, 1327b). He asserted that the peoples of cold northern Europe were endowed with spirit (*thymos*) but lacked intellect (*dianoia*), living in freedom but incapable of complex political organization. Conversely, Asian peoples possessed intelligence and craft but lacked spirit, remaining perpetual subjects of despotism. The Greeks, occupying an intermediate zone, combined courage and intellect, maintaining both political freedom and the capacity to govern others.
 
-In the Hellenistic period, Posidonius of Apamea (c. 135–c. 51 BCE) expanded climatic theory across latitudinal zones. Roman intellectuals adapted the model to justify Roman imperial dominion. In *De architectura* (6.1), Vitruvius argued that Italy occupied the temperate median between northern cold and southern heat, producing a citizenry balanced in bodily strength and mental agility. Pliny the Elder echoed this claim in the *Naturalis Historia* (2.189–190), attributing the dominance of Italy and Rome to the temperate middle of the earth.
+In the Hellenistic period, Posidonius of Apamea (c. 135–c. 51 BCE) expanded climatic theory across latitudinal zones. Roman intellectuals adapted the model to justify Roman imperial dominion. In *De architectura* (6.1), Vitruvius argued that Italy occupied the temperate median between northern cold and southern heat, producing a citizenry balanced in bodily strength and mental agility. Pliny the Elder echoed this claim in the *Naturalis Historia* (2.189–190), attributing favorable physical and intellectual traits and political institutions to peoples of the temperate middle of the earth.
 
 ## Cross-Cultural Parallels and Islamic Historiography
 

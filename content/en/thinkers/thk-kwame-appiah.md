@@ -4,6 +4,7 @@ id: "ANT-13251"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Kwame Anthony Appiah"
 en: "Kwame Anthony Appiah"
 crumb: "Anthropology ← Kwame Anthony Appiah"

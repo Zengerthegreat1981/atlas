@@ -4,6 +4,7 @@ id: "ANT-13296"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Nationalism: The Nation and the Claim to a State"
 en: "Nationalism"
 crumb: "Anthropology ← Core Concepts ← Nationalism"

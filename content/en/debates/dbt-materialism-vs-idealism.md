@@ -4,6 +4,7 @@ id: SOC-14494
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Materialism versus Idealism
 en: Materialism versus Idealism
 crumb: Sociology ← Debates ← Materialism versus Idealism

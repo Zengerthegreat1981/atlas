@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "chicago-interactionist"
 sociological_paradigm: "micro"
 level: "متقدم"
+quality: "unverified"
 title: "Face-Work in Goffman"
 en: "Face-Work (Goffman)"
 crumb: "Sociology ← Concepts ← Face-Work"
@@ -44,5 +45,5 @@ This analysis deeply influenced the theory of linguistic politeness (Politeness 
 - Goffman, Erving. Interaction Ritual: Essays on Face-to-Face Behavior. Aldine Publishing, 1967.
 - Brown, Penelope, and Stephen C. Levinson. Politeness: Some Universals in Language Usage. Cambridge University Press, 1987 (first circulated 1978).
 - Hochschild, Arlie Russell. The Managed Heart: Commercialization of Human Feeling. University of California Press, 1983.
-- Goffman, Erving. The Presentation of Self in Everyday Life, 1959.
+- Goffman, Erving. The Presentation of Self in Everyday Life. University of Edinburgh, Social Sciences Research Centre, 1956; U.S. edition, Doubleday, 1959.
 - Durkheim, Émile. The Elementary Forms of Religious Life, 1912.

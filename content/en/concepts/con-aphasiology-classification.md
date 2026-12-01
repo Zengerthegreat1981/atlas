@@ -4,6 +4,7 @@ id: "CON-11021"
 type: "مفهوم"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "psycholinguistics"
 cultural_origin: "anglo-european"
 title: "Aphasiology & Aphasia Classification"
@@ -36,7 +37,7 @@ The classical classification remains a standard communicative tool among physici
 
 ## Sources
 
-- Goodglass, H., & Kaplan, E. (1972). *The Assessment of Aphasia and Related Disorders*. Lea & Febiger.
+- Goodglass, H., with the collaboration of Kaplan, E. (1972). *The Assessment of Aphasia and Related Disorders*. Lea & Febiger.
 - Dronkers, N. F., Wilkins, D. P., Van Valin, R. D., Redfern, B. B., & Jaeger, J. J. (2004). "Lesion analysis of the brain areas involved in language comprehension." *Cognition*, 92(1-2), 145-177.
 - Hickok, G., & Poeppel, D. (2007). "The cortical organization of speech processing." *Nature Reviews Neuroscience*, 8(5), 393-402.
 - Benson, D. F., & Ardila, A. (1996). *Aphasia: A Clinical Perspective*. Oxford University Press.

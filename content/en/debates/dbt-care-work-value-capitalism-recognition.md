@@ -4,6 +4,7 @@ id: "DBT-11870"
 type: "جدال"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Care Work Value in Capitalism: Recognition vs. Devaluation"
 en: "Care Work Value in Capitalism: Recognition vs. Devaluation"
 crumb: "Anthropology ← Debates ← Care Work Value in Capitalism: Recognition vs. Devaluation"
@@ -21,7 +22,7 @@ Why is "care work" (child-rearing, caring for the elderly and the sick, nursing 
 
 ## First Position: Critique of Capitalism's Devaluation of Care Work
 
-The feminist economist Nancy Folbre (University of Massachusetts Amherst), across a series of works from *The Invisible Heart: Economics and Family Values* (2001) to the edited volume *For Love and Money: Care Provision in the United States* (2012), developed a systematic critique of traditional economics' blindness to care work. Most care work is "non-market" in nature (performed for free within the family), or paid very poorly when it is marketed (as in the work of nannies and nurses), and it is not counted at all in the gross domestic product, although, according to Folbre, it is what actually produces, develops and maintains the "human capabilities" on which the entire economy rests. Folbre argued that this "devaluation" is not incidental but structural: the capitalist economy benefits from the availability of cheap or free care work (performed mostly by women) without recognizing its real value in official accounts.
+The feminist economist Nancy Folbre (University of Massachusetts Amherst), across a series of works from *The Invisible Heart: Economics and Family Values* (2001) to the edited volume *For Love and Money: Care Provision in the United States* (2012), developed a systematic critique of traditional economics' blindness to care work. Most care work is "non-market" in nature (performed for free within the family), or paid very poorly when it is marketed (as in the work of nannies and nurses), and unpaid household care is generally excluded from gross domestic product, although, according to Folbre, it is what actually produces, develops and maintains the "human capabilities" on which the entire economy rests. Folbre argued that this "devaluation" is not incidental but structural: the capitalist economy benefits from the availability of cheap or free care work (performed mostly by women) without recognizing its real value in official accounts.
 
 ## Second Position: Alternative Explanations for Low Pay
 

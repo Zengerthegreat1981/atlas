@@ -4,6 +4,7 @@ id: "ANT-13297"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Diaspora: Dispersal, Memory, and Return"
 en: "Diaspora"
 crumb: "Anthropology ← Core Concepts ← Diaspora"

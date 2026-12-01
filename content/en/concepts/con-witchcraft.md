@@ -4,6 +4,7 @@ id: "ANT-13172"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Witchcraft"
 en: "Witchcraft"
 crumb: "Anthropology ← Witchcraft"

@@ -4,6 +4,7 @@ id: "ANT-13058"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Indigenous Anthropology"
 en: "Indigenous Anthropology"
 crumb: "Anthropology ← Schools ← Indigenous Anthropology"

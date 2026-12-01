@@ -4,6 +4,7 @@ id: "ANT-13230"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tool Making"
 en: "Tool Making"
 crumb: "Anthropology ← Tool Making"

@@ -4,6 +4,7 @@ id: SOC-14417
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Religion
 en: Sociology of Religion
 crumb: Sociology ← Sociology of Religion
@@ -21,7 +22,7 @@ The sociology of religion studies religious belief, practice, and organisation a
 
 ## History
 
-The sociology of religion begins with the classical theorists. Émile Durkheim's *The Elementary Forms of Religious Life* (1912) argued that religion is society worshipping itself: rituals generate collective effervescence, a shared emotional energy that renews social bonds and makes the sacred real. Max Weber, in *The Protestant Ethic and the Spirit of Capitalism* (1905), traced an elective affinity between Calvinist belief and the rational, disciplined conduct that made modern capitalism possible, and in his comparative studies of world religions he showed how different religious ethics produced different paths to modernity. In the mid-twentieth century, the dominant question became secularisation: would modernisation make religion disappear? Peter Berger's *The Sacred Canopy* (1967) gave the classic account of secularisation as the erosion of a shared religious worldview, though Berger later revised his view. From the 1980s onward, the field was transformed by the evident persistence and revival of religion — in American evangelicalism, in political Islam, in Pentecostalism across the Global South — and by new theories of religious markets and religious economies.
+The sociology of religion begins with the classical theorists. Émile Durkheim's *The Elementary Forms of Religious Life* (1912) argued that religion is society worshipping itself: rituals generate collective effervescence, a shared emotional energy that renews social bonds and makes the sacred real. Max Weber, in *The Protestant Ethic and the Spirit of Capitalism* (1904–1905), traced an elective affinity between Calvinist belief and the rational, disciplined conduct that made modern capitalism possible, and in his comparative studies of world religions he showed how different religious ethics produced different paths to modernity. In the mid-twentieth century, the dominant question became secularisation: would modernisation make religion disappear? Peter Berger's *The Sacred Canopy* (1967) gave the classic account of secularisation as the erosion of a shared religious worldview, though Berger later revised his view. From the 1980s onward, the field was transformed by the evident persistence and revival of religion — in American evangelicalism, in political Islam, in Pentecostalism across the Global South — and by new theories of religious markets and religious economies.
 
 ## Key Figures
 
@@ -29,7 +30,7 @@ The sociology of religion begins with the classical theorists. Émile Durkheim's
 
 ## Key Works
 
-Durkheim's *The Elementary Forms of Religious Life* (1912) remains the field's founding text. Weber's *The Protestant Ethic and the Spirit of Capitalism* (1905) is the classic study of religion and economic life. Berger's *The Sacred Canopy: Elements of a Sociological Theory of Religion* (1967) is the key post-war statement on secularisation and plausibility structures. Stark and Bainbridge's *A Theory of Religion* (1987) is the landmark of the religious economies approach, modelling religion as exchange with supernatural beings. Casanova's *Public Religions in the Modern World* (1994) redefined the debate by showing that religions can be modern and public without being fundamentalist. Davie's *Religion in Britain since 1945: Believing without Belonging* (1994) gave the field its most influential description of European religious change. Bruce's *God Is Dead: Secularization in the West* (2002) is the strongest recent defence of the secularisation thesis. Together these works show a field that has moved from grand theories of religion's origins to detailed accounts of its persistence and transformation.
+Durkheim's *The Elementary Forms of Religious Life* (1912) remains the field's founding text. Weber's *The Protestant Ethic and the Spirit of Capitalism* (1904–1905) is the classic study of religion and economic life. Berger's *The Sacred Canopy: Elements of a Sociological Theory of Religion* (1967) is the key post-war statement on secularisation and plausibility structures. Stark and Bainbridge's *A Theory of Religion* (1987) is the landmark of the religious economies approach, modelling religion as exchange with supernatural beings. Casanova's *Public Religions in the Modern World* (1994) redefined the debate by showing that religions can be modern and public without being fundamentalist. Davie's *Religion in Britain since 1945: Believing without Belonging* (1994) gave the field its most influential description of European religious change. Bruce's *God Is Dead: Secularization in the West* (2002) is the strongest recent defence of the secularisation thesis. Together these works show a field that has moved from grand theories of religion's origins to detailed accounts of its persistence and transformation.
 
 ## Method
 
@@ -41,7 +42,7 @@ The sociology of religion has shaped public understanding of some of the most co
 
 ## Sources
 
-- Weber, Max (1905). *The Protestant Ethic and the Spirit of Capitalism*. Translated by Talcott Parsons (1930). Scribner.
+- Weber, Max (1904–1905). *The Protestant Ethic and the Spirit of Capitalism*. Translated by Talcott Parsons (1930). Scribner.
 - Durkheim, Émile (1912). *The Elementary Forms of Religious Life*. Translated by Karen E. Fields (1995). Free Press.
 - Berger, Peter L. (1967). *The Sacred Canopy: Elements of a Sociological Theory of Religion*. Doubleday.
 - Stark, Rodney, and William Sims Bainbridge (1987). *A Theory of Religion*. Peter Lang.

@@ -4,6 +4,7 @@ id: "ANT-13104"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Exchange"
 en: "Exchange"
 crumb: "Anthropology ← Exchange"

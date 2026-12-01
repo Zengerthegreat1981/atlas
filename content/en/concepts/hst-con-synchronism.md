@@ -4,6 +4,7 @@ id: "HST-0106"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Synchronism and Coordination of Chronologies"
 en: "Synchronism and Coordination of Chronologies"
 crumb: "Historiography ← Specialized Concepts ← Synchronism and Coordination of Chronologies"
@@ -42,7 +43,7 @@ Ancient synchronisms faced substantial limitations. Calendrical variations—suc
 ## Sources
 
 - Bickerman, E. J. *Chronology of the Ancient World*. 2nd ed. Cornell University Press, 1980.
-- Burgess, R. W., and Witold Witakowski. *Studies in Eusebian and Post-Eusebian Chronography*. Franz Steiner Verlag, 1999.
+- Burgess, R. W., with the assistance of Witold Witakowski. *Studies in Eusebian and Post-Eusebian Chronography*. Franz Steiner Verlag, 1999.
 - Feeney, Denis. *Caesar's Calendar: Ancient Time and the Beginnings of History*. University of California Press, 2007.
 - Grafton, Anthony. *Joseph Scaliger: A Study in the History of Classical Scholarship. Volume II: Historical Chronology*. Oxford University Press, 1993.
 - Mosshammer, Alden A. *The Chronicle of Eusebius and Greek Chronographic Tradition*. Bucknell University Press, 1979.

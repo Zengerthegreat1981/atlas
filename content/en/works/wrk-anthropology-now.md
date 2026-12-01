@@ -4,6 +4,7 @@ id: "ANT-13132"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Tell My Horse: Voodoo and Life in Haiti and Jamaica"
 en: "Tell My Horse: Voodoo and Life in Haiti and Jamaica"
 crumb: "Anthropology ← Works ← Tell My Horse"

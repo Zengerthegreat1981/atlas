@@ -4,6 +4,7 @@ id: "THK-8950"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Zora Neale Hurston"
 en: "Zora Neale Hurston"
 crumb: "Anthropology ← American Anthropology ← Zora Neale Hurston"

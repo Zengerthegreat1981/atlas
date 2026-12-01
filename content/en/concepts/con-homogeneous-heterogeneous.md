@@ -4,6 +4,7 @@ id: "ANT-13146"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Homogeneous and Heterogeneous: Sameness, Difference, and Social Life"
 en: "Homogeneous-Heterogeneous"
 crumb: "Anthropology ← Core Concepts ← Homogeneous and Heterogeneous"

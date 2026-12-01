@@ -4,6 +4,7 @@ id: "ANT-13335"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Memory and History"
 en: "Memory and History"
 crumb: "Anthropology ← Memory and History"

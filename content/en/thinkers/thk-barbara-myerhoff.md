@@ -4,6 +4,7 @@ id: "THK-8963"
 type: "مفكر"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Barbara Myerhoff: Ritual, Aging, and Self-Creation"
 en: "Barbara Myerhoff"
 crumb: "Symbolic Anthropology ← Performance and Ritual ← Barbara Myerhoff"

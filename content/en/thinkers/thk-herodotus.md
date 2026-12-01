@@ -3,6 +3,7 @@ slug: "thk-herodotus"
 id: "THK-12558"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Herodotus the Historian"
 en: "Herodotus the Historian"
 crumb: "Historiography ← Thinkers ← Herodotus"
@@ -54,7 +55,7 @@ However, twentieth-century scholarship, inaugurated by Arnaldo Momigliano and ex
 
 ## Aims, Travels and Corroboration
 
-The preface to the *Histories* states a double aim: to keep the memory of great human deeds from fading, and to explain why Greeks and non-Greeks came to fight one another. In Egypt Herodotus travelled up the Nile as far as Elephantine (Aswan) and consulted priests; his inquiries also took in Tyre, Babylon and the Black Sea region, and he is reported to have given public readings in Athens. His reliability was attacked in antiquity, notably in Plutarch's *On the Malice of Herodotus*, and remains debated. Modern evidence, including the decipherment of the Behistun Inscription and the excavation of Scythian burial mounds, has corroborated some of his reports while leaving others doubtful. François Hartog has examined how his representation of other peoples also reflects Greek self-understanding.
+The preface to the *Histories* states a double aim: to keep the memory of great human deeds from fading, and to explain why Greeks and non-Greeks came to fight one another. In Egypt Herodotus travelled up the Nile as far as Elephantine (Aswan) and consulted priests; his inquiries also concerned Tyre, Babylon and the Black Sea region, although some of his purported travels are disputed; he is reported to have given public readings in Athens. His reliability was attacked in antiquity, notably in Plutarch's *On the Malice of Herodotus*, and remains debated. Modern evidence, including the decipherment of the Behistun Inscription and the excavation of Scythian burial mounds, has corroborated some of his reports while leaving others doubtful. François Hartog has examined how his representation of other peoples also reflects Greek self-understanding.
 
 ## Sources
 

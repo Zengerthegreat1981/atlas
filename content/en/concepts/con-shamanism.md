@@ -4,6 +4,7 @@ id: "CON-12636"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Shamanism: The Spirit Mediator and the Anthropology of Healing"
 en: "Shamanism"
 crumb: "Anthropology ← Core Concepts ← Shamanism"

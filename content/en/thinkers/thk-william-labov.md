@@ -4,16 +4,17 @@ id: "THK-9901"
 type: "مفكر"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "sociolinguistics"
 cultural_origin: "anglo-european"
 title: "William Labov"
 en: "William Labov"
 crumb: "Linguistics ← Thinkers ← William Labov"
-dates: "United States · b. 1927"
+dates: "United States · 1927–2024"
 country: "United States"
 language: "English"
 active_start: 1963
-active_end: مستمر
+active_end: 2024
 edges:
 - rel: "belongs_to", target: "Variationist Sociolinguistics", target_type: "مدرسة"
 related:
@@ -25,7 +26,7 @@ gaps: []
 
 # William Labov
 
-An American linguist (born 1927), professor at the University of Pennsylvania for most of his academic career, and the principal architect of variationist sociolinguistics as a quantitative field. His research changed how linguistic diversity within a single speech community is studied.
+An American linguist (1927–2024), professor at the University of Pennsylvania for most of his academic career, and the principal architect of variationist sociolinguistics as a quantitative field. His research changed how linguistic diversity within a single speech community is studied.
 
 ## Biography
 

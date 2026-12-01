@@ -4,6 +4,7 @@ id: "ANT-13121"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Inheritance"
 en: "Inheritance"
 crumb: "Anthropology ← Inheritance"

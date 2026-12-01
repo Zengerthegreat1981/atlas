@@ -4,6 +4,7 @@ id: "ANT-13206"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Child Fostering"
 en: "Child Fostering"
 crumb: "Anthropology ← Kinship and Family ← Child Fostering"

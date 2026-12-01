@@ -4,6 +4,7 @@ id: SOC-14108
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Ibn Khaldun
 en: Ibn Khaldun
 crumb: "Sociology ← Ibn Khaldun"

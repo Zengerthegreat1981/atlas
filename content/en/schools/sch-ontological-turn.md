@@ -5,6 +5,7 @@ type: "مدرسة"
 part: anthropology
 anthropological_tradition: "ontological-turn"
 level: "متقدم"
+quality: "unverified"
 title: "The Ontological Turn in Anthropology"
 en: "The Ontological Turn in Anthropology"
 crumb: "Anthropology ← Schools ← The Ontological Turn in Anthropology"

@@ -4,6 +4,7 @@ id: "CON-19061"
 type: "concept"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Eyewitness Testimony in Ancient Historiography: Method and Problems"
 en: "Witness Testimony in Ancient Historiography: Method and Problems"
 crumb: "Historiography ← Concepts ← Witness Testimony in Antiquity"
@@ -34,15 +35,17 @@ Thucydides (ca. 460–ca. 400 BCE) articulated a rigorous critique of oral testi
 ### Polybius: The Prerequisite of Experiential Autopsy
 
 Polybius (ca. 200–ca. 118 BCE) formalized the critique of testimony into a professional standard for pragmatic history (*pragmatike historia*). In Book 12 of his *Histories*, Polybius severely condemned armchair historians such as Timaeus of Tauromenium for relying exclusively on archival compilations and library reading. Polybius argued that true historiography requires three components:
-1. Thorough topographical reconnaissance and autoptic inspection of battlefields and cities.
-2. Direct interrogation of political actors and combat participants.
-3. First-hand practical experience in military command and statecraft, without which an author cannot evaluate whether a witness's account of battle tactics or political council is plausible.
+1. Diligent study and comparison of memoirs and other documents.
+2. First-hand survey of cities and places, including the ground on which events occurred.
+3. Acquaintance with political affairs.
+
+He further stressed the direct interrogation of living witnesses and practical experience of action, without which an author cannot properly question participants or judge their accounts.
 
 ## Inherent Methodological Challenges
 
 Ancient historians recognized several structural dilemmas inherent in relying upon oral testimony:
 - **Mnemonic distortion and emotional trauma**: Eyewitness accounts provided years or decades after traumatic civil wars or military engagements often suffered from retrospective rationalization, telescoping of events, and unconscious conflation.
-- **Civic and rhetorical bias**: Eyewitnesses frequently tailored their recollections to flatter their home poleis, patron families, or political factions. In Roman historiography, Livy noted that family archives and funerary laudations had fabricated military triumphs and magistracies to enhance ancestral prestige.
+- **Civic and rhetorical bias**: Eyewitnesses frequently tailored their recollections to flatter their home poleis, patron families, or political factions. In Roman historiography, Livy complained that funerary laudations and false inscriptions on family portrait busts had fabricated military triumphs and magistracies to enhance ancestral prestige.
 - **Literary staging and speech attribution**: Classical historiographical convention required historians to reconstruct direct speeches (*oratio recta*) using rhetorical verisimilitude (*decorum*) rather than verbatim transcription, blurring the boundary between reported testimony and literary dramatization.
 
 ## Comparative Legacies and Modern Criticism
@@ -54,7 +57,7 @@ The classical dilemmas surrounding eyewitness authority continue to inform moder
 
 ## Sources
 
-- Luraghi, Nino, ed. *The Historian's Craft in the Ancient World: Literary Convention and Research*. Oxford: Oxford University Press, 2001.
+- Luraghi, Nino, ed. *The Historian's Craft in the Age of Herodotus*. Oxford: Oxford University Press, 2001.
 - Marincola, John. *Authority and Tradition in Ancient Historiography*. Cambridge: Cambridge University Press, 1997.
 - Momigliano, Arnaldo. *The Classical Foundations of Modern Historiography*. Berkeley: University of California Press, 1990.
 - Schepens, Guido. *L'«autopsie» dans la méthode des historiens grecs du Ve siècle avant J.-C.* Brussels: Paleis der Academiën, 1980.

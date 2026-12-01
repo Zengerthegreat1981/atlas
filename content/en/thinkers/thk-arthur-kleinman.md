@@ -4,6 +4,7 @@ id: "THK-12783"
 type: "مفكر"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Arthur Kleinman"
 en: "Arthur Kleinman"
 crumb: "Anthropology ← Thinkers ← Arthur Kleinman"
@@ -71,4 +72,4 @@ Over the last two decades Kleinman has turned to the question of ethics and care
 - Kleinman, Arthur. *Writing at the Margin: Discourse Between Anthropology and Medicine*. Berkeley: University of California Press, 1995.
 - Kleinman, Arthur. *What Really Matters: Living a Moral Life Amidst Uncertainty and Danger*. Oxford University Press, 2006.
 - Kleinman, Arthur. *The Soul of Care*. Viking, 2019.
-- Das, Veena, Arthur Kleinman, and Margaret Lock, eds. *Social Suffering*. Berkeley: University of California Press, 1997.
+- Kleinman, Arthur, Veena Das, and Margaret Lock, eds. *Social Suffering*. Berkeley: University of California Press, 1997.

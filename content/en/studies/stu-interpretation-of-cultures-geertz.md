@@ -4,6 +4,7 @@ id: STU-0009
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: The Interpretation of Cultures
 en: The Interpretation of Cultures – Geertz on Thick Description and Cultural Analysis
 ar: تفسير الثقافات - دراسة غيرتس للوصف السميك والتحليل الثقافي

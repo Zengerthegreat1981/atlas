@@ -4,6 +4,7 @@ id: SOC-14279
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Cultural Analysis
 en: Cultural Analysis
 crumb: Sociology ← Cultural Analysis
@@ -49,5 +50,5 @@ Cultural analysis is more relevant than ever in an age when meaning is produced 
 - Raymond Williams, *Culture and Society*, 1958.
 - Clifford Geertz, *The Interpretation of Cultures*, 1973.
 - Stuart Hall, "Encoding and Decoding in the Television Discourse", 1973.
-- Pierre Bourdieu, *Distinction: A Social Critique of the Judgement of Taste*, 1979.
+- Pierre Bourdieu, *Distinction: A Social Critique of the Judgement of Taste*, translated by Richard Nice, Harvard University Press, 1984 (original French edition 1979).
 - Jeffrey C. Alexander, *The Meanings of Social Life: A Cultural Sociology*, 2003.

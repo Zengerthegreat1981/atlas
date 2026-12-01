@@ -4,6 +4,7 @@ id: "ANT-13298"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Homeland: Territory, Memory, and Belonging"
 en: "Homeland"
 crumb: "Anthropology ← Core Concepts ← Homeland"

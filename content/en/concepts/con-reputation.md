@@ -4,6 +4,7 @@ id: "ANT-13114"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Reputation"
 en: "Reputation"
 crumb: "Anthropology ← Reputation"

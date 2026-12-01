@@ -4,6 +4,7 @@ id: "WRK-12387"
 type: "عمل"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Parallel Lives (Plutarch)"
 en: "Parallel Lives (Plutarch)"
 crumb: "Historiography ← Works ← Parallel Lives"
@@ -24,7 +25,7 @@ The *Parallel Lives* (*Bioi Parallēloi*), composed by the Greek biographer, ess
 
 ## Structure and Comparative Method
 
-Fifty lives survive from the collection: twenty-three parallel pairs (forty-six lives) and four single, unpaired biographies (Artaxerxes II, Aratus of Sicyon, Galba, and Otho). The opening pair—Epaminondas and Scipio Africanus—has been lost. In nineteen of the surviving twenty-three pairs, the two biographies are concluded by an explicit comparative essay (*synkrisis*). These pairings juxtapose legendary founders (Theseus and Romulus), ancient lawgivers (Lycurgus and Numa Pompilius), supreme orators (Demosthenes and Cicero), and world conquerors (Alexander the Great and Julius Caesar). The formal *synkrisis* systematically balances the virtues, vices, political contexts, and ultimate fates of the two subjects, encouraging the reader to weigh moral choices rather than passively absorb a chronicle.
+Forty-six lives survive in twenty-two comparative units, including one that compares two Greek lives with two Roman lives. Four further unpaired biographies (Artaxerxes II, Aratus of Sicyon, Galba, and Otho) survive outside the parallel collection. The opening pair—Epaminondas and Scipio Africanus—has been lost. Most surviving comparative units conclude with an explicit comparative essay (*synkrisis*). These pairings juxtapose legendary founders (Theseus and Romulus), ancient lawgivers (Lycurgus and Numa Pompilius), supreme orators (Demosthenes and Cicero), and world conquerors (Alexander the Great and Julius Caesar). The formal *synkrisis* systematically balances the virtues, vices, political contexts, and ultimate fates of the two subjects, encouraging the reader to weigh moral choices rather than passively absorb a chronicle.
 
 ## Biography Versus History
 

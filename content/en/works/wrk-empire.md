@@ -4,6 +4,7 @@ id: "ANT-13274"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Empires of Time: Calendars, Clocks, and Cultures"
 en: "Empires of Time: Calendars, Clocks, and Cultures"
 crumb: "Anthropology ← Works ← Empire of Time"

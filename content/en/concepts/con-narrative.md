@@ -4,6 +4,7 @@ id: "ANT-13225"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Narrative"
 en: "Narrative"
 crumb: "Anthropology ← Narrative"

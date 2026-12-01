@@ -4,6 +4,7 @@ id: "CON-11762"
 type: "مفهوم"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "psycholinguistics"
 cultural_origin: "anglo-european"
 title: "Bilingual Interactive Activation Plus Model (Dijkstra & van Heuven)"
@@ -45,4 +46,4 @@ BIA+ has become a standard reference model in the psycholinguistics of bilingual
 - Dijkstra, T., & van Heuven, W. J. B. (1998). "The BIA model and bilingual word recognition." In J. Grainger & A. M. Jacobs (Eds.), *Localist Connectionist Approaches to Human Cognition*. Erlbaum.
 - Van Heuven, W. J. B., Dijkstra, T., & Grainger, J. (1998). "Orthographic neighborhood effects in bilingual word recognition." *Journal of Memory and Language*, 39(3), 458-483.
 - Dijkstra, T., et al. (2019). "Multilink: A computational model for bilingual word recognition and word translation." *Bilingualism: Language and Cognition*, 22(4), 657-679.
-- Kroll, J. F., & Tokowicz, N. (2005). "Models of bilingual representation." In J. F. Kroll & A. M. B. de Groot (Eds.), *Handbook of Bilingualism: Psycholinguistic Approaches*. Oxford University Press.
+- Kroll, J. F., & Tokowicz, N. (2005). "Models of bilingual representation and processing: Looking back and to the future." In J. F. Kroll & A. M. B. de Groot (Eds.), *Handbook of Bilingualism: Psycholinguistic Approaches*. Oxford University Press.

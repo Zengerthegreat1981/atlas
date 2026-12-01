@@ -4,6 +4,7 @@ id: "HST-0054"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Cause and Effect in Ancient Narratives"
 en: "Cause and Effect in Ancient Narratives"
 crumb: "Historiography ← Concepts ← Cause and Effect in Ancient Narratives"
@@ -30,7 +31,7 @@ The transition toward rational causality unfolded across several distinct phases
 ## Polybius's Tripartite Causal Taxonomy
 
 In the Hellenistic period, Polybius (ca. 200–ca. 118 BCE) formulated an influential explicit taxonomy of causation in ancient historiography. In Book 3 (3.6–9) of his *Histories*, Polybius criticized earlier historians for confusing beginnings with causes, establishing three precise analytical categories:
-- **Pretext (*prophasis*)**: The public moral justifications, diplomatic declarations, or ideological pretexts proclaimed by political actors (such as Alexander the Great claiming to invade Asia to avenge Persian sacrilege against Greek sanctuaries).
+- **Pretext (*prophasis*)**: The public moral justifications, diplomatic declarations, or ideological pretexts proclaimed by political actors (such as Philip II invoking the duty to avenge Persian injuries to the Greeks before the war on Persia).
 - **Beginning (*arche*)**: The first physical actions or overt military operations undertaken to initiate hostilities (such as Alexander crossing the Hellespont into Asia).
 - **Underlying Cause (*aitia*)**: The preceding mental calculations, long-term policy determinations, geopolitical assessments, and logistical preparations that generate the decision to act (such as Philip II's recognition of Persian military vulnerability revealed by Xenophon's March of the Ten Thousand).
 

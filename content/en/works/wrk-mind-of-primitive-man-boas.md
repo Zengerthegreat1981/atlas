@@ -4,6 +4,7 @@ id: "WRK-9201"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Mind of Primitive Man"
 en: "The Mind of Primitive Man"
 crumb: "Anthropology ← Works ← The Mind of Primitive Man"

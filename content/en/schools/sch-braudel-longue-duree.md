@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "1949–1970 (France)"
 methodological_school: "Multi-temporal structural history"
 level: "متقدم"
+quality: "unverified"
 title: "Braudel's Longue Durée and Structural History"
 en: "Braudel's Longue Durée and Structural History"
 crumb: "Historiography ← Schools ← Braudel's Longue Durée and Structural History"
@@ -30,7 +31,7 @@ Fernand Braudel (1902–1985), the preeminent figure of the second generation of
 
 ## Intellectual Biography of Fernand Braudel
 
-Born in Luméville-en-Ornois in northeastern France, Braudel completed his agrégation in history in 1923. He spent nearly a decade teaching in Algeria (1923–1932), where his firsthand encounter with the Mediterranean landscape transformed his scholarly vision from a traditional diplomatic thesis on Philip II of Spain to a comprehensive study of the sea itself. Between 1935 and 1937, Braudel taught at the newly founded University of São Paulo in Brazil, an experience that broadened his comparative and global perspective. Upon returning to France, he became a close collaborator of Lucien Febvre at the École Pratique des Hautes Études.
+Born in Luméville-en-Ornois in northeastern France, Braudel completed his agrégation in history in 1923. He spent nearly a decade teaching in Algeria (1924–1932), where his firsthand encounter with the Mediterranean landscape transformed his scholarly vision from a traditional diplomatic thesis on Philip II of Spain to a comprehensive study of the sea itself. Between 1935 and 1937, Braudel taught at the newly founded University of São Paulo in Brazil, an experience that broadened his comparative and global perspective. Upon returning to France, he became a close collaborator of Lucien Febvre at the École Pratique des Hautes Études.
 
 During the Second World War, Braudel served as a French army officer and was captured following the fall of France in 1940. He spent five years interned in prisoner-of-war camps at Mainz and a disciplinary camp in Lübeck on the Baltic coast. Deprived of primary archival documents, Braudel relied on his notebooks and formidable memory to draft the entire manuscript of his monumental doctoral thesis on school copybooks, mailing them chapter by chapter to Febvre. Defended in 1947 and published in 1949, *The Mediterranean and the Mediterranean World in the Age of Philip II* established Braudel as a leading figure of post-war French historiography. Following Febvre's death in 1956, Braudel assumed the presidency of the Sixth Section of the École Pratique des Hautes Études and the editorship of the *Annales* journal, eventually founding the Maison des Sciences de l'Homme. He was elected to the Académie française in 1984.
 

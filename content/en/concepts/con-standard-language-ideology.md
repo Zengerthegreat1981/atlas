@@ -4,6 +4,7 @@ id: "CON-11311"
 type: "مفهوم"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "pragmatics"
 cultural_origin: "anglo-european"
 title: "Standard Language Ideology"
@@ -40,10 +41,10 @@ This ideology is reproduced through specific institutions: schools that teach on
 
 ## The Difference between "Standardization" and "Ideological Standardism"
 
-James and Lesley Milroy distinguished between the process of **standardization**, a relatively neutral historical process (the unification of spelling and vocabulary for practical purposes such as education, administration and printing), and "standard language ideology," which bestows a false normative sanctity on the product of this process and transforms it from a practical instrument into a moral and cultural criterion for evaluating the speakers themselves. This distinction allows one to accept the practical benefits of standardization while rejecting the social judgments built upon it that have no linguistic justification.
+Standardization can be distinguished from beliefs about the superiority of a standard variety. James and Lesley Milroy emphasized the language attitudes involved in standardization, including pressure toward uniformity and the prescription of correct forms. This distinction allows one to accept the practical benefits of standardization while rejecting the social judgments built upon it that have no linguistic justification.
 
 ## Sources
 
-- Milroy, James; Milroy, Lesley (1985). *Authority in Language: Investigating Standard English*. Routledge.
+- Milroy, James; Milroy, Lesley (1985). *Authority in Language: Investigating Standard English*. Routledge & Kegan Paul.
 - Milroy, James (2001). "Language Ideologies and the Consequences of Standardization." *Journal of Sociolinguistics* 5(4).
 - Lippi-Green, Rosina (1997). *English with an Accent: Language, Ideology, and Discrimination in the United States*. Routledge.

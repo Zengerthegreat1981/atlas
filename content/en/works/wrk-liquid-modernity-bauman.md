@@ -4,6 +4,7 @@ id: WRK-9889
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Liquid Modernity
 en: Liquid Modernity
 crumb: Sociology ← Works ← Liquid Modernity

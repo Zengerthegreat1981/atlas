@@ -4,6 +4,7 @@ id: "ANT-13113"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Gossip: Talk About Others and the Work It Does"
 en: "Gossip"
 crumb: "Anthropology ← Core Concepts ← Gossip"

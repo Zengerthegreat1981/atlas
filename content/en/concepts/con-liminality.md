@@ -4,6 +4,7 @@ id: "ANT-13097"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Liminality"
 en: "Liminality"
 crumb: "Anthropology ← Liminality"

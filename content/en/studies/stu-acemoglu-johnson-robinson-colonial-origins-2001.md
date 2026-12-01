@@ -4,6 +4,7 @@ id: "STU-1633"
 type: "دراسة وبحث"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Acemoglu, Johnson & Robinson's Colonial Origins of Comparative Development (2001)"
 en: "Acemoglu, Johnson & Robinson's Colonial Origins of Comparative Development (2001)"
 crumb: "Political Economy ← Studies ← Acemoglu, Johnson & Robinson's Colonial Origins of Comparative Development"
@@ -31,7 +32,7 @@ Any researcher who wants to prove that "good institutions cause economic growth"
 
 ## The Innovative Solution: Settler Mortality as an Instrumental Variable
 
-The researchers devised a creative methodological solution. They used the mortality rates of early European settlers in different colonies, drawn mainly from historical records of European soldiers, bishops and sailors stationed in the colonies (notably compiled by Philip Curtin), as an "instrumental variable." This variable affects the quality of the institutions historically established, without affecting current income directly, except through this historical institutional influence.
+The researchers devised a creative methodological solution. They used the mortality rates of early European settlers in different colonies, drawn mainly from historical records of European soldiers, bishops and sailors stationed in the colonies (notably compiled by Philip Curtin), as an "instrumental variable." Their interpretation assumes that this variable affects current income only through its influence on institutions, an exclusion restriction that cannot be directly tested.
 
 The basic idea rests on a historical observation. In areas where European settlers faced deadly disease environments (such as malaria and yellow fever in parts of tropical Africa and Asia), Europeans could not settle permanently in large numbers. They instead established "extractive institutions" whose primary aim was to plunder and export resources, with minimal investment in an administrative or legal structure protecting long-term local property rights. In areas with a climate more favourable to European health (such as Australia, Canada and the United States), Europeans settled in large, permanent numbers. They established political and economic institutions closely resembling those of their home countries, such as reliable property rights and constraints on the executive, to protect their long-term private investments in the very place where they settled.
 

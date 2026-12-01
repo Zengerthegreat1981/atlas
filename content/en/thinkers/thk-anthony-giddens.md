@@ -4,6 +4,7 @@ id: SOC-14131
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Anthony Giddens
 en: Anthony Giddens
 crumb: "Sociology ← Anthony Giddens"
@@ -18,7 +19,7 @@ sociological_paradigm: micro-macro
 ---
 # Anthony Giddens
 
-Anthony Giddens (born 1938) is a British sociologist best known for structuration theory, his analysis of modernity as a reflexive and globalizing order, and his role as an adviser to the "Third Way" politics of the late 1990s. He is one of the most widely read social theorists of the late twentieth century.
+Anthony Giddens (born 1938) is a British sociologist best known for structuration theory, his analysis of modernity as a reflexive and globalizing order, and his account of the "Third Way" politics of the late 1990s. He is one of the most widely read social theorists of the late twentieth century.
 
 ## Life and Context
 

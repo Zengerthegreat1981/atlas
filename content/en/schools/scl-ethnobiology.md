@@ -4,6 +4,7 @@ id: "ANT-13279"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Ethnobiology"
 en: "Ethnobiology"
 crumb: "Anthropology ← Schools ← Ethnobiology"

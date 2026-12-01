@@ -4,6 +4,7 @@ id: "THK-9522"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Emmanuel Le Roy Ladurie"
 en: "Emmanuel Le Roy Ladurie"
 crumb: "Historiography ← Thinkers ← Emmanuel Le Roy Ladurie"
@@ -24,7 +25,7 @@ gaps: []
 
 # Emmanuel Le Roy Ladurie
 
-Emmanuel Le Roy Ladurie (1929–2023) was a French historian, professor at the Collège de France, and director of the Bibliothèque nationale de France. A prominent figure of the third generation of the *Annales* school, he synthesized the rigorous quantitative methods of economic and demographic history with the microhistorical and anthropological study of popular mentalities, and contributed to the development of historical climatology.
+Emmanuel Le Roy Ladurie (1929–2023) was a French historian, professor at the Collège de France, and administrator general of the Bibliothèque nationale. A prominent figure of the third generation of the *Annales* school, he synthesized the rigorous quantitative methods of economic and demographic history with the microhistorical and anthropological study of popular mentalities, and contributed to the development of historical climatology.
 
 ## Major Works and Intellectual Contributions
 
@@ -39,7 +40,7 @@ Le Roy Ladurie helped establish the historical study of climate with *Times of F
 
 ## Institutional Career and Methodological Debates
 
-Trained at the École Normale Supérieure, Le Roy Ladurie held the chair of History of Modern Civilization at the Collège de France (1973–1999) and served as general administrator of the Bibliothèque nationale de France (1987–1994). As co-director of the journal *Annales*, he facilitated the school's shift from macroeconomic serial history toward cultural anthropology.
+Trained at the École Normale Supérieure, Le Roy Ladurie held the chair of History of Modern Civilization at the Collège de France (1973–1999) and served as general administrator of the Bibliothèque nationale (1987–1994). As co-director of the journal *Annales*, he facilitated the school's shift from macroeconomic serial history toward cultural anthropology.
 
 His use of inquisitorial records in *Montaillou* generated notable historiographical debate. Scholars such as Leonard Boyle ("Montaillou Revisited: Mentalité and Methodology", 1981) argued that Le Roy Ladurie sometimes blurred the line between the authentic voices of Occitan peasants and the structured, formulaic Latin legal transcriptions produced by Fournier's scribes under coercive judicial conditions. Nonetheless, *Montaillou* remains celebrated for showing how repressive legal archives can be creatively decoded to illuminate subaltern social mentalities.
 

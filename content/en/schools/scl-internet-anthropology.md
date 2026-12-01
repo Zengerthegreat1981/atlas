@@ -4,6 +4,7 @@ id: "ANT-13288"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Internet Anthropology"
 en: "Internet Anthropology"
 crumb: "Anthropology ← Schools ← Internet Anthropology"

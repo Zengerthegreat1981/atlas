@@ -4,6 +4,7 @@ id: "ANT-13063"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Marcel Mauss"
 en: "Marcel Mauss"
 crumb: "Anthropology ← French School ← Marcel Mauss"
@@ -24,7 +25,7 @@ Marcel Mauss (1872–1950) was a French sociologist and anthropologist, the neph
 
 Mauss was born on 10 May 1872 in Épinal, in the Lorraine region of France, into a cultivated Jewish family committed to the secular Republic and the social sciences. He studied philosophy at Bordeaux under his uncle Émile Durkheim, who was then remaking French sociology, and later studied comparative religion and Sanskrit in Paris. From the founding of *L'Année Sociologique* in the late 1890s he was one of its principal contributors, writing reviews and essays that helped establish sociology as a rigorous comparative science. He was also active in the French socialist and cooperative movements.
 
-Unlike his contemporaries, Mauss built his expertise from published ethnography, missionary reports, and traders' accounts rather than from fieldwork — a methodological choice that both enabled and limited his work. He served in the army during the First World War, and he taught at the École Pratique des Hautes Études and from 1931 held a chair in sociology at the Collège de France. The *Manuel d'ethnographie* (published posthumously in 1947 from his lecture courses) preserves his teaching on ethnographic method. He died in Paris on 10 February 1950, having trained a generation of French ethnologists. Claude Lévi-Strauss wrote the introduction to the collection of his essays published in 1950.
+Unlike his contemporaries, Mauss built his expertise from published ethnography, missionary reports, and traders' accounts rather than from fieldwork — a methodological choice that both enabled and limited his work. He served in the army during the First World War, and he taught at the École Pratique des Hautes Études and from 1931 held a chair in sociology at the Collège de France. The *Manuel d'ethnographie* (published in 1947 from notes on his lecture courses) preserves his teaching on ethnographic method. He died in Paris on 10 February 1950, having trained a generation of French ethnologists. Claude Lévi-Strauss wrote the introduction to the collection of his essays published in 1950.
 
 ## Key Works
 

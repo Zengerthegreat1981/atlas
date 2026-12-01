@@ -4,6 +4,7 @@ id: "ANT-13170"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Magic"
 en: "Magic"
 crumb: "Anthropology ← Magic"

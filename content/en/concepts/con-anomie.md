@@ -4,6 +4,7 @@ id: SOC-14227
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Anomie"
 en: Anomie
 crumb: "Sociology ← Anomie"

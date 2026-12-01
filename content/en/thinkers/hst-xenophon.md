@@ -4,6 +4,7 @@ id: "HST-0003"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Xenophon"
 en: "Xenophon"
 crumb: "Historiography ← Xenophon"
@@ -40,8 +41,8 @@ Following this expedition, Xenophon entered the service of Sparta, fighting unde
 ## Key Contributions and Methodology
 
 Xenophon's historical production was varied and pioneering:
-- **The *Anabasis* (The March of the Ten Thousand)**: is an early and influential military memoir and campaign narrative in Greek literature. Published originally under the pseudonym Themistogenes of Syracuse, it provides an unparalleled insider's account of command decision-making under crisis, democratic deliberation within an army on the move, and firsthand ethnographic encounters with the non-Greek peoples of the Anatolian highlands.
-- **The *Hellenica***: picks up Thucydides's narrative mid-sentence in 411 BCE, recounting the final phase of the Peloponnesian War, the fall of Athens (404 BCE), the Corinthian War, the King's Peace (387 BCE), the rise and fall of Spartan hegemony, and the Theban ascendancy down to the inconclusive Battle of Mantinea (362 BCE).
+- **The *Anabasis* (The March of the Ten Thousand)**: is an early and influential military memoir and campaign narrative in Greek literature. Possibly first published under the pseudonym Themistogenes of Syracuse, it provides an unparalleled insider's account of command decision-making under crisis, democratic deliberation within an army on the move, and firsthand ethnographic encounters with the non-Greek peoples of the Anatolian highlands.
+- **The *Hellenica***: picks up Thucydides's unfinished narrative in 411 BCE, recounting the final phase of the Peloponnesian War, the fall of Athens (404 BCE), the Corinthian War, the King's Peace (387 BCE), the rise and fall of Spartan hegemony, and the Theban ascendancy down to the inconclusive Battle of Mantinea (362 BCE).
 - **The *Cyropaedia* (The Education of Cyrus)**: is an idealized quasi-historical biography (often seen as a precursor of the historical novel), using the historical founder of the Achaemenid Empire, Cyrus the Great, as a model to explore ideal leadership, educational institutions, and imperial governance.
 
 Methodologically, Xenophon prioritized personal eyewitness autopsy (*autopsia*) and oral interviews with participants. His military prose is celebrated for its clarity, vivid dramatic pacing, and attention to tactical detail, such as the coordination between peltasts (light infantry) and cavalry.

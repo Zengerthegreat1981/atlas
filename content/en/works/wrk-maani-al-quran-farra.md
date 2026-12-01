@@ -4,6 +4,7 @@ id: "WRK-10834"
 type: "أثر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "syntax"
 cultural_origin: "other"
 title: "Ma'ani al-Qur'an (al-Farra')"
@@ -51,7 +52,7 @@ The contrast between al-Farra's Kufan method and that of his Basran contemporari
 
 ## Sources
 
-- al-Farra', Yahya ibn Ziyad. *Ma'ani al-Qur'an*. Edited by Ahmad Yusuf Najati and Muhammad Ali al-Najjar. Cairo: Dar al-Kutub al-Misriyya, 1955.
+- al-Farra', Yahya ibn Ziyad. *Ma'ani al-Qur'an*, vol. 1. Edited by Ahmad Yusuf Najati and Muhammad Ali al-Najjar. Cairo: Dar al-Kutub al-Misriyya, 1955.
 - Owens, Jonathan (1990). *Early Arabic Grammatical Theory: Heterogeneity and Standardization*. John Benjamins.
 - al-Zajjaj, Ibrahim ibn al-Sari (311 AH). *Ma'ani al-Qur'an wa I'rabuhu*. Edited by ʿAbd al-Jalil ʿAbduh Shalabi. Beirut: ʿAlam al-Kutub, 1988.
 - Versteegh, Kees (1993). *Arabic Grammar and Qur'anic Exegesis in Early Islam*. Brill.

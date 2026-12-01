@@ -4,6 +4,7 @@ id: "ANT-13154"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Patrilineal"
 en: "Patrilineal"
 crumb: "Anthropology ← Kinship and Descent ← Patrilineal"

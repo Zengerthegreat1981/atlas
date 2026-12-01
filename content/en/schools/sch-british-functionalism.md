@@ -4,6 +4,7 @@ id: "SCH-13229"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "British Functionalism"
 en: "British Functionalism"
 crumb: "Anthropology ← Schools ← British Functionalism"

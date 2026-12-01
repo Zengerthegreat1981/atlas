@@ -4,6 +4,7 @@ id: "HST-0107"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Regression Narratives and Historical Decline"
 en: "Regression Narratives and Historical Decline"
 crumb: "Historiography ← Specialized Concepts ← Regression Narratives and Historical Decline"
@@ -21,7 +22,7 @@ Regression narratives in ancient historiography describe interpretive models tha
 
 ## Greek Archetypes: Mythic Ages and Factional Decay
 
-The prototype for historical regression in the Greek tradition originated in Hesiod's *Works and Days*, which articulated the scheme of five metallurgical ages: beginning with the pristine, strife-free Golden Age and declining through the Silver and Bronze Ages (with an interposed Heroic Age that breaks the pattern) to the afflicted Iron Age. This mythic framework established an enduring cultural assumption that antiquity possessed greater virtue, physical vitality, and piety than subsequent generations.
+The prototype for historical regression in the Greek tradition originated in Hesiod's *Works and Days*, which articulated the scheme of five ages: beginning with the pristine, strife-free Golden Age and declining through the Silver and Bronze Ages (with an interposed Heroic Age that breaks the pattern) to the afflicted Iron Age. This mythic framework established an enduring cultural assumption that antiquity possessed greater virtue, physical vitality, and piety than subsequent generations.
 
 In classical Greek political analysis, regression was treated as an organic vulnerability of political communities. Thucydides, in his celebrated analysis of the civil war (*stasis*) in Corcyra (Book 3 of the *History of the Peloponnesian War*), documented the rapid psychological and moral degradation that prolonged warfare inflicted on civic culture. Thucydides showed how extreme violence inverted traditional social virtues, debased moral vocabulary, and dissolved legal and religious restraints. In fourth-century BCE political philosophy, Plato (*Republic*, Books 8–9) formalized this regression into a typology, tracing how the ideal constitution decays into timocracy, oligarchy, democracy, and tyranny.
 

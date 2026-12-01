@@ -4,6 +4,7 @@ id: "THK-20464"
 type: "مفكر"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Eugen von Böhm-Bawerk"
 en: "Eugen von Böhm-Bawerk"
 crumb: "Political Economy ← Thinkers ← Eugen von Böhm-Bawerk"
@@ -23,7 +24,7 @@ gaps: []
 ---
 # Eugen von Böhm-Bawerk
 
-**Eugen von Böhm-Bawerk** was an Austrian economist, the direct pupil of Carl Menger and one of the leading founders of the mature Austrian tradition within the Marginal Revolution. He is known for his theory of capital and interest, grounded in individuals' time preference, and for his detailed critique of the Marxian theory of value.
+**Eugen von Böhm-Bawerk** was an Austrian economist, a follower of Carl Menger and one of the leading founders of the mature Austrian tradition within the Marginal Revolution. He is known for his theory of capital and interest, grounded in individuals' time preference, and for his detailed critique of the Marxian theory of value.
 
 ## Academic and political career
 

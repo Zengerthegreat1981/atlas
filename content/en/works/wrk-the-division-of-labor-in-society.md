@@ -4,6 +4,7 @@ id: SOC-14300
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Division of Labor in Society
 en: The Division of Labor in Society
 crumb: Sociology ← The Division of Labor in Society

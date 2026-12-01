@@ -4,6 +4,7 @@ id: "CON-20411"
 type: "مفهوم"
 part: "political-economy"
 level: "مبتدئ"
+quality: "unverified"
 title: "Consumer Surplus"
 en: "Consumer Surplus"
 crumb: "Political Economy ← Concepts ← Consumer Surplus"
@@ -40,7 +41,7 @@ A similar concept on the supply side mirrors consumer surplus: **producer surplu
 
 ## An Approximate Value, Not a Precise Absolute Measure
 
-Consumer surplus remains an approximate monetary measure of utility, not an exact absolute measure of happiness or of complete subjective well-being. It implicitly assumes that the marginal utility of income is roughly constant, so that a unit of money is worth the same at different income levels. This simplifying assumption may not hold precisely for goods that take a large share of income. John Hicks later developed the exact measures of compensating and equivalent variation, and Robert Willig (1976) showed that for goods with small income effects the Marshallian measure is a close approximation. It remains a standard practical tool in applied policy analysis, from public works to the effect of a tariff on domestic buyers. A tax that raises price reduces consumer surplus by more than the revenue collected when output falls; the gap, together with the loss of producer surplus, is the usual textbook measure of deadweight loss under the partial-equilibrium assumptions Marshall used.
+Consumer surplus remains an approximate monetary measure of utility, not an exact absolute measure of happiness or of complete subjective well-being. It implicitly assumes that the marginal utility of income is roughly constant, so that a unit of money is worth the same at different income levels. This simplifying assumption may not hold precisely for goods that take a large share of income. John Hicks later developed the exact measures of compensating and equivalent variation, and Robert Willig (1976) showed that for goods with small income effects the Marshallian measure is a close approximation. It remains a standard practical tool in applied policy analysis, from public works to the effect of a tariff on domestic buyers. A tax that raises price and lowers output reduces consumer surplus and producer surplus together by more than the revenue collected; that difference is the usual textbook measure of deadweight loss under the partial-equilibrium assumptions Marshall used.
 
 ## Sources
 

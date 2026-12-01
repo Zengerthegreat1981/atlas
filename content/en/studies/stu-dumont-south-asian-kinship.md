@@ -4,6 +4,7 @@ id: STU-0019
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: South Asian Kinship and Hierarchy
 en: South Asian Kinship Systems – Dumont on Hierarchy and Ideology
 ar: أنظمة القرابة جنوب آسيوية - دراسة دومون للهرمية والأيديولوجيا

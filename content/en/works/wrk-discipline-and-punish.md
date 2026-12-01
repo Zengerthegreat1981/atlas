@@ -4,6 +4,7 @@ id: SOC-14323
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Discipline and Punish
 en: Discipline and Punish
 crumb: Sociology ← Works ← Discipline and Punish

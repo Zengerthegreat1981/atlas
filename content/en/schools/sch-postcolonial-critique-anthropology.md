@@ -5,6 +5,7 @@ type: "مدرسة"
 part: anthropology
 anthropological_tradition: "reflexive-critique"
 level: "متوسط"
+quality: "unverified"
 title: "Postcolonial Critique of Anthropology"
 en: "Postcolonial Critique of Anthropology"
 crumb: "Anthropology ← Schools ← Postcolonial Critique of Anthropology"

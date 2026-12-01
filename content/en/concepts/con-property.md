@@ -4,6 +4,7 @@ id: "ANT-13120"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Property"
 en: "Property"
 crumb: "Anthropology ← Property"

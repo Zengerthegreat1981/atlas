@@ -4,6 +4,7 @@ id: STU-0017
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Asad's Kababish Fieldwork and Reflexive Anthropology
 en: Asad's Kababish Fieldwork and Reflexive Anthropology – Power and Representation
 ar: عمل أساد الميداني بين الكبابيش والأنثروبولوجيا الانعكاسية - السلطة والتمثيل في الأنثروبولوجيا

@@ -4,6 +4,7 @@ id: "ANT-13100"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Myth"
 en: "Myth"
 crumb: "Anthropology ← Myth"

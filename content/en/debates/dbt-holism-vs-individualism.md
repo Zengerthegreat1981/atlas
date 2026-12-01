@@ -4,6 +4,7 @@ id: SOC-14499
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Holism versus Individualism
 en: Holism versus Individualism
 crumb: Sociology ← Holism versus Individualism

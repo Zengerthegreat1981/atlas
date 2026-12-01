@@ -4,6 +4,7 @@ id: "THK-13532"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 title: "Abu Ya'qub al-Sakkaki"
 en: "al-Sakkaki"
 crumb: "Linguistics ← Thinkers ← al-Sakkaki"
@@ -24,7 +25,7 @@ gaps: []
 
 # Abu Ya'qub al-Sakkaki
 
-A rhetorician and grammarian from Khwarazm (Central Asia), who lived in the late Khwarazmian period and through the Mongol conquest of Central Asia. He is the author of **Miftah al-Ulum** (*The Key to the Sciences*), an encyclopedia that codified the sciences of the Arabic language (morphology, syntax, semantics, figurative expression and embellishment) into a single rigorous system. It transformed the open-ended arguments of Abd al-Qahir al-Jurjani into a three-part scholastic classification (the science of meanings, the science of figurative expression, and the science of embellishment), which became the standard framework for teaching Arabic rhetoric up to the modern era.
+A rhetorician and grammarian from Khwarazm (Central Asia), who lived in the late Khwarazmian period and through the Mongol conquest of Central Asia. He is the author of **Miftah al-Ulum** (*The Key to the Sciences*), an encyclopedia that codified the sciences of the Arabic language (morphology, syntax, semantics, figurative expression and embellishment) into a single rigorous system. Its treatment of rhetoric built on the work of Abd al-Qahir al-Jurjani and influenced a later three-part scholastic classification (the science of meanings, the science of figurative expression, and the science of embellishment), which became the standard framework for teaching Arabic rhetoric up to the modern era.
 
 ## Biography
 
@@ -54,7 +55,7 @@ Within the science of figurative expression, al-Sakkaki distinguished three main
 
 ## Impact
 
-The *Miftah al-Ulum* marks the turning point that brought Arabic rhetoric into its "age of codification," following the "age of foundation" represented by al-Jurjani roughly a century and a half earlier. Al-Sakkaki's three-part division (meanings, figurative expression, embellishment) became the framework through which Arabic rhetoric was traditionally taught at al-Azhar and across the other institutions of traditional Islamic education, and it remains present in contemporary curricula for teaching rhetoric. Modern scholars, however (such as Wolfhart Heinrichs and William Smyth), debate the extent to which this scholastic codification impoverished the richness of al-Jurjani's original analysis when it turned it into ready-made classifications.
+The *Miftah al-Ulum* marks the turning point that brought Arabic rhetoric into its "age of codification," following the "age of foundation" represented by al-Jurjani roughly a century and a half earlier. The later three-part division (meanings, figurative expression, embellishment) became the framework through which Arabic rhetoric was traditionally taught at al-Azhar and across the other institutions of traditional Islamic education, and it remains present in contemporary curricula for teaching rhetoric. Modern scholars, however (such as Wolfhart Heinrichs and William Smyth), debate the extent to which this scholastic codification impoverished the richness of al-Jurjani's original analysis when it turned it into ready-made classifications.
 
 ## Limitation
 

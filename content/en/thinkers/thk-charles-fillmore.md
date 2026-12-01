@@ -4,6 +4,7 @@ id: "THK-11012"
 type: "مفكر"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Charles J. Fillmore"
@@ -29,7 +30,7 @@ An American linguist who, with Paul Kay and colleagues at the University of Cali
 
 ## Biography and Historical Context
 
-Fillmore was born in 1929 in St. Paul, Minnesota, and received his doctorate in linguistics from the University of Michigan in 1961. He taught at Ohio State University and, after a period at Stanford, moved in 1971 to the University of California, Berkeley, where he spent most of his academic career. Together with Paul Kay, George Lakoff and others (and later Adele Goldberg, who worked in a related cognitive vein), he helped shape what came to be known as the Berkeley approach to Construction Grammar. Fillmore began his career within the early generative current before gradually breaking away from Chomsky's strict formal framework, moving toward semantic and cognitive approaches more open to contextual meaning and encyclopedic knowledge.
+Fillmore was born in 1929 in St. Paul, Minnesota, and received his doctorate in linguistics from the University of Michigan in 1961. He taught at Ohio State University and, after a fellowship at the Center for Advanced Study in the Behavioral Sciences in Palo Alto, moved in 1971 to the University of California, Berkeley, where he spent most of his academic career. Together with Paul Kay, George Lakoff and others (and later Adele Goldberg, who worked in a related cognitive vein), he helped shape what came to be known as the Berkeley approach to Construction Grammar. Fillmore began his career within the early generative current before gradually breaking away from Chomsky's strict formal framework, moving toward semantic and cognitive approaches more open to contextual meaning and encyclopedic knowledge.
 
 ## Deep Semantic Cases
 

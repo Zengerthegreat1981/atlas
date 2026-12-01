@@ -4,6 +4,7 @@ id: "ANT-13176"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Prayer"
 en: "Prayer"
 crumb: "Anthropology ← Prayer"
@@ -21,7 +22,7 @@ Prayer is communication with superhuman beings — gods, spirits, ancestors, sai
 
 ## Origins and Development
 
-The first systematic sociological study of prayer was Marcel Mauss's unfinished work "On Prayer", written in 1909 and published only later in his collected works. Mauss defined prayer as a religious rite that is oral and bears directly on sacred things, and he traced its history from the magical formulae of archaic religion — words believed to compel results automatically — to the interior, spiritual prayer of the great world religions. For Mauss, prayer is a social fact: its forms are given by tradition, its efficacy is collective, and even the most private prayer is spoken in a language and a posture learned from others.
+The first systematic sociological study of prayer was Marcel Mauss's unfinished work "On Prayer", written and privately printed in 1909, and published only later in his collected works. Mauss defined prayer as a religious rite that is oral and bears directly on sacred things, and he traced its history from the magical formulae of archaic religion — words believed to compel results automatically — to the interior, spiritual prayer of the great world religions. For Mauss, prayer is a social fact: its forms are given by tradition, its efficacy is collective, and even the most private prayer is spoken in a language and a posture learned from others.
 
 Emile Durkheim, in *The Elementary Forms of Religious Life* (1912), did not make prayer his central subject, but his theory of ritual has shaped its study. He argued that in religious life the sacred is society itself, transfigured, and that the collective effervescence of shared rites binds participants into a moral community. Applied to prayer, this suggests that the person who prays is strengthened not only by belief but by the social force of the group.
 

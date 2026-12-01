@@ -4,6 +4,7 @@ id: "ANT-13111"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Honor"
 en: "Honor"
 crumb: "Anthropology ← Honor"

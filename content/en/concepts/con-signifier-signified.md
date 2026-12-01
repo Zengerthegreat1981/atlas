@@ -4,6 +4,7 @@ id: "CON-3501"
 type: "مفهوم"
 part: "linguistics"
 level: "مبتدئ"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Signifier and Signified"
@@ -23,7 +24,7 @@ gaps: []
 
 # Signifier and Signified
 
-A central conceptual dyad in Saussure's theory of the linguistic sign. For Saussure, the linguistic sign is not a link between a word and a thing, but between a **signifier** (Signifiant: the sound image or written form of the word) and a **signified** (Signifié: the mental concept it evokes).
+A central conceptual dyad in Saussure's theory of the linguistic sign. For Saussure, the linguistic sign is not a link between a word and a thing, but between a **signifier** (Signifiant: the mental sound image of the word) and a **signified** (Signifié: the mental concept it evokes).
 
 ## Arbitrariness of the Relation
 
@@ -43,7 +44,7 @@ This dyad became an influential model for structuralist semiology, as Roland Bar
 
 ## The Context of Formulating the Concept
 
-Ferdinand de Saussure developed this conception in his lectures at the University of Geneva in three courses between 1906 and 1911, but he did not publish them himself. After his death, his students Charles Bally and Albert Sechehaye compiled them from student notes, and they appeared under the title *Cours de linguistique générale* in 1916. This indirect origin explains some of the ambiguity and the multiple interpretations that later surrounded his precise concepts, including the signifier/signified dyad itself.
+Ferdinand de Saussure developed this conception in his lectures at the University of Geneva in three courses between 1906 and 1911, but he did not publish them himself. After his death, his colleagues Charles Bally and Albert Sechehaye compiled them from student notes, and they appeared under the title *Cours de linguistique générale* in 1916. This indirect origin explains some of the ambiguity and the multiple interpretations that later surrounded his precise concepts, including the signifier/signified dyad itself.
 
 ## Sources
 

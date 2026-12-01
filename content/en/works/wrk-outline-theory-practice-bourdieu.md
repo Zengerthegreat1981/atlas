@@ -4,6 +4,7 @@ id: WRK-13169
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Outline of a Theory of Practice
 en: Outline of a Theory of Practice
 crumb: Sociology ← Outline of a Theory of Practice

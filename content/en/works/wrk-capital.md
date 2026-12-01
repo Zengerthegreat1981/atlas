@@ -4,7 +4,8 @@ id: SOC-14308
 type: عمل
 part: sociology
 level: متوسط
-title: "Capital: The Critique of Political Economy"
+quality: "unverified"
+title: "Capital: A Critique of Political Economy"
 en: Capital
 crumb: "Sociology ← Works ← Capital"
 dates: Karl Marx · 1867
@@ -15,7 +16,7 @@ related: []
 gaps: []
 ---
 
-# Capital: The Critique of Political Economy
+# Capital: A Critique of Political Economy
 
 *Capital: A Critique of Political Economy* is Karl Marx's life work and the founding text of Marxist sociology and economics. Its first volume appeared in German in Hamburg in 1867; the second and third volumes were edited from Marx's manuscripts by Friedrich Engels and published after Marx's death, in 1885 and 1894. Marx worked on the project for more than two decades, in exile in London, in the reading room of the British Museum, drawing on the factory inspectors' reports, parliamentary Blue Books, and the classical political economy of Adam Smith and David Ricardo — and then turning that economy against itself.
 
@@ -25,7 +26,7 @@ The book opens not with capital but with the commodity, the elementary cell of c
 
 ## Structure and Method
 
-Volume I follows a strict logical ascent. Parts I and II analyse the commodity, money, and the transformation of money into capital. Parts III and IV derive surplus value, first absolute — by lengthening the working day — then relative, by raising productivity through machinery and the division of labour. Later parts treat wages, accumulation, and the so-called primitive accumulation: the enclosures, colonial plunder, and state violence through which a propertyless working class was historically created. Marx's method is a distinctive blend of dialectical argument, historical narrative, and empirical documentation. The chapter on the working day, for instance, cites factory inspectors' reports and the case of Mary Anne Walkley, a London milliner who died in 1863 after working very long hours. The Blue Books supply the evidence of child labour, sixteen-hour days, and industrial disease; the dialectic supplies the movement from abstract categories to concrete social forms. He calls this the critique of political economy rather than a new economics: he accepts Ricardo's categories in order to show their inner contradictions. Volumes II and III, edited by Engels, extend the analysis to the circulation of capital and to the division of surplus value into profit, interest, and rent, ending with the tendency of the rate of profit to fall — the most contested prediction in the book.
+Volume I follows a strict logical ascent. Parts I and II analyse the commodity, money, and the transformation of money into capital. Parts III and IV derive surplus value, first absolute — by lengthening the working day — then relative, by raising productivity through machinery and the division of labour. Later parts treat wages, accumulation, and the so-called primitive accumulation: the enclosures, colonial plunder, and state violence through which a propertyless working class was historically created. Marx's method is a distinctive blend of dialectical argument, historical narrative, and empirical documentation. The chapter on the working day, for instance, cites factory inspectors' reports and the case of Mary Anne Walkley, a London milliner who died in 1863 after working very long hours. The Blue Books supply the evidence of child labour, sixteen-hour days, and industrial disease; the dialectic supplies the movement from abstract categories to concrete social forms. He calls this the critique of political economy rather than a new economics: he accepts Ricardo's categories in order to show their inner contradictions. Volumes II and III, edited by Engels, extend the analysis to the circulation of capital and to the division of surplus value into profit, interest, and rent, and examine the tendency of the rate of profit to fall.
 
 ## Reception and Influence
 

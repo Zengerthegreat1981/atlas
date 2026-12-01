@@ -4,6 +4,7 @@ id: "HST-0030"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Dio Cassius"
 en: "Dio Cassius"
 crumb: "Historiography ← Dio Cassius"
@@ -41,7 +42,7 @@ The 80 books were organized chronologically, employing the Roman annalistic fram
 
 Dio was not merely a chronicler; he was a sophisticated constitutional theorist:
 
-- **The Agrippa–Maecenas Debate (Book 52)**: Set in 29 BCE before Octavian assumed the title Augustus, this famous dramatized debate presents Marcus Vipsanius Agrippa arguing for the restoration of the democratic Republic, while Gaius Maecenas advocates for an enlightened, centralized monarchy. Maecenas's speech is widely recognized by scholars as Dio's own programmatic treatise on the ideal administration of the Principate, outlining a meritocratic bureaucracy, regularized senatorial recruitment, professionalized taxation, and a standing army.
+- **The Agrippa–Maecenas Debate (Book 52)**: Set in 29 BCE before Octavian assumed the title Augustus, this famous dramatized debate presents Marcus Vipsanius Agrippa arguing for the restoration of the democratic Republic, while Gaius Maecenas advocates for an enlightened, centralized monarchy. Scholars have interpreted Maecenas's speech as expressing Dio's views on the conduct of monarchy and its administration, outlining a meritocratic bureaucracy, regularized senatorial recruitment, professionalized taxation, and a standing army.
 - **The Transition from Gold to Iron**: Having witnessed the terror under Commodus, the civil wars of 193–197 CE, and the militarization of the Severan autocracy, Dio famously lamented that with the death of Marcus Aurelius in 180 CE, the Roman Empire descended from a kingdom of gold to one of iron and rust. His firsthand narrative of the Severan period provides important contemporary testimony on court politics, military mutinies, and judicial processes.
 
 ## Historiographical Significance
@@ -50,7 +51,7 @@ Dio Cassius bridges Greek intellectual culture and Roman statecraft. While his s
 
 ## Sources
 
-- Burden-Strevens, Christopher, and Miranda Linders, eds. *Cassius Dio's Forgotten History of Early Rome*. Brill, 2019.
+- Burden-Strevens, Christopher, and Mads Lindholmer, eds. *Cassius Dio's Forgotten History of Early Rome: The Roman History, Books 1–21*. Brill, 2019.
 - Cassius Dio. *Roman History*. Translated by Earnest Cary, 9 vols., Loeb Classical Library, Harvard University Press, 1914–1927.
 - Millar, Fergus. *A Study of Cassius Dio*. Oxford University Press, 1964.
 - Reinhold, Meyer. *From Republic to Principate: An Historical Commentary on Cassius Dio's Roman History Books 49–52 (36–29 B.C.)*. Scholars Press, 1988.

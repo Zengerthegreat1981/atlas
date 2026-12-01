@@ -4,6 +4,7 @@ id: SOC-14465
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Black Metropolis
 en: Black Metropolis
 crumb: Sociology ← Black Metropolis

@@ -4,6 +4,7 @@ id: "ANT-13200"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Brideprice"
 en: "Brideprice"
 crumb: "Anthropology ← Brideprice"

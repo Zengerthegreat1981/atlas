@@ -4,6 +4,7 @@ id: "ANT-13133"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Gift: Forms and Functions of Exchange in Archaic Societies"
 en: "The Gift"
 crumb: "Mauss · Gift Exchange"
@@ -74,7 +75,7 @@ Feminist scholars have critiqued the reduction of women to gifts in Lévi-Straus
 
 *The Gift* remains essential reading in anthropology and has been rediscovered by scholars working on commons, alternative economies, and gift cultures in digital media. Contemporary writers on debt, commons and alternative economies, such as David Graeber in *Debt: The First 5,000 Years* (2011), continue to draw on Mauss.
 
-The work remains central in kinship and political anthropology, though contemporary scholars have complicated Mauss's universalizing claims, and postcolonial critics have questioned his evolutionary language about "archaic" societies. It remains a starting point for analysis of how societies structure value and obligation beyond market logic, and its insights about obligatory relationships and the social embededness of exchange continue to challenge economic reductionism.
+The work remains central in kinship and political anthropology, though contemporary scholars have complicated Mauss's universalizing claims, and postcolonial critics have questioned his evolutionary language about "archaic" societies. It remains a starting point for analysis of how societies structure value and obligation beyond market logic, and its insights about obligatory relationships and the social embeddedness of exchange continue to challenge economic reductionism.
 
 ## Sources
 

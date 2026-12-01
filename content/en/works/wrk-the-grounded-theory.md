@@ -4,6 +4,7 @@ id: SOC-14319
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Grounded Theory
 en: The Grounded Theory
 crumb: Sociology ← Works ← The Grounded Theory

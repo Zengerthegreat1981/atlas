@@ -4,6 +4,7 @@ id: STU-0026
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Yanomami Ethnography and Fieldwork
 en: Yanomami Ethnography – Chagnon and Controversies of Ethnographic Representation
 ar: الإثنوغرافيا الياونومامية - شاغنون وجدالات التمثيل الإثنوغرافي

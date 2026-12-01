@@ -4,6 +4,7 @@ id: "ANT-13151"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Lineage"
 en: "Lineage"
 crumb: "Anthropology ← Lineage"

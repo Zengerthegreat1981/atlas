@@ -4,6 +4,7 @@ id: "ANT-13083"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Aihwa Ong"
 en: "Aihwa Ong"
 crumb: "Anthropology ← Contemporary East Asian Anthropology ← Aihwa Ong"

@@ -4,6 +4,7 @@ id: STU-0008
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: The Ritual Process
 en: The Ritual Process – Turner on Ndembu Ritual and Social Conflict
 ar: عملية الطقس - دراسة تيرنر للطقوس والصراع الاجتماعي بين الندمبو

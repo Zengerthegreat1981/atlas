@@ -4,6 +4,7 @@ id: "ANT-13070"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Franz Steiner"
 en: "Franz Steiner"
 crumb: "Anthropology ← British Social Anthropology ← Franz Steiner"

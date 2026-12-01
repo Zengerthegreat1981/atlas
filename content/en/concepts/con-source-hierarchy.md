@@ -4,6 +4,7 @@ id: "CON-12713"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Source Hierarchy and Authority"
 en: "Source Hierarchy and Authority"
 crumb: "Historiography ← Concepts ← Source Hierarchy and Authority"
@@ -42,7 +43,7 @@ Chronological priority is never synonymous with infallible accuracy. A direct ey
 
 ## Sources
 
-- Bernheim, Ernst. *Lehrbuch der historischen Methode und der Geschichtsphilosophie*. Leipzig: Duncker & Humblot, 1889.
+- Bernheim, Ernst. *Lehrbuch der historischen Methode*. Leipzig: Duncker & Humblot, 1889.
 - Bloch, Marc. *Apologie pour l'histoire ou métier d'historien*. Paris: Armand Colin, 1949.
 - Howell, Martha, and Walter Prevenier. *From Reliable Sources: An Introduction to Historical Methods*. Ithaca: Cornell University Press, 2001.
 - Langlois, Charles-Victor, and Charles Seignobos. *Introduction aux études historiques*. Paris: Hachette, 1898.

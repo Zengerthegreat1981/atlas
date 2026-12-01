@@ -3,6 +3,7 @@ slug: "thk-th-marshall"
 id: "THK-6461"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "T. H. Marshall"
 en: "T. H. Marshall"
 crumb: "Sociology ← Thinkers ← T. H. Marshall"
@@ -20,7 +21,7 @@ gaps: []
 
 # T. H. Marshall
 
-A British sociologist, author of the most influential classical classification of "citizenship" into three complementary dimensions, which formed the theoretical basis of the British welfare state after the Second World War.
+A British sociologist, author of the most influential classical classification of "citizenship" into three complementary dimensions, which became an influential account of citizenship in the context of the emerging British welfare state after the Second World War.
 
 ## The Central Idea
 

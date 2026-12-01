@@ -4,6 +4,7 @@ id: "LNG-30002"
 type: "مجال"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Phonetics and Phonology"
 en: "Phonetics and Phonology"
 crumb: "Linguistics ← Fields ← Phonetics and Phonology"
@@ -76,7 +77,7 @@ Spelling is not sound: letters and phonemes do not correspond one to one in any 
 
 ## Sources
 
-- Peter Ladefoged and Keith Johnson, *A Course in Phonetics* (first edition 1975; later editions).
+- Peter Ladefoged, *A Course in Phonetics* (first edition 1975; some later editions with Keith Johnson).
 - Noam Chomsky and Morris Halle, *The Sound Pattern of English* (1968).
 - Nikolai Trubetzkoy, *Principles of Phonology* (1939; English translation 1969).
 - Alan Prince and Paul Smolensky, *Optimality Theory: Constraint Interaction in Generative Grammar* (2004).

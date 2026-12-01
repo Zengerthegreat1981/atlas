@@ -6,14 +6,15 @@ part: "sociology"
 sociological_tradition: "applied-specialized"
 sociological_paradigm: "macro"
 level: "متقدم"
+quality: "unverified"
 title: "Sociology of Migration, Asylum & Diaspora"
 en: "Sociology of Migration, Asylum & Diaspora"
 crumb: "Sociology ← Schools ← Sociology of Migration, Asylum & Diaspora"
-dates: "United States · 1990 to 1991"
+dates: "United States · 1990 to present"
 country: "United States"
 language: "English"
 active_start: 1990
-active_end: 1991
+active_end: "مستمر"
 edges: []
 related:
 - id: "thk-alejandro-portes", title: "Alejandro Portes", type: "مفكر"
@@ -33,7 +34,7 @@ William Safran, in "Diasporas in Modern Societies: Myths of Homeland and Return"
 
 ## Historical Context
 
-This field developed directly out of the profound American demographic transformations brought about by the Hart-Celler Immigration Act (1965), which abolished the old discriminatory system of ethnic quotas (which favored immigrants from northern and western Europe) and opened the door to large waves of immigration from Asia, Latin America, and the Middle East, radically changing the ethnic and demographic composition of American society as a whole within a relatively few decades. Alejandro Portes, born in Havana in 1944, became a prominent professor in the United States, teaching at universities including Johns Hopkins and Princeton. He studied Cuban and Mexican immigration, among other cases, combining fieldwork and interviews with quantitative analysis of immigrants' economic mobility and, with Rubén Rumbaut, of the second generation.
+This field developed directly out of the American demographic transformations brought about by the Hart-Celler Act, the Immigration and Nationality Act of 1965, which abolished the national-origins formula that had favored immigration from northern and western Europe and removed formal discrimination against southern and eastern Europeans and against Asians. In the following decades the United States received more immigrants from Asia and from outside that earlier European preference. Alejandro Portes, born in Havana in 1944, became a prominent professor in the United States, teaching at universities including Johns Hopkins and Princeton. He studied Cuban and Mexican immigration, among other cases, combining fieldwork and interviews with quantitative analysis of immigrants' economic mobility and, with Rubén Rumbaut, of the second generation.
 
 ## Further Key Concepts
 

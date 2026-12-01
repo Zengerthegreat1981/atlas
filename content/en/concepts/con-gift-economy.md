@@ -4,6 +4,7 @@ id: "CON-18160"
 type: "مفهوم"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Gift Economy"
 en: "Gift Economy"
 crumb: "Anthropology ← Concepts ← Gift Economy"

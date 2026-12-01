@@ -4,6 +4,7 @@ id: "THK-9518"
 type: "مفكر"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Robert Fogel"
 en: "Robert William Fogel"
 crumb: "Historiography ← Thinkers ← Robert William Fogel"
@@ -21,7 +22,7 @@ gaps: []
 
 # Robert Fogel
 
-Robert William Fogel (1926–2013) was an American economic historian and professor at the University of Chicago. A principal founder of **Cliometrics** (the systematic application of econometric models and quantitative methods to historical study), Fogel was awarded the 1993 Nobel Memorial Prize in Economic Sciences jointly with Douglass C. North for "renewing research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change."
+Robert William Fogel (1926–2013) was an American economic historian and professor at the University of Chicago. A principal founder of **Cliometrics** (the systematic application of econometric models and quantitative methods to historical study), Fogel was awarded the 1993 Nobel Memorial Prize in Economic Sciences jointly with Douglass C. North for having "renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change."
 
 ## Academic Career and Methodological Innovations
 

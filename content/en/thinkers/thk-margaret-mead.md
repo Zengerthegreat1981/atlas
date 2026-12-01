@@ -4,6 +4,7 @@ id: "ANT-13060"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Margaret Mead"
 en: "Margaret Mead"
 crumb: "Anthropology ← American School ← Culture and Personality ← Margaret Mead"

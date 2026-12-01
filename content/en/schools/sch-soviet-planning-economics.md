@@ -4,6 +4,7 @@ id: "SCH-13283"
 type: "مدرسة"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Soviet Planning Economics"
 en: "Soviet Planning Economics"
 crumb: "Political Economy ← Schools ← Soviet Planning Economics"
@@ -42,7 +43,7 @@ On the other hand, this model achieved exceptionally rapid industrialisation, tr
 
 ## Recurrent Partial Reforms Without Fundamental Dismantling
 
-Over the decades, the Soviet leadership attempted partial reforms to improve the system's efficiency without abandoning its core. These included the Kosygin reforms of 1965, which gave factories limited autonomy in setting some prices, and Gorbachev's *perestroika* in the late 1980s, which tried to introduce gradual market elements. These intermittent reforms did not address the structural defect arising from the absence of a comprehensive free price mechanism, and the system ultimately collapsed entirely in 1991.
+Over the decades, the Soviet leadership attempted partial reforms to improve the system's efficiency without abandoning its core. These included the Kosygin reforms of 1965, which gave enterprises limited additional autonomy, including retaining part of their profits for investment, social facilities and bonuses, while prices remained set by the state, and Gorbachev's *perestroika* in the late 1980s, which tried to introduce gradual market elements. These intermittent reforms did not address the structural defect arising from the absence of a comprehensive free price mechanism, and the system ultimately collapsed entirely in 1991.
 
 ## The Model's Influence on Other Planning Experiments
 

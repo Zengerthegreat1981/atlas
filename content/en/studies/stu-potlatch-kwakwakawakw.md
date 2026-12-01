@@ -4,6 +4,7 @@ id: STU-0011
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Potlatch Among Northwest Coast Peoples
 en: Potlatch Among Northwest Coast Peoples – Boas and Subsequent Studies of Tlingit and Kwakwaka'wakw
 ar: البوتلاتش بين شعوب الساحل الشمالي الغربي - دراسات بواس والتدراسات اللاحقة

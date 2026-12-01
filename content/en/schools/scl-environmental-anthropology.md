@@ -4,6 +4,7 @@ id: "ANT-13048"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Environmental Anthropology"
 en: "Environmental Anthropology"
 crumb: "Anthropology ← Schools ← Environmental Anthropology"

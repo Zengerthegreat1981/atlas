@@ -4,6 +4,7 @@ id: "ANT-13188"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Debt and Obligation"
 en: "Debt and Obligation"
 crumb: "Anthropology ← Economy and Exchange ← Debt and Obligation"
@@ -38,7 +39,7 @@ Debt is at the centre of contemporary economic life, and anthropology's contribu
 
 ## Sources
 
-- Mauss, Marcel. *The Gift: The Form and Reason for Exchange in Archaic Societies*. Translated by Ian Cunnison. Cohen and West, 1954.
+- Mauss, Marcel. *The Gift: Forms and Functions of Exchange in Archaic Societies*. Translated by Ian Cunnison. Cohen and West, 1954.
 - Graeber, David. *Debt: The First 5,000 Years*. Melville House, 2011.
 - Gregory, C. A. *Gifts and Commodities*. Academic Press, 1982.
 - Peebles, Gustav. "The Anthropology of Credit and Debt." *Annual Review of Anthropology* 39 (2010).

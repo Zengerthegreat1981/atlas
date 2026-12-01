@@ -4,6 +4,7 @@ id: "CON-13133"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Historical Evidence and Interpretation"
 en: "Historical Evidence and Interpretation"
 crumb: "Historiography ← Concepts ← Historical Evidence and Interpretation"
@@ -47,7 +48,7 @@ Modern historiographical theory reflects three main attitudes regarding the rela
 
 ## Sources
 
-- Bernheim, Ernst. *Lehrbuch der historischen Methode und der Geschichtsphilosophie*. Leipzig: Duncker & Humblot, 1889.
+- Bernheim, Ernst. *Lehrbuch der historischen Methode*. Leipzig: Duncker & Humblot, 1889.
 - Bloch, Marc. *Apologie pour l'histoire ou Métier d'historien*. Paris: Armand Colin, 1949.
 - Carr, E. H. *What Is History?* London: Macmillan, 1961.
 - Evans, Richard J. *In Defence of History*. London: Granta Books, 1997.

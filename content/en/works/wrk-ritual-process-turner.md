@@ -4,6 +4,7 @@ id: "WRK-13175"
 type: "عمل"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "The Ritual Process: Structure and Anti-Structure"
 en: "The Ritual Process: Structure and Anti-Structure"
 crumb: "Anthropology ← Works ← The Ritual Process: Structure and Anti-Structure"
@@ -22,7 +23,7 @@ gaps: []
 
 # The Ritual Process: Structure and Anti-Structure
 
-A book by the British anthropologist Victor Turner, published in 1969 by Aldine (Chicago). It is the text of his Lewis Henry Morgan Lectures, which he delivered at the University of Rochester in 1966. It is one of the most influential books of symbolic anthropology in the twentieth century. In it Turner formulated the concepts of **liminality** and **communitas**, whose influence extended beyond anthropology into religious, theatrical, and cultural studies in general.
+A book by the British anthropologist Victor Turner, published in 1969 by Aldine (Chicago). It is based on his Lewis Henry Morgan Lectures, which he delivered at the University of Rochester in 1966. It is one of the most influential books of symbolic anthropology in the twentieth century. In it Turner formulated the concepts of **liminality** and **communitas**, whose influence extended beyond anthropology into religious, theatrical, and cultural studies in general.
 
 ## Core Content
 

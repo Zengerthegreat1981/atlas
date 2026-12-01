@@ -4,6 +4,7 @@ id: SOC-14328
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Network Society
 en: The Network Society
 crumb: Sociology ← Works ← The Network Society

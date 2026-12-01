@@ -4,6 +4,7 @@ id: SOC-14475
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Squeezed
 en: Squeezed
 crumb: Sociology ← Squeezed

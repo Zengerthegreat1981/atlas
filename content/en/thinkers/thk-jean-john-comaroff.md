@@ -5,6 +5,7 @@ type: "مفكر"
 part: "anthropology"
 anthropological_tradition: "african-anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Jean Comaroff & John Comaroff"
 en: "Jean Comaroff & John Comaroff"
 crumb: "Anthropology ← Thinkers ← Jean Comaroff & John Comaroff"
@@ -50,7 +51,7 @@ The Comaroffs are among the most influential anthropologists of their generation
 ## Sources
 
 - Comaroff, Jean, and John L. Comaroff. *Of Revelation and Revolution: Christianity, Colonialism, and Consciousness in South Africa*. Vol. 1. University of Chicago Press, 1991.
-- Comaroff, Jean, and John L. Comaroff. *Of Revelation and Revolution*. Vol. 2: *The Dialectics of Modernity on a South African Frontier*. University of Chicago Press, 1997.
+- Comaroff, John L., and Jean Comaroff. *Of Revelation and Revolution*. Vol. 2: *The Dialectics of Modernity on a South African Frontier*. University of Chicago Press, 1997.
 - Comaroff, John L., and Jean Comaroff. *Ethnography and the Historical Imagination*. Westview Press, 1992.
 - Comaroff, Jean, and John L. Comaroff, eds. *Law and Disorder in the Postcolony*. University of Chicago Press, 2006.
 - Comaroff, Jean, and John L. Comaroff. *Ethnicity, Inc.* University of Chicago Press, 2009.

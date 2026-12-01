@@ -4,6 +4,7 @@ id: "ANT-13145"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Universal vs Particular"
 en: "Universal vs Particular"
 crumb: "Anthropology ← Universal vs Particular"

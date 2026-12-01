@@ -4,6 +4,7 @@ id: "CON-19082"
 type: "مفهوم"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Biogenetic versus Cultural Kinship"
 en: "Biogenetic versus Cultural Kinship"
 crumb: "Anthropology ← Concepts ← Biogenetic versus Cultural Kinship"

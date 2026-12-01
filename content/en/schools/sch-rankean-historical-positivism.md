@@ -6,6 +6,7 @@ part: "historiography"
 historical_period: "19th century (Germany)"
 methodological_school: "Historical positivism: critical examination of primary sources"
 level: "متقدم"
+quality: "unverified"
 title: "The Rankean School and Historical Positivism"
 en: "Rankean School and Historical Positivism"
 crumb: "Historiography ← Schools ← Rankean School and Historical Positivism"
@@ -58,4 +59,4 @@ Despite its enormous influence, the Rankean school encountered substantial criti
 - Iggers, Georg G. *The German Conception of History: The National Tradition of Historical Thought from Herder to the Present*. Wesleyan University Press, rev. ed. 1983.
 - Iggers, Georg G. *Historiography in the Twentieth Century: From Scientific Objectivity to the Postmodern Challenge*. Wesleyan University Press, rev. ed. 2005.
 - Novick, Peter. *That Noble Dream: The "Objectivity Question" and the American Historical Profession*. Cambridge University Press, 1988.
-- Ranke, Leopold von. *Histories of the Latin and Teutonic Nations (1494 to 1514)*. Translated by Philip A. Ashworth, George Bell & Sons, 1887.
+- Ranke, Leopold von. *History of the Latin and Teutonic Nations (1494 to 1514)*. Translated by Philip A. Ashworth, George Bell & Sons, 1887.

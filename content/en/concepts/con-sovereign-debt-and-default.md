@@ -4,6 +4,7 @@ id: "CON-20490"
 type: "مفهوم"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "Sovereign Debt and Default"
 en: "Sovereign Debt and Default"
 crumb: "Political Economy ← Concepts ← Sovereign Debt and Default"
@@ -23,7 +24,7 @@ gaps: []
 
 ## The peculiarity of sovereign debt: the absence of coercive enforcement
 
-Sovereign debt differs fundamentally from the debt of companies and individuals, because there is no international judicial mechanism capable of forcing a government that refuses to pay to comply, or of seizing its assets as happens in corporate bankruptcy. **Jonathan Eaton** and **Mark Gersovitz** analysed this peculiarity theoretically in their article "Debt with Potential Repudiation" (1981). They showed that creditors nevertheless continue lending to sovereigns, because a defaulting state loses something else of importance: its creditworthiness and its future ability to access international financial markets. This is an implicit deterrent that partly replaces direct legal enforcement. Models of this kind explain why lending and default can coexist, but their ability to predict the timing of actual crises is limited.
+Sovereign debt differs fundamentally from the debt of companies and individuals, because there is no general international sovereign bankruptcy mechanism, and enforcement against a state is constrained by sovereign immunity. Creditors can nevertheless sue in relevant courts and sometimes attach eligible assets or payments. **Jonathan Eaton** and **Mark Gersovitz** analysed this peculiarity theoretically in their article "Debt with Potential Repudiation" (1981). They showed that creditors nevertheless continue lending to sovereigns, because a defaulting state loses something else of importance: its creditworthiness and its future ability to access international financial markets. This is an implicit deterrent that partly replaces direct legal enforcement. Models of this kind explain why lending and default can coexist, but their ability to predict the timing of actual crises is limited.
 
 ## Patterns of historical crises
 

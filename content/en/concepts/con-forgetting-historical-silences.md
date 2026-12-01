@@ -4,6 +4,7 @@ id: "CON-13131"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Silencing the Past"
 en: "Silencing the Past"
 crumb: "Historiography ← Concepts ← Silencing the Past"
@@ -27,7 +28,7 @@ The definitive theoretical formulation was advanced by the Haitian anthropologis
 
 ## The Haitian Revolution as "Unthinkable History"
 
-To illustrate his framework, Trouillot examined the international historiography of the **Haitian Revolution** (1791–1804), the only successful slave uprising in modern history, which defeated French, British, and Spanish armies to establish the independent republic of Haiti. Trouillot argued that despite its epochal impact on the Atlantic world, the Haitian Revolution was long marginalized in Western historiography of the "Age of Democratic Revolution."
+To illustrate his framework, Trouillot examined the international historiography of the **Haitian Revolution** (1791–1804), the only successful slave uprising in modern history, which defeated French, British, and Spanish armies to establish the independent state of Haiti. Trouillot argued that despite its epochal impact on the Atlantic world, the Haitian Revolution was long marginalized in Western historiography of the "Age of Democratic Revolution."
 
 Trouillot argued that this erasure was not due to an absence of documentation, but to the event's structural **unthinkability** within eighteenth- and nineteenth-century European intellectual frameworks. Because Enlightenment racial hierarchies posited the natural subservience and incapacity of enslaved Africans for political self-determination, Western observers literally could not conceive of an autonomous Black revolution dedicated to universal human freedom. When the revolution succeeded, Western commentators explained it away through external agency, supposed irrationality, or outside political manipulation, thereby silencing its autonomous ideological significance.
 

@@ -6,14 +6,15 @@ part: "sociology"
 sociological_tradition: "applied-specialized"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Urban Sociology and City Planning"
 en: "Urban Sociology & Urban Spatial Planning"
 crumb: "Sociology ← Schools ← Urban Sociology and City Planning"
-dates: "United States · 1961"
+dates: "United States · 1961 to present"
 country: "United States"
 language: "English"
 active_start: 1961
-active_end: 1961
+active_end: "مستمر"
 edges: []
 related: []
 gaps: []

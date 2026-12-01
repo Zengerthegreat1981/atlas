@@ -4,6 +4,7 @@ id: SOC-14260
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Reliability
 en: Reliability
 crumb: Sociology ← Reliability

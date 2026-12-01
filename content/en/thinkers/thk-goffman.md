@@ -4,6 +4,7 @@ id: THK-6352
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Erving Goffman
 en: Erving Goffman
 crumb: "Sociology ← Erving Goffman"

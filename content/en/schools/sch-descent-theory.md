@@ -5,6 +5,7 @@ type: "مدرسة"
 part: anthropology
 anthropological_tradition: "descent-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Descent Theory"
 en: "Descent Theory"
 crumb: "Anthropology ← Schools ← Descent Theory"

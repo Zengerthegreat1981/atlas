@@ -4,6 +4,7 @@ id: "ANT-13077"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Audrey Richards"
 en: "Audrey Richards"
 crumb: "Anthropology ← Structural Functionalism ← Audrey Richards"

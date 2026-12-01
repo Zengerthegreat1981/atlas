@@ -5,6 +5,7 @@ type: "جدل"
 part: "sociology"
 sociological_paradigm: "macro"
 level: "متقدم"
+quality: "unverified"
 title: "The Social Movement Theory Debate: European New Social Movement Theory vs. American Resource Mobilization Theory"
 en: "The Social Movement Theory Debate: European New Social Movement Theory vs. American Resource Mobilization Theory"
 crumb: "Sociology ← Debates ← The Social Movement Theory Debate: European New Social Movement Theory vs. American Resource Mobilization Theory"
@@ -31,7 +32,7 @@ John D. McCarthy and Mayer N. Zald, in "Resource Mobilization and Social Movemen
 
 ## The Core of the Disagreement
 
-The contrast set a European stress on historical rupture, with a new kind of society and new kinds of conflict, against an American stress on analytical continuity, with a single set of organisational and strategic processes. It raised the question whether the "newness" of the new movements was real or an artefact of European theoretical framing; empirical historians pointed out that many features of the supposedly new movements, such as concern with identity and culture, had earlier precedents.
+The contrast set a European stress on historical rupture, with a new kind of society and new kinds of conflict, against an American stress on analytical continuity, with a single set of organisational and strategic processes. It raised the question whether the "newness" of the new movements was real or an artefact of European theoretical framing; sociologists pointed out that many features of the supposedly new movements, such as concern with non-material issues, had earlier precedents.
 
 ## Impact
 

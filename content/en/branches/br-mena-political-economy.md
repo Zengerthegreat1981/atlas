@@ -4,6 +4,7 @@ id: "BRN-1111"
 type: "تيار"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Political Economy of the Middle East and North Africa: The Authoritarian Social Contract and Managed Rent"
 en: "Political Economy of the Middle East and North Africa"
 crumb: "Political Economy ← Branches ← Political Economy of the Middle East and North Africa"
@@ -43,7 +44,7 @@ Despite these reservations, this current remains a central explanatory framework
 
 ## Militarisation and Strategic Non-Oil Rent
 
-This current broadens the concept of rent to include what some researchers call "strategic rent": massive financial and military flows that certain states receive by virtue of their sensitive geopolitical location, regardless of their own natural resources. Examples include the large US military and economic aid to Egypt since the Camp David Accords of 1979, and direct financial Gulf support to other Arab governments at critical political moments (such as Gulf support for Egypt after 2013). These strategic flows operate on a logic similar to oil rent, in that they make resources available to the state that are not directly tied to the productivity of its domestic economy or to the taxes of its citizens. This strengthens the relative autonomy of the state from local society in determining its economic priorities.
+This current broadens the concept of rent to include what some researchers call "strategic rent": massive financial and military flows that certain states receive by virtue of their sensitive geopolitical location, regardless of their own natural resources. Examples include the large US military and economic aid to Egypt since the Camp David Accords of 1978, and direct financial Gulf support to other Arab governments at critical political moments (such as Gulf support for Egypt after 2013). These strategic flows operate on a logic similar to oil rent, in that they make resources available to the state that are not directly tied to the productivity of its domestic economy or to the taxes of its citizens. This strengthens the relative autonomy of the state from local society in determining its economic priorities.
 
 ## The Army as a Direct Economic Actor
 

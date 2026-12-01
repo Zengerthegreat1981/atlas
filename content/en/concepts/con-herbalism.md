@@ -4,6 +4,7 @@ id: "ANT-13180"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Herbalism"
 en: "Herbalism"
 crumb: "Anthropology ← Herbalism"

@@ -4,6 +4,7 @@ id: "ANT-13169"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Sacrifice"
 en: "Sacrifice"
 crumb: "Anthropology ← Sacrifice"

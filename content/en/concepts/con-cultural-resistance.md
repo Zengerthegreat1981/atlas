@@ -4,6 +4,7 @@ id: "ANT-13304"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Cultural Resistance"
 en: "Cultural Resistance"
 crumb: "Anthropology ← Cultural Resistance"

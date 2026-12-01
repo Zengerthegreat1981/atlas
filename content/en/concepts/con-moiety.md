@@ -4,6 +4,7 @@ id: "ANT-13158"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Moiety"
 en: "Moiety"
 crumb: "Anthropology ← Moiety"

@@ -4,6 +4,7 @@ id: "ANT-13240"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Classification Systems"
 en: "Classification Systems"
 crumb: "Anthropology ← Classification Systems"

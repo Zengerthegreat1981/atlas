@@ -4,6 +4,7 @@ id: "CON-12634"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Rites of Passage"
 en: "Rites of Passage"
 crumb: "Anthropology ← Rites of Passage"
@@ -18,7 +19,7 @@ gaps:
 
 # Rites of Passage
 
-Rites of passage are rituals that mark a person's movement from one social status to another: from childhood to adulthood, from single to married, from living to dead, from outsider to member of a group. Birth, initiation, marriage, installation in office, and death are the classic cases. Birth, puberty, marriage, and death are biological facts, but every society surrounds them with ceremony, and the ceremonies do real social work: they announce the change, teach the new status, and make the transition publicly recognised and binding. In many cases the rite produces the change. An age grade, a married status, or a title may not exist for practical purposes until the ceremony is finished. Instruction, ordeal, seclusion, gift exchange, and public witness fix the new obligations. Funerals are passages for the dead and for the living: they move the deceased toward an ancestral or other post-mortem status and reorganise the household that remains. Marriage rites create ties between groups as well as between spouses. Rites of passage are among the most universal features of human social life, and their study has shaped anthropology's understanding of ritual itself.
+Rites of passage are rituals that mark a person's movement from one social status to another: from childhood to adulthood, from single to married, from living to dead, from outsider to member of a group. Birth, initiation, marriage, installation in office, and death are the classic cases. Birth, puberty, and death are biological events, while marriage is a social institution. Societies often surround these transitions with ceremony, and the ceremonies do real social work: they announce the change, teach the new status, and make the transition publicly recognised and binding. In many cases the rite produces the change. An age grade, a married status, or a title may not exist for practical purposes until the ceremony is finished. Instruction, ordeal, seclusion, gift exchange, and public witness fix the new obligations. Funerals are passages for the dead and for the living: they move the deceased toward an ancestral or other post-mortem status and reorganise the household that remains. Marriage rites create ties between groups as well as between spouses. Rites of passage are among the most universal features of human social life, and their study has shaped anthropology's understanding of ritual itself.
 
 ## Definition
 

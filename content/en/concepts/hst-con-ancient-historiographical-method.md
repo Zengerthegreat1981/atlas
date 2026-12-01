@@ -4,6 +4,7 @@ id: "HST-0050"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Ancient Historiographical Method"
 en: "Ancient Historiographical Method"
 crumb: "Historiography ← Concepts ← Ancient Historiographical Method"
@@ -30,7 +31,7 @@ Unlike modern documentary history, which privileges state archives, ancient hist
 
 ## The Rhetorical and Exemplary Framework
 
-In Greco-Roman antiquity, historiography was considered not merely an empirical science, but an exalted literary art closely tied to rhetoric. Cicero famously characterized history as *opus oratorium maxime* ("the oratorical task par excellence", *De Legibus* 1.5). This rhetorical dimension shaped two key practices:
+In Greco-Roman antiquity, historiography was considered not merely an empirical science, but an exalted literary art closely tied to rhetoric. Cicero famously characterized history as *opus ... unum hoc oratorium maxime* ("the oratorical task par excellence", *De Legibus* 1.5). This rhetorical dimension shaped two key practices:
 
 1. **Reconstructed speeches (*oratio recta*)**: Rather than transcribing verbatim records, historians composed speeches that represented what the speaker *ought* to have said under the circumstances, observing appropriateness (*decorum*) and psychological verisimilitude while articulating the deeper political and philosophical issues of the moment.
 2. **Moral exemplarity (*exempla*)**: History served a didactic civic purpose. As Livy stated in the preface to his *Ab Urbe Condita*, history provides moral examples of virtue to emulate and vices to avoid, both for individual statesmen and for the commonwealth.

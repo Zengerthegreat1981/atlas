@@ -4,6 +4,7 @@ id: "ANT-13211"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "State Formation"
 en: "State Formation"
 crumb: "Anthropology ← State Formation"

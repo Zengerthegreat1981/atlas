@@ -4,6 +4,7 @@ id: "ANT-13168"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Divination"
 en: "Divination"
 crumb: "Anthropology ← Divination"

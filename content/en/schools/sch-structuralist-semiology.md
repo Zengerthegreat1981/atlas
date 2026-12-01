@@ -4,6 +4,7 @@ id: "SCH-9218"
 type: "مدرسة"
 part: "linguistics"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "semantics"
 cultural_origin: "anglo-european"
 title: "Structuralist Semiology"
@@ -62,7 +63,7 @@ The school carried structural analysis into cultural and media studies and into 
 ## Sources
 
 - Barthes, Roland (1957). *Mythologies*. Éditions du Seuil.
-- Barthes, Roland (1964). *Éléments de Sémiologie*. Éditions du Seuil.
+- Barthes, Roland (1964). “Éléments de sémiologie.” *Communications* 4, 91–135.
 - Barthes, Roland (1970). *S/Z*. Éditions du Seuil.
 - Saussure, Ferdinand de (1916/1983). *Course in General Linguistics*. Duckworth.
 - Culler, Jonathan (1975). *Structuralist Poetics: Structuralism, Linguistics and the Study of Literature*. Routledge & Kegan Paul.

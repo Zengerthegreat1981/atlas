@@ -4,6 +4,7 @@ id: "HST-0101"
 type: "مفهوم"
 part: "historiography"
 level: "متقدم"
+quality: "unverified"
 title: "Anachronism in Historical Writing"
 en: "Anachronism in Historical Writing"
 crumb: "Historiography ← Specialized Concepts ← Anachronism in Historical Writing"
@@ -36,7 +37,7 @@ In late antiquity and the Hellenistic world, grammarians and Alexandrian philolo
 ## Historiographical Evolution and Modern Critique
 
 The recognition of anachronism as a fundamental methodological error developed through Renaissance humanism and early modern historical criticism:
-- **Philological exposure of forgery**: In 1440, Lorenzo Valla famously exposed the *Donation of Constantine* as an later (traditionally eighth-century) forgery by arguing that its linguistic Latinity, administrative titles, and legal references could not have originated in the fourth-century court of Emperor Constantine.
+- **Philological exposure of forgery**: In 1440, Lorenzo Valla famously exposed the *Donation of Constantine* as a later (traditionally eighth-century) forgery by arguing that its linguistic Latinity, administrative titles, and legal references could not have originated in the fourth-century court of Emperor Constantine.
 - **Historicist revolution**: The rise of nineteenth-century historicism (*Historismus*) established that every historical era possesses its own distinct values, mental structures, and institutional forms.
 - **The "Sin of Sins"**: Twentieth-century Annales historians, notably Lucien Febvre in *The Problem of Unbelief in the Sixteenth Century* (1942), defined anachronism as the ultimate historiographical sin (*le péché des péchés*)—warning historians against imputing modern concepts such as atheism, secularism, or human rights to premodern actors whose mental universe precluded such categories.
 

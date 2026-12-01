@@ -4,6 +4,7 @@ id: SOC-14409
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "World-Systems Sociology"
 en: World-Systems Sociology
 crumb: Sociology ← World-Systems Sociology

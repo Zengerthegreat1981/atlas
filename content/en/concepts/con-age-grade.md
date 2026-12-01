@@ -4,6 +4,7 @@ id: "ANT-13160"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Age Grades"
 en: "Age Grades"
 crumb: "Anthropology ← Age Grades"

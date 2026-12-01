@@ -3,6 +3,7 @@ slug: "thk-skocpol"
 id: "THK-8628"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Theda Skocpol"
 en: "Theda Skocpol"
 crumb: "Sociology ← Thinkers ← Theda Skocpol"
@@ -25,7 +26,7 @@ An American sociologist, one of the founders of the new "comparative historical 
 
 ## The Central Idea
 
-In *States and Social Revolutions* (1979), Skocpol presented a rigorous systematic comparative analysis of three great revolutions (the French of 1789, the Russian of 1917, the Chinese of 1949), criticizing earlier theories that explained revolutions either by the ideological will of revolutionary actors or by abstract economic deprivation alone. She argued instead for a "structural" approach focusing on two combined factors: (1) the collapse of the old state apparatus's ability to continue, often under the pressure of an international military or financial crisis that weakens central control; and (2) independent rural peasant uprisings that exploit this power vacuum. She stressed that successful revolutions were not the product of a tightly controlled prior revolutionary plan by an ideological leadership, but the result of a complex structural interaction between the crisis of the state and the popular uprising, often independent of it in its early stages.
+In *States and Social Revolutions* (1979), Skocpol presented a rigorous systematic comparative analysis of three great revolutions (the French from 1787 through the early 1800s, the Russian from 1917 through the 1930s, and the Chinese from 1911 through the 1960s), criticizing earlier theories that explained revolutions either by the ideological will of revolutionary actors or by abstract economic deprivation alone. She argued instead for a "structural" approach focusing on two combined factors: (1) the collapse of the old state apparatus's ability to continue, often under the pressure of an international military or financial crisis that weakens central control; and (2) independent rural peasant uprisings that exploit this power vacuum. She stressed that successful revolutions were not the product of a tightly controlled prior revolutionary plan by an ideological leadership, but the result of a complex structural interaction between the crisis of the state and the popular uprising, often independent of it in its early stages.
 
 ## Historical Context
 

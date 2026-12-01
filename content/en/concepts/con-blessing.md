@@ -4,6 +4,7 @@ id: "ANT-13175"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Blessing"
 en: "Blessing"
 crumb: "Anthropology ← Blessing"
@@ -38,7 +39,7 @@ Blessing remains a vivid part of contemporary life. Religious leaders bless crow
 
 ## Sources
 
-- James George Frazer, *The Golden Bough: A Study in Magic and Religion*, 1890.
+- James George Frazer, *The Golden Bough: A Study in Comparative Religion*, 1890.
 - Émile Durkheim, *The Elementary Forms of Religious Life*, 1912.
 - Marcel Mauss, *The Gift: The Form and Reason for Exchange in Archaic Societies*, 1925.
 - J. L. Austin, *How to Do Things with Words*, 1962.

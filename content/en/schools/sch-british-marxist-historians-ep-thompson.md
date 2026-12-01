@@ -7,6 +7,7 @@ section: 18
 historical_period: "1950–1990"
 country: "Britain"
 level: "متقدم"
+quality: "unverified"
 title: "British Marxist Historians and E. P. Thompson"
 en: "British Marxist Historians and E. P. Thompson"
 crumb: "Historiography ← Schools ← British Marxist Historians and E. P. Thompson"
@@ -29,7 +30,7 @@ The British Marxist Historians Group (originally the Historians' Group of the Co
 
 The Soviet Union's armed suppression of the Hungarian Revolution of 1956 precipitated a profound moral and intellectual crisis within the group. E. P. Thompson, John Saville, and Christopher Hill broke decisively with the Communist Party, protesting the stifling of inner-party democracy and the subordination of historical scholarship to Soviet orthodoxy. 
 
-Following their departure, Thompson and Saville founded the independent socialist journal *The Reasoner* (later *The New Reasoner*), which merged in 1960 with the *Universities and Left Review* to establish the *New Left Review*. This intellectual rebellion gave birth to "Socialist Humanism"—a Marxist tendency that insisted on conscious human agency, moral choice, and cultural traditions, rejecting mechanical economic determinism and crude base-superstructure models.
+Thompson and Saville founded *The Reasoner* while still in the party, then launched the independent socialist journal *The New Reasoner* after their departure; the latter merged in 1960 with the *Universities and Left Review* to establish the *New Left Review*. This intellectual rebellion gave birth to "Socialist Humanism"—a Marxist tendency that insisted on conscious human agency, moral choice, and cultural traditions, rejecting mechanical economic determinism and crude base-superstructure models.
 
 ## The Making of the English Working Class
 

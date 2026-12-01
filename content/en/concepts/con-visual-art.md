@@ -4,6 +4,7 @@ id: "ANT-13224"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Visual Art"
 en: "Visual Art"
 crumb: "Anthropology ← Visual Art"

@@ -5,6 +5,7 @@ type: "دراسة وبحث"
 part: "sociology"
 sociological_tradition: "marxian-conflict"
 level: "متقدم"
+quality: "unverified"
 title: "In Search of Respect: Selling Crack in El Barrio"
 en: "In Search of Respect: Selling Crack in El Barrio"
 crumb: "Sociology ← Studies ← Bourgois's Study of the Crack Trade"
@@ -25,7 +26,7 @@ A long-term ethnographic study by the anthropologist Philippe Bourgois, who live
 
 ## Method and Content
 
-Bourgois and his family lived in the neighborhood for several years in the late 1980s, and he spent time daily with a group of Puerto Rican crack dealers and their families. He documented how the violent informal economy of drug selling, despite its grave risks, represents an alternative form of "entrepreneurship" that gives these young men a sense of "respect" and masculine dignity of which they were deprived in the formal legal labor market available to them: low-paid, low-status service jobs that require daily submission they feel humiliates their manhood. Linking political economy to the analysis of culture, he argued that historical structures of racial and economic discrimination (the closing of New York's factories, racial discrimination in hiring) produce conditions that make the violent drug economy an understandable choice within a very limited range of options.
+Bourgois and his family lived for five years next to a crack house in East Harlem from the mid-1980s through the early 1990s, and he spent time with Puerto Rican crack dealers and their families. He documented how the violent informal economy of drug selling, despite its grave risks, represents an alternative form of "entrepreneurship" that gives these young men a sense of "respect" and masculine dignity of which they were deprived in the formal legal labor market available to them: low-paid, low-status service jobs that require daily submission they feel humiliates their manhood. Linking political economy to the analysis of culture, he argued that historical structures of racial and economic discrimination (the closing of New York's factories, racial discrimination in hiring) produce conditions that make the violent drug economy an understandable choice within a very limited range of options.
 
 ## Impact
 

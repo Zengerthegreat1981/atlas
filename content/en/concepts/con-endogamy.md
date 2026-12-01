@@ -4,6 +4,7 @@ id: "ANT-13195"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Endogamy"
 en: "Endogamy"
 crumb: "Anthropology ← Endogamy"

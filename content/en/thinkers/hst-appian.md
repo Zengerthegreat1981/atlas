@@ -4,6 +4,7 @@ id: "HST-0031"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Appian of Alexandria"
 en: "Appian of Alexandria"
 crumb: "Historiography ← Appian of Alexandria"
@@ -39,7 +40,7 @@ To provide coherent narratives of each conquered territory, he dedicated individ
 - Sicily and the other islands (Book 5)
 - Spain (*Iberike*, Book 6)
 - The Hannibalic War (*Annibaike*, Book 7) and African campaigns (*Libyke*, Book 8)
-- Macedonia and Illyria (Books 9–10)
+- Macedonia, with an Illyrian appendix (Book 9), and Greece and Asia (Book 10)
 - The Syrian and Mithridatic wars (Books 11–12)
 - The Roman Civil Wars (Books 13–17)
 - The Egyptian (Ptolemaic) books, then the *Hekatontaetia* (the century 146–44 BCE), and the Dacian and Arabian books (Books 18–24; largely lost)
@@ -58,6 +59,6 @@ While modern historians note occasional chronological compression, geographical 
 
 ## Sources
 
-- Appian. *Roman History*. Translated by Horace White, 4 vols., Loeb Classical Library, Harvard University Press, 1912–1913.
+- Appian. *Roman History*. Translated by Horace White, 4 vols., Loeb Classical Library, W. Heinemann and Macmillan, 1912–1913.
 - Appian. *The Civil Wars*. Translated with an introduction by John Carter, Penguin Classics, 1996.
 - Gowing, Alain M. *The Triumviral Narratives of Appian and Cassius Dio*. University of Michigan Press, 1992.

@@ -4,6 +4,7 @@ id: "ANT-13030"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Raw and the Cooked"
 en: "The Raw and the Cooked"
 crumb: "Anthropology ← Works ← The Raw and the Cooked"

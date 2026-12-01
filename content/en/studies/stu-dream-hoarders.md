@@ -4,6 +4,7 @@ id: SOC-14477
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Dream Hoarders
 en: Dream Hoarders
 crumb: Sociology ← Dream Hoarders

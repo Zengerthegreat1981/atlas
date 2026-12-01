@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "applied-specialized"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Charles Booth"
 en: "Charles Booth"
 dates: "Britain · 1840–1916"
@@ -26,7 +27,7 @@ A British businessman and social researcher (1840–1916), pioneer of the compre
 
 ## What He Contributed
 
-- **The comprehensive London survey**: Funding his own project, Booth directed a survey of poverty, industry and religious life in London over more than a decade, relying heavily on information about families with school-age children,, and published its results in the series *Life and Labour of the People in London* (17 volumes, 1889–1903).
+- **The comprehensive London survey**: Funding his own project, Booth directed a survey of poverty, industry and religious life in London over more than a decade, relying heavily on information about families with school-age children, and published its results in the series *Life and Labour of the People in London* (17 volumes, 1889–1903).
 - **The eight-class classification of the population, and poverty**: He classified the people of London into eight socio-economic categories according to level of income and job stability, and concluded that roughly 30% of Londoners lived in poverty, a proportion that shocked Victorian public opinion, which had imagined poverty to be less widespread and more connected to individual moral failing than to structural conditions.
 - **Poverty maps**: He produced precise colored maps showing the geographic distribution of poverty street by street in London, a visual tool that anticipated the later urban social mapping of the Chicago school.
 

@@ -4,6 +4,7 @@ id: "ANT-13161"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Age Sets"
 en: "Age Sets"
 crumb: "Anthropology ← Age Sets"
@@ -26,7 +27,7 @@ An influential early account is E. E. Evans-Pritchard's description of Nuer age-
 
 Paul Spencer's *The Maasai of Matapato* (1988) gave the fullest account of a living age-set system. Among the Maasai, boys are circumcised in groups, becoming *ilmurran* (often written *moran*), or warriors, who live apart, guard the herds, and defend the community. After a decade or more as warriors, the whole set is promoted together to junior elderhood, and later to senior elderhood, while a new set of warriors takes its place. Promotion is a collective ritual, and the rivalry between successive sets — each eager to prove itself braver than the last — is a motor of social life.
 
-The comparative literature consolidated these findings in the 1970s and 1980s. P. T. W. Baxter and Uri Almagor's edited volume *Age, Generation and Time* (1978) compared age organisation across Africa, and Bernardo Bernardi's *Age Class Systems* (1985) offered a systematic typology, distinguishing age sets (cohorts) from age grades (stages) and from generation sets, in which membership depends on genealogical generation (typically one's father's set) rather than on age.
+The comparative literature consolidated these findings in the 1970s and 1980s. P. T. W. Baxter and Uri Almagor's edited volume *Age, Generation and Time* (1978) compared age organisation across East Africa, and Bernardo Bernardi's *Age Class Systems* (1985) offered a systematic typology, distinguishing age sets (cohorts) from age grades (stages) and from generation sets, in which membership depends on genealogical generation (typically one's father's set) rather than on age.
 
 ## Key Debates and Dimensions
 

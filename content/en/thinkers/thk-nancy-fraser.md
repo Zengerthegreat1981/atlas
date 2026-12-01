@@ -3,6 +3,7 @@ slug: "thk-nancy-fraser"
 id: "THK-6443"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Nancy Fraser"
 en: "Nancy Fraser"
 crumb: "Sociology ← Thinkers ← Nancy Fraser"
@@ -36,7 +37,7 @@ In "Contradictions of Capital and Care" (2016, building on her 2013 essays), Fra
 
 ## Major Works
 
-Besides "Contradictions of Capital and Care" (2016), her pivotal works include *Scales of Justice* (2008); *Fortunes of Feminism* (2013); *Redistribution or Recognition? A Political-Philosophical Exchange* (with Axel Honneth, 2003); her essay "A Triple Movement?" (2013), which adds to Polanyi's "double movement" of marketization and social protection a third force, emancipation, and applies the scheme to the contemporary crisis; and her later book *Cannibal Capitalism* (2022), which extended the analysis of structural contradictions to include, besides the crisis of care, a simultaneous ecological crisis and a political-democratic crisis.
+Besides "Contradictions of Capital and Care" (2016), her pivotal works include *Scales of Justice* (2008); *Fortunes of Feminism* (2013); *Redistribution or Recognition? A Political-Philosophical Exchange* (with Axel Honneth, 2003); her essay "A Triple Movement?" (2013), which adds to Polanyi's "double movement" of marketization and social protection a third force, emancipation, and applies the scheme to the contemporary crisis; and her later book *Cannibal Capitalism: How Our System Is Devouring Democracy, Care, and the Planet—and What We Can Do About It* (Verso, 2022), which extended the analysis of structural contradictions to include, besides the crisis of care, a simultaneous ecological crisis and a political-democratic crisis.
 
 ## Influence and Criticism
 
@@ -52,4 +53,4 @@ At the New School Fraser has held the title of Henry A. and Louise Loeb Professo
 - Fraser, Nancy, and Axel Honneth. *Redistribution or Recognition? A Political-Philosophical Exchange*. Verso, 2003.
 - Fraser, Nancy. *Scales of Justice: Reimagining Political Space in a Globalizing World*. Columbia University Press, 2008.
 - Fraser, Nancy. "A Triple Movement? Parsing the Politics of Crisis after Polanyi." *New Left Review*, no. 81, 2013, pp. 119–132.
-- Fraser, Nancy. *Cannibal Capitalism: How Our System Is Devouring Democracy, Care, and the Planet*. Verso, 2022.
+- Fraser, Nancy. *Cannibal Capitalism: How Our System Is Devouring Democracy, Care, and the Planet—and What We Can Do About It*. Verso, 2022.

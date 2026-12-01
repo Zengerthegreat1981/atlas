@@ -7,6 +7,7 @@ section: 18
 historical_period: "1960–1980"
 country: "France"
 level: "متقدم"
+quality: "unverified"
 title: "Annales and Aggregate Social History"
 en: "Annales and Aggregate Social History"
 crumb: "Historiography ← Schools ← Annales and Aggregate Social History"

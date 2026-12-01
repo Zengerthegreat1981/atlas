@@ -4,6 +4,7 @@ id: "ANT-13141"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Savage Mind"
 en: "The Savage Mind"
 crumb: "Lévi-Strauss · Classification & Logic"
@@ -109,5 +110,5 @@ Lévi-Strauss treats totemism as a way of classifying: natural species stand for
 - Lévi-Strauss, Claude. *The Savage Mind* (*La Pensée sauvage*). University of Chicago Press, 1966. Original French edition, Plon, 1962.
 - Lévi-Strauss, Claude. *Totemism*. Translated by Rodney Needham. Beacon Press, 1963.
 - Leach, Edmund. *Lévi-Strauss*. Fontana, 1970.
-- Rose, Deborah Bird. *Dingo Makes Us Human: Life and Land in an Australian Aboriginal Culture*. Cambridge University Press, 1992.
+- Rose, Deborah Bird. *Dingo Makes Us Human: Life and Land in an Aboriginal Australian Culture*. Cambridge University Press, 1992.
 - Rose, Deborah Bird. "Participation." *e-flux Journal*, no. 121 (October 2021).

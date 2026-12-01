@@ -4,6 +4,7 @@ id: "CON-3146"
 type: "مفهوم"
 part: "anthropology"
 level: "متوسط"
+quality: "unverified"
 title: "Matter Out of Place"
 en: "Matter Out of Place"
 crumb: "Anthropology ← Concepts ← Matter Out of Place"
@@ -26,6 +27,8 @@ Douglas argues that "dirt" is not an intrinsic property inherent in a thing in i
 ## Application to Food Taboos
 
 Douglas applied this framework to the analysis of food taboos in the Biblical Book of Leviticus (such as the prohibition of pork and certain sea creatures). She proposed that the forbidden animals are often those that do not clearly fit the expected natural classification categories of the cultural system concerned (for example, a land animal that does not chew the cud although it has cloven hooves). Such animals become classificatorily "anomalous" and therefore symbolically dangerous, requiring prohibition.
+
+Douglas later withdrew this explanation of the dietary laws: in the preface to the 2002 Routledge Classics edition of *Purity and Danger* she called it a major mistake, and proposed instead that the dietary laws model the body and the altar upon one another.
 
 ## Impact
 

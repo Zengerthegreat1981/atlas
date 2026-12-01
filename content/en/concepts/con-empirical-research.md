@@ -4,6 +4,7 @@ id: SOC-14251
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Empirical Research
 en: Empirical Research
 crumb: Sociology ← Empirical Research

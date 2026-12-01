@@ -4,6 +4,7 @@ id: "ANT-13185"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Craft Specialization"
 en: "Craft Specialization"
 crumb: "Anthropology ← Craft Specialization"

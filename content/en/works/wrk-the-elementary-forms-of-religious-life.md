@@ -4,6 +4,7 @@ id: SOC-14309
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: The Elementary Forms of Religious Life
 en: The Elementary Forms of Religious Life
 crumb: Sociology ← The Elementary Forms of Religious Life

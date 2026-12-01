@@ -4,6 +4,7 @@ id: "ANT-13213"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Aristocracy"
 en: "Aristocracy"
 crumb: "Anthropology ← Aristocracy"

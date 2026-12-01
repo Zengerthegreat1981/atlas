@@ -4,6 +4,7 @@ id: "ANT-13292"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Social Networks"
 en: "Social Networks"
 crumb: "Anthropology ← Social Networks"

@@ -4,6 +4,7 @@ id: SOC-14201
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Institution
 en: Institution
 crumb: Sociology ← Institution

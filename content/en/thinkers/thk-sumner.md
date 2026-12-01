@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "classical-positivist"
 sociological_paradigm: "macro"
 level: "متقدم"
+quality: "unverified"
 title: "William Graham Sumner"
 en: "William Graham Sumner"
 dates: "United States · 1840–1910"
@@ -27,7 +28,7 @@ An American sociologist and economist (1840–1910), a professor at Yale Univers
 ## Contributions
 
 - **Social Darwinism**: In *What Social Classes Owe to Each Other* (1883), he argued that natural competition over scarce resources is an inevitable social law, and that any government intervention to protect the "weaker" from its results (social welfare) obstructs social natural selection and harms society in the long run.
-- **Folkways and mores**: In *Folkways* (1907), he distinguished between "folkways," spontaneous, unintended customs that arise from the collective repetition of behavior without conscious planning, and "mores," customs that have acquired binding moral force and whose violators are socially punished.
+- **Folkways and mores**: In *Folkways* (1906), he distinguished between "folkways," spontaneous, unintended customs that arise from the collective repetition of behavior without conscious planning, and "mores," customs that have acquired binding moral force and whose violators are socially punished.
 - **Ethnocentrism**: He introduced this term into English-language sociology (it had been used earlier by the Austrian sociologist Ludwig Gumplowicz) in *Folkways*; it became a basic concept in sociology and anthropology, to describe the tendency to evaluate other cultures by the standards of one's own culture and to regard it as a universal measure.
 
 ## Further Context
@@ -47,7 +48,7 @@ Sumner taught at Yale from 1872 and offered one of the first university sociolog
 ## Major Works
 
 - *What Social Classes Owe to Each Other* (1883).
-- *Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals* (1907).
+- *Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals* (1906).
 - *The Science of Society* (4 vols., 1927, with Albert G. Keller).
 
 ## Sources

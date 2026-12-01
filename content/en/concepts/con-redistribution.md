@@ -4,6 +4,7 @@ id: "ANT-13105"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Redistribution"
 en: "Redistribution"
 crumb: "Anthropology ← Redistribution"
@@ -30,7 +31,7 @@ The anthropology of redistribution grew out of the study of chiefdoms. Elman Ser
 
 ## Key Debates and Dimensions
 
-A central debate concerns whether redistribution benefits the community or the chief. Service and Sahlins tended to see it as a public service: the chief pooled resources, stored them against famine, and funded communal projects. Critics, drawing on Marxist anthropology, argued that redistribution was a mechanism of exploitation: the chief took more than he gave, and the ideology of generosity disguised the extraction of surplus. Ethnographic evidence supports both views: redistribution can be a genuine form of insurance against scarcity, and it can be a way for elites to accumulate wealth and power. A second debate concerns the relationship between redistribution and the state. Is the modern welfare state a continuation of chiefly redistribution, or something new? Some argue that taxation and public spending are redistribution on a vast scale, governed by democratic politics rather than by chiefly authority; others argue that the logic is the same — collection at the centre, allocation by authority — and that the welfare state is best understood as the latest form of an ancient pattern. A third debate concerns the conditions under which redistribution breaks down: when the centre takes too much, gives too little, or distributes unfairly, people may withdraw, rebel, or turn to markets and reciprocity instead. The legitimacy of the centre depends on the perceived fairness of the flow.
+A central debate concerns whether redistribution benefits the community or the chief. Service emphasized the public functions of chiefly redistribution. Sahlins also considered its benefits, while recognizing that chiefs could retain wealth and that chiefly generosity could obscure dependence. Critics, drawing on Marxist anthropology, argued that redistribution was a mechanism of exploitation: the chief took more than he gave, and the ideology of generosity disguised the extraction of surplus. Ethnographic evidence supports both views: redistribution can be a genuine form of insurance against scarcity, and it can be a way for elites to accumulate wealth and power. A second debate concerns the relationship between redistribution and the state. Is the modern welfare state a continuation of chiefly redistribution, or something new? Some argue that taxation and public spending are redistribution on a vast scale, governed by democratic politics rather than by chiefly authority; others argue that the logic is the same — collection at the centre, allocation by authority — and that the welfare state is best understood as the latest form of an ancient pattern. A third debate concerns the conditions under which redistribution breaks down: when the centre takes too much, gives too little, or distributes unfairly, people may withdraw, rebel, or turn to markets and reciprocity instead. The legitimacy of the centre depends on the perceived fairness of the flow.
 
 ## Contemporary Relevance and Critique
 

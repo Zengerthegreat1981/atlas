@@ -4,6 +4,7 @@ id: "HST-0005"
 type: "مفكر"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Plutarch"
 en: "Plutarch"
 crumb: "Historiography ← Plutarch"
@@ -43,7 +44,7 @@ While the political historian recounts grand military movements, public treaties
 
 ## The *Parallel Lives* and Comparative Analysis
 
-The surviving *Parallel Lives* comprise 22 pairs of biographies (each pairing a Greek figure with a Roman counterpart of similar career type), plus four standalone lives (Artaxerxes II, Aratus of Sicyon, Galba, and Otho). Most pairs conclude with a formal comparative essay (*synkrisis*) that systematically evaluates the merits and defects of both subjects:
+The surviving *Parallel Lives* comprise 22 pairs of biographies (mostly pairing a Greek figure with a Roman counterpart of similar career type; one compares two Spartan kings with two Roman brothers), plus four standalone lives (Artaxerxes II, Aratus of Sicyon, Galba, and Otho). Most pairs conclude with a formal comparative essay (*synkrisis*) that systematically evaluates the merits and defects of both subjects:
 - **Founders and Lawgivers**: Theseus and Romulus; Lycurgus of Sparta and Numa Pompilius.
 - **Imperial Conquerors**: Alexander the Great and Julius Caesar.
 - **Orators and Statesmen**: Demosthenes and Cicero.

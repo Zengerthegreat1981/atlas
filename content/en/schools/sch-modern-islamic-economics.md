@@ -4,6 +4,7 @@ id: "SCH-13244"
 type: "مدرسة"
 part: "political-economy"
 level: "متقدم"
+quality: "unverified"
 title: "Modern Islamic Economics"
 en: "Modern Islamic Economics"
 crumb: "Political Economy ← Schools ← Modern Islamic Economics"
@@ -41,7 +42,7 @@ The current faces criticism from both within and outside. From within, a questio
 
 ## Islamic banking as an applied arm
 
-The theoretical propositions of this current became actual financial institutions from the mid-1970s, with the founding of Dubai Islamic Bank (1975) and the Islamic Development Bank (1975), followed by the spread of Islamic banks throughout the Islamic world and beyond. In theory, these banks replace the fixed interest rate with contracts of profit-and-loss sharing (mudaraba, musharaka) or deferred-sale contracts (murabaha, ijara), in an attempt to translate the theoretical prohibition of riba into practical financing tools that can compete with the conventional banking system in efficiency and liquidity.
+The theoretical propositions of this current became actual financial institutions from the mid-1970s, with the founding of Dubai Islamic Bank (1975) and the Islamic Development Bank (1975), followed by the spread of Islamic banks throughout the Islamic world and beyond. In theory, these banks replace the fixed interest rate with contracts of profit-and-loss sharing (mudaraba, musharaka), deferred-sale contracts (murabaha), or leasing contracts (ijara), in an attempt to translate the theoretical prohibition of riba into practical financing tools that can compete with the conventional banking system in efficiency and liquidity.
 
 ## Zakat as a redistributive instrument rather than voluntary charity
 

@@ -4,6 +4,7 @@ id: "ANT-13273"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Writing Culture: The Poetics and Politics of Ethnography"
 en: "Writing Culture"
 crumb: "Anthropology ← Works ← Writing Culture"

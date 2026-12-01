@@ -4,6 +4,7 @@ id: "SOC-14212"
 type: "مفهوم"
 part: sociology
 level: "متوسط"
+quality: "unverified"
 title: "Deviance: Breaking the Rules, and Who Gets to Say So"
 en: "Deviance"
 crumb: "Sociology ← Deviance"

@@ -4,6 +4,7 @@ id: STU-0023
 type: دراسة
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: Thai Market Ethnography
 en: Thai Market Ethnography – Ethnographies of Exchange, Gender, and Urban Economics
 ar: الإثنوغرافيا السوقية التايلاندية - دراسات التبادل والنوع والاقتصاديات الحضرية

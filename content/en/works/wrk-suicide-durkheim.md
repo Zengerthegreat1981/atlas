@@ -6,6 +6,7 @@ register: "academic"
 part: "sociology"
 sociological_tradition: "classical-positivist"
 level: "متقدم"
+quality: "unverified"
 title: "Suicide: A Study in Sociology"
 en: "Suicide: A Study in Sociology"
 crumb: "Sociology ← Works ← Suicide (Durkheim)"
@@ -48,7 +49,7 @@ This work became a reference methodological model for quantitative empirical soc
 
 In his analysis Durkheim used the concept of "social solidarity" as the deepest variable explaining the variation in suicide rates: the more cohesive and integrated the group (religious, family, occupational), the stronger the psychological and social protection it provided its members against individual despair, and the more this solidarity weakened or exceeded its healthy limits (as in excessive altruistic suicide), the more fragile the individual became before individual existential crises. This idea connects the book with the analysis of mechanical and organic solidarity in his earlier *The Division of Labour in Society* (1893).
 
-Durkheim devoted an important methodological chapter to distinguishing his sociological explanation from the psychological, biological and climatic explanations competing at the time, refuting each one in detail statistically. He showed, for example, that suicide rates are not consistently related to temperatures or seasons, as some earlier climatic theories had suggested, but to the rhythm of social activity across the year, thereby supporting the precedence of the social explanation over any alternative individual or natural one.
+Durkheim devoted an important methodological chapter to distinguishing his sociological explanation from the psychological, biological and climatic explanations competing at the time, refuting each one in detail statistically. He argued, for example, that the seasonal variation in suicide rates could not be explained by temperature alone, and associated it instead with the changing rhythm of social activity across the year.
 
 ## Definition, Argument by Elimination and Later Responses
 

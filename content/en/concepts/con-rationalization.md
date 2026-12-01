@@ -4,6 +4,7 @@ id: SOC-14230
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Rationalization
 en: Rationalization
 crumb: Sociology ← Rationalization

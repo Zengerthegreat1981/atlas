@@ -1,0 +1,20 @@
+con-cosmology: ok [https://press.uchicago.edu/ucp/books/book/chicago/B/bo9826233.html, https://openlibrary.org/works/OL11315681W, https://bibbase.org/network/publication/castro-cosmologicaldeixisandamerindianperspectivism-1998, https://archive.org/details/mythofeternalret1954elia, https://archive.org/details/natureculturegen0000unse, https://en.wikipedia.org/wiki/Dreamtime] | disagreement: the Open Library page shows a Penguin 1986 edition, so it does not confirm the Harper and Row 1969 imprint (badge present)
+con-craft: ok [https://en.wikipedia.org/wiki/V._Gordon_Childe] | disagreement: page does state Man Makes Himself 1936, though logged as unopened; badge still needed for the other items
+con-credit: ok [https://en.wikipedia.org/wiki/The_Great_Transformation_(book), https://en.wikipedia.org/wiki/The_Gift_(essay)] | note: cited web.archive.org copy refused by fetch tool and not retried there; the live article was opened later for the debt check; Great Transformation 1944 edition had no subtitle per page (left)
+con-cultivation: ok [https://archive.org/details/agriculturalinvo00geer] | note: record reads "The Process of Ecological Change", page has "Processes"; not changed, badge present
+con-cultural-capital: ok [https://en.wikipedia.org/wiki/Distinction_(book)]
+con-cultural-heritage: ok [https://en.wikipedia.org/wiki/World_Heritage_Convention] (1972 adoption only)
+con-cultural-imperialism: ok [https://en.wikipedia.org/wiki/Cultural_imperialism] | disagreement: page also gives Schiller 1976, Tomlinson 1991 and Said 1993
+con-cultural-pluralism: ok [https://en.wikipedia.org/wiki/Horace_Kallen]
+con-cultural-preservation: ok [https://en.wikipedia.org/wiki/World_Heritage_Convention] (1972 only)
+con-cultural-relativism-boas: ok [https://en.wikipedia.org/wiki/Cultural_relativism]
+con-cultural-resistance: ok [https://en.wikipedia.org/wiki/Weapons_of_the_Weak, https://en.wikipedia.org/wiki/Subculture:_The_Meaning_of_Style]
+con-culture-nature: ok [https://en.wikipedia.org/wiki/We_Have_Never_Been_Modern, https://en.wikipedia.org/wiki/The_Raw_and_the_Cooked, https://press.uchicago.edu/ucp/books/book/chicago/B/bo9826233.html, https://archive.org/details/natureculturegen0000unse]
+con-currency: ok [https://en.wikipedia.org/wiki/Paul_Bohannan] (Tiv work and spheres of exchange only; 1959 article unconfirmed, badge present)
+con-curse: ok [https://en.wikipedia.org/wiki/The_Golden_Bough] 1890 subtitle fix and later subtitle supported
+con-custom: ok [https://en.wikipedia.org/wiki/Ancient_Law] | disagreement: page supports 1861 and John Murray only, not the status-to-contract formula
+con-dance: ok [https://api.crossref.org/works?query.bibliographic=Kaeppler+Dance+in+Anthropological+Perspective&filter=from-pub-date:1978,until-pub-date:1978&rows=3&select=title,author,container-title,volume,page,issued,DOI] Kaeppler 1978 vol 7 confirmed; other entries unconfirmed, badge present
+con-debt: corrected Cunnison translation subtitle to "Forms and Functions of Exchange in Archaic Societies" [https://en.wikipedia.org/wiki/The_Gift_(essay), https://openlibrary.org/books/OL13684064M/The_Gift] also opened [https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years]; 1954 Cohen and West imprint still unconfirmed (badge present)
+con-decolonial-data-sovereignty: corrected CARE history: 2018 Gaborone workshop, released 2019 (was "developed" in 2019) [https://datascience.codata.org/articles/10.5334/dsj-2020-043] | disagreement: first review accepted 2019 as development year
+con-democracy-direct: ok [https://en.wikipedia.org/wiki/The_Social_Contract]
+con-democracy: ok [https://www.zonebooks.org/books/102-society-against-the-state-essays-in-political-anthropology] | disagreement: page shows 1987 (paperback)

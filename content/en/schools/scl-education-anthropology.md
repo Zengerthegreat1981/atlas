@@ -4,6 +4,7 @@ id: "ANT-13283"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Educational Anthropology"
 en: "Educational Anthropology"
 crumb: "Anthropology ← Schools ← Educational Anthropology"

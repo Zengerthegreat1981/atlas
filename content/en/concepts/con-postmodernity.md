@@ -4,6 +4,7 @@ id: "ANT-13339"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Postmodernity"
 en: "Postmodernity"
 crumb: "Anthropology ← Postmodernity"

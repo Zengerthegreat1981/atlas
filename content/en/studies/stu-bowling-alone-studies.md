@@ -4,6 +4,7 @@ id: SOC-14470
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Bowling Alone Studies
 en: Bowling Alone Studies
 crumb: Sociology ← Bowling Alone Studies
@@ -20,7 +21,7 @@ Americans were bowling in large numbers in the 1990s — and joining bowling lea
 
 ## The Researcher and the Question
 
-Robert D. Putnam, professor of public policy at Harvard University, had spent the 1970s and 1980s studying Italian regional government, work that produced Making Democracy Work (1993) and the concept of social capital: the networks, norms of reciprocity and trust that arise from connections among people and that make collective action possible. Returning to the United States, he asked whether the same resource was in decline at home. The question was prompted by a simple observation from the bowling industry: league bowling, a classic form of sociable, organised leisure, had collapsed even as the total number of bowlers rose.
+Robert D. Putnam, professor of public policy at Harvard University, had spent the 1970s and 1980s studying Italian regional government, work that produced Making Democracy Work (1993) and applied the existing concept of social capital: the networks, norms of reciprocity and trust that arise from connections among people and that make collective action possible. Returning to the United States, he asked whether the same resource was in decline at home. The question was prompted by a simple observation from the bowling industry: league bowling, a classic form of sociable, organised leisure, had collapsed even as the total number of bowlers rose.
 
 The 1995 essay "Bowling Alone: America's Declining Social Capital," published in the Journal of Democracy, set out the thesis in brief. The 2000 book expanded it into a much longer study drawing on the General Social Survey, the Roper Social and Political Trends data, the DDB Needham Life Style surveys, and membership records from dozens of organisations.
 

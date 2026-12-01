@@ -4,6 +4,7 @@ id: "CON-12629"
 type: "مفهوم"
 part: "anthropology"
 level: "متقدم"
+quality: "unverified"
 title: "Kinship Theory"
 en: "Kinship Theory"
 crumb: "Anthropology ← Concepts ← Kinship Theory"
@@ -82,7 +83,7 @@ In diasporas and migrant communities, people have redefined their kinship system
 
 - Morgan, Lewis Henry. *Systems of Consanguinity and Affinity of the Human Family*. Smithsonian Institution, 1871.
 - Lévi-Strauss, Claude. *The Elementary Structures of Kinship*. Beacon Press, 1969.
-- Schneider, David M. *A Critique of the Study of Kinship*. University of Chicago Press, 1984.
+- Schneider, David M. *A Critique of the Study of Kinship*. University of Michigan Press, 1984.
 - Leach, Edmund R. *Pul Eliya, a Village in Ceylon: A Study of Land Tenure and Kinship*. Cambridge University Press, 1961.
 - Barth, Fredrik. *Models of Social Organization*. Royal Anthropological Institute Occasional Paper No. 23, 1966.
 - Carsten, Janet. *After Kinship*. Cambridge University Press, 2004.

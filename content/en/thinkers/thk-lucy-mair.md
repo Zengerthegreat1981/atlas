@@ -4,6 +4,7 @@ id: "ANT-13078"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Lucy Mair"
 en: "Lucy Mair"
 crumb: "Anthropology ← British Social Anthropology ← Lucy Mair"

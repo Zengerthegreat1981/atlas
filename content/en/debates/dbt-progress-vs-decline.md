@@ -4,6 +4,7 @@ id: SOC-14505
 type: جدل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Progress versus Decline
 en: Progress versus Decline
 crumb: Sociology ← Progress versus Decline
@@ -43,6 +44,6 @@ The debate survives in new language. Development economists argue over whether g
 - Émile Durkheim, *The Division of Labour in Society*, 1893.
 - Oswald Spengler, *The Decline of the West*, 1918.
 - Daniel Bell, *The Coming of Post-Industrial Society: A Venture in Social Forecasting*, 1973.
-- Ulrich Beck, *Risk Society: Towards a New Modernity*, 1986.
+- Ulrich Beck, *Risk Society: Towards a New Modernity*, 1992 (German *Risikogesellschaft*, 1986).
 - Robert A. Nisbet, *History of the Idea of Progress*, 1980.
 - Robert D. Putnam, *Bowling Alone: The Collapse and Revival of American Community*, 2000.

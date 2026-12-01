@@ -4,6 +4,7 @@ id: "THK-7101"
 type: "مفكر"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 language_family: "Semitic"
 linguistic_level: "syntax"
 cultural_origin: "islamic-arabic"
@@ -45,7 +46,7 @@ Sibawayh emerged in the middle of the second century AH, in Basra, which was the
 
 ## His Death and the Debate over His Biography
 
-Accounts differ on the year of Sibawayh's death and its cause. Sources give dates ranging from the 170s to the early 190s AH; 180 AH / 796 CE is the commonly cited figure, and he is said to have died young after returning to Fars. Narratives are also related about a debate between him and al-Kisai at the court of Caliph Harun al-Rashid, known as the "Zunburiyya question." According to the well-known account, Sibawayh lost the debate because the audience favored al-Kisai, after which he returned to Persia dejected and died shortly afterward. Modern scholars have questioned the details of this account, but it is a standard part of his biography in classical sources, such as the *Tabaqat al-Nahwiyyin wa-al-Lughawiyyin* of al-Zubaydi and the *Wafayat al-A'yan* of Ibn Khallikan.
+Accounts differ on the year of Sibawayh's death and its cause. Sources give dates ranging from the 170s to the early 190s AH; 180 AH / 796 CE is the commonly cited figure, and he is said to have died young after returning to Fars. Narratives are also related about a debate between him and al-Kisai at the Baghdad court of the vizier Yahya ibn Khalid al-Barmaki, in the reign of Caliph Harun al-Rashid, known as the "Zunburiyya question." According to the well-known account, Sibawayh lost the debate because the audience favored al-Kisai, after which he returned to Persia dejected and died shortly afterward. Modern scholars have questioned the details of this account, but it is a standard part of his biography in classical sources, such as the *Tabaqat al-Nahwiyyin wa-al-Lughawiyyin* of al-Zubaydi and the *Wafayat al-A'yan* of Ibn Khallikan.
 
 ## Relation to the Islamic Arabic Heritage
 

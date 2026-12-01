@@ -4,6 +4,7 @@ id: SOC-14485
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Urban Villagers
 en: Urban Villagers
 crumb: Sociology ← Urban Villagers

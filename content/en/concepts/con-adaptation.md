@@ -4,6 +4,7 @@ id: "ANT-13023"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Adaptation"
 en: "Adaptation"
 crumb: "Anthropology ← Concepts ← Adaptation"

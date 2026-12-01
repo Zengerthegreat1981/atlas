@@ -4,6 +4,7 @@ id: "ANT-13263"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Stathis Gourgouris"
 en: "Stathis Gourgouris"
 crumb: "Anthropology ← Stathis Gourgouris"

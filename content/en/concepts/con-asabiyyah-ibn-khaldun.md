@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "classical-positivist"
 sociological_paradigm: "macro"
 level: "متقدم"
+quality: "unverified"
 title: "Asabiyyah (Ibn Khaldun)"
 en: "Asabiyyah (Ibn Khaldun)"
 crumb: "Sociology ← Concepts ← Khaldunian Asabiyyah"
@@ -27,7 +28,7 @@ Ibn Khaldun defined asabiyyah as a collective feeling of belonging and solidarit
 
 ## Historical Context
 
-Ibn Khaldun formulated this concept in his famous *Muqaddimah*, which he wrote in 1377 at the Qal'at Ibn Salama in Algeria. He drew on his direct observation of the history of the successive states of the Islamic Maghreb (the Almoravids, Almohads and Marinids), and on his wide personal experience of political and diplomatic work at several courts in al-Andalus and North Africa. This enabled him to observe the mechanisms of the rise and decline of states at a closeness rare among the thinkers of his age.
+Ibn Khaldun formulated this concept in his famous *Muqaddimah*, which he wrote in 1377 at the Qal'at Ibn Salama in Algeria. He drew on the history of the successive states of the Islamic Maghreb (the Almoravids, Almohads and Marinids, of which he observed only the last at first hand), and on his wide personal experience of political and diplomatic work at several courts in al-Andalus and North Africa. This enabled him to observe the mechanisms of the rise and decline of states at a closeness rare among the thinkers of his age.
 
 ## Relation to the Arab-Islamic Heritage
 

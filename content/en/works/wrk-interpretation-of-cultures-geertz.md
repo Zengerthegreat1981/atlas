@@ -4,6 +4,7 @@ id: "WRK-2113"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Interpretation of Cultures: Selected Essays"
 en: "The Interpretation of Cultures"
 crumb: "Geertz · Thick Description"
@@ -35,7 +36,7 @@ Geertz's central argument challenges behaviorist and structuralist anthropology:
 
 Essays on the concept of culture and the evolution of mind argue that human biology and culture developed together, so that there is no finished human nature that exists before cultural form. Geertz, following Max Weber, describes man as an animal suspended in webs of significance he himself has spun, and culture as those webs. In "Religion as a Cultural System" he defines culture as "a system of inherited conceptions expressed in symbolic forms by means of which men communicate, perpetuate, and develop their knowledge about and attitudes toward life." Culture is public and shared—it consists of symbols, meanings, and interpretations that are socially distributed and transmitted. The anthropologist's task is to interpret these symbols and meanings, much as a literary critic interprets a text. This requires "thick description"—detailed, nuanced narration that reveals multiple layers of meaning and the interpretive processes through which actors make sense of events.
 
-Geertz argues against the idea that anthropology produces universal laws (a natural science aspiration). Instead, anthropology produces increasingly refined interpretations of particular cultural systems. The goal is not explanation in the scientific sense but understanding (Verstehen)—grasping how meanings are organized in particular cultural contexts. This represents a fundamental epistemological shift: from seeking universal regularities to seeking culturally particular intelligibilities.
+Geertz argues against the idea that anthropology produces universal laws (a natural science aspiration). Instead, anthropology produces increasingly refined interpretations of particular cultural systems. The goal is interpretive understanding (Verstehen), which Geertz treats as a form of scientific analysis—grasping how meanings are organized in particular cultural contexts. This represents a fundamental epistemological shift: from seeking universal regularities to seeking culturally particular intelligibilities.
 
 ## Key Concepts Introduced
 

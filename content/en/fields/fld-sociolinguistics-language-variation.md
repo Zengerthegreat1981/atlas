@@ -4,6 +4,7 @@ id: "LNG-30004"
 type: "مجال"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 title: "Sociolinguistics and Language Variation"
 en: "Sociolinguistics and Language Variation"
 crumb: "Linguistics ← Fields ← Sociolinguistics and Language Variation"
@@ -72,7 +73,7 @@ Variation is not error, and nonstandard speech is not lazy speech. Correlations 
 
 - William Labov, *The Social Stratification of English in New York City* (1966).
 - William Labov, *Language in the Inner City: Studies in the Black English Vernacular* (1972).
-- Peter Trudgill, *Sociolinguistics: An Introduction to Language and Society* (1974; later editions).
+- Peter Trudgill, *Sociolinguistics: An Introduction* (1974; later editions titled *Sociolinguistics: An Introduction to Language and Society*).
 - Ronald Wardhaugh, *An Introduction to Sociolinguistics* (1986; later editions).
 - Penelope Eckert and John Rickford (eds.), *Style and Sociolinguistic Variation* (2001).
 - Sarah Thomason and Terrence Kaufman, *Language Contact, Creolization, and Genetic Linguistics* (1988).

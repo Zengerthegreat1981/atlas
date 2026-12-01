@@ -4,6 +4,7 @@ id: "CON-12676"
 type: "مفهوم"
 part: "historiography"
 level: "متوسط"
+quality: "unverified"
 title: "Historical Objectivity"
 en: "Historical Objectivity"
 crumb: "Historiography ← Concepts ← Historical Objectivity"
@@ -29,7 +30,7 @@ Throughout the late nineteenth and early twentieth centuries, this model was wid
 
 ## The Relativist Challenge: "That Noble Dream"
 
-During the interwar period, American progressive and pragmatist historians began to interrogate the premise of absolute historical objectivity. In his 1931 presidential address to the American Historical Association, Carl Becker proclaimed that historical facts cannot be separated from the observer, describing history as an act of personal memory ("Everyman His Own Historian"). In 1935, Charles A. Beard challenged the Rankean paradigm directly in his essay "That Noble Dream," arguing that no historian can completely shed their social, national, and economic conditioning. For Beard, any act of historical synthesis is an "act of faith" (as in his 1934 address "Written History as an Act of Faith") that necessarily reflects a contemporary perspective.
+During the interwar period, American progressive and pragmatist historians began to interrogate the premise of absolute historical objectivity. In his 1931 presidential address to the American Historical Association, Carl Becker proclaimed that historical facts cannot be separated from the observer, describing history as an act of personal memory ("Everyman His Own Historian"). In 1935, Charles A. Beard challenged the Rankean paradigm directly in his essay "That Noble Dream," arguing that no historian can completely shed their social, national, and economic conditioning. For Beard, any act of historical synthesis is an "act of faith" (as in his December 1933 presidential address "Written History as an Act of Faith", published in 1934) that necessarily reflects a contemporary perspective.
 
 In his comprehensive study *That Noble Dream: The "Objectivity Question" and the American Historical Profession* (1988), Peter Novick traced how the ideal of objectivity shifted across the twentieth century from an unquestioned scientific dogma to a contested professional myth, destabilized by two world wars, political ideologies, and social movements.
 

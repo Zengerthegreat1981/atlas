@@ -4,6 +4,7 @@ id: "ANT-13204"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Divorce"
 en: "Divorce"
 crumb: "Anthropology ← Divorce"

@@ -4,6 +4,7 @@ id: "ANT-13153"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Matrimonial Alliances"
 en: "Matrimonial Alliances"
 crumb: "Anthropology ← Matrimonial Alliances"

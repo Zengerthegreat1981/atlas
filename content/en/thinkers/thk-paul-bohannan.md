@@ -4,6 +4,7 @@ id: "ANT-13075"
 type: "مفكر"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Paul Bohannan"
 en: "Paul Bohannan"
 crumb: "Anthropology ← Economic Anthropology ← Paul Bohannan"

@@ -4,6 +4,7 @@ id: "SCH-1132"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Digital Anthropology"
 en: "Digital Anthropology"
 crumb: "Anthropology ← Schools ← Digital Anthropology"

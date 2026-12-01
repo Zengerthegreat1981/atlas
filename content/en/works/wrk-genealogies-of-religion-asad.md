@@ -4,6 +4,7 @@ id: "WRK-9304"
 type: "عمل / كتاب"
 part: anthropology
 level: "متقدم"
+quality: "unverified"
 title: "Genealogies of Religion"
 en: "Genealogies of Religion: Discipline and Reasons of Power in Christianity and Islam"
 crumb: "Anthropology ← Works ← Genealogies of Religion"

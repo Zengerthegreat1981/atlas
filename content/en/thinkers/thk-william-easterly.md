@@ -4,6 +4,7 @@ id: "THK-20515"
 type: "مفكر"
 part: "political-economy"
 level: "متوسط"
+quality: "unverified"
 title: "William Easterly"
 en: "William Easterly"
 crumb: "Political Economy ← Thinkers ← William Easterly"
@@ -24,7 +25,7 @@ gaps: []
 ---
 # William Easterly
 
-**William Easterly** is an American economist who spent many years as a researcher at the World Bank before becoming one of the leading academic critics of the effectiveness of traditional foreign aid, and a professor at New York University. He is known for a direct, polemical style in confronting what he regards as excessive optimism, unsupported by evidence, among theorists of the "big push" in development.
+**William Easterly** is an American economist who spent many years as a researcher at the World Bank before becoming one of the leading academic critics of the effectiveness of traditional foreign aid, and professor emeritus at New York University. He is known for a direct, polemical style in confronting what he regards as excessive optimism, unsupported by evidence, among theorists of the "big push" in development.
 
 ## From inside the World Bank to a critic of it
 

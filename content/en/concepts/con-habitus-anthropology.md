@@ -4,6 +4,7 @@ id: CON-18152
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Habitus
 en: Habitus
 crumb: Sociology ← Habitus

@@ -4,6 +4,7 @@ id: "SCH-4201"
 type: "مدرسة"
 part: "linguistics"
 level: "متوسط"
+quality: "unverified"
 linguistic_level: "historical-comparative"
 cultural_origin: "anglo-european"
 title: "Historical-Comparative Linguistics"
@@ -39,7 +40,7 @@ This method established historical-comparative linguistics as a rigorous, method
 
 ## The Stammbaum Metaphor
 
-In the 1860s the German linguist August Schleicher developed the most famous conceptual model for representing relationships among related languages: the "family tree" (Stammbaumtheorie). It depicts a single parent language (such as Proto-Indo-European) gradually branching into daughter languages through successive splits, modeled on the evolutionary framework of Darwin, which had been published in the same period. Despite the great organizing usefulness of this metaphor, it was later criticized (notably by Johannes Schmidt in his "wave theory" (Wellentheorie), 1872) for failing to account for the continuing linguistic contact between geographically neighboring languages even after they had diverged, something the model of sharp tree-like splitting does not allow.
+In the 1850s and 1860s the German linguist August Schleicher developed the most famous conceptual model for representing relationships among related languages: the "family tree" (Stammbaumtheorie). It depicts a single parent language (such as Proto-Indo-European) gradually branching into daughter languages through successive splits. His first tree diagram appeared in 1853, before Darwin's *On the Origin of Species* (1859); in 1863 he explicitly related linguistics to Darwin's theory. Despite the great organizing usefulness of this metaphor, it was later criticized (notably by Johannes Schmidt in his "wave theory" (Wellentheorie), 1872) for failing to account for the continuing linguistic contact between geographically neighboring languages even after they had diverged, something the model of sharp tree-like splitting does not allow.
 
 ## The Neogrammarian Hypothesis
 

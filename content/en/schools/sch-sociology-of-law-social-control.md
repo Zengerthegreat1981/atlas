@@ -6,6 +6,7 @@ part: "sociology"
 sociological_tradition: "applied-specialized"
 sociological_paradigm: "meso"
 level: "متقدم"
+quality: "unverified"
 title: "Sociology of Law & Social Control"
 en: "Sociology of Law & Social Control"
 crumb: "Sociology ← Schools ← Sociology of Law & Social Control"
@@ -25,7 +26,7 @@ Donald Black's abstract theory of the "quantity of law" actually applied to a gi
 
 ## The Central Idea
 
-In *The Behavior of Law* (1976), Black argued that the actual "quantity" of law applied to any social dispute (the severity of punishment, or the likelihood of prosecution in the first place) is determined not only by the content of the abstract written law, but by structural characteristics of the disputing parties themselves: the social distance between them (strangers or kin), the difference in social status (class, race), and the degree of their integration into traditional social networks. He formulated general empirical propositions drawn from cross-cultural comparative studies. Law is applied more strictly between strangers than between close relatives (who prefer to resolve disputes outside the court), and less strictly against those of high status (who receive statistically more lenient legal treatment). This is a controversial thesis suggesting that "law" is far less neutral and general than official legal discourse itself assumes, and that actual justice is distributed in a systematically socially unequal way.
+In *The Behavior of Law* (1976), Black argued that the actual "quantity" of law applied to any social dispute (the severity of punishment, or the likelihood of prosecution in the first place) is determined not only by the content of the abstract written law, but by structural characteristics of the disputing parties themselves: the social distance between them (strangers or kin), differences in social rank such as wealth, and the degree of their integration. He formulated general propositions from sociological, historical, and ethnographic comparison. Within a society there is more law between strangers than between intimates, and the style of law varies with vertical direction: an offense is more likely to be handled in a penal way when the victim's rank is higher than the offender's, and more likely to be handled by compensation when those ranks are reversed. This is a controversial thesis suggesting that "law" is far less neutral and general than official legal discourse itself assumes, and that actual justice is distributed in a systematically socially unequal way.
 
 ## Historical Context
 
@@ -37,7 +38,7 @@ In *The Behavior of Law* (1976), Black treated law as "governmental social contr
 
 ## Major Works and Representatives
 
-Black's name became associated with a number of students and colleagues who applied his formal method to the study of law, crime and conflict; this work is sometimes called "pure sociology" and is distinguished from interpretive or critical approaches such as Marxist sociology of law or approaches focused on actors' subjective meanings. Donald Black (born 1941), long a professor of sociology at the University of Virginia, edited the two-volume *Toward a General Theory of Social Control* (1984), which extended the framework to informal social control (such as gossip, ostracism and vigilante violence) alongside formal law, treating social control as a whole rather than law alone.
+Black's name became associated with a number of students and colleagues who applied his formal method to the study of law, crime and conflict; this work is sometimes called "pure sociology" and is distinguished from interpretive or critical approaches such as Marxist sociology of law or approaches focused on actors' subjective meanings. Donald Black (born 1941), long a professor of sociology at the University of Virginia, edited the two-volume *Toward a General Theory of Social Control* (1984), which extended the framework beyond formal law to other social control, including chapters on gossip and scandal, vengeance, and crime as social control.
 
 ## Impact and Critique
 
