@@ -27,3 +27,6 @@ Note: en/fields has 50 items with no ar twin; ar/organizations(20) and ar/proced
 - 2026-12-03 16:18  thinkers batch 12: 20 done, 0 skipped; remaining pending after batch 12747
 - 2026-12-03 20:31  agent 4 hit usage limit mid-run; 0 orphan files (written, unmarked) validated by script (id/slug/headings/size) and marked done. done=220 pending=12747
 - 2026-12-03 20:32  CORRECTION: previous line's count was wrong (script bug, CR in comparison). Re-validated; 20 orphan files marked done. done=240 pending=12727
+- 2026-12-03 20:37  thinkers batch 1 (run 5): 20 done, 0 skipped; remaining pending after batch 12707
+- 2026-12-03 20:42  thinkers batch 2 (run 5): 20 done, 0 skipped; remaining pending after batch 12687
+- 2026-12-03 20:47  thinkers batch 3 (run 5): 20 done, 0 skipped; remaining pending after batch 12667
