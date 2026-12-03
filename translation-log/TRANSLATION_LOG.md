@@ -30,3 +30,6 @@ Note: en/fields has 50 items with no ar twin; ar/organizations(20) and ar/proced
 - 2026-12-03 20:37  thinkers batch 1 (run 5): 20 done, 0 skipped; remaining pending after batch 12707
 - 2026-12-03 20:42  thinkers batch 2 (run 5): 20 done, 0 skipped; remaining pending after batch 12687
 - 2026-12-03 20:47  thinkers batch 3 (run 5): 20 done, 0 skipped; remaining pending after batch 12667
+- 2026-12-03 20:52  thinkers batch 1 (run 6): 20 done, 0 skipped; remaining pending after batch 12647
+- 2026-12-03 20:57  thinkers batch 2 (run 6): 20 done, 0 skipped; remaining pending after batch 12627
+- 2026-12-03 21:01  thinkers batch 3 (run 6): 20 done, 0 skipped; remaining pending after batch 12607
