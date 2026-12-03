@@ -20,3 +20,4 @@ Note: en/fields has 50 items with no ar twin; ar/organizations(20) and ar/proced
 - 2026-12-03 15:47  orchestrator check: 100 thinkers verified (id/slug match on spot check); 12,867 pending. Note: agent 1 used 5 parallel sub-agents; subsequent agents told to translate directly.
 - 2026-12-03 15:53  thinkers batch 6: 20 done, 0 skipped; remaining pending after batch 12847
 - 2026-12-03 15:55  thinkers batch 7 (partial, 9 files): 9 done, 0 skipped; remaining pending after batch 12838
+- 2026-12-03 15:58  thinkers batch 8 (partial, 11 files): 11 done, 0 skipped; remaining pending after batch 12827
