@@ -21,3 +21,4 @@ Note: en/fields has 50 items with no ar twin; ar/organizations(20) and ar/proced
 - 2026-12-03 15:53  thinkers batch 6: 20 done, 0 skipped; remaining pending after batch 12847
 - 2026-12-03 15:55  thinkers batch 7 (partial, 9 files): 9 done, 0 skipped; remaining pending after batch 12838
 - 2026-12-03 15:58  thinkers batch 8 (partial, 11 files): 11 done, 0 skipped; remaining pending after batch 12827
+- 2026-12-03 16:03  thinkers batch 9 (final of run, 20 files): 20 done, 0 skipped; remaining pending after batch 12807
