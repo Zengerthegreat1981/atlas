@@ -1,0 +1,19 @@
+﻿# Translation Log (Arabic -> English parity)
+Started: 2026-12-03 (setup 14:10). Work dir: C:\Users\zenge\atlas-work (local clone; not pushed - gh not logged in).
+
+Goal: every Arabic item in content/ar/<folder>/<path>.md gets an English twin at content/en/<folder>/<path>.md
+(same id, slug, links, structure, same story), so counts match per folder.
+
+Source of truth for status: translation-log/manifest.csv (folder, path, status = pending | done | skipped).
+Per-folder counts: translation-log/summary.txt (initial snapshot).
+
+Initial gap: 12,967 Arabic items have no English twin (thinkers 3,777; concepts 2,515; works 1,396; schools 1,242 ...).
+Note: en/fields has 50 items with no ar twin; ar/organizations(20) and ar/procedures(3) have no en folder yet.
+
+## Run history
+- 2026-12-03 14:10  manifest built, 0 translated.
+- 2026-12-03 15:46  thinkers batch 1: 20 done, 0 skipped; remaining pending after batch 12947
+- 2026-12-03 15:46  thinkers batch 2: 20 done, 0 skipped; remaining pending after batch 12927
+- 2026-12-03 15:46  thinkers batch 3: 20 done, 0 skipped; remaining pending after batch 12907
+- 2026-12-03 15:46  thinkers batch 4: 20 done, 0 skipped; remaining pending after batch 12887
+- 2026-12-03 15:46  thinkers batch 5: 20 done, 0 skipped; remaining pending after batch 12867
