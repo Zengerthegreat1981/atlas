@@ -1,0 +1,4 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Anisomycin,,tec-anisomycin,إنجليزي فقط,technique,psychiatry,"Post-Traumatic Stress Disorder: Diagnosis, Management and Treatment (2nd ed.)",95,Protein-synthesis inhibitor used in memory research indexed here
+2,Cutoff Behavioral Criteria,,proc-cutoff-behavioral-criteria,إنجليزي فقط,procedure,psychiatry,"Post-Traumatic Stress Disorder: Diagnosis, Management and Treatment (2nd ed.)",90,Animal-model classification of PTSD-like responses
+3,FKBP5,,con-fkbp5,إنجليزي فقط,concept,psychiatry,"Post-Traumatic Stress Disorder: Diagnosis, Management and Treatment (2nd ed.)",77,"FK506 binding protein 5 gene, indexed with PTSD genetics"

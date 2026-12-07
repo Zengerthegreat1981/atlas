@@ -1,0 +1,9 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Barclay Classroom Assessment System,,ins-barclay-classroom-assessment-system,إنجليزي فقط,instrument,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",202,
+2,Behavioural Rating Scales,,ins-behavioural-rating-scales,إنجليزي فقط,instrument,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",144,
+3,British Ability Scale,,ins-british-ability-scale,إنجليزي فقط,instrument,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf","68, 199",
+4,Burt Test,,ins-burt-test,إنجليزي فقط,instrument,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",9,
+5,Differential Aptitude Test,,ins-differential-aptitude-test,إنجليزي فقط,instrument,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",24-25,
+6,Edumetrics,,con-edumetrics,إنجليزي فقط,concept,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",126,
+7,Exploratory Factor Analysis,,con-exploratory-factor-analysis,إنجليزي فقط,concept,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",118-119,
+8,Extrinsic Test Bias,,con-extrinsic-test-bias,إنجليزي فقط,concept,psychology,"Modern Psychometrics Rust John Golombok Susan - Rust, John,Golombok, Susan.pdf",101-103,

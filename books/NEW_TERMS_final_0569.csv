@@ -1,0 +1,5 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Behavioral/Externalizing Dysfunction,,ins-behavioral-externalizing-dysfunction,إنجليزي فقط,instrument,psychology,Minnesota Multiphasic Personality Inventory (Administrator),36,MMPI-2-RF Higher-Order scale (BXD)
+2,Emotional/Internalizing Dysfunction,,ins-emotional-internalizing-dysfunction,إنجليزي فقط,instrument,psychology,Minnesota Multiphasic Personality Inventory (Administrator),36,MMPI-2-RF Higher-Order scale (EID)
+3,Thought Dysfunction,,ins-thought-dysfunction,إنجليزي فقط,instrument,psychology,Minnesota Multiphasic Personality Inventory (Administrator),36,MMPI-2-RF Higher-Order scale (THD)
+4,Y. S. Ben-Porath,,thk-y-s-ben-porath,إنجليزي فقط,thinker,psychology,Minnesota Multiphasic Personality Inventory (Administrator),26,Co-developer of MMPI-2-RF

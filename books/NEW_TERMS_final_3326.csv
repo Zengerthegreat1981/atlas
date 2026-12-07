@@ -1,0 +1,22 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,A-B Design,,tec-a-b-design,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,197,Simplest single-subject design comparing a baseline phase with an intervention phase.
+2,A-B-A Design,,tec-a-b-a-design,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,200,Single-subject design adding a return-to-baseline phase to test intervention effects.
+3,Assertive Discipline,,tec-assertive-discipline,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,443,Classroom management program by Lee Canter stressing clear rules and consequences.
+4,Attributional Retraining,,tec-attributional-retraining,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,335,Cognitive intervention changing students' explanations of failure toward effort.
+5,B-A-B Design,,tec-b-a-b-design,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,202,Single-subject design beginning with treatment then withdrawing and reinstating it.
+6,Battelle Developmental Inventory,,ins-battelle-developmental-inventory,إنجليزي فقط,instrument,psychology,Behavior Management: Positive Applications for Teachers,100,Developmental screening and assessment battery for young children.
+7,Behavior Assessment System for Children,,ins-behavior-assessment-system-for-children,إنجليزي فقط,instrument,psychology,Behavior Management: Positive Applications for Teachers,233,Rating scale system assessing child and adolescent behavior.
+8,Behavior Genetics,,con-behavior-genetics,إنجليزي فقط,concept,psychology,Behavior Management: Positive Applications for Teachers,429,Study of genetic and environmental influences on behavior.
+9,Behavior Intervention Plan,,tec-behavior-intervention-plan,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,48,Written school plan of strategies to address a student's problem behavior based on functional assessment.
+10,Behavioral Contracts,,tec-behavioral-contracts,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,293,Written agreement specifying behaviors and the reinforcers earned.
+11,Gestural Prompts,,tec-gestural-prompts,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,26,Pointing or motions used to cue the correct response.
+12,Intrinsic Reinforcers,,con-intrinsic-reinforcers,إنجليزي فقط,concept,psychology,Behavior Management: Positive Applications for Teachers,32,Reinforcers arising from the activity itself.
+13,Lesch-Nyhan Syndrome,,syn-lesch-nyhan-syndrome,إنجليزي فقط,syndrome,psychiatry,Behavior Management: Positive Applications for Teachers,437,Genetic disorder associated with self-injurious behavior.
+14,Modeling Prompts,,tec-modeling-prompts,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,26,Demonstration by the teacher used to prompt a response.
+15,Quasi-Experimental Designs,,tec-quasi-experimental-designs,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,217,Research designs comparing groups without random assignment.
+16,Relaxation Training,,tec-relaxation-training,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,332,Teaching muscle relaxation and breathing to reduce tension.
+17,Scale for Assessing Emotional Disturbance,,ins-scale-for-assessing-emotional-disturbance,إنجليزي فقط,instrument,psychology,Behavior Management: Positive Applications for Teachers,462,Rating scale used to identify students with emotional disturbance in schools.
+18,Self-Control Training,,tec-self-control-training,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,34,Teaching children to regulate behavior through monitoring and self-reinforcement.
+19,Sensory Reinforcement,,con-sensory-reinforcement,إنجليزي فقط,concept,psychology,Behavior Management: Positive Applications for Teachers,436,Reinforcement based on pleasant sensory experiences.
+20,Tangible Reinforcers,,con-tangible-reinforcers,إنجليزي فقط,concept,psychology,Behavior Management: Positive Applications for Teachers,252,Concrete items such as stickers or toys used as reinforcers.
+21,Token System,,tec-token-system,إنجليزي فقط,technique,psychology,Behavior Management: Positive Applications for Teachers,362,Classroom system awarding tokens exchanged for reinforcers.

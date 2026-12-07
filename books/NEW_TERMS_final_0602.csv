@@ -1,0 +1,22 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Anaesthetic-Schizoid Subtype,,con-anaesthetic-schizoid-subtype,إنجليزي فقط,concept,psychiatry,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",87,indexed as schizoid-anaesthetics
+2,Anal Character,,con-anal-character,إنجليزي فقط,concept,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",311,
+3,Autistic Objects,,con-autistic-objects,إنجليزي فقط,concept,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",398,
+4,Borderline Interpersonal Relations Scale,,ins-borderline-interpersonal-relations-scale,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",412,Rorschach
+5,Concept of the Object Scale,,ins-concept-of-the-object-scale,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",409,Rorschach
+6,Confusional Objects,,con-confusional-objects,إنجليزي فقط,concept,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",399,
+7,Defense Mechanism Inventory,,ins-defense-mechanism-inventory,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",347,
+8,Ego Impairment Index,,ins-ego-impairment-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",123,Rorschach
+9,Egocentricity Index,,ins-egocentricity-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",148,Rorschach
+10,Intellectualization Index,,ins-intellectualization-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",379,Rorschach
+11,Mutuality of Autonomy Scale,,ins-mutuality-of-autonomy-scale,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",177,Rorschach
+12,Object Representation Inventory,,ins-object-representation-inventory,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",412,
+13,Obsessive Style Index,,ins-obsessive-style-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",320,Rorschach
+14,Preoccupation with Danger Index,,ins-preoccupation-with-danger-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",68,Rorschach
+15,Rorschach Defense Scales,,ins-rorschach-defense-scales,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",179,
+16,Schizoid-Affective Rating Scale,,ins-schizoid-affective-rating-scale,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",91,
+17,Schizophrenia Index,,ins-schizophrenia-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",49,Rorschach
+18,Symbiotic Phenomena Content Scale,,ins-symbiotic-phenomena-content-scale,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",178,Rorschach
+19,Thought Disorder Index,,ins-thought-disorder-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",117,Rorschach
+20,Trauma Content Index,,ins-trauma-content-index,إنجليزي فقط,instrument,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",184,Rorschach
+21,Visual Backward Masking,,proc-visual-backward-masking,إنجليزي فقط,procedure,psychology,"Rorschach Assessment of the Personality Disorders (Huprich, ed.)",123,schizotypy research

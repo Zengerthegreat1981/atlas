@@ -1,0 +1,12 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Anamnesis,,con-anamnesis,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",195,Hillman; remembering in dream work
+2,Dayworld,,con-dayworld,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",9,Hillman; waking-world perspective versus underworld
+3,Eidolon,,con-eidolon,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",45,Hillman; dream image as shade/image
+4,Epistrophe,,con-epistrophe,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",4,Hillman; reversion of dream image to its source
+5,Initial Dream,,con-initial-dream,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",228,Jungian initial dream in therapy
+6,Literalism,,con-literalism,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",95,Hillman; literal reading of images
+7,Nightworld,,con-nightworld,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",13,Hillman; dream realm as underworld
+8,Objective Level Interpretation,,tec-objective-level-interpretation,إنجليزي فقط,technique,psychology,"The dream and the underworld - Hillman, James",98,Jungian reading of dream persons as real persons
+9,Oppositionalism,,con-oppositionalism,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",74,Hillman critique of opposites thinking
+10,Subjective Level Interpretation,,tec-subjective-level-interpretation,إنجليزي فقط,technique,psychology,"The dream and the underworld - Hillman, James",97,Jungian reading of dream persons as aspects of dreamer
+11,Upperworld,,con-upperworld,إنجليزي فقط,concept,psychology,"The dream and the underworld - Hillman, James",9,Hillman; conscious daylight world

@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,American Association for Emergency Psychiatry,,org-american-association-for-emergency-psychiatry,إنجليزي فقط,organization,psychiatry,"Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.)",22,AAEP
+2,Crisis Triage Rating Scale,,ins-crisis-triage-rating-scale,إنجليزي فقط,instrument,psychiatry,"Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.)",56,CTRS
+3,Mental Health Triage Scale,,ins-mental-health-triage-scale,إنجليزي فقط,instrument,psychiatry,"Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.)",56,MHTS
+4,National Triage Scale,,ins-national-triage-scale,إنجليزي فقط,instrument,psychiatry,"Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.)",56,NTS
+5,Transnosological Syndromes,,con-transnosological-syndromes,إنجليزي فقط,concept,psychiatry,"Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.)",115,Agitation across diagnoses

@@ -1,0 +1,6 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,American Association of Directors of Psychiatric Residency Training,,org-american-association-of-directors-of-psychiatric-residency-training,إنجليزي فقط,organization,psychiatry,"Learning Supportive Psychotherapy, 2nd ed. (Winston, Rosenthal, and Roberts)",165,AADPRT
+2,Lending Ego,,tec-lending-ego,إنجليزي فقط,technique,psychiatry,"Learning Supportive Psychotherapy, 2nd ed. (Winston, Rosenthal, and Roberts)",64,Supportive psychotherapy technique
+3,Menninger Psychotherapy Research Project,,stu-menninger-psychotherapy-research-project,إنجليزي فقط,study,psychology,"Learning Supportive Psychotherapy, 2nd ed. (Winston, Rosenthal, and Roberts)",172,Outcome study cited for supportive-expressive treatment
+4,Psychodynamically Oriented Supportive Therapy,,tec-psychodynamically-oriented-supportive-therapy,إنجليزي فقط,technique,psychiatry,"Learning Supportive Psychotherapy, 2nd ed. (Winston, Rosenthal, and Roberts)",3,POST
+5,Triangle of Person,,con-triangle-of-person,إنجليزي فقط,concept,psychology,"Learning Supportive Psychotherapy, 2nd ed. (Winston, Rosenthal, and Roberts)",36,Malan triangle paired with the triangle of conflict

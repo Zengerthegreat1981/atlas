@@ -1,0 +1,7 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Abandonment/Instability Schema,,con-abandonment-instability-schema,إنجليزي فقط,concept,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),200,Young early maladaptive schema
+2,Communicative Attunement,,con-communicative-attunement,إنجليزي فقط,concept,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),41,
+3,Hypercriticalness Schema,,con-hypercriticalness-schema,إنجليزي فقط,concept,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),201,Young early maladaptive schema
+4,Mistrust/Abuse Schema,,con-mistrust-abuse-schema,إنجليزي فقط,concept,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),200,Young early maladaptive schema
+5,Schema Therapy Institute,,org-schema-therapy-institute,إنجليزي فقط,organization,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),204,
+6,Therapeutic Relationship-Focused Cognitive Behavioral Therapy,,tec-therapeutic-relationship-focused-cbt,إنجليزي فقط,technique,psychology,Therapeutic Relationship-Focused Cognitive Behavioral Therapy (Wenzel),255,Wenzel's TRF-CBT

@@ -1,0 +1,8 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Affective Valence Hypothesis,,con-affective-valence-hypothesis,إنجليزي فقط,concept,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",183,Frontal EEG asymmetry tracks positive versus negative affect
+2,Frontal EEG Asymmetry,,ins-frontal-eeg-asymmetry,إنجليزي فقط,instrument,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",182,Relative left-right frontal alpha as an affect and motivation measure
+3,Intracortical Inhibition,,tec-intracortical-inhibition,إنجليزي فقط,technique,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",243,Paired-pulse TMS measure of GABA-mediated motor cortex inhibition
+4,Intracortical Facilitation,,tec-intracortical-facilitation,إنجليزي فقط,technique,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",243,Paired-pulse TMS measure of motor cortex facilitation
+5,Transcallosal Inhibition,,tec-transcallosal-inhibition,إنجليزي فقط,technique,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",246,TMS index of inhibition across the corpus callosum
+6,Social-Evaluative Threat,,con-social-evaluative-threat,إنجليزي فقط,concept,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",37,Threat of negative social judgment; potent cortisol elicitor
+7,Prepulse Inhibition,,con-prepulse-inhibition,إنجليزي فقط,concept,psychology,"Methods in Social Neuroscience (Eddie Harmon-Jones and Jennifer S. Beer, eds.)",106,A weak lead stimulus reduces the startle response

@@ -1,0 +1,11 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Bedtime Pass Program,,tec-bedtime-pass-program,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",410,
+2,Functional Analysis Screening Tool,,ins-functional-analysis-screening-tool,إنجليزي فقط,instrument,psychology,"Handbook of Applied Behavior Analysis, Second Edition",195,FAST
+3,General-Case Programming,,tec-general-case-programming,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",262,
+4,Good Productivity Game,,tec-good-productivity-game,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",247,Classroom game in the Good Behavior Game family
+5,Interview-Informed Synthesized Contingency Analysis,,tec-interview-informed-synthesized-contingency-analysis,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",227,IISCA
+6,Morningside Model of Generative Instruction,,tec-morningside-model-of-generative-instruction,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",454,Not the Morningside Rehabilitation Status Scale
+7,Natural Environment Training,,tec-natural-environment-training,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",392,NET
+8,Organizational Behavior Management,,sch-organizational-behavior-management,إنجليزي فقط,school,psychology,"Handbook of Applied Behavior Analysis, Second Edition",545,"OBM; entry header has no page, nearby performance-management pages"
+9,Performance Diagnostic Checklist,,ins-performance-diagnostic-checklist,إنجليزي فقط,instrument,psychology,"Handbook of Applied Behavior Analysis, Second Edition",546,Also Human Services and Safety versions in the same entry
+10,Self-Regulated Strategy Development,,tec-self-regulated-strategy-development,إنجليزي فقط,technique,psychology,"Handbook of Applied Behavior Analysis, Second Edition",261,SRSD

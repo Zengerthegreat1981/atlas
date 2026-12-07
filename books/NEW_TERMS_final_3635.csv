@@ -1,0 +1,37 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Axiom of Invariance,,con-axiom-of-invariance,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",326,Psychometrics
+2,Bivariate Information Methods,,tec-bivariate-information-methods,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",256,Psychometrics
+3,Bradley-Terry-Luce Model,,con-bradley-terry-luce-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",428,Psychometrics
+4,Coefficient of Generalizability,,con-coefficient-of-generalizability,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",106,Psychometrics
+5,Coefficient Omega,,con-coefficient-omega,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",89,Psychometrics
+6,Common Factor Parameterization,,con-common-factor-parameterization,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",259,Psychometrics
+7,Content-Parallel Forms,,con-content-parallel-forms,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",72,Psychometrics
+8,Coombs Preference Model,,con-coombs-preference-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",426,Psychometrics
+9,Cronbach Generalizability Theory,,con-cronbach-generalizability-theory,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",104,Psychometrics
+10,Differential Test Functioning,,con-differential-test-functioning,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",334,Distinct from differential item functioning
+11,Doublet Factor,,con-doublet-factor,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",180,Psychometrics
+12,Factorial Congruence,,con-factorial-congruence,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",195,Psychometrics
+13,Formula Score Information Function,,con-formula-score-information-function,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",298,Psychometrics
+14,Generalizability Study,,stu-generalizability-study,إنجليزي فقط,study,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",104,Psychometrics
+15,Horizontal Equating,,tec-horizontal-equating,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",356,Psychometrics
+16,Independent Clusters Model,,con-independent-clusters-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",174,Psychometrics
+17,Item Bundles,,con-item-bundles,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",27,Psychometrics
+18,Item Calibration,,proc-item-calibration,إنجليزي فقط,procedure,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",267,Psychometrics
+19,Item Factor Analysis,,tec-item-factor-analysis,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",246,Psychometrics
+20,Item Remainder Score,,con-item-remainder-score,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",232,Psychometrics
+21,Item-Parallel Tests,,con-item-parallel-tests,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",350,Psychometrics
+22,Kuder-Richardson Formula 21,,con-kuder-richardson-formula-21,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",97,Distinct from formula 20
+23,Nonuniform Differential Item Functioning,,con-nonuniform-differential-item-functioning,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",328,Distinct subtype
+24,Observed-Score Linear Equating,,tec-observed-score-linear-equating,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",362,Psychometrics
+25,Phi-Gamma Law,,con-phi-gamma-law,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",432,Psychometrics
+26,Principle of Local Independence,,con-principle-of-local-independence,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",255,Psychometrics
+27,Pseudo-Guessing Parameter,,con-pseudo-guessing-parameter,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",254,Psychometrics
+28,Random Items Model,,con-random-items-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",104,Psychometrics
+29,Reliability-Validity Paradox,,con-reliability-validity-paradox,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",242,Psychometrics
+30,Reticular Action Model,,con-reticular-action-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",377,Psychometrics
+31,Specific Objectivity,,con-specific-objectivity,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",291,Psychometrics
+32,True-Score Equivalence Model,,con-true-score-equivalence-model,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",85,Psychometrics
+33,True-Score Item Response Theory Equating,,tec-true-score-item-response-theory-equating,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",358,Psychometrics
+34,Uniform Differential Item Functioning,,con-uniform-differential-item-functioning,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",328,Distinct subtype
+35,Vertical Equating,,tec-vertical-equating,إنجليزي فقط,technique,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",356,Psychometrics
+36,Walker-Guttman Observation Matrix,,con-walker-guttman-observation-matrix,إنجليزي فقط,concept,psychology,"Test Theory - A Unified Treatment - McDonald, Roderick P",422,Psychometrics

@@ -1,0 +1,5 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Autism Genetic Resource Exchange,,org-autism-genetic-resource-exchange,إنجليزي فقط,organization,psychiatry,Principles of Psychiatric Genetics (Berrettini and Nurnberger),186,AGRE
+2,Autism Genome Project,,stu-autism-genome-project,إنجليزي فقط,study,psychiatry,Principles of Psychiatric Genetics (Berrettini and Nurnberger),186,AGP
+3,Convergent Functional Genomics,,con-convergent-functional-genomics,إنجليزي فقط,concept,psychiatry,Principles of Psychiatric Genetics (Berrettini and Nurnberger),50,Named gene-prioritization approach (CFG)
+4,Cooperative Linkage Study in Autism,,stu-cooperative-linkage-study-in-autism,إنجليزي فقط,study,psychiatry,Principles of Psychiatric Genetics (Berrettini and Nurnberger),186,CLSA

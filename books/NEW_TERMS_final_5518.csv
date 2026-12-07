@@ -1,0 +1,10 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Apparently Normal Part of the Personality,,con-apparently-normal-part-of-the-personality,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",58,ANP. source_page is the PDF page of the chapter heading
+2,Emotional Part of the Personality,,con-emotional-part-of-the-personality,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",58,EP. source_page is the PDF page of the chapter heading
+3,Hierarchy of Action Tendencies,,con-hierarchy-of-action-tendencies,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",190,Janetian action hierarchy. source_page is the PDF page of the chapter heading
+4,Phobia of Attachment,,con-phobia-of-attachment,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",286,Maintenance phobia in phase-1 treatment. source_page is the PDF page of the chapter heading
+5,Phobia of Traumatic Memory,,con-phobia-of-traumatic-memory,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",343,Phase-2 target. source_page is the PDF page of the chapter heading
+6,Primary Structural Dissociation,,con-primary-structural-dissociation,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",58,One ANP and one EP. The parent model is already logged
+7,Secondary Structural Dissociation,,con-secondary-structural-dissociation,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",73,One ANP and more than one EP
+8,Syndrome of Nonrealization,,syn-syndrome-of-nonrealization,إنجليزي فقط,syndrome,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",171,Janetian name for failed realization of trauma
+9,Tertiary Structural Dissociation,,con-tertiary-structural-dissociation,إنجليزي فقط,concept,psychiatry,"The Haunted Self (van der Hart, Nijenhuis, and Steele)",87,More than one ANP and more than one EP

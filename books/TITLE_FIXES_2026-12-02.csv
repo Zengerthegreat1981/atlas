@@ -1,0 +1,298 @@
+﻿book,old_title,new_title,slug
+05,"Analogical Reasoning, Models of Development",Analogical Reasoning: Models of Development,con-analogical-reasoning-models-of-development
+05,"Attention and Emotions, Computational",Attention and Emotions: Computational,con-attention-and-emotions-computational
+05,"Attention, Evolutionary Perspectives",Attention: Evolutionary Perspectives,con-attention-evolutionary-perspectives
+05,"Attention, Neuroimaging Studies of",Neuroimaging Studies of Attention,con-attention-neuroimaging-studies-of
+05,"Attention, Resource Models",Attention: Resource Models,con-attention-resource-models
+05,"Audition, Neural Basis",Audition: Neural Basis,con-audition-neural-basis
+05,"Basic Level, of Categorization",Basic Level of Categorization,con-basic-level-of-categorization
+05,"Bilingualism, Cognitive Benefits of",Cognitive Benefits of Bilingualism,con-bilingualism-cognitive-benefits-of
+05,"Case-Based Reasoning, Computational",Case-Based Reasoning: Computational,con-case-based-reasoning-computational
+05,"Categorization, Neural Basis",Categorization: Neural Basis,con-categorization-neural-basis
+05,"Categorization, Psychological Perspectives",Categorization: Psychological Perspectives,con-categorization-psychological-perspectives
+05,"Category Learning, Computational",Category Learning: Computational,con-category-learning-computational
+05,"Category Learning, Computational Perspectives",Category Learning: Computational Perspectives,con-category-learning-computational-perspectives
+05,"Character and Personality, Philosophical",Character and Personality: Philosophical,con-character-and-personality-philosophical
+05,"Character and Personality, Philosophical Perspectives",Character and Personality: Philosophical Perspectives,con-character-and-personality-philosophical-perspectives
+05,"Character, and Moral Development",Character and Moral Development,con-character-and-moral-development
+05,"Closure, Motivation to Achieve",Closure: Motivation to Achieve,con-closure-motivation-to-achieve
+05,"Compound Words, Processing of",Processing of Compound Words,con-compound-words-processing-of
+05,"Concepts, Comparative Perspectives",Concepts: Comparative Perspectives,con-concepts-comparative-perspectives
+05,"Concepts, Development of",Development of Concepts,con-concepts-development-of
+05,"Concepts, Philosophical Issues",Concepts: Philosophical Issues,con-concepts-philosophical-issues
+05,"Consciousness, Comparative Perspectives",Consciousness: Comparative Perspectives,con-consciousness-comparative-perspectives
+05,"Contagion, Emotional",Emotional Contagion,con-contagion-emotional
+05,"Decay, Memory",Memory Decay,con-decay-memory
+05,"Deception, Linguistic Cues to",Linguistic Cues to Deception,con-deception-linguistic-cues-to
+05,"Decision Making and Reward, Computational",Decision Making and Reward: Computational,con-decision-making-and-reward-computational
+05,"Decision Making and Reward, Computational Perspectives",Decision Making and Reward: Computational Perspectives,con-decision-making-and-reward-computational-perspectives
+05,"Decision Making, Neural Underpinnings",Decision Making: Neural Underpinnings,con-decision-making-neural-underpinnings
+05,"Decision Theory, Philosophical Perspectives",Decision Theory: Philosophical Perspectives,con-decision-theory-philosophical-perspectives
+05,"Deprivation, Relative",Relative Deprivation,con-deprivation-relative
+05,"Discourse Processing, Models of",Models of Discourse Processing,con-discourse-processing-models-of
+05,"Discrimination Learning, Training Methods",Discrimination Learning: Training Methods,tec-discrimination-learning-training-methods
+05,"Dissent, Effects on Group Decisions",Dissent: Effects on Group Decisions,con-dissent-effects-on-group-decisions
+05,"Dyslexia, Acquired",Acquired Dyslexia,dis-dyslexia-acquired
+05,"Dyslexia, Developmental",Developmental Dyslexia,dis-dyslexia-developmental
+05,"Dyslexia, Phonological Processing in",Phonological Processing in Dyslexia,dis-dyslexia-phonological-processing-in
+05,"Dyslexia, Types of",Types of Dyslexia,dis-dyslexia-types-of
+05,"Emotion, Cerebral Lateralization",Emotion: Cerebral Lateralization,con-emotion-cerebral-lateralization
+05,"Emotion, Cultural Perspectives",Emotion: Cultural Perspectives,con-emotion-cultural-perspectives
+05,"Emotion, Psychophysiology of",Psychophysiology of Emotion,con-emotion-psychophysiology-of
+05,"Emotion, Structural Approaches",Emotion: Structural Approaches,con-emotion-structural-approaches
+05,"Emotional Recognition, Neuropsychology of",Neuropsychology of Emotional Recognition,con-emotional-recognition-neuropsychology-of
+05,"Event Memory, Development",Event Memory: Development,con-event-memory-development
+05,"Facial Expressions, Computational Perspectives",Facial Expressions: Computational Perspectives,con-facial-expressions-computational-perspectives
+05,"Facial Expressions, Emotional",Emotional Facial Expressions,con-facial-expressions-emotional
+05,"Hearing, Philosophical Perspectives",Hearing: Philosophical Perspectives,con-hearing-philosophical-perspectives
+05,"Intelligence, Neural Basis",Intelligence: Neural Basis,con-intelligence-neural-basis
+05,"Know-How, Philosophical Perspectives",Know-How: Philosophical Perspectives,con-know-how-philosophical-perspectives
+05,"Language Development, Overregulation in",Overregulation in Language Development,con-language-development-overregulation-in
+05,"Language Production, Agreement in",Agreement in Language Production,con-language-production-agreement-in
+05,"Language Production, Incremental",Incremental Language Production,con-language-production-incremental
+05,"Legal Reasoning, Psychological",Legal Reasoning: Psychological,con-legal-reasoning-psychological
+05,"Memory Recall, Dynamics",Memory Recall: Dynamics,con-memory-recall-dynamics
+05,"Memory, Interference with",Interference with Memory,con-memory-interference-with
+05,"Memory, Neural Basis",Memory: Neural Basis,con-memory-neural-basis
+05,"Motor Learning, Practical Aspects",Motor Learning: Practical Aspects,con-motor-learning-practical-aspects
+05,"Motor System, Development of",Development of Motor System,con-motor-system-development-of
+05,"Natural Action Selection, Modeling",Natural Action Selection: Modeling,con-natural-action-selection-modeling
+05,"Personal Identity, Development of",Development of Personal Identity,con-personal-identity-development-of
+05,"Prediction, Clinical Versus Actuarial",Prediction: Clinical Versus Actuarial,con-prediction-clinical-versus-actuarial
+05,"Reinforcement Learning, Psychological",Reinforcement Learning: Psychological,con-reinforcement-learning-psychological
+05,"Relationships, Development of",Development of Relationships,con-relationships-development-of
+05,"Representations, Development of",Development of Representations,con-representations-development-of
+05,"Self, Development of",Development of Self,con-self-development-of
+05,"Semantic Memory, Computational Perspectives",Semantic Memory: Computational Perspectives,con-semantic-memory-computational-perspectives
+05,"Sequential Memory, Computational",Sequential Memory: Computational,con-sequential-memory-computational
+05,"Serial Order Memory, Computational",Serial Order Memory: Computational,con-serial-order-memory-computational
+05,"Skill Learning, Enhancement of",Enhancement of Skill Learning,con-skill-learning-enhancement-of
+05,"Smell, Philosophical Perspectives",Smell: Philosophical Perspectives,con-smell-philosophical-perspectives
+05,"Spacing Effect, Practical Applications",Spacing Effect: Practical Applications,con-spacing-effect-practical-applications
+05,"Spatial Cognition, Development of",Development of Spatial Cognition,con-spatial-cognition-development-of
+05,"Syntactic Production, Agreement in",Agreement in Syntactic Production,con-syntactic-production-agreement-in
+05,"Taste, Philosophical Perspectives",Taste: Philosophical Perspectives,con-taste-philosophical-perspectives
+05,"Unconscious Emotions, Psychological Perspectives",Unconscious Emotions: Psychological Perspectives,con-unconscious-emotions-psychological-perspectives
+05,"Voluntary Action, Illusion of",Illusion of Voluntary Action,con-voluntary-action-illusion-of
+05,"Word Recognition, Auditory",Auditory Word Recognition,con-word-recognition-auditory
+05,"Word Recognition, Visual",Visual Word Recognition,con-word-recognition-visual
+05,"Working Memory, Evolution of",Evolution of Working Memory,con-working-memory-evolution-of
+08,"Perspectives of Psychiatry, The",The Perspectives of Psychiatry,wrk-perspectives-of-psychiatry-the
+08,Sleep Phase Delay (“night Owl” Syndrome),"Sleep Phase Delay (""Night Owl"" Syndrome)",dis-sleep-phase-delay-night-owl-syndrome
+09,"Death, Denial of",Denial of Death,con-death-denial-of
+09,"Immigration, Psychological Factors of",Psychological Factors of Immigration,con-immigration-psychological-factors-of
+11,Borrelia burgdorferi,Borrelia Burgdorferi,con-borrelia-burgdorferi
+11,Candida albicans,Candida Albicans,con-candida-albicans
+11,Treponema pallidum,Treponema Pallidum,con-treponema-pallidum
+13,"Brain Connectivity, Abnormal Patterns",Brain Connectivity: Abnormal Patterns,con-brain-connectivity-abnormal-patterns
+13,"Savings Inventory, Revised",Savings Inventory-Revised,ins-savings-inventory-revised
+16,Anxious/preoccupied attachment style,Anxious/Preoccupied Attachment Style,con-anxious-preoccupied-attachment-style
+16,Aspects of self (modes),Aspects of Self (Modes),con-aspects-of-self
+16,Asthenic personality disorder,Asthenic Personality Disorder,dis-asthenic-personality-disorder
+16,Attention seeking,Attention Seeking,con-attention-seeking
+16,Avoidant/dismissive attachment style,Avoidant/Dismissive Attachment Style,con-avoidant-dismissive-attachment-style
+16,Behavioral disinhibition pathway,Behavioral Disinhibition Pathway,con-behavioral-disinhibition-pathway
+16,Beta factors,Beta Factors,con-beta-factors
+16,Biosocial (stress-diathesis) model,Biosocial (Stress-Diathesis) Model,con-biosocial-model
+16,Board of registration complaint,Board of Registration Complaint,con-board-of-registration-complaint
+16,Borderline organization,Borderline Organization,con-borderline-organization
+16,Borderline rage,Borderline Rage,con-borderline-rage
+16,Boundary issues,Boundary Issues,con-boundary-issues
+16,Categorical classification systems,Categorical Classification Systems,con-categorical-classification-systems
+16,Character disorder,Character Disorder,con-character-disorder
+16,Character pathology,Character Pathology,con-character-pathology
+16,Circa-strike behaviors,Circa-Strike Behaviors,con-circa-strike-behaviors
+16,Civil litigation,Civil Litigation,con-civil-litigation
+16,Cognitive and perceptual dysregulation,Cognitive and Perceptual Dysregulation,con-cognitive-and-perceptual-dysregulation
+16,Cognitive empathy,Cognitive Empathy,con-cognitive-empathy
+16,Common factor model,Common Factor Model,con-common-factor-model
+16,Conflict model,Conflict Model,con-conflict-model
+16,Confrontation ruptures,Confrontation Ruptures,con-confrontation-ruptures
+16,Covert grandiosity,Covert Grandiosity,con-covert-grandiosity
+16,Defensive exclusion,Defensive Exclusion,con-defensive-exclusion
+16,Defensive splitting,Defensive Splitting,con-defensive-splitting
+16,Dependent clingers,Dependent Clingers,con-dependent-clingers
+16,Dual relationship,Dual Relationship,con-dual-relationship
+16,Dual-instinct theory,Dual-Instinct Theory,con-dual-instinct-theory
+16,Dysfunctional beliefs,Dysfunctional Beliefs,con-dysfunctional-beliefs
+16,Emotional empathy,Emotional Empathy,con-emotional-empathy
+16,Emotional lability,Emotional Lability,con-emotional-lability
+16,Emotional simulation theory,Emotional Simulation Theory,con-emotional-simulation-theory
+16,Entitled demanders,Entitled Demanders,con-entitled-demanders
+16,Ethics complaint (formal),Ethics Complaint (Formal),con-ethics-complaint
+16,Evolutionary psychology and psychiatry,Evolutionary Psychology and Psychiatry,con-evolutionary-psychology-and-psychiatry
+16,Functional domains model,Functional Domains Model,con-functional-domains-model
+16,General factor of personality,General Factor of Personality,con-general-factor-of-personality
+16,Grandiose self,Grandiose Self,con-grandiose-self
+16,Hypervigilant narcissism,Hypervigilant Narcissism,con-hypervigilant-narcissism
+16,Hysterical personality disorder,Hysterical Personality Disorder,dis-hysterical-personality-disorder
+16,Idealized parent imago,Idealized Parent Imago,con-idealized-parent-imago
+16,Independent–self-defeating personality style,Independent–self-Defeating Personality Style,con-independentself-defeating-personality-style
+16,Intentional sabotage of care,Intentional Sabotage of Care,con-intentional-sabotage-of-care
+16,Intermittent personality disorder,Intermittent Personality Disorder,dis-intermittent-personality-disorder
+16,Interpersonal circumplex,Interpersonal Circumplex,con-interpersonal-circumplex
+16,Interpersonal hypersensitivity,Interpersonal Hypersensitivity,con-interpersonal-hypersensitivity
+16,Interpersonal threat hypersensitivity,Interpersonal Threat Hypersensitivity,con-interpersonal-threat-hypersensitivity
+16,Intimacy avoidance,Intimacy Avoidance,con-intimacy-avoidance
+16,Introverted extrovert,Introverted Extrovert,con-introverted-extrovert
+16,Lexical hypothesis of personality,Lexical Hypothesis of Personality,con-lexical-hypothesis-of-personality
+16,Maladaptive dependency,Maladaptive Dependency,con-maladaptive-dependency
+16,Manipulative help-rejecters,Manipulative Help-Rejecters,con-manipulative-help-rejecters
+16,Medical sabotage,Medical Sabotage,con-medical-sabotage
+16,Mentalization-based developmental model,Mentalization-Based Developmental Model,con-mentalization-based-developmental-model
+16,Method variance,Method Variance,con-method-variance
+16,Mind-body debate,Mind-Body Debate,con-mind-body-debate
+16,Multiaxial diagnosis system,Multiaxial Diagnosis System,con-multiaxial-diagnosis-system
+16,Natural pedagogy,Natural Pedagogy,con-natural-pedagogy
+16,Nature-nurture debate (environmental influences),Nature-Nurture Debate (Environmental Influences),con-nature-nurture-debate
+16,Neurotic organization,Neurotic Organization,con-neurotic-organization
+16,NMDA antagonists,NMDA Antagonists,tec-nmda-antagonists
+16,Ostensive cues,Ostensive Cues,con-ostensive-cues
+16,Personality dysorganization,Personality Dysorganization,con-personality-dysorganization
+16,Personality health-sickness,Personality Health-Sickness,con-personality-health-sickness
+16,"Personality organization (structure), theory of",Theory of Personality Organization (Structure),con-personality-organization-theory-of
+16,Postencounter defensive behaviors,Postencounter Defensive Behaviors,con-postencounter-defensive-behaviors
+16,Power asymmetry,Power Asymmetry,con-power-asymmetry
+16,Preencounter defensive behaviors,Preencounter Defensive Behaviors,con-preencounter-defensive-behaviors
+16,Primary personality disorder model,Primary Personality Disorder Model,con-primary-personality-disorder-model
+16,Primary substance use disorder model,Primary Substance Use Disorder Model,con-primary-substance-use-disorder-model
+16,Regression to the mean,Regression to the Mean,con-regression-to-the-mean
+16,Rejection sensitivity,Rejection Sensitivity,con-rejection-sensitivity
+16,Restricted affectivity,Restricted Affectivity,con-restricted-affectivity
+16,Reward sensitivity pathway,Reward Sensitivity Pathway,con-reward-sensitivity-pathway
+16,Rigid perfectionism,Rigid Perfectionism,con-rigid-perfectionism
+16,Risk taking,Risk Taking,con-risk-taking
+16,Secure/autonomous attachments,Secure/Autonomous Attachments,con-secure-autonomous-attachments
+16,Self-destructive deniers,Self-Destructive Deniers,con-self-destructive-deniers
+16,Separation insecurity,Separation Insecurity,con-separation-insecurity
+16,Species-specific defense reaction (SSDR) theory,Species-Specific Defense Reaction (SSDR) Theory,con-species-specific-defense-reaction-theory
+16,Temperament dimensions,Temperament Dimensions,con-temperament-dimensions
+16,Treatment nonadherence,Treatment Nonadherence,con-treatment-nonadherence
+16,Unusual beliefs or experiences,Unusual Beliefs or Experiences,con-unusual-beliefs-or-experiences
+16,Vicarious reinforcement,Vicarious Reinforcement,con-vicarious-reinforcement
+16,Withdrawal ruptures,Withdrawal Ruptures,con-withdrawal-ruptures
+17,5-Hydroxyindoleacetic acid (5-HIAA),5-Hydroxyindoleacetic Acid (5-HIAA),con-5-hydroxyindoleacetic-acid-5-hiaa
+17,Abandonment schema,Abandonment Schema,con-abandonment-schema
+17,Abuser-victim paradigm,Abuser-Victim Paradigm,con-abuser-victim-paradigm
+17,Acceptance and change dialectic,Acceptance and Change Dialectic,con-acceptance-and-change-dialectic
+17,Acute-on-chronic suicide risk,Acute-on-Chronic Suicide Risk,con-acute-on-chronic-suicide-risk
+17,Adaptive personality traits,Adaptive Personality Traits,con-adaptive-personality-traits
+17,Additive genetic effects,Additive Genetic Effects,con-additive-genetic-effects
+17,Affective dyscontrol,Affective Dyscontrol,con-affective-dyscontrol
+17,Alien self,Alien Self,con-alien-self
+17,Amphetamine challenge,Amphetamine Challenge,ins-amphetamine-challenge
+17,Anaclitic character,Anaclitic Character,con-anaclitic-character
+17,Anankastic personality disorder,Anankastic Personality Disorder,dis-anankastic-personality-disorder
+17,Autonomy impairment schema,Autonomy Impairment Schema,con-autonomy-impairment-schema
+17,Batterer treatment programs,Batterer Treatment Programs,tec-batterer-treatment-programs
+17,Behavioral dyscontrol,Behavioral Dyscontrol,con-behavioral-dyscontrol
+17,Benjamin's interpersonal theory,Benjamin's Interpersonal Theory,con-benjamin-s-interpersonal-theory
+17,Benzodiazepine binding,Benzodiazepine Binding,con-benzodiazepine-binding
+17,Biosocial therapy,Biosocial Therapy,tec-biosocial-therapy
+17,Career criminals,Career Criminals,con-career-criminals
+17,Character armor,Character Armor,con-character-armor
+17,Childhood emotional abuse,Childhood Emotional Abuse,con-childhood-emotional-abuse
+17,Childhood neglect,Childhood Neglect,con-childhood-neglect
+17,Clinical spectra models,Clinical Spectra Models,con-clinical-spectra-models
+17,Cloninger's model,Cloninger's Model,con-cloninger-s-model
+17,Coaching in dialectical behavior therapy,Coaching in Dialectical Behavior Therapy,tec-coaching-in-dialectical-behavior-therapy
+17,Coercive family processes,Coercive Family Processes,con-coercive-family-processes
+17,Cognitive techniques in schema therapy,Cognitive Techniques in Schema Therapy,tec-cognitive-techniques-in-schema-therapy
+17,COMT polymorphisms,COMT Polymorphisms,con-comt-polymorphisms
+17,Confrontational psychotherapeutic approach,Confrontational Psychotherapeutic Approach,tec-confrontational-psychotherapeutic-approach
+17,Consultation team in dialectical behavior therapy,Consultation Team in Dialectical Behavior Therapy,tec-consultation-team-in-dialectical-behavior-therapy
+17,Cuento therapy,Cuento Therapy,tec-cuento-therapy
+17,Day treatment,Day Treatment,tec-day-treatment
+17,Defensive functioning,Defensive Functioning,con-defensive-functioning
+17,Dialectical philosophy,Dialectical Philosophy,con-dialectical-philosophy
+17,Dichos therapy,Dichos Therapy,tec-dichos-therapy
+17,Dopamine receptor,Dopamine Receptor,con-dopamine-receptor
+17,Dorsal cortical system,Dorsal Cortical System,con-dorsal-cortical-system
+17,DRD4 polymorphism,DRD4 Polymorphism,con-drd4-polymorphism
+17,Drug-seeking behavior,Drug-Seeking Behavior,con-drug-seeking-behavior
+17,Dysregulation theory,Dysregulation Theory,con-dysregulation-theory
+17,Ego functions,Ego Functions,con-ego-functions
+17,Emotional hypochondriasis,Emotional Hypochondriasis,con-emotional-hypochondriasis
+17,Emotional vigilance,Emotional Vigilance,con-emotional-vigilance
+17,Entitlement beliefs,Entitlement Beliefs,con-entitlement-beliefs
+17,Episodic dyscontrol,Episodic Dyscontrol,syn-episodic-dyscontrol
+17,Erikson's identity development theory,Erikson's Identity Development Theory,con-erikson-s-identity-development-theory
+17,Experiential techniques in schema therapy,Experiential Techniques in Schema Therapy,tec-experiential-techniques-in-schema-therapy
+17,Expressive-supportive therapy,Expressive-Supportive Therapy,tec-expressive-supportive-therapy
+17,Extensive personality disorder,Extensive Personality Disorder,dis-extensive-personality-disorder
+17,Fiduciary duty,Fiduciary Duty,con-fiduciary-duty
+17,Funneling through the therapist,Funneling Through the Therapist,tec-funneling-through-the-therapist
+17,GABA-A/benzodiazepine receptor,GABA-A/benzodiazepine Receptor,con-gaba-a-benzodiazepine-receptor
+17,Gender roles,Gender Roles,con-gender-roles
+17,Gender schemas,Gender Schemas,con-gender-schemas
+17,Gene-gene interactions,Gene-Gene Interactions,con-gene-gene-interactions
+17,Group skills training,Group Skills Training,tec-group-skills-training
+17,Heterocyclic antidepressants,Heterocyclic Antidepressants,con-heterocyclic-antidepressants
+17,Holding environment,Holding Environment,con-holding-environment
+17,Homovanillic acid,Homovanillic Acid,con-homovanillic-acid
+17,Hyperbolic stance,Hyperbolic Stance,con-hyperbolic-stance
+17,Hysteroid dysphoria,Hysteroid Dysphoria,dis-hysteroid-dysphoria
+17,Iatrogenic role transition,Iatrogenic Role Transition,con-iatrogenic-role-transition
+17,Idealizing transference,Idealizing Transference,con-idealizing-transference
+17,Implicit relational knowing,Implicit Relational Knowing,con-implicit-relational-knowing
+17,Impulsive aggression,Impulsive Aggression,con-impulsive-aggression
+17,Inferential traits,Inferential Traits,con-inferential-traits
+17,Internalization of the analyst,Internalization of the Analyst,con-internalization-of-the-analyst
+17,Interpreters in clinico-cultural assessment,Interpreters in Clinico-Cultural Assessment,tec-interpreters-in-clinico-cultural-assessment
+17,Introjective character,Introjective Character,con-introjective-character
+17,Irritative violence,Irritative Violence,con-irritative-violence
+17,L TPH allele,L TPH Allele,con-l-tph-allele
+17,Licensure complaints,Licensure Complaints,con-licensure-complaints
+17,MAO-A allele,MAO-A Allele,con-mao-a-allele
+17,Marital transference,Marital Transference,con-marital-transference
+17,Mental closeness,Mental Closeness,con-mental-closeness
+17,Millon's evolutionary-social learning model,Millon's Evolutionary-Social Learning Model,con-millon-s-evolutionary-social-learning-model
+17,Mode concept in schema therapy,Mode Concept in Schema Therapy,con-mode-concept-in-schema-therapy
+17,Narcissistic pathology,Narcissistic Pathology,con-narcissistic-pathology
+17,Negative self-evaluations,Negative Self-Evaluations,con-negative-self-evaluations
+17,Neodissociation model,Neodissociation Model,con-neodissociation-model
+17,Orbitofrontal cortex,Orbitofrontal Cortex,con-orbitofrontal-cortex
+17,Other-directedness schema,Other-Directedness Schema,con-other-directedness-schema
+17,Phone consultation in dialectical behavior therapy,Phone Consultation in Dialectical Behavior Therapy,tec-phone-consultation-in-dialectical-behavior-therapy
+17,Polythetic criteria,Polythetic Criteria,con-polythetic-criteria
+17,Possession trance,Possession Trance,syn-possession-trance
+17,Predatory violence,Predatory Violence,con-predatory-violence
+17,Prenatal sex steroids,Prenatal Sex Steroids,con-prenatal-sex-steroids
+17,Preoccupied attachment,Preoccupied Attachment,con-preoccupied-attachment
+17,Problem-focused coping,Problem-Focused Coping,con-problem-focused-coping
+17,Psychological mindedness,Psychological Mindedness,con-psychological-mindedness
+17,Rage outbursts,Rage Outbursts,con-rage-outbursts
+17,Relational alliance,Relational Alliance,con-relational-alliance
+17,Revictimized women,Revictimized Women,con-revictimized-women
+17,Reward dependence,Reward Dependence,con-reward-dependence
+17,Role disputes,Role Disputes,con-role-disputes
+17,Role relationship model,Role Relationship Model,con-role-relationship-model
+17,Rostral cingulate,Rostral Cingulate,con-rostral-cingulate
+17,Sadomasochistic character,Sadomasochistic Character,con-sadomasochistic-character
+17,Schema chemistry,Schema Chemistry,con-schema-chemistry
+17,Self-assessment groups,Self-Assessment Groups,tec-self-assessment-groups
+17,Self-injurious behavior,Self-Injurious Behavior,con-self-injurious-behavior
+17,Selfobject transferences,Selfobject Transferences,con-selfobject-transferences
+17,Serotonin (5-HT) receptors,Serotonin (5-HT) Receptors,con-serotonin-5-ht-receptors
+17,Serotonin transporter (5-HTTLPR) polymorphism,Serotonin Transporter (5-HTTLPR) Polymorphism,con-serotonin-transporter-5-httlpr-polymorphism
+17,Seven-factor model,Seven-Factor Model,con-seven-factor-model
+17,Sex steroids,Sex Steroids,con-sex-steroids
+17,Siever/Davis model,Siever/Davis Model,con-siever-davis-model
+17,Solitary confinement,Solitary Confinement,con-solitary-confinement
+17,Spiritual interventions,Spiritual Interventions,tec-spiritual-interventions
+17,Stability tenet,Stability Tenet,con-stability-tenet
+17,Structural model,Structural Model,con-structural-model
+17,Sullivanian interpersonal theory,Sullivanian Interpersonal Theory,con-sullivanian-interpersonal-theory
+17,Superior temporal gyrus,Superior Temporal Gyrus,con-superior-temporal-gyrus
+17,Symptom neuroses,Symptom Neuroses,con-symptom-neuroses
+17,Trance states,Trance States,con-trance-states
+17,Translational research,Translational Research,con-translational-research
+17,Treatment contracts,Treatment Contracts,tec-treatment-contracts
+17,Tryptophan hydroxylase (TPH),Tryptophan Hydroxylase (TPH),con-tryptophan-hydroxylase-tph
+17,Tyrer's four-factor model,Tyrer's Four-Factor Model,con-tyrer-s-four-factor-model
+17,Unshared environmental influences,Unshared Environmental Influences,con-unshared-environmental-influences
+17,Vaillant's life vignette method,Vaillant's Life Vignette Method,ins-vaillant-s-life-vignette-method
+17,Validation strategy in dialectical behavior therapy,Validation Strategy in Dialectical Behavior Therapy,tec-validation-strategy-in-dialectical-behavior-therapy
+17,Ventral cortical system,Ventral Cortical System,con-ventral-cortical-system
+17,Zuckerman's model,Zuckerman's Model,con-zuckerman-s-model
+19,Toxoplasma gondii,Toxoplasma Gondii,con-toxoplasma-gondii

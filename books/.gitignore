@@ -1,0 +1,4 @@
+psych/
+__pycache__/
+._*
+locate_out.txt

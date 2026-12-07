@@ -1,0 +1,22 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,American Association for Correctional Psychology,,org-american-association-for-correctional-psychology,إنجليزي فقط,org,psychology,MMPI-2: A Practitioner's Guide,329,Professional body cited for correctional mental-health standards; later the International Association for Correctional and Forensic Psychology
+2,Antisocial Practices Scale,,ins-antisocial-practices-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,259,MMPI-2 content scale ASP
+3,Back Infrequency Scale,,ins-back-infrequency-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,55,MMPI-2 F(B) validity scale for the back half of the booklet
+4,Bizarre Mentation Scale,,ins-bizarre-mentation-scale,إنجليزي فقط,ins,psychiatry,MMPI-2: A Practitioner's Guide,222,MMPI-2 content scale BIZ
+5,Center for Therapeutic Assessment,,org-center-for-therapeutic-assessment,إنجليزي فقط,org,psychology,MMPI-2: A Practitioner's Guide,165,Stephen Finn's center for collaborative psychological assessment
+6,Cynicism Scale,,ins-cynicism-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,12,MMPI-2 content scale CYN; the index also lists RC3 Cynicism
+7,Disconstraint,,con-disconstraint,إنجليزي فقط,con,psychology,MMPI-2: A Practitioner's Guide,75,"PSY-5 trait (high disconstraint, DISC)"
+8,Edwin I. Megargee,,thk-edwin-i-megargee,إنجليزي فقط,thk,psychology,MMPI-2: A Practitioner's Guide,327,Chapter author of the correctional MMPI-2 classification system
+9,Goldberg Index,,ins-goldberg-index,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,448,MMPI index used to separate neurotic from psychotic profiles
+10,Gough Dissimulation Index,,ins-gough-dissimulation-index,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,47,F-K index of overreporting
+11,Gough Dissimulation Scale,,ins-gough-dissimulation-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,57,Ds and Ds-R dissimulation scales
+12,Health Concerns Scale,,ins-health-concerns-scale,إنجليزي فقط,ins,psychiatry,MMPI-2: A Practitioner's Guide,325,MMPI-2 content scale HEA
+13,Infrequency-Criminal Scale,,ins-infrequency-criminal-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,360,MMPI-2 Fc scale for infrequent responses in correctional groups
+14,Megargee MMPI-2-Based Offender Classification System,,ins-megargee-offender-classification-system,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,341,Ten-type system for classifying offender MMPI-2 profiles
+15,National Vietnam Veterans Readjustment Study,,stu-national-vietnam-veterans-readjustment-study,إنجليزي فقط,stu,psychiatry,MMPI-2: A Practitioner's Guide,124,Epidemiological study of postwar readjustment and PTSD
+16,Obvious-Subtle Index,,ins-obvious-subtle-index,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,47,O-S index comparing obvious and subtle item endorsement
+17,Other Deception Scale,,ins-other-deception-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,41,MMPI Od scale for other-deception underreporting
+18,Positive Malingering Scale,,ins-positive-malingering-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,43,MMPI Mp scale
+19,Social Discomfort Scale,,ins-social-discomfort-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,324,MMPI-2 content scale SOD
+20,Test-Taking Defensiveness Scale,,ins-test-taking-defensiveness-scale,إنجليزي فقط,ins,psychology,MMPI-2: A Practitioner's Guide,46,MMPI Tt scale
+21,Vietnam Experiences Study,,stu-vietnam-experiences-study,إنجليزي فقط,stu,psychiatry,MMPI-2: A Practitioner's Guide,124,CDC study of psychological and health outcomes in Vietnam veterans

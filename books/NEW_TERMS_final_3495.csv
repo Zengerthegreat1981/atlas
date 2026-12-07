@@ -1,0 +1,15 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Adolescent Health and Development Questionnaire,,ins-adolescent-health-and-development-questionnaire,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",159,AHDQ; theory-derived adolescent questionnaire
+2,Attitudinal Intolerance of Deviance,,ins-attitudinal-intolerance-of-deviance,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",145,Controls-protection measure in Problem Behavior Theory
+3,Conventionality-Unconventionality,,con-conventionality-unconventionality,إنجليزي فقط,concept,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",209,Social-psychological dimension in Problem Behavior Theory
+4,Friend Orientation Index,,ins-friend-orientation-index,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",138,
+5,Multiple Pro-Social Behavior Index,,ins-multiple-pro-social-behavior-index,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",187,MPSBI
+6,Multiple Problem Behavior Index,,ins-multiple-problem-behavior-index,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",139,MPBI
+7,National Study of Adolescent Drinking,,stu-national-study-of-adolescent-drinking,إنجليزي فقط,study,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",97,
+8,Problem Behavior Syndrome,,con-problem-behavior-syndrome,إنجليزي فقط,concept,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",24,Covariation of adolescent problem behaviors in Jessor's theory
+9,Problem Behavior Theory,,con-problem-behavior-theory,إنجليزي فقط,concept,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",131,Jessor
+10,Risk Factor Index,,ins-risk-factor-index,إنجليزي فقط,instrument,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",136,RFI; Protective Factor Index is already logged
+11,Socialization of Problem Behavior in Youth Study,,stu-socialization-of-problem-behavior-in-youth,إنجليزي فقط,study,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",21,
+12,Transition Proneness,,con-transition-proneness,إنجليزي فقط,concept,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",7,
+13,Tri-Ethnic Community Study,,stu-tri-ethnic-community-study,إنجليزي فقط,study,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",2,Also indexed as the Tri-Ethnic Study
+14,Young Adult Follow-Up Study,,stu-young-adult-follow-up-study,إنجليزي فقط,study,psychology,"Jessor, The Origins and Development of Problem Behavior Theory (2016)",27,Jessor follow-up of the socialization study

@@ -1,0 +1,15 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,"American Association of Sexuality Educators, Counselors and Therapists",,org-american-association-of-sexuality-educators-counselors-and-therapists,إنجليزي فقط,organization,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",4,AASECT
+2,Board of Examiners in Sex Therapy and Counselling of Ontario,,org-board-of-examiners-in-sex-therapy-and-counselling-of-ontario,إنجليزي فقط,organization,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",20,BESTCO; spelling Counselling as in the index
+3,Bremelanotide,,tec-bremelanotide,إنجليزي فقط,technique,psychiatry,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",18,Index spelling Bremalanotide; corrected to the drug name
+4,Bypass Technique,,tec-bypass-technique,إنجليزي فقط,technique,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",3,Quoted index headword; Kaplan sex-therapy maneuver
+5,Coital Alignment Technique,,tec-coital-alignment-technique,إنجليزي فقط,technique,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",248,
+6,College of Sexual and Relationship Therapists,,org-college-of-sexual-and-relationship-therapists,إنجليزي فقط,organization,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",31,COSRT
+7,Couple and Family Technology Framework,,con-couple-and-family-technology-framework,إنجليزي فقط,concept,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",259,
+8,Dapoxetine (Priligy),,tec-dapoxetine,إنجليزي فقط,technique,psychiatry,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",84,"Generic (brand), as indexed"
+9,Global Online Sexual Survey,,stu-global-online-sexual-survey,إنجليزي فقط,study,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",78,"GOSS; distinct from the Global Study of Sexual Attitudes and Behaviors, which is already logged"
+10,Goal Response Model of Sex,,con-goal-response-model-of-sex,إنجليزي فقط,concept,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",112,
+11,Golombok-Rust Inventory of Sexual Satisfaction,,ins-golombok-rust-inventory-of-sexual-satisfaction,إنجليزي فقط,instrument,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",48,GRISS
+12,Intersystem Approach,,sch-intersystem-approach,إنجليزي فقط,school,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",1,Integrative sex-and-couple therapy model used throughout the book
+13,PLISSIT Model,,tec-plissit-model,إنجليزي فقط,technique,psychology,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",203,"Permission, Limited Information, Specific Suggestions, Intensive Therapy"
+14,Vulvodynia,,dis-vulvodynia,إنجليزي فقط,disorder,psychiatry,"Systemic Sex Therapy, 3rd ed. (Hertlein, Gambescia, and Weeks)",146,Provoked vestibulodynia is already logged; this is the broader pain condition

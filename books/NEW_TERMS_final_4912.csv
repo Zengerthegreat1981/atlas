@@ -1,0 +1,4 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Extended Evolutionary Meta-Model,,con-extended-evolutionary-meta-model,إنجليزي فقط,concept,psychology,"Learning Process-Based Therapy (Hofmann, Hayes, and Lorscheid)",8,EEMM; organizing model for process-based therapy
+2,Network Approach to Psychopathology,,con-network-approach-to-psychopathology,إنجليزي فقط,concept,psychology,"Learning Process-Based Therapy (Hofmann, Hayes, and Lorscheid)",8,"Symptom-network model, chapter 2"
+3,Process-Based Therapy,,tec-process-based-therapy,إنجليزي فقط,technique,psychology,"Learning Process-Based Therapy (Hofmann, Hayes, and Lorscheid)",9,Idiographic process model rather than syndrome protocols

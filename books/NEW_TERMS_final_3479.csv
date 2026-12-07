@@ -1,0 +1,13 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Bromides,,tec-bromides,إنجليزي فقط,technique,psychiatry,Rational Psychopharmacology (Putman),114,"Historical sedative class, not bromocriptine"
+2,Central Anticholinergic Syndrome,,syn-central-anticholinergic-syndrome,إنجليزي فقط,syndrome,psychiatry,Rational Psychopharmacology (Putman),266,
+3,Clobazam,,tec-clobazam,إنجليزي فقط,technique,psychiatry,Rational Psychopharmacology (Putman),115,Benzodiazepine
+4,Ephedra,,tec-ephedra,إنجليزي فقط,technique,psychiatry,Rational Psychopharmacology (Putman),230,Supplement discussed in the psychopharmacology text
+5,MTHFR Polymorphism,,con-mthfr-polymorphism,إنجليزي فقط,concept,psychiatry,Rational Psychopharmacology (Putman),199,"Methylenetetrahydrofolate reductase variant, indexed for psychiatric use"
+6,Nitrazepam,,tec-nitrazepam,إنجليزي فقط,technique,psychiatry,Rational Psychopharmacology (Putman),114,Benzodiazepine hypnotic
+7,P50 Gating,,con-p50-gating,إنجليزي فقط,concept,psychiatry,Rational Psychopharmacology (Putman),233,Sensory-gating ERP measure
+8,Shift-Work Sleep Disorder,,dis-shift-work-sleep-disorder,إنجليزي فقط,disorder,psychiatry,Rational Psychopharmacology (Putman),198,
+9,Somnambulism,,dis-somnambulism,إنجليزي فقط,disorder,psychiatry,Rational Psychopharmacology (Putman),162,Sleepwalking; not hypnotic somnambulism
+10,Sternbach Criteria,,ins-sternbach-criteria,إنجليزي فقط,instrument,psychiatry,Rational Psychopharmacology (Putman),263,Serotonin syndrome
+11,Tyramine-Free Diet,,proc-tyramine-free-diet,إنجليزي فقط,procedure,psychiatry,Rational Psychopharmacology (Putman),122,MAOI precaution
+12,Zotepine,,tec-zotepine,إنجليزي فقط,technique,psychiatry,Rational Psychopharmacology (Putman),141,Atypical antipsychotic

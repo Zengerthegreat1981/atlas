@@ -1,0 +1,26 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Amor Fati,,con-amor-fati,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,
+2,Being-for-Itself,,con-being-for-itself,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,Sartre
+3,Being-for-Others,,con-being-for-others,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,Sartre
+4,Being-in-Itself,,con-being-in-itself,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,Sartre
+5,Body-Subject,,con-body-subject,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,Merleau-Ponty
+6,Chiasm,,con-chiasm,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),153,Merleau-Ponty; not the chiasmal effect
+7,Emotional Compass,,con-emotional-compass,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),154,van Deurzen
+8,Epoché,,con-epoche,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),154,phenomenological bracketing
+9,Eternal Recurrence,,con-eternal-recurrence,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,"Nietzsche, used in existential therapy"
+10,Existential Guilt,,con-existential-guilt,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,
+11,Fractions of the Lifeworld,,con-fractions-of-the-lifeworld,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,
+12,Fundamental Project,,con-fundamental-project,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,Sartre
+13,I Am Special Defense,,con-i-am-special-defense,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,Yalom
+14,Imaginative Variation,,con-imaginative-variation,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),156,phenomenological method
+15,Inter-Relational Realms,,con-inter-relational-realms,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),156,Spinelli
+16,Lifeworld,,con-lifeworld,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,Lebenswelt
+17,Natural Attitude,,con-natural-attitude,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),157,Husserl
+18,New School of Psychotherapy and Counselling,,org-new-school-of-psychotherapy-and-counselling,إنجليزي فقط,organization,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),157,
+19,Ontological Insecurity,,con-ontological-insecurity,إنجليزي فقط,concept,psychiatry,Existential Counselling and Psychotherapy (Darren Langdridge),157,Laing
+20,Perspectivism,,con-perspectivism,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),157,Nietzsche
+21,Petrification,,con-petrification,إنجليزي فقط,concept,psychiatry,Existential Counselling and Psychotherapy (Darren Langdridge),157,Laing
+22,Solicitude,,con-solicitude,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),158,Heidegger; distinct from over-solicitude
+23,Ubermensch,,con-ubermensch,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),157,Nietzsche; index form overman
+24,Ultimate Rescuer Defense,,con-ultimate-rescuer-defense,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),158,Yalom
+25,Unheimlichkeit,,con-unheimlichkeit,إنجليزي فقط,concept,psychology,Existential Counselling and Psychotherapy (Darren Langdridge),155,Heidegger; index homelessness

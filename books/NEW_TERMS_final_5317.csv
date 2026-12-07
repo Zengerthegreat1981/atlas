@@ -1,0 +1,9 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Chapman Psychosis Proneness Scales,,ins-chapman-psychosis-proneness-scales,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,261,
+2,Claridge Magical Ideation,,ins-claridge-magical-ideation,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,114,"CMI; Claridge scale, not the Chapman Magical Ideation Scale"
+3,Claridge Paranoid Ideation,,ins-claridge-paranoid-ideation,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,114,CPI
+4,Claridge Perceptual Aberration,,ins-claridge-perceptual-aberration,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,114,CPAB
+5,Copenhagen High-Risk Study,,stu-copenhagen-high-risk-study,إنجليزي فقط,study,psychiatry,Schizotypal Personality,174,Schizophrenia high-risk study; not the Copenhagen Perinatal Project
+6,Fully Dimensional Model of Schizotypy,,con-fully-dimensional-model-of-schizotypy,إنجليزي فقط,concept,psychiatry,Schizotypal Personality,193,Claridge; the quasi-dimensional model is already logged
+7,Perceptual Aberration Scale,,ins-perceptual-aberration-scale,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,353,Chapman; not the Perceptual Alterations Scale
+8,Physical Anhedonia Scale,,ins-physical-anhedonia-scale,إنجليزي فقط,instrument,psychiatry,Schizotypal Personality,112,Chapman PA

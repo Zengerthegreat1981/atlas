@@ -1,0 +1,15 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,4E Cognition,,con-4e-cognition,إنجليزي فقط,concept,psychology,Philosophy of Psychiatry: An Overview,300,"Embodied, embedded, enactive, extended cognition"
+2,Active Inference,,con-active-inference,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,158,Friston; indexed across psychosis and depression
+3,Deep Self View,,con-deep-self-view,إنجليزي فقط,concept,psychology,Philosophy of Psychiatry: An Overview,80,Wolf; responsibility and the deep self
+4,Drapetomania,,dis-drapetomania,إنجليزي فقط,disorder,psychiatry,Philosophy of Psychiatry: An Overview,110,Historical pseudo-diagnosis
+5,Existential Feelings,,con-existential-feelings,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,242,Ratcliffe; indexed with depression
+6,Explanationist Account of Delusion,,con-explanationist-account-of-delusion,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,221,Delusion-formation account
+7,Incentive Salience,,con-incentive-salience,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,270,Berridge; indexed under addiction
+8,Mental Fictionalism,,con-mental-fictionalism,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,35,Fictionalism about mental illness and folk psychology
+9,One-Factor Theory of Delusion,,con-one-factor-theory-of-delusion,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,223,Indexed as one-factor versus two-factor accounts
+10,Precision Weighting,,con-precision-weighting,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,158,Predictive-processing parameter in symptom explanations
+11,Sane Deep Self View,,con-sane-deep-self-view,إنجليزي فقط,concept,psychology,Philosophy of Psychiatry: An Overview,80,Wolf's sanity-constrained deep-self view
+12,Social Kindling Hypothesis,,con-social-kindling-hypothesis,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,108,Indexed with cultural variation in psychosis
+13,Soundless Voices,,con-soundless-voices,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,178,"Voices without audition, indexed"
+14,Values-Based Practice,,con-values-based-practice,إنجليزي فقط,concept,psychiatry,Philosophy of Psychiatry: An Overview,22,Fulford; values in psychiatric assessment

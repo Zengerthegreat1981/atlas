@@ -1,0 +1,11 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Alienist,,trm-alienist,إنجليزي فقط,term,psychiatry,"Personality Disorders (Horwitz, 2023)",155,Historical name for a psychiatrist
+2,Asocial Personality,,dis-asocial-personality,إنجليزي فقط,disorder,psychiatry,"Personality Disorders (Horwitz, 2023)",76,"Historical personality type, including Medical 203"
+3,Berlin Psychoanalytic Institute,,org-berlin-psychoanalytic-institute,إنجليزي فقط,organization,psychology,"Personality Disorders (Horwitz, 2023)",48,Training institute in the personality-disorder history
+4,Feighner Criteria,,trm-feighner-criteria,إنجليزي فقط,term,psychiatry,"Personality Disorders (Horwitz, 2023)",102,"Washington University diagnostic criteria, 1972"
+5,Medical 203,,trm-medical-203,إنجليزي فقط,term,psychiatry,"Personality Disorders (Horwitz, 2023)",74,"US War Department psychiatric nomenclature, 1940s"
+6,PEN Model,,con-pen-model,إنجليزي فقط,concept,psychology,"Personality Disorders (Horwitz, 2023)",105,"Psychoticism, extraversion, neuroticism"
+7,Prototype Approach,,con-prototype-approach,إنجليزي فقط,concept,psychiatry,"Personality Disorders (Horwitz, 2023)",140,Prototype matching for personality-disorder diagnosis
+8,Schizothymic Temperament,,con-schizothymic-temperament,إنجليزي فقط,concept,psychiatry,"Personality Disorders (Horwitz, 2023)",22,Kretschmer temperament
+9,Social Character,,con-social-character,إنجليزي فقط,concept,psychology,"Personality Disorders (Horwitz, 2023)",59,Fromm
+10,Statistical Manual for the Use of Institutions for the Insane,,wrk-statistical-manual-for-the-use-of-institutions-for-the-insane,إنجليزي فقط,work,psychiatry,"Personality Disorders (Horwitz, 2023)",23,"1918 precursor of the DSM, American Medico-Psychological Association"

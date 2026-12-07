@@ -1,0 +1,21 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acalculia,,dis-acalculia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",115,Acquired calculation disorder; dyscalculia is already logged separately
+2,Achromatopsia,,dis-achromatopsia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",120,
+3,Acquired Hepatocerebral Degeneration,,dis-acquired-hepatocerebral-degeneration,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",217,
+4,Alexia,,dis-alexia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",108,Indexed as alexias
+5,Baltic Myoclonus,,dis-baltic-myoclonus,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",153,Unverricht-Lundborg disease
+6,Benign Epilepsy with Centrotemporal Spikes,,dis-benign-epilepsy-with-centrotemporal-spikes,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",152,Rolandic epilepsy
+7,Buccal-Lingual Apraxia,,dis-buccal-lingual-apraxia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",114,
+8,Dacrystic Seizures,,dis-dacrystic-seizures,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",46,
+9,Epilepsia Partialis Continua,,dis-epilepsia-partialis-continua,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",152,
+10,Gastaut Syndrome,,syn-gastaut-syndrome,إنجليزي فقط,syndrome,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",152,"Indexed form; not Lennox-Gastaut syndrome, which is already logged"
+11,Gelastic Seizures,,dis-gelastic-seizures,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",46,
+12,HIV-Associated Dementia,,dis-hiv-associated-dementia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",324,Dementia category within HIV-associated neurocognitive disorder
+13,Ideational Apraxia,,dis-ideational-apraxia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",115,
+14,Juvenile Myoclonic Epilepsy,,dis-juvenile-myoclonic-epilepsy,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",153,
+15,Lafora Disease,,dis-lafora-disease,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",153,
+16,Limb-Kinetic Apraxia,,dis-limb-kinetic-apraxia,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",114,
+17,Panayiotopoulos Syndrome,,syn-panayiotopoulos-syndrome,إنجليزي فقط,syndrome,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",152,
+18,Rasagiline,,tec-rasagiline,إنجليزي فقط,technique,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",339,MAO-B inhibitor used in Parkinson disease
+19,Rasmussen Syndrome,,syn-rasmussen-syndrome,إنجليزي فقط,syndrome,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",152,
+20,Vascular Cognitive Disorder,,dis-vascular-cognitive-disorder,إنجليزي فقط,disorder,psychiatry,"Barry, Bajestan, Cummings, and Trimble, Concise Guide to Neuropsychiatry and Behavioral Neurology (3rd ed.)",182,

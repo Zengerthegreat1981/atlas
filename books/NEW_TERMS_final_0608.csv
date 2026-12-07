@@ -1,0 +1,6 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,International Personality Item Pool (IPIP),,ins-international-personality-item-pool,إنجليزي فقط,instrument,psychology,Synthetic Aperture Personality Assessment (William Revelle),78,Public-domain personality item pool
+2,Right-Wing Authoritarianism,,con-right-wing-authoritarianism,إنجليزي فقط,concept,psychology,Synthetic Aperture Personality Assessment (William Revelle),31,Personality and social psychology construct
+3,Scree Test,,tec-scree-test,إنجليزي فقط,technique,psychology,Synthetic Aperture Personality Assessment (William Revelle),44,Factor analysis method for determining number of factors
+4,Synthetic Aperture Personality Assessment (SAPA),,ins-synthetic-aperture-personality-assessment,إنجليزي فقط,instrument,psychology,Synthetic Aperture Personality Assessment (William Revelle),1,Web-based personality assessment method using random item subsets
+5,William Revelle,,thk-william-revelle,إنجليزي فقط,thinker,psychology,Synthetic Aperture Personality Assessment (William Revelle),1,Personality psychologist and psychometrician at Northwestern University

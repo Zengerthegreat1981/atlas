@@ -1,0 +1,19 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Affect Bridge,,tec-affect-bridge,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),38,Hypnosis technique (Watkins); index
+2,Clenched Fist Technique,,tec-clenched-fist-technique,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),64,Hypnosis anchoring technique; earliest index page
+3,Cognitive Distancing,,con-cognitive-distancing,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),47,CBT strategy; distinct entry from cognitive defusion
+4,Contrast Avoidance Model,,con-contrast-avoidance-model,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),144,Newman model of GAD
+5,Ego-Strengthening,,tec-ego-strengthening,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),26,Hypnotherapy procedure; ego strength already logged as a construct
+6,Expansion of Awareness Training,,tec-expansion-of-awareness-training,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),27,Alladin EAT within cognitive hypnotherapy
+7,Hypnosis-Aided Systematic Desensitization,,tec-hypnosis-aided-systematic-desensitization,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),31,HASD
+8,Hypnotic Exploration Technique,,tec-hypnotic-exploration-technique,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),38,Alladin HET for self-wounds
+9,Mind-Body-Heart Integration,,con-mind-body-heart-integration,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),76,Alladin heart-focused integration; earliest index page
+10,Mindful Hypnosis,,tec-mindful-hypnosis,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),132,Mindfulness plus hypnosis; earliest index page
+11,Negative Self-Hypnosis,,con-negative-self-hypnosis,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),4,Araoz NSH
+12,Posthypnotic Suggestion,,tec-posthypnotic-suggestion,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),30,PHS
+13,Relaxation-Induced Anxiety,,con-relaxation-induced-anxiety,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),22,RIA
+14,Relaxation-Induced Panic,,con-relaxation-induced-panic,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),22,RIP
+15,Response Styles Theory,,con-response-styles-theory,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),5,Nolen-Hoeksema; person already logged
+16,Self-Wounds Model of Anxiety Disorders,,con-self-wounds-model-of-anxiety-disorders,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),2,Alladin SMAD
+17,Syncretic Cognition,,con-syncretic-cognition,إنجليزي فقط,concept,psychology,Integrative CBT for Anxiety Disorders (Alladin),27,Indexed with a definition in cognitive hypnotherapy
+18,Wolfe's Focusing Technique,,tec-wolfes-focusing-technique,إنجليزي فقط,technique,psychology,Integrative CBT for Anxiety Disorders (Alladin),19,WFT; not Gendlin focusing

@@ -1,0 +1,8 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Gorman's Neuroanatomical Model of Panic,,con-gormans-neuroanatomical-model-of-panic,إنجليزي فقط,concept,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",14,Jack Gorman fear-network model
+2,Klein's Three-Layer Cake Model of Panic Attack,,con-kleins-three-layer-cake-model-of-panic,إنجليزي فقط,concept,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",37,Donald Klein
+3,Non-Respiratory Subtype of Panic Disorder,,con-non-respiratory-subtype-of-panic-disorder,إنجليزي فقط,concept,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",132,NRS
+4,Panic-Agoraphobia Spectrum Scale,,ins-panic-agoraphobia-spectrum-scale,إنجليزي فقط,instrument,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",131,PAS-SR
+5,Panic and Agoraphobia Scale,,ins-panic-and-agoraphobia-scale,إنجليزي فقط,instrument,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",131,PAS; Bandelow
+6,Respiratory Subtype of Panic Disorder,,con-respiratory-subtype-of-panic-disorder,إنجليزي فقط,concept,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",130,RS
+7,Suffocation False Alarm Theory,,con-suffocation-false-alarm-theory,إنجليزي فقط,concept,psychiatry,"Panic Disorder (Nardi and Freire, eds.)",11,Klein SFA theory of panic

@@ -1,0 +1,6 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Psychasthenia,,con-psychasthenia,إنجليزي فقط,concept,psychiatry,Il Minnesota Multiphasic Personality Inventory (Hathaway & McKinley),39,MMPI Scale 7 (Pt) / classic psychiatric construct
+2,Psychopathic Deviate,,con-psychopathic-deviate,إنجليزي فقط,concept,psychology,Il Minnesota Multiphasic Personality Inventory (Hathaway & McKinley),36,MMPI Scale 4 (Pd)
+3,Social Introversion,,con-social-introversion,إنجليزي فقط,concept,psychology,Il Minnesota Multiphasic Personality Inventory (Hathaway & McKinley),42,MMPI Scale 10 (Si)
+4,True Response Inconsistency Scale,,ins-true-response-inconsistency-scale,إنجليزي فقط,instrument,psychology,Il Minnesota Multiphasic Personality Inventory (Hathaway & McKinley),19,MMPI-2 validity scale (TRIN)
+5,Variable Response Inconsistency Scale,,ins-variable-response-inconsistency-scale,إنجليزي فقط,instrument,psychology,Il Minnesota Multiphasic Personality Inventory (Hathaway & McKinley),19,MMPI-2 validity scale (VRIN)

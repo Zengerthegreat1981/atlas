@@ -1,0 +1,6 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Abductor Sign,,con-abductor-sign,إنجليزي فقط,concept,psychiatry,Kaufman's Clinical Neurology for Psychiatrists,625,Sign used when weighing psychogenic weakness
+2,Acute Intermittent Porphyria,,dis-acute-intermittent-porphyria,إنجليزي فقط,disorder,psychiatry,Kaufman's Clinical Neurology for Psychiatrists,67,Metabolic disease with psychiatric presentations; generic porphyria is already logged
+3,Alzheimer Disease Assessment Scale,,ins-alzheimer-disease-assessment-scale,إنجليزي فقط,instrument,psychiatry,Kaufman's Clinical Neurology for Psychiatrists,141,"ADAS, indexed for dementia assessment"
+4,Hoover Sign,,con-hoover-sign,إنجليزي فقط,concept,psychiatry,Kaufman's Clinical Neurology for Psychiatrists,625,Sign used when weighing psychogenic weakness
+5,Oculogyric Crisis,,syn-oculogyric-crisis,إنجليزي فقط,syndrome,psychiatry,Kaufman's Clinical Neurology for Psychiatrists,281,"Acute dystonic eye deviation, often drug-induced"

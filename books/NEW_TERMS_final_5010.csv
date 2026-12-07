@@ -1,0 +1,18 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Primary Object-Love,,con-primary-object-love,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),8,"Balint: earliest relation is love of the object, not primary narcissism"
+2,Active Object-Love,,con-active-object-love,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),6,Balint: later active loving of the object
+3,Arglos Atmosphere,,con-arglos-atmosphere,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),36,Balint: guileless analytic atmosphere during benign regression
+4,Analytic Atmosphere,,con-analytic-atmosphere,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),16,Balint: the emotional climate the analyst creates
+5,Balint Group,,tec-balint-group,إنجليزي فقط,technique,psychology,Michael Balint (Harold Stewart),47,Case-discussion group for clinicians on the doctor-patient relationship
+6,Balint Society,,org-balint-society,إنجليزي فقط,organization,psychology,Michael Balint (Harold Stewart),61,Society continuing Balint's training-cum-research groups
+7,Benign Regression,,con-benign-regression,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),37,Balint: regression in the service of a new beginning
+8,Malignant Regression,,con-malignant-regression,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),37,"Balint: greedy, addictive regression aimed at gratification"
+9,Multi-Body Psychology,,con-multi-body-psychology,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),15,"Balint: psychology of groups and institutions, beyond the two-person relation"
+10,Creation Area of the Mind,,con-creation-area-of-the-mind,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),29,"Balint: area of the mind where objects are created, without external object"
+11,Oedipal Level of the Mind,,con-oedipal-level-of-the-mind,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),29,Balint: conflictual three-person level of the mind
+12,Unobtrusive Analyst,,tec-unobtrusive-analyst,إنجليزي فقط,technique,psychology,Michael Balint (Harold Stewart),39,Balint: analyst who does not intrude during therapeutic regression
+13,Qualified Trauma,,con-qualified-trauma,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),41,"Balint: trauma defined by the object's response, not the event alone"
+14,Focal Psychotherapy,,tec-focal-psychotherapy,إنجليزي فقط,technique,psychology,Michael Balint (Harold Stewart),59,Balint and Malan: brief therapy aimed at one focus
+15,Institute of Psychosexual Medicine,,org-institute-of-psychosexual-medicine,إنجليزي فقط,organization,psychology,Michael Balint (Harold Stewart),61,Body of doctors trained in Balint's psychosexual seminars
+16,Borderline Transference Psychosis,,con-borderline-transference-psychosis,إنجليزي فقط,concept,psychiatry,Michael Balint (Harold Stewart),30,Psychotic transference confined to the analytic relationship
+17,Pre-Object,,con-pre-object,إنجليزي فقط,concept,psychology,Michael Balint (Harold Stewart),31,Balint: primary substances before a differentiated object

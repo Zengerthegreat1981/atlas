@@ -1,0 +1,43 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Addisonian Pseudo-Neurosis,,dis-addisonian-pseudo-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),91,Frankl type II pseudo-neurosis in adrenocortical insufficiency
+2,American Association for the Advancement of Psychotherapy,,org-american-association-for-the-advancement-of-psychotherapy,إنجليزي فقط,organization,psychology,On the Theory and Therapy of Mental Disorders (Frankl),14,Organization cited in Frankl's survey of American practice
+3,Androgenic Frigidity,,dis-androgenic-frigidity,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),123,Frankl's hormonally framed sexual neurosis
+4,Antisuggestion,,tec-antisuggestion,إنجليزي فقط,technique,psychology,On the Theory and Therapy of Mental Disorders (Frankl),95,Frankl technique akin to paradoxical intention; not autosuggestion
+5,Astraphobia,,dis-astraphobia,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),114,Phobia of thunder and lightning
+6,Attitudinal Values,,con-attitudinal-values,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),215,Frankl values realized in the stance one takes toward fate
+7,Basedowian Pseudo-Neurosis,,dis-basedowian-pseudo-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),91,Frankl type I pseudo-neurosis in hyperthyroidism
+8,Biographical Determinism,,con-biographical-determinism,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),86,Frankl's critique of reducing the person to life history
+9,Biotonus,,con-biotonus,إنجليزي فقط,concept,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),80,Frankl's term for organismic vitality
+10,Creative Values,,con-creative-values,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),215,Frankl values realized in what one gives to the world
+11,Criminophobia,,dis-criminophobia,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),119,Fear of committing a crime
+12,Crypto-Somatic Illness,,con-crypto-somatic-illness,إنجليزي فقط,concept,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),44,Frankl: somatic illness masked as psychological
+13,Dimensional Ontology,,con-dimensional-ontology,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),45,"Frankl's model of somatic, psychic, and noetic dimensions"
+14,Endogenous Psychosis,,dis-endogenous-psychosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),51,Frankl class of psychoses of internal origin
+15,Erythrophobia,,dis-erythrophobia,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),114,Fear of blushing
+16,Existential Frustration,,con-existential-frustration,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),1,Frustration of the will to meaning; distinct from existential vacuum
+17,Experiential Values,,con-experiential-values,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),215,Frankl values realized in what one receives from the world
+18,Functionary's Disease,,syn-functionarys-disease,إنجليزي فقط,syndrome,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),162,Frankl collective neurosis of the conformist functionary
+19,Gynogenic Impotence,,dis-gynogenic-impotence,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),123,Frankl's partner-related form of impotence
+20,Homo Patiens,,con-homo-patiens,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),220,"Frankl's suffering human, counterpart to homo sapiens"
+21,Hyperintention,,con-hyperintention,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),32,Forced intending that blocks the intended act
+22,Hyperreflection,,con-hyperreflection,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),32,Compulsive self-observation that maintains a symptom
+23,Iatrogenic Neurosis,,dis-iatrogenic-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),41,Neurosis produced by the physician's words or treatment
+24,International Forum for Logotherapy,,org-international-forum-for-logotherapy,إنجليزي فقط,organization,psychology,On the Theory and Therapy of Mental Disorders (Frankl),xxxvii,Logotherapy organization
+25,LOGO-Test,,ins-logo-test,إنجليزي فقط,instrument,psychology,On the Theory and Therapy of Mental Disorders (Frankl),6,Logotherapy measure; distinct from the Purpose in Life Test
+26,Max Scheler,,thk-max-scheler,إنجليزي فقط,thinker,psychology,On the Theory and Therapy of Mental Disorders (Frankl),xii,Phenomenologist of values cited as a source of logotherapy
+27,Medical Ministry,,tec-medical-ministry,إنجليزي فقط,technique,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),152,Frankl's arztliche Seelsorge for incurable suffering
+28,Mental Orthopedics,,tec-mental-orthopedics,إنجليزي فقط,technique,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),143,Historical re-educative treatment Frankl discusses
+29,Noogenesis,,con-noogenesis,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),54,Origin of disorder in the noetic dimension
+30,Noogenic Depression,,dis-noogenic-depression,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),x,Depression from a loss of meaning; distinct from noogenic neurosis
+31,Noological Dimension,,con-noological-dimension,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),xiii,"Frankl's specifically human, noetic dimension"
+32,Noosomatic Medicine,,con-noosomatic-medicine,إنجليزي فقط,concept,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),88,Frankl's medicine of noetic-somatic interaction
+33,Organ Neurosis,,dis-organ-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),47,Frankl class of neurosis expressed in an organ
+34,Pheno-Somatic Illness,,con-pheno-somatic-illness,إنجليزي فقط,concept,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),44,Frankl: psychological appearance with somatic cause
+35,Pseudo-Neurosis,,dis-pseudo-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),41,Somatic illness mimicking neurosis; umbrella for Frankl's three types
+36,Psychogenic Neurosis,,dis-psychogenic-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),185,Frankl class of neurosis of psychological origin
+37,Psychohygiene,,con-psychohygiene,إنجليزي فقط,concept,psychology,On the Theory and Therapy of Mental Disorders (Frankl),227,Prevention of mental disorder; Frankl's term for mental hygiene
+38,Psychotherapeutic Anthropology,,sch-psychotherapeutic-anthropology,إنجليزي فقط,school,psychology,On the Theory and Therapy of Mental Disorders (Frankl),225,Frankl's image of the human being presupposed by therapy
+39,Psychotophobia,,dis-psychotophobia,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),98,Phobic fear of becoming psychotic
+40,Reactive Neurosis,,dis-reactive-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),41,Frankl class of neurosis as a reaction to experience
+41,Tetanoid Pseudo-Neurosis,,dis-tetanoid-pseudo-neurosis,إنجليزي فقط,disorder,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),91,Frankl type III pseudo-neurosis in tetany
+42,Vegetative Syndrome,,syn-vegetative-syndrome,إنجليزي فقط,syndrome,psychiatry,On the Theory and Therapy of Mental Disorders (Frankl),242,Frankl pseudo-neurosis of sympathetic or vagal predominance; not vegetative state

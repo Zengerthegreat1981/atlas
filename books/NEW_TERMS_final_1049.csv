@@ -1,0 +1,26 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Angoff Method,,proc-angoff-method,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),392,Standard setting method
+2,Bayesian Information Criterion,,con-bayesian-information-criterion,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),154,Model comparison index
+3,Bookmark Method,,proc-bookmark-method,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),389,Standard setting method
+4,Cohen's Kappa,,ins-cohen-s-kappa,إنجليزي فقط,instrument,psychology,Educational and Psychological Measurement (W. Holmes Finch),108,Interrater agreement statistic
+5,Deterministic Input Noisy And Gate Model,,con-deterministic-input-noisy-and-gate-model,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),318,Cognitive diagnostic model
+6,Distractor Analysis,,proc-distractor-analysis,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),230,Multiple-choice item analysis
+7,Equipercentile Equating,,proc-equipercentile-equating,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),357,Test score equating method
+8,Fleiss' Kappa,,ins-fleiss-kappa,إنجليزي فقط,instrument,psychology,Educational and Psychological Measurement (W. Holmes Finch),113,Interrater agreement statistic for multiple raters
+9,Fumiko Samejima,,thk-fumiko-samejima,إنجليزي فقط,thinker,psychology,Educational and Psychological Measurement (W. Holmes Finch),267,Graded response model developer
+10,Generalized Partial Credit Model,,con-generalized-partial-credit-model,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),266,Item response theory model
+11,Item Fit,,con-item-fit,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),257,Item response theory model fit check
+12,Kaiser Criterion,,con-kaiser-criterion,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),143,Factor retention rule
+13,Krippendorff's Alpha,,ins-krippendorff-s-alpha,إنجليزي فقط,instrument,psychology,Educational and Psychological Measurement (W. Holmes Finch),125,Interrater agreement statistic
+14,Latent Class Analysis,,con-latent-class-analysis,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),313,Categorical latent variable modeling
+15,Mantel-Haenszel Test,,proc-mantel-haenszel-test,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),278,Differential item functioning detection
+16,Multiple Indicators Multiple Causes Model,,con-multiple-indicators-multiple-causes-model,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),278,Latent variable model for item bias
+17,Parallel Analysis,,proc-parallel-analysis,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),144,Factor retention method
+18,Partial Credit Model,,con-partial-credit-model,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),265,Item response theory model
+19,Q-Matrix,,con-q-matrix,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),317,Cognitive diagnostic model item-attribute matrix
+20,Rating Scale Model,,con-rating-scale-model,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),267,Item response theory model
+21,Ronald Hambleton,,thk-ronald-hambleton,إنجليزي فقط,thinker,psychology,Educational and Psychological Measurement (W. Holmes Finch),387,Item response theory and standard setting researcher
+22,Simultaneous Item Bias Test,,ins-simultaneous-item-bias-test,إنجليزي فقط,instrument,psychology,Educational and Psychological Measurement (W. Holmes Finch),278,Differential item functioning detection
+23,Susan Embretson,,thk-susan-embretson,إنجليزي فقط,thinker,psychology,Educational and Psychological Measurement (W. Holmes Finch),180,Psychometrician; construct validity and item response theory
+24,Test Security and Cheating Detection,,con-test-security-and-cheating-detection,إنجليزي فقط,concept,psychology,Educational and Psychological Measurement (W. Holmes Finch),430,Testing integrity topic
+25,Vertical Scaling,,proc-vertical-scaling,إنجليزي فقط,procedure,psychology,Educational and Psychological Measurement (W. Holmes Finch),373,Cross-grade score scaling

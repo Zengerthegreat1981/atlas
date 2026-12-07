@@ -1,0 +1,43 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Affective Shutdown,,con-affective-shutdown,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,252,
+2,Angry Rumination,,con-angry-rumination,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,248,
+3,Autobiographical Interview,,ins-autobiographical-interview,إنجليزي فقط,instrument,psychology,Healing the Traumatized Self  ,141,
+4,Basic Emotions Theory,,con-basic-emotions-theory,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,193,
+5,Body-Swap Illusion,,con-body-swap-illusion,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,154,
+6,Centrality of Event Scale,,ins-centrality-of-event-scale,إنجليزي فقط,instrument,psychiatry,Healing the Traumatized Self  ,107,
+7,Chronesthesia,,con-chronesthesia,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,73,
+8,Cognitive Grounding,,tec-cognitive-grounding,إنجليزي فقط,technique,psychiatry,Healing the Traumatized Self  ,90,
+9,Compartmentalization,,con-compartmentalization,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,5,
+10,Core Affect,,con-core-affect,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,198,
+11,Dissociative Catatonia,,dis-dissociative-catatonia,إنجليزي فقط,disorder,psychiatry,Healing the Traumatized Self  ,25,
+12,Dissociative Flashbacks,,con-dissociative-flashbacks,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,88,
+13,Dissociative Stupor,,dis-dissociative-stupor,إنجليزي فقط,disorder,psychiatry,Healing the Traumatized Self  ,25,
+14,Dissociative Subtype of Posttraumatic Stress Disorder,,dis-dissociative-subtype-of-posttraumatic-stress-disorder,إنجليزي فقط,disorder,psychiatry,Healing the Traumatized Self  ,18,
+15,Dissociative Table Technique,,tec-dissociative-table-technique,إنجليزي فقط,technique,psychiatry,Healing the Traumatized Self  ,134,
+16,Emotion-Focused Trauma Therapy,,tec-emotion-focused-trauma-therapy,إنجليزي فقط,technique,psychiatry,Healing the Traumatized Self  ,132,
+17,Exteroception,,con-exteroception,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,38,
+18,Four Dimensions of Consciousness,,con-four-dimensions-of-consciousness,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,4,4-D model of the traumatized self
+19,Frank Putnam,,thk-frank-putnam,إنجليزي فقط,thinker,psychiatry,Healing the Traumatized Self  ,1,Dissociation researcher
+20,Glover Numbing Questionnaire,,ins-glover-numbing-questionnaire,إنجليزي فقط,instrument,psychiatry,Healing the Traumatized Self  ,253,
+21,Interoception,,con-interoception,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,38,
+22,Normal Waking Consciousness,,con-normal-waking-consciousness,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,xxiii,
+23,Other-Referential Processing,,con-other-referential-processing,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,112,
+24,Paul Frewen,,thk-paul-frewen,إنجليزي فقط,thinker,psychology,Healing the Traumatized Self  ,ix,"Co-author, Healing the Traumatized Self"
+25,Psychoform Dissociation,,con-psychoform-dissociation,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,166,
+26,Psychotraumatology,,con-psychotraumatology,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,45,
+27,Responses to Script-Driven Imagery Scale,,ins-responses-to-script-driven-imagery-scale,إنجليزي فقط,instrument,psychiatry,Healing the Traumatized Self  ,164,
+28,Ruth Lanius,,thk-ruth-lanius,إنجليزي فقط,thinker,psychiatry,Healing the Traumatized Self  ,ix,"Co-author, Healing the Traumatized Self"
+29,Self-Defining Memories,,con-self-defining-memories,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,107,
+30,Self-Memory System Model,,con-self-memory-system-model,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,108,
+31,Self-Referential Processing,,con-self-referential-processing,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,10,
+32,Self-Referential Processing Model,,con-self-referential-processing-model,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,10,Trauma-related dissociative processing model
+33,Somatic Grounding Techniques,,tec-somatic-grounding-techniques,إنجليزي فقط,technique,psychiatry,Healing the Traumatized Self  ,90,
+34,Somatoform Dissociation,,con-somatoform-dissociation,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,166,
+35,Time Dilation,,con-time-dilation,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,78,Subjective time dilation in traumatic stress
+36,Trauma Recovery Group,,org-trauma-recovery-group,إنجليزي فقط,organization,psychiatry,Healing the Traumatized Self  ,285,
+37,Trauma-Related Altered States of Consciousness,,con-trauma-related-altered-states-of-consciousness,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,4,
+38,Trauma-Sensitive Body Scan,,tec-trauma-sensitive-body-scan,إنجليزي فقط,technique,psychology,Healing the Traumatized Self  ,173,
+39,Traumatic Memory Interview,,ins-traumatic-memory-interview,إنجليزي فقط,instrument,psychiatry,Healing the Traumatized Self  ,140,
+40,Traumatized Self,,con-traumatized-self,إنجليزي فقط,concept,psychiatry,Healing the Traumatized Self  ,27,
+41,Visual-Verbal Self-Other Referential Processing Task,,ins-visual-verbal-self-other-referential-processing-task,إنجليزي فقط,instrument,psychology,Healing the Traumatized Self  ,111,
+42,Window of Nowness,,con-window-of-nowness,إنجليزي فقط,concept,psychology,Healing the Traumatized Self  ,73,

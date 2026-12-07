@@ -1,0 +1,7 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acute Stress Reaction,,dis-acute-stress-reaction,إنجليزي فقط,disorder,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",127,ICD reaction; acute stress disorder is already logged
+2,Pharmacological Dissection,,tec-pharmacological-dissection,إنجليزي فقط,technique,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",106,Klein's use of drug response to separate syndromes
+3,Robins-Guze Criteria,,trm-robins-guze-criteria,إنجليزي فقط,term,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",14,Validators for a psychiatric diagnosis
+4,Salience Syndrome,,syn-salience-syndrome,إنجليزي فقط,syndrome,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",95,van Os proposal discussed as a replacement name for schizophrenia
+5,Severe Mood Dysregulation,,syn-severe-mood-dysregulation,إنجليزي فقط,syndrome,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",108,"SMD; research syndrome in children, precursor of DMDD"
+6,Symptom Pool,,con-symptom-pool,إنجليزي فقط,concept,psychiatry,"Paris, The Intelligent Clinician's Guide to the DSM-5 (2013)",133,Shorter's historically available symptom repertoire

@@ -1,0 +1,19 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Cognitive Bypass,,con-cognitive-bypass,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),248,REBT/cognitive technique: treating an experience as causing feelings directly
+2,Cognitive Capping,,con-cognitive-capping,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),248,limiting emotional expression by staying in cognition
+3,De-roling,,tec-de-roling,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),250,psychodrama step of leaving an enacted role
+4,Elegant REBT,,tec-elegant-rebt,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),252,"Ellis: deep philosophical change, not only symptom relief"
+5,Emotional Control Card,,tec-emotional-control-card,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),252,REBT self-help card
+6,Five Layers of Neurosis,,con-five-layers-of-neurosis,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),253,"Perls's phony, phobic, impasse, implosive, and explosive layers"
+7,Going Home Again,,tec-going-home-again,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),254,family-of-origin return intervention
+8,Inelegant REBT,,tec-inelegant-rebt,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),254,Ellis: symptom-focused REBT short of philosophical change
+9,Making the Rounds,,tec-making-the-rounds,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),255,Gestalt group exercise
+10,May I Feed You a Sentence?,,tec-may-i-feed-you-a-sentence,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),255,Gestalt sentence-completion experiment
+11,Monodrama,,tec-monodrama,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),256,psychodrama played by the protagonist alone; also called autodrama
+12,Possibility Therapy,,tec-possibility-therapy,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),257,solution-oriented therapy associated with O'Hanlon
+13,Rational Emotive Education,,tec-rational-emotive-education,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),258,REE teaching format for the anatomy of an emotion
+14,Style-Shift Counseling,,tec-style-shift-counseling,إنجليزي فقط,technique,psychology,Theories of Counseling (Gladding),261,shifting counselor style to fit the client
+15,Syncretism,,con-counseling-syncretism,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),261,unsystematic mixing of clinical concepts
+16,Theoretical Integrationism,,con-theoretical-integrationism,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),262,eclecticism that masters two or more theories before combining them
+17,Theory of Spontaneity-Creativity,,con-theory-of-spontaneity-creativity,إنجليزي فقط,concept,psychology,Theories of Counseling (Gladding),262,Moreno's psychodrama tenet
+18,Trephining,,proc-trephining,إنجليزي فقط,procedure,psychiatry,Theories of Counseling (Gladding),262,historical practice of cutting the skull to release spirits

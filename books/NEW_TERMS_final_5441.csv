@@ -1,0 +1,12 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Apathy Inventory,,ins-apathy-inventory,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,384,"Brief apathy rating, distinct from the Apathy Evaluation Scale"
+2,Center for Neurologic Study-Lability Scale,,ins-center-for-neurologic-study-lability-scale,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,348,CNS-LS; pathologic laughing and crying / pseudobulbar affect
+3,Coma Recovery Scale-Revised,,ins-coma-recovery-scale-revised,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,206,CRS-R; disorders of consciousness
+4,Confusion Assessment Protocol,,ins-confusion-assessment-protocol,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,169,Bedside measure of posttraumatic confusional state
+5,Dimensional Apathy Scale,,ins-dimensional-apathy-scale,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,385,"Executive, emotional, and initiation subscales of apathy"
+6,Ekman 60 Faces Test,,ins-ekman-60-faces-test,إنجليزي فقط,instrument,psychology,Textbook of Traumatic Brain Injury,285,Facial-affect recognition test used in social-cognition assessment
+7,Galveston Orientation and Amnesia Test,,ins-galveston-orientation-and-amnesia-test,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,72,GOAT; posttraumatic amnesia
+8,Glasgow Outcome Scale,,ins-glasgow-outcome-scale,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,91,Global recovery rating after brain injury; distinct from the Glasgow Coma Scale
+9,Immediate Post-Concussion Assessment and Cognitive Testing,,ins-immediate-post-concussion-assessment-and-cognitive-testing,إنجليزي فقط,instrument,psychology,Textbook of Traumatic Brain Injury,167,ImPACT computerized concussion battery
+10,Posttraumatic Confusional State,,con-posttraumatic-confusional-state,إنجليزي فقط,concept,psychiatry,Textbook of Traumatic Brain Injury,202,"PTCS; confusional phase after TBI, overlapping posttraumatic amnesia"
+11,Rivermead Post-Concussion Symptoms Questionnaire,,ins-rivermead-post-concussion-symptoms-questionnaire,إنجليزي فقط,instrument,psychiatry,Textbook of Traumatic Brain Injury,334,Symptom checklist; distinct from the Rivermead Behavioural Memory Test

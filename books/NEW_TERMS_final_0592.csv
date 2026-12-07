@@ -1,0 +1,43 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Body Adjustment Test,,ins-body-adjustment-test,إنجليزي فقط,instrument,psychology,Personality in the Workplace,176,
+2,Chaining,,tec-chaining,إنجليزي فقط,technique,psychology,Personality in the Workplace,152,Behaviourism
+3,Child's Personality Quiz,,ins-child-s-personality-quiz,إنجليزي فقط,instrument,psychology,Personality in the Workplace,115,Cattell
+4,Conceptual Tempo,,con-conceptual-tempo,إنجليزي فقط,concept,psychology,Personality in the Workplace,180,Cognitive style
+5,Constructive Alternativism,,con-constructive-alternativism,إنجليزي فقط,concept,psychology,Personality in the Workplace,130,Kelly
+6,Delayed Recall of Design Test,,ins-delayed-recall-of-design-test,إنجليزي فقط,instrument,psychology,Personality in the Workplace,180,
+7,Divergent Thinking,,con-divergent-thinking,إنجليزي فقط,concept,psychology,Personality in the Workplace,167,Creativity
+8,Dogmatism,,con-dogmatism,إنجليزي فقط,concept,psychology,Personality in the Workplace,182,
+9,Early School Personality Quiz,,ins-early-school-personality-quiz,إنجليزي فقط,instrument,psychology,Personality in the Workplace,115,Cattell
+10,Ectomorph,,con-ectomorph,إنجليزي فقط,concept,psychology,Personality in the Workplace,4,Sheldon
+11,Endomorph,,con-endomorph,إنجليزي فقط,concept,psychology,Personality in the Workplace,4,Sheldon
+12,Field Dependence-Independence,,con-field-dependence-independence,إنجليزي فقط,concept,psychology,Personality in the Workplace,176,Cognitive style
+13,Focusing-Scanning Dimension,,con-focusing-scanning-dimension,إنجليزي فقط,concept,psychology,Personality in the Workplace,179,Cognitive style
+14,Goodenough Draw-a-Man Test,,ins-goodenough-draw-a-man-test,إنجليزي فقط,instrument,psychology,Personality in the Workplace,66,
+15,High School Personality Questionnaire,,ins-high-school-personality-questionnaire,إنجليزي فقط,instrument,psychology,Personality in the Workplace,115,Cattell
+16,Implications Grid,,tec-implications-grid,إنجليزي فقط,technique,psychology,Personality in the Workplace,135,Kelly
+17,Lateral Thinking,,con-lateral-thinking,إنجليزي فقط,concept,psychology,Personality in the Workplace,174,Creativity
+18,Life Space,,con-life-space,إنجليزي فقط,concept,psychology,Personality in the Workplace,82,Lewin
+19,Lowenfeld World Test,,ins-lowenfeld-world-test,إنجليزي فقط,instrument,psychology,Personality in the Workplace,66,
+20,Mesomorph,,con-mesomorph,إنجليزي فقط,concept,psychology,Personality in the Workplace,4,Sheldon
+21,Meta Needs,,con-meta-needs,إنجليزي فقط,concept,psychology,Personality in the Workplace,71,Maslow
+22,Moral Anxiety,,con-moral-anxiety,إنجليزي فقط,concept,psychology,Personality in the Workplace,52,Freud
+23,Neurotic Anxiety,,con-neurotic-anxiety,إنجليزي فقط,concept,psychology,Personality in the Workplace,51,Freud
+24,Phenomenal Field,,con-phenomenal-field,إنجليزي فقط,concept,psychology,Personality in the Workplace,73,Rogers
+25,Pre-School Personality Quiz,,ins-pre-school-personality-quiz,إنجليزي فقط,instrument,psychology,Personality in the Workplace,115,Cattell
+26,Primary Process,,con-primary-process,إنجليزي فقط,concept,psychology,Personality in the Workplace,48,Freud
+27,Proactive-Reactive Dimension,,con-proactive-reactive-dimension,إنجليزي فقط,concept,psychology,Personality in the Workplace,184,Cognitive style
+28,Process Schizophrenia,,dis-process-schizophrenia,إنجليزي فقط,disorder,psychiatry,Personality in the Workplace,203,Historical subtype
+29,Q-Sort Technique,,tec-q-sort-technique,إنجليزي فقط,technique,psychology,Personality in the Workplace,77,
+30,Reactive Schizophrenia,,dis-reactive-schizophrenia,إنجليزي فقط,disorder,psychiatry,Personality in the Workplace,203,Historical subtype
+31,Realistic Anxiety,,con-realistic-anxiety,إنجليزي فقط,concept,psychology,Personality in the Workplace,51,Freud
+32,Reality Principle,,con-reality-principle,إنجليزي فقط,concept,psychology,Personality in the Workplace,49,Freud
+33,Reflectivity-Impulsivity Dimension,,con-reflectivity-impulsivity-dimension,إنجليزي فقط,concept,psychology,Personality in the Workplace,180,Cognitive style
+34,Reversal Theory,,con-reversal-theory,إنجليزي فقط,concept,psychology,Personality in the Workplace,139,Apter
+35,Rosenberg Occupations and Values Test,,ins-rosenberg-occupations-and-values-test,إنجليزي فقط,instrument,psychology,Personality in the Workplace,123,
+36,Rothwell-Miller Interest Blank,,ins-rothwell-miller-interest-blank,إنجليزي فقط,instrument,psychology,Personality in the Workplace,123,
+37,Secondary Process,,con-secondary-process,إنجليزي فقط,concept,psychology,Personality in the Workplace,49,Freud
+38,Situations Grid,,tec-situations-grid,إنجليزي فقط,technique,psychology,Personality in the Workplace,135,Kelly
+39,Social Attitude Inventory,,ins-social-attitude-inventory,إنجليزي فقط,instrument,psychology,Personality in the Workplace,120,Eysenck
+40,Somatotyping,,con-somatotyping,إنجليزي فقط,concept,psychology,Personality in the Workplace,5,Sheldon
+41,Telic and Paratelic Modes,,con-telic-and-paratelic-modes,إنجليزي فقط,concept,psychology,Personality in the Workplace,137,Apter
+42,Workaholism,,con-workaholism,إنجليزي فقط,concept,psychology,Personality in the Workplace,72,

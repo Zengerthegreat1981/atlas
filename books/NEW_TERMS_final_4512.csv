@@ -1,0 +1,25 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Adaptive Denial,,con-adaptive-denial-dbt,إنجليزي فقط,concept,psychology,DBT A  ,140,DBT substance use adaptation: the belief that one problem is solved or absent; in DBT addiction treatment it is paired with burning bridges and urge surfing
+2,Addict Mind,,con-addict-mind-dbt,إنجليزي فقط,concept,psychology,DBT A  ,138,"DBT addiction state of mind: dominated by craving and drug use, contrasted with clean mind and clear mind"
+3,Alternate Rebellion,,con-alternate-rebellion-dbt,إنجليزي فقط,concept,psychology,DBT A  ,140,"DBT substance use skill: expressing defiance through safe, non-drug acts instead of using"
+4,Clean Mind,,con-clean-mind-dbt,إنجليزي فقط,concept,psychology,DBT A  ,138,"DBT addiction state of mind: abstinent and no longer thinking about drugs, but at risk of complacency"
+5,Clear Mind,,con-clear-mind-dbt,إنجليزي فقط,concept,psychology,DBT A  ,138,"DBT addiction state of mind: abstinent but still vulnerable to relapse, balanced between clean mind and addict mind"
+6,Cope Ahead Skill,,tec-cope-ahead-skill,إنجليزي فقط,technique,psychology,DBT A  ,44,"DBT emotion regulation skill: rehearsing in imagination how to handle a feared situation, used for anxiety and panic"
+7,Crisis Stabilization Scale,,ins-crisis-stabilization-scale,إنجليزي فقط,instrument,psychiatry,DBT A  ,93,Inpatient outcome measure used to track crisis stabilization in adolescent DBT units
+8,DBT-Linehan Board of Certification,,org-dbt-linehan-board-of-certification,إنجليزي فقط,organization,psychology,DBT A  ,174,Body that certifies clinicians and programs in Dialectical Behavior Therapy
+9,DEAR MAN Skill,,tec-dear-man-skill,إنجليزي فقط,technique,psychology,DBT A  ,43,"DBT interpersonal effectiveness skill for making requests: Describe, Express, Assert, Reinforce, stay Mindful, Appear confident, Negotiate"
+10,Dialectical Dilemmas,,con-dialectical-dilemmas-adolescent-dbt,إنجليزي فقط,concept,psychology,DBT A  ,16,Adolescent DBT polarities such as excessive leniency versus authoritarian control and forcing autonomy versus fostering dependence
+11,Dialectical Milieu,,con-dialectical-milieu-partial-hospital,إنجليزي فقط,concept,psychology,DBT A  ,64,Treatment environment in partial hospital programs balancing opposing demands such as nurturance and benevolent demandingness
+12,Emotional Myths,,con-emotional-myths-dbt,إنجليزي فقط,concept,psychology,DBT A  ,197,DBT emotion regulation handout correcting false beliefs about emotions
+13,Family Chain Analysis,,tec-family-chain-analysis,إنجليزي فقط,technique,psychology,DBT A  ,210,Family-adapted behavior chain analysis worksheet used in adolescent DBT
+14,Family-Based Treatment for Eating Disorders,,tec-family-based-treatment-eating-disorders,إنجليزي فقط,technique,psychiatry,DBT A  ,110,"Maudsley-style parent-led treatment for adolescent eating disorders, discussed alongside DBT adaptation"
+15,Freiburg Mindfulness Inventory,,ins-freiburg-mindfulness-inventory,إنجليزي فقط,instrument,psychology,DBT A  ,82,Self-report measure of mindfulness used to evaluate DBT in partial hospital programs
+16,Kiddie-SADS,,ins-kiddie-sads,إنجليزي فقط,instrument,psychiatry,DBT A  ,167,Semi-structured diagnostic interview for children and adolescents used to assess comorbid diagnoses
+17,Nurturance Versus Benevolent Demandingness,,con-nurturance-benevolent-demandingness,إنجليزي فقط,concept,psychology,DBT A  ,66,Dialectical dilemma in DBT milieu balancing caring warmth and firm expectations
+18,Skills Training for Emotional Problem-Solving for Adolescents,,tec-skills-training-emotional-problem-solving-adolescents,إنجليزي فقط,technique,psychology,DBT A  ,99,DBT STEPS-A: a school-based universal social-emotional curriculum adapting DBT skills for adolescents
+19,Substance Abuse Subtle Screening Inventory-Adolescent,,ins-substance-abuse-subtle-screening-inventory-adolescent,إنجليزي فقط,instrument,psychiatry,DBT A  ,145,"Screening questionnaire for adolescent substance use disorder, used for outcome evaluation in DBT"
+20,Super Groups,,tec-super-groups-dbt,إنجليزي فقط,technique,psychology,DBT A  ,68,Large combined community-style groups used in DBT partial hospital programs
+21,Teen Talk,,tec-teen-talk-dbt-school,إنجليزي فقط,technique,psychology,DBT A  ,100,DBT-informed skills group format for adolescents in school sites with session outline and outcome measures
+22,Unwavering Centeredness Versus Compassionate Flexibility,,con-unwavering-centeredness-compassionate-flexibility,إنجليزي فقط,concept,psychology,DBT A  ,67,Dialectical dilemma for DBT therapists in the milieu
+23,Walking the Middle Path,,tec-walking-the-middle-path,إنجليزي فقط,technique,psychology,DBT A  ,45,"Adolescent DBT skills module by Miller, Rathus and Linehan on dialectics, validation and behavior change in families"
+24,Ways of Coping Checklist,,ins-ways-of-coping-checklist,إنجليزي فقط,instrument,psychology,DBT A  ,49,Self-report coping inventory used to evaluate outpatient adolescent DBT outcomes

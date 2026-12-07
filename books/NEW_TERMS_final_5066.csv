@@ -1,0 +1,9 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Equipoise,,con-equipoise,إنجليزي فقط,concept,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",93,MI stance of not steering the client toward one choice.
+2,FRAMES,,con-frames,إنجليزي فقط,concept,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",115,"Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy brief-intervention model."
+3,HEADSS Assessment,,ins-headss-assessment,إنجليزي فقط,instrument,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",151,"Adolescent psychosocial screen: Home, Education, Activities, Drugs, Sexuality, Suicide."
+4,Helpful Response Questionnaire,,ins-helpful-response-questionnaire,إنجليزي فقط,instrument,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",202,Indexed as helpful response questionnaire (HRQs); used to rate MI responses.
+5,Motivational Interviewing Network of Trainers,,org-motivational-interviewing-network-of-trainers,إنجليزي فقط,organization,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",201,MINT.
+6,Motivational Interviewing Treatment Integrity Scale,,ins-motivational-interviewing-treatment-integrity-scale,إنجليزي فقط,instrument,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",209,MITI 3.1.1.
+7,Motivational Model of Pain Self-Management,,con-motivational-model-of-pain-self-management,إنجليزي فقط,concept,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",174,Named model in the index.
+8,Rolling with Resistance,,tec-rolling-with-resistance,إنجليزي فقط,technique,psychology,"Motivational Interviewing: A Guide for Medical Trainees (Douaihy, Kelly, and Gold)",206,MI technique.

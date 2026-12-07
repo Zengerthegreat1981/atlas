@@ -1,0 +1,10 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Dependent-Victimized Personality,,dis-dependent-victimized-personality,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",705,PDM personality style; dependent personality disorder is already logged
+2,Disorders of Emotional Range and Stability,,dis-disorders-of-emotional-range-and-stability,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",91,IEC04 infancy/early childhood category
+3,Emotionally Dysregulated Personality,,dis-emotionally-dysregulated-personality,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",729,PDM personality prototype
+4,Hypersensitive or Overresponsive Disorder,,dis-hypersensitive-or-overresponsive-disorder,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",75,IEC02.01 regulatory-sensory pattern
+5,Hyposensitive or Underresponsive Disorder,,dis-hyposensitive-or-underresponsive-disorder,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",77,IEC02.02 self-absorbed pattern
+6,Late-Onset Psychosis,,dis-late-onset-psychosis,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",991,Older-adult symptom pattern SOA1.1
+7,Neurodevelopmental Disorders of Relating and Communicating,,dis-neurodevelopmental-disorders-of-relating-and-communicating,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",60,IEC01
+8,Psychodiagnostic Chart,,ins-psychodiagnostic-chart,إنجليزي فقط,instrument,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",1057,PDC-3
+9,Regulatory-Sensory Processing Disorder,,dis-regulatory-sensory-processing-disorder,إنجليزي فقط,disorder,psychiatry,"Psychodynamic Diagnostic Manual, 3rd ed. (Lingiardi and McWilliams)",73,IEC02; sensory processing disorder is a separate logged term

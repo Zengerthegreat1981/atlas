@@ -1,0 +1,25 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Essential Unidimensionality,,con-essential-unidimensionality,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+2,Expected A Posteriori,,con-expected-a-posteriori,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,EAP estimator
+3,Flexilevel Test,,ins-flexilevel-test,إنجليزي فقط,instrument,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+4,Four-Parameter Logistic Model,,con-four-parameter-logistic-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+5,Generalized Rating Scale Model,,con-generalized-rating-scale-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+6,Heterogeneous Graded Response Model,,con-heterogeneous-graded-response-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+7,Homogeneous Graded Response Model,,con-homogeneous-graded-response-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+8,HYBRID Model,,con-hybrid-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Named item-response model in de Ayala
+9,Item Parameter Drift,,con-item-parameter-drift,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+10,Item-Person Map,,con-item-person-map,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory
+11,Local Independence,,con-local-independence,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,445,Item response theory assumption
+12,Mixed Rasch Model,,con-mixed-rasch-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Item response theory
+13,Multidimensional Item Response Theory,,con-multidimensional-item-response-theory,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,MIRT
+14,Multiple-Choice Model,,con-multiple-choice-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Bock multiple-choice IRT model
+15,Noncompensatory Multidimensional Model,,con-noncompensatory-multidimensional-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Item response theory
+16,Normal Ogive Model,,con-normal-ogive-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Item response theory
+17,One-Parameter Logistic Model,,con-one-parameter-logistic-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,1PL
+18,Option Response Function,,con-option-response-function,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Item response theory
+19,Outfit Statistic,,con-outfit-statistic,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,446,Rasch fit statistic
+20,Scalogram,,con-scalogram,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,447,Guttman scalogram
+21,Trace Line,,con-trace-line,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,447,Item response theory
+22,Truncated Two-Parameter Logistic Model,,con-truncated-two-parameter-logistic-model,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,447,Truncated 2PL
+23,Two-Stage Test,,ins-two-stage-test,إنجليزي فقط,instrument,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,447,Item response theory
+24,Within-Item Multidimensionality,,con-within-item-multidimensionality,إنجليزي فقط,concept,psychology,The Theory and Practice of Item Response Theory - R. J. de Ayala,447,Item response theory

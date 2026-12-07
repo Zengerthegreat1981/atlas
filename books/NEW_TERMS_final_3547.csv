@@ -1,0 +1,8 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Benign Aggression,,con-benign-aggression,إنجليزي فقط,concept,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",5,"Fromm's contrast, used for the origins of violence"
+2,Brain Fingerprinting,,tec-brain-fingerprinting,إنجليزي فقط,technique,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",27,"Farwell P300 forensic method, indexed under lie detectors"
+3,Disorganized Killer,,con-disorganized-killer,إنجليزي فقط,concept,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",70,FBI organized/disorganized homicide typology
+4,Malignant Aggression,,con-malignant-aggression,إنجليزي فقط,concept,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",5,Fromm's contrast with benign aggression
+5,NEUROPSI,,ins-neuropsi,إنجليزي فقط,instrument,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",81,Ostrosky neuropsychological battery
+6,Organized Killer,,con-organized-killer,إنجليزي فقط,concept,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",69,FBI organized/disorganized homicide typology
+7,Type D Personality,,con-type-d-personality,إنجليزي فقط,concept,psychology,"Ostrosky and Ardila, Neuropsychology of Criminal Behavior",9,Denollet distressed personality; not Type A or Type B

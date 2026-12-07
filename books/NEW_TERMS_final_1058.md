@@ -1,0 +1,20 @@
+# Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology
+
+Term source: subject index. New terms: 14. Pages are the printed pages cited in the index, not PDF page numbers.
+
+| Number | English | Arabic | Slug | Language | Type | Part | Source book | Source page | Note |
+|---:|---|---|---|---|---|---|---|---|---|
+| 1 | Attitude-Engagement Model |  | con-attitude-engagement-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 282 | Links job attitudes to work engagement. I-O psychology source. |
+| 2 | Categorization-Elaboration Model |  | con-categorization-elaboration-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 682 | Diversity and information elaboration in teams. I-O psychology source. |
+| 3 | Competing Values Framework |  | con-competing-values-framework | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 648 | Quinn organizational-culture framework. Indexed as CVF. I-O psychology source. |
+| 4 | Denison Organizational Culture Survey |  | ins-denison-organizational-culture-survey | إنجليزي فقط | instrument | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 649 | Indexed as DOCS. I-O psychology source. |
+| 5 | Flexible Leadership Theory |  | con-flexible-leadership-theory | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 375 | Yukl flexible-leadership account. I-O psychology source. |
+| 6 | Implicit Leadership Theory |  | con-implicit-leadership-theory | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 374 | Categorization account of leadership prototypes. I-O psychology source. |
+| 7 | Job Demands-Control Model |  | con-job-demands-control-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 566 | Indexed as job demand-job control model. I-O psychology source. |
+| 8 | Job Demands-Control-Support Model |  | con-job-demands-control-support-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 529 | Karasek-Theorell extension of the demand-control model. I-O psychology source. |
+| 9 | Job Demands-Resources Model |  | con-job-demands-resources-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 529-530 | Demands and resources account of work strain. I-O psychology source. |
+| 10 | Lens Model |  | con-lens-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 494-495 | Brunswik lens model, as used in judgment research. I-O psychology source. |
+| 11 | Sociotechnical Systems Theory |  | con-sociotechnical-systems-theory | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 528-529 | Joint optimization of social and technical work systems. I-O psychology source. |
+| 12 | Temporal Motivation Theory |  | con-temporal-motivation-theory | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 319 | Steel and Konig temporal motivation theory. I-O psychology source. |
+| 13 | Tett and Burnett Trait-Based Model |  | con-tett-and-burnett-trait-based-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 95-96 | Trait-based model of job performance. Surnames as indexed. I-O psychology source. |
+| 14 | Vitamin Model |  | con-vitamin-model | إنجليزي فقط | concept | psychology | Handbook of Psychology, Vol. 12: Industrial and Organizational Psychology | 567 | Warr vitamin model of job characteristics. I-O psychology source. |

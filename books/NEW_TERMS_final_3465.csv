@@ -1,0 +1,10 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Alcohol Expectancy Questionnaire,,ins-alcohol-expectancy-questionnaire,إنجليزي فقط,instrument,psychiatry,"Handbook of Item Response Theory, Volume One: Models",473,"AEQ, cited as an empirical IRT example."
+2,College Alcohol Problem Scale,,ins-college-alcohol-problem-scale,إنجليزي فقط,instrument,psychiatry,"Handbook of Item Response Theory, Volume One: Models",473,"CAPS, cited beside the Alcohol Expectancy Questionnaire."
+3,Diffusion Model,,con-diffusion-model,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",284,Ratcliff evidence-accumulation model of choice and response time. Distinct from identity diffusion.
+4,Linear Logistic Test Model,,con-linear-logistic-test-model,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",211,"LLTM, Fischer model that decomposes item difficulty into cognitive operations."
+5,Loglinear Cognitive Diagnosis Model,,con-loglinear-cognitive-diagnosis-model,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",236,LCDM for attribute-based cognitive diagnosis.
+6,Short Portable Mental Status Questionnaire,,ins-short-portable-mental-status-questionnaire,إنجليزي فقط,instrument,psychiatry,"Handbook of Item Response Theory, Volume One: Models",65,"SPMSQ cognitive screen, cited as a continuous-response example."
+7,Testlet Response Theory,,con-testlet-response-theory,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",422,Model for items nested in shared passages or testlets.
+8,Three-Parameter Logistic Model,,con-three-parameter-logistic-model,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",6,"3PL item-response model with discrimination, difficulty, and guessing."
+9,Two-Parameter Logistic Model,,con-two-parameter-logistic-model,إنجليزي فقط,concept,psychology,"Handbook of Item Response Theory, Volume One: Models",13,2PL item-response model with discrimination and difficulty.

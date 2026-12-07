@@ -1,0 +1,68 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acculturation,,con-acculturation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),227,
+2,Acculturative Stress,,con-acculturative-stress,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),227,
+3,Adaptive Patterns,,con-adaptive-patterns,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),227,
+4,Adlerian Assessment,,tec-adlerian-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),227,
+5,Adlerian Case Conceptualization,,tec-adlerian-case-conceptualization,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),227,
+6,Backward Reasoning,,con-backward-reasoning,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),227,clinical reasoning process
+7,Biopsychosocial Assessment,,tec-biopsychosocial-assessment,إنجليزي فقط,technique,psychiatry,Case Conceptualization (Sperry & Sperry),227,
+8,Biopsychosocial Case Conceptualization,,tec-biopsychosocial-case-conceptualization,إنجليزي فقط,technique,psychiatry,Case Conceptualization (Sperry & Sperry),227,
+9,Biopsychosocial Method,,tec-biopsychosocial-method,إنجليزي فقط,technique,psychiatry,Case Conceptualization (Sperry & Sperry),228,
+10,Brief Dynamic Assessment,,tec-brief-dynamic-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),228,
+11,Brief Dynamic Case Conceptualization,,tec-brief-dynamic-case-conceptualization,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),228,
+12,Brief Dynamic Psychotherapy,,tec-brief-dynamic-psychotherapy,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),228,
+13,Case Conceptualization,,con-case-conceptualization,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),228,
+14,Case Formulation,,con-case-formulation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),228,
+15,Case Summary,,con-case-summary,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),228,
+16,Clinical Assessment,,tec-clinical-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),228,
+17,Clinical Formulation,,con-clinical-formulation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),229,
+18,Cognitive-Behavioral Assessment,,tec-cognitive-behavioral-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),229,
+19,Cognitive-Behavioral Case Conceptualization,,tec-cognitive-behavioral-case-conceptualization,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),229,
+20,Corrective Emotional Experience,,con-corrective-emotional-experience,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),229,
+21,Countertransference,,con-countertransference,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),228,log has only combined Transference and Countertransference
+22,Cultural Explanation,,con-cultural-explanation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),229,
+23,Cultural Formulation,,con-cultural-formulation,إنجليزي فقط,concept,psychiatry,Case Conceptualization (Sperry & Sperry),229,
+24,Cultural Identity,,con-cultural-identity,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),229,
+25,Cultural Intervention,,tec-cultural-intervention,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),229,
+26,Culturally Sensitive Treatment,,tec-culturally-sensitive-treatment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),229,
+27,Deductive Reasoning Process,,con-deductive-reasoning-process,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),229,
+28,Diagnostic Assessment,,tec-diagnostic-assessment,إنجليزي فقط,technique,psychiatry,Case Conceptualization (Sperry & Sperry),229,
+29,Diagnostic Formulation,,con-diagnostic-formulation,إنجليزي فقط,concept,psychiatry,Case Conceptualization (Sperry & Sperry),229,
+30,Dynamic Assessment,,tec-dynamic-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,
+31,Dynamic Interpretation,,tec-dynamic-interpretation,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,
+32,Early Recollections,,tec-early-recollections,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,Adlerian technique
+33,Explanatory Power,,con-explanatory-power,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,criterion for evaluating case formulations
+34,Forward Reasoning,,con-forward-reasoning,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,clinical reasoning process
+35,Genetic Interpretation,,tec-genetic-interpretation,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,
+36,Habituation,,con-habituation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,related to log entry Exposure Habituation
+37,Inductive Reasoning Process,,con-inductive-reasoning-process,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+38,Integrative Case Conceptualization Model,,sch-integrative-case-conceptualization-model,إنجليزي فقط,school,psychology,Case Conceptualization (Sperry & Sperry),230,
+39,Integrative Pattern-Focused Assessment,,tec-integrative-pattern-focused-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,
+40,Integrative Treatment Formulation Statement,,tec-integrative-treatment-formulation-statement,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),230,
+41,Intermediate Beliefs,,con-intermediate-beliefs,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,cognitive therapy
+42,Life Tasks,,con-life-tasks,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,Adlerian concept
+43,Life-Style,,con-life-style,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,Adlerian concept
+44,Maladaptive Pattern,,con-maladaptive-pattern,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+45,Orders of Change,,con-orders-of-change,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+46,Pattern Change,,con-pattern-change,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+47,Perpetuant,,con-perpetuant,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,maintaining factor in clinical formulation
+48,Precipitant,,con-precipitant,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+49,Predictive Power,,con-predictive-power,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,criterion for evaluating case formulations
+50,Predisposition,,con-predisposition,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),230,
+51,Prognosis,,con-prognosis,إنجليزي فقط,concept,psychiatry,Case Conceptualization (Sperry & Sperry),231,
+52,Psychological Wellness,,con-psychological-wellness,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,
+53,Psychotropic Medication,,trm-psychotropic-medication,إنجليزي فقط,term,psychiatry,Case Conceptualization (Sperry & Sperry),231,
+54,Reasoning Processes,,con-reasoning-processes,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,in case conceptualization
+55,Relational Styles,,con-relational-styles,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,
+56,Situational Pattern,,con-situational-pattern,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,
+57,Social Interest,,con-social-interest,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,Adlerian concept (Gemeinschaftsgefuhl)
+58,Social Isolation,,con-social-isolation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),231,
+59,Solution-Focused Assessment,,tec-solution-focused-assessment,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),231,
+60,Solution-Focused Case Conceptualization,,tec-solution-focused-case-conceptualization,إنجليزي فقط,technique,psychology,Case Conceptualization (Sperry & Sperry),231,
+61,Treatment Focus,,con-treatment-focus,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,
+62,Treatment Formulation,,con-treatment-formulation,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,
+63,Treatment Goal,,con-treatment-goal,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,
+64,Treatment Intervention,,con-treatment-intervention,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,
+65,Treatment Plan,,con-treatment-plan,إنجليزي فقط,concept,psychiatry,Case Conceptualization (Sperry & Sperry),232,
+66,Treatment Strategy,,con-treatment-strategy,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,
+67,Vulnerability,,con-vulnerability,إنجليزي فقط,concept,psychology,Case Conceptualization (Sperry & Sperry),232,diathesis/predisposing vulnerability

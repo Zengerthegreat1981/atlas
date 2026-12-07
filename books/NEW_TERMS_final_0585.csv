@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Cannot Say Score,,con-cannot-say-score,إنجليزي فقط,concept,psychology,Personality Assessment in Managed Health Care,95,MMPI validity
+2,Health Maintenance Organizations,,org-health-maintenance-organizations,إنجليزي فقط,organization,psychology,Personality Assessment in Managed Health Care,73,
+3,K Scale,,ins-k-scale,إنجليزي فقط,instrument,psychology,Personality Assessment in Managed Health Care,96,MMPI validity
+4,Lie Scale,,ins-lie-scale,إنجليزي فقط,instrument,psychology,Personality Assessment in Managed Health Care,95,MMPI validity
+5,Lithium Response Scale,,ins-lithium-response-scale,إنجليزي فقط,instrument,psychiatry,Personality Assessment in Managed Health Care,119,
+6,Managed Care Organizations,,org-managed-care-organizations,إنجليزي فقط,organization,psychology,Personality Assessment in Managed Health Care,62,
+7,Negative Work Attitudes Scale,,ins-negative-work-attitudes-scale,إنجليزي فقط,instrument,psychology,Personality Assessment in Managed Health Care,100,
+8,Neurotic Triad,,con-neurotic-triad,إنجليزي فقط,concept,psychology,Personality Assessment in Managed Health Care,114,MMPI
+9,Pain Assessment Index,,ins-pain-assessment-index,إنجليزي فقط,instrument,psychology,Personality Assessment in Managed Health Care,190,
+10,Patient-Treatment Matching,,proc-patient-treatment-matching,إنجليزي فقط,procedure,psychology,Personality Assessment in Managed Health Care,28,
+11,Plea for Help Pattern,,con-plea-for-help-pattern,إنجليزي فقط,concept,psychology,Personality Assessment in Managed Health Care,96,MMPI
+12,Preferred Provider Organizations,,org-preferred-provider-organizations,إنجليزي فقط,organization,psychology,Personality Assessment in Managed Health Care,62,
+13,Resistance Potential,,con-resistance-potential,إنجليزي فقط,concept,psychology,Personality Assessment in Managed Health Care,50,
+14,Thalamotomy,,proc-thalamotomy,إنجليزي فقط,procedure,psychiatry,Personality Assessment in Managed Health Care,183,

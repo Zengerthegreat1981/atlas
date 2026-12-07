@@ -1,0 +1,36 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Chicago Youth Development Study,,stu-chicago-youth-development-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,629,
+2,Contextual Amplification,,con-contextual-amplification,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,30,
+3,Copenhagen Perinatal Project,,stu-copenhagen-perinatal-project,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,637-638,
+4,Developmental Trends Study,,stu-developmental-trends-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,640,
+5,Early Timing Hypothesis,,con-early-timing-hypothesis,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,30,
+6,Gender Intensification Hypothesis,,con-gender-intensification-hypothesis,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,240-242,
+7,Hormonal Influence Hypothesis,,con-hormonal-influence-hypothesis,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,30,
+8,Maturational Deviance Hypothesis,,con-maturational-deviance-hypothesis,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,30,
+9,Moral Justice Interview,,ins-moral-justice-interview,إنجليزي فقط,instrument,psychology,Handbook of Adolescent Psychology,165,
+10,Natural Ontogenetic Laboratory,,con-natural-ontogenetic-laboratory,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,5,
+11,Ontario Child Health Study,,stu-ontario-child-health-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,628,
+12,Pittsburgh Youth Study,,stu-pittsburgh-youth-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,631,
+13,Precocious Development Theory,,con-precocious-development-theory,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,436,
+14,Project on Human Development in Chicago Neighborhoods,,stu-project-on-human-development-in-chicago-neighborhoods,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,455,
+15,Rochester Youth Development Study,,stu-rochester-youth-development-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,640,
+16,Social-Cognitive Mapping,,tec-social-cognitive-mapping,إنجليزي فقط,technique,psychology,Handbook of Adolescent Psychology,388,
+17,Stage-Environment Fit Model,,con-stage-environment-fit-model,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,2,
+18,The Adolescent Study,,stu-the-adolescent-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,403,
+19,Triadic Reciprocal Causation,,con-triadic-reciprocal-causation,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,238,
+20,Virginia Twin Study of Adolescent Behavioral Development,,stu-virginia-twin-study-of-adolescent-behavioral-development,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,610,
+21,American Teen Study,,stu-american-teen-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,192,Named survey in the subject index; title is broad
+22,Beginning School Study,,stu-beginning-school-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,455,Baltimore Beginning School Study
+23,Carolina Longitudinal Study,,stu-carolina-longitudinal-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,631,Named cohort; which Carolina panel is not spelled out in the index
+24,Defining Issues Test,,ins-defining-issues-test,إنجليزي فقط,instrument,psychology,Handbook of Adolescent Psychology,162,Rest moral-judgment measure (DIT)
+25,Minnesota Family Twin Study,,stu-minnesota-family-twin-study,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,676,
+26,Monitoring the Future,,stu-monitoring-the-future,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,430,Ongoing adolescent survey
+27,National Longitudinal Study of Adolescent Health,,stu-national-longitudinal-study-of-adolescent-health,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,197,Add Health
+28,Philadelphia Biosocial Project,,stu-philadelphia-biosocial-project,إنجليزي فقط,study,psychology,Handbook of Adolescent Psychology,638,
+29,Political Socialization Theory,,con-political-socialization-theory,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,721,
+30,Quantum Opportunities Program,,tec-quantum-opportunities-program,إنجليزي فقط,technique,psychology,Handbook of Adolescent Psychology,725,Youth intervention program
+31,Reason and Rehabilitation,,tec-reason-and-rehabilitation,إنجليزي فقط,technique,psychology,Handbook of Adolescent Psychology,648,Offender cognitive skills program (R&R)
+32,Search Institute,,org-search-institute,إنجليزي فقط,organization,psychology,Handbook of Adolescent Psychology,771,Youth-development research organization
+33,Social Disorganization Theory,,con-social-disorganization-theory,إنجليزي فقط,concept,psychology,Handbook of Adolescent Psychology,470,Criminological theory used in the delinquency chapters
+34,Society for Research in Child Development,,org-society-for-research-in-child-development,إنجليزي فقط,organization,psychology,Handbook of Adolescent Psychology,749,SRCD
+35,Society for Research on Adolescence,,org-society-for-research-on-adolescence,إنجليزي فقط,organization,psychology,Handbook of Adolescent Psychology,6,SRA

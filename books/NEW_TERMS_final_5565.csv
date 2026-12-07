@@ -1,0 +1,4 @@
+number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Cohort-Sequential Design,,con-cohort-sequential-design,إنجليزي فقط,concept,psychology,The Process of Research in Psychology,508,Developmental design combining cross-sectional and longitudinal samples
+2,Ex Post Facto Design,,con-ex-post-facto-design,إنجليزي فقط,concept,psychology,The Process of Research in Psychology,511,Quasi-experiment grouping people by a pre-existing characteristic
+3,Interrupted Time Series Design,,con-interrupted-time-series-design,إنجليزي فقط,concept,psychology,The Process of Research in Psychology,513,Time series in which the treatment is an external event
