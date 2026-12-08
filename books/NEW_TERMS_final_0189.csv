@@ -1,0 +1,11 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Alarm Response,استجابة الإنذار,con-alarm-response,عربي فقط,concept,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,22,English translated
+2,Catastrophic Misinterpretation of Bodily Sensations,تفسيرات كارثية,con-catastrophic-misinterpretation-of-bodily-sensations,عربي فقط,concept,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,29,English translated
+3,Cognitive-Behavioral Model of Panic Disorder,النموذج المعرفي السلوكي لاضطراب الهلع,sch-cognitive-behavioral-model-of-panic-disorder,عربي فقط,school,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,20,English translated
+4,Fear of Fear,الخوف من الخوف,con-fear-of-fear,عربي + إنجليزي,concept,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,27,Printed as peur d'avoir peur; English translated
+5,Graded Exposure Hierarchy,التسلسل الهرمي للتعرض,tec-graded-exposure-hierarchy,عربي فقط,technique,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,44,English translated
+6,Hyperventilation,فرط التنفس,con-hyperventilation,عربي + إنجليزي,concept,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,22,Printed with French l'hyperventilation
+7,Panic Attack Self-Monitoring Grid,شبكة المراقبة الذاتية لنوبات الهلع,ins-panic-attack-self-monitoring-grid,عربي + إنجليزي,instrument,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,34,Printed with French name; English translated
+8,Phobic Thoughts Questionnaire,استبيان حول الأفكار الخوافية,ins-phobic-thoughts-questionnaire,عربي + إنجليزي,instrument,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,12,French QPP; English translated
+9,Relapse Prevention Card,بطاقة الوقاية من الانتكاسة,tec-relapse-prevention-card,عربي فقط,technique,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,57,English translated
+10,Vicious Circle of Panic,الحلقة المفرغة لاضطراب الهلع,con-vicious-circle-of-panic,عربي فقط,concept,psychiatry,دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو,25,English translated

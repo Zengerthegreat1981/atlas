@@ -1,0 +1,16 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Albert Erdman,ألبرت إردمان,thk-albert-erdman,عربي + إنجليزي,thinker,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,209,Cornell Medical Index co-author
+2,Bronchial Asthma,الربو الشعبي,dis-bronchial-asthma,عربي + إنجليزي,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,142,Printed with English
+3,Cornell Medical Index,قائمة كورنل للاضطرابات النفسجسمية,ins-cornell-medical-index,عربي فقط,instrument,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,56,Arabic name Cornell inventory of psychophysiological disorders; English translated
+4,Ebers Papyrus,بردية إيبرس,wrk-ebers-papyrus,عربي فقط,work,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,68,Ancient Egyptian medical text; English translated
+5,Emotional Hebetude,البلادة الانفعالية,syn-emotional-hebetude,عربي + إنجليزي,syndrome,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,128,Printed with English Emotional Hebetude
+6,Essential Hypertension,ضغط الدم الأساسي,dis-essential-hypertension,عربي + إنجليزي,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,154,Printed with English Essential
+7,History of Psychosomatic Disorders,تاريخ الاهتمام بالاضطرابات السيكوسوماتية,con-history-of-psychosomatic-disorders,عربي فقط,concept,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,23,English translated
+8,Keeve Brodman,كيف برودمان,thk-keeve-brodman,عربي + إنجليزي,thinker,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,56,Cornell Medical Index author; spelling from Latin print
+9,Life Stress Test,اختبار ضغوط الحياة,ins-life-stress-test,عربي فقط,instrument,psychology,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,209,English translated
+10,Peptic Ulcer,قرحة المعدة,dis-peptic-ulcer,عربي فقط,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,145,Gastric ulcer; English translated
+11,Personality Assessment Questionnaire,استبيان تقدير الشخصية,ins-personality-assessment-questionnaire,عربي فقط,instrument,psychology,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,211,Rohner questionnaire; English translated
+12,Psychosomatic Gastrointestinal Disorders,الاضطرابات المعدية المعوية,dis-psychosomatic-gastrointestinal-disorders,عربي + إنجليزي,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,140,Printed with English Gastrointestinal Disorder
+13,Psychosomatic Musculoskeletal Disorders,الاضطرابات العضلية العظمية,dis-psychosomatic-musculoskeletal-disorders,عربي + إنجليزي,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,142,Printed with English Musculoskeletal Disorders
+14,Psychosomatic Respiratory Disorders,اضطرابات التنفس,dis-psychosomatic-respiratory-disorders,عربي + إنجليزي,disorder,psychiatry,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,142,Printed with English Respiratory Disorders
+15,Ronald P. Rohner,رونالد رونر,thk-ronald-p-rohner,عربي فقط,thinker,psychology,الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا,211,Questionnaire author

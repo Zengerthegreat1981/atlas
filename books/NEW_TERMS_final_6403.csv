@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Break Time Technique,أسلوب وقت الاستراحة,tec-break-time-technique,عربي + إنجليزي,technique,psychology,الشخصية الحدية دليل عملي  ,133,Arabic pass; English printed in book as Break time
+2,Discouraged Borderline Subtype,النمط المحبط من اضطراب الشخصية الحدية,dis-discouraged-borderline-subtype,عربي فقط,disorder,psychiatry,الشخصية الحدية دليل عملي  ,52,Arabic pass; English translated (Millon 1996 subtype)
+3,Emotional Buttons,الأزرار الانفعالية,con-emotional-buttons,عربي + إنجليزي,concept,psychology,الشخصية الحدية دليل عملي  ,122,Arabic pass; English printed in book
+4,Fear of Abandonment,الخوف من الهجر,con-fear-of-abandonment,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,22,Arabic pass; English translated
+5,Four-Category Model of Attachment,نموذج التعلق ذو الأنماط الأربعة,con-four-category-model-of-attachment,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,44,Arabic pass; English translated (Bartholomew and Horowitz 1991)
+6,High-Risk Situations,المواقف العالية الخطورة,con-high-risk-situations,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,140,Arabic pass; English translated (Welch and Linehan 2002)
+7,Impulsive Borderline Subtype,النمط المندفع من اضطراب الشخصية الحدية,dis-impulsive-borderline-subtype,عربي فقط,disorder,psychiatry,الشخصية الحدية دليل عملي  ,53,Arabic pass; English translated (Millon 1996 subtype)
+8,Let It Out List,قائمة دعها تخرج,tec-let-it-out-list,عربي + إنجليزي,technique,psychology,الشخصية الحدية دليل عملي  ,99,Arabic pass; English printed in book
+9,Passive Aggression,العدوان السلبي,con-passive-aggression,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,242,Arabic pass; English translated
+10,Petulant Borderline Subtype,النمط العدواني من اضطراب الشخصية الحدية,dis-petulant-borderline-subtype,عربي فقط,disorder,psychiatry,الشخصية الحدية دليل عملي  ,53,Arabic pass; English translated (Millon 1996 subtype)
+11,Rigid Rationalization,العقلانية الجامدة,con-rigid-rationalization,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,242,Arabic pass; English translated
+12,Secure Attachment Style,نمط التعلق الآمن,con-secure-attachment-style,عربي فقط,concept,psychology,الشخصية الحدية دليل عملي  ,47,Arabic pass; English translated
+13,Self-Destructive Borderline Subtype,النمط المدمر للذات من اضطراب الشخصية الحدية,dis-self-destructive-borderline-subtype,عربي فقط,disorder,psychiatry,الشخصية الحدية دليل عملي  ,53,Arabic pass; English translated (Millon 1996 subtype)
+14,Venting Journal,يوميات التنفيس,tec-venting-journal,عربي + إنجليزي,technique,psychology,الشخصية الحدية دليل عملي  ,165,Arabic pass; English printed in book

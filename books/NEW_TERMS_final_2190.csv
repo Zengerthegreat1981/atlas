@@ -1,0 +1,11 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Case Conference,مؤتمر الحالة,proc-case-conference,عربي + إنجليزي,procedure,psychology,دليلك لبرامج الارشاد النفسي,64,Printed with English case conference
+2,Direct Counseling Interview,المقابلة الإرشادية المباشرة,tec-direct-counseling-interview,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,48,English translated
+3,Encounter Group Program for Self-Concept of the Elderly,برنامج مجموعات المواجهة لتحسين مفهوم الذات لدى المسنين,tec-encounter-group-program-for-self-concept-of-the-elderly,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,195,English translated
+4,Freedom of Will,حرية الإرادة,con-freedom-of-will,عربي + إنجليزي,concept,psychology,دليلك لبرامج الارشاد النفسي,177,Frankl; printed with English
+5,Indirect Counseling Interview,المقابلة الإرشادية غير المباشرة,tec-indirect-counseling-interview,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,48,English translated
+6,Montana School Counselor Association Program,برنامج رابطة مونتانا للمرشد النفسي المدرسي,tec-montana-school-counselor-association-program,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,274,English translated
+7,Psychological Situation,الموقف النفسي,con-psychological-situation,عربي + إنجليزي,concept,psychology,دليلك لبرامج الارشاد النفسي,163,Rotter; printed with English
+8,Reinforcement Value,قيمة التعزيز,con-reinforcement-value,عربي + إنجليزي,concept,psychology,دليلك لبرامج الارشاد النفسي,163,Rotter; printed with English
+9,School Counseling Program,برنامج الإرشاد النفسي المدرسي,tec-school-counseling-program,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,288,English translated
+10,Self-Control Counseling,الإرشاد النفسي عن طريق التحكم الذاتي,tec-self-control-counseling,عربي فقط,technique,psychology,دليلك لبرامج الارشاد النفسي,222,Kanfer model; English translated

@@ -5,11 +5,11 @@ Single master record of the book-scanning project. Source of truth for status is
 ## Totals
 
 - Books in queue: 6090 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)
-- Done (scanned, terms written): 1840 (final: 400, 2022/other/unrenamed/need renaming/OCTOBER: 1377, NOV 26: 38, psych encyclopedia: 25)
-- Skipped: 4249
-- Pending: 1
+- Done (scanned, terms written): 1874 (final: 414, 2022/other/unrenamed/need renaming/OCTOBER: 1384, NOV 26: 50, psych encyclopedia: 26)
+- Skipped: 4216
+- Pending: 0
 - Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.
-- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (30,358 terms, 1,860 files, 0 duplicates at last merge)
+- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (31,010 terms, 1,892 files, 0 duplicates at last merge)
 
 ## How to continue
 
@@ -56,13 +56,21 @@ Single master record of the book-scanning project. Source of truth for status is
 | 93 | Work Psychology- Understanding Human Behaviour in the Workplace_John Arnold_Raymond C. Parkes.pdf | 77 | NEW_TERMS_final_0093.csv |
 | 94 | Work, personality and psychological distress- direct and moderating effects of the Big Five personality traits_Claudia Di Sanza.pdf | 9 | NEW_TERMS_final_0094.csv |
 | 96 | Write Yourself- Creative Writing and Personal Development_Celia Hunt.pdf | 15 | NEW_TERMS_final_0096.csv |
+| 112 | الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا.pdf [Arabic] | 15 | NEW_TERMS_final_0112.csv |
 | 124 | المرجع الأساسي للذاكرة (2).pdf [Arabic] | 29 | NEW_TERMS_final_0124.csv |
+| 134 | دليل المقاييس والاختبارات (2).pdf [Arabic] | 22 | NEW_TERMS_final_0134.csv |
 | 145 | معجم علم النفس ١ (2).pdf [Arabic] | 8 | NEW_TERMS_final_0145.csv |
 | 146 | معجم علم النفس ٢ (2).pdf [Arabic] | 14 | NEW_TERMS_final_0146.csv |
 | 147 | معجم علم النفس ٣ (2).pdf [Arabic] | 38 | NEW_TERMS_final_0147.csv |
 | 148 | معجم علم النفس ٤ (2).pdf [Arabic] | 34 | NEW_TERMS_final_0148.csv |
 | 149 | معجم علم النفس ٥ (2).pdf [Arabic] | 21 | NEW_TERMS_final_149.csv |
 | 150 | معجم علم النفس ٦ (2).pdf [Arabic] | 101 | NEW_TERMS_final_0150.csv |
+| 186 | دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا - 2017.pdf [Arabic] | 14 | NEW_TERMS_final_0186.csv |
+| 188 | دليل الممارسة لإدارة الغضب_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 7 | NEW_TERMS_final_0188.csv |
+| 189 | دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 10 | NEW_TERMS_final_0189.csv |
+| 190 | دليل الممارسة لعلاج القلق الاجتماعي_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 8 | NEW_TERMS_final_0190.csv |
+| 191 | دليل عملي تكاملي لعلاج ما بعد الصدمة_محمد نجيب أحمد الصيود.pdf [Arabic] | 17 | NEW_TERMS_final_0191.csv |
+| 208 | عين العقل - دليل المعالج المعرفي لتنمية التفكير العقلاني الإيجابي_عبد الستار إبراهيم.pdf [Arabic] | 12 | NEW_TERMS_final_0208.csv |
 | 269 | A Compendium of Psychosocial Measures_ Assessment of People with Serious Mental Illness in the Community - any means.pdf | 282 | NEW_TERMS_final_0269.csv |
 | 273 | APA Handbook of Testing and Assessment in Psychology, Vol. 1_ Test Theory and Testing and Assessment in Industrial and Organizational Psychology - Kurt F. Geisinger.pdf | 47 | NEW_TERMS_final_0273.csv |
 | 274 | APA handbook of testing and assessment in psychology, Vol. 2, Testing and assessment in clinical and counseling psychology - K. F. Geisinger - Vol 2.pdf | 92 | NEW_TERMS_final_0274.csv |
@@ -104,6 +112,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 360 | the-strength-of-selfacceptance-2013pdf-pdf-free - the Publisher.pdf | 36 | NEW_TERMS_final_0360.csv |
 | 361 | treatment plan - therapists_guide_to_brief_cbtmanual.pdf | 8 | NEW_TERMS_final_0361.csv |
 | 362 | Workbook for Adult Children of Emotionally Immature Parents How - Wright Publishers - 2022.pdf | 6 | NEW_TERMS_final_0362.csv |
+| 398 | الدليل المساعد لكيفية التعامل مع اضطراب ما بعد الصدمة - فريق مبادرة نَفْس نوره ف - 2022.pdf [Arabic] | 5 | NEW_TERMS_final_0398.csv |
 | 443 | المرجع الدوائي فى الطب النفسي (2).pdf [Arabic] | 41 | NEW_TERMS_final_0443.csv |
 | 474 | 5-Minute Self-Discipline Exercises_Christine Li, PhD.pdf | 1 | NEW_TERMS_final_0474.csv |
 | 486 | Conflict Management A Practical Guide to Developing Negotiation Strategies - Barbara A. Budjac Corvette - 2014.pdf | 14 | NEW_TERMS_final_0486.csv |
@@ -185,9 +194,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 611 | Telling Yourself the Truth - Find Your Way Out of Depression, Anxiety, Fear, Anger, and Other Common Problems by Applying the Principles of Misbelief Therapy_William Backus.pdf | 2 | NEW_TERMS_final_0611.csv |
 | 614 | The ENCYCLOPEDIA_ELLEN THACKERY AND MADELINE HARRIS, EDITORS.pdf | 9 | NEW_TERMS_final_0614.csv |
 | 615 | The Premium Counselling Relationship Manual - Neerja Chowdhary - Hamid Dabholkar - 2013.pdf | 4 | NEW_TERMS_final_0615.csv |
+| 628 | سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العلاج لساوكي العرفي لنمية الموكيدية ومهارت العياة الاجتماعية_منتدى سور الأزبكية دكتور عبد الستار إبراهيم.pdf [Arabic] | 8 | NEW_TERMS_final_0628.csv |
 | 645 | “Building on the foundation of schema therapy as laid by Jeffrey Young, the authors bring schema therapy into the third wave of therapies; in context and the actual effects_Bruce A. Stevens, PhD.pdf | 15 | NEW_TERMS_final_0645.csv |
 | 646 | “DBT Made Simple is an incredibly useful book that distills key elements of DBT into a clear, concise and practical guide. Illuminating clinical examples bring to life several DBT strategies and princ_Guide to Dialectical.pdf | 0 | NEW_TERMS_final_0646.csv |
 | 648 | The Big Book of ACT Metaphors_Jill A. Stoddard_Niloofar Afari.pdf | 31 | NEW_TERMS_final_0648.csv |
+| 649 | الدليل النهائي لاستخدام [ACT] لعلاج الإجهاد والقلق والاكتئاب والوسواس القهري_كرايج هوفمان.pdf [Arabic] | 0 |  |
+| 671 | التغلب على اكتئاب المراهقين دليل الأبوين (2).pdf [Arabic] | 4 | NEW_TERMS_final_0671.csv |
+| 717 | دليل الإرشاد الأسري - عبد الله بن ناصر السدحان (2018).pdf [Arabic] | 2 | NEW_TERMS_final_0717.csv |
+| 719 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب - كيرك ستروساهل (2018).pdf [Arabic] | 18 | NEW_TERMS_final_0719.csv |
 | 788 | مكتبة نور المعاني مصطلحات في علم النفس (2).pdf [Arabic] | 67 | NEW_TERMS_final_0788.csv |
 | 795 | 30-Second Brain_Anil Seth.pdf | 14 | NEW_TERMS_final_0795.csv |
 | 798 | 30-Second Psychology_Christian Jarrett.pdf | 32 | NEW_TERMS_final_0798.csv |
@@ -424,8 +438,13 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1126 | The CBT Toolbox, Second Edition_Jeff Riggenbach.pdf | 1 | NEW_TERMS_final_1126.csv |
 | 1127 | The Therapist’s Ultimate Solution Book_Judith Belmont.pdf | 7 | NEW_TERMS_final_1127.csv |
 | 1128 | The Ultimate Cognitive Behavioral Therapy Workbook_Leslie Sokol_Marci G. Fox.pdf | 11 | NEW_TERMS_final_1128.csv |
+| 2059 | الوالدية ودعم السلوك الإيجابي دليل عملي لحل مشكلات طفلك السلوكي.pdf [Arabic] | 0 |  |
+| 2075 | دليل الصحة النفسية المدرسية.pdf [Arabic] | 10 | NEW_TERMS_final_2075.csv |
+| 2119 | عباس نوح سليمان محمد الموسوي (2015).علم النفس التربوي مفاهيم و مبادئ .عمان.دار الرضوان للنشر و التوزيع (2).pdf [Arabic] | 35 | NEW_TERMS_final_2119.csv |
 | 2124 | موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2).pdf [Arabic] | 28 | NEW_TERMS_final_2124.csv |
 | 2125 | المرجع في علم النفس الفسيولوجي (2).pdf [Arabic] | 22 | NEW_TERMS_final_2125.csv |
+| 2188 | دليل المرشد.pdf [Arabic] | 26 | NEW_TERMS_final_2188.csv |
+| 2190 | دليلك لبرامج الارشاد النفسي.pdf [Arabic] | 10 | NEW_TERMS_final_2190.csv |
 | 2252 | 2025__general__RT0295_C00.fm_DPIUser16.pdf | 42 | NEW_TERMS_final_2252.csv |
 | 2254 | 2025__marriage & family counselling and therapy__RT8193_S000.qxd_Andy Stone.pdf | 17 | NEW_TERMS_final_2254.csv |
 | 2255 | 2025__marriage & family counselling and therapy__ffirs.qxd 10-29-04 3-59 PM Page i_MR2.pdf | 17 | NEW_TERMS_final_2255.csv |
@@ -481,6 +500,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3190 | session by session TREATMENT MANUAL FOR COGNITIVE BEHAVIORAL THERAPY FOR DEPRESSION.pdf | 0 | NEW_TERMS_final_3190.csv |
 | 3197 | therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf | 2 | NEW_TERMS_final_3197.csv |
 | 3199 | treatment plan for therapists guide to brief cbtmanual - South Central Mirecc Mental Illness Research, Education and Clinical Center.pdf | 0 | NEW_TERMS_final_3199.csv |
+| 3218 | دليل علاجي معرفي سلوكي لعلاج القلق العام.pdf [Arabic] | 6 | NEW_TERMS_final_3218.csv |
 | 3250 | (Current Clinical Psychiatry) Oliver Freudenreich - Psychotic Disorders - A Practical (2020) PDF  .pdf | 29 | NEW_TERMS_final_3250.csv |
 | 3252 | (Extended Version) Erikson, Erik Homburger - Erikson, Joan Mowat - The Life Cycle Completed (1997, W. W. Norton & Company)  .pdf | 3 | NEW_TERMS_final_3252.csv |
 | 3253 | (Leslie - S. - Greenberg, - Jeanne - C. - Watson) - Emotion-Focused Therapy PDF.pdf | 0 | NEW_TERMS_final_3253.csv |
@@ -776,6 +796,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3791 | G- fpp tex books keyword 5033-Palmer 5033-Palmer-Index.dvi_Ganesh Rao (Cepha Imaging INDIA) 4866 2001 Oct 23 13-15-14.pdf | 4 | NEW_TERMS_final_3791.csv |
 | 3850 | CBT for Occupational Stress in Health Professionals: Introducing a schema-focused approach - Martin R. Bamber.pdf | 14 | NEW_TERMS_final_3850.csv |
 | 3994 | WHO HIS HSI Rev.2012.03 eng.pdf | 1 | NEW_TERMS_final_3994.csv |
+| 4053 | تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع.pdf [Arabic] | 14 | NEW_TERMS_final_4053.csv |
 | 4060 | (APA Handbooks in Psychology) Gregory J. Madden - APA Handbook of Behavior Analysis. 1-American Psychological Association (2016).pdf | 6 | NEW_TERMS_final_4060.csv |
 | 4061 | (APA Handbooks in Psychology) Gregory J. Madden - APA Handbook of Behavior Analysis. 2-American Psychological Association (2016).pdf | 6 | NEW_TERMS_final_4061.csv |
 | 4062 | (Advances in Mental Health and Addiction) Edo Shonin, William Van Gordon, Mark D. Griffiths (Eds.)-Mindfulness and Buddhist-Derived Approaches in Mental Health and Addiction-Springer International Pub  .pdf | 18 | NEW_TERMS_final_4062.csv |
@@ -1810,6 +1831,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6087 | Clinical_Case_Formulation_Varieties_of_Approaches_by_Peter_Sturmey.pdf | 2 | NEW_TERMS_final_6087.csv |
 | 6090 | Counseling Techniques  .pdf | 2 | NEW_TERMS_final_6090.csv |
 | 6100 | Doing Something Different Solution-Focused Brief Therapy Practices (Thorana S. Nelson) (z-lib.org) (3).pdf | 4 | NEW_TERMS_final_6100.csv |
+| 6102 | Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية  .pdf [Arabic] | 52 | NEW_TERMS_final_6102.csv |
 | 6106 | Encyclopedia of The Mind  .pdf | 10 | NEW_TERMS_final_6106.csv |
 | 6118 | Handbook of Personality Disorders PDF  .pdf | 0 | NEW_TERMS_final_6118.csv |
 | 6125 | ICD-11 Framework for Personality Disorders  .pdf | 0 | NEW_TERMS_final_6125.csv |
@@ -1831,13 +1853,24 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6211 | The Science and Treatment of Psychological Disorders 16th Edition  .pdf | 14 | NEW_TERMS_final_6211.csv |
 | 6212 | The Solutions Focus The SIMPLE Way to Positive Change (People Skills for Professionals) (Paul Z Jackson, Mark McKergow) (z-lib.org) (1).pdf | 10 | NEW_TERMS_final_6212.csv |
 | 6216 | Treatment of Personality Disorders  .pdf | 12 | NEW_TERMS_final_6216.csv |
+| 6382 | الدليل إلى فهم علاج القلق  .pdf [Arabic] | 5 | NEW_TERMS_final_6382.csv |
+| 6403 | الشخصية الحدية دليل عملي  .pdf [Arabic] | 14 | NEW_TERMS_final_6403.csv |
 | 6475 | العلاج_الجماعي_و_الدراما_النفسية_مع_الأطفال_2017.pdf | 1 | NEW_TERMS_final_6475.csv |
 | 6528 | المرجع في الارشاد التربوي - هدى الحسيني بيبي PDF  .pdf [Arabic] | 17 | NEW_TERMS_final_6528.csv |
 | 6536 | المعجم_الموسوعي_للتحليل_النفسي_ج (1).pdf [Arabic] | 26 | NEW_TERMS_final_6536.csv |
 | 6537 | المعجم_الموسوعي_للتحليل_النفسي_ج.pdf [Arabic] | 18 | NEW_TERMS_final_6537.csv |
+| 6554 | الوسواس القهري دليل عملي للمريض .pdf [Arabic] | 11 | NEW_TERMS_final_6554.csv |
+| 6710 | دليل العلاج التعرضي السردي باللغة العربية PDF  .pdf [Arabic] | 11 | NEW_TERMS_final_6710.csv |
+| 6711 | دليل النجاة لاضطراب ثنائي القطب the bipolar disorder guide  .pdf [Arabic] | 9 | NEW_TERMS_final_6711.csv |
+| 6712 | دليل تأهيل المتعافين من الادمان  .pdf [Arabic] | 10 | NEW_TERMS_final_6712.csv |
+| 6721 | دليل_الإرشاد_النفسي_التربوي_رامي_الدولات_#rff404_رف_404.pdf [Arabic] | 19 | NEW_TERMS_final_6721.csv |
+| 6852 | فنيات_العلاج_المعرفي_دليل_الممارسين.pdf [Arabic] | 98 | NEW_TERMS_final_6852.csv |
 | 6860 | قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران  .pdf [Arabic] | 180 | NEW_TERMS_final_6860.csv |
 | 6861 | قاموس مصطلحات علم النفس  .pdf [Arabic] | 54 | NEW_TERMS_final_6861.csv |
+| 6933 | كتاب نظريات النمو مفاهيم وتطبيقات  .pdf [Arabic] | 43 | NEW_TERMS_final_6933.csv |
 | 6972 | لعب_الأدوار_في_العلاج_النفسي_دليل_المعالج.pdf | 6 | NEW_TERMS_final_6972.csv |
+| 7143 | ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس PDF  .pdf [Arabic] | 77 | NEW_TERMS_final_7143.csv |
+| 7148 | ♦المرجع في الفروق الفردية في السلوك الاجتماعي  .pdf [Arabic] | 29 | NEW_TERMS_final_7148.csv |
 | 7150 | ♦مفاهيم سيكولوجية في علم النفس وطرائق التدريس  .pdf [Arabic] | 25 | NEW_TERMS_final_7150.csv |
 | 8001 | (APA Reference Books) Sheldon, Ph.D. Zedeck, Sheldon, Ph.D. Zedeck-APA Dictionary of Statistics and Research Methods-American Psychological Association (APA) (2013)   .pdf | 90 | NEW_TERMS_final_8001.csv |
 | 8002 | (Jon Roeckelein) Dictionary of Theories, Laws, and  .pdf | 71 | NEW_TERMS_final_8002.csv |
@@ -1858,6 +1891,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 8022 | Handbook of Personality Disorders.pdf | 1 | NEW_TERMS_final_8022.csv |
 | 8024 | Illustrated Dictionary of Psychology  .pdf | 160 | NEW_TERMS_final_8024.csv |
 | 8026 | Personality Disorders and The Five Factor Model of Personality PDFDrive   .pdf | 12 | NEW_TERMS_final_8026.csv |
+| 8028 | Raymond J. Corsini - The Corsini Encyclopedia of Psychology and Behavioral Science, Volume 1 1 (John Wiley & Sons)   .pdf | 32 | NEW_TERMS_final_8028.csv |
 | 8029 | Research Methods in Psychology- APA Handbook of   .pdf | 1 | NEW_TERMS_final_8029.csv |
 | 8031 | Textbook of Personality Disorders   .pdf | 26 | NEW_TERMS_final_8031.csv |
 | 8032 | The Encyclopedia of Phobias, Fears, and Anxieties  .pdf | 397 | NEW_TERMS_final_8032.csv |
@@ -4326,7 +4360,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 8027 | Psychology and Neuroscience Dictionary  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 8030 | Techniques of Psychotherapy  .pdf | dup of an earlier queue file (same name and size) |
 
-### Scanned, no text layer (914)
+### Scanned, no text layer (900)
 
 | Order | Book | Note |
 |---|---|---|
@@ -4395,7 +4429,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 129 | إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf | no text layer (scanned); needs OCR first |
 | 131 | تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf | no text layer (scanned); needs OCR first |
 | 133 | دلبل المقاييس والاختبارات النفسية (2).pdf | no text layer (scanned); needs OCR first |
-| 134 | دليل المقاييس والاختبارات (2).pdf | no text layer (scanned); needs OCR first |
 | 135 | دليل-مقياس-التكيف-اﻻجتماعي (2).pdf | no text layer (scanned); needs OCR first |
 | 136 | سمات الشخصية (2).pdf | no text layer (scanned); needs OCR first |
 | 137 | عادات العقل و الفاعلية الذاتية (2).pdf | no text layer (scanned); needs OCR first |
@@ -4428,7 +4461,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 180 | حب الحياة_إريك فروم.pdf | no text layer (scanned); needs OCR first |
 | 181 | حوار مع رجل الكهف في اضطرابات الشخصية_دايفيد كيهفن.pdf | no text layer (scanned); needs OCR first |
 | 184 | دستور لتغيير حياتك يصنع معجزات!_د. ستيوارت.pdf | no text layer (scanned); needs OCR first |
-| 191 | دليل عملي تكاملي لعلاج ما بعد الصدمة_محمد نجيب أحمد الصيود.pdf | no text layer (scanned); needs OCR first |
 | 195 | رأسي يتصدع - سيكولوجية الملل_جيمس دانكبرت_جون د. إيبستود.pdf | no text layer (scanned); needs OCR first |
 | 198 | سيكولوجية الرحيل_ديمون زهاريادس.pdf | no text layer (scanned); needs OCR first |
 | 199 | صفحة العلاج المعرفي السلوكي (2).pdf | no text layer (scanned); needs OCR first |
@@ -4438,7 +4470,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 205 | علم النفس اللوني - الرمزية اللونية_جمعه دراز.pdf | no text layer (scanned); needs OCR first |
 | 206 | علم النفس المرضي والعلاج النفسي (2).pdf | no text layer (scanned); needs OCR first |
 | 207 | عن العصيان_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 208 | عين العقل - دليل المعالج المعرفي لتنمية التفكير العقلاني الإيجابي_عبد الستار إبراهيم.pdf | no text layer (scanned); needs OCR first |
 | 209 | غذاء الدماغ_ليزا موسكوني.pdf | no text layer (scanned); needs OCR first |
 | 213 | فكر كأنك طبيب نفسي_باتريك كينغ.pdf | no text layer (scanned); needs OCR first |
 | 215 | فن العيش الصحي المديد_بيتر أكست.pdf | no text layer (scanned); needs OCR first |
@@ -4540,7 +4571,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 625 | تعليم التفكير ومهاراته تدريبات وتطبيقات عملية_سعيد عبد العزيز.pdf | no text layer (scanned); needs OCR first |
 | 626 | دراسات الطفولة والصحة النفسية قلق الموت من السرطان_أحمد يحيى عبدالمنعم.pdf | no text layer (scanned); needs OCR first |
 | 627 | سلسلة المراجع فى التربية وعلم النفس الكتاب الثامن والعشرون التَاءِرزُ المتَعَدَّدَة وَالفَهَمى تنمية وتعميق_نمية وتعميقا الدكتور.pdf | no text layer (scanned); needs OCR first |
-| 628 | سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العلاج لساوكي العرفي لنمية الموكيدية ومهارت العياة الاجتماعية_منتدى سور الأزبكية دكتور عبد الستار إبراهيم.pdf | no text layer (scanned); needs OCR first |
 | 629 | سلسلة علم نفس الفن 2 سيكولوجية الألوان_خالد محمد عبدالغني.pdf | no text layer (scanned); needs OCR first |
 | 630 | سيكولوجية إدارة الضغوط الفنيات- البرامج - التطبيقات_تيري لوكر اولجاجريجسون.pdf | no text layer (scanned); needs OCR first |
 | 631 | علم النفس الارشادى والعلاج النفسى_على السيد سليمان.pdf | no text layer (scanned); needs OCR first |
@@ -4671,12 +4701,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2054 | الكذب في سلوك الأطفال.pdf | no text layer (scanned); needs OCR first |
 | 2055 | المشكلات السلوكية لدى الاطفال _ الظاهرة- الوقاية- العلاج .pdf | no text layer (scanned); needs OCR first |
 | 2057 | النشاط الزائد لدى الأطفال.pdf | no text layer (scanned); needs OCR first |
-| 2059 | الوالدية ودعم السلوك الإيجابي دليل عملي لحل مشكلات طفلك السلوكي.pdf | no text layer (scanned); needs OCR first |
 | 2061 | أخطاء شائعة في التعامل مع المراهقين.pdf | no text layer (scanned); needs OCR first |
 | 2067 | تربية الأطفال والمراهقين المضطربين سلوكيا.pdf | no text layer (scanned); needs OCR first |
 | 2069 | تعديل سلوك المراهقين.pdf | no text layer (scanned); needs OCR first |
 | 2073 | جنوح الأحداث.pdf | no text layer (scanned); needs OCR first |
-| 2075 | دليل الصحة النفسية المدرسية.pdf | no text layer (scanned); needs OCR first |
 | 2079 | علم النفس اللعب.pdf | no text layer (scanned); needs OCR first |
 | 2082 | عين العقل د.عبدالستار ابراهيم .pdf | no text layer (scanned); needs OCR first |
 | 2085 | مخاوف الأطفال التشخيص و العلاج.pdf | no text layer (scanned); needs OCR first |
@@ -4983,7 +5011,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4048 | ايمان جميل نجيب يوسف.pdf | no text layer (scanned); needs OCR first |
 | 4050 | بطاقه ضريبية توكل.pdf | no text layer (scanned); needs OCR first |
 | 4051 | بطاقه ضريبيه.pdf | no text layer (scanned); needs OCR first |
-| 4053 | تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع.pdf | no text layer (scanned); needs OCR first |
 | 4054 | دينا أحمد طه اسماعيل.pdf | no text layer (scanned); needs OCR first |
 | 4056 | شكراً لمن صوّر الكتاب; قمنا فقط بتخفيض حجمه https t.me Passion_1 - شكراً لمن صوّر الكتاب.pdf | no text layer (scanned); needs OCR first |
 | 4058 | فنيات العلاج المعرفي - روبرت.pdf | no text layer (scanned); needs OCR first |
@@ -5042,7 +5069,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6395 | الروح_في_الإنسان_والفن_والأدب_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
 | 6401 | الشامل في مهارات التفكير ثائر حسين  .pdf | no text layer (scanned); needs OCR first |
 | 6402 | الشخصية الإنسانية و اضطراباتها النفسية رؤية في اطار علم النفس الإيجابي  .pdf | no text layer (scanned); needs OCR first |
-| 6403 | الشخصية الحدية دليل عملي  .pdf | no text layer (scanned); needs OCR first |
 | 6405 | الشخصية النرجسية.pdf | no text layer (scanned); needs OCR first |
 | 6406 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل (1).pdf | no text layer (scanned); needs OCR first |
 | 6407 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل.pdf | no text layer (scanned); needs OCR first |
@@ -5082,7 +5108,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6546 | النرجسية.pdf | no text layer (scanned); needs OCR first |
 | 6548 | النظريات الحديثة في تفسير السلوك الإجرامي  .pdf | no text layer (scanned); needs OCR first |
 | 6549 | النفس الخافية    ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6554 | الوسواس القهري دليل عملي للمريض .pdf | no text layer (scanned); needs OCR first |
 | 6555 | الوسواس القهري علاجه السلوكي.pdf | no text layer (scanned); needs OCR first |
 | 6556 | الوسواس القهري و علاجه السلوكي .pdf | no text layer (scanned); needs OCR first |
 | 6559 | الوسواس_القهري_من_منظور_عربي_إسلامي_.pdf | no text layer (scanned); needs OCR first |
@@ -5168,7 +5193,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6843 | فقط أنصت  .pdf | no text layer (scanned); needs OCR first |
 | 6848 | فن الذكاء الاجتماعي  .pdf | no text layer (scanned); needs OCR first |
 | 6849 | فن اللامبالاة  .pdf | no text layer (scanned); needs OCR first |
-| 6852 | فنيات_العلاج_المعرفي_دليل_الممارسين.pdf | no text layer (scanned); needs OCR first |
 | 6853 | فهم الأمراض النفسية منطقيا ، دين برنيت  .pdf | no text layer (scanned); needs OCR first |
 | 6856 | في دايرة الرحلة محمد طه  .pdf | no text layer (scanned); needs OCR first |
 | 6862 | قانون لا يقبل الجدل في القيادة 21  .pdf | no text layer (scanned); needs OCR first |
@@ -5198,7 +5222,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6921 | كتاب علم النفس الفسيولوجي  .pdf | no text layer (scanned); needs OCR first |
 | 6928 | كتاب مدخل إلى العلاج النفسي الوجودي  .pdf | no text layer (scanned); needs OCR first |
 | 6930 | كتاب مشوار الحب والنضج - أوسم وصفي (www.christianlib.com)  .pdf | no text layer (scanned); needs OCR first |
-| 6933 | كتاب نظريات النمو مفاهيم وتطبيقات  .pdf | no text layer (scanned); needs OCR first |
 | 6937 | كتاب_استراتيجيات_العلاج_النفسي_المعرفي_في_علاج_الذهان_المبكر_و_الحاد.pdf | no text layer (scanned); needs OCR first |
 | 6962 | لا اريد المزيد من الجبن - ريتشارد تمبلر - عصير الكتب PDF  .pdf | no text layer (scanned); needs OCR first |
 | 6964 | لا تكن لطيفا أكثر من اللازم  .pdf | no text layer (scanned); needs OCR first |
@@ -5227,7 +5250,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 7069 | مهارات - التفكير - وسرعة - البديهة - وحقائب تدريبية محمد هاشم ريان  .pdf | no text layer (scanned); needs OCR first |
 | 7070 | مهارات احتواء المراهقين  .pdf | no text layer (scanned); needs OCR first |
 | 7074 | مهارات_في_الإرشاد_الوجودي_والعلاج_النفسي_،_آدمز_ديورزنو.pdf | no text layer (scanned); needs OCR first |
-| 7078 | موسوعة بلومزبري في فلسفة الطب النفسي-tercha 2023  .pdf | no text layer (scanned); needs OCR first |
 | 7083 | نظريات الارشاد و العلاج النفسي.pdf | no text layer (scanned); needs OCR first |
 | 7085 | نظريات الشخصية - ك. هول و ج. لندزي  .pdf | no text layer (scanned); needs OCR first |
 | 7086 | نظريات في اساليب الاقناع الدكتور  .pdf | no text layer (scanned); needs OCR first |
@@ -5238,14 +5260,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 7116 | ‎⁨التاثير علم النفس الاقناع⁩.pdf | no text layer (scanned); needs OCR first |
 | 7136 | ⁨كتاب محاط بالحمقى PDF توماس اريكسون⁩  .pdf | no text layer (scanned); needs OCR first |
 | 7138 | ⁨معنى الحياة في العالم الحديث ـ عبد الله الوهيبي⁩  .pdf | no text layer (scanned); needs OCR first |
-| 7143 | ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس PDF  .pdf | no text layer (scanned); needs OCR first |
 | 7146 | ♣الأمراض النفسية  .pdf | no text layer (scanned); needs OCR first |
 | 7147 | ♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم  .pdf | no text layer (scanned); needs OCR first |
-| 7148 | ♦المرجع في الفروق الفردية في السلوك الاجتماعي  .pdf | no text layer (scanned); needs OCR first |
 | 7151 | ❐ مناهج البحث في التربية وعلم النفس لـ فان دالين  .pdf | no text layer (scanned); needs OCR first |
 | 7152 | ��أن تصير انسانا - كارل روجرز�  .pdf | no text layer (scanned); needs OCR first |
 
-### Arabic / non-English (633)
+### Arabic / non-English (614)
 
 | Order | Book | Note |
 |---|---|---|
@@ -5258,7 +5278,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 107 | التدريب على مهارات العلاج الجدلي السلوكي [DBT] الادلة واوراق العمل.[pdf per] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 108 | التشخيص - محمد سالم القرني - مجدة السيد الكشي - 2017.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 109 | التوافق الزواجي وعلاقته ببعض السمات الشخصية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 112 | الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 128 | إدمان المخدرات الرقمية (حقيقة أم خيال)_نزار الصالح.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 132 | تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 138 | علاج التقبل والالتزام_عمرو محمد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5270,11 +5289,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 178 | جودة الحياة وعلاقتها بمركز الضبط النفسي - 2016.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 182 | حياة بدون قلق_ريوهو أوكاوا.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 185 | دليل الإرشاد الجنسي_موسى نجاتي موسى.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 186 | دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا - 2017.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 187 | دليل المربية في تصميم برامج علاجية_أحمد بن محمد دمّاح.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 188 | دليل الممارسة لإدارة الغضب_جان غو_لويس شالو_تانه-لان نغو.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 189 | دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 190 | دليل الممارسة لعلاج القلق الاجتماعي_جان غو_لويس شالو_تانه-لان نغو.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 192 | دليل مهارات توكيد الذات (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 193 | دماغك يخدعك - كيف يشكل الدماغ الآراء والتصورات_ألبرت مخنير.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 196 | سيكولوجيا الأمراض النفسية الجسمية_ناصر محيي الدين الملوحي.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5306,7 +5321,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 394 | التوافق الزواجى - مفهومالتوافق (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 396 | الحب والكراهية - أحمد فؤاد الأهواني (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 397 | الحد من الضغط النفسي - ليندا ليرهوبت (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 398 | الدليل المساعد لكيفية التعامل مع اضطراب ما بعد الصدمة - فريق مبادرة نَفْس نوره ف - 2022.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 401 | الذكاء الانفعالي و الاجتماعي وعلاقتهما بالشعور بالسعاده - [ITEC] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 404 | الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 405 | الشائعات والحرب النفسية صلاح محمد عبد الحميد.[Fatma.Aimh]# - [HazemAbbas] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5340,7 +5354,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 478 | العلاج بالتفكير_حمود العبري.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 480 | مختصر كتاب ١٠٠ فكرة لإدارة سلوك الطلاب والطالبات_سليمان بن أحمد السويد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 644 | ١ٜششب ١ُٝٓتٚ بٜسذت ٟساشتطاٚ َٞلاطإ داصتقا راتطأ ١ٝبشعيا ٍاُعلأا ٠سادإ ١ٝعجم ٛضع_[Mohammed].pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 649 | الدليل النهائي لاستخدام [ACT] لعلاج الإجهاد والقلق والاكتئاب والوسواس القهري_كرايج هوفمان.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 650 | أدوات هاريس للعلاج بالتقبل والالتزام_روس هاريس.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 652 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج [ACT] أصبح بسيطًا_روس هاريس.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 653 | 100 طريقة لتحفيز نفسك (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5349,7 +5362,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 664 | الاضطرابات الانفعالية والسلوكية لدى الأطفال - عماد عبد الرحيم الزغول (2006).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 667 | الأفكار والمشاعر : السيطرة على حالاتك المزاجية وعلى حياتك - Matthew McKay & Patrick Fanning.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 670 | التشخيص.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 671 | التغلب على اكتئاب المراهقين دليل الأبوين (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 673 | التفكير السريع والبطيء - دانيال كانمان.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 682 | العلاج السلوكى عبد الستار.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 687 | العلاج المعرفي السلوكي للاجهاد المهني في العمل.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5364,9 +5376,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 709 | تأثير تطبيق (التيك توك) على الثقافة الجنسية لدى المراهقين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 710 | تأثير تطبيق التيك توك علي الثقافة الجنسية لدي المراهقين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 716 | دليل الارشاد الاسري الالكتروني - مَُمَّــد بــن إبراهيــم (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 717 | دليل الإرشاد الأسري - عبد الله بن ناصر السدحان (2018).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 718 | دليل العلاج المعرفي السلوكي الموجز.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 719 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب - كيرك ستروساهل (2018).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 720 | دليل معززى الصحة النفسية.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 721 | دموع شركات اليوني كورن (الشركات الناشئة) - جيمي برايد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 722 | سيكولوجية الغضب والأفكار اللاعقلانية - مروة مندي عبد اللطيف أحمد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
@@ -5388,7 +5398,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2107 | الذكاءات المتععدة للاطفال6 - 2015.pdf | Arabic text; needs a separate Arabic pass |
 | 2108 | الذكاءات المتععدة للاطفال7 - 2015.pdf | Arabic text; needs a separate Arabic pass |
 | 2109 | الذكاءات المتععدة للاطفال8 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2119 | عباس نوح سليمان محمد الموسوي (2015).علم النفس التربوي مفاهيم و مبادئ .عمان.دار الرضوان للنشر و التوزيع (2).pdf | Arabic text; needs a separate Arabic pass |
 | 2133 | ارشاد ذوي الاحتياجات الخاصة.pdf | Arabic text; needs a separate Arabic pass |
 | 2135 | الارشاد الجامعى0 - 2016.pdf | Arabic text; needs a separate Arabic pass |
 | 2136 | الارشاد الجامعى0.pdf | Arabic text; needs a separate Arabic pass |
@@ -5419,8 +5428,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2182 | النظرية البنائية0.pdf | Arabic text; needs a separate Arabic pass |
 | 2185 | تطبيقات العلاج النفسي0 - 2009.pdf | Arabic text; needs a separate Arabic pass |
 | 2186 | تطبيقات العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2188 | دليل المرشد.pdf | Arabic text; needs a separate Arabic pass |
-| 2190 | دليلك لبرامج الارشاد النفسي.pdf | Arabic text; needs a separate Arabic pass |
 | 2192 | دمج مهارات التفكير في تدريس العقيدة الإسلامية.pdf | Arabic text; needs a separate Arabic pass |
 | 2195 | علم النفس العلاجى0 - 2010.pdf | Arabic text; needs a separate Arabic pass |
 | 2196 | علم النفس العلاجى0.pdf | Arabic text; needs a separate Arabic pass |
@@ -5484,7 +5491,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3204 | اختبارات و مفاتيح التصحيح.pdf | Arabic text; needs a separate Arabic pass |
 | 3212 | العادات الذرية - James Clear.pdf | Arabic text; needs a separate Arabic pass |
 | 3217 | حزمة-أوراق-عمل-العلاج-المعرفي-السلوكي-بول-كوكباني.pdf | Arabic text; needs a separate Arabic pass |
-| 3218 | دليل علاجي معرفي سلوكي لعلاج القلق العام.pdf | Arabic text; needs a separate Arabic pass |
 | 3221 | سفر اخنوخ كاملا - Bassem Soliman.pdf | Arabic text; needs a separate Arabic pass |
 | 3225 | قاموس الكتاب المقدس.pdf | Arabic text; needs a separate Arabic pass |
 | 3249 | مقياس كرب ما بعد الصدمة لديفيدسون.pdf | dup of ../need renaming/Arabic/others/مقياس كرب ما بعدالصدمة.pdf |
@@ -5517,7 +5523,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6062 | 9الرعاية النفسية في الازمات والطوارئ  .pdf | Arabic text; needs a separate Arabic pass |
 | 6093 | Critical Thinking Book  .pdf | Arabic text; needs a separate Arabic pass |
 | 6101 | Downloaded File  .pdf | Arabic text; needs a separate Arabic pass |
-| 6102 | Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية  .pdf | Arabic text; needs a separate Arabic pass |
 | 6111 | Family System  .pdf | Arabic text; needs a separate Arabic pass |
 | 6120 | Health.pdf | Arabic text; needs a separate Arabic pass |
 | 6121 | Hidden Scars Arabic  .pdf | Arabic text; needs a separate Arabic pass |
@@ -5594,7 +5599,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6378 | الخطوات السبعة للشفاء من إدمان الإباحية  .pdf | Arabic text; needs a separate Arabic pass |
 | 6379 | الدخان_واللهب_عن_الإبداع_والاضطراب_النفسي_شاكر_عبد_الحميد.pdf | Arabic text; needs a separate Arabic pass |
 | 6381 | الدعم النفسي الاجتماعي القائم على المجتمع المحلي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6382 | الدليل إلى فهم علاج القلق  .pdf | Arabic text; needs a separate Arabic pass |
 | 6386 | الذكاء الأنفعالي  .pdf | Arabic text; needs a separate Arabic pass |
 | 6387 | الذكاء العاطفى  .pdf | Arabic text; needs a separate Arabic pass |
 | 6388 | الذكاء العاطفي بالدارجة - أيوب الهرشال  .pdf | Arabic text; needs a separate Arabic pass |
@@ -5646,7 +5650,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6519 | المبادئ السبعة لإنجاح الزواج - جون إم جوتمان ونان سيلفر  .pdf | Arabic text; needs a separate Arabic pass |
 | 6520 | المحاضرة الثانية حول الانتباه  .pdf | Arabic text; needs a separate Arabic pass |
 | 6521 | المخ الأبله  .pdf | Arabic text; needs a separate Arabic pass |
-| 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic ref pass: skipped - research-methods textbook in running prose (24 chapters), no glossary, index or headword entries; not dictionary/encyclopedia style |
 | 6531 | المرشد العلاجي في الطب النفسي.pdf | Arabic text; needs a separate Arabic pass |
 | 6533 | المرونة النفسية لدى المرأة المطلقة  .pdf | Arabic text; needs a separate Arabic pass |
 | 6534 | المستشار في التوجيه والإرشاد النفسي والأسري الأول PDF  .pdf | Arabic text; needs a separate Arabic pass |
@@ -5699,16 +5703,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6707 | دليل الإرشاد الأسري - تصميم البرامج الإرشادية  .pdf | Arabic text; needs a separate Arabic pass |
 | 6708 | دليل الإرشاد الأسري مشكلة الخيانة الزوجية وكيف يتعامل معها المرشد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
 | 6709 | دليل الدعم النفسي الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6710 | دليل العلاج التعرضي السردي باللغة العربية PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6711 | دليل النجاة لاضطراب ثنائي القطب the bipolar disorder guide  .pdf | Arabic text; needs a separate Arabic pass |
-| 6712 | دليل تأهيل المتعافين من الادمان  .pdf | Arabic text; needs a separate Arabic pass |
 | 6713 | دليل جلسات الدعم النفسى  .pdf | Arabic text; needs a separate Arabic pass |
 | 6714 | دليل جلسات الدعم النفسي عايشة  .pdf | Arabic text; needs a separate Arabic pass |
 | 6715 | دليل علاجي للرهاب الاجتماعي من سلسلة treatments that work  .pdf | Arabic text; needs a separate Arabic pass |
 | 6716 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب  .pdf | Arabic text; needs a separate Arabic pass |
 | 6718 | دليل_الارشاد_الأسري_مشكلة_الطلاق_العاطفي.pdf | Arabic text; needs a separate Arabic pass |
 | 6719 | دليل_الأرشاد_الأسري_الجزء_التاسع_عن_الارشاد_الالكتروني_للدكتور.pdf | Arabic text; needs a separate Arabic pass |
-| 6721 | دليل_الإرشاد_النفسي_التربوي_رامي_الدولات_#rff404_رف_404.pdf | Arabic text; needs a separate Arabic pass |
 | 6724 | دليلك الشخصي للسعادة والنجاح  .pdf | Arabic text; needs a separate Arabic pass |
 | 6725 | دليلك لبرامج الإرشاد النفسي - كتاب - نبيل محمد الفحل - مكتبة كل الكتب  .pdf | Arabic text; needs a separate Arabic pass |
 | 6726 | دماغك في أثناء العمل - ديفيد روك  .pdf | Arabic text; needs a separate Arabic pass |
@@ -5846,6 +5846,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 7072 | مهارات تعزيز النجاح في الحياة تعديل  .pdf | Arabic text; needs a separate Arabic pass |
 | 7073 | مهارات_العلاج_المعرفي_السلوكي_والعلاج_الجدلي_لاضطراب_الشخصية_الحدية.pdf | Arabic text; needs a separate Arabic pass |
 | 7077 | موسوعة الجنس المقدس جديد نهائي 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 7078 | موسوعة بلومزبري في فلسفة الطب النفسي-tercha 2023  .pdf | Arabic ref pass: skipped - Bloomsbury Companion (translated) is 26 narrative philosophy chapters, no index or glossary or headwords; only contributor list at end |
 | 7080 | نادي الخامسة صباحا PDF  .pdf | Arabic text; needs a separate Arabic pass |
 | 7082 | نصائح لعلاج الوسواس القهري.pdf | Arabic text; needs a separate Arabic pass |
 | 7087 | نظريات_الشخصية_زياد_أمين_بركات_مكتبة_رف_404.pdf | Arabic text; needs a separate Arabic pass |

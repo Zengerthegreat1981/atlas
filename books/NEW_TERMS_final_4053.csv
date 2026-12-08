@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Actometer,الأكتوميتر,ins-actometer,عربي + إنجليزي,instrument,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,46,
+2,Attention Deficit Disorder With Hyperactivity,اضطراب نقص الانتباه مع النشاط الزائد,dis-attention-deficit-disorder-with-hyperactivity,عربي + إنجليزي,disorder,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,6,
+3,Attention Deficit Disorder Without Hyperactivity,اضطراب نقص الانتباه بدون نشاط زائد,dis-attention-deficit-disorder-without-hyperactivity,عربي + إنجليزي,disorder,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,6,
+4,Body Activity Scale,مقياس النشاط البدني,ins-body-activity-scale,عربي + إنجليزي,instrument,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,46,
+5,Brain Damage Behavior,سلوك تلف المخ,con-brain-damage-behavior,عربي + إنجليزي,concept,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,5,
+6,Forehand and McMahon Parent Training Program,برنامج فورهاند وماكماهون,tec-forehand-and-mcmahon-parent-training-program,عربي + إنجليزي,technique,psychology,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,123,English translated
+7,Hyperactive Child Syndrome,متلازمة الطفل ذي النشاط الزائد,syn-hyperactive-child-syndrome,عربي + إنجليزي,syndrome,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,10,
+8,Imaginative Modeling,النمذجة التخيلية,tec-imaginative-modeling,عربي + إنجليزي,technique,psychology,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,90,
+9,Live Modeling,النمذجة الحية,tec-live-modeling,عربي + إنجليزي,technique,psychology,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,90,
+10,Minimal Brain Syndrome,زملة الخلل الوظيفي البسيط للمخ,syn-minimal-brain-syndrome,عربي + إنجليزي,syndrome,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,5,
+11,Predominantly Hyperactive-Impulsive Type,النمط النشط المندفع,dis-predominantly-hyperactive-impulsive-type,عربي + إنجليزي,disorder,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,6,
+12,Predominantly Inattentive Type,النمط غير المنتبه,dis-predominantly-inattentive-type,عربي + إنجليزي,disorder,psychiatry,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,6,
+13,Self-Recording,التسجيل الذاتي,tec-self-recording,عربي + إنجليزي,technique,psychology,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,63,
+14,Symbolic Modeling,النمذجة الرمزية,tec-symbolic-modeling,عربي + إنجليزي,technique,psychology,تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع,90,
