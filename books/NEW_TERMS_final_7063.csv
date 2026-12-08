@@ -1,0 +1,8 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Analyst Resistance,مقاومة المحلل,con-analyst-resistance,عربي فقط,concept,psychology,ممارسة العلاج النفسي ,10,PDF page; English translated; Resistance of the analyst; distinct from analysis of patient resistance; fuzzy match rejected
+2,Five-Box Model Of Psychotherapy Research,تصور الصناديق الخمسة للبيانات,con-five-box-model-of-psychotherapy-research,عربي فقط,concept,psychology,ممارسة العلاج النفسي ,15,PDF page; English translated
+3,General Model Of Psychotherapy,النموذج العام للعلاج النفسي,con-general-model-of-psychotherapy,عربي فقط,concept,psychology,ممارسة العلاج النفسي ,515,PDF page; English translated; General psychotherapy process model of Orlinsky and Howard; distinct from Integral Psychotherapy; fuzzy match rejected
+4,Object Transference,النقل الموضوعاني,con-object-transference,عربي + إنجليزي,concept,psychology,ممارسة العلاج النفسي ,9,PDF page; English printed as Objectal Transmittance; standardized English; distinct from selfobject transference; fuzzy match rejected
+5,Problem Actualization,تحديث المشكلة,tec-problem-actualization,عربي فقط,technique,psychology,ممارسة العلاج النفسي ,521,PDF page; English translated; Grawe psychotherapy change factor; activation of the problem in therapy
+6,Psychoanalytic Diagnosis,التشخيص التحليلي النفساني,proc-psychoanalytic-diagnosis,عربي فقط,procedure,psychology,ممارسة العلاج النفسي ,7,PDF page; English translated
+7,Seven-Phase Model Of Therapeutic Change,نموذج من سبع مراحل للتعديل العلاجي,con-seven-phase-model-of-therapeutic-change,عربي فقط,concept,psychology,ممارسة العلاج النفسي ,12,"PDF page; English translated; Seven-phase behavioral treatment change model, not Rogers seven stages of process"

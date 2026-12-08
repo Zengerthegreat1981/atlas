@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Asynchronous Online Counseling,غير متزامن,tec-asynchronous-online-counseling,عربي فقط,technique,psychology,مقرر علم النفس السيبراني  ,113,PDF page; English translated; subtype under online counseling classification
+2,Cyberostracism,النبذ أو الاستبعاد الإلكتروني,con-cyberostracism,عربي فقط,concept,psychology,مقرر علم النفس السيبراني  ,103,PDF page; English translated
+3,Synchronous Online Counseling,متزامن,tec-synchronous-online-counseling,عربي فقط,technique,psychology,مقرر علم النفس السيبراني  ,113,PDF page; English translated; subtype under online counseling classification
+4,Text-Based Counseling,الإرشاد النصي,tec-text-based-counseling,عربي فقط,technique,psychology,مقرر علم النفس السيبراني  ,114,PDF page; English translated
+5,Video Counseling,الإرشاد عبر الفيديو,tec-video-counseling,عربي فقط,technique,psychology,مقرر علم النفس السيبراني  ,114,PDF page; English translated

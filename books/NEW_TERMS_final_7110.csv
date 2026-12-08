@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Backward Digit Span,اختبار سعة الأرقام المعكوسة,ins-backward-digit-span,عربي + إنجليزي,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,162,PDF page; English printed; OCR cleaned
+2,Face Working Memory Span Test,اختبار مدى الذاكرة العاملة للوجه,ins-face-working-memory-span-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,164,PDF page; English translated
+3,Forward Digit Span,اختبار سعة الأرقام العادية,ins-forward-digit-span,عربي + إنجليزي,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,160,PDF page; English printed; OCR cleaned
+4,Letter Span Test,اختبار سعة الحروف,ins-letter-span-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,166,PDF page; English translated; descriptive test heading; no specific standardized edition identified
+5,Map and Directions Test,اختبار الخريطة والاتجاهات,ins-map-and-directions-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,169,PDF page; English translated; descriptive test heading; no specific standardized edition identified
+6,Neumann's Action Selection Theory,نظرية اختيار الفعل,con-neumanns-action-selection-theory,عربي فقط,concept,psychology,وحدة الوظائف المعرفية - Copie  ,6,PDF page; English translated
+7,Nonverbal Sequencing Test,اختبار التسلسل غير اللفظي,ins-nonverbal-sequencing-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,168,PDF page; English translated; descriptive test heading; no specific standardized edition identified
+8,Perceptual Memory,الذاكرة الادراكية,con-perceptual-memory,عربي فقط,concept,psychology,وحدة الوظائف المعرفية - Copie  ,173,PDF page; English translated
+9,Reading Span Test,اختبار سعة القراءة,ins-reading-span-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,166,PDF page; English translated
+10,Sentence Span Test,اختبار سعة الجمل,ins-sentence-span-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,166,PDF page; English translated; descriptive test heading; no specific standardized edition identified
+11,Spatial Construction Test,اختبار التركيب المكاني,ins-spatial-construction-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,168,PDF page; English translated; descriptive test heading; no specific standardized edition identified
+12,Squire's Parallel Memory Model,النموذج المتوازي لسكوير,con-squires-parallel-memory-model,عربي فقط,concept,psychology,وحدة الوظائف المعرفية - Copie  ,170,PDF page; English translated
+13,Tulving's Serial Parallel Independent Model,النموذج التسلسلي المتوازي المستقل لتولفينغ,con-tulvings-serial-parallel-independent-model,عربي فقط,concept,psychology,وحدة الوظائف المعرفية - Copie  ,172,PDF page; English translated
+14,Visual Working Memory Span Test,اختبار امتداد الذاكرة العاملة المرئية,ins-visual-working-memory-span-test,عربي فقط,instrument,psychology,وحدة الوظائف المعرفية - Copie  ,165,PDF page; English translated; Cognifit VISMEM-PLAN assessment
