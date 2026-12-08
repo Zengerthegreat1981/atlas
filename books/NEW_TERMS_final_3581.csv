@@ -1,0 +1,35 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Abbott's Formula,,con-abbotts-formula,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,correction for guessing
+2,California F Scale,,ins-california-f-scale,إنجليزي فقط,ins,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+3,Classical Measurement Theory,,con-classical-measurement-theory,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,Nunnally
+4,Cleary Rule,,con-cleary-rule,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,test bias
+5,Communality,,con-communality-factor-analysis,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,factor analysis
+6,Congeneric Measures,,con-congeneric-measures,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+7,Criterion Referencing,,con-criterion-referencing,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+8,Decision Study,,proc-decision-study-g-theory,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,generalizability theory
+9,Direct Psychophysics,,con-direct-psychophysics,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+10,Disparate Impact,,con-disparate-impact,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,selection testing
+11,Domain Referencing,,con-domain-referencing,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+12,Empirically Oriented Test Construction,,proc-empirically-oriented-test-construction,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+13,Equamax Rotation,,proc-equamax-rotation,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+14,Equidiscriminating Test,,ins-equidiscriminating-test,إنجليزي فقط,ins,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+15,Extreme Response Tendency,,con-extreme-response-tendency,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,response style
+16,Factor Rotation,,proc-factor-rotation,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,factor analysis
+17,Four-Fifths Rule,,con-four-fifths-rule,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,adverse impact
+18,Fullerton-Cattell Law,,con-fullerton-cattell-law,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,psychophysics
+19,General Recognition Theory,,con-general-recognition-theory,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+20,Goodness-of-Fit Index,,con-goodness-of-fit-index,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,SEM fit
+21,Hyperplane Count,,con-hyperplane-count,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+22,Individual Difference Scaling,,proc-individual-difference-scaling,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,INDSCAL
+23,Intercept Bias,,con-intercept-bias,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,test bias
+24,Kaiser-Guttman Rule,,con-kaiser-guttman-rule,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,number of factors
+25,LISREL,,ins-lisrel,إنجليزي فقط,ins,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,SEM software
+26,Norm Referencing,,con-norm-referencing,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+27,Oblique Rotation,,proc-oblique-rotation,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,factor analysis
+28,Path Analysis,,proc-path-analysis,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+29,Pathfinder Networks,,con-pathfinder-networks,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,proximity analysis
+30,Rational Test Construction,,proc-rational-test-construction,إنجليزي فقط,proc,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+31,Spearman-Brown Prophecy Formula,,con-spearman-brown-prophecy-formula,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+32,Speeded Test,,ins-speeded-test,إنجليزي فقط,ins,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+33,Suppressor Variables,,con-suppressor-variables,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,
+34,Tau-Equivalent Tests,,con-tau-equivalent-tests,إنجليزي فقط,con,psychology,Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein,index,

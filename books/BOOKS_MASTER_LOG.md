@@ -1,15 +1,15 @@
 # Atlas books log: every book scanned for new terms
 
-Single master record of the book-scanning project. Source of truth for status is `FINAL_BOOKS_QUEUE.csv`; this file is the readable list (generated 2026-12-03).
+Single master record of the book-scanning project. Source of truth for status is `FINAL_BOOKS_QUEUE.csv`; this file is the readable list (generated 2026-12-08).
 
 ## Totals
 
-- Books in queue: 4902 (orders 1-1129 from `final/`; 2001-5773 from the sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`)
-- Done (scanned, terms written): 1715
-- Skipped: 3187
-- Pending: 0
+- Books in queue: 6090 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)
+- Done (scanned, terms written): 1840 (final: 400, 2022/other/unrenamed/need renaming/OCTOBER: 1377, NOV 26: 38, psych encyclopedia: 25)
+- Skipped: 4249
+- Pending: 1
 - Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.
-- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (23,541 terms, 1,735 files, 0 duplicates at last merge)
+- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (30,358 terms, 1,860 files, 0 duplicates at last merge)
 
 ## How to continue
 
@@ -17,7 +17,7 @@ Single master record of the book-scanning project. Source of truth for status is
 2. Rebuild the master and check duplicates: `python3 merge_master.py | grep -E "files|dup"` (must say 0 duplicate names and slugs).
 3. Helper scripts are saved in `pipeline_tools/`: `atlas_dump.py` (index/glossary pages), `atlas_check.py` (NEW/DUP/FUZZY vs log, master and new files), `atlas_write.py` (writes csv/md), `prompt_template.md` (prompt for Grok/Codex agents), `proc2.py` (marks queue rows from outputs), `rmterms.py ORDER "Name1|Name2"` (remove a duplicate term), `launch.sh`, `plan.py`. They use scratch paths from the 2026-12-03 session, so edit the paths at the top before reusing them.
 4. Vendors: Grok (`grok -m grok-4.7 --effort low --permission-mode auto --prompt-file ...`, 4 agents x 14 books) worked best. Codex works only while the workspace has credits. Gemini (agy) is unusable (headless write error). Sonnet agents: 8 books per batch, each edits only its own queue rows.
-5. Not yet scanned: scanned books (need OCR), Arabic and other non-English books, epub/other non-PDF files. Book 4509 (Current Psychotherapies) was skipped for junk text and needs a clean copy.
+5. Arabic dictionary/encyclopedia-style books were OCR'd with Apple Vision (`pipeline_tools/ocr_book.py ORDER`, output in `ocr_text/`, git-ignored) and scanned with `atlas_check_ar.py` / `atlas_write_ar.py` (see the Arabic section of `BOOK_SCAN_RULES.md`). Still not scanned: most other Arabic-named scanned books, epub/other non-PDF files, partly OCR'd scanned English books. Book 4509 (Current Psychotherapies) was skipped for junk text and needs a clean copy.
 6. Quality rules: Title Case English names, no parenthetical acronyms, full person names only as printed, no generic/HR terms, no one-mention minor figures. Always run the merge after a batch and remove duplicates.
 
 ## Done: books scanned, with new terms found
@@ -56,9 +56,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 93 | Work Psychology- Understanding Human Behaviour in the Workplace_John Arnold_Raymond C. Parkes.pdf | 77 | NEW_TERMS_final_0093.csv |
 | 94 | Work, personality and psychological distress- direct and moderating effects of the Big Five personality traits_Claudia Di Sanza.pdf | 9 | NEW_TERMS_final_0094.csv |
 | 96 | Write Yourself- Creative Writing and Personal Development_Celia Hunt.pdf | 15 | NEW_TERMS_final_0096.csv |
+| 124 | المرجع الأساسي للذاكرة (2).pdf [Arabic] | 29 | NEW_TERMS_final_0124.csv |
+| 145 | معجم علم النفس ١ (2).pdf [Arabic] | 8 | NEW_TERMS_final_0145.csv |
+| 146 | معجم علم النفس ٢ (2).pdf [Arabic] | 14 | NEW_TERMS_final_0146.csv |
+| 147 | معجم علم النفس ٣ (2).pdf [Arabic] | 38 | NEW_TERMS_final_0147.csv |
+| 148 | معجم علم النفس ٤ (2).pdf [Arabic] | 34 | NEW_TERMS_final_0148.csv |
+| 149 | معجم علم النفس ٥ (2).pdf [Arabic] | 21 | NEW_TERMS_final_149.csv |
+| 150 | معجم علم النفس ٦ (2).pdf [Arabic] | 101 | NEW_TERMS_final_0150.csv |
 | 269 | A Compendium of Psychosocial Measures_ Assessment of People with Serious Mental Illness in the Community - any means.pdf | 282 | NEW_TERMS_final_0269.csv |
 | 273 | APA Handbook of Testing and Assessment in Psychology, Vol. 1_ Test Theory and Testing and Assessment in Industrial and Organizational Psychology - Kurt F. Geisinger.pdf | 47 | NEW_TERMS_final_0273.csv |
 | 274 | APA handbook of testing and assessment in psychology, Vol. 2, Testing and assessment in clinical and counseling psychology - K. F. Geisinger - Vol 2.pdf | 92 | NEW_TERMS_final_0274.csv |
+| 278 | Atlas of the Heart Mapping Meaningful Connection and the Language of Human Experience - Brene Brown - 2021.pdf | 14 | NEW_TERMS_final_0278.csv |
 | 280 | Borderline Personality Disorder For Dummies - Charles H. Elliott (2).pdf | 44 | NEW_TERMS_final_0280.csv |
 | 283 | CBT for Social Anxiety Simple Skills for Overcoming Fear and Enjoying People - ROBERT L. LEAHY (2).pdf | 12 | NEW_TERMS_final_0283.csv |
 | 284 | cbt-workbook-for-perfectionismz-liborg-pdf-free - Sharon Martin (2).pdf | 15 | NEW_TERMS_final_0284.csv |
@@ -68,7 +76,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 297 | Depression_ Causes and Treatment, 2nd Edition - Beck.pdf | 39 | NEW_TERMS_final_0297.csv |
 | 299 | Dr.Ricardo munoz -Manual for Group Cognitive-Behavioral Therapy of Major Depression - mdiaz - 2000.pdf | 10 | NEW_TERMS_final_0299.csv |
 | 300 | dr.Ricardo munoz CBT-Client-English - mdiaz - 2008.pdf | 6 | NEW_TERMS_final_0300.csv |
+| 301 | Dr.Ricardo munoz Therapy Manual for Cognitive-Behavioral Treatment of Depression - Ricardo F. Munoz (2).pdf | 1 | NEW_TERMS_final_0301.csv |
 | 302 | Emotional Abuse Workbook A Life Changing Guide to Overcome Anxiety - 2020.pdf | 2 | NEW_TERMS_final_0302.csv |
+| 304 | Feeling Good, The New Good Mood Therapy (It has a silly (2).pdf | 9 | NEW_TERMS_final_0304.csv |
 | 305 | Feeling Good_ The New Mood Therapy Revised and Updated - David D. Burns M.D..pdf | 36 | NEW_TERMS_final_0305.csv |
 | 308 | Good Inside A Practical Guide to Becoming the Parent You Want to Be.pdf | 25 | NEW_TERMS_final_0308.csv |
 | 312 | I Hate You--Don't Leave Me_ Understanding the Borderline Personality - Jerold J. Kreisman.pdf | 29 | NEW_TERMS_final_0312.csv |
@@ -94,6 +104,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 360 | the-strength-of-selfacceptance-2013pdf-pdf-free - the Publisher.pdf | 36 | NEW_TERMS_final_0360.csv |
 | 361 | treatment plan - therapists_guide_to_brief_cbtmanual.pdf | 8 | NEW_TERMS_final_0361.csv |
 | 362 | Workbook for Adult Children of Emotionally Immature Parents How - Wright Publishers - 2022.pdf | 6 | NEW_TERMS_final_0362.csv |
+| 443 | المرجع الدوائي فى الطب النفسي (2).pdf [Arabic] | 41 | NEW_TERMS_final_0443.csv |
 | 474 | 5-Minute Self-Discipline Exercises_Christine Li, PhD.pdf | 1 | NEW_TERMS_final_0474.csv |
 | 486 | Conflict Management A Practical Guide to Developing Negotiation Strategies - Barbara A. Budjac Corvette - 2014.pdf | 14 | NEW_TERMS_final_0486.csv |
 | 498 | Examining the effect of Positive Psychology Interventions to improve psychological wellbeing, workplace motivation and re-employment prospects in North Wales - Kate Isherwood - 2019.pdf | 10 | NEW_TERMS_final_0498.csv |
@@ -110,6 +121,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 528 | Cognitive Case Conceptualization A Guidebook for Practitioners - Lawrence D. Needleman - 1999.pdf | 24 | NEW_TERMS_final_0528.csv |
 | 529 | Cognitive Therapy of Personality Disorders (2).pdf | 41 | NEW_TERMS_final_0529.csv |
 | 530 | Cognitive Therapy of Personality Disorders.pdf | 57 | NEW_TERMS_final_0530.csv |
+| 531 | Cognitive-behavioral treatment of borderline personality disorder_Marsha M. Linehan.pdf | 28 | NEW_TERMS_final_0531.csv |
 | 532 | Community Counsellor Training Toolkit- Module 1 Personal Growth Facilitator Manual_FHI.pdf | 3 | NEW_TERMS_final_0532.csv |
 | 534 | Comparative Treatments for Psychological Disorders - Arthur Freeman.pdf | 11 | NEW_TERMS_final_0534.csv |
 | 535 | Counseling and Psychotherapy With Religious Persons- A Rational Emotive Behavior Therapy Approach_Stevan Lars Nielsen, W.Brad Johnson and Albert Ellis.pdf | 28 | NEW_TERMS_final_0535.csv |
@@ -176,6 +188,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 645 | “Building on the foundation of schema therapy as laid by Jeffrey Young, the authors bring schema therapy into the third wave of therapies; in context and the actual effects_Bruce A. Stevens, PhD.pdf | 15 | NEW_TERMS_final_0645.csv |
 | 646 | “DBT Made Simple is an incredibly useful book that distills key elements of DBT into a clear, concise and practical guide. Illuminating clinical examples bring to life several DBT strategies and princ_Guide to Dialectical.pdf | 0 | NEW_TERMS_final_0646.csv |
 | 648 | The Big Book of ACT Metaphors_Jill A. Stoddard_Niloofar Afari.pdf | 31 | NEW_TERMS_final_0648.csv |
+| 788 | مكتبة نور المعاني مصطلحات في علم النفس (2).pdf [Arabic] | 67 | NEW_TERMS_final_0788.csv |
 | 795 | 30-Second Brain_Anil Seth.pdf | 14 | NEW_TERMS_final_0795.csv |
 | 798 | 30-Second Psychology_Christian Jarrett.pdf | 32 | NEW_TERMS_final_0798.csv |
 | 800 | A CBT Practitioner's Guide to ACT_Joseph V. Ciarrochi_Ann Bailey.pdf | 10 | NEW_TERMS_final_0800.csv |
@@ -203,6 +216,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 826 | Depression Cognitive Behaviour Therapy with Children and Young People_Chrissie Verduyn_Julia Rogers_Alison Wood.pdf | 8 | NEW_TERMS_final_0826.csv |
 | 828 | Doing CBT_David F. Tolin.pdf | 29 | NEW_TERMS_final_0828.csv |
 | 831 | Emotional Intelligence_Daniel Goleman.pdf | 8 | NEW_TERMS_final_0831.csv |
+| 834 | Flow_Mihaly Csikszentmihalyi.pdf | 7 | NEW_TERMS_final_0834.csv |
 | 838 | Healing Your Emotional Self_Beverly Engel.pdf | 3 | NEW_TERMS_final_0838.csv |
 | 842 | Ikigai_Héctor García_Francesc Miralles.pdf | 1 | NEW_TERMS_final_0842.csv |
 | 843 | Influence_Robert B. Cialdini.pdf | 10 | NEW_TERMS_final_0843.csv |
@@ -268,6 +282,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 942 | Group Counseling Kevin A. Fall - Fall, Kevin A.pdf | 2 | NEW_TERMS_final_0942.csv |
 | 943 | Group Therapy Dr. Nina W Brown - Brown, D. N. W.pdf | 0 | NEW_TERMS_final_0943.csv |
 | 944 | Group Therapy Homework Planner Louis J. Bevilacqua - Bevilacqua, L. J.pdf | 0 | NEW_TERMS_final_0944.csv |
+| 945 | Group Therapy Manual for Cognitive-Behavioral Treatment of Depression_Ricardo F. Munoz.pdf | 3 | NEW_TERMS_final_0945.csv |
 | 946 | Integrative group therapy : mobilizing coping abilities with the five-stage group - Ross, Mildred, OTR.pdf | 5 | NEW_TERMS_final_0946.csv |
 | 947 | INTERACTIVE GROUP THERAPY (2).pdf | 1 | NEW_TERMS_final_0947.csv |
 | 948 | NEW DIRECTIONS IN GROUP THERAPY Irvin D. Yalom - Yalom, I. D.pdf | 0 | NEW_TERMS_final_0948.csv |
@@ -304,9 +319,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 984 | Collaborative Therapy with Multi-Stressed Families, Second Edition_William C. Madsen.pdf | 18 | NEW_TERMS_final_0984.csv |
 | 985 | Common Factors in Couple and Family Therapy - Douglas H. Sprenkle - Sean D. Davis - 2009.pdf | 16 | NEW_TERMS_final_0985.csv |
 | 987 | Concise Guide to Marriage and Family Therapy_Eva C. Ritvo.pdf | 16 | NEW_TERMS_final_0987.csv |
+| 988 | Counselling Couples (Counselling in Practice series) (2).pdf | 12 | NEW_TERMS_final_0988.csv |
 | 989 | counselling in marriage problems (2).pdf | 0 | NEW_TERMS_final_0989.csv |
 | 990 | Couple Counselling_Martin. Payne.pdf | 1 | NEW_TERMS_final_0990.csv |
 | 991 | couple skills 2nd editions.vp_Tracy.pdf | 0 | NEW_TERMS_final_0991.csv |
+| 992 | Couples in counselling - a consumer's guide to marriage counselling_Tony Gough.pdf | 17 | NEW_TERMS_final_0992.csv |
+| 993 | Creative Marriage_Than.pdf | 8 | NEW_TERMS_final_0993.csv |
 | 994 | Essential Skills in Family Therapy, Second Edition- From the First Interview to Termination_JoEllen Patterson Phd, Lee Williams, Todd M. Edwards PhD, Claudia Grauf-Grounds Phd, Larry Chamow.pdf | 17 | NEW_TERMS_final_0994.csv |
 | 995 | Families & Family Therapy_Salvador Minuchin.pdf | 3 | NEW_TERMS_final_0995.csv |
 | 996 | Family Therapy Techniques_Salvador Minuchin_H. Charles Fishman.pdf | 6 | NEW_TERMS_final_0996.csv |
@@ -329,13 +347,16 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1013 | Short-Term Couples Therapy (2).pdf | 0 |  |
 | 1014 | Sticking together - experiential activities for family counseling_Jackie S Gerstein.pdf | 4 | NEW_TERMS_final_1014.csv |
 | 1015 | The Anger Habit in Relationships- A Communication Workbook for Relationships, Marriages and Partnerships_Carl Semmelroth.pdf | 0 |  |
+| 1016 | The approach to marriage- A course in marriage preparation (2).pdf | 0 | NEW_TERMS_final_1016.csv |
 | 1017 | The family counselling casebook_John C Gunzburg.pdf | 12 | NEW_TERMS_final_1017.csv |
 | 1019 | 101 healing stories - using metaphors in therapy_George W. (George William) Burns.pdf | 0 | NEW_TERMS_final_1019.csv |
 | 1020 | Brief therapy - myths, methods, and metaphors_Zeig, Jeffrey K., 1947-_Gilligan, Stephen G., 1954-_Milton H. Erickson Foundation_International Congress on Ericksonian Approaches to Hypnosis_Psychotherapy (4th - 1988 - San Francisco_Calif.).pdf | 18 | NEW_TERMS_final_1020.md |
 | 1021 | DBT Metaphors and Stories_James J. Esmail.pdf | 0 | NEW_TERMS_final_1021.csv |
 | 1022 | Healing with Stories- Your Casebook Collection for Using Therapeutic Metaphors_George W. Burns.pdf | 3 | NEW_TERMS_final_1022.csv |
+| 1023 | Metaphor Therapy_Using Client Generated Metaphors In.pdf | 17 | NEW_TERMS_final_1023.csv |
 | 1025 | Metaphors of family systems theory - toward new constructions_Paul C Rosenblatt.pdf | 0 | NEW_TERMS_final_1025.csv |
 | 1026 | Oxford guide to metaphors in CBT - building cog?¦,Qıez=_‡ºRHi.pdf | 0 |  |
+| 1027 | Psychotherapeutic Metaphors- A Guide To Theory And Practice (2).pdf | 40 | NEW_TERMS_final_1027.csv |
 | 1028 | Tales of enchantment - goal-oriented metaphors for adults and children in therapy_Lankton, Carol H., 1950-.pdf | 0 | NEW_TERMS_final_1028.csv |
 | 1029 | The Cambridge Handbook of Metaphor and Thought_RAYMOND W. GIBBS_JR. (edt).pdf | 7 | NEW_TERMS_final_1029.csv |
 | 1030 | Transformative Power of Metaphor in Therapy_Sana. Loue.pdf | 11 | NEW_TERMS_final_1030.csv |
@@ -403,6 +424,8 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1126 | The CBT Toolbox, Second Edition_Jeff Riggenbach.pdf | 1 | NEW_TERMS_final_1126.csv |
 | 1127 | The Therapist’s Ultimate Solution Book_Judith Belmont.pdf | 7 | NEW_TERMS_final_1127.csv |
 | 1128 | The Ultimate Cognitive Behavioral Therapy Workbook_Leslie Sokol_Marci G. Fox.pdf | 11 | NEW_TERMS_final_1128.csv |
+| 2124 | موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2).pdf [Arabic] | 28 | NEW_TERMS_final_2124.csv |
+| 2125 | المرجع في علم النفس الفسيولوجي (2).pdf [Arabic] | 22 | NEW_TERMS_final_2125.csv |
 | 2252 | 2025__general__RT0295_C00.fm_DPIUser16.pdf | 42 | NEW_TERMS_final_2252.csv |
 | 2254 | 2025__marriage & family counselling and therapy__RT8193_S000.qxd_Andy Stone.pdf | 17 | NEW_TERMS_final_2254.csv |
 | 2255 | 2025__marriage & family counselling and therapy__ffirs.qxd 10-29-04 3-59 PM Page i_MR2.pdf | 17 | NEW_TERMS_final_2255.csv |
@@ -456,6 +479,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3160 | beyond order - Peterson, J. B.pdf | 0 | NEW_TERMS_final_3160.csv |
 | 3186 | scribd.vdownloaders.com_james-n-butcher-mmpi-2-a-practitioner-x27-s-guide.pdf | 21 | NEW_TERMS_final_3186.csv |
 | 3190 | session by session TREATMENT MANUAL FOR COGNITIVE BEHAVIORAL THERAPY FOR DEPRESSION.pdf | 0 | NEW_TERMS_final_3190.csv |
+| 3197 | therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf | 2 | NEW_TERMS_final_3197.csv |
 | 3199 | treatment plan for therapists guide to brief cbtmanual - South Central Mirecc Mental Illness Research, Education and Clinical Center.pdf | 0 | NEW_TERMS_final_3199.csv |
 | 3250 | (Current Clinical Psychiatry) Oliver Freudenreich - Psychotic Disorders - A Practical (2020) PDF  .pdf | 29 | NEW_TERMS_final_3250.csv |
 | 3252 | (Extended Version) Erikson, Erik Homburger - Erikson, Joan Mowat - The Life Cycle Completed (1997, W. W. Norton & Company)  .pdf | 3 | NEW_TERMS_final_3252.csv |
@@ -470,6 +494,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3263 | 2000 Mitchell RELATIONALITY From Attachment To Intersubjectivity PDF  .pdf | 0 | NEW_TERMS_final_3263.csv |
 | 3264 | 2018 Geriatric Psychiatry PDF  .pdf | 10 | NEW_TERMS_final_3264.csv |
 | 3267 | A Century of psychology as science.pdf | 76 | NEW_TERMS_final_3267.csv |
+| 3268 | A Complete ABA Curriculum For Individuals On The Autism Spectrum With A Developmental Age of 1 4 Years Ebook.pdf | 12 | NEW_TERMS_final_3268.csv |
 | 3270 | A General Introduction to Psychoanalysis, by Sigmund Freud - PDFBooksWorld - Sigmund Freud.pdf | 4 | NEW_TERMS_final_3270.csv |
 | 3271 | A Guide To Rational Living (First Edition) - Albert Ellis & Robert Harper  .pdf | 3 | NEW_TERMS_final_3271.csv |
 | 3273 | A History of Behavioral Psychology (1998, NYU Press) PDF - John Mills - Control.pdf | 40 | NEW_TERMS_final_3273.csv |
@@ -487,6 +512,8 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3293 | Acceptance and Mindfulness Toolbox For Children and Adolescents 75 Worksheets and Activities For Trauma Anxiety Depression Anger and More  .pdf | 0 | NEW_TERMS_final_3293.csv |
 | 3294 | Adler - Collected Clinical Works of Alfred Adler, Volume 3 (1910-1913) PDF.pdf | 7 | NEW_TERMS_final_3294.csv |
 | 3297 | Aggression in Personality Disorders and Perversions (Otto Kernberg) (Z-Library)  .pdf | 12 | NEW_TERMS_final_3297.csv |
+| 3299 | Albert Ellis, Catharine Maclaren - Rational Emotive Behavior Therapy A Therapists Guide  .pdf | 24 | NEW_TERMS_final_3299.csv |
+| 3300 | Alfred Adler - What Life Should Mean To You  .pdf | 2 | NEW_TERMS_final_3300.csv |
 | 3301 | Alfred Adler The Pattern of Life PDF - W. Beran Wolfe.pdf | 0 | NEW_TERMS_final_3301.csv |
 | 3302 | Altered states of consciousness - Tart, Charles T., 1937- comp.pdf | 23 | NEW_TERMS_final_3302.csv |
 | 3303 | American Handbook of Psychiatry Volume 5 - Silvano Arieti PDF  .pdf | 0 | NEW_TERMS_final_3303.csv |
@@ -498,6 +525,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3313 | Applied Behavior Analysis Research Made Easy - Valentino, Amber L.;Friman, Patrick C.;.pdf | 5 | NEW_TERMS_final_3313.csv |
 | 3317 | Assertiveness Workbook- Empower Your Voice  .pdf | 0 | NEW_TERMS_final_3317.csv |
 | 3318 | Author’s Preface - Jaan Valsiner.pdf | 3 | NEW_TERMS_final_3318.csv |
+| 3320 | Beck Aaron Love Is Never Enough PDF  .pdf | 22 | NEW_TERMS_final_3320.csv |
 | 3323 | Behavior Analysis - Foundations and Applications to Psychology - Julian C. Leslie & Mark F. O'Reilly.pdf | 51 | NEW_TERMS_final_3323.csv |
 | 3324 | Behavior Analysis - Roane, Henry S.;Craig, Andrew R.;Saini, Valdeep;Ringdahl, Joel E.;.pdf | 105 | NEW_TERMS_final_3324.csv |
 | 3326 | Behavior Management Positive Applications for Teachers 6 - E - Thomas J. Zirpoli.pdf | 21 | NEW_TERMS_final_3326.csv |
@@ -574,6 +602,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3429 | Examination Notes in Psychiatry  .pdf | 20 | NEW_TERMS_final_3429.csv |
 | 3430 | Existential Therapy in Singapore  .pdf | 25 | NEW_TERMS_final_3430.csv |
 | 3431 | Experimental Design in Psychology; Ninth Edition A Case Approach - M. Kimberly MacLin.pdf | 0 | NEW_TERMS_final_3431.csv |
+| 3432 | Experimental Psychology - Robert S. Woodworth & Harold Schlosberg.pdf | 21 | NEW_TERMS_final_3432.csv |
 | 3435 | Exploring the Psychology of Interest - Paul J. Silvia.pdf | 17 | NEW_TERMS_final_3435.csv |
 | 3436 | Exploring the Puella Archetype  .pdf | 8 | NEW_TERMS_final_3436.csv |
 | 3439 | Finding Flow - The Psychology of Engagement with Everyday Life (Masterminds Series) - Mihaly Csikszentmihalyi.pdf | 1 | NEW_TERMS_final_3439.csv |
@@ -591,6 +620,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3459 | Gestalt Therapy - Excitement and Growth in the Human Personality - Frederick S. Perls, Ralph Hefferline & Paul Goodman.pdf | 9 | NEW_TERMS_final_3459.csv |
 | 3460 | Gestalt Therapy- Growth in Personality  .pdf | 12 | NEW_TERMS_final_3460.csv |
 | 3461 | Glen O Gabbard Sallye M Wilkinson - Management of Countertransference With Borderline Patients 2000 Jason Aronson Inc - Libgenlc  .pdf | 1 | NEW_TERMS_final_3461.csv |
+| 3462 | Goldberg & Stahl Practical Psychopharmacology 2021 PDF - Compressed  .pdf | 24 | NEW_TERMS_final_3462.csv |
 | 3463 | Goldfinch, A. (2015) - Rethinking Evolutionary Psychology.pdf | 5 | NEW_TERMS_final_3463.csv |
 | 3465 | Handbook of Item Response Theory Volume One Models.pdf | 9 | NEW_TERMS_final_3465.csv |
 | 3466 | Handbook of Item Response Theory, Volume One - Wim J. van der Linden.pdf | 0 | NEW_TERMS_final_3466.csv |
@@ -612,6 +642,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3496 | Joel Paris-The Intelligent Clinician's Guide To The DSM-5®-Oxford University Press (2013)  .pdf | 6 | NEW_TERMS_final_3496.csv |
 | 3497 | Jon Carlson, Michael P. Maniacci - Alfred Adler Re PDF.pdf | 9 | NEW_TERMS_final_3497.csv |
 | 3498 | Jon Carlson, Steven Slavik - Techniques in Adleria PDF.pdf | 18 | NEW_TERMS_final_3498.csv |
+| 3501 | Jung Black Books - Volumen 1  .pdf | 10 | NEW_TERMS_final_3501.csv |
 | 3502 | Jung vs. Freud- A Philosophical Critique  .pdf | 5 | NEW_TERMS_final_3502.csv |
 | 3503 | Jung's Collected Papers on Psychology  .pdf | 8 | NEW_TERMS_final_3503.csv |
 | 3504 | Jung's Kabbalistic Visions Explored  .pdf | 5 | NEW_TERMS_final_3504.csv |
@@ -662,8 +693,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3578 | Psychology of The Unconscious A Study of The - Jung, C - G - (Carl Gustav), 1875-1961 - New York, Unknown, 1916 - Moffat, Yard and Company - 1550874 - Anna's Archive  .pdf | 1 | NEW_TERMS_final_3578.csv |
 | 3579 | Psychology of Tthe Unconscious Book by Carl Jung  .pdf | 5 | NEW_TERMS_final_3579.csv |
 | 3580 | Psychology of the Unconscious- Jung's Insights  .pdf | 0 | NEW_TERMS_final_3580.csv |
+| 3581 | Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein.pdf | 34 | NEW_TERMS_final_3581.csv |
 | 3582 | Psychopathology and Philosophy of Mind  .pdf | 14 | NEW_TERMS_final_3582.csv |
 | 3583 | Psychopathology of Rare and Unusual Syndromes  .pdf | 16 | NEW_TERMS_final_3583.csv |
+| 3585 | Psychosynthesis - A Manual of Principles and Techniques ( ) PDF.pdf | 17 | NEW_TERMS_final_3585.csv |
 | 3586 | Psychotic Disorders- Concepts & Treatments  .pdf | 15 | NEW_TERMS_final_3586.csv |
 | 3587 | Q Methodology - Bruce McKeown & Dan B. Thomas.pdf | 7 | NEW_TERMS_final_3587.csv |
 | 3590 | Reason and Emotion in Psychotherapy-Albert Ellis Ph.D.  .pdf | 5 | NEW_TERMS_final_3590.csv |
@@ -687,6 +720,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3621 | Spiritual emergency - when personal transformation becomes a crisis - Grof, Stanislav, 1931-;Grof, Christina (1989).pdf | 2 | NEW_TERMS_final_3621.csv |
 | 3622 | Stahl's Illustrated Anxiety, Stress, and PTSD  .pdf | 10 | NEW_TERMS_final_3622.csv |
 | 3625 | Steven C. Hayes, Frank W. Bond, Dermot Barnes-Hol - ACT & Mindfulness at Work.pdf | 1 | NEW_TERMS_final_3625.csv |
+| 3628 | Study Guide To Psychiatry DSM-5  .pdf | 2 | NEW_TERMS_final_3628.csv |
 | 3633 | Temperament - A Psychological Perspective - Jan Strelau & Alois Angleitner.pdf | 21 | NEW_TERMS_final_3633.csv |
 | 3635 | Test Theory - A Unified Treatment - McDonald, Roderick P.pdf | 36 | NEW_TERMS_final_3635.csv |
 | 3636 | Textbook of Community Psychiatry  .pdf | 4 | NEW_TERMS_final_3636.csv |
@@ -694,6 +728,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3639 | Textbook of Psychopharmacology, 6th Ed.  .pdf | 7 | NEW_TERMS_final_3639.csv |
 | 3640 | The Adventure of Self Discovery - Stanislav Grof.pdf | 11 | NEW_TERMS_final_3640.csv |
 | 3642 | The American Psychiatric Publishing Textbook of Psychopharmacology 4th Ed  .pdf | 9 | NEW_TERMS_final_3642.csv |
+| 3646 | The Behavior of Organisms - An Experimental Analysis - B. F. Skinner.pdf | 7 | NEW_TERMS_final_3646.csv |
 | 3648 | The Collected Clinical Works of Alfred Adler, Volume 1 - The Neurotic Character - Alfred Adler.pdf | 26 | NEW_TERMS_final_3648.csv |
 | 3649 | The Collected Clinical Works of Alfred Adler, Volume 5 - Journal Articles 1921-1926 ( ) - Alfred Adler.pdf | 5 | NEW_TERMS_final_3649.csv |
 | 3651 | The Critique of Psychology - Thomas Teo.pdf | 12 | NEW_TERMS_final_3651.csv |
@@ -707,6 +742,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3660 | The Life Cycle of Psychological Ideas - Understanding Prominence and the Dynamics of Intellectual Change (Path in Psychology) - Thomas C. Dalton and Rand B. Evans.pdf | 4 | NEW_TERMS_final_3660.csv |
 | 3662 | The New Psychology of Love - Robert J. Sternberg & Karin Weis.pdf | 9 | NEW_TERMS_final_3662.csv |
 | 3663 | The Perspectives of Psychiatry - Paul R. McHugh  .pdf | 4 | NEW_TERMS_final_3663.csv |
+| 3665 | The Philosophy of Psychiatry  .pdf | 76 | NEW_TERMS_final_3665.csv |
 | 3666 | The Psychiatric Interview - Daniel J. Carlat, M.D.pdf | 5 | NEW_TERMS_final_3666.csv |
 | 3667 | The Psychology & Philosophy of Buddhism - DR. W. F. JAYASURIYA L.M.S. (CEYLON).pdf | 9 | NEW_TERMS_final_3667.csv |
 | 3670 | The Sage Handbook of Addiction Psychology - Franken, Ingmar H. A. H. A.;Wiers, Reinout;Witkiewitz, Katie; & Reinout W. Wiers & Katie Witkiewitz.pdf | 19 | NEW_TERMS_final_3670.csv |
@@ -721,6 +757,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3686 | Theory of motivation - Bolles, Robert C.pdf | 11 | NEW_TERMS_final_3686.csv |
 | 3687 | Theoryof Psychoanalytic Technique  .pdf | 0 | NEW_TERMS_final_3687.csv |
 | 3693 | Tinywow - Yudofsky, Stuart C. - Hales, Robert E. - Clinical Manual of Neuropsychiatry-Lightning Source Inc (2012) (1) - 69022611  .pdf | 14 | NEW_TERMS_final_3693.csv |
+| 3695 | Tolman, E (1967) - Purposive Behavior in Animals and Men.pdf | 13 | NEW_TERMS_final_3695.csv |
 | 3696 | Transformation through insight - enneatypes in life, literature, and clinical practice - Naranjo, Claudio.pdf | 4 | NEW_TERMS_final_3696.csv |
 | 3697 | Treating Complex Traumatic Stress Disorders in Children and Adolescents by Ford Julian D PDF  .pdf | 10 | NEW_TERMS_final_3697.csv |
 | 3699 | Understanding Affectivity and Paranoia  .pdf | 1 | NEW_TERMS_final_3699.csv |
@@ -731,6 +768,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3708 | What-Life Should Mean To You - Adler  .pdf | 1 | NEW_TERMS_final_3708.csv |
 | 3709 | Working.pdf | 1 | NEW_TERMS_final_3709.csv |
 | 3716 | Yaroshevsky - A History of Psychology  .pdf | 0 | NEW_TERMS_final_3716.csv |
+| 3719 | data8 - upload - 0252 - 184 - PTIFF - 00001414.tif.pdf | 31 | NEW_TERMS_final_3719.csv |
 | 3720 | the behavior of organisms - b. f. skinner.pdf | 4 | NEW_TERMS_final_3720.csv |
 | 3735 | Elaine Rabelo Neiva · Cláudio Vaz Torres (2).pdf | 4 | NEW_TERMS_final_3735.csv |
 | 3739 | Exploring Ethical Dilemmas That Industrial and Organisational Psychologists Are Experiencing in South Africa - Petri Swart - 2018.pdf | 0 | NEW_TERMS_final_3739.csv |
@@ -748,7 +786,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4067 | (Boss) Existential Foundations of Medicine and Psychology  .pdf | 3 | NEW_TERMS_final_4067.csv |
 | 4068 | (Bulhan) Frantz Fanon and The Psychology of Oppression.pdf | 13 | NEW_TERMS_final_4068.csv |
 | 4069 | (Colin A. Ross (Auth.), Larry K. Michelson, Willia  .pdf | 80 | NEW_TERMS_final_4069.csv |
+| 4070 | (Consciousness Studies) Jonathan Shear, Francisco J. Varela (Editors) - The View From Within - First-Person Approaches To The Study of Consciousness (Consciousness Studies) - Imprint Academic (1999)  .pdf | 9 | NEW_TERMS_final_4070.csv |
 | 4073 | (INGLÉS) Göran Parment - 2026 - Metacognitive Therapy. Modern Approaches For Transdiagnostic Case Formulation and Treatment  .pdf | 12 | NEW_TERMS_final_4073.csv |
+| 4074 | (Jungian Psychology, Vol. 2) Tom Laughlin - Jungian Theory and Therapy - Panarion Press (1982).pdf | 27 | NEW_TERMS_final_4074.csv |
 | 4076 | (Mis)Understanding Freud with Lacan, Zizek, and Neuroscience.pdf | 2 | NEW_TERMS_final_4076.csv |
 | 4077 | (Palgrave Macmillan’s Critical Studies in Gender, Sexuality, and Culture) Robbie Duschinsky, Susan Walker (eds.) - Juliet Mitchell and the Lateral Axis_ Twenty-First-Century Psychoanalysis and Feminis  .pdf | 42 | NEW_TERMS_final_4077.csv |
 | 4078 | (Psychoanalysis in A New Key Book Series) Sandra Buechler - Understanding and Treating Patients in Clinical Psychoanalysis - Lessons From Literature-Routledge (2014)  .pdf | 4 | NEW_TERMS_final_4078.csv |
@@ -772,6 +812,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4122 | 4 BPD pages 9781623157067 aj new.indd.pdf | 0 | NEW_TERMS_final_4122.csv |
 | 4125 | 45 Techniques Every Counselor Should Know - Bradley T. Erford.pdf | 5 | NEW_TERMS_final_4125.csv |
 | 4126 | 4566-trauma revised 2017V3.indd.pdf | 8 | NEW_TERMS_final_4126.csv |
+| 4134 | 625328171-Series-in-Affective-Science-Richard-J-Davidson-Klaus-R-Scherer-H-Hill-Goldsmith-Handbook-of-Affective-Sciences-Oxford-University-Press-USA.pdf | 30 | NEW_TERMS_final_4134.csv |
 | 4135 | 87473.pdf.pdf | 46 | NEW_TERMS_final_4135.csv |
 | 4137 | 975925593-International-Handbook-of-Human-Response-to-Trauma-Plenum-Harold-Kudler-Auth-Arieh-Y-Shalev-Rachel-Yehuda-Springer-Series-on-Stress-and.pdf | 15 | NEW_TERMS_final_4137.csv |
 | 4143 | 9781585627578.pdf.pdf | 14 | NEW_TERMS_final_4143.csv |
@@ -797,6 +838,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4173 | A Perilous Calling - The Hazards of Psychotherapy Practice - Michael B. Sussman.pdf | 0 | NEW_TERMS_final_4173.csv |
 | 4174 | A Practical Approach to Trauma - Dass-Brailsford, Priscilla.pdf | 6 | NEW_TERMS_final_4174.csv |
 | 4175 | A Practitioner's Guide-American Psychological Association (2021) - Leslie S. Greenberg PHD - Changing Emotion With Emotion.pdf | 6 | NEW_TERMS_final_4175.csv |
+| 4176 | A Primer of Jungian Psychology (Calvi... ( ).pdf | 17 | NEW_TERMS_final_4176.csv |
 | 4178 | A Psychoanalyst on the Couch.pdf | 6 | NEW_TERMS_final_4178.csv |
 | 4179 | A Psychoanalytic Approach to Sexual Difference - Jennifer Yusin;.pdf | 10 | NEW_TERMS_final_4179.csv |
 | 4180 | A Psychoanalytic Exploration of the Contemporary Search for Pleasure - Vaia Tsolas;Christine Anzieu-Premmereur;.pdf | 3 | NEW_TERMS_final_4180.csv |
@@ -812,6 +854,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4193 | APA Handbook of Psychotherapy Overview.pdf | 11 | NEW_TERMS_final_4193.csv |
 | 4195 | APA Research Methods Handbook, 2nd Ed.pdf | 5 | NEW_TERMS_final_4195.csv |
 | 4198 | Abstract Concepts and the Embodied Mind - Guy Dove;.pdf | 27 | NEW_TERMS_final_4198.csv |
+| 4199 | Acceptance and Change in Couple Therapy  .pdf | 17 | NEW_TERMS_final_4199.csv |
 | 4200 | Acceptance and Commitment Therapy Responses To Frequently Asked Questions - Dawn Johnson.pdf | 3 | NEW_TERMS_final_4200.csv |
 | 4201 | Active Imagination Encounters With The Soul.pdf | 0 | NEW_TERMS_final_4201.csv |
 | 4202 | Acts of meaning - Jerome Bruner.pdf | 3 | NEW_TERMS_final_4202.csv |
@@ -968,6 +1011,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4457 | Consciousness (The Psychology of C. G. Jung, Volume 3) - Carl A. Meier.pdf | 7 | NEW_TERMS_final_4457.csv |
 | 4458 | Consensual Qualitative Research - A Practical Resource for Investigating Social Science Phenomena - Clara E. Hill.pdf | 1 | NEW_TERMS_final_4458.csv |
 | 4460 | Constructions and the Analytic Field - History, Scenes and Destiny - Domenico Chianese.pdf | 6 | NEW_TERMS_final_4460.csv |
+| 4463 | Contemporary approaches to Counselling and Psychotherapy.pdf | 6 | NEW_TERMS_final_4463.csv |
 | 4465 | Contexts of Being - the Intersubjective Foundations of Psychological Life - Stolorow, Robert D; Atwood, George E.pdf | 7 | NEW_TERMS_final_4465.csv |
 | 4466 | Continuing Bonds in Bereavement - New Directions for Research and Practice - Klass, Dennis (Editor).pdf | 3 | NEW_TERMS_final_4466.csv |
 | 4470 | Coping with Chronic Illness - A Cognitive-Behavioral Approach for Adherence and Depression Therapist Guide (Treatments That Work) - Steven Safren, Jeffrey Gonzalez, Nafisseh Soroudi.pdf | 1 | NEW_TERMS_final_4470.csv |
@@ -1020,6 +1064,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4559 | Discourse Dynamics Critical Analysis For Social and Individual Psychology (Ian Parker) ( ).pdf | 5 | NEW_TERMS_final_4559.csv |
 | 4560 | Discourse and Cognition - Edwards, Derek(Author).pdf | 6 | NEW_TERMS_final_4560.csv |
 | 4564 | Disorders of The Self  .pdf | 24 | NEW_TERMS_final_4564.csv |
+| 4570 | Doing RET Albert Ellis in Action  .pdf | 9 | NEW_TERMS_final_4570.csv |
 | 4571 | Donald Meltzer - A Contemporary Introduction (Routledge Introductions To Contemporary Psychoanalysis)  .pdf | 12 | NEW_TERMS_final_4571.csv |
 | 4574 | Dream, Phantasy and Art - HANNA SEGAL.pdf | 0 | NEW_TERMS_final_4574.csv |
 | 4576 | Dulcan’s Textbook of Child and Adolescent Psychiatry, Third Edition.pdf | 30 | NEW_TERMS_final_4576.csv |
@@ -1041,6 +1086,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4606 | Emotional Intelligence at Work (Dalip Singh) PDF.pdf | 1 | NEW_TERMS_final_4606.csv |
 | 4608 | Emotional Intelligence in Leadership Training  .pdf | 1 | NEW_TERMS_final_4608.csv |
 | 4613 | Emotional intelligence for leaders - Margaret Haffenden.pdf | 0 | NEW_TERMS_final_4613.csv |
+| 4614 | Emotions - James Hillman.pdf | 6 | NEW_TERMS_final_4614.csv |
 | 4616 | Empathy Philosophical and Psychological Perspectives - Goldie, Peter.,Coplan, Amy.pdf | 11 | NEW_TERMS_final_4616.csv |
 | 4617 | Enaction - Stewart, John Robert,Gapenne, Olivier.,Di Paolo, Ezequiel A.pdf | 2 | NEW_TERMS_final_4617.csv |
 | 4619 | Energies and Patterns in Psychological Type by John Beebe.pdf - Beebe, John.pdf | 7 | NEW_TERMS_final_4619.csv |
@@ -1102,6 +1148,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4716 | Gaslighting - How to Recover from Narcissistic Abuse and Toxic Relationships - Chan, Diletta.pdf | 0 | NEW_TERMS_final_4716.csv |
 | 4717 | Gender and Psychology - Deconstructing Feminist Psychology - Burman, Erica(Editor).pdf | 2 | NEW_TERMS_final_4717.csv |
 | 4718 | Gender, Identifications, and Identities - Dialogues at the Edges - Frances Thomson-Salo.pdf | 8 | NEW_TERMS_final_4718.csv |
+| 4719 | General Social Work Practice - An Empowering Approach  .pdf | 10 | NEW_TERMS_final_4719.csv |
 | 4720 | Generalized Anxiety Disorder - Advances in Research and Practice - Richard G. Heimberg.pdf | 2 | NEW_TERMS_final_4720.csv |
 | 4722 | Gestalt Therapy - Perls, Frederick S. & Hefferline, Ralph & Goodman, Paul.pdf | 1 | NEW_TERMS_final_4722.csv |
 | 4723 | Gestalt Therapy - The Basics - Dave Mann.pdf | 10 | NEW_TERMS_final_4723.csv |
@@ -1112,6 +1159,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4735 | Green's Child and Adolescent Clinical Psychopharmacology - Rick Bowers & Julia Jackson & Christina Weston.pdf | 8 | NEW_TERMS_final_4735.csv |
 | 4736 | Green’s Child and Adolescent Clinical Psychopharmacology - William M. Klykylo.pdf | 6 | NEW_TERMS_final_4736.csv |
 | 4738 | Grotstein V2.indb.pdf | 8 | NEW_TERMS_final_4738.csv |
+| 4739 | Group Counseling Strategies Overview  .pdf | 6 | NEW_TERMS_final_4739.csv |
 | 4741 | Group Facilitation - John Heron.pdf | 5 | NEW_TERMS_final_4741.csv |
 | 4746 | Guided Imagery - Creative Interventions in Counselling & Psychotherapy (2006)  .pdf | 5 | NEW_TERMS_final_4746.csv |
 | 4748 | Handbook of Adolescent Psychology.pdf | 35 | NEW_TERMS_final_4748.csv |
@@ -1179,6 +1227,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4836 | Interpersonal Psychotherapy - A Clinician's Guide - Scott Stuart and Michael Robertson.pdf | 1 | NEW_TERMS_final_4836.csv |
 | 4837 | Interpersonal Psychotherapy 2E A Clinician's Guide - Robertson, Michael, Stuart, Scott.pdf | 0 | NEW_TERMS_final_4837.csv |
 | 4840 | Interviewing for Qualitative Inquiry - Josselson, Ruthellen.pdf | 0 | NEW_TERMS_final_4840.csv |
+| 4842 | Introducing Qualitative Research in Psychology 4e - Willig, Carla;.pdf | 28 | NEW_TERMS_final_4842.csv |
 | 4843 | Introduction To Psychology Text.pdf | 0 | NEW_TERMS_final_4843.csv |
 | 4844 | Introduction to Counseling - Michael S. Nystul.pdf | 12 | NEW_TERMS_final_4844.csv |
 | 4846 | Introduction to Health Psychology - Bennett, Paul;Morrison, Val;.pdf | 69 | NEW_TERMS_final_4846.csv |
@@ -1243,8 +1292,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4942 | Making A Difference in Patients Lives Emotional Experience in The Therapeutic Setting (Psychoanalysis in A New Key Book... (Sandra Buechler)  .pdf | 8 | NEW_TERMS_final_4942.csv |
 | 4944 | Malingering in Psychiatric Injury Analysis  .pdf | 71 | NEW_TERMS_final_4944.csv |
 | 4945 | Man and His Symbols by C. G. Jung-Pages-1-50.pdf | 1 | NEW_TERMS_final_4945.csv |
+| 4946 | Man's Search For Meaning ( ).pdf | 9 | NEW_TERMS_final_4946.csv |
 | 4949 | Managing Social Anxiety - A Cognitive–Behavioral Therapy Approach, Therapist Guide - Hope, Debra A.pdf | 6 | NEW_TERMS_final_4949.csv |
 | 4951 | Manual 2day Intensive Couples Therapy Level 1 Training  .pdf | 7 | NEW_TERMS_final_4951.csv |
+| 4952 | Manual For Neo - Ffi.pdf | 0 | NEW_TERMS_final_4952.csv |
 | 4953 | Maps of meaning/ The Architecture of belief - Jordan B. Peterson.pdf | 20 | NEW_TERMS_final_4953.csv |
 | 4954 | Margot Waddell - On Adolescence (2018, Routledge)  .pdf | 7 | NEW_TERMS_final_4954.csv |
 | 4956 | Mastering Adult ADHD- Therapist Guide  .pdf | 0 | NEW_TERMS_final_4956.csv |
@@ -1283,11 +1334,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5044 | Mindfulness for Creativity - Dr Danny Penman.pdf | 3 | NEW_TERMS_final_5044.csv |
 | 5047 | Mindfulness-Based Cognitive Therapy - Woods, Susan L.;Rockman, Patricia.;Collins, Evan.;Segal, Zindel V.;.pdf | 12 | NEW_TERMS_final_5047.csv |
 | 5049 | Mindfulness-Based Emotional Balance Workbook.pdf | 0 | NEW_TERMS_final_5049.csv |
+| 5050 | Mindfulness-Based Relapse Preve - Sarah Bowen, Neha Chawla, G. Al PDF  .pdf | 5 | NEW_TERMS_final_5050.csv |
+| 5051 | Mindfulness-Based Relapse Prevention for Addictive Behaviors - A Clinician's Guide - Sarah Bowen, Neha Chawla, G. Alan Marlatt PhD (2010).pdf | 6 | NEW_TERMS_final_5051.csv |
 | 5053 | Mindfulness-based and Cognitive-behavior Therapy for Anger-management - an Integrated Approach - Jeffrey R. Kelly.pdf | 0 | NEW_TERMS_final_5053.csv |
 | 5054 | Minding the Body - Lemma, Alessandra.pdf | 5 | NEW_TERMS_final_5054.csv |
 | 5055 | Minding the Body Workbook - Jason M. Satterfield.pdf | 0 | NEW_TERMS_final_5055.csv |
 | 5057 | Mirror Neurons and the Evolution of Brain and Language - Edited by Maxim I. Stamenov and Vittorio Gallese.pdf | 8 | NEW_TERMS_final_5057.csv |
 | 5058 | Mistress of Her Own Thoughts - Ella Freeman Sharpe & the Practice of Psychoanalysis - M. J. Whelan.pdf | 2 | NEW_TERMS_final_5058.csv |
+| 5060 | Modern Man in Search of A Soul.pdf | 11 | NEW_TERMS_final_5060.csv |
 | 5061 | Modern Psychometrics; The Science of Psychological Assessment; 4 - Rust John.pdf | 3 | NEW_TERMS_final_5061.csv |
 | 5064 | Motivation and Learning Strategies for College Success - A Self-management Approach - Myron H. Dembo.pdf | 0 | NEW_TERMS_final_5064.csv |
 | 5065 | Motivation and Learning Strategies for College Success - Dembo, Myron H. & Seli, Helena.pdf | 1 | NEW_TERMS_final_5065.csv |
@@ -1373,6 +1427,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5181 | Principles of Psychiatric Genetics - Berrettini, Wade, Nurnberger, John I.pdf | 4 | NEW_TERMS_final_5181.csv |
 | 5183 | Principles of behavior modification - Bandura, Albert, 1925.pdf | 2 | NEW_TERMS_final_5183.csv |
 | 5186 | Problem of the Puer Aeternus.pdf | 0 | NEW_TERMS_final_5186.csv |
+| 5188 | Projection and Re-Collection in Jungian Psychology.pdf | 15 | NEW_TERMS_final_5188.csv |
 | 5189 | Projection and re-collection in Jungian psychology - reflections of the soul - Franz, Marie-Luise von, 1915-1998.pdf | 16 | NEW_TERMS_final_5189.csv |
 | 5190 | Projective Identification; A Contemporary Introduction - Robert Waska.pdf | 8 | NEW_TERMS_final_5190.csv |
 | 5191 | Prolonged Exposure Therapy for PTSD - Emotional Processing of Traumatic Experiences - Foa, Edna B.pdf | 4 | NEW_TERMS_final_5191.csv |
@@ -1413,7 +1468,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5230 | Psychology as the Discipline of Interiority - Sandoval, Jennifer M.; Knapp, John C.;.pdf | 5 | NEW_TERMS_final_5230.csv |
 | 5231 | Psychology of Attitudes - Alice H. Eagly, Shelly Chaiken.pdf | 7 | NEW_TERMS_final_5231.csv |
 | 5232 | Psychometric Methods Theory into Practice - Larry R. Price.pdf | 0 | NEW_TERMS_final_5232.csv |
+| 5234 | Psychopathology - Andrew Samuels.pdf | 18 | NEW_TERMS_final_5234.csv |
 | 5235 | Psychopathology - Samuels, Andrew.pdf | 1 | NEW_TERMS_final_5235.csv |
+| 5236 | Psychopathology Assessment for Social Workers  .pdf | 4 | NEW_TERMS_final_5236.csv |
 | 5237 | Psychopathology and Philosophy of Mind; What Mental Disorders Can Tell Us About Our Minds - Valentina Cardella.pdf | 6 | NEW_TERMS_final_5237.csv |
 | 5238 | Psychopathology in the Genome and Neuroscience Era - Charles F. Zorumski & Eugene H. Rubin (eds.).pdf | 4 | NEW_TERMS_final_5238.csv |
 | 5239 | Psychopathology of the Situation in Gestalt Therapy; A Field-oriented Approach - Margherita Spagnuolo Lobb.pdf | 13 | NEW_TERMS_final_5239.csv |
@@ -1534,13 +1591,16 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5452 | The Anatomy of A Couples Therapy Session The 50 Minute Hour in Eight Stages (Leavitt, Judith P) (Z-Library)  .pdf | 1 | NEW_TERMS_final_5452.csv |
 | 5453 | The Anger Management Workbook - Nay, W. Robert;.pdf | 0 | NEW_TERMS_final_5453.csv |
 | 5454 | The Anger Workbook (Compassion Focused Therapy) - Russell Kolts.pdf | 1 | NEW_TERMS_final_5454.csv |
+| 5455 | The Animus VOL 1 - KONICA MINOLTA bizhub PRO 1051.pdf | 2 | NEW_TERMS_final_5455.csv |
 | 5456 | The Anna Freud Tradition - Raphael-Leff, Joan,Malberg, Norka.pdf | 2 | NEW_TERMS_final_5456.csv |
 | 5457 | The Anti-Anxiety Program, Second Edition - Norton, Peter J.; Antony, Martin M.;.pdf | 1 | NEW_TERMS_final_5457.csv |
+| 5458 | The Archetypal Imagination PDF - James Hollis.pdf | 2 | NEW_TERMS_final_5458.csv |
 | 5459 | The Assertiveness Guide for Women - How to Communicate Your Needs, Set Healthy Boundaries, and Transform Your Relationships - Julie de Azevedo Hanks.pdf | 1 | NEW_TERMS_final_5459.csv |
 | 5460 | The Astrological World of Jung’s 'Liber Novus' - Liz Greene.pdf | 0 | NEW_TERMS_final_5460.csv |
 | 5461 | The Attachment Theory Workbook - Powerful Tools to Promote Understanding, Increase Stability, and Build Lasting Relationships - Annie Chen LMFT.pdf | 0 | NEW_TERMS_final_5461.csv |
 | 5462 | The Basics of Psychotherapy - Bruce E. Wampold.pdf | 0 | NEW_TERMS_final_5462.csv |
 | 5463 | The Basics of Psychotherapy An Introduction to Theory and Practice 2nd Ed 2nd Edition Bruce E Wampold - Ronald Davis.pdf | 0 | NEW_TERMS_final_5463.csv |
+| 5465 | The Big Book of ACT Metephor  .pdf | 9 | NEW_TERMS_final_5465.csv |
 | 5467 | The Bodily Roots of Experience in Psychotherapy (Ruella Frank)  .pdf | 9 | NEW_TERMS_final_5467.csv |
 | 5468 | The Bodily Unconscious in Psychoanalytic Technique - Sebastian Leikert;.pdf | 12 | NEW_TERMS_final_5468.csv |
 | 5469 | The Bodily Unconscious in Psychoanalytic Technique.pdf | 0 | NEW_TERMS_final_5469.csv |
@@ -1587,6 +1647,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5533 | The Library of Object Relations David E. Scharff, Jill Scharff - Object Relations Individual  .pdf | 19 | NEW_TERMS_final_5533.csv |
 | 5534 | The Life Cycle Completed (Extended Version) - Erik H. Erikson.pdf | 14 | NEW_TERMS_final_5534.csv |
 | 5535 | The Little ACT Workbook - An Introduction to Acceptance and Commitment Therapy - Michael Sinclair & Matthew Beadman.pdf | 9 | NEW_TERMS_final_5535.csv |
+| 5536 | The Living Legacy of Trauma  .pdf | 10 | NEW_TERMS_final_5536.csv |
 | 5537 | The Living Symbol.pdf | 17 | NEW_TERMS_final_5537.csv |
 | 5538 | The Logic of Sexuation - The Logic of Sexuation - Ellie Ragland-Sullivan.pdf | 14 | NEW_TERMS_final_5538.csv |
 | 5539 | The Loss of Sadness (2007) Horwitz  .pdf | 32 | NEW_TERMS_final_5539.csv |
@@ -1637,6 +1698,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5605 | The Therapeutic Use of Self - Counselling practice, research and supervision - Val Wosket.pdf | 7 | NEW_TERMS_final_5605.csv |
 | 5606 | The Transforming Power Of Affect - A Model For Accelerated Change - Diana Fosha.pdf | 13 | NEW_TERMS_final_5606.csv |
 | 5607 | The Treatment of Anxiety Disorders - Clinician Guides and Patient Manuals, Second Edition - Gavin Andrews, Mark Creamer, Rocco Crino, Caroline Hunt, Lisa Lampe and Andrew Page.pdf | 3 | NEW_TERMS_final_5607.csv |
+| 5608 | The Two Million Year Old Self.pdf | 22 | NEW_TERMS_final_5608.csv |
 | 5609 | The Unapologetic Guide to Black Mental Health - Rheeda Walker.pdf | 2 | NEW_TERMS_final_5609.csv |
 | 5610 | The Undervalued Self - Elaine N. Aron.pdf | 4 | NEW_TERMS_final_5610.csv |
 | 5612 | The United Kingdom Council for Psychotherapy Series - What Will You Do With My Story? - Meakins, Elizabeth(Author).pdf | 2 | NEW_TERMS_final_5612.csv |
@@ -1739,53 +1801,221 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5769 | someTitle.pdf | 2 | NEW_TERMS_final_5769.csv |
 | 5770 | the farther reaches of human nature.pdf | 9 | NEW_TERMS_final_5770.csv |
 | 5772 | vdoc.pub relational-transactional-analysis-principles-in-practice cropped k2opt.pdf.pdf | 11 | NEW_TERMS_final_5772.csv |
+| 6038 | 29000.encyclopedia of The History of Psychological Theories PDF  .pdf | 0 | NEW_TERMS_final_6038.csv |
+| 6041 | 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي.pdf [Arabic] | 188 | NEW_TERMS_final_6041.csv |
+| 6080 | CRPO Case Study Workbook for Psychotherapists  .pdf | 0 | NEW_TERMS_final_6080.csv |
+| 6081 | Cartea The Psychology of Human Thought An Introduction  .pdf | 6 | NEW_TERMS_final_6081.csv |
+| 6082 | Case Conceptulization  .pdf | 0 | NEW_TERMS_final_6082.csv |
+| 6084 | Child and Adolescent Psychopathology  .pdf | 0 | NEW_TERMS_final_6084.csv |
+| 6087 | Clinical_Case_Formulation_Varieties_of_Approaches_by_Peter_Sturmey.pdf | 2 | NEW_TERMS_final_6087.csv |
+| 6090 | Counseling Techniques  .pdf | 2 | NEW_TERMS_final_6090.csv |
+| 6100 | Doing Something Different Solution-Focused Brief Therapy Practices (Thorana S. Nelson) (z-lib.org) (3).pdf | 4 | NEW_TERMS_final_6100.csv |
+| 6106 | Encyclopedia of The Mind  .pdf | 10 | NEW_TERMS_final_6106.csv |
+| 6118 | Handbook of Personality Disorders PDF  .pdf | 0 | NEW_TERMS_final_6118.csv |
+| 6125 | ICD-11 Framework for Personality Disorders  .pdf | 0 | NEW_TERMS_final_6125.csv |
+| 6149 | Mastering the Art of Solution-Focused Counseling, Second Edition (Jeffrey T. Guterman) (z-lib.org).pdf | 9 | NEW_TERMS_final_6149.csv |
+| 6150 | Mental Health and Mental Disorders - An Encyclopedia of Conditions, Treatments, and Well-Being (PDFDrive)  .pdf | 3 | NEW_TERMS_final_6150.csv |
+| 6167 | Psychological Issues in Medical Diagnosis  .pdf | 4 | NEW_TERMS_final_6167.csv |
+| 6169 | Psychopathology - Research, Assessment, and Treatment in Clinical Psychology - Third Edition (G. Davey 2021)  .pdf | 1 | NEW_TERMS_final_6169.csv |
+| 6170 | Psychopathology- Comprehensive Textbook  .pdf | 3 | NEW_TERMS_final_6170.csv |
+| 6195 | Solution Focused Brief Therapy 100 Key Points and Techniques (Harvey Ratner, Evan George, Chris Iveson) (z-lib.org) (1).pdf | 9 | NEW_TERMS_final_6195.csv |
+| 6196 | Solution-Focused Brief Therapy A Multicultural Approach (Johnny S. Kim) (z-lib.org).pdf | 18 | NEW_TERMS_final_6196.csv |
+| 6197 | Solution-Focused Cognitive and Systemic Therapy The Bruges Model (Luc Isebaert) (z-lib.org).pdf | 24 | NEW_TERMS_final_6197.csv |
+| 6198 | Solution-focused brief therapy with clients managing trauma ( etc.) (z-lib.org) (1).pdf | 20 | NEW_TERMS_final_6198.csv |
+| 6202 | Techniques of Psychotherapy  .pdf | 3 | NEW_TERMS_final_6202.csv |
+| 6204 | Textbook of Personality Disorders  .pdf | 2 | NEW_TERMS_final_6204.csv |
+| 6205 | Textbook of Personality Disorders PDF  .pdf | 8 | NEW_TERMS_final_6205.csv |
+| 6208 | The Career Coaching Handbook Overview  .pdf | 27 | NEW_TERMS_final_6208.csv |
+| 6209 | The Little Book of Big Coaching Models  .pdf | 29 | NEW_TERMS_final_6209.csv |
+| 6210 | The Psychiatric Interview-Carlat (2017)  .pdf | 29 | NEW_TERMS_final_6210.csv |
+| 6211 | The Science and Treatment of Psychological Disorders 16th Edition  .pdf | 14 | NEW_TERMS_final_6211.csv |
+| 6212 | The Solutions Focus The SIMPLE Way to Positive Change (People Skills for Professionals) (Paul Z Jackson, Mark McKergow) (z-lib.org) (1).pdf | 10 | NEW_TERMS_final_6212.csv |
+| 6216 | Treatment of Personality Disorders  .pdf | 12 | NEW_TERMS_final_6216.csv |
+| 6475 | العلاج_الجماعي_و_الدراما_النفسية_مع_الأطفال_2017.pdf | 1 | NEW_TERMS_final_6475.csv |
+| 6528 | المرجع في الارشاد التربوي - هدى الحسيني بيبي PDF  .pdf [Arabic] | 17 | NEW_TERMS_final_6528.csv |
+| 6536 | المعجم_الموسوعي_للتحليل_النفسي_ج (1).pdf [Arabic] | 26 | NEW_TERMS_final_6536.csv |
+| 6537 | المعجم_الموسوعي_للتحليل_النفسي_ج.pdf [Arabic] | 18 | NEW_TERMS_final_6537.csv |
+| 6860 | قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران  .pdf [Arabic] | 180 | NEW_TERMS_final_6860.csv |
+| 6861 | قاموس مصطلحات علم النفس  .pdf [Arabic] | 54 | NEW_TERMS_final_6861.csv |
+| 6972 | لعب_الأدوار_في_العلاج_النفسي_دليل_المعالج.pdf | 6 | NEW_TERMS_final_6972.csv |
+| 7150 | ♦مفاهيم سيكولوجية في علم النفس وطرائق التدريس  .pdf [Arabic] | 25 | NEW_TERMS_final_7150.csv |
+| 8001 | (APA Reference Books) Sheldon, Ph.D. Zedeck, Sheldon, Ph.D. Zedeck-APA Dictionary of Statistics and Research Methods-American Psychological Association (APA) (2013)   .pdf | 90 | NEW_TERMS_final_8001.csv |
+| 8002 | (Jon Roeckelein) Dictionary of Theories, Laws, and  .pdf | 71 | NEW_TERMS_final_8002.csv |
+| 8004 | A Dictionary of Psycholgy - James Drever   .pdf | 188 | NEW_TERMS_final_8004.csv |
+| 8005 | A Lexicon of Psychology, Psychiatry and Psychoanalysis - (2015)   .pdf | 2 | NEW_TERMS_final_8005.csv |
+| 8006 | A Students Dictionary of Psychology and Neuroscience, 7th Edition (Hayes, Nicky, Stratton, Peter)   .pdf | 25 | NEW_TERMS_final_8006.csv |
+| 8007 | APA College Dictionary of Psychology   .pdf | 854 | NEW_TERMS_final_8007.csv |
+| 8008 | APA Dictionary of Clinical Psy PDF   .pdf | 1938 | NEW_TERMS_final_8008.csv |
+| 8009 | American Handbook of Psychiatry - Volume I - The Foundations of Psychiatry  .pdf | 2 | NEW_TERMS_final_8009.csv |
+| 8010 | Comprehensive Clinical Psychology Volume 6  .pdf | 2 | NEW_TERMS_final_8010.csv |
+| 8011 | Comprehensive Clinical Psychology Volume 8   .pdf | 1 | NEW_TERMS_final_8011.csv |
+| 8012 | DSM-5 Insanely Simplified   .pdf | 3 | NEW_TERMS_final_8012.csv |
+| 8013 | Dictionary of Psychology Terms  .pdf | 549 | NEW_TERMS_final_8013.csv |
+| 8014 | Encyclopedia of Counseling PDF   .pdf | 122 | NEW_TERMS_final_8014.csv |
+| 8017 | Encyclopedia of Psychology 8-Volume Set  .pdf | 35 | NEW_TERMS_final_8017.csv |
+| 8018 | Encyclopedia of Psychology and Behavioral Science PDF   .pdf | 264 | NEW_TERMS_final_8018.csv |
+| 8021 | Fundamentals of Human Neuropsychology 8th Ed.  .pdf | 39 | NEW_TERMS_final_8021.csv |
+| 8022 | Handbook of Personality Disorders.pdf | 1 | NEW_TERMS_final_8022.csv |
+| 8024 | Illustrated Dictionary of Psychology  .pdf | 160 | NEW_TERMS_final_8024.csv |
+| 8026 | Personality Disorders and The Five Factor Model of Personality PDFDrive   .pdf | 12 | NEW_TERMS_final_8026.csv |
+| 8029 | Research Methods in Psychology- APA Handbook of   .pdf | 1 | NEW_TERMS_final_8029.csv |
+| 8031 | Textbook of Personality Disorders   .pdf | 26 | NEW_TERMS_final_8031.csv |
+| 8032 | The Encyclopedia of Phobias, Fears, and Anxieties  .pdf | 397 | NEW_TERMS_final_8032.csv |
+| 8033 | The Penguin Dictionary of Psychology   .pdf | 147 | NEW_TERMS_final_8033.csv |
+| 8034 | The SAGE Encyclopedia of   -Theory Counseling Psychotherapy- .pdf | 39 | NEW_TERMS_final_8034.csv |
+| 8035 | encyclopedia of The History of Psychological Theories .pdf | 7 | NEW_TERMS_final_8035.csv |
 
 ## Skipped: books not scanned, by reason
 
-### Not psychology / junk text / duplicate copy / other (agent-judged) (1166)
+### Not psychology / other (agent-judged) (2454)
 
 | Order | Book | Note |
 |---|---|---|
 | 1 | 168 Hours- You Have More Time Than You Think_Laura Vanderkam.pdf | Not psychology: time management / productivity self-help (168 Hours) |
 | 10 | Berkshire Beyond Buffett_ The Enduring Value of Values_Lawrence A. Cunningham.pdf | Not psychology: corporate culture / investing (Berkshire Hathaway) |
+| 11 | Fun Activities Catalogue_Centre for Clinical Interventions.pdf | under 30 pages (leaflet/worksheet/article) |
+| 75 | The new management- democracy and enterprise are transforming organizations_Halal, William E.pdf | Business/management book (organizational democracy); not psychology |
 | 76 | The Open Organization- A New Era of Leadership and Organizational Development_Jim Whitehurst.pdf | Business/leadership book (Red Hat open organization); not psychology |
 | 81 | Transforming Boardroom Cultures in Science, Engineering and Technology Organizations_Val Singh.pdf | Not psychology: boardroom culture / gender diversity in management (Cranfield report) |
 | 82 | Transforming Change in Organizations by Projects_Parinaz Farid.pdf | Not psychology: project management / organizational change (NTNU master thesis) |
 | 84 | Transforming Organizational Cultures through Values_Richard Barrett.pdf | Not psychology: organizational culture / values consulting slides (Barrett) |
 | 85 | Transforming Organizations_Kathryn A. LeRoy.pdf | Not psychology: process improvement / Lean, continuous improvement series |
 | 86 | Transforming the Law Enforcement Organization to Community Policing_Ed Connors.pdf | Not psychology: law enforcement organizational change / community policing |
-| 88 | Tuberculosis in the Workplace_Marilyn J. Field.pdf | Not psychology: Institute of Medicine report on occupational tuberculosis (infectious disease / occupational h |
+| 88 | Tuberculosis in the Workplace_Marilyn J. Field.pdf | Not psychology: Institute of Medicine report on occupational tuberculosis (infectious disease / occupational health policy) |
+| 90 | What is ACT?_Russ Harris.pdf | under 30 pages (leaflet/worksheet/article) |
 | 95 | Workplace management_Ōno, Taiichi, 1912-.pdf | Not psychology: Taiichi Ohno, Workplace Management (Toyota production / shop-floor management) |
-| 115 | الشخص مفرط الحساسية (2).pdf | file unreadable/crashes PDF reader |
-| 279 | beautiful-you-a-daily-guide-to-radical-self-acceptance - Rosie Molinary - 2010.pdf | Not psychology proper: generic self-help daily guide to body image and self-acceptance (Beautiful You, Rosie M |
-| 294 | DAS-Full-beck - Greg Brown (2).pdf | Short instrument compilation (Dysfunctional Attitude Scale 100-item form, DAS-A/B scoring, two journal article |
-| 298 | downacademia.com diagnosing-and-changing-organizational-culture (2).pdf | Not psychology: organizational culture / management (Cameron and Quinn, Diagnosing and Changing Organizational |
+| 100 | اضطراب الوسواس القهري - 1994 (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 101 | اضطرابات الهلع (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 106 | الإدمان السلوكي_ندى الشمري.pdf | under 30 pages (leaflet/worksheet/article) |
+| 117 | العلاج بالتقبل والالتزام (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 122 | القلق الاجتماعي الرهاب_[R M].pdf | under 30 pages (leaflet/worksheet/article) |
+| 123 | القيادة والصحة العقلية للموظفين (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 125 | الهستيريا - تعريف الهستيريا (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 126 | الوسواس القهرى_[ILYES BELBALI].pdf | under 30 pages (leaflet/worksheet/article) |
+| 130 | ترجمة نتائج الدراسات الاجنبيه_ﻛﻣﺎ.pdf | under 30 pages (leaflet/worksheet/article) |
+| 144 | مشكلة الدراسة، الاهمية، الاهداف - 2020 (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 151 | مفتاح تصحيح المقاييس الاكلينيكية - اختبار منيسوتا المتعدد الأوجه للشخصية (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 164 | إستراتيجية المحيط الأزرق - كيف تخلق مساحة سوقية لا نزاع عليها وتجعل المنافسة عديمة الأهمية_دبليو. تشان كيم_رينيه موبورن.pdf | under 30 pages (leaflet/worksheet/article) |
+| 183 | دراسة الحالة_محمد عادل - [LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
+| 194 | دور العلاج النسقي البنيوي الأسري في تحسين التواصل داخل الأسرة_بندوبة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 212 | فعالية بعض فنيات العلاج المعرفي السلوكي - إعادة البناء المعرفي (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 227 | متلازمة الاحتراق المهني النفسي - ما هي؟ وهل تعني أنك محترق؟ (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 232 | مدى فعالية العلاج العقلاني الانفعالي في التخفيف من قلق الانزعاج (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 238 | مقاييس فى الموارد البشرية - 2022 (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 239 | مقياس استكشاف العاطفة_عبدالعزيز الجمعان.pdf | under 30 pages (leaflet/worksheet/article) |
+| 240 | مقياس الاتجاهات - تصميم مقياس اتجاهات المرأة نحو تعلم العلوم - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
+| 248 | مقياس الذكاء الوجداني لبار وجيمس باركر - 2015.pdf | under 30 pages (leaflet/worksheet/article) |
+| 249 | مقياس المرونة النفسية - كما هو الحال لدى البالغين_رياض العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 250 | مقياس إدراك الانفعالات - كراسة التعليمات_سولاس ماريام دادو.pdf | under 30 pages (leaflet/worksheet/article) |
+| 253 | مقياس كولومبيا لتقييم مخاطر الانتحار ([C-SSRS])_[Posner]_[Brent]_[Lucas].pdf | under 30 pages (leaflet/worksheet/article) |
+| 255 | ملزمة المراجعة النهائية - [my version]_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
+| 256 | ملزمة المراجعة النهائية_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
+| 264 | نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى)_[Ayman Fathey].pdf | under 30 pages (leaflet/worksheet/article) |
+| 267 | [education03920] قياس الشخصية الحدية - [ahmed] (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 270 | Am I at risk for burnout_EN [AODA] - Workplace Strategies for Mental Health.pdf | under 30 pages (leaflet/worksheet/article) |
+| 271 | Anxiety Sensitivity Index 3 (ASI-3)with scoring - Taylor (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 272 | Anxiety Sensitivity Index Scoring Sheet - Taylor - 2007.pdf | under 30 pages (leaflet/worksheet/article) |
+| 275 | asa-27 with scoring - Manicavasagar - 2012.pdf | under 30 pages (leaflet/worksheet/article) |
+| 276 | ASI3 - Alexander J. Shackman (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 277 | Assessing your Current Feedback Skills - Laurie Cozart - 2019.pdf | under 30 pages (leaflet/worksheet/article) |
+| 279 | beautiful-you-a-daily-guide-to-radical-self-acceptance - Rosie Molinary - 2010.pdf | Not psychology proper: generic self-help daily guide to body image and self-acceptance (Beautiful You, Rosie Molinary), no index and little clinical content |
+| 282 | CBT for inner child (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 289 | Cognitive-Distortions - MSLAPRO (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 290 | conflict-management-formative-questionnaire-technical - Monroe (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 291 | coping skills - Waseem Ullah (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 293 | Crucial-Conversations-for-Mastering-Dialogue - how quickly (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 294 | DAS-Full-beck - Greg Brown (2).pdf | Short instrument compilation (Dysfunctional Attitude Scale 100-item form, DAS-A/B scoring, two journal articles); no index/headings; DAS already in Atlas; no new terms |
+| 295 | DAS-SF1 - Sarah Anne Frankel (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 298 | downacademia.com diagnosing-and-changing-organizational-culture (2).pdf | Not psychology: organizational culture / management (Cameron and Quinn, Diagnosing and Changing Organizational Culture, Competing Values Framework) |
+| 303 | employee-engagement-survey-level-1 - this organization.pdf | under 30 pages (leaflet/worksheet/article) |
+| 306 | Filling in the blank (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 307 | finding-function-in-a-dysfunctional-organization (2).pdf | Not psychology: organizational behavior/management book (Finding Function in a Dysfunctional Organization) |
-| 310 | Healing the Symptoms Known as Autism Kerri Rivera Kimberly McDaniel - Kerri Rivera - with Kimberly McDaniel (2).pdf | Pseudo-medical autism biomedical protocol (chlorine dioxide, parasite protocol, chelation, GcMAF); index is su |
-| 314 | ilide.info-a-year-of-sinspiration-for-caring-for-yourself-zoe - Dr. Zoe Shaw - 2021.pdf | Generic self-help: daily self-care affirmation journal (A Year of Sinspiration for Caring for Yourself), no cl |
+| 309 | Healing of the Memories - lbarlow - 1982.pdf | under 30 pages (leaflet/worksheet/article) |
+| 310 | Healing the Symptoms Known as Autism Kerri Rivera Kimberly McDaniel - Kerri Rivera - with Kimberly McDaniel (2).pdf | Pseudo-medical autism biomedical protocol (chlorine dioxide, parasite protocol, chelation, GcMAF); index is supplements/chemicals, no usable psychology terms (Healing the Symptoms Known as Autism, Kerri Rivera) |
+| 311 | Healing through Expression How the Arts can be a Tool for Wellbeing - giving an added sense of - 2019 - Vol 46.pdf | under 30 pages (leaflet/worksheet/article) |
+| 314 | ilide.info-a-year-of-sinspiration-for-caring-for-yourself-zoe - Dr. Zoe Shaw - 2021.pdf | Generic self-help: daily self-care affirmation journal (A Year of Sinspiration for Caring for Yourself), no clinical content |
+| 320 | OCAI Assessment - Kennedy Muthama Mutisya.pdf | under 30 pages (leaflet/worksheet/article) |
+| 321 | OCAI Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
+| 322 | Organizational Culture Assessment Instrument (OCAI) - llipper - 2000.pdf | under 30 pages (leaflet/worksheet/article) |
+| 323 | Organizational Culture Assessment Instrument (OCAI) explained - Julian Hammond (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 324 | Organizational Culture ocai - leaders - 2007 - Vol 4.pdf | under 30 pages (leaflet/worksheet/article) |
 | 325 | Philosophy 101_ From Plato and Socrates to Ethics and Metaphysics, an Essential Primer on the History of Thought - Paul Kleinman.pdf | Not psychology: general philosophy primer (Paul Kleinman, Philosophy 101). |
+| 326 | Psychological Safety Climate Effect on Employee Performance Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
+| 327 | Psychological Safety Survey Template - Employment Hero Pty Ltd AB - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
+| 330 | Psychology-and-Pain - ericv - 2011.pdf | under 30 pages (leaflet/worksheet/article) |
+| 331 | Quickstart Guide to Anxiety (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 332 | Resilience Assessment Questionnaire (RAQ) - Derek Mowbray (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 335 | RFP-NSTI Festival Photo Cinematograpgy - Conor Loughran - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
+| 336 | SAFETY CULTURE SURVEY ( important) - Eula Hendricks (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 337 | sample report - the interactions - 2024.pdf | Not psychology: workplace psychological-safety team assessment report (34 pages, sample report) |
+| 339 | self-care-worksheet-pr - Ellen Kelley Self care mad (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 340 | self-love-journal-pdf-free - the U.S. Food (2).pdf | Journal / guided worksheet (self-love journal, no index or term headings worth scanning) |
+| 341 | SMART goals framework (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 342 | solution focused narrative therapy (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 343 | State Shame and Guilt Scale (SSGS) (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 344 | Stress management and Well-Being (115 KB) - dir aca (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 345 | stress test (life change )+ scoring - SONY USER (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 346 | Team effectiveness questionnaire - Paul (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 351 | the effect of work stress on mental health the case of sfbt company - LABO - 2023 - Vol 09.pdf | under 30 pages (leaflet/worksheet/article) |
+| 354 | The Montgomery-Åsberg Depression Rating Scale (MADRS) - spjtnee (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 356 | The Survey Measure of Psychological Safety and Its - Natsu Sasaki - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
+| 358 | the-hypomanic-personality-scale-a-measure-of-personality-and-or-bipolar-symptoms - items capturing hypomanic - 2013.pdf | under 30 pages (leaflet/worksheet/article) |
+| 363 | Young-Schema-Questionnaire-L3 - Jeffrey Young (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 368 | استراتيجية العلاج المعرفي السلوكي لمحاولي الانتحار عن طريق تصحيح - جامعة محمد لمين دباغين - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
+| 369 | اسس العلاج الاسري-محول-1 - [Dr.Mansour] - 2019.pdf | under 30 pages (leaflet/worksheet/article) |
+| 371 | اضطرابات التعلق مقاربة نفسية عيادية - زروالي لطيفة - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
+| 375 | الاحتراق النفسي لدى الممرضين العاملين بمصالح مكافحة السرطان - روندا بايرن (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 383 | الاكتئاب1 - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
+| 387 | الانماط السلوكية - [niosh] (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 408 | الصدمة النفسية في الدليل التشخيصي - ينظر إلى هذا الدليل (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 418 | العلاج السلوكي الجدلي لاضطراب الشخصية الحدية - [client] (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 421 | العلاج المتمركز حول الحل (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 422 | العلاج المتمركز حول العميل عند المطلقات pdf - [Russell] - 1992 - [Vol 30].pdf | under 30 pages (leaflet/worksheet/article) |
+| 425 | العلاج المعرفي السلوكي الإيجابي الموجة الرابعة من العلاجات المعرفية - علم النفس الإيجابي - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
+| 434 | الفصام - [hala] (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 442 | المراجعة النهائية - [LAZER] (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 454 | أثر برنامج مستند إلى العلاج المعرفي السلوكي على خفض مستوى القلق - [soulaf] - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 471 | 1001 Motivational Quotes for Success- Great Quotes from Great Minds_Thomas J. Vilord.pdf | quotes collection, not psychology |
+| 472 | 3 Positive Psychology exercises_PositivePsychology.com.pdf | under 30 pages (leaflet/worksheet/article) |
 | 473 | 4.48 Psychosis_Sarah Kane.pdf | Sarah Kane play script (non-psychology literary text) |
+| 475 | Creativity & Positivity Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
+| 476 | Morality & Work Ethics Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
+| 477 | Sociability & Extroversion Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
+| 481 | A Study on How Psychological Capital, Social Capital, Workplace Wellbeing, and Employee Engagement Relate to Task Performance_Nasser Saad Al Kahtani_Sulphey M. M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 482 | A Stupidity-Based Theory of Organizations_Neil Stewart.pdf | organizational theory/management, non-psychology, no index |
+| 483 | Ashley Stalwick Executive Book Review EADM 826_Ashley Stalwick.pdf | under 30 pages (leaflet/worksheet/article) |
 | 484 | Becoming a Conflict Competent Leader_Craig E. Runde.pdf | business leadership/conflict competence text, non-psychology |
 | 485 | Building Confl ict (2).pdf | business team-conflict/leadership text (CCL), non-psychology |
 | 487 | Conflict Management and Peacebuilding- Pillars of a New American Grand Strategy_Dr. Volker C. Franke_Dr. Robert H. Dorff_editors.pdf | codex: national security/peacebuilding |
 | 488 | Conflict Management in the Workplace - How to Manage Disagreements and Develop Trust and Understanding_Shay. McConnon_Margaret. McConnon.pdf | codex: workplace conflict guide |
+| 489 | Conflict Management Styles Assessment_Jennifer A Brussow.pdf | under 30 pages (leaflet/worksheet/article) |
 | 490 | Coversheet_Nicolaj Veje Pedersen.pdf | codex: short journal article |
 | 491 | Creating a safe workplace_Natalie_Pavlos.pdf | codex: IT project leadership thesis |
 | 492 | Critical leadership studies The case for critical performativity - Alvesson - Spicer - 2012.pdf | codex: journal article, management |
+| 493 | Data Guide for the Thomas-Kilmann Conflict Mode Instrument TKI - CPP Inc - 2006.pdf | under 30 pages (leaflet/worksheet/article) |
+| 494 | DBS Business Review_Joan Colvin.pdf | under 30 pages (leaflet/worksheet/article) |
 | 495 | Developing Your Conflict Competence- A Hands-On Guide for Leaders, Managers, Facilitators, and Teams_Craig Runde.pdf | codex: workplace conflict guide for leaders |
+| 496 | Differential Attrition and Engagement in RCTs of Occupational Mental Health Interventions In-Person and Online_de Miquel C et al.pdf | under 30 pages (leaflet/worksheet/article) |
+| 497 | Evaluating Organizational Guidelines for Enhancing Psychological Well-Being, Safety, and Performance in Technology Integration_Federico Fraboni_Hannah Brendel_Luca Pietrantoni.pdf | under 30 pages (leaflet/worksheet/article) |
+| 499 | Frontmatter_dhivya.pdf | under 30 pages (leaflet/worksheet/article) |
 | 500 | Handbook of Conflict Management - William J. Pammer Jr. - Jerri Killian.pdf | codex: conflict management handbook, public administration |
+| 501 | Has Management Studies Lost Its Way? Ideas for More Imaginative and Innovative Research (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 502 | Human Resource Management Theory and Practice - John Bratton - Jeffrey Gold.pdf | HR/management textbook (Human Resource Management Theory and Practice), non-psychology |
+| 503 | International J. Soc. Sci. & Education_Dilek.pdf | under 30 pages (leaflet/worksheet/article) |
 | 505 | Introduction to the Thomas-Kilmann_kneureuther.pdf | codex: promotional presentation for TKI product |
+| 506 | Managing and Organizations_Stewart R Clegg_Martin Kornberger_Tyrone Pitsis.pdf | OCR English pass. Skipped: management/organization studies, not psychology |
 | 507 | Negotiation and Conflict Management- Essays on Theory and Practice_I William Zartman.pdf | gemini: IR/political science essays |
 | 508 | Obiekwe Nduka_Timo Taari.pdf | gemini: short business thesis |
 | 511 | Please cite the Published Version - 2019.pdf | gemini: hospitality HR thesis |
 | 514 | Revisiting Team Psychological Safety at Work- A Case Study Approach (2).pdf | gemini: management dissertation |
-| 523 | University of Bath_Andriana Rapti.pdf | PhD thesis from a School of Management on employee engagement/JD-R; HR/business-management, not scanned |
+| 515 | Running head- Openness to experience and job search behavior_Dragos Iliescu.pdf | under 30 pages (leaflet/worksheet/article) |
+| 517 | The presence and potential impact of psychological safety in the healthcare setting- an evidence synthesis_K. E. Grailey.pdf | under 30 pages (leaflet/worksheet/article) |
+| 519 | The Relationships Between Traditional Selection Assessments and Workplace Performance Criteria Specificity- A Comparative Meta-Analysis_Celine Rojon, Almuth McDowall, Mark N. K. Saunders.pdf | under 30 pages (leaflet/worksheet/article) |
+| 521 | The validity of assessment centres for the prediction of supervisory performance ratings- A meta-analysis_Eran Hermelin_Filip Lievens_Ivan T. Robertson.pdf | under 30 pages (leaflet/worksheet/article) |
+| 524 | Методи оцінки персоналу і їх вплив на ефективність діяльності організаційних систем - Гончаренко Оксана Григорівна - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
 | 533 | COMMUNITY DEVELOPMENT TOOLKIT_The International Council on Mining and Metals (ICMM).pdf | Not psychology: mining/community development toolkit (ICMM) |
+| 545 | Global Business Review Impact of Follower Personality and Organizational Structure on Transformational_Organizational Structure on Transformational Leadership.pdf | under 30 pages (leaflet/worksheet/article) |
+| 550 | Holistic healing – Sujok Therapy_Shobha Mathur.pdf | under 30 pages (leaflet/worksheet/article) |
 | 559 | Lives and The Effects on Workplace Productivity_Department of Conflict Resolution Studies Theses.pdf | Not psychology: HR/business dissertation on personal lives and workplace productivity (conflict resolution) |
 | 562 | Love Yourself_Lawrence Crane.pdf | Not psychology: spiritual self-help (Lester Levenson teachings), no index |
 | 563 | Managerial Psychology_777.pdf | HR/business/management: Managerial Psychology (organizational management text) |
@@ -1794,27 +2024,43 @@ Single master record of the book-scanning project. Source of truth for status is
 | 571 | Oh Mind Relax Please_Anirudh.pdf | spiritual/self-help relaxation book (Swami), not psychology |
 | 572 | Organizational behaviour_Buchanan, David.pdf | organizational behaviour / management textbook, non-psychology (business) |
 | 573 | Organizational Behaviour_David A.pdf | organizational behaviour / management textbook, non-psychology (business) |
-| 581 | Personal Growth and Training and Development_Sinha, Deepti(Author).pdf | HR/training and development business textbook (Training Needs Analysis, Training Methods); only personality ch |
-| 584 | Personality Assessment_Hadas.pdf | APA proficiency petition package (Society for Personality Assessment) - administrative document, no index, no  |
+| 581 | Personal Growth and Training and Development_Sinha, Deepti(Author).pdf | HR/training and development business textbook (Training Needs Analysis, Training Methods); only personality chapters generic |
+| 584 | Personality Assessment_Hadas.pdf | APA proficiency petition package (Society for Personality Assessment) - administrative document, no index, no psychology terms to scan |
 | 596 | PowerPoint Presentation_Ken Albtecht.pdf | gemini: non-psychology |
 | 597 | Practicing Organization Development A Guide for Consultants (J-B O-D (Organizational Development)) - 2005.pdf | HR/business: organization development consulting guide, non-psychology |
 | 598 | Practicing Organization Development A Guide for Leading Change (J-B O-D (Organizational Development))_Rothwell, William J., Sullivan, Roland L., Stavros, Jacqueline M.pdf | HR/business: organization development / change leadership, non-psychology |
-| 604 | Series of dissertations submitted to the Faculty of Medicine, University of Oslo_Guro Hanevold Bjørkløf.pdf | Doctoral dissertation (article compilation, locus of control/coping in depression); no index, generic headings |
+| 604 | Series of dissertations submitted to the Faculty of Medicine, University of Oslo_Guro Hanevold Bjørkløf.pdf | Doctoral dissertation (article compilation, locus of control/coping in depression); no index, generic headings only |
 | 605 | Singlet-Stabilized Minimal Gauge Mediation_David Curtin bla arXiv-1011.2766 In Collaboration with Yuhsin Tsai.pdf | gemini: non-psychology, physics paper |
 | 607 | Storytelling in Organizations Why Storytelling Is Transforming 21st Century Organizations and Management_John Seely Brown.pdf | Skipped: organizational storytelling/management, not psychology |
 | 612 | Thank You for Arguing_Jay Heinrichs.pdf | Skipped: rhetoric/persuasion popular book, not psychology |
+| 613 | THE COUNSELING PSYCHOLOGIST Volume 33_Practice-Science Integration.pdf | under 30 pages (leaflet/worksheet/article) |
 | 616 | Transforming the Character of Public Organizations - A. Carol Rusaw.pdf | Skipped: public-sector organizations/management, not psychology |
+| 617 | Young Schema Questionnaire – short version (2005)_Graham.pdf | under 30 pages (leaflet/worksheet/article) |
 | 647 | ACT For Dummies, 6th Edition with Online Practice_Lisa Zimmer Hatch.pdf | ACT college admissions test prep (not Acceptance and Commitment Therapy); non-psychology |
+| 651 | برنامج القبول والالتزام للتعامل مع الأزمات_روس هاريس.pdf | under 30 pages (leaflet/worksheet/article) |
+| 659 | اضطرابات الاكل - (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 669 | الإسترخاء علاج نفسي - (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 674 | الجداول ونتائج الدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 678 | السيرة الذاتية للمتحدثين.pdf | under 30 pages (leaflet/worksheet/article) |
+| 680 | الصحة النفسية للحامل ٠٠٠٠.pdf | under 30 pages (leaflet/worksheet/article) |
+| 681 | الصراعات النفسية الاجتماعية وعلاقتها بظهور السلوك العدواني لدى المراهقدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 683 | العلاج السلوكي الجدلي DBT - رياض نايل العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 688 | العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 689 | العلاج النفسي الإيجابي - عبد الستار إبراهيم (2011).pdf | under 30 pages (leaflet/worksheet/article) |
+| 715 | جدول رصد الأفكار الذاتية السلبية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 792 | يرهقلا ساوسولا بارطضلا جلاعلا ةطخ جذومن (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 794 | 12 Rules for Life_Jordan B. Peterson.pdf | Popular self-help/philosophy (12 Rules for Life); no index, headings are rule slogans; non-clinical |
 | 796 | 30-Second Philosophies_Barry Loewer.pdf | Philosophy (30-Second Philosophies); non-psychology |
 | 797 | 30-Second Politics_Steven L. Taylor.pdf | Political science (30-Second Politics); non-psychology |
 | 799 | 50 Positive Habits_Michael Chapman.pdf | gemini: non-psychology |
 | 810 | Built to Last_Jim Collins_Jerry I. Porras.pdf | Business management text (Collins and Porras), non-psychology |
+| 811 | Calm the F*ck Down_Sarah Knight.pdf | OCR English pass: skipped, not psychology: humorous self-help (Calm the F*ck Down) |
 | 816 | Coaching for Leadership_Marshall Goldsmith_Laurence S. Lyons.pdf | Executive coaching / leadership business text (Goldsmith and Lyons), non-psychology |
 | 824 | Defeat Chronic Pain Now_Bradley S. Galer_Charles E. Argoff.pdf | Not psychology: chronic pain medicine / medical self-help (only 2 psychology chapters) |
 | 827 | Do the Work_Steven Pressfield.pdf | gemini: non-psychology self-help/business |
 | 829 | Eat That Frog_Brian Tracy.pdf | Skipped: non-psychology (time-management self-help) |
 | 830 | Elephant in the Room_Diana McLain Smith.pdf | Skipped: non-psychology (organizational consulting/business) |
+| 832 | Encyclopedia of Cognitive Behavior Therapy_Arthur Freeman_Stephanie H. Felgoise_Arthur M. Nezu_Christine M. Nezu_Mark A. Reinecke.pdf | under 30 pages (leaflet/worksheet/article) |
 | 833 | Find Your Why_Simon Sinek_David Mead_Peter Docker.pdf | Skipped: non-psychology (business leadership) |
 | 835 | Give and Take_Adam Grant.pdf | Skipped: non-psychology (business/organizational behavior trade book) |
 | 836 | Good Leaders Ask Great Questions_John C. Maxwell.pdf | Skipped: non-psychology (business leadership) |
@@ -1853,6 +2099,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 902 | The Mountain Is You_Brianna Wiest.pdf | grok: non-psychology, self-help |
 | 904 | The Perks of Being a Wallflower_Stephen Chbosky.pdf | grok: non-psychology, novel |
 | 907 | The Power of Positive Leadership_Jon Gordon.pdf | grok: non-psychology, leadership self-help |
+| 909 | The Psychology of Money_Morgan Housel.pdf | OCR English pass: Housel, The Psychology of Money; personal finance/behavioral finance popular book, not psychology; no files written |
 | 910 | The Psychology of Selling_Brian Tracy.pdf | grok: non-psychology, sales manual |
 | 911 | The Purpose-Driven Life_Rick Warren.pdf | grok: non-psychology, Christian purpose book |
 | 912 | The Seven Habits of Highly Effective People_Stephen R. Covey.pdf | grok: non-psychology, management self-help |
@@ -1860,26 +2107,37 @@ Single master record of the book-scanning project. Source of truth for status is
 | 918 | Why Great Leaders Don't Take Yes for an Answer_Michael A. Roberto.pdf | non-psychology / self-help (agent-judged) |
 | 919 | You Are a Badass at Making Money_Jen Sincero.pdf | non-psychology / self-help (agent-judged) |
 | 923 | Zero to One_Peter Thiel_Blake Masters.pdf | non-psychology / self-help (agent-judged) |
-| 952 | The IAF Handbook of Group Facilitation Best Practices from the Leading Organization in Facilitation - Sandy Schuman - 2005.pdf | Not psychology: organizational group facilitation / business handbook (IAF); index is business and facilitatio |
+| 952 | The IAF Handbook of Group Facilitation Best Practices from the Leading Organization in Facilitation - Sandy Schuman - 2005.pdf | Not psychology: organizational group facilitation / business handbook (IAF); index is business and facilitation terms |
 | 959 | A Companion to Phenomenology (2).pdf | Not psychology: philosophy (phenomenology and existentialism companion) |
+| 967 | Indian Journal of Science and Technology, Vol 7(7), 955–959, July 2014 ISSN (Online) - 0974-5645.pdf | under 30 pages (leaflet/worksheet/article) |
+| 980 | 100 Questions to Ask Before you Get Married- Critical discussion starters for couples who are preparing for marriage (Spiritual Growth by John Stange)_John Stange_Andrea Stange.pdf | OCR English pass; tiny marriage question list, no terms worth scanning |
 | 981 | A Step-by-Step Guide to Communication Skills Training - Mandy Kotzman - Anne Kotzman - 2008.pdf | non-psychology / self-help (agent-judged) |
+| 986 | Communication in Marriage- How to Communicate with Your Spouse Without Fighting_Marcus Kusi_Ashley Kusi.pdf | OCR English pass: marriage communication self-help, 68 pages; skipped |
 | 1018 | The uses of product names and trademarks are denoted by initial_www.pdf | gemini: non-psychology, couples question book |
 | 1024 | Metaphorically Speaking- A Dictionary of 3,800 Picturesque Idiomatic Expressions (1990)_N. E. Renton.pdf | Not psychology: dictionary of idiomatic expressions |
 | 1032 | A Practical Guide to Assessment Centres and Selection Methods - Ian Taylor.pdf | gemini: non-psychology, HR |
+| 1034 | ACFrOgA3CsoHngaL6rC1z1BMBW61U7DRg-XpgTp-DpuEG3DidPICO5YCM_3evxHS65WzcnhoKLeiJ59f8ZIDf1sS7YYoUXrf8cf9gpOI4fPvHs3Hqa5NH4vnf58iprs_gwashington.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1036 | Aptitude, Personality and Motivation Tests: Analyse Your Talents and Personality and Plan Your Career (Testing Series) - Jim Barrett.pdf | gemini: non-psychology, test prep |
 | 1037 | Assessment Methods in Recruitment, Selection & Performance - A Manager's Guide to Psychometric Testing, Interviews and Assessment Centres_Utpal.pdf | gemini: non-psychology, HR |
+| 1038 | Autism Spectrum Quotient (AQ) Google Docs.pdf | under 30 pages (leaflet/worksheet/article) |
+| 1041 | Borderline.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1042 | Brilliant Selection Test Results - Susan Hodgson.pdf | gemini: non-psychology, test prep |
+| 1043 | Challenging Thoughts (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 1047 | Counseling- Counseling Psychology Univ. of Utah - Utah, U. O.pdf | gemini: non-psychology, PhD handbook |
 | 1048 | CUNY765-FM.tex kcu.pdf | gemini: non-psychology, test item file |
 | 1050 | Educational Leadership - Personal Growth for Professional Development - Harry Tomlinson (2004).pdf | gemini: non-psychology, educational leadership |
 | 1051 | Employee Recruitment, Selection, and Assessment - Nikolaou, Ioannis; Oostrom, Janneke K..pdf | gemini: non-psychology, HR |
+| 1053 | Experiential Learning in Industrial-Organizational Psychology- A Case Study - 2012 - Vol 15.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1063 | How You Stand, How You Move, How You Live: Learning the Alexander Technique to Explore Your Mind-Body Connection and Achieve Self-Mastery - PDFDrive.com - Vineyard, Missy.pdf | gemini: non-psychology, Alexander technique movement |
 | 1064 | Human Resources Management - Concepts, Methodologies, Tools, and Applications - Information Resources Management Association (ed.) (2012).pdf | non-psychology / self-help (agent-judged) |
 | 1069 | Live the Let-Go Life- Breaking Free from Stress, Worry, and Anxiety Joseph Prince - Prince, J.pdf | gemini: non-psychology, devotional |
 | 1072 | Mindfulness- A Practical Guide to Awakening Joseph Goldstein - Goldstein, J.pdf | non-psychology / self-help (agent-judged) |
+| 1076 | narrative-therapy-tree-of-life-project.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1082 | Planning and Managing Human Resources - Strategic Planning for Personnel Management (2nd ed.) - William J. Rothwell & H. C. Kazanas.pdf | Not psychology: HR / personnel management textbook (Planning and Managing Human Resources) |
 | 1085 | Process Design Making It Work - Dorothy Strachan - Paul Tomlinson.pdf | gemini: non-psychology, business facilitation |
+| 1089 | Ritvo Autism Asperger Diagnostic Scale – Revised (RAADS-R) Google Docs.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1090 | Samuel Kai Wah Chu · Rebecca B. Reynolds (2).pdf | gemini: non-psychology, education |
+| 1091 | self-forgiveness-self-acceptance-worksheet-pdf-pr_e0353bf61db289bff9711b9f6d4926a7.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1094 | THE APTITUDE TEST WORKBOOK (2).pdf | gemini: non-psychology, aptitude test-prep |
 | 1096 | The Encyclopedia of Human Resource Management HR Forms and Job Aids - William J. Rothwell - Vol 2.pdf | gemini: non-psychology, HR forms |
 | 1098 | The Power of Purpose Creating Meaning in Your Life and Work - Richard J. Leider.pdf | gemini: non-psychology, career self-help |
@@ -1887,10 +2145,21 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1106 | Ultimate Aptitude Tests: Assess and Develop Your Potential with Numerical, Verbal and Abstract Tests - PDFDrive.com - Jim Barrett.pdf | gemini: non-psychology, test prep |
 | 1107 | Ultimate Psychometric Tests Mike Bryon - Bryon, M.pdf | gemini: non-psychology, test prep |
 | 1109 | welton metaphours.vp covuworie.pdf | gemini: non-psychology, children idiom guide |
+| 1112 | دراسة حالة علاج سلوكي معرفي لحالة اكتئاب نفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1117 | Paulus- reminiscences of a friendship Rollo May - May, Rollo.pdf | gemini: non-psychology, theologian memoir |
+| 1129 | اختبار الذكاءات المتعددة - رمضان عبدالرحمن حسن - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2001 | SCID II (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2002 | SCID II.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2003 | [cbt]للتشوهات المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2004 | [cues-triggers] قائمة المحفزات (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2005 | cbtللتشوهات المعرفية.pdf | dup of final (same name) |
+| 2006 | cues-triggers قائمة المحفزات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2007 | ا,كتاب الاطفال المزعجون,دكتور مصطفي ابو سعد, (2).pdf | dup of final (same name) |
 | 2009 | اضطراب الانتباه لدي الاطفال (2).pdf | dup of final (same name) |
+| 2011 | اعادة الهيكلة المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2012 | اعادة الهيكلة المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2013 | اعادة هيكلة البناء المعرفي - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2014 | اعادة هيكلة البناء المعرفي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2015 | الارشاد السلوكى المعرفى لاضطرابات القلق لدى الاطفال (2).pdf | dup of final (same name) |
 | 2017 | الاسره وصحتها النفسية (2).pdf | dup of final (same name) |
 | 2019 | الاضطرابات السلوكية للأطفال والمراهقين (2).pdf | dup of final (same name) |
@@ -1902,13 +2171,16 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2031 | التحليل النفسي وقضايا العصر (2).pdf | dup of final (same name) |
 | 2033 | التربية الجنسية للأطفال - عبلة مرجان#إليك كتابي - 2011.pdf | dup of final (same name) |
 | 2035 | التشويهات المعرفية التي قد نفعلهاعند مرورنا بخبرة مكدرة (2).pdf | dup of final (same name) |
+| 2036 | التشويهات المعرفية التي قد نفعلهاعند مرورنا بخبرة مكدرة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2037 | الصحة النفسية للطفل (2).pdf | dup of final (same name) |
 | 2039 | الصمود لدى الأطفال (2).pdf | dup of final (same name) |
 | 2041 | العقد العلاجي (2).pdf | dup of final (same name) |
+| 2042 | العقد العلاجي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2043 | العلاج السلوكي للطفل - عبد الستار ابراهيم - 1993.pdf | dup of final (same bytes size): العلاج السلوكى عبد الستار.pdf |
 | 2044 | العلاج السلوكي للطفل.pdf | dup of final (same bytes size): العلاج السلوكى عبد الستار.pdf |
 | 2045 | العلاج المعرفي السلوكي المعاصر (2).pdf | dup of final (same name) |
 | 2047 | العلاج المعرفي السلوكي لصعوبات التعلم (2).pdf | dup of final (same name) |
+| 2048 | العلاج المعرفي السلوكي لصعوبات التعلم.pdf | non-English text |
 | 2049 | العلاج المعرفي جوديث بك (2).pdf | dup of final (same name) |
 | 2051 | العنف المدرسي (2).pdf | dup of final (same name) |
 | 2053 | الكذب في سلوك الأطفال (2).pdf | dup of final (same name) |
@@ -1916,13 +2188,20 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2058 | الوالدية ودعم السلوك الإيجابي دليل عملي لحل مشكلات طفلك السلوكي (2).pdf | dup of final (same name) |
 | 2060 | أخطاء شائعة في التعامل مع المراهقين (2).pdf | dup of final (same name) |
 | 2062 | أساليب التقييم نفسياً (2).pdf | dup of final (same name) |
+| 2063 | أساليب التقييم نفسياً.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2064 | تدعيم الثقة بالنفس (2).pdf | dup of final (same name) |
+| 2065 | تدعيم الثقة بالنفس.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2066 | تربية الأطفال والمراهقين المضطربين سلوكيا (2).pdf | dup of final (same name) |
 | 2068 | تعديل سلوك المراهقين (2).pdf | dup of final (same name) |
+| 2070 | تقر ير أحمد عبد المنصف SCID.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2071 | تقر ير أحمد عبد المنصف [SCID] (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2072 | جنوح الأحداث (2).pdf | dup of final (same name) |
 | 2074 | دليل الصحة النفسية المدرسية (2).pdf | dup of final (same name) |
 | 2076 | عقد مدرب متعاون (2).pdf | dup of final (same name) |
+| 2077 | عقد مدرب متعاون.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2078 | علم النفس اللعب (2).pdf | dup of final (same name) |
+| 2080 | علم نفس الذكاء - 2018 (2).pdf | non-English text |
+| 2081 | علم نفس الذكاء.pdf | non-English text |
 | 2083 | عين العقل د.عبدالستار ابراهيم.pdf | dup of load-20220608T194236Z-001/عين العقل د.عبدالستار ابراهيم .pdf |
 | 2084 | مخاوف الأطفال التشخيص و العلاج (2).pdf | dup of final (same name) |
 | 2086 | مراحل  (CBT).pdf | dup of final (same name) |
@@ -1931,8 +2210,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2090 | مشكلات الأطفال والمراهقين وأساليب المساعدة فيها (2).PDF | dup of final (same name) |
 | 2092 | مشكلات الطفولة والمراهقة- اسسها الفسيولوجية والنفسية (2).pdf | dup of final (same name) |
 | 2094 | مشكلة الخجل الإجتماعي لدى الأطفال والمراهقين (2).pdf | dup of final (same name) |
+| 2096 | مقياس تايلور - مصطفى فهمي - الدكتور مصطفى فهمي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2097 | مقياس تايلور - مصطفى فهمي.pdf | dup of 4236Z-001/مقياس تايلور - مصطفى فهمي - الدكتور مصطفى فهمي.pdf |
 | 2098 | مواجهة التشوهات المعرفية (2).pdf | dup of final (same name) |
+| 2099 | مواجهة التشوهات المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2100 | هيكلة المعتقدات الاساسية - [Vol 7].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2101 | هيكلة المعتقدات الاساسية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2110 | الشخصية (2).pdf | dup of final (same name) |
 | 2111 | سيكولوجية الشخصية (2).pdf | dup of final (same name) |
 | 2112 | نظريات الشخصية (2).pdf | dup of final (same name) |
@@ -1944,8 +2227,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2121 | علم النفس التربوي لــ إ. أ. زيمنيايا (2).pdf | dup of final (same name) |
 | 2122 | علم النفس العام (2).pdf | dup of final (same name) |
 | 2123 | علم النفس في حياتنا اليومية (2).pdf | dup of final (same name) |
-| 2124 | موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2).pdf | dup of final (same name) |
-| 2125 | المرجع في علم النفس الفسيولوجي (2).pdf | dup of final (same name) |
 | 2126 | علم النفس العصبي (2).pdf | dup of final (same name) |
 | 2127 | علم النفس الفسيولوجى (2).pdf | dup of final (same name) |
 | 2128 | اتجاهات حديثة في علم النفس المعرفي = (2).pdf | dup of final (same name) |
@@ -1973,10 +2254,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2197 | فنيات الإرشاد النفسي لذوي الإحتياجات الخاصة و أسرهم (2).pdf | dup of final (same name) |
 | 2201 | مبادئ الأرشاد النفسي في المجال العسكري (2).pdf | dup of final (same name) |
 | 2205 | مقدمة في الإرشاد النفسي (2).pdf | dup of final (same name) |
+| 2215 | الاساليب الوالديه و اساليب الهويه و التكيف الاكاديمي كمتنبئات بالكفاءه الذاتيه الاكاديميه .pdf | under 30 pages (leaflet/worksheet/article) |
 | 2216 | مقياس اساليب المعامله الوالديه.zip | not a PDF (epub/other); convert later |
 | 2217 | مقياس الدافع للانجاز مبرمج.zip | not a PDF (epub/other); convert later |
 | 2218 | مقياس السلوك العدواني مع مفتاح التصحيح.zip | not a PDF (epub/other); convert later |
+| 2219 | مقياس القوة والصعوبات للمشاكل النفسية للأطفال من 14 - 16 سنة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2220 | مقياس المزاج والمشاعر للأطفال.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2221 | مقياس كيف تحديد تخصصك الجامعي _.zip | not a PDF (epub/other); convert later |
+| 2222 | 5.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2223 | مقياس اساليب المعامله الوالديه.zip | dup of ted-archives/مقاييس نفسيه/مقياس اساليب المعامله الوالديه.zip |
 | 2224 | مقياس الدافع للانجاز مبرمج.zip | dup of tracted-archives/مقاييس نفسيه/مقياس الدافع للانجاز مبرمج.zip |
 | 2225 | مقياس السلوك العدواني مع مفتاح التصحيح.zip | dup of ives/مقاييس نفسيه/مقياس السلوك العدواني مع مفتاح التصحيح.zip |
@@ -1986,18 +2271,80 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2229 | kort training .pps | not a PDF (epub/other); convert later |
 | 2232 | دروس الحب - آلان دو بوتون.mobi | not a PDF (epub/other); convert later |
 | 2233 | 2024-2__SMART goals framework (1) - Arabic variant, ambiguous vs original.pdf | dup of final (same bytes size): SMART goals framework (2).pdf |
+| 2237 | 2025__2025__EM-IJOA200069 736..754.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2238 | 2025__2025__EMERALD_CDI_CDI603808 33..47.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2239 | 2025__2025__PR-05-2019-0281_proof 284..298.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2240 | 2025__Industry averages refernces __papers__277702 158..171.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2241 | 2025__Industry averages refernces __papers__EM-IJOA210002 1350..1370.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2242 | 2025__Industry averages refernces __papers__EM-JKMJ180146 90..109.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2243 | 2025__Industry averages refernces __papers__EM-TPMJ180036 120..137.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2244 | 2025__Industry averages refernces __papers__EM-TPMJ230024 1..22.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2245 | 2025__Industry averages refernces __papers__Emerald_IJPPM_IJPPM582902 792..810.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2246 | 2025__Industry averages refernces __papers__JMB-05-2022-0028_proof 1..15.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2247 | 2025__Industry averages refernces __papers__K-03-2022-0348_proof 6251..6278.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2248 | 2025__Industry averages refernces __papers__doi-10.1016-j.hrmr.2007.07.004.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2249 | 2025__Industry averages refernces __papers__doi-10.1016-j.ijproman.2006.04.003.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2250 | 2025__Industry averages refernces __papers__doi-10.1016-j.jenvp.2005.05.002.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2251 | 2025__Industry averages refernces __papers__doi-10.1016-j.sbspro.2011.10.001_Ali Rezaii Sharif.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2253 | 2025__general__ffirs.qxd_Brenn Lea.pdf | non-psychology / self-help (agent-judged) |
 | 2257 | generic__Generic 6__ffirs.qxd 12-26-14 6-42 PM Page 8.pdf | dup of final (same bytes size): The Sexual Abuse Victim and Sexual Offender Treatment Planne |
+| 2259 | 2023__2023-3__(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-3)(cid-9)(cid-5)(cid-2) (cid-3)(cid-5) (cid-10)(cid-5)(cid-7)(cid-2)(cid-11)(cid-12)(cid-13)(cid-13)(cid-9)(cid-2)(cid-14) (cid-15)(cid-2)(_The Essential Guide.pdf | non-English text |
+| 2265 | 2025__Feb__(cid-7)(cid-7)(cid-27)(cid-7)(cid-16)(cid-17)(cid-25)(cid-26)(cid-10)(cid-7)(cid-24)(cid-7)(cid-17)(cid-19)(cid-14)(cid-20)(cid-7)(cid-21)(cid-2)(cid-9)(cid-2)(cid-7)(cid-22)(cid-4)(cid-2)(cid-12)(cid-23)_poste.pdf | non-English text |
+| 2269 | 2025__counselling__(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-3)(cid-9)(cid-5)(cid-2) (cid-3)(cid-5).pdf | non-English text |
+| 2278 | generic__Generic 7__http---psycology.sudanforums.net.pdf | non-English text |
+| 2295 | generic__Generic 8__(cid-0)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-4)(cid-7)(cid-8)(cid-2)(cid-9)(cid-10)(cid-11)(cid-12)(cid-3)(cid-13)(cid-9)(cid-14)(cid-10).pdf | non-English text |
+| 2296 | generic__Generic 8__(cid-13)(cid-22) (cid-11)(cid-4)(cid-5)(cid-6) (cid-16)(cid-12)(cid-12)(cid-17) (cid-5)(cid-13)(cid-22)(cid-5)(cid-6)(cid-10)(cid-7)(cid-13)(cid-6)(cid-14)(cid-16)(cid-15)(cid-7)(cid-27)##.pdf | non-English text |
+| 2297 | generic__Generic 8__(cid-916)(cid-1000)(cid-919)(cid-910)(cid-913) -(cid-942)(cid-960)(cid-936)(cid-991)(cid-3)(cid-925)(cid-910)(cid-932)(cid-991)(cid-909)(cid-3)(cid-916)(cid-972)(cid-995)(cid-910)(cid-927).pdf | non-English text |
+| 2298 | generic__Generic 8__www.christianlib.com coptic-books.blogspot.com.pdf | non-English text |
+| 2299 | generic__Generic 9__(cid-11)%(cid-20)(cid-8)(cid-9)(cid-24)(cid-14)(cid-19) 0(cid-3)(1 (cid-5)(cid-27)(cid-11)((cid-8)(cid-9) (cid-24)(cid-14)(cid-19).(cid-24).pdf | non-English text |
+| 2300 | generic__Generic 9__(cid-172)(cid-139)(cid-198)(cid-122)(cid-165)(cid-261) (cid-173)(cid-165)(cid-197)(cid-194)(cid-192)(cid-125)(cid-165)(cid-3)(cid-89)(cid-166)(cid-227).pdf | non-English text |
+| 2301 | generic__Generic 9__(cid-3)(cid-929)(cid-1020)(cid-955)(cid-1017)(cid-909)(cid-3)(cid-917)(cid-910)(cid-1012)(cid-991)(cid-909)(cid-1005)(cid-3)(cid-970)(cid-983)(cid-909)(cid-1006)(cid-991)(cid-909)_Sociological Research.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2302 | generic__Generic 9__(cid-359)(cid-186)(cid-368)(cid-356)(cid-387)(cid-3)(cid-348)(cid-339)(cid-186)(cid-353)(cid-387)(cid-338)(cid-3)(cid-343)(cid-186)(cid-374)(cid-390)(cid-339)(cid-350).pdf | non-English text |
+| 2304 | generic__Generic 9__(cid-9)(cid-20)!(cid-4)(cid-14)ر (cid-17)(cid-21)(cid-4)#أو $%(cid-20)(cid-21)ا ت(cid-4)(cid-7)&%' يوذ )(cid-9)(cid-3)(cid-4)(cid-19)(cid-7)أ ت(cid-4)(cid-4)+و.pdf | non-English text |
+| 2305 | generic__Generic 9__(cid-981)ن ينطب(cid-910)إذا ك (cid-910)م (cid-911)أج(cid-1005) ال(cid-901)اقرأ كل س (cid-916)(cid-992)من األسئ (cid-916)ع(cid-1005)ي مجم(cid-992)ي (cid-910)فيم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2306 | generic__Generic 9__All rights reserved. Written permission must be secured from the publisher to use or reproduce any part of this book_Robert J. Morgan Books.pdf | non-psychology / self-help (agent-judged) |
+| 2333 | 2025__2025__DOCUMENT RESUME.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2348 | 2025__general__FrontMatter1.qxd 10-5-04 2-21 PM Page i.pdf | non-psychology / self-help (agent-judged) |
 | 2349 | generic__Generic 7__Cover.pdf | dup of final (same bytes size): You Are Not So Smart_David McRaney.pdf |
+| 2362 | generic__Generic 9__Coverweb.pdf | non-English text |
 | 2371 | untouched__Gottman__Farida 24-7.txt | not a PDF (epub/other); convert later |
 | 2372 | untouched__Gottman__Farida 31-7.txt | not a PDF (epub/other); convert later |
 | 2373 | untouched__Gottman__Farida 9-2.txt | not a PDF (epub/other); convert later |
 | 2374 | untouched__anger manegment__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual [FileCR]__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual__Generic Hook__Changelog.txt | not a PDF (epub/other); convert later |
+| 2376 | 2024__2024-2__Microsoft Word - ASI.doc.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2377 | generic__Generic 3__Microsoft Word - Schizophrenia Research,Vinogradov,112807.doc_Tom Thomas.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2378 | generic__Generic 5__Microsoft Word - 05.doc_مركز دراسات الموصل.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2379 | generic__Generic 5__Microsoft Word - 1-CAPA-só de um lado.doc_Miguel Santos.pdf | non-English text |
 | 2380 | generic__Generic 5__Microsoft Word - Mind your elephant v13.doc_Tomi.pdf | dup of final (same bytes size): Mind Your Elephant_Tomi Astikainen.pdf |
+| 2382 | generic__Generic 6__Microsoft Word - $ASQ77092_supp_undefined_EC750E7E-0E0D-11E0-B5F1-4334F0E6BF1D.doc_svc-activepdf.pdf | non-English text |
+| 2386 | generic__Generic 6__Microsoft Word - halim these pub.doc.pdf | non-English text |
+| 2387 | generic__Generic 7__Microsoft Word - 'D9D', 'DE91AJ_client.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2388 | generic__Generic 7__Microsoft Word - 'D9D', ('DB(HD H 'D'D2'E D9D', 'D6-H7 'DFA3J)_client.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2390 | generic__Generic 7__Microsoft Word - 4إدمان الأطفال والمراهقين على الانترنت وعلاقته بالانحراف_Haider Ali.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2393 | generic__Generic 7__Microsoft Word - Arabic_Personality25208_Bretto.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2395 | generic__Generic 7__Microsoft Word - Document1.pdf | non-English text |
+| 2396 | generic__Generic 7__Microsoft Word - Document1_bcady.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2397 | generic__Generic 7__Microsoft Word - E-'61) 'D9'D, 'D,47'DJ_client.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2398 | generic__Generic 7__Microsoft Word - E-'61) -HD 'D9D', 'D,E'9J_client.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2399 | generic__Generic 7__Microsoft Word - E-'61) -HD BFJ) Debriefing_client.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2400 | generic__Generic 7__Microsoft Word - Nouveau Document Microsoft Office Word _3_billa.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2401 | generic__Generic 7__Microsoft Word - Nouveau Document Microsoft Office Word_billa.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2403 | generic__Generic 7__Microsoft Word - ederab.doc.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2405 | generic__Generic 7__Microsoft Word - Ø¯Ù‹Ø±-Ø§Ù—Ø£Ø®ØµØ§Ø¦Ù−-Ù†Ù−-Ø§Ù—Ø¹Ù—Ø§Ø¬-Ø§Ù—Ù–Ø¹Ø±Ù†Ù−-Ø§Ù—Ø³Ù—Ù‹Ù…Ù−_billa.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2412 | generic__Generic 8__Microsoft Word - Anxiety & Depression Student Workbook.docx_Reduction Workbook.pdf | dup of final (same bytes size): Anxiety and Depression Reduction Workbook.pdf |
+| 2413 | generic__Generic 8__Microsoft Word - ÇÓÊÑÇÊÌíÇÊ ÇáÊÑÈíÉ ÇáÎÇÕÉ æÇáÎÏãÇÊ ÇáãÓÇäÏÉ ÇáãæÌå ááÃØÝÇá Ðæí ÇáÊæÍÏ.pdf | non-English text |
+| 2418 | generic__Generic 9__Microsoft Word - 1369-13_NSERIES.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2419 | generic__Generic 9__Microsoft Word - 1_شريط محمد الحسن المأمون بن عكي محند آكلي.pdf | non-English text |
+| 2420 | generic__Generic 9__Microsoft Word - 2_raja'a.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2422 | generic__Generic 9__Microsoft Word - 5_m.alkabeer.pdf | non-English text |
+| 2423 | generic__Generic 9__Microsoft Word - 6.doc_Ikhlas.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2424 | generic__Generic 9__Microsoft Word - Arabic_Schizophrenia25208_Bretto.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2425 | generic__Generic 9__Microsoft Word - NEW FROG Text.doc_Camille.pdf | dup of final (same bytes size): Eat That Frog_Brian Tracy.pdf |
+| 2426 | generic__Generic 9__Microsoft Word - Nouveau Document Microsoft Office Word_billa.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2428 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø¯Ø¬ ØªÙ‡Ø±Ù−Ø± -2_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2429 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø°Ø¬ ØªÙ‡Ø±Ù−Ø± ÙƒÙ†Ø³ - 4_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2434 | generic__Generic 9__Microsoft Word - البحث كامل1.doc_afreema.pdf | non-English text |
+| 2440 | untouched__مقاييس نفسيه- one drive__Microsoft Word - 5.doc.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2441 | 0f09281a54cb2a82ac85c2dad1cdb3a9 copy.mp4 | not a PDF (epub/other); convert later |
 | 2442 | 12-10-palm hills - 2020 - full.prproj | not a PDF (epub/other); convert later |
 | 2443 | 12a5b1c072deb5e76bf82536842969f5 copy.mp4 | not a PDF (epub/other); convert later |
@@ -2071,6 +2418,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2511 | عات فلوس.jpeg | not a PDF (epub/other); convert later |
 | 2512 | فنيات العلاج المعرفي السلوكي.docx | not a PDF (epub/other); convert later |
 | 2513 | كتاب (الانسان يبحث عن المعنى) للدكتور فكتور فرانكل..قراءة جديدة...الجزء الاول (128  kbps) (s.shabakngy.com).mp3 | not a PDF (epub/other); convert later |
+| 2514 | Report_PDF - lab result 1.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2515 | Report_PDF - lab result 2.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2516 | Report_PDF - lab result 3.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2517 | Strengths and Weaknesses (1).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2518 | Strong Interest Inventory Career Report.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2519 | Strong Interest Inventory and MBTI Career Report.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2520 | comments-on-video (1).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2521 | comments-on-video.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2522 | 2023__2023-1__._10 Forms of Twisted Thinking – And How to Replace Them_Carrie M. Wrigley, LCSW_David D. Burns.jpg | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
 | 2523 | 2023__2023-1__10 Forms of Twisted Thinking – And How to Replace Them_Carrie M. Wrigley, LCSW_David D. Burns.jpg | not a PDF (epub/other); convert later |
 | 2524 | 2023__2023-3__DBT workshop-gigapixel-art-scale-4_00x.jpg | not a PDF (epub/other); convert later |
@@ -2159,10 +2514,18 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2607 | مقاييس نفسيه.zip | not a PDF (epub/other); convert later |
 | 2608 | مقاييس و اختبارات.zip.crdownload | not a PDF (epub/other); convert later |
 | 2609 | نماذج لتقارير نفسيه.zip | not a PDF (epub/other); convert later |
+| 2612 | 2024__2024-2__DETAILED REPORT TEMPLATE - Owner.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2614 | 2024__2024-2__report draft 1 - Mina Maher.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2618 | generic__Generic 5__silent shutter invoices ( updated 13-1-2021) invoice added with peter.xlsx.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2623 | 1._ | dup of final (same name) |
+| 2624 | 1127-005-002-010 - العزاوى، أنور قاسم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2625 | 2._ | dup of final (same name) |
+| 2626 | 7 - Savvas Learning Company LL.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2628 | MGS_NA_SR_Topic 1 ( cell system ) - evi.pdf | non-psychology / self-help (agent-judged) |
+| 2629 | Pearson School Starter Template CS6 - Kim Ortell.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2630 | Rogue wave vocabulary.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2631 | Rogue wave vocabulary.pptx | not a PDF (epub/other); convert later |
+| 2632 | Russell Peters TECH Rider - INTL.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2633 | Story and plot elements.pptx | not a PDF (epub/other); convert later |
 | 2634 | Tech Newsletter XL Purple variant by Slidesgo.pptx | not a PDF (epub/other); convert later |
 | 2635 | WhatsApp Image 2023-09-25 at 20.56.12.jpg | not a PDF (epub/other); convert later |
@@ -2190,6 +2553,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2662 | WhatsApp Image 2023-10-23 at 13.22.27_893cff89.jpg | not a PDF (epub/other); convert later |
 | 2663 | WhatsApp Image 2023-10-23 at 13.22.45_fbc6289b.jpg | not a PDF (epub/other); convert later |
 | 2664 | WhatsApp Image 2023-10-23 at 13.27.22_83d98fce.jpg | not a PDF (epub/other); convert later |
+| 2665 | g7 q1 - ندى خالد سليمان عثمان مراد.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2670 | revision g7 q1 - hebakg.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2671 | science grade 7 - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2673 | WhatsApp Image 2023-11-15 at 15.19.23_d49a5c8e.jpg | not a PDF (epub/other); convert later |
 | 2674 | WhatsApp Image 2023-11-15 at 15.19.24_68bd2c32.jpg | not a PDF (epub/other); convert later |
 | 2675 | WhatsApp Image 2023-11-15 at 15.19.25_06fe85a7.jpg | not a PDF (epub/other); convert later |
@@ -2197,6 +2563,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2677 | WhatsApp Image 2023-11-15 at 15.19.25_f09abf0f.jpg | not a PDF (epub/other); convert later |
 | 2678 | WhatsApp Image 2023-11-15 at 15.19.26_c9110220.jpg | not a PDF (epub/other); convert later |
 | 2679 | WhatsApp Image 2023-11-15 at 15.19.26_da6f8eca.jpg | not a PDF (epub/other); convert later |
+| 2689 | rogue wave questions - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2690 | WhatsApp Image 2023-11-18 at 11.22.24_9e1369ad.jpg | not a PDF (epub/other); convert later |
 | 2691 | WhatsApp Image 2023-11-18 at 11.22.25_44137abe.jpg | not a PDF (epub/other); convert later |
 | 2692 | WhatsApp Image 2023-11-18 at 11.22.25_5ba02327.jpg | not a PDF (epub/other); convert later |
@@ -2209,12 +2576,23 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2699 | WhatsApp Image 2023-11-18 at 11.22.26_59550705.jpg | not a PDF (epub/other); convert later |
 | 2700 | WhatsApp Image 2023-11-18 at 11.22.26_b2191534.jpg | not a PDF (epub/other); convert later |
 | 2701 | WhatsApp Image 2023-11-18 at 11.22.26_d4c37e20.jpg | not a PDF (epub/other); convert later |
+| 2702 | german Sheet 1 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2703 | german sheet 3 - ElZahar.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2704 | german sheet 4 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2705 | german sheet 5 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2706 | german sheet 6 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2707 | german sheet 7 - ElZahar.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2708 | sheet 2 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2709 | 07le 03 pgp agreesubjectverb - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2710 | 07le 03 pgp interprepphrase - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2711 | Bank Account Letter-silent shutter.docx | not a PDF (epub/other); convert later |
 | 2717 | Final- 21-01-2024.pptx | not a PDF (epub/other); convert later |
+| 2718 | G7 RS Q2 - FINAL EDITION.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2720 | WhatsApp Image 2024-01-02 at 20.11.05_ffdc3aa9.jpg | not a PDF (epub/other); convert later |
 | 2721 | WhatsApp Image 2024-02-01 at 18.03.17_06d854b4.jpg | not a PDF (epub/other); convert later |
 | 2722 | WhatsApp Image 2024-02-01 at 18.03.34_f944f984.jpg | not a PDF (epub/other); convert later |
 | 2723 | german 2nd term.docx | not a PDF (epub/other); convert later |
+| 2724 | grade 7 revision - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2725 | schedual exams.jpg | not a PDF (epub/other); convert later |
 | 2726 | WhatsApp Image 2023-12-26 at 16.07.13_778514a3.jpg | not a PDF (epub/other); convert later |
 | 2727 | WhatsApp Image 2023-12-26 at 16.07.13_9e19aabe.jpg | not a PDF (epub/other); convert later |
@@ -2226,6 +2604,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2733 | WhatsApp Image 2023-12-26 at 16.07.16_f20f7143.jpg | not a PDF (epub/other); convert later |
 | 2734 | WhatsApp Image 2023-12-26 at 16.07.17_991d6c5e.jpg | not a PDF (epub/other); convert later |
 | 2735 | WhatsApp Image 2023-12-26 at 16.07.17_a035abcf.jpg | not a PDF (epub/other); convert later |
+| 2738 | Milkana Cheesium Video Script-FINAL - Microsoft Office User.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2739 | elite school invoice.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2744 | اهمية العلاج بالفن التشكيلي - كمية التصاميم والفنون الت.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2748 | سكيما ثيرابى - DELL-PC.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2752 | WhatsApp Image 2023-11-14 at 21.37.20_a2dc99d2.jpg | not a PDF (epub/other); convert later |
 | 2753 | WhatsApp Image 2023-11-14 at 21.37.20_e9b4aaad.jpg | not a PDF (epub/other); convert later |
 | 2754 | WhatsApp Image 2023-11-14 at 21.37.52_205b473b.jpg | not a PDF (epub/other); convert later |
@@ -2238,924 +2620,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2761 | 07le_03_pgp_sentencesense.docx | not a PDF (epub/other); convert later |
 | 2762 | 07le_03_pgp_subject.docx | not a PDF (epub/other); convert later |
 | 2763 | New Microsoft Word 97 - 2003 Template.dot | not a PDF (epub/other); convert later |
-| 2772 | 07le_03_pgp_linkingverb.docx | not a PDF (epub/other); convert later |
-| 2776 | Mina Moheb 's home.bak | not a PDF (epub/other); convert later |
-| 2777 | Mina Moheb 's home.dwg | not a PDF (epub/other); convert later |
-| 2800 | WhatsApp Image 2024-03-26 at 14.26.35_e3bdfa0c.jpg | not a PDF (epub/other); convert later |
-| 2809 | What Does the Bible Say About M.azw3 | not a PDF (epub/other); convert later |
-| 2810 | What Does the Bible Say About Marriage 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage - Lilliet Garrison - 2016.mobi | not a PDF (epub/other); convert later |
-| 2811 | What Does the Bible Say About Marriage?- 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage_Lilliet Garrison.epub | not a PDF (epub/other); convert later |
-| 2825 | الانماط النفسية (1).pdf | dup of final (same name) |
-| 2833 | الشخصيه 1.pdf | dup of final (same name) |
-| 2834 | الشريحة 1.pdf | dup of final (same name) |
-| 2837 | العلاج المعرفي(2).pdf | dup of final (same name) |
-| 2841 | المراجعة النهائية.pdf | dup of final (same bytes size): المراجعة النهائية - [LAZER] (2).pdf |
-| 2851 | توكيد الذات - عبد الستار إبراهيم.pdf | dup of final (same bytes size): سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العل |
-| 2858 | دراسة الحالة.pdf | dup of final (same bytes size): دراسة الحالة_محمد عادل - [LAZER].pdf |
-| 2867 | طحالب 360.pdf | dup of final (same name) |
-| 2877 | ماﺰﺘﻟﻻاو لﻮﺒﻘﻟﺎﺑ جﻼﻌﻟا ﻞﻤﻋ قاروأ (2).pdf | dup of final (same name) |
-| 2883 | مستندات-الختم-1 (2).pdf | dup of final (same name) |
-| 2886 | مكتبة نور العلاج السلوكى للطفل اساليبه ونماذج من حالاته 2.pdf | dup of final (same name) |
-| 2887 | ملزمة المراجعة النهائية.pdf | dup of final (same bytes size): ملزمة المراجعة النهائية_[LAZER].pdf |
-| 2891 | نتيجة برنامج العلاج المعرفي السلوكى.pdf | dup of final (same bytes size): نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى) |
-| 2892 | نـيمابودــلا ةــمأ (2).pdf | dup of final (same name) |
-| 2898 | مقياس تقدير الذات لروسن بيرج (2).docx | dup of final (same name) |
-| 2899 | مقياس توكيد الذات لراتوس (2).docx | dup of final (same name) |
-| 2902 | ARMSTRONG'S (2).pdf | non-psychology / self-help (agent-judged) |
-| 2903 | Aging, Job Satisfaction, and Job Performance - Olivia S. Mitchell - Phillip B. Levine - 1990.pdf | non-psychology / self-help (agent-judged) |
-| 2904 | Does Low GPA influence Job Performance Windows User.docx | not a PDF (epub/other); convert later |
-| 2906 | Emotional Agility Smita Rao.docx | not a PDF (epub/other); convert later |
-| 2909 | Global Entrepreneurship_any information storage_retrieval system without explicit written permission from the World Economic Forum USA_the respective authors.pdf | non-psychology / self-help (agent-judged) |
-| 2910 | Gov. Pack Road, Baguio City 2600 (2).pdf | non-psychology / self-help (agent-judged) |
-| 2911 | HTA 101 INTRODUCTION TO HEALTH TECHNOLOGY ASSESSMENT Clifford Goodman - Goodman, C.pdf | non-psychology / self-help (agent-judged) |
-| 2915 | Migration and the Labour Market in Asia OECD OCDE - OCDE, O.pdf | non-psychology / self-help (agent-judged) |
-| 2919 | Promoting Access to Medical (2).pdf | non-psychology / self-help (agent-judged) |
-| 2926 | World Bank Document World Bank Group - Group, W. B.pdf | non-psychology / self-help (agent-judged) |
-| 2928 | Motivating_and_Job_Performance.pptx | not a PDF (epub/other); convert later |
-| 2930 | Love & Will_Rollo May.epub | not a PDF (epub/other); convert later |
-| 2931 | The Courage to Create - Rollo May - 1994.mobi | not a PDF (epub/other); convert later |
-| 2932 | The Courage to Create_Rollo May.epub | not a PDF (epub/other); convert later |
-| 2933 | The Cry for Myth.epub | not a PDF (epub/other); convert later |
-| 2935 | Job Success for Persons With Developmental Disabilities David B. Wiegan - Wiegan, David B.pdf | non-psychology / self-help (agent-judged) |
-| 2941 | اوتيزم دليل التعامل مع حالات التوحد (2).pdf | dup of final (same name) |
-| 2945 | Cognitive-behavioral group therapy for social phobia - basic.djvu | not a PDF (epub/other); convert later |
-| 2946 | Examining Social Identities and Diversity Issues in Group Therapy; Knocking at the Boundaries; First Edition_Michele D. Ribeiro.epub | not a PDF (epub/other); convert later |
-| 2947 | Group Therapy_B. B. Easton.epub | not a PDF (epub/other); convert later |
-| 2948 | Learning ACT for Group Treatment_Darrah Westrup_M. Joann Wright.epub | not a PDF (epub/other); convert later |
-| 2968 | Adlerian Therapy from a Christian Perspective [student evaluation paper, date unknown] [original filename 'Christian Insights on Adlerian Therapy'].doc | not a PDF (epub/other); convert later |
-| 3007 | Counselling Goals and Stages - Jaiswal, Meghna [student paper, University of Delhi] [date unknown] [original filename 'Key Goals of Counseling Psychology - 2007'].docx | not a PDF (epub/other); convert later |
-| 3030 | Existential-Humanistic Therapy (2nd ed.) - Schneider, Kirk J. & Krug, Orah T. (2017) (APA Theories of Psychotherapy Series) (2017).pdf | dup of final (same bytes size): ExistentialHumanistic Therapy Kirk J. Schneider Orah T. Krug |
-| 3035 | Fundamentals of Counseling Explained - Raju, Dr. [date unknown].docx | not a PDF (epub/other); convert later |
-| 3042 | Guidance vs. Counseling vs. Psychotherapy [date unknown].docx | not a PDF (epub/other); convert later |
-| 3046 | Healthy Relationships: Overcome Anxiety, Couple Conflicts, Insecurity and Depression without therapy. Stop Jealousy and Negative Thinking. Learn how to have a Happy Relationship with anyone. - Rachael Chapman.pdf | Popular self-help (no index, generic headings, no clinical terms worth scanning) |
-| 3049 | Imago Relationship Therapy (Chapter) - Hendrix, Harville & Hannah, Mo Therese (2011) (in Carson, D.K. & Casado-Kehoe, M. (eds.), 'Case Studies in Couple Therapy', Routledge) [chapter excerpt, not the complete book].doc | not a PDF (epub/other); convert later |
-| 3056 | Interviewing Skills in Counselling Practice - Asif, Aasia [c. 2025, includes practice interview dated June 2025].docx | not a PDF (epub/other); convert later |
-| 3058 | Introduction to Christian Counseling - Ajiboye, Oluwasayo [date unknown].docx | not a PDF (epub/other); convert later |
-| 3061 | Kotobati - Peterson, J. B.pdf | non-psychology / self-help (agent-judged) |
-| 3062 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [docx copy; author not stated; duplicates the PDF version in this folder].docx | not a PDF (epub/other); convert later |
-| 3064 | MAS-scoring.doc | not a PDF (epub/other); convert later |
-| 3065 | MAS.doc | not a PDF (epub/other); convert later |
-| 3074 | Marriage in Biblical Perspective - Rika, Paul (2014) (Holiness Revival Movement Worldwide) (2014).pdf | non-psychology / self-help (agent-judged) |
-| 3090 | Personality Assessment in Treatment Planning: Use of the MMPI-2 and BTPI (Oxford Textbooks in Clinical Psychology) - James Butcher, Julia Perry.pdf | dup of final (same name) |
-| 3094 | Premarital Counseling (Pastoral Care Inc.) (2015).docx | not a PDF (epub/other); convert later |
-| 3095 | Premarital Counseling Packet - Pierpont Presbyterian Church [date unknown] [original filename 'Christian Premarital Counseling Guide'].docx | not a PDF (epub/other); convert later |
-| 3097 | Psychological Integration and the Religious Outlook - Coomaraswamy, Rama P. (1996) [conference paper, American Orthopsychiatric Association].docx | not a PDF (epub/other); convert later |
-| 3109 | Sacred Marriage (Gift Edition, excerpt) - Thomas, Gary (2011) (Zondervan) [excerpt only, not the complete book] (2011).pdf | non-psychology / self-help (agent-judged) |
-| 3124 | Something's Missing - A Review of Discipleship Counseling - Wright, Michael J. [date unknown] [review of Anderson, Neil T.].docx | not a PDF (epub/other); convert later |
-| 3132 | The Biblical Counseling Movement - History and Context (sample chapters) - Powlison, David [date unknown] [publisher content sample, not the complete book].pdf | non-psychology / self-help (agent-judged) |
-| 3141 | The Multidimensional Sexual Self-Concept Questionnaire (MSSCQ) - Snell, William E., Jr. (1995).docx | not a PDF (epub/other); convert later |
-| 3147 | The Story of Marriage - Bevere, John & Bevere, Lisa (2014) (Messenger International) (2014).pdf | non-psychology / self-help (agent-judged) |
-| 3152 | Understanding Counseling Formats and Roles [date unknown].docx | not a PDF (epub/other); convert later |
-| 3161 | bridal concerns (1).pdf | non-psychology / self-help (agent-judged) |
-| 3162 | bridal concerns.pdf | non-psychology / self-help (agent-judged) |
-| 3168 | dji-rs-2-user-manual.pdf | non-psychology / self-help (agent-judged) |
-| 3184 | pdf.pdf | dup of final (same name) |
-| 3189 | self-coaching-55-questions-to-ask-yourself-1 - Chenthamarakshan, Manoj.pdf | non-psychology / self-help (agent-judged) |
-| 3198 | tools.pdf | non-psychology / self-help (agent-judged) |
-| 3209 | الحالة من طرف الأخصائي المعالج النفسي شهد ابراهيم خليل سنوات الخبرة 7 سنين.pdf | dup of final (same name) |
-| 3210 | السيرة الذاتية للمتحدثين (1).pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
-| 3211 | السيرة الذاتية للمتحدثين.pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
-| 3229 | نهائي للطباعة- فنيات العلاج المعرفي.pdf.pdf | dup of final (same name) |
-| 3231 | After You Say "I Do" Devotional- Meditations for Every Couple_H. Norman Wright.epub | not a PDF (epub/other); convert later |
-| 3232 | All assesements -20230305T105009Z-001.zip | not a PDF (epub/other); convert later |
-| 3233 | Final- 21-01-2024.pptx | dup of first quarter sheets/second quarter 7/Final- 21-01-2024.pptx |
-| 3234 | How to Control Your Anger Before It Controls You - Albert Ellis - Raymond Chip Tafrate - 1997.mobi | not a PDF (epub/other); convert later |
-| 3235 | It's Okay to Be Angry_Gary J. PhD Oliver.epub | not a PDF (epub/other); convert later |
-| 3236 | Mindfulness- 365 Days of Mindfulness- Daily Mindfulness Tips and Quotes (Over 365 Pictures) (With BONUS Over 365 FREE Mindfulness Tips & Quotes) (Mindfulness - Meditation - Exercises - For Beginners)_White Lemon.epub | not a PDF (epub/other); convert later |
-| 3237 | Overcoming Destructive Beliefs, Feelings, and Behaviors- New.azw3 | not a PDF (epub/other); convert later |
-| 3238 | handbook-of-psychological-assessment-d187410938.html | not a PDF (epub/other); convert later |
-| 3239 | homo power point .pptx | not a PDF (epub/other); convert later |
-| 3240 | how to process emotions .jpeg | not a PDF (epub/other); convert later |
-| 3241 | mqys_mnyswt_lmtdd_lwjh_llshkhsymmpi_1.pptx | not a PDF (epub/other); convert later |
-| 3242 | rename-map-2026-09-26-v2.csv | not a PDF (epub/other); convert later |
-| 3243 | rename-map-2026-09-26.csv | not a PDF (epub/other); convert later |
-| 3244 | the_mood_meter_circles_-transformed.png | not a PDF (epub/other); convert later |
-| 3245 | the_mood_meter_circles_-transformed.psd | not a PDF (epub/other); convert later |
-| 3246 | the_mood_meter_circles_-transformed.webp | not a PDF (epub/other); convert later |
-| 3248 | مقياس القلق العام فئة الراشدينpdf.pdf | dup of final (same name) |
-| 3251 | (Dave Mearns Brian Thorne Elke Lambers Margaret (B-Ok - Org) - 2.pdf | dup of final (same bytes size): Person-Centred Therapy Today (2).pdf |
-| 3259 | 101 Creative Problem Solving Techniques - James M. Higgins.pdf | non-psychology / self-help (agent-judged) |
-| 3266 | A Brief Rhetoric PDF - An Insider's Guide To Academic Writing.pdf | non-psychology / self-help (agent-judged) |
-| 3269 | A Concise Guide to Writing a Thesis or Dissertation - Halyna M. Kornuta, Ron W. Germaine.pdf | Not psychology: academic thesis/dissertation writing guide |
-| 3272 | A Guide To Rational Living in An Irrational World - (Original) Albert Ellis & Robert A. Harper  .docx | not a PDF (epub/other); convert later |
-| 3276 | A Mind For Numbers - Barbara Oakley.pdf | Not psychology proper: study-skills / learning self-help for math and science (A Mind For Numbers) |
-| 3278 | A Rhetoric of Argument - Jeanne Fahnestock & Marie Secor.pdf | non-psychology / self-help (agent-judged) |
-| 3289 | Academic Writing - A Handbook for International Students - Stephen Bailey.pdf | non-psychology / self-help (agent-judged) |
-| 3290 | Academic Writing For Graduate Students Essential Tasks and Skills.pdf | non-psychology / self-help (agent-judged) |
-| 3291 | Academic Writing For University Students-Routledge (2021) - Stephen Bailey.pdf | non-psychology / self-help (agent-judged) |
-| 3292 | Academic writing for graduate students - essential tasks and skills - Swales, John M., 1938- author.pdf | non-psychology / self-help (agent-judged) |
-| 3307 | An Introduction to Formal Logic - Dr. Steven Gimbel.pdf | non-psychology / self-help (agent-judged) |
-| 3308 | An Introduction to Philosophical Logic (2nd ed.) - A. C. Grayling.pdf | non-psychology / self-help (agent-judged) |
-| 3309 | An Introduction to Reasoning - Stephen Toulmin, Richard Rieke & Allan Janik.pdf | non-psychology / self-help (agent-judged) |
-| 3312 | Applied Bayesian Statistics - Scott M. Lynch;.pdf | non-psychology / self-help (agent-judged) |
-| 3315 | Argumentation Schemes for Presumptive Reasoning - Walton, Douglas (2013).pdf | non-psychology / self-help (agent-judged) |
-| 3316 | Argumentation schemes - Walton, Douglas N.pdf | non-psychology / self-help (agent-judged) |
-| 3321 | Becoming A Critical Thinker Macmillan Study Skills.pdf | non-psychology / self-help (agent-judged) |
-| 3322 | Becoming a Critical Thinker - Vincent Ryan Ruggiero.pdf | non-psychology / self-help (agent-judged) |
-| 3325 | Behavior Analysis- Foundations & Applications  .pdf | Duplicate of order 3323 (identical text); scanned once under 3323 |
-| 3352 | Cambridgee Academic Writing Skills-3-St.pdf | non-psychology / self-help (agent-judged) |
-| 3353 | Carlo M. Cipolla - The Basic Laws of Human Stupidity (2011).pdf | non-psychology / self-help (agent-judged) |
-| 3375 | Conquer Logical Fallacies - 28 Nuggets Of Knowledge To Nurture Your Reasoning Skills - Conquer Logical Fallacies.pdf | non-psychology / self-help (agent-judged) |
-| 3381 | CreateSpace Word Templates.pdf | Not psychology: CreateSpace Word templates (book formatting). |
-| 3385 | Critical Thinking  .pdf | Not psychology: philosophy/logic textbook (Bloomsbury Critical Thinking, formal logic and informal fallacies); |
-| 3386 | Critical Thinking  23.pdf | Duplicate copy of queue order 3385 (identical extracted text); not scanned. |
-| 3388 | Critical Thinking - An Introduction to Reasoning Well - Jamie Carlin Watson & Robert Arp.pdf | Not psychology: philosophy/logic textbook (Watson and Arp, Critical Thinking: An Introduction to Reasoning Wel |
-| 3392 | Critical Thinking Skills Success  .pdf | Duplicate copy of order 3391 (Starkey, Critical Thinking Skills Success; extracted text 99.99% identical) |
-| 3405 | Data Analysis and Approximate Models - Laurie Davies.pdf | Skipped: non-psychology (statistics monograph, Davies Data Analysis and Approximate Models); no psychology ter |
-| 3408 | Day, Robert Adams - Gastel, Barbara - How To Write and Publish A Scientific Paper-Greenwood, An Imprint of ABC-CLIO (2016).pdf | non-psychology / self-help (agent-judged) |
-| 3410 | Demystifying Academic Writing; Genres, Moves, Skills, and Strategies - Zhihui Fang (2021).pdf | non-psychology / self-help (agent-judged) |
-| 3412 | Differential Equations - A Modeling Approach - Courtney Brown.pdf | non-psychology / self-help (agent-judged) |
-| 3413 | Discovering Statistics Using IBM SPSS Statistics 6th Edition Andy Field - Mark Campbell.pdf | non-psychology / self-help (agent-judged) |
-| 3416 | Effective Strategies for Academic Writing - Jong, Joy de.pdf | non-psychology / self-help (agent-judged) |
-| 3417 | Elements of Argumentation - Philippe Besnard, Anthony Hunter.pdf | non-psychology / self-help (agent-judged) |
-| 3418 | Elements of Logical Reasoning - jan von plato.pdf | non-psychology / self-help (agent-judged) |
-| 3426 | Essentials of Probability Theory for Statisticians - Michael A. Proschan & Pamela A. Shaw.pdf | non-psychology / self-help (agent-judged) |
-| 3433 | Exploratory Causal Analysis With Time Series Data.pdf | non-psychology / self-help (agent-judged) |
-| 3434 | Exploring Human Freedom and Responsibility  .pdf | non-psychology / self-help (agent-judged) |
-| 3437 | Facilitating Creativity.pdf | non-psychology / self-help (agent-judged) |
-| 3438 | Fear and Trembling  .pdf | non-psychology / self-help (agent-judged) |
-| 3440 | Flow - Mihaly Csikszentmihalyi.pdf | dup of final (same name) |
-| 3443 | Freedom and Determinism Explained  .pdf | Not psychology: philosophy lecture slides on freedom and determinism (Sartre, Beauvoir); 48 slides, no index |
-| 3448 | Fundamental Statistics for the Social and Behavioral Sciences - Howard T. Tokunaga.pdf | Not psychology: statistics-only textbook (Fundamental Statistics for the Social and Behavioral Sciences) |
-| 3451 | Fundamentals of Critical Argumentation (1st ed.) - Douglas Walton.pdf | Not psychology: critical argumentation / informal logic textbook (Walton) |
-| 3455 | General Psychopatology Vol I - K. J. (1997)  .pdf | Duplicate copy of order 3454 (identical extracted text) |
-| 3464 | Guide To Writing Empirical Papers, Theses, & Dissertations - 2002 - Writing Methodology - Garson.pdf | non-psychology / self-help (agent-judged) |
-| 3472 | Horney's Critique of Freud's Anatomy as Destiny  .pdf | non-psychology / self-help (agent-judged) |
-| 3473 | How to Win Every Argument - The Use and Abuse of Logic (2006) - Madsen Pirie.pdf | non-psychology / self-help (agent-judged) |
-| 3475 | How to Write and Publish a Scientific Paper, 9th Edition - Gastel, Barbara;Day, Robert A.;.pdf | non-psychology / self-help (agent-judged) |
-| 3476 | How to Write and Publish a Scientific Paper, Eighth Edition - Barbara Gastel and Robert A. Day.pdf | non-psychology / self-help (agent-judged) |
-| 3478 | Hypothesis Testing - A Visual Introduction To Statistical Significance - Scott Hartshorn.pdf | non-psychology / self-help (agent-judged) |
-| 3480 | Informal Fallacies - Walton, Douglas N.pdf | non-psychology / self-help (agent-judged) |
-| 3481 | Inside Arguments - Ribeiro, Henrique Jales.pdf | non-psychology / self-help (agent-judged) |
-| 3489 | Introduction to Statistical Methods for Financial Models - Thomas A Severini.pdf | non-psychology / self-help (agent-judged) |
-| 3490 | Introduction to critical thinking - Reichenbach, Bruce R.pdf | non-psychology / self-help (agent-judged) |
-| 3499 | Joseph M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf | non-psychology / self-help (agent-judged) |
-| 3513 | LOGICAL - NEC Computers International.pdf | Non-psychology: logic/fallacies textbook (Walton) |
-| 3517 | Linear Regression And Correlation - A Beginner's Guide - Scott Hartshorn.pdf | non-psychology / self-help (agent-judged) |
-| 3518 | Logic Made Easy - Deborah J. Bennett.pdf | non-psychology / self-help (agent-judged) |
-| 3519 | Logic Made Easy - How to Know When Language Deceives You - Deborah J. Bennett (2004).pdf | non-psychology / self-help (agent-judged) |
-| 3522 | Malignant Self-Love- Narcissism Revisited (10th Ed. 2015) - EXCERPTS ONLY  .doc | not a PDF (epub/other); convert later |
-| 3525 | Master Critical Thinking, Creative, Logic Problem Solving Skills (4 Books in 1) Develop Deep Thinking Skills To Make... (William Henderson) 2024 ( ).pdf | non-psychology / self-help (agent-judged) |
-| 3526 | Master Your Mind - Critical-Thinking Exercises and Activities to Boost Brain Power and Think Smarter - Danesi PhD, Marcel.pdf | non-psychology / self-help (agent-judged) |
-| 3527 | Mastering Difficult Conversations  .pdf | non-psychology / self-help (agent-judged) |
-| 3528 | Mastering People Skills Workbook  .pdf | non-psychology / self-help (agent-judged) |
-| 3533 | Methods Matter PDF.pdf | non-psychology / self-help (agent-judged) |
-| 3536 | Microsoft Word - Book Teo Revises.doc.pdf | non-psychology / self-help (agent-judged) |
-| 3538 | Missing and Modified Data in Nonparametric Estimation - Sam Efromovich.pdf | non-psychology / self-help (agent-judged) |
-| 3539 | Modeling and Analysis of Stochastic Systems, Third Edition - Vidyadhar G. Kulkarni.pdf | non-psychology / self-help (agent-judged) |
-| 3541 | Multilevel Modeling - Douglas A. Luke;.pdf | non-psychology / self-help (agent-judged) |
-| 3554 | Person-Centred Counselling Training - Professor Dave Mearns (1997).pdf | dup of final (same bytes size): Person-Centred Counselling Training_Professor Dave Mearns.pd |
-| 3559 | Philosophy of Freedom (Hoernle) - Rudolf Steiner-004  .pdf | non-psychology / self-help (agent-judged) |
-| 3565 | PowerPoint Presentation - ANNIE LOU RUZON.pdf | non-psychology / self-help (agent-judged) |
-| 3566 | Predictably Irrational, Revised and Expanded Edition - The Hidden Forces That Shape Our Decisions - Dan Ariely.pdf | non-psychology / self-help (agent-judged) |
-| 3571 | Psycho-Cybernetics - Maxwell Maltz.pdf | non-psychology / self-help (agent-judged) |
-| 3575 | Psychological Statistics; The Basics - Thomas J. Faulkenberry.pdf | non-psychology / self-help (agent-judged) |
-| 3577 | Psychology - Miles Hewstone, Frank D. Fincham and Jonathan Foster (2005).pdf | non-psychology / self-help (agent-judged) |
-| 3588 | Rationality - From AI to Zombies - Eliezer Yudkowsky.pdf | non-psychology / self-help (agent-judged) |
-| 3589 | Reading Critically, Writing Well - Rise B. Axelrod & Charles R. Cooper & Ellen Carillo (2020).pdf | non-psychology / self-help (agent-judged) |
-| 3591 | Reasoning - Scriven, Michael.pdf | non-psychology / self-help (agent-judged) |
-| 3596 | Relevance in Argumentation - Douglas Walton (2003).pdf | non-psychology / self-help (agent-judged) |
-| 3602 | Rudolf Flesch - The Art of Clear Thinking.pdf | non-psychology / self-help (agent-judged) |
-| 3603 | Russell Marcus Formal Logic.pdf | non-psychology / self-help (agent-judged) |
-| 3609 | Self-Therapy Workbook Exercises.pdf | non-psychology / self-help (agent-judged) |
-| 3610 | Sequential Analysis - Hypothesis Testing and Changepoint Detection - Tartakovsky, Alexander.pdf | non-psychology / self-help (agent-judged) |
-| 3616 | Smart Thinking - How to Think Conceptually, Design Solutions and Make Decisions - Bryan Greetham.pdf | non-psychology / self-help (agent-judged) |
-| 3617 | Smarter Tomorrow - Elizabeth R. Ricker.pdf | non-psychology / self-help (agent-judged) |
-| 3618 | Socratic logic - a logic text using Socratic method, Platonic questions & Aristotelian principles - Kreeft, Peter.pdf | non-psychology / self-help (agent-judged) |
-| 3623 | Statistical Analysis of Spatial and Spatio-Temporal Point Patterns - Peter J. Diggle.pdf | non-psychology / self-help (agent-judged) |
-| 3624 | Statistics Using Stata - An Intergrative Approach-Cambridge University Press (2016) - Sharon Lawner Weinberg - Sarah Knapp Abramowitz.pdf | non-psychology / self-help (agent-judged) |
-| 3626 | Structural Equation Modeling - Kaplan, David W.pdf | non-psychology / self-help (agent-judged) |
-| 3627 | Student Successes With Thinking Maps.pdf | non-psychology / self-help (agent-judged) |
-| 3629 | Summary - Think Again - the Power of Knowing What You Don’t Know by Adam Grant - The 60 Minutes Summary.pdf | non-psychology / self-help (agent-judged) |
-| 3630 | Superintelligence - Paths, Dangers, Strategies - Nick Bostrom.pdf | non-psychology / self-help (agent-judged) |
-| 3631 | Teach Yourself How to Learn - Saundra Yancy McGuire & Stephanie McGuire.pdf | non-psychology / self-help (agent-judged) |
-| 3643 | The Art Of Contrary Thinking (1985) [Fifth and Enlarged Edition] - NEILL, Humphrey B.pdf | non-psychology / self-help (agent-judged) |
-| 3644 | The Art of Logical Thinking - Or the Laws of Reasoning - William Walker Atkinson.pdf | non-psychology / self-help (agent-judged) |
-| 3645 | The Art of Reading Minds - Henrik Fexeus.pdf | non-psychology / self-help (agent-judged) |
-| 3647 | The Big Questions of Philosophy - David Kyle Johnson.pdf | non-psychology / self-help (agent-judged) |
-| 3657 | The Happiness Trap Pocketbook - An Illustrated Guide On How To Stop Struggling and Start Living  .pdf | non-psychology / self-help (agent-judged) |
-| 3661 | The Managers Guide To Systems Thinking - Eko Nugroho.pdf | non-psychology / self-help (agent-judged) |
-| 3664 | The Philosophy of Creativity - Paul, Elliot Samuel; Kaufman, Scott Barry;.pdf | non-psychology / self-help (agent-judged) |
-| 3668 | The Researcher's Toolkit - The Complete Guide to Practitioner Research - David Wilkinson (edt).pdf | non-psychology / self-help (agent-judged) |
-| 3669 | The Researcher's Toolkit; The Complete Guide to Practitioner Research - David Wilkinson (2023).pdf | non-psychology / self-help (agent-judged) |
-| 3672 | The Secret Pulse of Time - Stefan Klein.pdf | non-psychology / self-help (agent-judged) |
-| 3673 | The Seven Factors COVER.cdr - The Seven Factors of Enlightenment Protected - Daham Vila - Http.pdf | non-psychology / self-help (agent-judged) |
-| 3674 | The Surprisingly Simple Truth Behind Extraordinary Results ( ) - Gary Keller.pdf | non-psychology / self-help (agent-judged) |
-| 3675 | The Surrender Experiment by Michael A. Singer  .pdf | non-psychology / self-help (agent-judged) |
-| 3678 | The Ultimate Academic Research Manual Sylvester Ansah PDF 1648317360774.pdf | non-psychology / self-help (agent-judged) |
-| 3680 | The Wisdom of Insecurity - The Wisdom of Insecurity  .pdf | non-psychology / self-help (agent-judged) |
-| 3683 | The art of thinking - Vincent Ryan Ruggiero.pdf | non-psychology / self-help (agent-judged) |
-| 3688 | Therapist's Guide to Brief CBT  .pdf | dup of final (same bytes size): treatment plan - therapists_guide_to_brief_cbtmanual.pdf |
-| 3689 | Think Like a Monk - Jay Shetty.pdf | non-psychology / self-help (agent-judged) |
-| 3690 | Think! - Edward de Bono.pdf | non-psychology / self-help (agent-judged) |
-| 3691 | Thinking Skills - Critical Thinking and Problem Solving - John Butterworth and Geoff Thwaites.pdf | non-psychology / self-help (agent-judged) |
-| 3692 | Thinking in Systems and Mental Models Think Like A Super Thinker by Marcus P. Dawson  .pdf | non-psychology / self-help (agent-judged) |
-| 3694 | Toaz - Info Differential Equations A Modeling Approachpdf PR  .pdf | non-psychology / self-help (agent-judged) |
-| 3701 | Unlock 5 Reading Writing Critical Thinking Students Book  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 3702 | Unmasking Narcissism  .pdf | non-psychology / self-help (agent-judged) |
-| 3705 | Uzrah The Habit of Critical Thinking Powerful Routines To Change Your Mind and Sharpen Your Thinking.pdf | non-psychology / self-help (agent-judged) |
-| 3710 | Writing Logically, Thinking Critically - Sheila Cooper & Rosemary Patton.pdf | non-psychology / self-help (agent-judged) |
-| 3711 | Writing Science - How to Write Papers That Get Cited and Proposals That Get Funded - Joshua Schimel.pdf | non-psychology / self-help (agent-judged) |
-| 3712 | Writing Science - Schimel, Joshua (2011).pdf | non-psychology / self-help (agent-judged) |
-| 3713 | Writing Your Master's Thesis - From A to Zen - Lynn Nygaard.pdf | non-psychology / self-help (agent-judged) |
-| 3714 | Writing a Postgraduate Thesis or Dissertation - Tools for Success - Michael Hammond.pdf | non-psychology / self-help (agent-judged) |
-| 3715 | Writing the Talking Cure - Jeffrey Berman;.pdf | non-psychology / self-help (agent-judged) |
-| 3718 | Zero to One - Notes on Startups, or How to Build the Future - Peter Thiel & Blake Masters.pdf | non-psychology / self-help (agent-judged) |
-| 3727 | Can Paradoxical Leadership Be the Game Changer in Driving Organisations against Negative Practices | not a PDF (epub/other); convert later |
-| 3731 | Decoding excellence- Mapping the demand for psychological traits_Andrea Fronzetti Colladon.pdf | non-psychology / self-help (agent-judged) |
-| 3736 | Employee disengagemen- is there evidence of a growing problem | not a PDF (epub/other); convert later |
-| 3752 | Leader humility team performance 2 Ace Simpson - Simpson, A.pdf | non-psychology / self-help (agent-judged) |
-| 3754 | Measuring the organizational impact of training The need for greater methodological rigor - Garavan - MacCarthy - 2019.pdf | non-psychology / self-help (agent-judged) |
-| 3784 | Unveiling the Impact of Psychological Traits on Innovative Financial Decision-making in Small Tourism Businesses_Navjot Sandhu.pdf | non-psychology / self-help (agent-judged) |
-| 3786 | o International Journal of Contemporary Hospitality Management (2019).pdf | non-psychology / self-help (agent-judged) |
-| 3788 | 50 Digital Team-Building Games - Fast, Fun Meeting Openers, Group Activities and Adventures Using Social Media, Smart Phones, GPS, Tablets, and More_John(Author) Chen.pdf | non-psychology / self-help (agent-judged) |
-| 3789 | FACILITATOR'S TEM.pdf | non-psychology / self-help (agent-judged) |
-| 3792 | The Art of Great Training Delivery Strategies, Tools, and Tactics - Jean Barbazette.pdf | non-psychology / self-help (agent-judged) |
-| 3793 | The Fast Facilitator 76 Facilitator Activities and Interventions - Anthony Landale - Mica Douglas - 2007.pdf | non-psychology / self-help (agent-judged) |
-| 3795 | The Secrets of Facilitation: The S.M.A.R.T. Guide to Getting Results With Groups - Michael Wilkinson.pdf | non-psychology / self-help (agent-judged) |
-| 3796 | The Skilled Facilitator Fieldbook - Roger Schwarz - Anne Davidson.pdf | non-psychology / self-help (agent-judged) |
-| 3797 | The Trainers Tool Kit (2).pdf | non-psychology / self-help (agent-judged) |
-| 3798 | Training From the Back of the Room!: 65 Ways to Step Aside and Let Them Learn - Sharon L. Bowman.pdf | non-psychology / self-help (agent-judged) |
-| 3799 | Facilitation Basics (ASTD Training Basics) (ASTD Training -- Donald V McCain; Deborah D Tobey; American Society for -- ( WeLib.org ).chm | not a PDF (epub/other); convert later |
-| 3800 | The AMA Trainers Activity Book - A Selection of the Best -- Carolyn Nilson Ph.D, Carolyn Nilson -- ( WeLib.org ).chm | not a PDF (epub/other); convert later |
-| 3801 | test.epub | not a PDF (epub/other); convert later |
-| 3806 | (4) Sociability Assessment - Alfons, M.pdf | dup of final (same bytes size): Sociability & Extroversion Psychological Assessment_Mark Alf |
-| 3807 | (5) Creativity Assessment - Alfons, M.pdf | dup of final (same bytes size): Creativity & Positivity Psychological Assessment_Mark Alfons |
-| 3808 | (6) Morality Assessment - Alfons, M.pdf | dup of final (same bytes size): Morality & Work Ethics Psychological Assessment_Mark Alfons. |
-| 3866 | Cognitive Therapy of Personality Disorders - Aaron T. Beck, Arthur Freeman & Denise D. Davis.pdf | dup of final (same bytes size): Cognitive Therapy of Personality Disorders (2).pdf |
-| 3867 | Cognitive-Distortions.pdf | dup of final (same bytes size): Cognitive-Distortions - MSLAPRO (2).pdf |
-| 3880 | Effective Leadership-ABA-1.pdf | non-psychology / self-help (agent-judged) |
-| 3881 | Effective Leadership-ABA-2.pdf | non-psychology / self-help (agent-judged) |
-| 3898 | Inside-Out Digital Catalogue.pdf | non-psychology / self-help (agent-judged) |
-| 3902 | Living with the Enemy_ Coping with the stress of chronic illness using CBT, mindfulness and acceptance ( ) (1).pdf | dup of final (same bytes size): Living with the Enemy_Ray Owen.pdf |
-| 3906 | MWC New Visual Identity.pdf | non-psychology / self-help (agent-judged) |
-| 3932 | OGGEH Business Plan.pdf | non-psychology / self-help (agent-judged) |
-| 3944 | RFP-NSTI Festival Photo Cinematograpgy - Loughran, C.pdf | dup of final (same bytes size): RFP-NSTI Festival Photo Cinematograpgy - Conor Loughran - 20 |
-| 3969 | Silent Shutter CR.pdf | dup of ../need renaming/new/Silent Shutter CR.pdf |
-| 3990 | Valeo Journey Structure Handout.pdf | non-psychology / self-help (agent-judged) |
-| 4003 | brainquil programs catalogue 2023 230711 172934.pdf | non-psychology / self-help (agent-judged) |
-| 4014 | guide-gestion-de-colere-arb.pdf | dup of final (same bytes size): دليل الممارسة لإدارة الغضب_جان غو_لويس شالو_تانه-لان نغو.pd |
-| 4046 | العادات الذرية - James Clear.pdf | dup of ../need renaming/new/العادات الذرية - James Clear.pdf |
-| 4071 | (David L. Rennie) Person-Centred Counselling An E  .pdf | dup of final (same bytes size): Person-Centred Counselling_An Experiential Approach.pdf |
-| 4072 | (Durt, - Christoph - Fuchs, - Thomas - Tewes, - Christian) Embodiment, Enaction, and Culture PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 4075 | (Mark Letteri) Heidegger and The Question of Psychology  .pdf | non-psychology / self-help (agent-judged) |
-| 4083 | (Routledge Handbooks in Philosophy) Thomas Szanto (Editor), Hilge Landweer (Editor) - The Routledge Handbook of Phenomenology of Emotion-Routledge (2020)  .pdf | non-psychology / self-help (agent-judged) |
-| 4084 | (Stuart - J. - Eisendrath - (Eds.) ) MBCT Innovative Applications PDF.pdf | dup of - Eisendrath - (Eds.) ) MBCT Innovative Applications PDF.pdf |
-| 4090 | 0226713296.pdf | non-psychology / self-help (agent-judged) |
-| 4091 | 1 4965250165775532177.pdf | non-psychology / self-help (agent-judged) |
-| 4092 | 10 Steps to Effective Leadership Skills - Khiami, Mohamed M.pdf | non-psychology / self-help (agent-judged) |
-| 4094 | 100 Questions (and Answers) About Research Methods - Neil J. Salkind;.pdf | non-psychology / self-help (agent-judged) |
-| 4097 | 100 training games - Kroehnert, Gary.pdf | non-psychology / self-help (agent-judged) |
-| 4098 | 100-Day Personal Happiness Planner - Kingstown College.pdf | non-psychology / self-help (agent-judged) |
-| 4099 | 1013300330-Reporting-Qualitative-Research-in-Psychology-Heidi-M-Levitt-ebook-testbank-solutions-2026-enhanced-release.pdf | non-psychology / self-help (agent-judged) |
-| 4101 | 19836 - Margaret Clark.pdf | non-psychology / self-help (agent-judged) |
-| 4103 | 2000b41c.pdf - ZOLTAN KOVECSES.pdf | non-psychology / self-help (agent-judged) |
-| 4106 | 2018 Complete Worksheets For Russ Harris Books - Ilana Meneses.pdf | non-psychology / self-help (agent-judged) |
-| 4108 | 2022 23 Mental Health Awareness Toolkit.pdf | non-psychology / self-help (agent-judged) |
-| 4109 | 21 Days of Effective Communication - Everyday Habits and Exercises to Improve Your Communication Skills and Social Intelligence (Positive Psychology Coaching Series Book 17) - Tuhovsky, Ian.pdf | non-psychology / self-help (agent-judged) |
-| 4118 | 30-Day Self-Esteem Confidence Guide - Stefan Pylarinos.pdf | non-psychology / self-help (agent-judged) |
-| 4121 | 3rd Edition (ID) - 011 - PDF Candy Desktop.pdf | non-psychology / self-help (agent-judged) |
-| 4123 | 42 Rules For Your New Leadership Role - The Manual They Didn't Hand You When You Made VP, Director, or Manager.pdf | non-psychology / self-help (agent-judged) |
-| 4124 | 429759640-How-to-Support-Mental-Health-at-Work.pdf | non-psychology / self-help (agent-judged) |
-| 4129 | 50 Concepts for a Critical Phenomenology - Weiss, Gail; Salamon, Gayle; Murphy, Ann V.pdf | non-psychology / self-help (agent-judged) |
-| 4130 | 50+ Art Therapy Exercises.pdf | non-psychology / self-help (agent-judged) |
-| 4131 | 51 Tips for Leadership Training - Bundle.pdf | non-psychology / self-help (agent-judged) |
-| 4132 | 54451 Txt.pdf | non-psychology / self-help (agent-judged) |
-| 4133 | 58849 text.pdf.pdf | non-psychology / self-help (agent-judged) |
-| 4136 | 9 smart habits of people with high emotional intelligence.pdf | non-psychology / self-help (agent-judged) |
-| 4138 | 9780077395544.pdf.pdf | non-psychology / self-help (agent-judged) |
-| 4139 | 9781317361190.pdf.pdf | non-psychology / self-help (agent-judged) |
-| 4146 | A Brief History of Shame.pdf | non-psychology / self-help (agent-judged) |
-| 4155 | A Cognitive-Behavioural Approach ( ) - Developing Resilience.pdf | non-psychology / self-help (agent-judged) |
-| 4160 | A Guide To Rational Living (First Edition) - Albert Ellis & Robert Harper  .pdf | dup of  Living (First Edition) - Albert Ellis & Robert Harper  .pdf |
-| 4163 | A Handbook On Supply Chain Management.pdf | non-psychology / self-help (agent-judged) |
-| 4166 | A Jungian Approach to Coaching; The Theory and Practice of Turning Leaders into People - Laurence Barrett.pdf | non-psychology / self-help (agent-judged) |
-| 4167 | A Manager's Guide To Self Development.pdf | non-psychology / self-help (agent-judged) |
-| 4168 | A Meeting of Minds - Mutuality in Psychoanalysis (Z-Lib - Io)  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 4169 | A Mindfulness-Based Stress Reduction Workbook - Bob Stahl.pdf | non-psychology / self-help (agent-judged) |
-| 4177 | A Process Model - Gendlin, Eugene; Parker, Robert A.;.pdf | non-psychology / self-help (agent-judged) |
-| 4183 | A Therapist's Toolkit For Managing Anxiety - MARY JOYCE BASCO.pdf | non-psychology / self-help (agent-judged) |
-| 4191 | ANGER.pdf | non-psychology / self-help (agent-judged) |
-| 4196 | APPLIED REGRESSION ANALYSIS AND GENERALIZED LINEAR MODELS Fox 2008.pdf | non-psychology / self-help (agent-judged) |
-| 4204 | Advance Statistical Methods in Data Science Chen.pdf | non-psychology / self-help (agent-judged) |
-| 4205 | Advanced Generalist Social Work Practice - Derezotes, David S.pdf | non-psychology / self-help (agent-judged) |
-| 4213 | Agile Project Management Overview.pdf | non-psychology / self-help (agent-judged) |
-| 4214 | Alan F. Schatzberg & Charles B. Nemeroff 01  .docx | not a PDF (epub/other); convert later |
-| 4216 | Alfred Adler - What Life Should Mean To You  .pdf | dup of /october 2/Alfred Adler - What Life Should Mean To You  .pdf |
-| 4225 | An Introduction To The Philosophy of Psychology DV Daniel Weiskopf.pdf | non-psychology / self-help (agent-judged) |
-| 4226 | An Introduction to Bootstrap Methods with Applications to R - Michael R. Chernick.pdf | non-psychology / self-help (agent-judged) |
-| 4229 | An Introduction to Social Work and Social Welfare (6th ed.) - Mary Ann Suppes & Carolyn Cressy Wells.pdf | non-psychology / self-help (agent-judged) |
-| 4232 | An R Companion to Applied Regression - John Fox & Sanford Weisberg.pdf | non-psychology / self-help (agent-judged) |
-| 4233 | An R Companion to Applied Regression - John Fox,Sanford Weisberg.pdf | non-psychology / self-help (agent-judged) |
-| 4234 | An R Companion to Applied Regression John Fox 1544336462 9781544336466 - Edward Rogers.pdf | non-psychology / self-help (agent-judged) |
-| 4239 | Andy Clark - Being There - Putting Brain, Body, and World Together Again (1998, The MIT Press) PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 4245 | Anger Management Workbook - Bushra Zeeshan.pdf | non-psychology / self-help (agent-judged) |
-| 4258 | Anxiety Pages 9781623156237 REV-12 09.indd.pdf | non-psychology / self-help (agent-judged) |
-| 4259 | Anxiety Toolbox- Skills for Management - Kathy Blau;Elizabeth Poloskov.pdf | non-psychology / self-help (agent-judged) |
-| 4260 | Anxiety Workbook (revision) - Elizabeth Nick.pdf | non-psychology / self-help (agent-judged) |
-| 4262 | Anya Daly (Auth.) - Merleau-Ponty and The Ethics of Intersubjectivity-Palgrave Macmillan UK (2016) PDF  .pdf | Not psychology: philosophy (Merleau-Ponty phenomenology and ethics) |
-| 4264 | Applied Categorical and Count Data Analysis - Tu, Xin M., Tang, Wan, He, Hua.pdf | Not psychology: statistics-only textbook (categorical and count data analysis) |
-| 4272 | Approaches to Art Therapy Theory and Technique 3rd Edition - Matthew Phillips.pdf | Unusable: ebook-store promo sample, 215 pages of unrelated scraped excerpts, no real index or art therapy cont |
-| 4274 | Approaches to discourse - Schiffrin, Deborah.pdf | non-psychology (discourse analysis/linguistics) |
-| 4275 | Approaches to learning (MYP Workshop Category 3).pdf.pdf | non-psychology (IB MYP education workbook) |
-| 4278 | Architecture of Cognition - Rethinking Fodor and Pylyshyn's Systematicity Challenge - Calvo, Paco(Author).pdf | non-psychology (philosophy of cognitive science/connectionism, category theory) |
-| 4279 | Area Workshop Process - Pieter F Bouwer.pdf | non-psychology (facilitation/training workshop slides) |
-| 4281 | Asher s Occupational Therapy Assessment Tools 4th Edition by Ina Elfant Asher ISBN 156900353X 9781569003534 - Linda Walker.pdf | Skipped: promo sample; contents page of Asher OT assessment tools followed by unrelated random book excerpts ( |
-| 4284 | Attached - Amir Levine.pdf | Skipped: Bookey summary/promo of Attached (chapter summaries, no index) |
-| 4296 | Authentic Healing Journey Workbook.pdf | non-psychology / self-help (agent-judged) |
-| 4302 | BK00004 Generalist Social Work Practice 2nd Edition Original PDF Ebook 1692141994  .pdf | non-psychology / self-help (agent-judged) |
-| 4308 | Bayesian Statistical Methods - Brian J. Reich and Sujit K. Ghosh.pdf | non-psychology / self-help (agent-judged) |
-| 4310 | Beating Your Eating Disorder - A Cognitive Behavioral Self-Help Guide for Adult Sufferers and Their Carers - Glenn Waller, Victoria Mountford, Rachel Lawson, Emma Gray, Helen Cordery, Hendrik Hinrichsen.pdf | non-psychology / self-help (agent-judged) |
-| 4311 | Becoming A Professional Life Coach Lessons From The Institute of Life Coach Training.pdf | non-psychology / self-help (agent-judged) |
-| 4313 | Becoming Whole - A Jungian Guide to Individuation - Bud Harris.pdf | non-psychology / self-help (agent-judged) |
-| 4330 | Bipolar Disorder - Caponigro, Janelle M., Johnson, Sheri L, Lee, Erica H., Kring, Ann M.pdf | non-psychology / self-help (agent-judged) |
-| 4332 | Body Image Acceptance Guide Using ACT  .pdf | non-psychology / self-help (agent-judged) |
-| 4334 | Body-Mind Connection Explored  .pdf | non-psychology / self-help (agent-judged) |
-| 4337 | Boost Self-Esteem prelims - Boost Self-Esteem prelims.pdf | non-psychology / self-help (agent-judged) |
-| 4338 | Boosting Your Emotional Intelligence - Dr. Jason M. Satterfield.pdf | non-psychology / self-help (agent-judged) |
-| 4339 | Bootstrap Methods and Their Application.pdf | non-psychology / self-help (agent-judged) |
-| 4342 | Borderline Personality Disorder - A Complete BPD Guide for Managing Your Emotions and Improving Your Relationships - Dyer, Judy.pdf | non-psychology / self-help (agent-judged) |
-| 4358 | Building Resilience Through Reflection.pdf | non-psychology / self-help (agent-judged) |
-| 4361 | Business Statistics Using Excel - Glyn Davis & Branko Pecar.pdf | non-psychology / self-help (agent-judged) |
-| 4363 | C-PTSD workbook letter size - Vintage Venom.pdf | non-psychology / self-help (agent-judged) |
-| 4369 | CBT Skills Workbook for Anxiety Management.pdf | non-psychology / self-help (agent-judged) |
-| 4371 | CBT for Managing Anxiety and Disorders  .pdf | non-psychology / self-help (agent-judged) |
-| 4378 | Carl Gustav Jung The Red Book Liber Novu.pdf | non-psychology / self-help (agent-judged) |
-| 4385 | Case-Smith's Occupational Therapy for Children and Adolescents - Jane Clifford O’Brien PhD OTR FAOTA.pdf | non-psychology / self-help (agent-judged) |
-| 4387 | Causal Inference Workshop Overview.pdf | non-psychology / self-help (agent-judged) |
-| 4392 | Charles Zastrow, Karen K. Kirst-Ashman-Understanding Human Behavior and The Social Environment-Thomson Brooks - Cole (2007)  .pdf | non-psychology / self-help (agent-judged) |
-| 4396 | Choose To Lead Your Emotions.pdf | non-psychology / self-help (agent-judged) |
-| 4398 | Clear Thinking.pdf | non-psychology / self-help (agent-judged) |
-| 4417 | Clinical Neurology  .pdf | non-psychology / self-help (agent-judged) |
-| 4427 | Coach Book.psd - Hugo Alberts.pdf | non-psychology / self-help (agent-judged) |
-| 4428 | Codependent - I do Love Too Much! When Our Self-Love, Self-Esteem and Self-Compassion Are Not Important, Narcissism and Codependency Become Toxic Relationships, Anxiety, and Emotional Abuse - Melwood, Melody.pdf | Self-help codependency book with no index; headings checked, no new psychology terms (codependency, narcissist |
-| 4433 | Cognitive Linguistics Geeraerts Al Eds 2006.pdf | Not psychology: cognitive linguistics handbook (linguistics) |
-| 4435 | Cognitive Therapy of Anxiety Disorders Science and Practice 1st Edition David A. Clark PHD Ebook Testbank Solutions High Quality Edition  .pdf | Promo sample (141 of about 600 pages, no index, contents only); needs full copy |
-| 4450 | Comprehensive Mental Health Guide.pdf | non-psychology / self-help (agent-judged) |
-| 4452 | Conditions in Occupational Therapy - Effect on Occupational Performance - Ben Atchison & Diane Dirette.pdf | non-psychology / self-help (agent-judged) |
-| 4455 | Connectedness Full Journal.pdf | non-psychology / self-help (agent-judged) |
-| 4459 | Constructing and Reconstructing Childhood - Contemporary Issues in the Sociological Study of Childhood - Allison James and Alan Prout (edt).pdf | non-psychology / self-help (agent-judged) |
-| 4461 | Contemporary Human Behavior Theory - A Critical Perspective For Social Work (Susan P. Robbins, Pranab Chatterjee, Edward R. Canda)  .pdf | non-psychology / self-help (agent-judged) |
-| 4464 | Content and Consciousness Revisited- Carlos Muñoz-Suárez Felipe de Brigard Editors  .pdf | non-psychology / self-help (agent-judged) |
-| 4468 | Coping With The Stress of Chronic Illness Using CBT, Mindfulness and Acceptance ( ) - Living With The Enemy.pdf | dup of final (same bytes size): Living with the Enemy_Ray Owen.pdf |
-| 4469 | Coping with BPD - DBT and CBT skills to soothe the symptoms of borderline personality disorder - Blaise Aguirre & Gillian Galen.pdf | non-psychology / self-help (agent-judged) |
-| 4472 | Copy of Relationship Worksheets REV - Marcello Faglia.pdf | non-psychology / self-help (agent-judged) |
-| 4476 | Core Competencies in Social Work  .pdf | non-psychology / self-help (agent-judged) |
-| 4477 | Correlation Analysis For The Behavioral Sciences - Applied Multiple Regression.pdf | non-psychology / self-help (agent-judged) |
-| 4483 | Counselling Skills For Social Work PDF  .pdf | dup of final (same bytes size): Counselling Skills for Social Work - Lisa Miller.pdf |
-| 4490 | Courage To Be, The PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 4494 | Cream and Black Vinyl Renaissance Presentation.pdf | non-psychology / self-help (agent-judged) |
-| 4496 | CreativeFacilitation - Viv Mcmaster and Johnnie Moore.pdf | non-psychology / self-help (agent-judged) |
-| 4503 | Critical Realism for Psychologists; First Edition - David Pilgrim.pdf | non-psychology / self-help (agent-judged) |
-| 4508 | Current Approaches To Metaphor Analysis in Discourse PDF.pdf | Linguistics/discourse analysis of metaphor; not psychology |
-| 4510 | D Think Toolkit Design Thinking Applied.pdf | Design thinking toolkit; business/design, not psychology |
-| 4511 | DATA ANALYTICS - A Comprehensive Beginner’s Guide To Learn About The Realms Of Data Analytics From A-Z - Smith, Benjamin.pdf | Data analytics beginner guide; not psychology |
-| 4515 | Dancing in the Flames- Goddess Insights.pdf | Goddess/mythology spiritual book; not psychology scan material |
-| 4516 | Daniel H. Pink. Drive.pdf | Popular business motivation book (Drive); no index of psychology terms worth scanning |
-| 4518 | Data analysis with Microsoft Excel - Berk, Kenneth N., 1938.pdf | Not psychology: Microsoft Excel data analysis / statistics software |
-| 4519 | David Friedman - Thought Exchange Overcoming Our Resistance.pdf | Not psychology: spiritual self-help (Thought Exchange); glossary inspected, terms are the author's own self-he |
-| 4533 | Design Sprint Master - The Guide.pdf.pdf | non-psychology / self-help (agent-judged) |
-| 4534 | Design Thinking - Pressman, Andy.pdf | non-psychology / self-help (agent-judged) |
-| 4535 | Design Thinking Handbook Overview.pdf | non-psychology / self-help (agent-judged) |
-| 4536 | Design Thinking Methodology Book - Emrah Yayici.pdf | non-psychology / self-help (agent-judged) |
-| 4537 | Design and Methods, Third Edition, Applied Social Research Methods Series, Vol 5 ( ) - Dr. Robert K. Yin.pdf | non-psychology / self-help (agent-judged) |
-| 4538 | Designing & Leading Life-Changing Workshops - Creating the Conditions for Transformation in Your Groups, Trainings, and Retreats - Ken Nelson & David Ronka & Lesli Lang & Liz Korabek-Emerson & Jim White.pdf | non-psychology / self-help (agent-judged) |
-| 4539 | Designing Qualitative Research - Catherine Marshall & Gretchen B. Rossman.pdf | non-psychology / self-help (agent-judged) |
-| 4540 | Designing Your Life.pdf | non-psychology / self-help (agent-judged) |
-| 4541 | Developing Facilitation Skills - a handbook for group facilitators (3rd edition 2008) - Patricia Prendiville.pdf | non-psychology / self-help (agent-judged) |
-| 4543 | Developing Your Emotional Intelligence Workbook.pdf | non-psychology / self-help (agent-judged) |
-| 4549 | Dialogue Handbook for Workshop Facilitation.pdf | non-psychology / self-help (agent-judged) |
-| 4551 | Dialogue- The Art of Conducting A Dialogue ... and Facilitating Dialogue Workshops.pdf | non-psychology / self-help (agent-judged) |
-| 4553 | Diapositiva 1.pdf | non-psychology / self-help (agent-judged) |
-| 4555 | Dimensions of Human Behavior Person and Environment 7th Edition PDF DOWNLOAD  .pdf | non-psychology / self-help (agent-judged) |
-| 4556 | Dimensions of Human Behavior.pdf | non-psychology / self-help (agent-judged) |
-| 4563 | Discovering Your Inner Power - A Workbook for the Warrior Within - Shale Paul, Candace Paul.pdf | non-psychology / self-help (agent-judged) |
-| 4567 | Divorce Recovery Workbook Overview  .pdf | non-psychology / self-help (agent-judged) |
-| 4569 | Documentation Manual for Occupational Therapy - Crystal A. Gateley;.pdf | non-psychology / self-help (agent-judged) |
-| 4572 | Donald Winnicott Memorial Lecture.pdf | non-psychology / self-help (agent-judged) |
-| 4573 | Dream & existence - Foucault, Michel.pdf | non-psychology / self-help (agent-judged) |
-| 4575 | Dufresne - Tales From The Freudian Crypt (The Death Drive in Text and Context)  .pdf | non-psychology / self-help (agent-judged) |
-| 4581 | Eat That Frog! 21 Great Ways To Stop Procrastinating and Get More Done in Less Time ( ) - Brian Tracy.pdf | non-psychology / self-help (agent-judged) |
-| 4583 | Ebook - SCAN - OCR - Autism asperger- Social life - Temple Grandin, Sean Barron - Unwritten rules of social relationships.djvu.pdf | non-psychology / self-help (agent-judged) |
-| 4586 | Ego Psychology- Theory & Practice Insights  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 4594 | Emotion and Value - Sabine Roeser,Cain Todd.pdf | non-psychology / self-help (agent-judged) |
-| 4596 | Emotional Intelligence - Atkinsons, Oliver J. & Patterson , Susan.pdf | non-psychology / self-help (agent-judged) |
-| 4598 | Emotional Intelligence Framework Guide  .ppt | not a PDF (epub/other); convert later |
-| 4609 | Emotional Intelligence.pdf | dup of final (same bytes size): Emotional Intelligence_Daniel Goleman.pdf |
-| 4612 | Emotional Understanding in Psychoanalysis  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 4615 | Emotions Value and Agency 1st edition by Christine Tappolet 0191089427 9780191089428 - Jessica Kelly.pdf | philosophy of emotion (Tappolet); not psychology |
-| 4618 | Enaction, Embodiment, Evolutionaty Robotics - Post-Cognitivism - Enaction PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 4621 | Engaging Ice-Breakers & Group Games - Mark Collard.pdf | non-psychology / self-help (agent-judged) |
-| 4622 | English For Psychology.pdf | non-psychology / self-help (agent-judged) |
-| 4624 | Enhancing Presentation Skills Training  .pdf | non-psychology / self-help (agent-judged) |
-| 4628 | Epistemilogy - The Key Thinkers.pdf | non-psychology / self-help (agent-judged) |
-| 4629 | Epistemology - An Introduction to the Theory of Knowledge - Rescher, Nicholas.pdf | non-psychology / self-help (agent-judged) |
-| 4638 | Essentials of Personality Disorders - John M. Oldham, Andrew E. Skodol, Donna S. Bender.pdf | dup of final (same name) |
-| 4639 | Essentials of Probability Theory for Statisticians - Michael A. Proschan & Pamela A. Shaw.pdf | non-psychology / self-help (agent-judged) |
-| 4641 | Evidence-based rehabilitation - a guide to practice.pdf | non-psychology / self-help (agent-judged) |
-| 4643 | Existence.pdf | non-psychology / self-help (agent-judged) |
-| 4647 | Existential Counselling and Psychotherapy In Practice - Emmy Van Deurzen.pdf | non-psychology / self-help (agent-judged) |
-| 4656 | ExistentialHumanistic Therapy - Schneider, Kirk J.;Krug, Orah T.;.pdf | dup of final (same bytes size): ExistentialHumanistic Therapy Kirk J. Schneider Orah T. Krug |
-| 4657 | Experiencing Leadership.pdf | non-psychology / self-help (agent-judged) |
-| 4658 | Experimental Phenomenology - Multistabilities (2nd Edition) - Ihde, Don(Author).pdf | non-psychology / self-help (agent-judged) |
-| 4663 | Facilitating Learner Centered Teaching.pdf | non-psychology / self-help (agent-judged) |
-| 4664 | Facilitating Scrum Team Effectiveness.pdf | non-psychology / self-help (agent-judged) |
-| 4666 | Facilitation.pdf | non-psychology / self-help (agent-judged) |
-| 4668 | Facing Love Addiction Giving Yourself the Power to Change the Way You Love 1st Edition Pia Mellody - Laura Wilson.pdf | non-psychology / self-help (agent-judged) |
-| 4677 | Feminism and pornography.pdf | non-psychology / self-help (agent-judged) |
-| 4678 | Feminist Theory - A Reader - Wendy Kolmar.pdf | non-psychology / self-help (agent-judged) |
-| 4681 | Final PDF.pdf | Not psychology: agile user story mapping playbook (DevMads) |
-| 4682 | Final-Master-A4-Anxious - Kellee Aleman.pdf | Self-help anxious attachment workbook/journal; no index, no term-bearing headings |
-| 4687 | Five Modes of Scepticism Sextus Empiricus and the Agrippan Modes 1st edition by Stefan Sienkiewicz ISBN 0192519271 9780192519276 - Abigail Choi.pdf | Not psychology: philosophy of ancient scepticism (Sextus Empiricus) |
-| 4698 | Fox 2016 PDF.pdf | non-psychology / self-help (agent-judged) |
-| 4705 | Fuchs - in Defense of The Human Being (2021)  .pdf | non-psychology / self-help (agent-judged) |
-| 4706 | Fundamental Statistics for the Social and Behavioral Sciences - Howard T. Tokunaga.pdf | dup of  the Social and Behavioral Sciences - Howard T. Tokunaga.pdf |
-| 4709 | Fundamentals of Qualitative Research - Kakali Bhattacharya.pdf | non-psychology / self-help (agent-judged) |
-| 4714 | GWOR A01.QXD - ian deacon.pdf | non-psychology / self-help (agent-judged) |
-| 4721 | Generalized Linear Models - Ulf Olsson.pdf | non-psychology / self-help (agent-judged) |
-| 4730 | God and Creation in the Theology of Thomas Aquinas and Karl Barth 1st Edition by Tyler Wittman ISBN B07JK5GS6C 9781108470674 - Mark Kelly.pdf | non-psychology / self-help (agent-judged) |
-| 4733 | Graduating From Guilt - Holly Michelle Eckert.pdf | non-psychology / self-help (agent-judged) |
-| 4734 | Graphical Data Analysis with R - Unwin, Antony.pdf | non-psychology / self-help (agent-judged) |
-| 4737 | Grieving Relentless Hope and Acceptance  .pdf | non-psychology / self-help (agent-judged) |
-| 4740 | Group Counseling Strategies and Skills 8th Edition - Jason Adams.pdf | non-psychology / self-help (agent-judged) |
-| 4742 | Groups A Counseling Specialty 7th Edition - Maria Stewart.pdf | non-psychology / self-help (agent-judged) |
-| 4743 | Groups Process and Practice 10th Edition Marianne Schneider Corey - Felix Williams.pdf | non-psychology / self-help (agent-judged) |
-| 4744 | Groups Process and Practice 10th Edition –Version - Linda Turner.pdf | non-psychology / self-help (agent-judged) |
-| 4745 | Groups Process and Practice HSE 112 Group Process I 10th Edition - David Harris.pdf | non-psychology / self-help (agent-judged) |
-| 4747 | HOW TO TALK TO ANYONE - The Only Practical Guide to Establish Effective Communication and Acquire Valuable Social Skills that will Improve Self-Confidence to Become the King of Your Emotions - King, Dale.pdf | non-psychology / self-help (agent-judged) |
-| 4761 | Handbook of Regression Modeling in People Analytics; With Examples in R and Python - Keith McNulty.pdf | Not psychology: HR people analytics / regression modeling in R and Python |
-| 4769 | Hartmann's Ego Psychology Insights  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 4771 | Healing The Body and Awakening Consciousness With The Dalian Method.pdf | Not psychology: energy healing / chakra method (Dalian Method) |
-| 4775 | Healthy Relationships.pdf | Self-help blog ebook on dating relationships (Mark Manson), 54 pages, no index; not psychology |
-| 4776 | Heidegger Dictionary - Dahlstrom, Daniel O.(Author).pdf | Philosophy dictionary (Heidegger), not psychology |
-| 4777 | Heidegger's Being and Time - A Reader's Guide - William Blattner.pdf | Philosophy reader's guide (Heidegger Being and Time), not psychology |
-| 4779 | High-Performance Coaching for Managers; A Step-by-Step Approach to Increase Employees’ Performance and Productivity - William J. Rothwell.pdf | Business and HR managerial coaching book, not psychology |
-| 4785 | How To Choose, Use and Maximize Value For Yourself and Your Team - S Mcadam (Thorogood Publishing) - 2005 (1854182544) - Coaching - Executive Coaching.pdf | non-psychology / self-help (agent-judged) |
-| 4787 | How To Win Friends and Influence People ( ) - Dale Carnegie.pdf | non-psychology / self-help (agent-judged) |
-| 4789 | How to Lead for Daring New Leaders - The No-Nonsense Guide to Develop Basic Leadership Skills. Discover Your Power to Be In Charge - Wyatt, Paul A.pdf | non-psychology / self-help (agent-judged) |
-| 4791 | How to Start a Difficult Conversation - Sarah Simpson.pdf | non-psychology / self-help (agent-judged) |
-| 4796 | Human Behavior in Macro Social Environment  .pdf | non-psychology / self-help (agent-judged) |
-| 4797 | Hypothesis Testing - A Visual Introduction To Statistical Significance - Scott Hartshorn.pdf | dup of troduction To Statistical Significance - Scott Hartshorn.pdf |
-| 4807 | Ideal Life Workbook for Purposeful Living.pdf | non-psychology / self-help (agent-judged) |
-| 4816 | Increase your EQ - Increase Your Influence and Improve Your Social - Matt Place.pdf | non-psychology / self-help (agent-judged) |
-| 4830 | Intelligence and Spirit - Reza Negarestani;.pdf | non-psychology / self-help (agent-judged) |
-| 4838 | Intertwinings - Interdisciplinary Encounters With Merleau-Ponty - Gail Weiss.pdf | non-psychology / self-help (agent-judged) |
-| 4839 | Interviewing For Qualitative Inquiry A Relational Approach 1st Edition Ruthellen Josselson Ebook Testbank Solutions Optimized Page Format.pdf | non-psychology / self-help (agent-judged) |
-| 4845 | Introduction to Functional Data Analysis.pdf | statistics only (functional data analysis), not psychology |
-| 4849 | Introduction to Statistics Overview.pdf | statistics-only lecture slides, not psychology |
-| 4850 | Introduction to Statistics and Data Analysis - Christian Heumann, Michael Schomaker & Shalabh.pdf | statistics and data analysis textbook with R, not psychology |
-| 4851 | Introduction to Statistics.pdf | statistics-only slides, not psychology |
-| 4855 | Issues and Ethics in the Helping Professions 8th Edition Gerald Gerald Corey Corey - Ruth Phillips.pdf | Junk text: after front matter pages 12-197 are random unrelated Project Gutenberg text; no usable content |
-| 4856 | It Wasn't Your Fault - Beverly Engel.pdf | Self-help book for abuse survivors (no index, no glossary); not a scholarly psychology text |
-| 4867 | John Macquarrie - Existentialism  .pdf | non-psychology / self-help (agent-judged) |
-| 4869 | Joseph M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf | dup of M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf |
-| 4870 | Josh Hudson's 5-Step ERM Method  .pdf | non-psychology / self-help (agent-judged) |
-| 4888 | LICENSURE - CERTIFICATION BY STATES & DC - Christie Lum.pdf | non-psychology / self-help (agent-judged) |
-| 4896 | LangerPhenomenologyof Perception PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 4898 | Language, Mind, and Culture - A Practical Introduction - Zoltan Kovecses.pdf | non-psychology / self-help (agent-judged) |
-| 4900 | Lead People...Manage Things - Brian Ward.pdf | non-psychology / self-help (agent-judged) |
-| 4901 | Lead Your Boss The Subtle Art of Managing Up John Baldoni PDF.pdf | non-psychology / self-help (agent-judged) |
-| 4902 | Lead Your Boss1.pdf | non-psychology / self-help (agent-judged) |
-| 4903 | Leadership Communication, Fourth Edition - Deborah J. Barrett.pdf | non-psychology / self-help (agent-judged) |
-| 4905 | Leadership Models.pdf | non-psychology / self-help (agent-judged) |
-| 4908 | Leading with Feeling - Cary Cherniss.pdf | non-psychology / self-help (agent-judged) |
-| 4913 | Learning Statistics—Concepts and Applications in R - Dr. Talithia Williams.pdf | non-psychology / self-help (agent-judged) |
-| 4922 | Life Coaching Course Handbook.pdf | non-psychology / self-help (agent-judged) |
-| 4924 | Linear Models and the Relevant Distributions and Matrix Algebra - David A. Harville.pdf | non-psychology / self-help (agent-judged) |
-| 4926 | Lingiardi Psychodynamic Diagnostic Manual PDM-3, Third Edition - Edited by Vittorio Lingiardi and Nancy McWilliams.pdf | non-psychology / self-help (agent-judged) |
-| 4938 | MANAGING EMOTIONS IN POSITIVE WAYS - Ministry of Education.pdf | Classroom slide deck on managing emotions, 36 pages, no index or terms worth scanning; no files written |
-| 4948 | Managing People for the First Time - Gaining Commitment and Improving Performance - Julie Lewthwaite (2007).pdf | Not psychology: HR/management book (Managing People for the First Time) |
-| 4957 | Mastering Emotional Intelligence for Success   .pdf | non-psychology / self-help (agent-judged) |
-| 4961 | Mastering the NationalCounselor Examination andthe Counselor PreparationComprehensive Examination, 3e - Bradley T. Erford & Danica G. Hays & Stephanie Crockett.pdf | non-psychology / self-help (agent-judged) |
-| 4962 | Mastering the Semi-Structured Interview and Beyond - Galletta, Anne,Cross, William E.pdf | non-psychology / self-help (agent-judged) |
-| 4964 | Materialist Phenomenology - A Philosophy of Perception - DeLanda, Manuel.pdf | non-psychology / self-help (agent-judged) |
-| 4966 | Mathematical Statistics With Applications - Asha Seth Kapadia,Wenyaw Chan,Lemuel A. Moyé.pdf | non-psychology / self-help (agent-judged) |
-| 4968 | Maybe You Should Talk to Someone - Lori Gottlieb.pdf | non-psychology / self-help (agent-judged) |
-| 4970 | Mehmetoglu, Jakobsen. Applied Statistics Using Stata - Mehmet Mehmetoglu & Tor Georg Jakobsen.pdf | non-psychology / self-help (agent-judged) |
-| 4974 | Melanie Klein Narrative of an Adult Analysis 1st Edition by Christine English 1000886182 9781000886184 - Manuel Wright.pdf | non-psychology / self-help (agent-judged) |
-| 4977 | Mental Health Awareness Presentation - Susan Carlick.pdf | non-psychology / self-help (agent-judged) |
-| 4978 | Mental Health Care and Human Rights.pdf | non-psychology / self-help (agent-judged) |
-| 4979 | Mental Health Self-Help Toolkit.pdf | non-psychology / self-help (agent-judged) |
-| 4980 | Mental Health Toolkit for Teachers.pdf | non-psychology / self-help (agent-judged) |
-| 4981 | Mental Health Worksheets.pdf | non-psychology / self-help (agent-judged) |
-| 4983 | Mental Health in the Workplace.pdf | non-psychology / self-help (agent-judged) |
-| 4984 | Mental Illness and Psychology - Michel Foucault.pdf | non-psychology / self-help (agent-judged) |
-| 4985 | Mental Toughness - Boost Your Self-Confidence and Self-Esteem to Build a Champion’s Mind. Stop Overthinking, Overcome Anxiety and Use Positive Energy - Scott, John & Miller, Ryan.pdf | non-psychology / self-help (agent-judged) |
-| 4986 | Mental Well-Being Impact Assessment Toolkit.pdf | non-psychology / self-help (agent-judged) |
-| 4987 | Mental Well-being Impact Assessment Tool.pdf | non-psychology / self-help (agent-judged) |
-| 4988 | Mental health and work - Impact, issues and good practices - World Health Organization.pdf | non-psychology / self-help (agent-judged) |
-| 4993 | Merleau Ponty - A Guide For The Perplexed  .pdf | non-psychology / self-help (agent-judged) |
-| 4994 | Merleau Ponty and The Ethics of Intersub  .pdf | non-psychology / self-help (agent-judged) |
-| 4995 | Merleau-Ponty Maurice. - The Structure of Behavior  .pdf | non-psychology / self-help (agent-judged) |
-| 4996 | Merleau-Ponty's Existential Phenomenology and the Realization of Philosophy - Smyth, Bryan A.pdf | non-psychology / self-help (agent-judged) |
-| 4997 | Merleau-Ponty’s Philosophy of Nature - Toadvine, Ted.pdf | non-psychology / self-help (agent-judged) |
-| 5002 | Metaphor and Communication - Gola, Elisabetta;Ervas, Francesca; & Francesca Ervas.pdf | non-psychology / self-help (agent-judged) |
-| 5003 | Metaphor and Metonymy Revisited Beyond the Contemporary Theory of Metaphor - Recent Developments and Applications - Gonzálvez-García, Francisco,Peña Cervel, María Sandra,Pérez Hernández, Lorena.pdf | non-psychology / self-help (agent-judged) |
-| 5005 | Metaphor and Writing - Figurative Thought in the Discourse of Written Communication - Philip Eubanks.pdf | non-psychology / self-help (agent-judged) |
-| 5006 | Metaphor in Cognitive Linguistics - Selected Papers from the 5th International Cognitive Linguistics Conference, Amsterdam, July 1997 - Gibbs, Raymond, W.(Editor).pdf | non-psychology / self-help (agent-judged) |
-| 5015 | Microsoft Word - Handouts 030511 2.doc.pdf | non-psychology / self-help (agent-judged) |
-| 5019 | Microsoft Word - MFT Clinical Training Handbook 212Loma Linda University.docx - mary moline.pdf | non-psychology / self-help (agent-judged) |
-| 5020 | Microsoft Word - Opening Pages - Jim Rough.pdf | non-psychology / self-help (agent-judged) |
-| 5022 | Microsoft Word - Sterrett Title.pdf | non-psychology / self-help (agent-judged) |
-| 5024 | Microsoft Word - The Insider.doc - Holly Reeves.pdf | Promotional Sedona Method self-help guide (marketing booklet), no index; not a clinical text |
-| 5030 | Mina Moheb personal photo.png | not a PDF (epub/other); convert later |
-| 5040 | Mindfulness and Acceptance in Behavioral Medicine Current Theory and Practice by Lance McCracken  .pdf.crdownload | not a PDF (epub/other); convert later |
-| 5045 | Mindfulness for Stress and Emotions.pdf | non-psychology / self-help (agent-judged) |
-| 5046 | Mindfulness, Acceptance, and Positive Psychology.pdf | non-psychology / self-help (agent-judged) |
-| 5048 | Mindfulness-Based Cognitive Therapy Overview.pdf | non-psychology / self-help (agent-judged) |
-| 5052 | Mindfulness-Based Stress Reduction Activities Workbook.pdf | non-psychology / self-help (agent-judged) |
-| 5056 | Mindset, Skillset, Toolset in Design Thinking.pdf | non-psychology / self-help (agent-judged) |
-| 5062 | Modern Social Work Theory (5th ed.) - Malcolm Payne.pdf | non-psychology / self-help (agent-judged) |
-| 5070 | Multivariate Data Analysis - An introduction to Multivariate Analysis, Process Analytical Technology and Quality by Design - Kim Esbensen & Brad Swarbrick & Frank Westad.pdf | non-psychology / self-help (agent-judged) |
-| 5072 | Multivariate Statistical Inference and Applications.pdf | non-psychology / self-help (agent-judged) |
-| 5073 | Multivariate Statistics Made Simple - A Practical Approach - Sarma, K. V. S.pdf | non-psychology / self-help (agent-judged) |
-| 5074 | Must Read Supply Chain and Logistics Management Made Easy.pdf | non-psychology / self-help (agent-judged) |
-| 5076 | Narrative Methods for the Human Sciences - Riessman, Catherine Kohler.pdf | non-psychology / self-help (agent-judged) |
-| 5086 | Nervous System Regulation Workbook.pdf | non-psychology / self-help (agent-judged) |
-| 5093 | No-Drama Discipline - Daniel Siegel.pdf | non-psychology / self-help (agent-judged) |
-| 5096 | Occupation-Based Activity Analysis by Heather Thomas PHD OTRL  .pdf | non-psychology / self-help (agent-judged) |
-| 5098 | Occupational Therapy in Community and Population Health Practice - Marjorie E. Scaffa & S. Maggie Reitz.pdf | non-psychology / self-help (agent-judged) |
-| 5103 | On Emotions - Philosophical Essays - John Deigh.pdf | non-psychology / self-help (agent-judged) |
-| 5110 | Online Course Facilitation Guide.pdf | Not psychology: online course facilitation guide |
-| 5111 | Ontological Analysis of the Body  .pdf | Not psychology: Michel Henry philosophy and phenomenology of the body |
-| 5112 | Operations Management - Kumar, S. Anil.; Suresh, N.pdf | Not psychology: operations management textbook |
-| 5113 | Operations Management - Theory and Practice - B. Mahadevan.pdf | Not psychology: operations management textbook |
-| 5131 | Part 4 Facilitating Community Discussions Training Facilitators Manual 2021.pdf | non-psychology / self-help (agent-judged) |
-| 5144 | Phenomenology of Practice - Meaning-Giving Methods in Phenomenological Research and Writing - Max van Manen.pdf | non-psychology / self-help (agent-judged) |
-| 5149 | Playbook for Innovation Learning.pdf | non-psychology / self-help (agent-judged) |
-| 5157 | Positive Psychology - Elitsa Tilkidzhieva.pdf | non-psychology / self-help (agent-judged) |
-| 5162 | Positive-Psychology (1) - PDF - Io.pdf | non-psychology / self-help (agent-judged) |
-| 5166 | PowerPoint Presentation - Bakhtawar Jabeen.pdf | non-psychology / self-help (agent-judged) |
-| 5168 | PowerPoint Presentation - Mamta Bashisht.pdf | non-psychology / self-help (agent-judged) |
-| 5169 | PowerPoint Presentation - Noeleen Hills.pdf | non-psychology / self-help (agent-judged) |
-| 5170 | PowerPoint Presentation - Noha zakaria.pdf | non-psychology / self-help (agent-judged) |
-| 5173 | PowerPoint Presentation - Shanthi L.M DSA.pdf | non-psychology / self-help (agent-judged) |
-| 5185 | Probability and Statistical Inference; From Basic Principles to Advanced Models - Miltiadis C. Mavrakakis.pdf | non-psychology / self-help (agent-judged) |
-| 5223 | Psychological Self-Help Bibliography.pdf | non-psychology / self-help (agent-judged) |
-| 5225 | Psychological Testing PDF  .pdf | non-psychology / self-help (agent-judged) |
-| 5241 | Psychotherapy Relationships That Work Volume 1 Evidence-Based Therapist Contributions John C Norcross - Anna Zhang.pdf | non-psychology / self-help (agent-judged) |
-| 5246 | Qualitative Research Practice - A Guide for Social Science Students and Researchers - Jane Ritchie & Jane Lewis & Carol Mcnaughton Nicholls & Rachel Ormston.pdf | non-psychology / self-help (agent-judged) |
-| 5248 | Qualitative Research and Evaluation Methods PDF.pdf | non-psychology / self-help (agent-judged) |
-| 5249 | Quantitative Methods For The Social Sciences PDF.pdf | non-psychology / self-help (agent-judged) |
-| 5252 | Quick Statistics Guide with Q&A.pdf | non-psychology / self-help (agent-judged) |
-| 5253 | README FIRST for a Users Guide to Qualitative Methods - Lyn Richards;Janice M. Morse;.pdf | non-psychology / self-help (agent-judged) |
-| 5257 | RICOEUR, Paul. Hermeneutics and The Human Sciences (The Task of Hermeneutics)  .pdf | Ricoeur hermeneutics, philosophy not psychology (73-page excerpt) |
-| 5258 | RYAN, THOMAS P. - (Wiley Series in Probability and Statistics) Modern Regression Methods - (2.pdf | statistics regression textbook, not psychology |
-| 5259 | Radically Remote (Joshua Davies).pdf | online facilitation/teaching guide, not psychology |
-| 5267 | Reading critically, writing well - a reader and guide - Axelrod, Rise B;Cooper, Charles Raymond, 1934.pdf | Not psychology: college writing reader (Reading Critically, Writing Well) |
-| 5271 | Regression Modeling Strategies - With Applications To Linear Models - Frank E. Harrell.pdf | Not psychology: biostatistics regression modeling textbook (Harrell) |
-| 5281 | Resampling Methods For Dependent Data.pdf | Skipped: pure mathematical statistics (bootstrap for time series), no psychology content |
-| 5282 | Research Design and Methods - Kimberley A. Cox & Linda M. Crawford & John H. Hitchcock.pdf | Skipped: general social-science research methods text (education/policy), no psychology-specific terms |
-| 5287 | Research Methods and Statistics for Public and Nonprofit Administrators - Masami Nishishiba.pdf | non-psychology / self-help (agent-judged) |
-| 5291 | Research Methods in Psychology 6th Edition - Wei Morris.pdf | non-psychology / self-help (agent-judged) |
-| 5303 | Routines that Work - Building Healthy Habits for ADHD Management 1 - MARCIN BOGUCKI.pdf | non-psychology / self-help (agent-judged) |
-| 5306 | SOCIAL CONSTRUCTIONISM - Vivien Burr.pdf | non-psychology / self-help (agent-judged) |
-| 5311 | Sage Handbook of Qualitative Research Quality.pdf | non-psychology / self-help (agent-judged) |
-| 5318 | School Mental Health Toolkit.pdf | non-psychology / self-help (agent-judged) |
-| 5321 | Self Forgiveness Worksheet - Bushra Zeeshan.pdf | non-psychology / self-help (agent-judged) |
-| 5324 | Self, No Self  .pdf | non-psychology / self-help (agent-judged) |
-| 5331 | Self-Esteem Workbook for Women - How Self-Love and Self-Compassion Affirmations Can Help You Rising Self-Esteem and Confidence and Why You Need to Be Kind to Yourself to Get Rid of Anxiety - Kristin Winters.pdf | non-psychology / self-help (agent-judged) |
-| 5337 | Sensorimotor Life.pdf | non-psychology / self-help (agent-judged) |
-| 5339 | Setting Boundaries After Divorce   .pdf | non-psychology / self-help (agent-judged) |
-| 5350 | Shape Dynamics Relativity and Relationalism Flavio Mercati - Grace Meyer.pdf | non-psychology / self-help (agent-judged) |
-| 5364 | Slide 1 - Tim Robinson.pdf | non-psychology: teacher motivation workshop slide deck (education), no index, no new terms |
-| 5369 | Social Network Webbing Techniques - Eric Andersson.pdf | non-psychology: Liberating Structures business facilitation guide |
-| 5373 | Social Work Theories and Methods Overview  .pdf | non-psychology: social work theory/policy and sociology edited volume, no psychology terms |
-| 5385 | Solving Problems With Design Thinking Ten Stories of What Works by Jeanne Liedtka, Andrew King, Kevin Bennett.pdf | non-psychology / self-help (agent-judged) |
-| 5391 | Statistical Regression and Classification From Linear Models to Machine Learning - Norman Matloff.pdf | non-psychology / self-help (agent-judged) |
-| 5393 | Statistics for Data Scientists and Analysts - Statistical approach to data-driven decision making using Python - Pant, Dipendra;Mukhiya, Suresh Kumar; & Suresh Kumar Mukhiya.pdf | non-psychology / self-help (agent-judged) |
-| 5394 | Statistics for the Social Sciences - Dr. Russell T. Warne.pdf | non-psychology / self-help (agent-judged) |
-| 5395 | Statistics in Action.pdf | non-psychology / self-help (agent-judged) |
-| 5397 | Statistics, Data Analysis, and Decision Modeling (5th ed.) - James R. Evans.pdf | non-psychology / self-help (agent-judged) |
-| 5399 | Steigler - The Neganthropocene - Cover.indd.pdf | non-psychology / self-help (agent-judged) |
-| 5402 | Strategic Thinking in Complex Problem Solving - Arnaud Chevallier.pdf | non-psychology / self-help (agent-judged) |
-| 5404 | Stress Management Workshop Guide.pdf | non-psychology / self-help (agent-judged) |
-| 5407 | Structuring the Thesis - Matching Method, Paradigm, Theories and Findings - David Kember & Michael Corbett (eds.).pdf | non-psychology / self-help (agent-judged) |
-| 5421 | TA in Psychotherapy.pdf | non-psychology / self-help (agent-judged) |
-| 5422 | TEx (Talk on Excellence) for All Generation.pdf | non-psychology / self-help (agent-judged) |
-| 5424 | THE DYNAMICS OF PERSONALITY.pdf | non-psychology / self-help (agent-judged) |
-| 5425 | Taking Charge of Adult ADHD - Russell A. Barkley.pdf | non-psychology / self-help (agent-judged) |
-| 5426 | Taking the Fear Out of Data Analysis - Adamantios Diamantopoulos;Bodo B. Schlegelmilch;Georgios Halkias;.pdf | non-psychology / self-help (agent-judged) |
-| 5427 | Talk Like Ted - Carmine Gallo.pdf | non-psychology / self-help (agent-judged) |
-| 5431 | Team Building Activities Toolkit Club.pdf | non-psychology / self-help (agent-judged) |
-| 5433 | Team Leadership - Theories, Tools and Techniques - Drikus Kriek.pdf | non-psychology / self-help (agent-judged) |
-| 5435 | Test Theory - A Unified Treatment - McDonald, Roderick P.pdf | dup of Test Theory - A Unified Treatment - McDonald, Roderick P.pdf |
-| 5451 | The Analytic Attitude Roy Schaffer.pdf | non-psychology / self-help (agent-judged) |
-| 5464 | The Big Book Of Team Culture - Branislav Moga, Aleksandar Olic.pdf | non-psychology / self-help (agent-judged) |
-| 5466 | The Big Book of Conflict Resolution Games - Quick, Effective Activities to Improve Communication, Trust and Collaboration (Big Book Series) - Mary Scannell.pdf | non-psychology / self-help (agent-judged) |
-| 5472 | The Borderline Personality Disorder Workbook by Daniel J. Fox, PHD.pdf | non-psychology / self-help (agent-judged) |
-| 5476 | The Coaching Habit - Michael Bungay Stanier.pdf | non-psychology / self-help (agent-judged) |
-| 5482 | The Conflict of Interpretations Essays in - Paul Ricoeur  .pdf | non-psychology / self-help (agent-judged) |
-| 5486 | The Crisis Kit PDF.pdf | non-psychology / self-help (agent-judged) |
-| 5492 | The Deleuze and Guattari Dictionary - Genosko, Gary, Young, Eugene B.pdf | non-psychology / self-help (agent-judged) |
-| 5501 | The End of Phenomenology - Sparrow, Tom.pdf | non-psychology / self-help (agent-judged) |
-| 5502 | The Essential Husserl by Dann Welton  .pdf | non-psychology / self-help (agent-judged) |
-| 5504 | The Evidence-Based Practitioner.pdf | non-psychology / self-help (agent-judged) |
-| 5505 | The Evolution of Human Pair Bonding Friendship and Sexual Attraction 1st Edition Michael R Kauth - Sarah Carter.pdf | non-psychology / self-help (agent-judged) |
-| 5506 | The Experiential Learning Toolkit - Blending Practice with Concepts - Colin Beard.pdf | non-psychology / self-help (agent-judged) |
-| 5508 | The Facilitator's Toolkit- Tools, Techniques and Tips For Effective Facilitation.pdf | non-psychology / self-help (agent-judged) |
-| 5509 | The Feminist Philosophy Reader - Alison Bailey - Justin Phillip Jimenez.pdf | non-psychology / self-help (agent-judged) |
-| 5512 | The Flight into The Unconscious.pdf | non-psychology / self-help (agent-judged) |
-| 5513 | The Generic Qualitative Approach to a Dissertation in the Social Sciences; A Step by Step Guide - Sandra Kostere.pdf | non-psychology / self-help (agent-judged) |
-| 5515 | The Good Research Guide - For Small-scale Social Research Projects - Martyn Denscombe.pdf | non-psychology / self-help (agent-judged) |
-| 5527 | The Intersubjective Perspective by Robert D Stolorow, George E. Atwood, Bernard Brandchaft.pdf | dup of obert D Stolorow, George E. Atwood, Bernard Brandchaft  .pdf |
-| 5530 | The Lacan Tradition Lionel Bailly Ebook Testbank Solutions Instant Open Format  .pdf | junk text: only front matter readable, chapter pages are scrambled word salad, no index |
-| 5531 | The Leadership Skills Handbook - Jo Owen.pdf | not psychology: business leadership skills handbook (Jo Owen) |
-| 5532 | The Leadership Skills Handbook - Jo Owen;.pdf | not psychology: business leadership skills handbook (Jo Owen) |
-| 5540 | The Manager As A Coach.pdf | Not psychology: HR / management performance coaching |
-| 5542 | The Mental Toughness Handbook.pdf | Not psychology: popular self-help (mental toughness), no index |
-| 5545 | The Mindfulness Solution - Ronald D. Siegel.pdf | non-psychology / self-help (agent-judged) |
-| 5551 | The Overthinking In Relationships Fix - Toxic Thoughts That Can Destroy Your Relationship And How To Fix Them - Rodney Noble.pdf | non-psychology / self-help (agent-judged) |
-| 5555 | The Philosophy Book - Big Ideas Simply Explained - Will Buckingham.pdf | non-psychology / self-help (agent-judged) |
-| 5556 | The Philosophy of Existentialism - Gabriel Marcel.pdf | non-psychology / self-help (agent-judged) |
-| 5559 | The Pocket Occupational Therapist For Families of Children With Special Needs (Cara Koscinski) ( ).pdf | non-psychology / self-help (agent-judged) |
-| 5563 | The Practical Playbook III - Working Together to Improve Maternal Health - Dorothy Cilenti, Alisahah Jackson, Natalie D. Hernandez, Lindsey Yates, Sarah Verbiest, J. Lloyd Michener & Brian C. Castrucci (eds.).pdf | non-psychology / self-help (agent-judged) |
-| 5580 | The Red Book - C.G. Jung.pdf | non-psychology / self-help (agent-judged) |
-| 5584 | The Routledge Handbook of Social Epistemology - Fricker, Miranda(Editor).pdf | non-psychology / self-help (agent-judged) |
-| 5585 | The Routledge Handbook of Social Work Theory - Malcolm Payne.pdf | non-psychology / self-help (agent-judged) |
-| 5586 | The Routledge International Handbook of Global Therapeutic Cultures - Daniel Nehring.pdf | non-psychology / self-help (agent-judged) |
-| 5589 | The Search for Roots - Foreword - Lance Owens.pdf | non-psychology / self-help (agent-judged) |
-| 5590 | The Self-Esteem Regime - Clarissa Burt & Gary M. Krebs.pdf | non-psychology / self-help (agent-judged) |
-| 5591 | The Social Work Practicum, 8e - Cynthia L. Garthwait.pdf | non-psychology / self-help (agent-judged) |
-| 5597 | The Strengths Perspective in Social Work Practice (6th ed.) - Dennis Saleebey.pdf | non-psychology / self-help (agent-judged) |
-| 5598 | The Struggle Against Mourning  .docx | not a PDF (epub/other); convert later |
-| 5599 | The Systems Thinking Playbook - Exercises to Stretch and Build Learning and Systems Thinking Capabilities - Linda Booth Sweeney & Dennis Meadows.pdf | non-psychology / self-help (agent-judged) |
-| 5603 | The Theory of knowledge - classical and contemporary readings - Pojman, Louis P.pdf | non-psychology / self-help (agent-judged) |
-| 5619 | The Workshop Survival Guide - How to design and teach educational workshops that work every time - Rob Fitzpatrick & Devin Hunt.pdf | not psychology (workshop design/teaching guide); no files |
-| 5624 | The manager's coaching toolkit - fast and simple solutions for busy managers - Allamby, David.pdf | Not psychology: managerial coaching toolkit (business/HR) |
-| 5638 | Theory of Sampling and Sampling Practice Third Edition Francis R Pitard - Grace Robinson.pdf | non-psychology / self-help (agent-judged) |
-| 5643 | Thinking Strategically - The Competitive Edge in Business, Politics, and Everyday Life - Dixit, Avinash K. & Barry J. Nalebuff.pdf | non-psychology / self-help (agent-judged) |
-| 5644 | Thinking Teacher's Toolkit - Matthews, Ruth.,Lally, Jo.pdf | non-psychology / self-help (agent-judged) |
-| 5646 | Time Series for Data Science - Wayne A. Woodward.pdf | non-psychology / self-help (agent-judged) |
-| 5650 | Totality and Infinity - Emmanuel Levinas, translated by Alphonso Lingis.pdf | non-psychology / self-help (agent-judged) |
-| 5653 | Training of Trainers- Facilitation Skills Guide.pdf | non-psychology / self-help (agent-judged) |
-| 5656 | Transference and Countertransference A Review.pdf | non-psychology / self-help (agent-judged) |
-| 5657 | Transference and Countertransference.pdf | non-psychology / self-help (agent-judged) |
-| 5668 | Trauma-Informed Approach Handbook  .pdf | non-psychology / self-help (agent-judged) |
-| 5683 | Tuckman Print.indb.pdf | non-psychology / self-help (agent-judged) |
-| 5685 | US Letter ANXIETY n - Kristi cronan.pdf | non-psychology / self-help (agent-judged) |
-| 5686 | Ultimate Team Management Playbook.pdf | non-psychology / self-help (agent-judged) |
-| 5688 | Understand Statistics.pdf | non-psychology / self-help (agent-judged) |
-| 5694 | Understanding Emotional Intelligence  .pdf | non-psychology / self-help (agent-judged) |
-| 5701 | Understanding Phenomenology - Cerbone, David R.(Author).pdf | non-psychology / self-help (agent-judged) |
-| 5703 | Understanding Research Methods.pdf | non-psychology / self-help (agent-judged) |
-| 5704 | Understanding Research Methods; An Overview of the Essentials; 11 - Newhart Michelle.pdf | non-psychology / self-help (agent-judged) |
-| 5714 | Unfuk Yourself, - Gary John Bishop.pdf | non-psychology / self-help (agent-judged) |
-| 5720 | Usage to User Interface Collaboratively designing and testing great UI - Jeff Patton.pdf | non-psychology / self-help (agent-judged) |
-| 5730 | WSG Trailer.pdf | non-psychology / self-help (agent-judged) |
-| 5739 | Wise Leadership; A Toolbox for Sustainable Success - Eric H. Kessler.pdf | non-psychology / self-help (agent-judged) |
-| 5759 | Zizek The Indivisible Remainder On Schelling and Related Matters.pdf | non-psychology / self-help (agent-judged) |
-| 5763 | downmagaz.net - downmagaz.net.pdf | non-psychology / self-help (agent-judged) |
-| 5764 | hf_20261005_104151_ae142405-6acf-44eb-a8e3-29d7f2467e80.png | not a PDF (epub/other); convert later |
-| 5765 | hf_20261005_104210_6afe3f89-a51a-4f5f-8d91-0de52f7b9549.png | not a PDF (epub/other); convert later |
-| 5766 | hf_20261005_110439_108982ed-7d63-4685-9b68-03b4d847ae86.png | not a PDF (epub/other); convert later |
-| 5767 | hf_20261005_112311_533a5fc7-8c1d-4948-bbda-5d4a3ca893a5.png | not a PDF (epub/other); convert later |
-| 5768 | online_viewer_net.html | not a PDF (epub/other); convert later |
-| 5771 | the way of the dream (1987).pdf | dup of ../OCTOBER/The Way of The Dream (1987)  .pdf |
-
-### Under 30 pages (leaflet / worksheet / article) (896)
-
-| Order | Book | Note |
-|---|---|---|
-| 11 | Fun Activities Catalogue_Centre for Clinical Interventions.pdf | under 30 pages (leaflet/worksheet/article) |
-| 90 | What is ACT?_Russ Harris.pdf | under 30 pages (leaflet/worksheet/article) |
-| 100 | اضطراب الوسواس القهري - 1994 (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 101 | اضطرابات الهلع (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 106 | الإدمان السلوكي_ندى الشمري.pdf | under 30 pages (leaflet/worksheet/article) |
-| 117 | العلاج بالتقبل والالتزام (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 122 | القلق الاجتماعي الرهاب_[R M].pdf | under 30 pages (leaflet/worksheet/article) |
-| 123 | القيادة والصحة العقلية للموظفين (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 125 | الهستيريا - تعريف الهستيريا (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 126 | الوسواس القهرى_[ILYES BELBALI].pdf | under 30 pages (leaflet/worksheet/article) |
-| 130 | ترجمة نتائج الدراسات الاجنبيه_ﻛﻣﺎ.pdf | under 30 pages (leaflet/worksheet/article) |
-| 144 | مشكلة الدراسة، الاهمية، الاهداف - 2020 (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 151 | مفتاح تصحيح المقاييس الاكلينيكية - اختبار منيسوتا المتعدد الأوجه للشخصية (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 164 | إستراتيجية المحيط الأزرق - كيف تخلق مساحة سوقية لا نزاع عليها وتجعل المنافسة عديمة الأهمية_دبليو. تشان كيم_رينيه موبورن.pdf | under 30 pages (leaflet/worksheet/article) |
-| 183 | دراسة الحالة_محمد عادل - [LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
-| 194 | دور العلاج النسقي البنيوي الأسري في تحسين التواصل داخل الأسرة_بندوبة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 212 | فعالية بعض فنيات العلاج المعرفي السلوكي - إعادة البناء المعرفي (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 227 | متلازمة الاحتراق المهني النفسي - ما هي؟ وهل تعني أنك محترق؟ (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 232 | مدى فعالية العلاج العقلاني الانفعالي في التخفيف من قلق الانزعاج (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 238 | مقاييس فى الموارد البشرية - 2022 (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 239 | مقياس استكشاف العاطفة_عبدالعزيز الجمعان.pdf | under 30 pages (leaflet/worksheet/article) |
-| 240 | مقياس الاتجاهات - تصميم مقياس اتجاهات المرأة نحو تعلم العلوم - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
-| 248 | مقياس الذكاء الوجداني لبار وجيمس باركر - 2015.pdf | under 30 pages (leaflet/worksheet/article) |
-| 249 | مقياس المرونة النفسية - كما هو الحال لدى البالغين_رياض العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 250 | مقياس إدراك الانفعالات - كراسة التعليمات_سولاس ماريام دادو.pdf | under 30 pages (leaflet/worksheet/article) |
-| 253 | مقياس كولومبيا لتقييم مخاطر الانتحار ([C-SSRS])_[Posner]_[Brent]_[Lucas].pdf | under 30 pages (leaflet/worksheet/article) |
-| 255 | ملزمة المراجعة النهائية - [my version]_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
-| 256 | ملزمة المراجعة النهائية_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
-| 264 | نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى)_[Ayman Fathey].pdf | under 30 pages (leaflet/worksheet/article) |
-| 267 | [education03920] قياس الشخصية الحدية - [ahmed] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 270 | Am I at risk for burnout_EN [AODA] - Workplace Strategies for Mental Health.pdf | under 30 pages (leaflet/worksheet/article) |
-| 271 | Anxiety Sensitivity Index 3 (ASI-3)with scoring - Taylor (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 272 | Anxiety Sensitivity Index Scoring Sheet - Taylor - 2007.pdf | under 30 pages (leaflet/worksheet/article) |
-| 275 | asa-27 with scoring - Manicavasagar - 2012.pdf | under 30 pages (leaflet/worksheet/article) |
-| 276 | ASI3 - Alexander J. Shackman (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 277 | Assessing your Current Feedback Skills - Laurie Cozart - 2019.pdf | under 30 pages (leaflet/worksheet/article) |
-| 282 | CBT for inner child (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 289 | Cognitive-Distortions - MSLAPRO (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 290 | conflict-management-formative-questionnaire-technical - Monroe (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 291 | coping skills - Waseem Ullah (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 293 | Crucial-Conversations-for-Mastering-Dialogue - how quickly (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 295 | DAS-SF1 - Sarah Anne Frankel (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 303 | employee-engagement-survey-level-1 - this organization.pdf | under 30 pages (leaflet/worksheet/article) |
-| 306 | Filling in the blank (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 309 | Healing of the Memories - lbarlow - 1982.pdf | under 30 pages (leaflet/worksheet/article) |
-| 311 | Healing through Expression How the Arts can be a Tool for Wellbeing - giving an added sense of - 2019 - Vol 46.pdf | under 30 pages (leaflet/worksheet/article) |
-| 320 | OCAI Assessment - Kennedy Muthama Mutisya.pdf | under 30 pages (leaflet/worksheet/article) |
-| 321 | OCAI Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
-| 322 | Organizational Culture Assessment Instrument (OCAI) - llipper - 2000.pdf | under 30 pages (leaflet/worksheet/article) |
-| 323 | Organizational Culture Assessment Instrument (OCAI) explained - Julian Hammond (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 324 | Organizational Culture ocai - leaders - 2007 - Vol 4.pdf | under 30 pages (leaflet/worksheet/article) |
-| 326 | Psychological Safety Climate Effect on Employee Performance Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
-| 327 | Psychological Safety Survey Template - Employment Hero Pty Ltd AB - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 330 | Psychology-and-Pain - ericv - 2011.pdf | under 30 pages (leaflet/worksheet/article) |
-| 331 | Quickstart Guide to Anxiety (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 332 | Resilience Assessment Questionnaire (RAQ) - Derek Mowbray (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 335 | RFP-NSTI Festival Photo Cinematograpgy - Conor Loughran - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 336 | SAFETY CULTURE SURVEY ( important) - Eula Hendricks (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 339 | self-care-worksheet-pr - Ellen Kelley Self care mad (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 341 | SMART goals framework (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 342 | solution focused narrative therapy (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 343 | State Shame and Guilt Scale (SSGS) (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 344 | Stress management and Well-Being (115 KB) - dir aca (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 345 | stress test (life change )+ scoring - SONY USER (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 346 | Team effectiveness questionnaire - Paul (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 351 | the effect of work stress on mental health the case of sfbt company - LABO - 2023 - Vol 09.pdf | under 30 pages (leaflet/worksheet/article) |
-| 354 | The Montgomery-Åsberg Depression Rating Scale (MADRS) - spjtnee (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 356 | The Survey Measure of Psychological Safety and Its - Natsu Sasaki - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 358 | the-hypomanic-personality-scale-a-measure-of-personality-and-or-bipolar-symptoms - items capturing hypomanic - 2013.pdf | under 30 pages (leaflet/worksheet/article) |
-| 363 | Young-Schema-Questionnaire-L3 - Jeffrey Young (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 368 | استراتيجية العلاج المعرفي السلوكي لمحاولي الانتحار عن طريق تصحيح - جامعة محمد لمين دباغين - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 369 | اسس العلاج الاسري-محول-1 - [Dr.Mansour] - 2019.pdf | under 30 pages (leaflet/worksheet/article) |
-| 371 | اضطرابات التعلق مقاربة نفسية عيادية - زروالي لطيفة - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 375 | الاحتراق النفسي لدى الممرضين العاملين بمصالح مكافحة السرطان - روندا بايرن (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 383 | الاكتئاب1 - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
-| 387 | الانماط السلوكية - [niosh] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 408 | الصدمة النفسية في الدليل التشخيصي - ينظر إلى هذا الدليل (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 418 | العلاج السلوكي الجدلي لاضطراب الشخصية الحدية - [client] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 421 | العلاج المتمركز حول الحل (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 422 | العلاج المتمركز حول العميل عند المطلقات pdf - [Russell] - 1992 - [Vol 30].pdf | under 30 pages (leaflet/worksheet/article) |
-| 425 | العلاج المعرفي السلوكي الإيجابي الموجة الرابعة من العلاجات المعرفية - علم النفس الإيجابي - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 434 | الفصام - [hala] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 442 | المراجعة النهائية - [LAZER] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 454 | أثر برنامج مستند إلى العلاج المعرفي السلوكي على خفض مستوى القلق - [soulaf] - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 472 | 3 Positive Psychology exercises_PositivePsychology.com.pdf | under 30 pages (leaflet/worksheet/article) |
-| 475 | Creativity & Positivity Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
-| 476 | Morality & Work Ethics Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
-| 477 | Sociability & Extroversion Psychological Assessment_Mark Alfons.pdf | under 30 pages (leaflet/worksheet/article) |
-| 481 | A Study on How Psychological Capital, Social Capital, Workplace Wellbeing, and Employee Engagement Relate to Task Performance_Nasser Saad Al Kahtani_Sulphey M. M.pdf | under 30 pages (leaflet/worksheet/article) |
-| 483 | Ashley Stalwick Executive Book Review EADM 826_Ashley Stalwick.pdf | under 30 pages (leaflet/worksheet/article) |
-| 489 | Conflict Management Styles Assessment_Jennifer A Brussow.pdf | under 30 pages (leaflet/worksheet/article) |
-| 493 | Data Guide for the Thomas-Kilmann Conflict Mode Instrument TKI - CPP Inc - 2006.pdf | under 30 pages (leaflet/worksheet/article) |
-| 494 | DBS Business Review_Joan Colvin.pdf | under 30 pages (leaflet/worksheet/article) |
-| 496 | Differential Attrition and Engagement in RCTs of Occupational Mental Health Interventions In-Person and Online_de Miquel C et al.pdf | under 30 pages (leaflet/worksheet/article) |
-| 497 | Evaluating Organizational Guidelines for Enhancing Psychological Well-Being, Safety, and Performance in Technology Integration_Federico Fraboni_Hannah Brendel_Luca Pietrantoni.pdf | under 30 pages (leaflet/worksheet/article) |
-| 499 | Frontmatter_dhivya.pdf | under 30 pages (leaflet/worksheet/article) |
-| 501 | Has Management Studies Lost Its Way? Ideas for More Imaginative and Innovative Research (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 503 | International J. Soc. Sci. & Education_Dilek.pdf | under 30 pages (leaflet/worksheet/article) |
-| 515 | Running head- Openness to experience and job search behavior_Dragos Iliescu.pdf | under 30 pages (leaflet/worksheet/article) |
-| 517 | The presence and potential impact of psychological safety in the healthcare setting- an evidence synthesis_K. E. Grailey.pdf | under 30 pages (leaflet/worksheet/article) |
-| 519 | The Relationships Between Traditional Selection Assessments and Workplace Performance Criteria Specificity- A Comparative Meta-Analysis_Celine Rojon, Almuth McDowall, Mark N. K. Saunders.pdf | under 30 pages (leaflet/worksheet/article) |
-| 521 | The validity of assessment centres for the prediction of supervisory performance ratings- A meta-analysis_Eran Hermelin_Filip Lievens_Ivan T. Robertson.pdf | under 30 pages (leaflet/worksheet/article) |
-| 524 | Методи оцінки персоналу і їх вплив на ефективність діяльності організаційних систем - Гончаренко Оксана Григорівна - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 545 | Global Business Review Impact of Follower Personality and Organizational Structure on Transformational_Organizational Structure on Transformational Leadership.pdf | under 30 pages (leaflet/worksheet/article) |
-| 550 | Holistic healing – Sujok Therapy_Shobha Mathur.pdf | under 30 pages (leaflet/worksheet/article) |
-| 613 | THE COUNSELING PSYCHOLOGIST Volume 33_Practice-Science Integration.pdf | under 30 pages (leaflet/worksheet/article) |
-| 617 | Young Schema Questionnaire – short version (2005)_Graham.pdf | under 30 pages (leaflet/worksheet/article) |
-| 651 | برنامج القبول والالتزام للتعامل مع الأزمات_روس هاريس.pdf | under 30 pages (leaflet/worksheet/article) |
-| 659 | اضطرابات الاكل - (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 669 | الإسترخاء علاج نفسي - (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 674 | الجداول ونتائج الدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 678 | السيرة الذاتية للمتحدثين.pdf | under 30 pages (leaflet/worksheet/article) |
-| 680 | الصحة النفسية للحامل ٠٠٠٠.pdf | under 30 pages (leaflet/worksheet/article) |
-| 681 | الصراعات النفسية الاجتماعية وعلاقتها بظهور السلوك العدواني لدى المراهقدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 683 | العلاج السلوكي الجدلي DBT - رياض نايل العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 688 | العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 689 | العلاج النفسي الإيجابي - عبد الستار إبراهيم (2011).pdf | under 30 pages (leaflet/worksheet/article) |
-| 715 | جدول رصد الأفكار الذاتية السلبية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 792 | يرهقلا ساوسولا بارطضلا جلاعلا ةطخ جذومن (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 832 | Encyclopedia of Cognitive Behavior Therapy_Arthur Freeman_Stephanie H. Felgoise_Arthur M. Nezu_Christine M. Nezu_Mark A. Reinecke.pdf | under 30 pages (leaflet/worksheet/article) |
-| 967 | Indian Journal of Science and Technology, Vol 7(7), 955–959, July 2014 ISSN (Online) - 0974-5645.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1034 | ACFrOgA3CsoHngaL6rC1z1BMBW61U7DRg-XpgTp-DpuEG3DidPICO5YCM_3evxHS65WzcnhoKLeiJ59f8ZIDf1sS7YYoUXrf8cf9gpOI4fPvHs3Hqa5NH4vnf58iprs_gwashington.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1038 | Autism Spectrum Quotient (AQ) Google Docs.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1041 | Borderline.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1043 | Challenging Thoughts (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 1053 | Experiential Learning in Industrial-Organizational Psychology- A Case Study - 2012 - Vol 15.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1076 | narrative-therapy-tree-of-life-project.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1089 | Ritvo Autism Asperger Diagnostic Scale – Revised (RAADS-R) Google Docs.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1091 | self-forgiveness-self-acceptance-worksheet-pdf-pr_e0353bf61db289bff9711b9f6d4926a7.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1112 | دراسة حالة علاج سلوكي معرفي لحالة اكتئاب نفسي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 1129 | اختبار الذكاءات المتعددة - رمضان عبدالرحمن حسن - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2001 | SCID II (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2002 | SCID II.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2003 | [cbt]للتشوهات المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2004 | [cues-triggers] قائمة المحفزات (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2006 | cues-triggers قائمة المحفزات.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2011 | اعادة الهيكلة المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2012 | اعادة الهيكلة المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2013 | اعادة هيكلة البناء المعرفي - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2014 | اعادة هيكلة البناء المعرفي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2036 | التشويهات المعرفية التي قد نفعلهاعند مرورنا بخبرة مكدرة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2042 | العقد العلاجي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2063 | أساليب التقييم نفسياً.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2065 | تدعيم الثقة بالنفس.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2070 | تقر ير أحمد عبد المنصف SCID.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2071 | تقر ير أحمد عبد المنصف [SCID] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2077 | عقد مدرب متعاون.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2096 | مقياس تايلور - مصطفى فهمي - الدكتور مصطفى فهمي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2099 | مواجهة التشوهات المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2100 | هيكلة المعتقدات الاساسية - [Vol 7].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2101 | هيكلة المعتقدات الاساسية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2215 | الاساليب الوالديه و اساليب الهويه و التكيف الاكاديمي كمتنبئات بالكفاءه الذاتيه الاكاديميه .pdf | under 30 pages (leaflet/worksheet/article) |
-| 2219 | مقياس القوة والصعوبات للمشاكل النفسية للأطفال من 14 - 16 سنة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2220 | مقياس المزاج والمشاعر للأطفال.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2222 | 5.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2237 | 2025__2025__EM-IJOA200069 736..754.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2238 | 2025__2025__EMERALD_CDI_CDI603808 33..47.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2239 | 2025__2025__PR-05-2019-0281_proof 284..298.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2240 | 2025__Industry averages refernces __papers__277702 158..171.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2241 | 2025__Industry averages refernces __papers__EM-IJOA210002 1350..1370.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2242 | 2025__Industry averages refernces __papers__EM-JKMJ180146 90..109.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2243 | 2025__Industry averages refernces __papers__EM-TPMJ180036 120..137.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2244 | 2025__Industry averages refernces __papers__EM-TPMJ230024 1..22.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2245 | 2025__Industry averages refernces __papers__Emerald_IJPPM_IJPPM582902 792..810.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2246 | 2025__Industry averages refernces __papers__JMB-05-2022-0028_proof 1..15.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2247 | 2025__Industry averages refernces __papers__K-03-2022-0348_proof 6251..6278.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2248 | 2025__Industry averages refernces __papers__doi-10.1016-j.hrmr.2007.07.004.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2249 | 2025__Industry averages refernces __papers__doi-10.1016-j.ijproman.2006.04.003.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2250 | 2025__Industry averages refernces __papers__doi-10.1016-j.jenvp.2005.05.002.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2251 | 2025__Industry averages refernces __papers__doi-10.1016-j.sbspro.2011.10.001_Ali Rezaii Sharif.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2301 | generic__Generic 9__(cid-3)(cid-929)(cid-1020)(cid-955)(cid-1017)(cid-909)(cid-3)(cid-917)(cid-910)(cid-1012)(cid-991)(cid-909)(cid-1005)(cid-3)(cid-970)(cid-983)(cid-909)(cid-1006)(cid-991)(cid-909)_Sociological Research.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2305 | generic__Generic 9__(cid-981)ن ينطب(cid-910)إذا ك (cid-910)م (cid-911)أج(cid-1005) ال(cid-901)اقرأ كل س (cid-916)(cid-992)من األسئ (cid-916)ع(cid-1005)ي مجم(cid-992)ي (cid-910)فيم.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2333 | 2025__2025__DOCUMENT RESUME.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2376 | 2024__2024-2__Microsoft Word - ASI.doc.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2377 | generic__Generic 3__Microsoft Word - Schizophrenia Research,Vinogradov,112807.doc_Tom Thomas.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2378 | generic__Generic 5__Microsoft Word - 05.doc_مركز دراسات الموصل.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2387 | generic__Generic 7__Microsoft Word - 'D9D', 'DE91AJ_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2388 | generic__Generic 7__Microsoft Word - 'D9D', ('DB(HD H 'D'D2'E D9D', 'D6-H7 'DFA3J)_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2390 | generic__Generic 7__Microsoft Word - 4إدمان الأطفال والمراهقين على الانترنت وعلاقته بالانحراف_Haider Ali.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2393 | generic__Generic 7__Microsoft Word - Arabic_Personality25208_Bretto.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2396 | generic__Generic 7__Microsoft Word - Document1_bcady.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2397 | generic__Generic 7__Microsoft Word - E-'61) 'D9'D, 'D,47'DJ_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2398 | generic__Generic 7__Microsoft Word - E-'61) -HD 'D9D', 'D,E'9J_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2399 | generic__Generic 7__Microsoft Word - E-'61) -HD BFJ) Debriefing_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2400 | generic__Generic 7__Microsoft Word - Nouveau Document Microsoft Office Word _3_billa.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2401 | generic__Generic 7__Microsoft Word - Nouveau Document Microsoft Office Word_billa.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2403 | generic__Generic 7__Microsoft Word - ederab.doc.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2405 | generic__Generic 7__Microsoft Word - Ø¯Ù‹Ø±-Ø§Ù—Ø£Ø®ØµØ§Ø¦Ù−-Ù†Ù−-Ø§Ù—Ø¹Ù—Ø§Ø¬-Ø§Ù—Ù–Ø¹Ø±Ù†Ù−-Ø§Ù—Ø³Ù—Ù‹Ù…Ù−_billa.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2418 | generic__Generic 9__Microsoft Word - 1369-13_NSERIES.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2420 | generic__Generic 9__Microsoft Word - 2_raja'a.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2423 | generic__Generic 9__Microsoft Word - 6.doc_Ikhlas.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2424 | generic__Generic 9__Microsoft Word - Arabic_Schizophrenia25208_Bretto.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2426 | generic__Generic 9__Microsoft Word - Nouveau Document Microsoft Office Word_billa.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2428 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø¯Ø¬ ØªÙ‡Ø±Ù−Ø± -2_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2429 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø°Ø¬ ØªÙ‡Ø±Ù−Ø± ÙƒÙ†Ø³ - 4_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2440 | untouched__مقاييس نفسيه- one drive__Microsoft Word - 5.doc.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2514 | Report_PDF - lab result 1.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2515 | Report_PDF - lab result 2.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2516 | Report_PDF - lab result 3.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2517 | Strengths and Weaknesses (1).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2518 | Strong Interest Inventory Career Report.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2519 | Strong Interest Inventory and MBTI Career Report.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2520 | comments-on-video (1).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2521 | comments-on-video.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2612 | 2024__2024-2__DETAILED REPORT TEMPLATE - Owner.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2614 | 2024__2024-2__report draft 1 - Mina Maher.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2618 | generic__Generic 5__silent shutter invoices ( updated 13-1-2021) invoice added with peter.xlsx.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2624 | 1127-005-002-010 - العزاوى، أنور قاسم.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2626 | 7 - Savvas Learning Company LL.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2629 | Pearson School Starter Template CS6 - Kim Ortell.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2630 | Rogue wave vocabulary.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2632 | Russell Peters TECH Rider - INTL.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2665 | g7 q1 - ندى خالد سليمان عثمان مراد.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2670 | revision g7 q1 - hebakg.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2671 | science grade 7 - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2689 | rogue wave questions - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2702 | german Sheet 1 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2703 | german sheet 3 - ElZahar.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2704 | german sheet 4 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2705 | german sheet 5 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2706 | german sheet 6 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2707 | german sheet 7 - ElZahar.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2708 | sheet 2 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2709 | 07le 03 pgp agreesubjectverb - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2710 | 07le 03 pgp interprepphrase - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2718 | G7 RS Q2 - FINAL EDITION.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2724 | grade 7 revision - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2738 | Milkana Cheesium Video Script-FINAL - Microsoft Office User.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2739 | elite school invoice.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2744 | اهمية العلاج بالفن التشكيلي - كمية التصاميم والفنون الت.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2748 | سكيما ثيرابى - DELL-PC.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2765 | G7 sheet mainpoints.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2767 | 07le 03 pgp adverbs - adding.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2768 | 07le 03 pgp conjunctinterject - an exclamation point. exam.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2769 | 07le 03 pgp helpingverb - Winslow Homer..pdf | under 30 pages (leaflet/worksheet/article) |
 | 2770 | 07le 03 pgp linkingverb - each linking verb. ex..pdf | under 30 pages (leaflet/worksheet/article) |
 | 2771 | 07le 03 pgp verb - writing trans. for transit.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2772 | 07le_03_pgp_linkingverb.docx | not a PDF (epub/other); convert later |
 | 2773 | G7 Q3 RS - ROOM039.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2775 | g7 rs q3 answers - ROOM039.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2776 | Mina Moheb 's home.bak | not a PDF (epub/other); convert later |
+| 2777 | Mina Moheb 's home.dwg | not a PDF (epub/other); convert later |
 | 2780 | 1. Woche - Silvia.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2781 | 2. Woche - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2783 | Deutsch - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3167,8 +2642,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2796 | MGES NR L02 Quiz AK - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2797 | MGES NR L03 Quiz - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2798 | MGES NR L03 Quiz AK - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2800 | WhatsApp Image 2024-03-26 at 14.26.35_e3bdfa0c.jpg | not a PDF (epub/other); convert later |
 | 2801 | grade 7 revision - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2808 | christian religion-second term- 1st prep - vip.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2809 | What Does the Bible Say About M.azw3 | not a PDF (epub/other); convert later |
+| 2810 | What Does the Bible Say About Marriage 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage - Lilliet Garrison - 2016.mobi | not a PDF (epub/other); convert later |
+| 2811 | What Does the Bible Say About Marriage?- 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage_Lilliet Garrison.epub | not a PDF (epub/other); convert later |
 | 2812 | 34 -09 ص ص 2020- ةنسلا 01-ددعلا 11-دلجملا [FATI].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2815 | اختبار MBTI.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2816 | اختبار تفهم الموضوع C.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3179,19 +2658,26 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2821 | اصلاح اخطاء التفكير.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2822 | اعداد القادة 13.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2824 | الامراض النفسية والعقلية [للقراءة فقط].pdf | under 30 pages (leaflet/worksheet/article) |
+| 2825 | الانماط النفسية (1).pdf | dup of final (same name) |
 | 2827 | الإرشاد النفسيّ.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2829 | الحيل الدفاعيه.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2830 | الخطة العلاجية لحالة البرود الجنسى.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2832 | الشخصية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2833 | الشخصيه 1.pdf | dup of final (same name) |
+| 2834 | الشريحة 1.pdf | dup of final (same name) |
+| 2837 | العلاج المعرفي(2).pdf | dup of final (same name) |
 | 2839 | المحاضرة الثانية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2841 | المراجعة النهائية.pdf | dup of final (same bytes size): المراجعة النهائية - [LAZER] (2).pdf |
 | 2844 | اوت لاين منحه تدريب وتطوير الشباب 4Career.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2846 | أخطاء التفكير ( التشوه المعرفي ).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2848 | إدارة الضغوط ورعاية الذات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2849 | تحديث للبيانات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2850 | تنويه بتجديد التعاقد.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2851 | توكيد الذات - عبد الستار إبراهيم.pdf | dup of final (same bytes size): سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العل |
 | 2855 | د.سعيد جمال.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2856 | دبلومة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2857 | دراسة الحالة الأسرية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2858 | دراسة الحالة.pdf | dup of final (same bytes size): دراسة الحالة_محمد عادل - [LAZER].pdf |
 | 2859 | دراسة حالة - التات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2860 | ده ظهورك.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2861 | رسم الاُسرة المتحركة.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3199,6 +2685,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2863 | سجل تجاري.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2864 | سيكولوجية الصراع النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2865 | شريف فكرى.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2867 | طحالب 360.pdf | dup of final (same name) |
 | 2868 | عقد تأسيس.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2869 | علم النفس الايجابي الوقاية الايجابية و العلاج النفسي الايجابي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2870 | علم النفس الجنائي.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3208,33 +2695,62 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2874 | كشف الحضور دبلومة إعداد القادة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2875 | كيفية وضع خطة علاجية للأمراض النفسية والعقلية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2876 | م.ع مشروع البرنامج الزمني 1.3.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2877 | ماﺰﺘﻟﻻاو لﻮﺒﻘﻟﺎﺑ جﻼﻌﻟا ﻞﻤﻋ قاروأ (2).pdf | dup of final (same name) |
 | 2879 | محاضرة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2883 | مستندات-الختم-1 (2).pdf | dup of final (same name) |
 | 2885 | مفهوم وأسس الصحه النفسية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2886 | مكتبة نور العلاج السلوكى للطفل اساليبه ونماذج من حالاته 2.pdf | dup of final (same name) |
+| 2887 | ملزمة المراجعة النهائية.pdf | dup of final (same bytes size): ملزمة المراجعة النهائية_[LAZER].pdf |
+| 2891 | نتيجة برنامج العلاج المعرفي السلوكى.pdf | dup of final (same bytes size): نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى) |
+| 2892 | نـيمابودــلا ةــمأ (2).pdf | dup of final (same name) |
 | 2893 | نموذج دراسة الحالة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2896 | مقياس المرونة النفسية 03.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2897 | مقياس الوسواس القهري.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2898 | مقياس تقدير الذات لروسن بيرج (2).docx | dup of final (same name) |
+| 2899 | مقياس توكيد الذات لراتوس (2).docx | dup of final (same name) |
 | 2900 | مقياس دافيدسون.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2901 | مقياس كرب ما بعدالصدمة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2902 | ARMSTRONG'S (2).pdf | non-psychology / self-help (agent-judged) |
+| 2903 | Aging, Job Satisfaction, and Job Performance - Olivia S. Mitchell - Phillip B. Levine - 1990.pdf | non-psychology / self-help (agent-judged) |
+| 2904 | Does Low GPA influence Job Performance Windows User.docx | not a PDF (epub/other); convert later |
 | 2905 | Effect of Innovation Agility and Strategic Management Agility on Organizational Agility in Hospitality Industry of Thailand_Ittipoom Promma_Yothin Sawangdee.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2906 | Emotional Agility Smita Rao.docx | not a PDF (epub/other); convert later |
 | 2908 | European Journal of Psychological Research Vol. 7 No. 2, 2020 Muhammad Asif - Asif, M.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2909 | Global Entrepreneurship_any information storage_retrieval system without explicit written permission from the World Economic Forum USA_the respective authors.pdf | non-psychology / self-help (agent-judged) |
+| 2910 | Gov. Pack Road, Baguio City 2600 (2).pdf | non-psychology / self-help (agent-judged) |
+| 2911 | HTA 101 INTRODUCTION TO HEALTH TECHNOLOGY ASSESSMENT Clifford Goodman - Goodman, C.pdf | non-psychology / self-help (agent-judged) |
 | 2912 | INTERNATIONAL JOURNAL OF RESEARCH IN BUSINESS AND SOCIAL SCIENCE 13(5) (2024) 366-376_Umit Hacioglu (2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2913 | Impact of the Conscientiousness as Personality Trait on both Job and Organizational Performance_Shazia Hassan_Naveed Akhtar_Ayse Kucuk Yilmaz.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2914 | Leadership, personality, job satisfaction and job performance - Alexandru Mihalcea - 2014.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2915 | Migration and the Labour Market in Asia OECD OCDE - OCDE, O.pdf | non-psychology / self-help (agent-judged) |
 | 2916 | Personality, personnel selection and job performance Dimitri.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2917 | Pertanika J. Soc. Sci. & Hum. 19 (S)- 139 - 145 (2011) © Universiti Putra Malaysia Press (2011).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2918 | Procedia - Social and Behavioral Sciences 33 (2012) 612 – 616 (2012).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2919 | Promoting Access to Medical (2).pdf | non-psychology / self-help (agent-judged) |
 | 2920 | Review of Integrative Business and Economics Research, Vol. 9, Issue 3 133_Samad (2005)'s claim that employees who are committed have better work (2005).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2921 | Running head- LEADER BEHAVIORAL INTEGRITY FOR SAFETY 1 (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2922 | Securitate Psihologica Versus Siguranta Psihologica - Sergiu Sanduleac (2022).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2924 | The Effect of Hispanic Ethnicity on the Leadership Process Administrator.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2925 | View metadata, citation and similar papers at core.ac.uk brought to you by CORE (2005).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2926 | World Bank Document World Bank Group - Group, W. B.pdf | non-psychology / self-help (agent-judged) |
 | 2927 | zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 2928 | Motivating_and_Job_Performance.pptx | not a PDF (epub/other); convert later |
+| 2930 | Love & Will_Rollo May.epub | not a PDF (epub/other); convert later |
+| 2931 | The Courage to Create - Rollo May - 1994.mobi | not a PDF (epub/other); convert later |
+| 2932 | The Courage to Create_Rollo May.epub | not a PDF (epub/other); convert later |
+| 2933 | The Cry for Myth.epub | not a PDF (epub/other); convert later |
 | 2934 | ) 2023 ويام ددع ( نوعبرلااو عبارلا ددعلا ةلوفطلا ةلجم free comp.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2935 | Job Success for Persons With Developmental Disabilities David B. Wiegan - Wiegan, David B.pdf | non-psychology / self-help (agent-judged) |
 | 2936 | Making Sense (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2939 | اختبار طيف التوحد للطفولة كاست - بلال أحمد عودة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2941 | اوتيزم دليل التعامل مع حالات التوحد (2).pdf | dup of final (same name) |
 | 2942 | ةيلوفطلا ةساكتنلااو ةددحملا ريغ تابارطضلااو رجربسا و تيرو دحوتلا نيب قرفلا [gigabyte].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2943 | قائمة تقدير السلوك لمتلازمة أسبرجر - بلال أحمد عودة (2005).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2944 | متلازمة أسبرجر الأعراض التشخيص والعلاج.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2945 | Cognitive-behavioral group therapy for social phobia - basic.djvu | not a PDF (epub/other); convert later |
+| 2946 | Examining Social Identities and Diversity Issues in Group Therapy; Knocking at the Boundaries; First Edition_Michele D. Ribeiro.epub | not a PDF (epub/other); convert later |
+| 2947 | Group Therapy_B. B. Easton.epub | not a PDF (epub/other); convert later |
+| 2948 | Learning ACT for Group Treatment_Darrah Westrup_M. Joann Wright.epub | not a PDF (epub/other); convert later |
 | 2949 | (Approximately) 100 'Go To' Texts for Biblical Counseling [date unknown] [original filename 'Key Bible Verses for Counseling'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2950 | --.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2952 | 037PP-02PlantsSouthAfrica-CIE27thSessionVolume1P-2pp1-12.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3250,6 +2766,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2964 | A Comprehensive Meta-Analysis on the Efficacy of Emotionally Focused Couple Therapy - Spengler, Paul M., Lee, Nicholas A., Wiebe, Stephanie A., et al. (2024) (Couple and Family Psychology, Vol. 13, No. 2) (2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2966 | A Review of Intervention Approaches in Marital Conflicts - Salehi, Fariba, Pirani, Zabih & Heydari, Hasan (2025) (KMAN Counseling & Psychology Nexus, Vol. 3) (2025).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2967 | ACBC Approved Reading List for Certification (rev. 2022) [reading list, not a book] - Walsh, Amber.pdf | under 30 pages (leaflet/worksheet/article) |
+| 2968 | Adlerian Therapy from a Christian Perspective [student evaluation paper, date unknown] [original filename 'Christian Insights on Adlerian Therapy'].doc | not a PDF (epub/other); convert later |
 | 2969 | Ahmed-S.-Foly.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2970 | Analyzing-My-Way-of-Grieving-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2973 | Application form 2019-2020.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3278,6 +2795,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3002 | Comprehensive Christian Counseling Courses (St. Stephen Harding Theological College and Seminary) [course catalog, date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3003 | Confident to Counsel - Scripture's Sufficiency in Christian Counseling - Waymeyer, Matt [pastoral resident paper, Grace Community Church] [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3006 | Counseling Methods and Stages Overview [date unknown] - Ortiz, F.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3007 | Counselling Goals and Stages - Jaiswal, Meghna [student paper, University of Delhi] [date unknown] [original filename 'Key Goals of Counseling Psychology - 2007'].docx | not a PDF (epub/other); convert later |
 | 3009 | Couple Therapy from a Gestalt Perspective - Paskalieva, Rozeta (2022) (International Journal of Advanced Research, Vol. 10, No. 12) [original filename 'Gestalt Therapy in Couples Counseling'] (2022).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3011 | Couples Conflict Roadmap - Garanzini, Sam & Yee, Alapaki (2018).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3013 | Critical Incidents That Help and Hinder Learning Emotionally Focused Therapy for Couples - Duplassie, Danielle, Macknee, Chuck & Williams, Meris (2008) (Journal of Couple & Relationship Therapy, Vol. 7, No. 1) (2008).pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3293,30 +2811,42 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3026 | Emy-El-Shanawany.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3027 | Essential Qualities of Biblical Counselors - Manzanilla Ramiro, Sergio (2019) [student paper, CNS634, Martinez de la Torre] (2019).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3029 | EuropeActive Privacy Policy.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3030 | Existential-Humanistic Therapy (2nd ed.) - Schneider, Kirk J. & Krug, Orah T. (2017) (APA Theories of Psychotherapy Series) (2017).pdf | dup of final (same bytes size): ExistentialHumanistic Therapy Kirk J. Schneider Orah T. Krug |
 | 3031 | Fair Fighting Strategies for Couples (How to Fight Fair) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3033 | Family Therapy - History, Theory, and Practice (7th ed.) - Gladding, Samuel T. [date unknown] [promotional excerpt, not the complete book].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3034 | Four Adlerian Metaphors Applied to Couples Counseling - Eckstein, Daniel & Sarnoff, David (2007) (The Journal of Individual Psychology, Vol. 63, No. 3) (2007).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3035 | Fundamentals of Counseling Explained - Raju, Dr. [date unknown].docx | not a PDF (epub/other); convert later |
 | 3036 | GAD-7 Anxiety - Teichroew, J.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3037 | GAD-7 Anxiety-assesment with scoring - Teichroew, J.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3038 | George-Tarabolsi.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3039 | Giorgina-CV-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3040 | Goals of Counseling Explained [based on Nystul 2003] - Reyes, S. D. (2003).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3041 | Gottman Game of Hearts - Instructions [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3042 | Guidance vs. Counseling vs. Psychotherapy [date unknown].docx | not a PDF (epub/other); convert later |
 | 3043 | Habiba-Ashraf-Hosny-CV.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3046 | Healthy Relationships: Overcome Anxiety, Couple Conflicts, Insecurity and Depression without therapy. Stop Jealousy and Negative Thinking. Learn how to have a Happy Relationship with anyone. - Rachael Chapman.pdf | Popular self-help (no index, generic headings, no clinical terms worth scanning) |
 | 3047 | His Needs, Her Needs - Making Romantic Love Last (rev. ed.) - Harley, Willard F., Jr. (2022) (Revell) (2022).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3048 | Imago Practical Exercise for the Health of the Couple's Relationship [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3049 | Imago Relationship Therapy (Chapter) - Hendrix, Harville & Hannah, Mo Therese (2011) (in Carson, D.K. & Casado-Kehoe, M. (eds.), 'Case Studies in Couple Therapy', Routledge) [chapter excerpt, not the complete book].doc | not a PDF (epub/other); convert later |
 | 3050 | Imago Therapy - Transforming Relationships (compiled overview of the Imago model, c. 1980s) [not a single published book].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3051 | Infidelity Workbook - Tools & Strategies (2024) (Choosing Therapy) [original filename 'Infidelity Recovery Workbook'] (2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3052 | InsightSC-UnderstandingKolbe - Strategic, I.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3053 | Integrating Addiction Treatment in Developmental Couples Therapy - Diamond Potts, Sue (2017) (The Good Life Therapy Centre) [original filename 'Couples Therapy for Addiction Recovery'] (2017).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3055 | Interview Guide for Identifying Couple Problems [date unknown] [original filename 'Couple Problems Interview Guide'].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3056 | Interviewing Skills in Counselling Practice - Asif, Aasia [c. 2025, includes practice interview dated June 2025].docx | not a PDF (epub/other); convert later |
+| 3058 | Introduction to Christian Counseling - Ajiboye, Oluwasayo [date unknown].docx | not a PDF (epub/other); convert later |
 | 3059 | It's the Small Things That Matter - 31 Small Gestures for Lasting Love (Love Notes, 2024).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3061 | Kotobati - Peterson, J. B.pdf | non-psychology / self-help (agent-judged) |
+| 3062 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [docx copy; author not stated; duplicates the PDF version in this folder].docx | not a PDF (epub/other); convert later |
 | 3063 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [web article, author not stated; DOCX duplicate also in this folder].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3064 | MAS-scoring.doc | not a PDF (epub/other); convert later |
+| 3065 | MAS.doc | not a PDF (epub/other); convert later |
 | 3066 | MCMI-III Hand Scoring Worksheet Guide [date unknown] [low-quality scraped text, content unreliable].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3067 | MCMI-IV Item Content (Appendix A excerpt) (Millon Clinical Multiaxial Inventory, 4th ed.) [date unknown] [original filename 'MCMI-IV Questionnaire Insights'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3068 | MCMI-IV Test - Assessment and Questions (Millon Clinical Multiaxial Inventory, 4th ed.) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3071 | Mahmoud-Saad-El-Din.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3072 | Male Sexual Health Questionnaire (IIFE-5) [date unknown] [acronym as printed in the document; standard form is IIEF-5].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3074 | Marriage in Biblical Perspective - Rika, Paul (2014) (Holiness Revival Movement Worldwide) (2014).pdf | non-psychology / self-help (agent-judged) |
 | 3075 | Menna Badr El Shemy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3076 | Mina Moheb cv-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3077 | Mina Moheb cv.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3327,7 +2857,11 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3085 | Noor-Ziyad.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3086 | Omar-Magdy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3087 | Overview of Emotion-Focused Therapy (presentation slides) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3090 | Personality Assessment in Treatment Planning: Use of the MMPI-2 and BTPI (Oxford Textbooks in Clinical Psychology) - James Butcher, Julia Perry.pdf | dup of final (same name) |
 | 3093 | Photosynthetic Response of Cannabis Sativa L. to Variations in Photosynthetic Photon Flux Densities, Temperature and CO2 Conditions_Suman Chandra et al.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3094 | Premarital Counseling (Pastoral Care Inc.) (2015).docx | not a PDF (epub/other); convert later |
+| 3095 | Premarital Counseling Packet - Pierpont Presbyterian Church [date unknown] [original filename 'Christian Premarital Counseling Guide'].docx | not a PDF (epub/other); convert later |
+| 3097 | Psychological Integration and the Religious Outlook - Coomaraswamy, Rama P. (1996) [conference paper, American Orthopsychiatric Association].docx | not a PDF (epub/other); convert later |
 | 3098 | Psychology & Christianity - Five Views Overview (2010) [one-page comparison template; based on Johnson, Eric L. (ed.), 'Psychology & Christianity Five Views'] (2010).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3099 | Psychology of Religion - Historical Context, Underlying Assumptions, Perspectives on Religion (presentation) [date unknown] [original filename 'Psychology's Views on Religion'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3100 | Psychology's Role in Catholic Formation (Human Development, Vol. 32, No. 2) (2011).pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3337,7 +2871,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3104 | Report.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3105 | Resolve Conflict in Your Marriage [date unknown] [original filename 'Resolve Marriage Conflicts Effectively'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3106 | Roles as Husbands and Wives - Ephesians 5 22-33 (God's Plan for the Husbands) [Bible study handout, date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3107 | SImAI jtdUIyil (2).pdf | non-English text |
 | 3108 | SLEEP-HYGIENE-INDEX.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3109 | Sacred Marriage (Gift Edition, excerpt) - Thomas, Gary (2011) (Zondervan) [excerpt only, not the complete book] (2011).pdf | non-psychology / self-help (agent-judged) |
 | 3110 | Sample Treatment Plan with Goals for Anxiety and Depression - Lobao, L.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3111 | Sara-Helmy-Latif-Ibrahim.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3112 | ScoringKeys 60 - Lee, K.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3349,18 +2885,25 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3120 | Social Adjustment Scale (SAS-M) Questionnaire [date unknown] [modified from Weissman & Bothwell's SAS-SR].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3121 | SocraticQ.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3122 | Solution-Focused Brief Therapy Handbook - Worfolk, Chris [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3124 | Something's Missing - A Review of Discipleship Counseling - Wright, Michael J. [date unknown] [review of Anderson, Neil T.].docx | not a PDF (epub/other); convert later |
 | 3125 | StrongHighSchoolInterpretive.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3129 | THINK CBT EXERCISE 1 - PROBLEM STATEMENTS V10.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3130 | THOMAS-KILMANN CONFLICT MODE INSTRUMENT - Kruiskerk.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3131 | Ten Questions to Ask Before Starting a Counseling Ministry in Your Church - Powlison, David (2015) (Journal of Biblical Counseling, Vol. 29, No. 1) (2015).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3132 | The Biblical Counseling Movement - History and Context (sample chapters) - Powlison, David [date unknown] [publisher content sample, not the complete book].pdf | non-psychology / self-help (agent-judged) |
 | 3133 | The Boundaries Flip Chart - A Psychoeducational Tool - Tawwab, Nedra Glover [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3138 | The Gale Encyclopedia of Mental Disorders, Vol. 1 - A-L - Ellen Thackery & Madeline Harris (eds.) (2003).pdf | non-English text |
 | 3140 | The Lifecycle Stages of a Marriage - Markey, Barbara (2005) [colloquium paper, 'Promoting and Sustaining Marriage as a Community of Life and Love'] (2005).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3141 | The Multidimensional Sexual Self-Concept Questionnaire (MSSCQ) - Snell, William E., Jr. (1995).docx | not a PDF (epub/other); convert later |
 | 3142 | The Newly Revised Strong Interest Inventory.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3143 | The Purpose of Marriage - Mea, Elixssa Joy [student paper, BSED 3-B] [date unknown] [original filename 'Key Purposes of Marriage Explained'].pdf | under 30 pages (leaflet/worksheet/article) |
+| 3144 | The SAGE Encyclopedia of Theory in Counseling and Psychotherapy, Vol. 1 - Neukrug, Edward S. (ed.) (2015) (SAGE Publications) (2015).pdf | non-English text |
 | 3146 | The Sexual Satisfaction Index (SSI) (2021) (Aarhus University, The Couple and Family Lab) [original filename 'Sexual Satisfaction Index (SSI) Guide'] (2021).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3147 | The Story of Marriage - Bevere, John & Bevere, Lisa (2014) (Messenger International) (2014).pdf | non-psychology / self-help (agent-judged) |
 | 3148 | The Superpower of Validation.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3149 | The Therapeutic Alliance in Couple and Family Therapy - Friedlander, Myrna L., Escudero, Valentin & Heatherington, Laurie, et al. (2011).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3150 | The-Hive-005-Strengths-test - Tollefson, R.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3152 | Understanding Counseling Formats and Roles [date unknown].docx | not a PDF (epub/other); convert later |
 | 3153 | Understanding Emotions Biblically (Faith Biblical Counseling Ministries) [date unknown] [ACBC exam preparation material; original filename 'Biblical Insights on Emotions and Counseling'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3154 | WSMH EIA Report.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3155 | WSWB S5 I Don't Mean to Be Mean, But....pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3368,10 +2911,13 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3157 | Youth - Dating and Courtship (1983, Vol. 18, No. 1) - Martin, Harold S. [magazine editorial].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3158 | a7c1370e-f629-4284-aa24-8384f70afd3c.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3159 | aop404.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3161 | bridal concerns (1).pdf | non-psychology / self-help (agent-judged) |
+| 3162 | bridal concerns.pdf | non-psychology / self-help (agent-judged) |
 | 3164 | certificate-Array-178.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3165 | comments-missing-persons - SHAKER, H.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3166 | company profile.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3167 | descriptives 60 - Lee, K.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3168 | dji-rs-2-user-manual.pdf | non-psychology / self-help (agent-judged) |
 | 3169 | empathy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3170 | final company porifle 2020.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3171 | h1597.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3383,48 +2929,245 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3179 | mqys byk llktyb (1) (1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3180 | mqys byk llktyb (1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3182 | nkjv-evidence-bible-by-ray-comfort-hardcover compress.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3184 | pdf.pdf | dup of final (same name) |
 | 3185 | scl-ubq-v-6-1-13 1 - SUNY Upstate Medical University.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3187 | scribd.vpdfs.com conflict-management-style-questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3188 | self-care coping strategies.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3189 | self-coaching-55-questions-to-ask-yourself-1 - Chenthamarakshan, Manoj.pdf | non-psychology / self-help (agent-judged) |
 | 3191 | sleep hygiene index with scoring shi.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3192 | socquest - Padesky, C. A.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3193 | socratic-questioning - LLC, T. A.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3194 | spt-crc-v8-hirez-2012.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3195 | srgb.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3198 | tools.pdf | non-psychology / self-help (agent-judged) |
 | 3200 | zung self rated depression scale.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3203 | اختبار ايزنك مقنن ع السعودية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3205 | ازائيه الاناجيل الاربعه.pdf | non-English text |
 | 3206 | استبيان المعتقدات الاساسية للقلق العام.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3209 | الحالة من طرف الأخصائي المعالج النفسي شهد ابراهيم خليل سنوات الخبرة 7 سنين.pdf | dup of final (same name) |
+| 3210 | السيرة الذاتية للمتحدثين (1).pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
+| 3211 | السيرة الذاتية للمتحدثين.pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
 | 3213 | المادة العلمية - القلق المعمم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3214 | آلاء-أشرف.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3215 | تأثير تمرينات ألاسترخاء الذاتي والتخيلي في الاستثارة ألاستثارة ألانفعالية وبعض المتغيرات الكينماتية من البدء إلى اجتياز الحاجز.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3216 | تفسير سفر أيوب للقديس يوحنا ذهبي الفم الشماس نشأت مرجان.pdf | non-English text |
 | 3219 | زراعة الأسطح مشروع ربحي ووجه جديد للمدن.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3224 | عياده القلق العام.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3226 | كزاسة الشروط.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3227 | محاور كتابة التقرير النفسي - win 7.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3228 | نمودج الثاني لتقرير النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3229 | نهائي للطباعة- فنيات العلاج المعرفي.pdf.pdf | dup of final (same name) |
 | 3230 | 1111.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3231 | After You Say "I Do" Devotional- Meditations for Every Couple_H. Norman Wright.epub | not a PDF (epub/other); convert later |
+| 3232 | All assesements -20230305T105009Z-001.zip | not a PDF (epub/other); convert later |
+| 3233 | Final- 21-01-2024.pptx | dup of first quarter sheets/second quarter 7/Final- 21-01-2024.pptx |
+| 3234 | How to Control Your Anger Before It Controls You - Albert Ellis - Raymond Chip Tafrate - 1997.mobi | not a PDF (epub/other); convert later |
+| 3235 | It's Okay to Be Angry_Gary J. PhD Oliver.epub | not a PDF (epub/other); convert later |
+| 3236 | Mindfulness- 365 Days of Mindfulness- Daily Mindfulness Tips and Quotes (Over 365 Pictures) (With BONUS Over 365 FREE Mindfulness Tips & Quotes) (Mindfulness - Meditation - Exercises - For Beginners)_White Lemon.epub | not a PDF (epub/other); convert later |
+| 3237 | Overcoming Destructive Beliefs, Feelings, and Behaviors- New.azw3 | not a PDF (epub/other); convert later |
+| 3238 | handbook-of-psychological-assessment-d187410938.html | not a PDF (epub/other); convert later |
+| 3239 | homo power point .pptx | not a PDF (epub/other); convert later |
+| 3240 | how to process emotions .jpeg | not a PDF (epub/other); convert later |
+| 3241 | mqys_mnyswt_lmtdd_lwjh_llshkhsymmpi_1.pptx | not a PDF (epub/other); convert later |
+| 3242 | rename-map-2026-09-26-v2.csv | not a PDF (epub/other); convert later |
+| 3243 | rename-map-2026-09-26.csv | not a PDF (epub/other); convert later |
+| 3244 | the_mood_meter_circles_-transformed.png | not a PDF (epub/other); convert later |
+| 3245 | the_mood_meter_circles_-transformed.psd | not a PDF (epub/other); convert later |
+| 3246 | the_mood_meter_circles_-transformed.webp | not a PDF (epub/other); convert later |
 | 3247 | قائمة وصف المشاعر - مقياس بيك للاكتئاب.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3248 | مقياس القلق العام فئة الراشدينpdf.pdf | dup of final (same name) |
+| 3251 | (Dave Mearns Brian Thorne Elke Lambers Margaret (B-Ok - Org) - 2.pdf | dup of final (same bytes size): Person-Centred Therapy Today (2).pdf |
+| 3259 | 101 Creative Problem Solving Techniques - James M. Higgins.pdf | non-psychology / self-help (agent-judged) |
 | 3262 | 1975 Volkan Cosmic Laughter - A Study of Primitive Splitting  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 3265 | @MBS MedicalBooksStore 2018 The PDF  .pdf | non-English text |
+| 3266 | A Brief Rhetoric PDF - An Insider's Guide To Academic Writing.pdf | non-psychology / self-help (agent-judged) |
+| 3269 | A Concise Guide to Writing a Thesis or Dissertation - Halyna M. Kornuta, Ron W. Germaine.pdf | Not psychology: academic thesis/dissertation writing guide |
+| 3272 | A Guide To Rational Living in An Irrational World - (Original) Albert Ellis & Robert A. Harper  .docx | not a PDF (epub/other); convert later |
+| 3276 | A Mind For Numbers - Barbara Oakley.pdf | Not psychology proper: study-skills / learning self-help for math and science (A Mind For Numbers) |
+| 3278 | A Rhetoric of Argument - Jeanne Fahnestock & Marie Secor.pdf | non-psychology / self-help (agent-judged) |
+| 3279 | A Rulebook for Arguments (4th ed.) - Anthony Weston.pdf | OCR English pass. Skipped: argumentation/critical thinking rulebook, not psychology |
+| 3281 | A Whack On The Side of The Head - Roger Von Oech.pdf | OCR English pass; non-psychology: creativity self-help (Von Oech) |
+| 3289 | Academic Writing - A Handbook for International Students - Stephen Bailey.pdf | non-psychology / self-help (agent-judged) |
+| 3290 | Academic Writing For Graduate Students Essential Tasks and Skills.pdf | non-psychology / self-help (agent-judged) |
+| 3291 | Academic Writing For University Students-Routledge (2021) - Stephen Bailey.pdf | non-psychology / self-help (agent-judged) |
+| 3292 | Academic writing for graduate students - essential tasks and skills - Swales, John M., 1938- author.pdf | non-psychology / self-help (agent-judged) |
+| 3295 | Adler - Vol 12  .pdf | non-English text |
+| 3296 | Adult Psychiatry, 2nd Ed, 2005  .pdf | non-English text |
+| 3298 | Alan F Schatzberg Charles B  .pdf | non-English text |
+| 3307 | An Introduction to Formal Logic - Dr. Steven Gimbel.pdf | non-psychology / self-help (agent-judged) |
+| 3308 | An Introduction to Philosophical Logic (2nd ed.) - A. C. Grayling.pdf | non-psychology / self-help (agent-judged) |
+| 3309 | An Introduction to Reasoning - Stephen Toulmin, Richard Rieke & Allan Janik.pdf | non-psychology / self-help (agent-judged) |
+| 3312 | Applied Bayesian Statistics - Scott M. Lynch;.pdf | non-psychology / self-help (agent-judged) |
+| 3314 | Argument Dialectics - The Place of Reasons in Logic.pdf | non-English text |
+| 3315 | Argumentation Schemes for Presumptive Reasoning - Walton, Douglas (2013).pdf | non-psychology / self-help (agent-judged) |
+| 3316 | Argumentation schemes - Walton, Douglas N.pdf | non-psychology / self-help (agent-judged) |
+| 3319 | Bayesian Analysis of Time Series; First Edition - Lyle D. Broemeling (2019).pdf | non-English text |
+| 3321 | Becoming A Critical Thinker Macmillan Study Skills.pdf | non-psychology / self-help (agent-judged) |
+| 3322 | Becoming a Critical Thinker - Vincent Ryan Ruggiero.pdf | non-psychology / self-help (agent-judged) |
 | 3327 | Behavior Modification - Carl V. Binder.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3328 | Behavior Science Perspectives.pdf | non-English text |
 | 3342 | Boundaries 101- Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3344 | Bringing Psychotherapy Research to Life - Louis G. Castonguay, J. Christopher Muran, Lynne Angus, Jeffrey A. Hayes, Nicholas Ladany & Timothy Anderson (eds.).pdf | non-English text |
 | 3347 | Buddhist Psychology Course Overview - Hoang Nguyen Quy.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3352 | Cambridgee Academic Writing Skills-3-St.pdf | non-psychology / self-help (agent-judged) |
+| 3353 | Carlo M. Cipolla - The Basic Laws of Human Stupidity (2011).pdf | non-psychology / self-help (agent-judged) |
+| 3356 | Child and Adolescent Psychopharmacology- Clinical Manual of  .pdf | non-English text |
+| 3360 | Clinical Manual of Geriatric Psychiatry - Thakur, Mugdha E. (SRG)  .pdf | non-English text |
+| 3361 | Clinical Manual of Psychosomatic Medicine A Guide To Consultati  .pdf | non-English text |
+| 3362 | Clinical Manual of Psychosomatic Medicine PDF  .pdf | non-English text |
+| 3372 | Concise Guide To Brief Dynamic and Interpersonal Therapy, 2nd Edition PDF  .pdf | non-English text |
+| 3375 | Conquer Logical Fallacies - 28 Nuggets Of Knowledge To Nurture Your Reasoning Skills - Conquer Logical Fallacies.pdf | non-psychology / self-help (agent-judged) |
+| 3381 | CreateSpace Word Templates.pdf | Not psychology: CreateSpace Word templates (book formatting). |
+| 3385 | Critical Thinking  .pdf | Not psychology: philosophy/logic textbook (Bloomsbury Critical Thinking, formal logic and informal fallacies); index has no page numbers and no psychology terms worth adding. |
+| 3388 | Critical Thinking - An Introduction to Reasoning Well - Jamie Carlin Watson & Robert Arp.pdf | Not psychology: philosophy/logic textbook (Watson and Arp, Critical Thinking: An Introduction to Reasoning Well); no psychology index terms. |
+| 3396 | Cummings  .pdf | non-English text |
+| 3401 | DSM-5® Handbook On The Cultural Formulation Interview  .pdf | non-English text |
+| 3405 | Data Analysis and Approximate Models - Laurie Davies.pdf | Skipped: non-psychology (statistics monograph, Davies Data Analysis and Approximate Models); no psychology terms to scan. |
+| 3407 | Day R.A. How to Write and Publi.PDF - Robert A. Day.pdf | OCR English pass: skipped, not psychology: scientific writing guide (How to Write and Publish a Scientific Paper) |
+| 3408 | Day, Robert Adams - Gastel, Barbara - How To Write and Publish A Scientific Paper-Greenwood, An Imprint of ABC-CLIO (2016).pdf | non-psychology / self-help (agent-judged) |
+| 3410 | Demystifying Academic Writing; Genres, Moves, Skills, and Strategies - Zhihui Fang (2021).pdf | non-psychology / self-help (agent-judged) |
+| 3411 | Dictionary of Behavior Therapy Techniques - Alan S. Bellack & Michel Hersen (eds.).pdf | non-English text |
+| 3412 | Differential Equations - A Modeling Approach - Courtney Brown.pdf | non-psychology / self-help (agent-judged) |
+| 3413 | Discovering Statistics Using IBM SPSS Statistics 6th Edition Andy Field - Mark Campbell.pdf | non-psychology / self-help (agent-judged) |
+| 3414 | Doing Something Different - Solution-Focused Brief Therapy Practices - Thorana S. Nelson.pdf | non-English text |
+| 3416 | Effective Strategies for Academic Writing - Jong, Joy de.pdf | non-psychology / self-help (agent-judged) |
+| 3417 | Elements of Argumentation - Philippe Besnard, Anthony Hunter.pdf | non-psychology / self-help (agent-judged) |
+| 3418 | Elements of Logical Reasoning - jan von plato.pdf | non-psychology / self-help (agent-judged) |
+| 3426 | Essentials of Probability Theory for Statisticians - Michael A. Proschan & Pamela A. Shaw.pdf | non-psychology / self-help (agent-judged) |
+| 3433 | Exploratory Causal Analysis With Time Series Data.pdf | non-psychology / self-help (agent-judged) |
+| 3434 | Exploring Human Freedom and Responsibility  .pdf | non-psychology / self-help (agent-judged) |
+| 3437 | Facilitating Creativity.pdf | non-psychology / self-help (agent-judged) |
+| 3438 | Fear and Trembling  .pdf | non-psychology / self-help (agent-judged) |
+| 3440 | Flow - Mihaly Csikszentmihalyi.pdf | dup of final (same name) |
+| 3443 | Freedom and Determinism Explained  .pdf | Not psychology: philosophy lecture slides on freedom and determinism (Sartre, Beauvoir); 48 slides, no index |
+| 3448 | Fundamental Statistics for the Social and Behavioral Sciences - Howard T. Tokunaga.pdf | Not psychology: statistics-only textbook (Fundamental Statistics for the Social and Behavioral Sciences) |
+| 3450 | Fundamentals of Clinical Psychiatry - A Practical Handbook - Cambridge University Press (2025)  .pdf | non-English text |
+| 3451 | Fundamentals of Critical Argumentation (1st ed.) - Douglas Walton.pdf | Not psychology: critical argumentation / informal logic textbook (Walton) |
 | 3452 | Gabbard's Long-Term Psychodynamic Therapy  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 3458 | Geriatric Psychiatry Textbook, 5th Edition  .pdf | non-English text |
+| 3464 | Guide To Writing Empirical Papers, Theses, & Dissertations - 2002 - Writing Methodology - Garson.pdf | non-psychology / self-help (agent-judged) |
+| 3472 | Horney's Critique of Freud's Anatomy as Destiny  .pdf | non-psychology / self-help (agent-judged) |
+| 3473 | How to Win Every Argument - The Use and Abuse of Logic (2006) - Madsen Pirie.pdf | non-psychology / self-help (agent-judged) |
+| 3474 | How to Write and Publish a Scientific Paper - Robert A. Day & Barbara Gastel.pdf | OCR English pass. Skipped: scientific writing guide, not psychology |
+| 3475 | How to Write and Publish a Scientific Paper, 9th Edition - Gastel, Barbara;Day, Robert A.;.pdf | non-psychology / self-help (agent-judged) |
+| 3476 | How to Write and Publish a Scientific Paper, Eighth Edition - Barbara Gastel and Robert A. Day.pdf | non-psychology / self-help (agent-judged) |
+| 3478 | Hypothesis Testing - A Visual Introduction To Statistical Significance - Scott Hartshorn.pdf | non-psychology / self-help (agent-judged) |
+| 3480 | Informal Fallacies - Walton, Douglas N.pdf | non-psychology / self-help (agent-judged) |
+| 3481 | Inside Arguments - Ribeiro, Henrique Jales.pdf | non-psychology / self-help (agent-judged) |
+| 3483 | International Handbook of Psychiatry PDF  .pdf | non-English text |
+| 3488 | Introduction to Psychometric Theory - Tenko Raykov and George A. Marcoulides (2011).pdf | non-English text |
+| 3489 | Introduction to Statistical Methods for Financial Models - Thomas A Severini.pdf | non-psychology / self-help (agent-judged) |
+| 3490 | Introduction to critical thinking - Reichenbach, Bruce R.pdf | non-psychology / self-help (agent-judged) |
+| 3491 | Introductory Statistics Using SPSS - Herschel E. Knapp.pdf | non-English text |
+| 3492 | Introductory Statistics Using SPSS - Herschel Knapp (2016).pdf | non-English text |
+| 3499 | Joseph M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf | non-psychology / self-help (agent-judged) |
+| 3500 | Joseph P. Goldberg & Carrie L. Ernst & Stephen M. Stahl - Managing The Side Effects of Psychotropic Medications-American Psychiatric Publishing (2012) PDF  .pdf | non-English text |
+| 3513 | LOGICAL - NEC Computers International.pdf | Non-psychology: logic/fallacies textbook (Walton) |
+| 3514 | LSD Psychotherapy - Stanislav Grof MD (1977).pdf | non-English text |
+| 3517 | Linear Regression And Correlation - A Beginner's Guide - Scott Hartshorn.pdf | non-psychology / self-help (agent-judged) |
+| 3518 | Logic Made Easy - Deborah J. Bennett.pdf | non-psychology / self-help (agent-judged) |
+| 3519 | Logic Made Easy - How to Know When Language Deceives You - Deborah J. Bennett (2004).pdf | non-psychology / self-help (agent-judged) |
+| 3521 | Malcolm Gladwell PDF - Blink The Power of Thinking Without Thinking.pdf | OCR English pass: popular science/business book (Gladwell, Blink), not psychology reference; skipped |
+| 3522 | Malignant Self-Love- Narcissism Revisited (10th Ed. 2015) - EXCERPTS ONLY  .doc | not a PDF (epub/other); convert later |
+| 3523 | Managing Psychotropic Medication Side Effects  .pdf | non-English text |
 | 3524 | Master Cognitive Biases for Better Thinking.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3525 | Master Critical Thinking, Creative, Logic Problem Solving Skills (4 Books in 1) Develop Deep Thinking Skills To Make... (William Henderson) 2024 ( ).pdf | non-psychology / self-help (agent-judged) |
+| 3526 | Master Your Mind - Critical-Thinking Exercises and Activities to Boost Brain Power and Think Smarter - Danesi PhD, Marcel.pdf | non-psychology / self-help (agent-judged) |
+| 3527 | Mastering Difficult Conversations  .pdf | non-psychology / self-help (agent-judged) |
+| 3528 | Mastering People Skills Workbook  .pdf | non-psychology / self-help (agent-judged) |
+| 3533 | Methods Matter PDF.pdf | non-psychology / self-help (agent-judged) |
+| 3536 | Microsoft Word - Book Teo Revises.doc.pdf | non-psychology / self-help (agent-judged) |
+| 3538 | Missing and Modified Data in Nonparametric Estimation - Sam Efromovich.pdf | non-psychology / self-help (agent-judged) |
+| 3539 | Modeling and Analysis of Stochastic Systems, Third Edition - Vidyadhar G. Kulkarni.pdf | non-psychology / self-help (agent-judged) |
+| 3540 | Motivation and Desire - William J. Freed.pdf | non-English text |
+| 3541 | Multilevel Modeling - Douglas A. Luke;.pdf | non-psychology / self-help (agent-judged) |
 | 3544 | Nermin Anger.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3545 | Neuropsychiatry and Behavioral Neurology  .pdf | non-English text |
+| 3551 | Parallel Thinking PDF - Edward de Bono.pdf | OCR English pass: de Bono Parallel Thinking, thinking skills/creativity, not psychology |
+| 3554 | Person-Centred Counselling Training - Professor Dave Mearns (1997).pdf | dup of final (same bytes size): Person-Centred Counselling Training_Professor Dave Mearns.pd |
+| 3559 | Philosophy of Freedom (Hoernle) - Rudolf Steiner-004  .pdf | non-psychology / self-help (agent-judged) |
+| 3565 | PowerPoint Presentation - ANNIE LOU RUZON.pdf | non-psychology / self-help (agent-judged) |
+| 3566 | Predictably Irrational, Revised and Expanded Edition - The Hidden Forces That Shape Our Decisions - Dan Ariely.pdf | non-psychology / self-help (agent-judged) |
+| 3571 | Psycho-Cybernetics - Maxwell Maltz.pdf | non-psychology / self-help (agent-judged) |
+| 3575 | Psychological Statistics; The Basics - Thomas J. Faulkenberry.pdf | non-psychology / self-help (agent-judged) |
+| 3577 | Psychology - Miles Hewstone, Frank D. Fincham and Jonathan Foster (2005).pdf | non-psychology / self-help (agent-judged) |
+| 3584 | Psychopharmacology - Child and Adolescent  .pdf | non-English text |
+| 3588 | Rationality - From AI to Zombies - Eliezer Yudkowsky.pdf | non-psychology / self-help (agent-judged) |
+| 3589 | Reading Critically, Writing Well - Rise B. Axelrod & Charles R. Cooper & Ellen Carillo (2020).pdf | non-psychology / self-help (agent-judged) |
+| 3591 | Reasoning - Scriven, Michael.pdf | non-psychology / self-help (agent-judged) |
+| 3595 | Regression for Categorical Data - GERHARD TUTZ (2012).pdf | non-English text |
+| 3596 | Relevance in Argumentation - Douglas Walton (2003).pdf | non-psychology / self-help (agent-judged) |
+| 3602 | Rudolf Flesch - The Art of Clear Thinking.pdf | non-psychology / self-help (agent-judged) |
+| 3603 | Russell Marcus Formal Logic.pdf | non-psychology / self-help (agent-judged) |
 | 3604 | SAGE Quantitative Research Methods - SAGE Publications.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3606 | SampleRegressionAnalysisAnIntuitiveGuide PDF.pdf | non-English text |
+| 3609 | Self-Therapy Workbook Exercises.pdf | non-psychology / self-help (agent-judged) |
+| 3610 | Sequential Analysis - Hypothesis Testing and Changepoint Detection - Tartakovsky, Alexander.pdf | non-psychology / self-help (agent-judged) |
+| 3616 | Smart Thinking - How to Think Conceptually, Design Solutions and Make Decisions - Bryan Greetham.pdf | non-psychology / self-help (agent-judged) |
+| 3617 | Smarter Tomorrow - Elizabeth R. Ricker.pdf | non-psychology / self-help (agent-judged) |
+| 3618 | Socratic logic - a logic text using Socratic method, Platonic questions & Aristotelian principles - Kreeft, Peter.pdf | non-psychology / self-help (agent-judged) |
+| 3623 | Statistical Analysis of Spatial and Spatio-Temporal Point Patterns - Peter J. Diggle.pdf | non-psychology / self-help (agent-judged) |
+| 3624 | Statistics Using Stata - An Intergrative Approach-Cambridge University Press (2016) - Sharon Lawner Weinberg - Sarah Knapp Abramowitz.pdf | non-psychology / self-help (agent-judged) |
+| 3626 | Structural Equation Modeling - Kaplan, David W.pdf | non-psychology / self-help (agent-judged) |
+| 3627 | Student Successes With Thinking Maps.pdf | non-psychology / self-help (agent-judged) |
+| 3629 | Summary - Think Again - the Power of Knowing What You Don’t Know by Adam Grant - The 60 Minutes Summary.pdf | non-psychology / self-help (agent-judged) |
+| 3630 | Superintelligence - Paths, Dangers, Strategies - Nick Bostrom.pdf | non-psychology / self-help (agent-judged) |
+| 3631 | Teach Yourself How to Learn - Saundra Yancy McGuire & Stephanie McGuire.pdf | non-psychology / self-help (agent-judged) |
+| 3632 | Teach Yourself to Think - Edward de Bono.pdf | OCR English pass: de Bono, Teach Yourself to Think; thinking-skills self-help, not psychology; no files written |
 | 3634 | Ten Mental Models For Learning Anything.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3637 | Textbook of Geriatric Neuropsychiatry  .pdf | non-English text |
+| 3641 | The American Psychiatric Association Publishing Textbook of Suicide Risk Assessment and Management (3th Edition)  .pdf | non-English text |
+| 3643 | The Art Of Contrary Thinking (1985) [Fifth and Enlarged Edition] - NEILL, Humphrey B.pdf | non-psychology / self-help (agent-judged) |
+| 3644 | The Art of Logical Thinking - Or the Laws of Reasoning - William Walker Atkinson.pdf | non-psychology / self-help (agent-judged) |
+| 3645 | The Art of Reading Minds - Henrik Fexeus.pdf | non-psychology / self-help (agent-judged) |
+| 3647 | The Big Questions of Philosophy - David Kyle Johnson.pdf | non-psychology / self-help (agent-judged) |
+| 3650 | The Craft of Scientific Writing - Michael Alley.pdf | OCR English pass; non-psychology: scientific writing guide |
+| 3657 | The Happiness Trap Pocketbook - An Illustrated Guide On How To Stop Struggling and Start Living  .pdf | non-psychology / self-help (agent-judged) |
+| 3661 | The Managers Guide To Systems Thinking - Eko Nugroho.pdf | non-psychology / self-help (agent-judged) |
+| 3664 | The Philosophy of Creativity - Paul, Elliot Samuel; Kaufman, Scott Barry;.pdf | non-psychology / self-help (agent-judged) |
+| 3668 | The Researcher's Toolkit - The Complete Guide to Practitioner Research - David Wilkinson (edt).pdf | non-psychology / self-help (agent-judged) |
+| 3669 | The Researcher's Toolkit; The Complete Guide to Practitioner Research - David Wilkinson (2023).pdf | non-psychology / self-help (agent-judged) |
+| 3672 | The Secret Pulse of Time - Stefan Klein.pdf | non-psychology / self-help (agent-judged) |
+| 3673 | The Seven Factors COVER.cdr - The Seven Factors of Enlightenment Protected - Daham Vila - Http.pdf | non-psychology / self-help (agent-judged) |
+| 3674 | The Surprisingly Simple Truth Behind Extraordinary Results ( ) - Gary Keller.pdf | non-psychology / self-help (agent-judged) |
+| 3675 | The Surrender Experiment by Michael A. Singer  .pdf | non-psychology / self-help (agent-judged) |
+| 3678 | The Ultimate Academic Research Manual Sylvester Ansah PDF 1648317360774.pdf | non-psychology / self-help (agent-judged) |
+| 3680 | The Wisdom of Insecurity - The Wisdom of Insecurity  .pdf | non-psychology / self-help (agent-judged) |
+| 3683 | The art of thinking - Vincent Ryan Ruggiero.pdf | non-psychology / self-help (agent-judged) |
+| 3688 | Therapist's Guide to Brief CBT  .pdf | dup of final (same bytes size): treatment plan - therapists_guide_to_brief_cbtmanual.pdf |
+| 3689 | Think Like a Monk - Jay Shetty.pdf | non-psychology / self-help (agent-judged) |
+| 3690 | Think! - Edward de Bono.pdf | non-psychology / self-help (agent-judged) |
+| 3691 | Thinking Skills - Critical Thinking and Problem Solving - John Butterworth and Geoff Thwaites.pdf | non-psychology / self-help (agent-judged) |
+| 3692 | Thinking in Systems and Mental Models Think Like A Super Thinker by Marcus P. Dawson  .pdf | non-psychology / self-help (agent-judged) |
+| 3694 | Toaz - Info Differential Equations A Modeling Approachpdf PR  .pdf | non-psychology / self-help (agent-judged) |
+| 3698 | UNLOCK 2e READING WRITING & CRITICAL THINKING 4.pdf | OCR English pass; skipped: language textbook (Unlock reading/writing) |
+| 3700 | Unlock 3 Listening Speaking Critical Thinking Students Book.pdf | OCR English pass: skipped, not psychology: ESL language textbook (Unlock 3 Listening Speaking Critical Thinking) |
+| 3701 | Unlock 5 Reading Writing Critical Thinking Students Book  .pdf.crdownload | not a PDF (epub/other); convert later |
+| 3702 | Unmasking Narcissism  .pdf | non-psychology / self-help (agent-judged) |
+| 3705 | Uzrah The Habit of Critical Thinking Powerful Routines To Change Your Mind and Sharpen Your Thinking.pdf | non-psychology / self-help (agent-judged) |
+| 3710 | Writing Logically, Thinking Critically - Sheila Cooper & Rosemary Patton.pdf | non-psychology / self-help (agent-judged) |
+| 3711 | Writing Science - How to Write Papers That Get Cited and Proposals That Get Funded - Joshua Schimel.pdf | non-psychology / self-help (agent-judged) |
+| 3712 | Writing Science - Schimel, Joshua (2011).pdf | non-psychology / self-help (agent-judged) |
+| 3713 | Writing Your Master's Thesis - From A to Zen - Lynn Nygaard.pdf | non-psychology / self-help (agent-judged) |
+| 3714 | Writing a Postgraduate Thesis or Dissertation - Tools for Success - Michael Hammond.pdf | non-psychology / self-help (agent-judged) |
+| 3715 | Writing the Talking Cure - Jeffrey Berman;.pdf | non-psychology / self-help (agent-judged) |
+| 3717 | Young Klosko Reinventing Your Life - Engleza  .pdf | OCR English pass: self-help book (Reinventing Your Life), skipped per rules |
+| 3718 | Zero to One - Notes on Startups, or How to Build the Future - Peter Thiel & Blake Masters.pdf | non-psychology / self-help (agent-judged) |
 | 3721 | استمارة التجربة السلوكية وسجل الأفكار — شريف (منسقة بدون تمرير أفقي).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3722 | ورقة عمل إدارة الغضب المتدرجة — نرمين.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3723 | 20221107 Fostering Psychological Safety in Teams manuscript Maria Guadalupe - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3724 | Are Generational Psychological Traits Basic in the Practice Trifu A - A, T.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3725 | Bidirectional relationship between self-rated health and the big five personality traits among Chinese adolescents- a two-wave cross-lagged study_Xiaojie Cao.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3726 | But what does it mean in practice The Journal of Occupational and Organizational Psychology from a practitioner perspective (2).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3727 | Can Paradoxical Leadership Be the Game Changer in Driving Organisations against Negative Practices | not a PDF (epub/other); convert later |
 | 3728 | Correction to- Normalizing the Use of Single‑Item Measures- Validation of the Single‑Item Compendium for Organizational Psychology_Russell A. Matthews.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3729 | Corrigendum to “Personality traits and conflict resolution styles- A meta-analysis” [Personality and Individual Differences volume 157, 15 April 2020, 109794]_Hossein Dabiriyan Tehrani.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3730 | Co‐workers working from home and individual and team performance (2019).pdf | under 30 pages (leaflet/worksheet/article) |
+| 3731 | Decoding excellence- Mapping the demand for psychological traits_Andrea Fronzetti Colladon.pdf | non-psychology / self-help (agent-judged) |
 | 3732 | Developing psychological safety in organizations Nayanika Singh - Singh, N.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3733 | Distance to innovations, kinship intensity, and psychological traits_David le Bris_Victor Gay.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3734 | Effect of Financial Performance on Firm Value Maartje Paais Jozef R. Pattiruhu.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3736 | Employee disengagemen- is there evidence of a growing problem | not a PDF (epub/other); convert later |
 | 3737 | Enhancing the relevance of organizational behavior by embracing performance management research (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3738 | Examining the Antecedents of Novice STEM Teachers' Job Satisfaction- The Roles of Personality Traits, Perceived Social Support, and Work Engagement_Zhaochun Wang_Haozhe Jiang_Wu Jin_Jin Jiang_Jiahong Liu_Jia Guan_Yangxi Liu_Enlin Bin.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3740 | Exploring the Influence of Personality Traits, Self-Efficacy, and Creativity on Employability for Hospitality and Tourism College Students_Chia-Fang Tsai_Cheng-Ping Chang_Tsai-Lun Chen_Ming-Lung Hsu.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3439,7 +3182,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3749 | Journal of Economics - 2020 - Vol 3.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3750 | Journal of Education and Educational Research Administrator.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3751 | Journal of Psychological Research Volume 06 Issue 01 January 2024 - 2024 - Vol 06.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3752 | Leader humility team performance 2 Ace Simpson - Simpson, A.pdf | non-psychology / self-help (agent-judged) |
 | 3753 | May 2017 alan.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3754 | Measuring the organizational impact of training The need for greater methodological rigor - Garavan - MacCarthy - 2019.pdf | non-psychology / self-help (agent-judged) |
 | 3756 | Original Article - 2016 - Vol 7.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3757 | Personality Traits and Coping Strategies as Psychological Factors Associated with Health-Related Quality of Life in Highly Sensitive Persons_Manuela Pérez-Chacón_Mercedes Borda-Mas_Antonio Chacón_María Luisa Avargues-Navarro.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3758 | Personality Traits and the Growth of Emotional Intelligence. A Systematic Evaluation_Hera Antonopoulou.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3468,13 +3213,30 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3781 | Transformational Leadership and Project Success- The Moderating Effect of Top Management Support_Muhammad Zeeshan Fareed, Qin Su, Najam Abbas Naqvi, Rida Batool_Muhammad Umer Aslam.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3782 | U.S. Workplace Bullying Survey Gary Namie - Namie, G.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3783 | Understanding how personality traits, experiences, and attitudes shape negative bias toward AI-generated artworks_Simone Grassini.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3784 | Unveiling the Impact of Psychological Traits on Innovative Financial Decision-making in Small Tourism Businesses_Navjot Sandhu.pdf | non-psychology / self-help (agent-judged) |
 | 3785 | View metadata, citation and similar papers at core.ac.uk brought to you by CORE - 2015 - Vol 5.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3786 | o International Journal of Contemporary Hospitality Management (2019).pdf | non-psychology / self-help (agent-judged) |
 | 3787 | ءاضيبلا ةعماجل ثلاثلا يملعلا رمتؤملا ثاحبأب صاخ ددع 8900.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3788 | 50 Digital Team-Building Games - Fast, Fun Meeting Openers, Group Activities and Adventures Using Social Media, Smart Phones, GPS, Tablets, and More_John(Author) Chen.pdf | non-psychology / self-help (agent-judged) |
+| 3789 | FACILITATOR'S TEM.pdf | non-psychology / self-help (agent-judged) |
 | 3790 | FunGames mhnatusk.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3792 | The Art of Great Training Delivery Strategies, Tools, and Tactics - Jean Barbazette.pdf | non-psychology / self-help (agent-judged) |
+| 3793 | The Fast Facilitator 76 Facilitator Activities and Interventions - Anthony Landale - Mica Douglas - 2007.pdf | non-psychology / self-help (agent-judged) |
+| 3794 | The Leadership Training Activity Book - 50 Exercises for Building Effective Leaders - Lois B. Hart & Charlotte S. Waisman.pdf | non-English text |
+| 3795 | The Secrets of Facilitation: The S.M.A.R.T. Guide to Getting Results With Groups - Michael Wilkinson.pdf | non-psychology / self-help (agent-judged) |
+| 3796 | The Skilled Facilitator Fieldbook - Roger Schwarz - Anne Davidson.pdf | non-psychology / self-help (agent-judged) |
+| 3797 | The Trainers Tool Kit (2).pdf | non-psychology / self-help (agent-judged) |
+| 3798 | Training From the Back of the Room!: 65 Ways to Step Aside and Let Them Learn - Sharon L. Bowman.pdf | non-psychology / self-help (agent-judged) |
+| 3799 | Facilitation Basics (ASTD Training Basics) (ASTD Training -- Donald V McCain; Deborah D Tobey; American Society for -- ( WeLib.org ).chm | not a PDF (epub/other); convert later |
+| 3800 | The AMA Trainers Activity Book - A Selection of the Best -- Carolyn Nilson Ph.D, Carolyn Nilson -- ( WeLib.org ).chm | not a PDF (epub/other); convert later |
+| 3801 | test.epub | not a PDF (epub/other); convert later |
 | 3802 | (1) Perseverance Assessment - Alfons, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3803 | (2) Resilience Assessment - Alfons, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3804 | (2) Resilience Assessment-1 - Alfons, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3805 | (3) Leadership Assessment - Alfons, M.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3806 | (4) Sociability Assessment - Alfons, M.pdf | dup of final (same bytes size): Sociability & Extroversion Psychological Assessment_Mark Alf |
+| 3807 | (5) Creativity Assessment - Alfons, M.pdf | dup of final (same bytes size): Creativity & Positivity Psychological Assessment_Mark Alfons |
+| 3808 | (6) Morality Assessment - Alfons, M.pdf | dup of final (same bytes size): Morality & Work Ethics Psychological Assessment_Mark Alfons. |
 | 3811 | 06le 03 pa wildanimexotic st 014.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3812 | 0B65B065-4A15-442A-B5AF-5B75B637165B.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3813 | 1-1.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3490,6 +3252,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3830 | 5 Axis Studio Rentals.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3832 | 58f5fd39-8bc3-4417-81b9-55c13e257724 Revision 2 4prim.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3833 | 6pukh-v6pxh - Ebeid, A.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3835 | 8c628646-001d-460d-9b42-8e019b2e5a16 - Medhat, M.pdf | non-English text |
 | 3836 | 91163CF7-7E12-454B-A1E3-CB2833480047.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3837 | A Long Walk To Water prac - account, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3838 | A00384471 Ayman E boushra - Zaki, A.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3514,11 +3277,15 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3862 | Cheddar Sauce Video Script-V3 - User, M. O.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3863 | Cheddar Sauce Video Script-V4 - User, M. O.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3864 | ChristinaYounan.CV.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3866 | Cognitive Therapy of Personality Disorders - Aaron T. Beck, Arthur Freeman & Denise D. Davis.pdf | dup of final (same bytes size): Cognitive Therapy of Personality Disorders (2).pdf |
+| 3867 | Cognitive-Distortions.pdf | dup of final (same bytes size): Cognitive-Distortions - MSLAPRO (2).pdf |
 | 3872 | Dalia Talal CV.......pdf | under 30 pages (leaflet/worksheet/article) |
 | 3873 | Database from July 2021 till today 2021.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3874 | Day Camps 2022 Brochure - Micheal, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3875 | Digital conference agenda.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3879 | Easter Visuals - Help File.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3880 | Effective Leadership-ABA-1.pdf | non-psychology / self-help (agent-judged) |
+| 3881 | Effective Leadership-ABA-2.pdf | non-psychology / self-help (agent-judged) |
 | 3882 | Egypt reopening guidelines and protocols.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3883 | El Azzab Hours Office - Virtual Office Packages 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3884 | El Azzab Package 2022.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3528,11 +3295,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3891 | GRADE 6 Q2 - elhalawany, S.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3895 | Hours office 2021.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3896 | IMG 20230606 0001.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3898 | Inside-Out Digital Catalogue.pdf | non-psychology / self-help (agent-judged) |
 | 3899 | JoinIvy Fee Plan from November 2020 - shrimali, H.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3901 | Laila adel,CV.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3902 | Living with the Enemy_ Coping with the stress of chronic illness using CBT, mindfulness and acceptance ( ) (1).pdf | dup of final (same bytes size): Living with the Enemy_Ray Owen.pdf |
 | 3903 | MArian moheb maher (1) - Riad, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3904 | MArian moheb maher - Riad, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3905 | MOHE-AWS Event Agenda - Youssef, Mohamed.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3906 | MWC New Visual Identity.pdf | non-psychology / self-help (agent-judged) |
 | 3911 | Mayar mohamed cv.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3912 | Milkana Creamy Filler Video Script-V5-FINAL.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3913 | Mina Moheb Assessment 1 - Alfons, M.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3553,6 +3323,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3929 | New offer of virtual 2020.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3930 | New1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3931 | Nile view Towers script after amends.٢.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3932 | OGGEH Business Plan.pdf | non-psychology / self-help (agent-judged) |
 | 3933 | OGGEH Pitch Deck.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3934 | OSN Movie Night Proposal - Onci, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3937 | Photography service agreement.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3560,6 +3331,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3941 | Program 1612.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3942 | Quatation.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3943 | RFP 014-2022 Production of Video(s) - Mostafa, H.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3944 | RFP-NSTI Festival Photo Cinematograpgy - Loughran, C.pdf | dup of final (same bytes size): RFP-NSTI Festival Photo Cinematograpgy - Conor Loughran - 20 |
 | 3948 | Report 220511 113333.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3949 | Research Proposal Josh - Alfons, D.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3950 | Resume Haneen Moutaz.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3578,11 +3350,13 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3965 | Sara Saeed.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3967 | Shooting Plan (Arch&Lifestyle).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3968 | Show Planner Eng.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3969 | Silent Shutter CR.pdf | dup of ../need renaming/new/Silent Shutter CR.pdf |
 | 3970 | Silent Shutter Transfer 11640 EG.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3972 | Silent Shutter transfer.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3974 | Snuggs Egypt DEC 14 B.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3976 | Sohila bahaa mustafa cv.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3977 | Sotir - المخلص.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3978 | Sparkle Events - Portfolio - User, M. O.pdf | non-English text |
 | 3980 | TETRAPAK MD.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3981 | TGC - Home Delivery Menu - El-Hambouly, O.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3982 | TGC - Home Delivery Menu-1.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3590,6 +3364,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3986 | The Cost.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3987 | Toqa Mohamed CV.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3989 | VIDEO CAMERA2 - AbdAllah, E.pdf | under 30 pages (leaflet/worksheet/article) |
+| 3990 | Valeo Journey Structure Handout.pdf | non-psychology / self-help (agent-judged) |
 | 3991 | Valeo-Trust- handout.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3992 | Videography down payment 30-9.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3995 | Wedding Package for Sonesta (1)-1.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3598,6 +3373,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3999 | Your Wedding Guide instagram package.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4001 | bd901ab1-5d46-409c-b59c-fd01ac0c0545 Fiche 2 4eme.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4002 | bf20ebe0-44d7-43ca-95cc-54ae03f9206f primary 4 revision 2.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4003 | brainquil programs catalogue 2023 230711 172934.pdf | non-psychology / self-help (agent-judged) |
 | 4004 | clevel OPMG Summary.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4006 | cv pdf.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4008 | eInvoicing.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3605,6 +3381,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4011 | family coach - Mohsen, D.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4012 | file (17).pdf | under 30 pages (leaflet/worksheet/article) |
 | 4013 | file (43).pdf | under 30 pages (leaflet/worksheet/article) |
+| 4014 | guide-gestion-de-colere-arb.pdf | dup of final (same bytes size): دليل الممارسة لإدارة الغضب_جان غو_لويس شالو_تانه-لان نغو.pd |
 | 4019 | malik hussein CV.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4020 | manar mahmoud ali - Al, M. M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4025 | orphans day.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3624,11 +3401,30 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4043 | اقرار مينا محب.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4044 | الصحة النفسية للأسرة واثرها على الطفل.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4045 | الصدمة النفسية الناتجة عن الكوارث الطبيعية تعريفها آثارها على الأطفال وأساليب علاعجها.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4046 | العادات الذرية - James Clear.pdf | dup of ../need renaming/new/العادات الذرية - James Clear.pdf |
 | 4052 | بيان البنك المركزي 16 يناير 2023.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4057 | عقد تسويق عقاري غير حصرى.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4059 | كشف الحضور.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4071 | (David L. Rennie) Person-Centred Counselling An E  .pdf | dup of final (same bytes size): Person-Centred Counselling_An Experiential Approach.pdf |
+| 4072 | (Durt, - Christoph - Fuchs, - Thomas - Tewes, - Christian) Embodiment, Enaction, and Culture PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 4075 | (Mark Letteri) Heidegger and The Question of Psychology  .pdf | non-psychology / self-help (agent-judged) |
+| 4083 | (Routledge Handbooks in Philosophy) Thomas Szanto (Editor), Hilge Landweer (Editor) - The Routledge Handbook of Phenomenology of Emotion-Routledge (2020)  .pdf | non-psychology / self-help (agent-judged) |
+| 4084 | (Stuart - J. - Eisendrath - (Eds.) ) MBCT Innovative Applications PDF.pdf | dup of - Eisendrath - (Eds.) ) MBCT Innovative Applications PDF.pdf |
+| 4090 | 0226713296.pdf | non-psychology / self-help (agent-judged) |
+| 4091 | 1 4965250165775532177.pdf | non-psychology / self-help (agent-judged) |
+| 4092 | 10 Steps to Effective Leadership Skills - Khiami, Mohamed M.pdf | non-psychology / self-help (agent-judged) |
+| 4094 | 100 Questions (and Answers) About Research Methods - Neil J. Salkind;.pdf | non-psychology / self-help (agent-judged) |
 | 4095 | 100 Therapy Questions.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4096 | 100 Ways to Energise Groups - Games to use in workshops, meetings and the community - International HIV - AIDS Alliance.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4097 | 100 training games - Kroehnert, Gary.pdf | non-psychology / self-help (agent-judged) |
+| 4098 | 100-Day Personal Happiness Planner - Kingstown College.pdf | non-psychology / self-help (agent-judged) |
+| 4099 | 1013300330-Reporting-Qualitative-Research-in-Psychology-Heidi-M-Levitt-ebook-testbank-solutions-2026-enhanced-release.pdf | non-psychology / self-help (agent-judged) |
+| 4101 | 19836 - Margaret Clark.pdf | non-psychology / self-help (agent-judged) |
+| 4103 | 2000b41c.pdf - ZOLTAN KOVECSES.pdf | non-psychology / self-help (agent-judged) |
+| 4104 | 2010 - Handbook of Diagnosis and Treatment of Bipolar Disorders - Ketter  .pdf | non-English text |
+| 4106 | 2018 Complete Worksheets For Russ Harris Books - Ilana Meneses.pdf | non-psychology / self-help (agent-judged) |
+| 4108 | 2022 23 Mental Health Awareness Toolkit.pdf | non-psychology / self-help (agent-judged) |
+| 4109 | 21 Days of Effective Communication - Everyday Habits and Exercises to Improve Your Communication Skills and Social Intelligence (Positive Psychology Coaching Series Book 17) - Tuhovsky, Ian.pdf | non-psychology / self-help (agent-judged) |
 | 4110 | 24 Character Strengths Overview.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4112 | 2nd Edition - Rebecca Marks.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4113 | 3 Meaning Valued Living Exercises.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3636,185 +3432,901 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4115 | 3 Self Compassion Exercises Pack.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4116 | 3 Stress Burnout Prevention Exercises.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4117 | 30-Day Life Purpose Challenge Guide.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4118 | 30-Day Self-Esteem Confidence Guide - Stefan Pylarinos.pdf | non-psychology / self-help (agent-judged) |
+| 4121 | 3rd Edition (ID) - 011 - PDF Candy Desktop.pdf | non-psychology / self-help (agent-judged) |
+| 4123 | 42 Rules For Your New Leadership Role - The Manual They Didn't Hand You When You Made VP, Director, or Manager.pdf | non-psychology / self-help (agent-judged) |
+| 4124 | 429759640-How-to-Support-Mental-Health-at-Work.pdf | non-psychology / self-help (agent-judged) |
+| 4127 | 5 Forces Destroying Your Relationship.pdf | OCR English pass: relationship self-help booklet; skipped |
 | 4128 | 50 Activities For Developing Emotional Intelligence.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4129 | 50 Concepts for a Critical Phenomenology - Weiss, Gail; Salamon, Gayle; Murphy, Ann V.pdf | non-psychology / self-help (agent-judged) |
+| 4130 | 50+ Art Therapy Exercises.pdf | non-psychology / self-help (agent-judged) |
+| 4131 | 51 Tips for Leadership Training - Bundle.pdf | non-psychology / self-help (agent-judged) |
+| 4132 | 54451 Txt.pdf | non-psychology / self-help (agent-judged) |
+| 4133 | 58849 text.pdf.pdf | non-psychology / self-help (agent-judged) |
+| 4136 | 9 smart habits of people with high emotional intelligence.pdf | non-psychology / self-help (agent-judged) |
+| 4138 | 9780077395544.pdf.pdf | non-psychology / self-help (agent-judged) |
+| 4139 | 9781317361190.pdf.pdf | non-psychology / self-help (agent-judged) |
+| 4140 | 9781585623143.pdf.pdf | non-English text |
+| 4141 | 9781585623242.pdf.pdf | non-English text |
+| 4142 | 9781585627264.pdf.pdf | non-English text |
+| 4145 | ?p 86973- Practical-Resource-For-Investigating-Social-Science-Phenomena-Clara-E-Hill.pdf | non-English text |
+| 4146 | A Brief History of Shame.pdf | non-psychology / self-help (agent-judged) |
+| 4155 | A Cognitive-Behavioural Approach ( ) - Developing Resilience.pdf | non-psychology / self-help (agent-judged) |
+| 4157 | A Concise Introduction to Statistical Inference - Jacco Thijssen.pdf | non-English text |
+| 4160 | A Guide To Rational Living (First Edition) - Albert Ellis & Robert Harper  .pdf | dup of  Living (First Edition) - Albert Ellis & Robert Harper  .pdf |
+| 4163 | A Handbook On Supply Chain Management.pdf | non-psychology / self-help (agent-judged) |
+| 4166 | A Jungian Approach to Coaching; The Theory and Practice of Turning Leaders into People - Laurence Barrett.pdf | non-psychology / self-help (agent-judged) |
+| 4167 | A Manager's Guide To Self Development.pdf | non-psychology / self-help (agent-judged) |
+| 4168 | A Meeting of Minds - Mutuality in Psychoanalysis (Z-Lib - Io)  .pdf.crdownload | not a PDF (epub/other); convert later |
+| 4169 | A Mindfulness-Based Stress Reduction Workbook - Bob Stahl.pdf | non-psychology / self-help (agent-judged) |
+| 4177 | A Process Model - Gendlin, Eugene; Parker, Robert A.;.pdf | non-psychology / self-help (agent-judged) |
 | 4181 | A SESSION ON ENHANCING SELF AWARENESS.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4183 | A Therapist's Toolkit For Managing Anxiety - MARY JOYCE BASCO.pdf | non-psychology / self-help (agent-judged) |
+| 4191 | ANGER.pdf | non-psychology / self-help (agent-judged) |
+| 4194 | APA Handbook of Trauma Psychology volume 2 Trauma Practice.pdf | non-English text |
+| 4196 | APPLIED REGRESSION ANALYSIS AND GENERALIZED LINEAR MODELS Fox 2008.pdf | non-psychology / self-help (agent-judged) |
+| 4197 | APPTextbook of Hospital Psychiatry  .pdf | non-English text |
+| 4204 | Advance Statistical Methods in Data Science Chen.pdf | non-psychology / self-help (agent-judged) |
+| 4205 | Advanced Generalist Social Work Practice - Derezotes, David S.pdf | non-psychology / self-help (agent-judged) |
+| 4213 | Agile Project Management Overview.pdf | non-psychology / self-help (agent-judged) |
+| 4214 | Alan F. Schatzberg & Charles B. Nemeroff 01  .docx | not a PDF (epub/other); convert later |
+| 4216 | Alfred Adler - What Life Should Mean To You  .pdf | dup of /october 2/Alfred Adler - What Life Should Mean To You  .pdf |
+| 4220 | American Psychiatric Publishing Textbook of Psychosomatic Medicine - Levenson, James L.pdf | non-English text |
+| 4225 | An Introduction To The Philosophy of Psychology DV Daniel Weiskopf.pdf | non-psychology / self-help (agent-judged) |
+| 4226 | An Introduction to Bootstrap Methods with Applications to R - Michael R. Chernick.pdf | non-psychology / self-help (agent-judged) |
+| 4229 | An Introduction to Social Work and Social Welfare (6th ed.) - Mary Ann Suppes & Carolyn Cressy Wells.pdf | non-psychology / self-help (agent-judged) |
+| 4232 | An R Companion to Applied Regression - John Fox & Sanford Weisberg.pdf | non-psychology / self-help (agent-judged) |
+| 4233 | An R Companion to Applied Regression - John Fox,Sanford Weisberg.pdf | non-psychology / self-help (agent-judged) |
+| 4234 | An R Companion to Applied Regression John Fox 1544336462 9781544336466 - Edward Rogers.pdf | non-psychology / self-help (agent-judged) |
+| 4239 | Andy Clark - Being There - Putting Brain, Body, and World Together Again (1998, The MIT Press) PDF  .pdf | non-psychology / self-help (agent-judged) |
 | 4240 | Anger Assessment Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4241 | Anger Inventory - john Andersen.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4242 | Anger Log Worksheet Instructions.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4243 | Anger Management - Home Computer.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4244 | Anger Management Scale Overview.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4245 | Anger Management Workbook - Bushra Zeeshan.pdf | non-psychology / self-help (agent-judged) |
 | 4246 | Anger Management Worksheet for Adults - Kuna School District.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4247 | Anger Management Worksheets - Hlima Sadia.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4248 | Anger Management for Substance Abuse and Mental Health Clients - Andrew Berger.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4249 | Anger Tolerance Scale.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4250 | Anger Workbook  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 4251 | Anger Worksheets.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4258 | Anxiety Pages 9781623156237 REV-12 09.indd.pdf | non-psychology / self-help (agent-judged) |
+| 4259 | Anxiety Toolbox- Skills for Management - Kathy Blau;Elizabeth Poloskov.pdf | non-psychology / self-help (agent-judged) |
+| 4260 | Anxiety Workbook (revision) - Elizabeth Nick.pdf | non-psychology / self-help (agent-judged) |
+| 4262 | Anya Daly (Auth.) - Merleau-Ponty and The Ethics of Intersubjectivity-Palgrave Macmillan UK (2016) PDF  .pdf | Not psychology: philosophy (Merleau-Ponty phenomenology and ethics) |
+| 4263 | Applications of Good Psychiatric Management for Borderline Personality Disorder - Lois W. Choi-Kain;John G. Gunderson;.pdf | non-English text |
+| 4264 | Applied Categorical and Count Data Analysis - Tu, Xin M., Tang, Wan, He, Hua.pdf | Not psychology: statistics-only textbook (categorical and count data analysis) |
+| 4265 | Applied Multivariate Research - Lawrence Meyers, Glenn Gamst, A.J.Guarino.pdf | OCR English pass: pure multivariate statistics / research methods, skipped |
+| 4271 | Approaches to Art Therapy - Judith Aron Rubin.pdf | non-English text |
+| 4272 | Approaches to Art Therapy Theory and Technique 3rd Edition - Matthew Phillips.pdf | Unusable: ebook-store promo sample, 215 pages of unrelated scraped excerpts, no real index or art therapy content |
+| 4274 | Approaches to discourse - Schiffrin, Deborah.pdf | non-psychology (discourse analysis/linguistics) |
+| 4275 | Approaches to learning (MYP Workshop Category 3).pdf.pdf | non-psychology (IB MYP education workbook) |
+| 4278 | Architecture of Cognition - Rethinking Fodor and Pylyshyn's Systematicity Challenge - Calvo, Paco(Author).pdf | non-psychology (philosophy of cognitive science/connectionism, category theory) |
+| 4279 | Area Workshop Process - Pieter F Bouwer.pdf | non-psychology (facilitation/training workshop slides) |
+| 4281 | Asher s Occupational Therapy Assessment Tools 4th Edition by Ina Elfant Asher ISBN 156900353X 9781569003534 - Linda Walker.pdf | Skipped: promo sample; contents page of Asher OT assessment tools followed by unrelated random book excerpts (business, law, anatomy) |
+| 4284 | Attached - Amir Levine.pdf | Skipped: Bookey summary/promo of Attached (chapter summaries, no index) |
 | 4286 | Attachment Style Questionnaire PDF.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4296 | Authentic Healing Journey Workbook.pdf | non-psychology / self-help (agent-judged) |
 | 4297 | Autistic Burnout Guide - June Bushell.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4298 | Autistic Burnout vs. Depression Insights.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4302 | BK00004 Generalist Social Work Practice 2nd Edition Original PDF Ebook 1692141994  .pdf | non-psychology / self-help (agent-judged) |
+| 4304 | Basic Statistics - A Step By Step Approach - Deepak Bhartu.pdf | non-English text |
+| 4305 | Basic Statistics - Muhammad Saleem Akhtar PDF.pdf | non-English text |
+| 4307 | Bayesian Psychometric Modeling - Roy Levy.pdf | non-English text |
+| 4308 | Bayesian Statistical Methods - Brian J. Reich and Sujit K. Ghosh.pdf | non-psychology / self-help (agent-judged) |
+| 4310 | Beating Your Eating Disorder - A Cognitive Behavioral Self-Help Guide for Adult Sufferers and Their Carers - Glenn Waller, Victoria Mountford, Rachel Lawson, Emma Gray, Helen Cordery, Hendrik Hinrichsen.pdf | non-psychology / self-help (agent-judged) |
+| 4311 | Becoming A Professional Life Coach Lessons From The Institute of Life Coach Training.pdf | non-psychology / self-help (agent-judged) |
+| 4313 | Becoming Whole - A Jungian Guide to Individuation - Bud Harris.pdf | non-psychology / self-help (agent-judged) |
+| 4330 | Bipolar Disorder - Caponigro, Janelle M., Johnson, Sheri L, Lee, Erica H., Kring, Ann M.pdf | non-psychology / self-help (agent-judged) |
+| 4332 | Body Image Acceptance Guide Using ACT  .pdf | non-psychology / self-help (agent-judged) |
+| 4334 | Body-Mind Connection Explored  .pdf | non-psychology / self-help (agent-judged) |
+| 4337 | Boost Self-Esteem prelims - Boost Self-Esteem prelims.pdf | non-psychology / self-help (agent-judged) |
+| 4338 | Boosting Your Emotional Intelligence - Dr. Jason M. Satterfield.pdf | non-psychology / self-help (agent-judged) |
+| 4339 | Bootstrap Methods and Their Application.pdf | non-psychology / self-help (agent-judged) |
+| 4341 | Borderline Personality Disorder  .pdf | non-English text |
+| 4342 | Borderline Personality Disorder - A Complete BPD Guide for Managing Your Emotions and Improving Your Relationships - Dyer, Judy.pdf | non-psychology / self-help (agent-judged) |
 | 4344 | Boundaries Workbook - Resentment - Morgan Pommells.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4352 | Brief Anger Management Scale - Jordan Rothschild.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4358 | Building Resilience Through Reflection.pdf | non-psychology / self-help (agent-judged) |
+| 4360 | Business Partner B1+ CB.pdf | non-English text |
+| 4361 | Business Statistics Using Excel - Glyn Davis & Branko Pecar.pdf | non-psychology / self-help (agent-judged) |
+| 4363 | C-PTSD workbook letter size - Vintage Venom.pdf | non-psychology / self-help (agent-judged) |
 | 4367 | CBT Anger Management Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4369 | CBT Skills Workbook for Anxiety Management.pdf | non-psychology / self-help (agent-judged) |
+| 4371 | CBT for Managing Anxiety and Disorders  .pdf | non-psychology / self-help (agent-judged) |
 | 4373 | CD-RISC-10 Resilience Scale Instructions.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4377 | Career Coaching Toolkit User Guide.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4378 | Carl Gustav Jung The Red Book Liber Novu.pdf | non-psychology / self-help (agent-judged) |
 | 4379 | Carl Jung - The Self as Mandala - Jerome D. Levin Ph.D.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4385 | Case-Smith's Occupational Therapy for Children and Adolescents - Jane Clifford O’Brien PhD OTR FAOTA.pdf | non-psychology / self-help (agent-judged) |
+| 4387 | Causal Inference Workshop Overview.pdf | non-psychology / self-help (agent-judged) |
 | 4390 | Change Your Beliefs, Unleash Your Life - By Stefan Gonick.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4392 | Charles Zastrow, Karen K. Kirst-Ashman-Understanding Human Behavior and The Social Environment-Thomson Brooks - Cole (2007)  .pdf | non-psychology / self-help (agent-judged) |
+| 4396 | Choose To Lead Your Emotions.pdf | non-psychology / self-help (agent-judged) |
 | 4397 | Clarkson Chapter 1 A Multiplicity of Relationships in Psychotherapy - Michael Soth.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4398 | Clear Thinking.pdf | non-psychology / self-help (agent-judged) |
 | 4399 | Clear-the-limiting-beliefs - Kaiesha Page.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4401 | Clinical Anger Scale Assessment Guide - West Chester University.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4402 | Clinical Anger Scale Assessment Tool  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 4403 | Clinical Anger Scale Assessment Tool  45.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4404 | Clinical Anger Scale Assessment.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4405 | Clinical Anger Scale Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4410 | Clinical Manual for Assessment and Treatment of Suicidal Patients - John A. Chiles.pdf | non-English text |
+| 4412 | Clinical Manual of Child and Adolescent Psychopharmacology - Robert L. Findling (ed.).pdf | non-English text |
+| 4417 | Clinical Neurology  .pdf | non-psychology / self-help (agent-judged) |
+| 4427 | Coach Book.psd - Hugo Alberts.pdf | non-psychology / self-help (agent-judged) |
+| 4428 | Codependent - I do Love Too Much! When Our Self-Love, Self-Esteem and Self-Compassion Are Not Important, Narcissism and Codependency Become Toxic Relationships, Anxiety, and Emotional Abuse - Melwood, Melody.pdf | Self-help codependency book with no index; headings checked, no new psychology terms (codependency, narcissistic personality disorder, emotional abuse, self-compassion already present) |
+| 4433 | Cognitive Linguistics Geeraerts Al Eds 2006.pdf | Not psychology: cognitive linguistics handbook (linguistics) |
+| 4435 | Cognitive Therapy of Anxiety Disorders Science and Practice 1st Edition David A. Clark PHD Ebook Testbank Solutions High Quality Edition  .pdf | Promo sample (141 of about 600 pages, no index, contents only); needs full copy |
 | 4437 | Cognitive-Behavioral Conceptualization and Treatment of Anger - Jerry L. Deffenbacher.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4440 | Colorful Gradient Creative Portfolio Cover Document A4 - Viktoria Manifest.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4446 | Compassion Fatigue Workbook Overview  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 4450 | Comprehensive Mental Health Guide.pdf | non-psychology / self-help (agent-judged) |
+| 4452 | Conditions in Occupational Therapy - Effect on Occupational Performance - Ben Atchison & Diane Dirette.pdf | non-psychology / self-help (agent-judged) |
+| 4453 | Conditions in Occupational Therapy - Effect on Occupational Performance - Ben J. Atchison, PhD, OTR - L, FAOTA & Diane Powers Dirette, PhD, OTL, FAOTA.pdf | non-English text |
 | 4454 | Conditions in Occupational Therapy- Effect On Occupational Performance. ISBN 1609135075, 978-1609135072  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 4455 | Connectedness Full Journal.pdf | non-psychology / self-help (agent-judged) |
 | 4456 | Connor-Davidson Resilience Scale - CD-RISC.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4459 | Constructing and Reconstructing Childhood - Contemporary Issues in the Sociological Study of Childhood - Allison James and Alan Prout (edt).pdf | non-psychology / self-help (agent-judged) |
+| 4461 | Contemporary Human Behavior Theory - A Critical Perspective For Social Work (Susan P. Robbins, Pranab Chatterjee, Edward R. Canda)  .pdf | non-psychology / self-help (agent-judged) |
+| 4462 | Contemporary Psychoanalysis in America - Leading Analysts Present Their Work - Cooper, Arnold M.pdf | non-English text |
+| 4464 | Content and Consciousness Revisited- Carlos Muñoz-Suárez Felipe de Brigard Editors  .pdf | non-psychology / self-help (agent-judged) |
 | 4467 | Controlling Anger- A Client's Guide.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4468 | Coping With The Stress of Chronic Illness Using CBT, Mindfulness and Acceptance ( ) - Living With The Enemy.pdf | dup of final (same bytes size): Living with the Enemy_Ray Owen.pdf |
+| 4469 | Coping with BPD - DBT and CBT skills to soothe the symptoms of borderline personality disorder - Blaise Aguirre & Gillian Galen.pdf | non-psychology / self-help (agent-judged) |
 | 4471 | Copy of How to Manage & Cope with Anxiety.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4472 | Copy of Relationship Worksheets REV - Marcello Faglia.pdf | non-psychology / self-help (agent-judged) |
 | 4473 | Copy of Unhealthy Relationships Workbook - Ian Atkins.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4476 | Core Competencies in Social Work  .pdf | non-psychology / self-help (agent-judged) |
+| 4477 | Correlation Analysis For The Behavioral Sciences - Applied Multiple Regression.pdf | non-psychology / self-help (agent-judged) |
+| 4483 | Counselling Skills For Social Work PDF  .pdf | dup of final (same bytes size): Counselling Skills for Social Work - Lisa Miller.pdf |
+| 4490 | Courage To Be, The PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 4494 | Cream and Black Vinyl Renaissance Presentation.pdf | non-psychology / self-help (agent-judged) |
+| 4496 | CreativeFacilitation - Viv Mcmaster and Johnnie Moore.pdf | non-psychology / self-help (agent-judged) |
+| 4497 | Creswell and Poth, 2018, Qualitative Inquiry 4th - Mr.Phi's e-Library - Page 1 - 646 / Flip PDF Online / PubHTML5.pdf | OCR English pass. Skipped: qualitative research methodology textbook (pure research methods) |
 | 4498 | Creswell's Research Design 6th Edition - mohamed ait mesaoud.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4503 | Critical Realism for Psychologists; First Edition - David Pilgrim.pdf | non-psychology / self-help (agent-judged) |
+| 4505 | Crucial Conversations PDF - Crucial Conversations Tools For Talking When Stakes Are High.pdf | OCR English pass; non-psychology: business/self-help communication (Crucial Conversations) |
+| 4508 | Current Approaches To Metaphor Analysis in Discourse PDF.pdf | Linguistics/discourse analysis of metaphor; not psychology |
+| 4509 | Current Psychotherapies 11th Edition Danny Wedding - Anthony Schmidt.pdf | Text layer is garbage after front matter (random-word OCR junk); no usable content; needs clean copy |
+| 4510 | D Think Toolkit Design Thinking Applied.pdf | Design thinking toolkit; business/design, not psychology |
+| 4511 | DATA ANALYTICS - A Comprehensive Beginner’s Guide To Learn About The Realms Of Data Analytics From A-Z - Smith, Benjamin.pdf | Data analytics beginner guide; not psychology |
+| 4514 | DSM-5 Self-Exam Questions Guide  .pdf | non-English text |
+| 4515 | Dancing in the Flames- Goddess Insights.pdf | Goddess/mythology spiritual book; not psychology scan material |
+| 4516 | Daniel H. Pink. Drive.pdf | Popular business motivation book (Drive); no index of psychology terms worth scanning |
+| 4518 | Data analysis with Microsoft Excel - Berk, Kenneth N., 1938.pdf | Not psychology: Microsoft Excel data analysis / statistics software |
+| 4519 | David Friedman - Thought Exchange Overcoming Our Resistance.pdf | Not psychology: spiritual self-help (Thought Exchange); glossary inspected, terms are the author's own self-help vocabulary |
 | 4522 | December 2002 - katie sparks.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4525 | Defense Mechanisms Identification Worksheet  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 4526 | Defense Mechanisms Worksheet  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 4533 | Design Sprint Master - The Guide.pdf.pdf | non-psychology / self-help (agent-judged) |
+| 4534 | Design Thinking - Pressman, Andy.pdf | non-psychology / self-help (agent-judged) |
+| 4535 | Design Thinking Handbook Overview.pdf | non-psychology / self-help (agent-judged) |
+| 4536 | Design Thinking Methodology Book - Emrah Yayici.pdf | non-psychology / self-help (agent-judged) |
+| 4537 | Design and Methods, Third Edition, Applied Social Research Methods Series, Vol 5 ( ) - Dr. Robert K. Yin.pdf | non-psychology / self-help (agent-judged) |
+| 4538 | Designing & Leading Life-Changing Workshops - Creating the Conditions for Transformation in Your Groups, Trainings, and Retreats - Ken Nelson & David Ronka & Lesli Lang & Liz Korabek-Emerson & Jim White.pdf | non-psychology / self-help (agent-judged) |
+| 4539 | Designing Qualitative Research - Catherine Marshall & Gretchen B. Rossman.pdf | non-psychology / self-help (agent-judged) |
+| 4540 | Designing Your Life.pdf | non-psychology / self-help (agent-judged) |
+| 4541 | Developing Facilitation Skills - a handbook for group facilitators (3rd edition 2008) - Patricia Prendiville.pdf | non-psychology / self-help (agent-judged) |
 | 4542 | Developing Self-Compassion Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4543 | Developing Your Emotional Intelligence Workbook.pdf | non-psychology / self-help (agent-judged) |
+| 4549 | Dialogue Handbook for Workshop Facilitation.pdf | non-psychology / self-help (agent-judged) |
+| 4551 | Dialogue- The Art of Conducting A Dialogue ... and Facilitating Dialogue Workshops.pdf | non-psychology / self-help (agent-judged) |
+| 4553 | Diapositiva 1.pdf | non-psychology / self-help (agent-judged) |
+| 4555 | Dimensions of Human Behavior Person and Environment 7th Edition PDF DOWNLOAD  .pdf | non-psychology / self-help (agent-judged) |
+| 4556 | Dimensions of Human Behavior.pdf | non-psychology / self-help (agent-judged) |
 | 4558 | Directions - Below are several scenarios followed by types of thoughts people often have in similar situations - New User.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4561 | Discover Your Core Values Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4562 | Discover Your Why Workbook - Jessica Sheets.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4563 | Discovering Your Inner Power - A Workbook for the Warrior Within - Shale Paul, Candace Paul.pdf | non-psychology / self-help (agent-judged) |
 | 4565 | Distinguishing Bipolar and Borderline Traits.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4566 | Distress Tolerance Decision Tree.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4567 | Divorce Recovery Workbook Overview  .pdf | non-psychology / self-help (agent-judged) |
+| 4568 | DjVu Document.pdf | OCR English pass: SAGE Handbook of Qualitative Research (research methods, not psychology); skipped |
+| 4569 | Documentation Manual for Occupational Therapy - Crystal A. Gateley;.pdf | non-psychology / self-help (agent-judged) |
+| 4572 | Donald Winnicott Memorial Lecture.pdf | non-psychology / self-help (agent-judged) |
+| 4573 | Dream & existence - Foucault, Michel.pdf | non-psychology / self-help (agent-judged) |
+| 4575 | Dufresne - Tales From The Freudian Crypt (The Death Drive in Text and Context)  .pdf | non-psychology / self-help (agent-judged) |
 | 4577 | E-Book Eight Dates - Essential Conversations for a Lifetime of Love.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4578 | ECR-R Questionnaire for Relationship Assessment.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4581 | Eat That Frog! 21 Great Ways To Stop Procrastinating and Get More Done in Less Time ( ) - Brian Tracy.pdf | non-psychology / self-help (agent-judged) |
+| 4583 | Ebook - SCAN - OCR - Autism asperger- Social life - Temple Grandin, Sean Barron - Unwritten rules of social relationships.djvu.pdf | non-psychology / self-help (agent-judged) |
+| 4586 | Ego Psychology- Theory & Practice Insights  .pdf.crdownload | not a PDF (epub/other); convert later |
 | 4587 | Ego Strength Assessment Inventory.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4588 | Elementary Hydrostatics.pdf | OCR English pass; skipped: physics (hydrostatics) |
+| 4594 | Emotion and Value - Sabine Roeser,Cain Todd.pdf | non-psychology / self-help (agent-judged) |
+| 4596 | Emotional Intelligence - Atkinsons, Oliver J. & Patterson , Susan.pdf | non-psychology / self-help (agent-judged) |
+| 4598 | Emotional Intelligence Framework Guide  .ppt | not a PDF (epub/other); convert later |
 | 4599 | Emotional Intelligence Scale Manual.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4600 | Emotional Intelligence Scale Overview - Nandisha Mundra.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4601 | Emotional Intelligence Self-Assessment.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4602 | Emotional Intelligence Test Development.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4607 | Emotional Intelligence in Leadership  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 4609 | Emotional Intelligence.pdf | dup of final (same bytes size): Emotional Intelligence_Daniel Goleman.pdf |
 | 4610 | Emotional Maturity Scale Manual.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4611 | Emotional Maturity Scale Questionnaire.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4612 | Emotional Understanding in Psychoanalysis  .pdf.crdownload | not a PDF (epub/other); convert later |
+| 4615 | Emotions Value and Agency 1st edition by Christine Tappolet 0191089427 9780191089428 - Jessica Kelly.pdf | philosophy of emotion (Tappolet); not psychology |
+| 4618 | Enaction, Embodiment, Evolutionaty Robotics - Post-Cognitivism - Enaction PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 4621 | Engaging Ice-Breakers & Group Games - Mark Collard.pdf | non-psychology / self-help (agent-judged) |
+| 4622 | English For Psychology.pdf | non-psychology / self-help (agent-judged) |
 | 4623 | Enhancing Leadership Through EQ Skills - Renny Novita.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4624 | Enhancing Presentation Skills Training  .pdf | non-psychology / self-help (agent-judged) |
+| 4628 | Epistemilogy - The Key Thinkers.pdf | non-psychology / self-help (agent-judged) |
+| 4629 | Epistemology - An Introduction to the Theory of Knowledge - Rescher, Nicholas.pdf | non-psychology / self-help (agent-judged) |
 | 4631 | Eros Archetype in Personality Theory.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4638 | Essentials of Personality Disorders - John M. Oldham, Andrew E. Skodol, Donna S. Bender.pdf | dup of final (same name) |
+| 4639 | Essentials of Probability Theory for Statisticians - Michael A. Proschan & Pamela A. Shaw.pdf | non-psychology / self-help (agent-judged) |
+| 4641 | Evidence-based rehabilitation - a guide to practice.pdf | non-psychology / self-help (agent-judged) |
+| 4643 | Existence.pdf | non-psychology / self-help (agent-judged) |
 | 4645 | Existential Approach to Psychotherapy.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4647 | Existential Counselling and Psychotherapy In Practice - Emmy Van Deurzen.pdf | non-psychology / self-help (agent-judged) |
 | 4655 | Existential-Humanistic Psychotherapy - James F. T. Bugental.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4656 | ExistentialHumanistic Therapy - Schneider, Kirk J.;Krug, Orah T.;.pdf | dup of final (same bytes size): ExistentialHumanistic Therapy Kirk J. Schneider Orah T. Krug |
+| 4657 | Experiencing Leadership.pdf | non-psychology / self-help (agent-judged) |
+| 4658 | Experimental Phenomenology - Multistabilities (2nd Edition) - Ihde, Don(Author).pdf | non-psychology / self-help (agent-judged) |
+| 4663 | Facilitating Learner Centered Teaching.pdf | non-psychology / self-help (agent-judged) |
+| 4664 | Facilitating Scrum Team Effectiveness.pdf | non-psychology / self-help (agent-judged) |
 | 4665 | Facilitation Skills Training Workshop.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4666 | Facilitation.pdf | non-psychology / self-help (agent-judged) |
+| 4668 | Facing Love Addiction Giving Yourself the Power to Change the Way You Love 1st Edition Pia Mellody - Laura Wilson.pdf | non-psychology / self-help (agent-judged) |
+| 4677 | Feminism and pornography.pdf | non-psychology / self-help (agent-judged) |
+| 4678 | Feminist Theory - A Reader - Wendy Kolmar.pdf | non-psychology / self-help (agent-judged) |
 | 4680 | FileNewTemplate.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4681 | Final PDF.pdf | Not psychology: agile user story mapping playbook (DevMads) |
+| 4682 | Final-Master-A4-Anxious - Kellee Aleman.pdf | Self-help anxious attachment workbook/journal; no index, no term-bearing headings |
+| 4683 | Finch Bolin Kelley - Multilevel Modeling Using R.pdf | non-English text |
 | 4685 | First Aid for Mental Health.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4686 | First-Time Manager Handbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4687 | Five Modes of Scepticism Sextus Empiricus and the Agrippan Modes 1st edition by Stefan Sienkiewicz ISBN 0192519271 9780192519276 - Abigail Choi.pdf | Not psychology: philosophy of ancient scepticism (Sextus Empiricus) |
+| 4688 | Forensic Psychiatry.pdf | non-English text |
+| 4698 | Fox 2016 PDF.pdf | non-psychology / self-help (agent-judged) |
+| 4699 | Free Statistics Textbook PDF Download.pdf | OCR English pass: pure statistics textbook, skipped |
+| 4705 | Fuchs - in Defense of The Human Being (2021)  .pdf | non-psychology / self-help (agent-judged) |
+| 4706 | Fundamental Statistics for the Social and Behavioral Sciences - Howard T. Tokunaga.pdf | dup of  the Social and Behavioral Sciences - Howard T. Tokunaga.pdf |
+| 4709 | Fundamentals of Qualitative Research - Kakali Bhattacharya.pdf | non-psychology / self-help (agent-judged) |
 | 4712 | GPG Assertion Skills.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4713 | GROWING UP AS THE SCAPEGOAT TO A NARCISSISTIC PARENTS - Jay J Reid.pdf | non-English text |
+| 4714 | GWOR A01.QXD - ian deacon.pdf | non-psychology / self-help (agent-judged) |
+| 4721 | Generalized Linear Models - Ulf Olsson.pdf | non-psychology / self-help (agent-judged) |
 | 4726 | Gestalt Therapy- Understanding Shame.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4729 | Goal Setting Journal Guide.pdf | non-English text |
+| 4730 | God and Creation in the Theology of Thomas Aquinas and Karl Barth 1st Edition by Tyler Wittman ISBN B07JK5GS6C 9781108470674 - Mark Kelly.pdf | non-psychology / self-help (agent-judged) |
 | 4731 | Goleman's Emotional Intelligence Theory.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4732 | Gottman model.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4733 | Graduating From Guilt - Holly Michelle Eckert.pdf | non-psychology / self-help (agent-judged) |
+| 4734 | Graphical Data Analysis with R - Unwin, Antony.pdf | non-psychology / self-help (agent-judged) |
+| 4737 | Grieving Relentless Hope and Acceptance  .pdf | non-psychology / self-help (agent-judged) |
+| 4740 | Group Counseling Strategies and Skills 8th Edition - Jason Adams.pdf | non-psychology / self-help (agent-judged) |
+| 4742 | Groups A Counseling Specialty 7th Edition - Maria Stewart.pdf | non-psychology / self-help (agent-judged) |
+| 4743 | Groups Process and Practice 10th Edition Marianne Schneider Corey - Felix Williams.pdf | non-psychology / self-help (agent-judged) |
+| 4744 | Groups Process and Practice 10th Edition –Version - Linda Turner.pdf | non-psychology / self-help (agent-judged) |
+| 4745 | Groups Process and Practice HSE 112 Group Process I 10th Edition - David Harris.pdf | non-psychology / self-help (agent-judged) |
+| 4747 | HOW TO TALK TO ANYONE - The Only Practical Guide to Establish Effective Communication and Acquire Valuable Social Skills that will Improve Self-Confidence to Become the King of Your Emotions - King, Dale.pdf | non-psychology / self-help (agent-judged) |
+| 4755 | Handbook of Gender Research in Psychology; Vol. 2 - Joan C. Chrisler, Donald R. McCrear.pdf | non-English text |
+| 4760 | Handbook of Regression Methods - Derek Scott Young.pdf | non-English text |
+| 4761 | Handbook of Regression Modeling in People Analytics; With Examples in R and Python - Keith McNulty.pdf | Not psychology: HR people analytics / regression modeling in R and Python |
+| 4764 | Handbook of mentalizing in mental health practice.pdf | non-English text |
+| 4769 | Hartmann's Ego Psychology Insights  .pdf.crdownload | not a PDF (epub/other); convert later |
 | 4770 | Healing Codependency Workbook Guide.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4771 | Healing The Body and Awakening Consciousness With The Dalian Method.pdf | Not psychology: energy healing / chakra method (Dalian Method) |
+| 4775 | Healthy Relationships.pdf | Self-help blog ebook on dating relationships (Mark Manson), 54 pages, no index; not psychology |
+| 4776 | Heidegger Dictionary - Dahlstrom, Daniel O.(Author).pdf | Philosophy dictionary (Heidegger), not psychology |
+| 4777 | Heidegger's Being and Time - A Reader's Guide - William Blattner.pdf | Philosophy reader's guide (Heidegger Being and Time), not psychology |
+| 4779 | High-Performance Coaching for Managers; A Step-by-Step Approach to Increase Employees’ Performance and Productivity - William J. Rothwell.pdf | Business and HR managerial coaching book, not psychology |
+| 4785 | How To Choose, Use and Maximize Value For Yourself and Your Team - S Mcadam (Thorogood Publishing) - 2005 (1854182544) - Coaching - Executive Coaching.pdf | non-psychology / self-help (agent-judged) |
+| 4787 | How To Win Friends and Influence People ( ) - Dale Carnegie.pdf | non-psychology / self-help (agent-judged) |
+| 4789 | How to Lead for Daring New Leaders - The No-Nonsense Guide to Develop Basic Leadership Skills. Discover Your Power to Be In Charge - Wyatt, Paul A.pdf | non-psychology / self-help (agent-judged) |
+| 4791 | How to Start a Difficult Conversation - Sarah Simpson.pdf | non-psychology / self-help (agent-judged) |
+| 4796 | Human Behavior in Macro Social Environment  .pdf | non-psychology / self-help (agent-judged) |
+| 4797 | Hypothesis Testing - A Visual Introduction To Statistical Significance - Scott Hartshorn.pdf | dup of troduction To Statistical Significance - Scott Hartshorn.pdf |
 | 4800 | IMPROVE THE MOMENT WORKSHEET.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4802 | INNER WORK Using Dreams and Active Imagin - Robert A. Johnson, Robert Johnson - Gabriel Naulleau.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4803 | INTRODUCTION TO LINEAR REGRESSION ANALYSIS - DOUGLAS C. MONTGOMERY.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4807 | Ideal Life Workbook for Purposeful Living.pdf | non-psychology / self-help (agent-judged) |
 | 4810 | Ikigai - Catherine Serusclat.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4816 | Increase your EQ - Increase Your Influence and Improve Your Social - Matt Place.pdf | non-psychology / self-help (agent-judged) |
+| 4830 | Intelligence and Spirit - Reza Negarestani;.pdf | non-psychology / self-help (agent-judged) |
 | 4834 | Interpersonal Dependency Inventory Overview.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4838 | Intertwinings - Interdisciplinary Encounters With Merleau-Ponty - Gail Weiss.pdf | non-psychology / self-help (agent-judged) |
+| 4839 | Interviewing For Qualitative Inquiry A Relational Approach 1st Edition Ruthellen Josselson Ebook Testbank Solutions Optimized Page Format.pdf | non-psychology / self-help (agent-judged) |
 | 4841 | Intolerance of Uncertainty.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4845 | Introduction to Functional Data Analysis.pdf | statistics only (functional data analysis), not psychology |
+| 4849 | Introduction to Statistics Overview.pdf | statistics-only lecture slides, not psychology |
+| 4850 | Introduction to Statistics and Data Analysis - Christian Heumann, Michael Schomaker & Shalabh.pdf | statistics and data analysis textbook with R, not psychology |
+| 4851 | Introduction to Statistics.pdf | statistics-only slides, not psychology |
+| 4855 | Issues and Ethics in the Helping Professions 8th Edition Gerald Gerald Corey Corey - Ruth Phillips.pdf | Junk text: after front matter pages 12-197 are random unrelated Project Gutenberg text; no usable content |
+| 4856 | It Wasn't Your Fault - Beverly Engel.pdf | Self-help book for abuse survivors (no index, no glossary); not a scholarly psychology text |
+| 4857 | J2P and P2J Ver 1 - Qualitative Research Design.pdf | OCR English pass: qualitative research design (research methods); skipped |
+| 4867 | John Macquarrie - Existentialism  .pdf | non-psychology / self-help (agent-judged) |
+| 4869 | Joseph M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf | dup of M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf |
+| 4870 | Josh Hudson's 5-Step ERM Method  .pdf | non-psychology / self-help (agent-judged) |
 | 4871 | Journal Prompts for Emotional Healing - Widia Anggraeni.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4884 | Kielhofner's Model of Human Occupation - Theory and Application - Renee Taylor.pdf | non-English text |
 | 4885 | Kindness Workbook- Bumble x MindPeers - Isha Gupta.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4888 | LICENSURE - CERTIFICATION BY STATES & DC - Christie Lum.pdf | non-psychology / self-help (agent-judged) |
+| 4896 | LangerPhenomenologyof Perception PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 4898 | Language, Mind, and Culture - A Practical Introduction - Zoltan Kovecses.pdf | non-psychology / self-help (agent-judged) |
+| 4900 | Lead People...Manage Things - Brian Ward.pdf | non-psychology / self-help (agent-judged) |
+| 4901 | Lead Your Boss The Subtle Art of Managing Up John Baldoni PDF.pdf | non-psychology / self-help (agent-judged) |
+| 4902 | Lead Your Boss1.pdf | non-psychology / self-help (agent-judged) |
+| 4903 | Leadership Communication, Fourth Edition - Deborah J. Barrett.pdf | non-psychology / self-help (agent-judged) |
 | 4904 | Leadership Development Roadmap.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4905 | Leadership Models.pdf | non-psychology / self-help (agent-judged) |
 | 4906 | Leadership Styles Explained.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4907 | Leadership Styles Workbook - James Manktelow.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4908 | Leading with Feeling - Cary Cherniss.pdf | non-psychology / self-help (agent-judged) |
+| 4913 | Learning Statistics—Concepts and Applications in R - Dr. Talithia Williams.pdf | non-psychology / self-help (agent-judged) |
 | 4918 | Letting Go- A Surrender Technique - Shashank Gupta.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4919 | Letting Go- Gain Emotional Freedom From What Holds You Back.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4921 | Life Balance Problem Solving.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4922 | Life Coaching Course Handbook.pdf | non-psychology / self-help (agent-judged) |
+| 4924 | Linear Models and the Relevant Distributions and Matrix Algebra - David A. Harville.pdf | non-psychology / self-help (agent-judged) |
+| 4926 | Lingiardi Psychodynamic Diagnostic Manual PDM-3, Third Edition - Edited by Vittorio Lingiardi and Nancy McWilliams.pdf | non-psychology / self-help (agent-judged) |
+| 4932 | Louis G. Castonguay, Clara E. Hill (Eds.) - Transformation in Psychotherapy Corrective Experiences Across Cognitive Behavioral, Humanistic, And Psychodynamic Approaches-American Psychological Associa.pdf | non-English text |
+| 4937 | M.Johnson The body in the mind Univ. Chicago Press.pdf | OCR English pass: Johnson Body in the Mind, philosophy/cognitive linguistics of meaning, not psychology proper |
+| 4938 | MANAGING EMOTIONS IN POSITIVE WAYS - Ministry of Education.pdf | Classroom slide deck on managing emotions, 36 pages, no index or terms worth scanning; no files written |
 | 4939 | MBSR Course Handbook Overview.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4940 | MOODJUICE - Shyness & Social Anxiety - Self-help Guide - ric engelhardt.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4943 | Making Sense of Adult ADHD Booklet.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4947 | Managing Anger Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4948 | Managing People for the First Time - Gaining Commitment and Improving Performance - Julie Lewthwaite (2007).pdf | Not psychology: HR/management book (Managing People for the First Time) |
 | 4950 | Managing Social Anxiety- A Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4955 | Marie-Louise Von Franz, Archetypal Symbols in Fairytales Vol 1.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4957 | Mastering Emotional Intelligence for Success   .pdf | non-psychology / self-help (agent-judged) |
+| 4961 | Mastering the NationalCounselor Examination andthe Counselor PreparationComprehensive Examination, 3e - Bradley T. Erford & Danica G. Hays & Stephanie Crockett.pdf | non-psychology / self-help (agent-judged) |
+| 4962 | Mastering the Semi-Structured Interview and Beyond - Galletta, Anne,Cross, William E.pdf | non-psychology / self-help (agent-judged) |
+| 4964 | Materialist Phenomenology - A Philosophy of Perception - DeLanda, Manuel.pdf | non-psychology / self-help (agent-judged) |
+| 4965 | Mathematical Modeling for Business Analytics - William P. Fox.pdf | non-English text |
+| 4966 | Mathematical Statistics With Applications - Asha Seth Kapadia,Wenyaw Chan,Lemuel A. Moyé.pdf | non-psychology / self-help (agent-judged) |
+| 4968 | Maybe You Should Talk to Someone - Lori Gottlieb.pdf | non-psychology / self-help (agent-judged) |
+| 4969 | Medical Illness and Schizophrenia - Jonathan M. Meyer, Henry A. Nasrallah.pdf | non-English text |
+| 4970 | Mehmetoglu, Jakobsen. Applied Statistics Using Stata - Mehmet Mehmetoglu & Tor Georg Jakobsen.pdf | non-psychology / self-help (agent-judged) |
+| 4974 | Melanie Klein Narrative of an Adult Analysis 1st Edition by Christine English 1000886182 9781000886184 - Manuel Wright.pdf | non-psychology / self-help (agent-judged) |
+| 4977 | Mental Health Awareness Presentation - Susan Carlick.pdf | non-psychology / self-help (agent-judged) |
+| 4978 | Mental Health Care and Human Rights.pdf | non-psychology / self-help (agent-judged) |
+| 4979 | Mental Health Self-Help Toolkit.pdf | non-psychology / self-help (agent-judged) |
+| 4980 | Mental Health Toolkit for Teachers.pdf | non-psychology / self-help (agent-judged) |
+| 4981 | Mental Health Worksheets.pdf | non-psychology / self-help (agent-judged) |
+| 4982 | Mental Health and Mental Disorders - Len Sperry.pdf | non-English text |
+| 4983 | Mental Health in the Workplace.pdf | non-psychology / self-help (agent-judged) |
+| 4984 | Mental Illness and Psychology - Michel Foucault.pdf | non-psychology / self-help (agent-judged) |
+| 4985 | Mental Toughness - Boost Your Self-Confidence and Self-Esteem to Build a Champion’s Mind. Stop Overthinking, Overcome Anxiety and Use Positive Energy - Scott, John & Miller, Ryan.pdf | non-psychology / self-help (agent-judged) |
+| 4986 | Mental Well-Being Impact Assessment Toolkit.pdf | non-psychology / self-help (agent-judged) |
+| 4987 | Mental Well-being Impact Assessment Tool.pdf | non-psychology / self-help (agent-judged) |
+| 4988 | Mental health and work - Impact, issues and good practices - World Health Organization.pdf | non-psychology / self-help (agent-judged) |
 | 4989 | Mental health awareness guidebook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 4993 | Merleau Ponty - A Guide For The Perplexed  .pdf | non-psychology / self-help (agent-judged) |
+| 4994 | Merleau Ponty and The Ethics of Intersub  .pdf | non-psychology / self-help (agent-judged) |
+| 4995 | Merleau-Ponty Maurice. - The Structure of Behavior  .pdf | non-psychology / self-help (agent-judged) |
+| 4996 | Merleau-Ponty's Existential Phenomenology and the Realization of Philosophy - Smyth, Bryan A.pdf | non-psychology / self-help (agent-judged) |
+| 4997 | Merleau-Ponty’s Philosophy of Nature - Toadvine, Ted.pdf | non-psychology / self-help (agent-judged) |
+| 5002 | Metaphor and Communication - Gola, Elisabetta;Ervas, Francesca; & Francesca Ervas.pdf | non-psychology / self-help (agent-judged) |
+| 5003 | Metaphor and Metonymy Revisited Beyond the Contemporary Theory of Metaphor - Recent Developments and Applications - Gonzálvez-García, Francisco,Peña Cervel, María Sandra,Pérez Hernández, Lorena.pdf | non-psychology / self-help (agent-judged) |
+| 5005 | Metaphor and Writing - Figurative Thought in the Discourse of Written Communication - Philip Eubanks.pdf | non-psychology / self-help (agent-judged) |
+| 5006 | Metaphor in Cognitive Linguistics - Selected Papers from the 5th International Cognitive Linguistics Conference, Amsterdam, July 1997 - Gibbs, Raymond, W.(Editor).pdf | non-psychology / self-help (agent-judged) |
 | 5007 | Metaphors We Live by PDF.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5011 | Microsoft PowerPoint - Workshop Technology.pdf | non-English text |
 | 5012 | Microsoft Word - 04-2 Anger Worksheet Rating the Intensity of Each Type of Anger v1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5013 | Microsoft Word - 603-IDENTIFY YOUR CORE FEAR.doc.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5014 | Microsoft Word - Document15.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5015 | Microsoft Word - Handouts 030511 2.doc.pdf | non-psychology / self-help (agent-judged) |
 | 5016 | Microsoft Word - J Kabat-Zinn - Guided Mindfulness Meditation - 1.doc - Anony Mouse.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5017 | Microsoft Word - L&J.doc.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5018 | Microsoft Word - Lecture8 Hendrix.doc.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5019 | Microsoft Word - MFT Clinical Training Handbook 212Loma Linda University.docx - mary moline.pdf | non-psychology / self-help (agent-judged) |
+| 5020 | Microsoft Word - Opening Pages - Jim Rough.pdf | non-psychology / self-help (agent-judged) |
+| 5022 | Microsoft Word - Sterrett Title.pdf | non-psychology / self-help (agent-judged) |
 | 5023 | Microsoft Word - The CLINICAL ANGER SCALE with SCORING INSTRUCTIONS.doc.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5024 | Microsoft Word - The Insider.doc - Holly Reeves.pdf | Promotional Sedona Method self-help guide (marketing booklet), no index; not a clinical text |
 | 5026 | Microsoft Word - a Scoring the CD-RISC.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5028 | Microsoft Word - obaat eng 26jun2012 ltr.docx - The Work.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5029 | Microsoft Word - self compassion exercise.doc - Kristin Neff.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5030 | Mina Moheb personal photo.png | not a PDF (epub/other); convert later |
 | 5033 | Mindfulness Exercises for Anxiety Relief - Kaethe Weingarten.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5034 | Mindfulness For Beginners Mental Health Ebook - Brian Gift.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5038 | Mindfulness Techniques.pdf | non-English text |
+| 5040 | Mindfulness and Acceptance in Behavioral Medicine Current Theory and Practice by Lance McCracken  .pdf.crdownload | not a PDF (epub/other); convert later |
 | 5042 | Mindfulness at Work.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5045 | Mindfulness for Stress and Emotions.pdf | non-psychology / self-help (agent-judged) |
+| 5046 | Mindfulness, Acceptance, and Positive Psychology.pdf | non-psychology / self-help (agent-judged) |
+| 5048 | Mindfulness-Based Cognitive Therapy Overview.pdf | non-psychology / self-help (agent-judged) |
+| 5052 | Mindfulness-Based Stress Reduction Activities Workbook.pdf | non-psychology / self-help (agent-judged) |
+| 5056 | Mindset, Skillset, Toolset in Design Thinking.pdf | non-psychology / self-help (agent-judged) |
+| 5059 | Modern Data Science with R - Benjamin S. Baumer, Daniel T. Kaplan & Nicholas J. Horton.pdf | non-English text |
+| 5062 | Modern Social Work Theory (5th ed.) - Malcolm Payne.pdf | non-psychology / self-help (agent-judged) |
 | 5063 | Module 10 - Challenging Maladaptive Thoughts and Beliefs.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5068 | Motivational Interviewing for Mental Health Clinicians - Frey, Jennifer;Hall, Ali;.pdf | non-English text |
+| 5070 | Multivariate Data Analysis - An introduction to Multivariate Analysis, Process Analytical Technology and Quality by Design - Kim Esbensen & Brad Swarbrick & Frank Westad.pdf | non-psychology / self-help (agent-judged) |
+| 5071 | Multivariate Data Analysis.pdf | OCR English pass: Multivariate Data Analysis (statistics); skipped |
+| 5072 | Multivariate Statistical Inference and Applications.pdf | non-psychology / self-help (agent-judged) |
+| 5073 | Multivariate Statistics Made Simple - A Practical Approach - Sarma, K. V. S.pdf | non-psychology / self-help (agent-judged) |
+| 5074 | Must Read Supply Chain and Logistics Management Made Easy.pdf | non-psychology / self-help (agent-judged) |
+| 5076 | Narrative Methods for the Human Sciences - Riessman, Catherine Kohler.pdf | non-psychology / self-help (agent-judged) |
+| 5082 | Narratology Introduction To The Theroy of Narrative, Third Ediction  .pdf | OCR English pass: Bal Narratology, literary theory, not psychology |
+| 5086 | Nervous System Regulation Workbook.pdf | non-psychology / self-help (agent-judged) |
+| 5093 | No-Drama Discipline - Daniel Siegel.pdf | non-psychology / self-help (agent-judged) |
+| 5096 | Occupation-Based Activity Analysis by Heather Thomas PHD OTRL  .pdf | non-psychology / self-help (agent-judged) |
+| 5097 | Occupational Therapy Assessment Tools  .pdf | non-English text |
+| 5098 | Occupational Therapy in Community and Population Health Practice - Marjorie E. Scaffa & S. Maggie Reitz.pdf | non-psychology / self-help (agent-judged) |
+| 5103 | On Emotions - Philosophical Essays - John Deigh.pdf | non-psychology / self-help (agent-judged) |
+| 5110 | Online Course Facilitation Guide.pdf | Not psychology: online course facilitation guide |
+| 5111 | Ontological Analysis of the Body  .pdf | Not psychology: Michel Henry philosophy and phenomenology of the body |
+| 5112 | Operations Management - Kumar, S. Anil.; Suresh, N.pdf | Not psychology: operations management textbook |
+| 5113 | Operations Management - Theory and Practice - B. Mahadevan.pdf | Not psychology: operations management textbook |
+| 5119 | PATTON 2015 Qualitative Research & Evaluation Methods.pdf | OCR English pass; skipped: qualitative research methods, not psychology |
 | 5120 | PCL-5 PTSD Checklist and Scoring Guide - Patty Cabrera.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5124 | PEP Web - Oedipal Love in the Counter Transference.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5126 | POSITIVE PSYCHOLOGY - Janell Arkin.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5128 | PSW 10(2) print.vp - Haworth Press.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5131 | Part 4 Facilitating Community Discussions Training Facilitators Manual 2021.pdf | non-psychology / self-help (agent-judged) |
 | 5133 | Path to Purpose Workbook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5144 | Phenomenology of Practice - Meaning-Giving Methods in Phenomenological Research and Writing - Max van Manen.pdf | non-psychology / self-help (agent-judged) |
+| 5149 | Playbook for Innovation Learning.pdf | non-psychology / self-help (agent-judged) |
+| 5157 | Positive Psychology - Elitsa Tilkidzhieva.pdf | non-psychology / self-help (agent-judged) |
+| 5162 | Positive-Psychology (1) - PDF - Io.pdf | non-psychology / self-help (agent-judged) |
+| 5166 | PowerPoint Presentation - Bakhtawar Jabeen.pdf | non-psychology / self-help (agent-judged) |
 | 5167 | PowerPoint Presentation - Lundberg, Christin.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5168 | PowerPoint Presentation - Mamta Bashisht.pdf | non-psychology / self-help (agent-judged) |
+| 5169 | PowerPoint Presentation - Noeleen Hills.pdf | non-psychology / self-help (agent-judged) |
+| 5170 | PowerPoint Presentation - Noha zakaria.pdf | non-psychology / self-help (agent-judged) |
+| 5173 | PowerPoint Presentation - Shanthi L.M DSA.pdf | non-psychology / self-help (agent-judged) |
 | 5174 | PowerPoint Presentation - Suresh, Subashini (Dr).pdf | under 30 pages (leaflet/worksheet/article) |
+| 5182 | Principles of Social Psychology.pdf | non-English text |
 | 5184 | Print.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5185 | Probability and Statistical Inference; From Basic Principles to Advanced Models - Miltiadis C. Mavrakakis.pdf | non-psychology / self-help (agent-judged) |
+| 5187 | Proceedings of the 7th Stress Workshop.pdf | non-English text |
 | 5192 | Promoting Mental Health Awareness Tips  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 5196 | Psychiatric Genetics - Applications in Clinical Practice  .pdf | non-English text |
+| 5223 | Psychological Self-Help Bibliography.pdf | non-psychology / self-help (agent-judged) |
+| 5225 | Psychological Testing PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 5233 | Psychoneuroscience- Bridging Mind and Brain  .pdf | non-English text |
+| 5241 | Psychotherapy Relationships That Work Volume 1 Evidence-Based Therapist Contributions John C Norcross - Anna Zhang.pdf | non-psychology / self-help (agent-judged) |
+| 5246 | Qualitative Research Practice - A Guide for Social Science Students and Researchers - Jane Ritchie & Jane Lewis & Carol Mcnaughton Nicholls & Rachel Ormston.pdf | non-psychology / self-help (agent-judged) |
 | 5247 | Qualitative Research Reporting Standards.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5248 | Qualitative Research and Evaluation Methods PDF.pdf | non-psychology / self-help (agent-judged) |
+| 5249 | Quantitative Methods For The Social Sciences PDF.pdf | non-psychology / self-help (agent-judged) |
+| 5250 | Quantitative Methods for the Social Sciences - Daniel Stockemer.pdf | non-English text |
+| 5252 | Quick Statistics Guide with Q&A.pdf | non-psychology / self-help (agent-judged) |
+| 5253 | README FIRST for a Users Guide to Qualitative Methods - Lyn Richards;Janice M. Morse;.pdf | non-psychology / self-help (agent-judged) |
+| 5257 | RICOEUR, Paul. Hermeneutics and The Human Sciences (The Task of Hermeneutics)  .pdf | Ricoeur hermeneutics, philosophy not psychology (73-page excerpt) |
+| 5258 | RYAN, THOMAS P. - (Wiley Series in Probability and Statistics) Modern Regression Methods - (2.pdf | statistics regression textbook, not psychology |
+| 5259 | Radically Remote (Joshua Davies).pdf | online facilitation/teaching guide, not psychology |
+| 5262 | Re-Write; A Trauma Workbook of Creative Writing and Recovery in Our New Normal - Duygu Balan.pdf | non-English text |
 | 5263 | React vs Respond Worksheet.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5267 | Reading critically, writing well - a reader and guide - Axelrod, Rise B;Cooper, Charles Raymond, 1934.pdf | Not psychology: college writing reader (Reading Critically, Writing Well) |
+| 5269 | RedesignLife Workbook.pdf | non-English text |
+| 5271 | Regression Modeling Strategies - With Applications To Linear Models - Frank E. Harrell.pdf | Not psychology: biostatistics regression modeling textbook (Harrell) |
 | 5279 | Reporting Quantitative Research in Psychology.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5281 | Resampling Methods For Dependent Data.pdf | Skipped: pure mathematical statistics (bootstrap for time series), no psychology content |
+| 5282 | Research Design and Methods - Kimberley A. Cox & Linda M. Crawford & John H. Hitchcock.pdf | Skipped: general social-science research methods text (education/policy), no psychology-specific terms |
+| 5283 | Research Methodology  .pdf | OCR English pass. Skipped: general research methodology textbook (pure research methods) |
+| 5285 | Research Methodology - Ranjit Kumar.pdf | OCR English pass; non-psychology: generic research methodology textbook |
+| 5287 | Research Methods and Statistics for Public and Nonprofit Administrators - Masami Nishishiba.pdf | non-psychology / self-help (agent-judged) |
 | 5288 | Research Methods and Statistics.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5291 | Research Methods in Psychology 6th Edition - Wei Morris.pdf | non-psychology / self-help (agent-judged) |
 | 5298 | Reversing Limiting Beliefs Formula.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5299 | Revision Notes in Psychiatry, Third Edition - Puri, Basant; Hall, Annie; Ho, Roger.pdf | non-English text |
+| 5303 | Routines that Work - Building Healthy Habits for ADHD Management 1 - MARCIN BOGUCKI.pdf | non-psychology / self-help (agent-judged) |
 | 5305 | SCORING INFORMATION FOR THE CSI-S - Information Systems.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5306 | SOCIAL CONSTRUCTIONISM - Vivien Burr.pdf | non-psychology / self-help (agent-judged) |
 | 5307 | STAXI-2 Manual (Part-1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 5308 | STAXI-2- Anger Assessment Tool 547.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5309 | STAXI-2- Anger Assessment Tool.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5310 | SUDS Distress Rating Scale Guide - Melissa Butler.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5311 | Sage Handbook of Qualitative Research Quality.pdf | non-psychology / self-help (agent-judged) |
+| 5318 | School Mental Health Toolkit.pdf | non-psychology / self-help (agent-judged) |
+| 5321 | Self Forgiveness Worksheet - Bushra Zeeshan.pdf | non-psychology / self-help (agent-judged) |
 | 5323 | Self as Context in Rule-Governed Behavior.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5324 | Self, No Self  .pdf | non-psychology / self-help (agent-judged) |
 | 5325 | Self-Awareness Questionnaire Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5326 | Self-Awareness Workbook Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5327 | Self-Awareness Worksheet for Adults  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 5328 | Self-Awareness Worksheet for Personal Growth.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5329 | Self-Awareness Worksheet- Who Am I?  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 5330 | Self-Awareness and Personal Growth Worksheet   .pdf | under 30 pages (leaflet/worksheet/article) |
+| 5331 | Self-Esteem Workbook for Women - How Self-Love and Self-Compassion Affirmations Can Help You Rising Self-Esteem and Confidence and Why You Need to Be Kind to Yourself to Get Rid of Anxiety - Kristin Winters.pdf | non-psychology / self-help (agent-judged) |
 | 5332 | Self-Exploration Process Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5333 | Self-Reflection for Personal Growth.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5337 | Sensorimotor Life.pdf | non-psychology / self-help (agent-judged) |
+| 5339 | Setting Boundaries After Divorce   .pdf | non-psychology / self-help (agent-judged) |
 | 5345 | Shadow Work Journal - Keila Shaheen.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5348 | Shame and Attachment - Pat Wilcox.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5349 | Shame and Self-Compassion Worksheet.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5350 | Shape Dynamics Relativity and Relationalism Flavio Mercati - Grace Meyer.pdf | non-psychology / self-help (agent-judged) |
 | 5355 | Silencing Your Inner Critic- A Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5360 | Situational Leadership Styles Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 5361 | Situational Leadership / Relevant Then, Relevant Now.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5364 | Slide 1 - Tim Robinson.pdf | non-psychology: teacher motivation workshop slide deck (education), no index, no new terms |
 | 5365 | Social Anxiety Worksheets for Self-Help - Magnus Nordmo.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5366 | Social Anxiety and Cognitive Behavioural Techniques.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5369 | Social Network Webbing Techniques - Eric Andersson.pdf | non-psychology: Liberating Structures business facilitation guide |
+| 5373 | Social Work Theories and Methods Overview  .pdf | non-psychology: social work theory/policy and sociology edited volume, no psychology terms |
+| 5385 | Solving Problems With Design Thinking Ten Stories of What Works by Jeanne Liedtka, Andrew King, Kevin Bennett.pdf | non-psychology / self-help (agent-judged) |
 | 5386 | Soothing The Traumatized Brain- Worksheets.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5389 | Standards.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5390 | State-Trait Anxiety Inventory Manual.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5391 | Statistical Regression and Classification From Linear Models to Machine Learning - Norman Matloff.pdf | non-psychology / self-help (agent-judged) |
+| 5393 | Statistics for Data Scientists and Analysts - Statistical approach to data-driven decision making using Python - Pant, Dipendra;Mukhiya, Suresh Kumar; & Suresh Kumar Mukhiya.pdf | non-psychology / self-help (agent-judged) |
+| 5394 | Statistics for the Social Sciences - Dr. Russell T. Warne.pdf | non-psychology / self-help (agent-judged) |
+| 5395 | Statistics in Action.pdf | non-psychology / self-help (agent-judged) |
+| 5397 | Statistics, Data Analysis, and Decision Modeling (5th ed.) - James R. Evans.pdf | non-psychology / self-help (agent-judged) |
 | 5398 | Staxi Inventory.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5399 | Steigler - The Neganthropocene - Cover.indd.pdf | non-psychology / self-help (agent-judged) |
+| 5401 | Stochastic Processes - From Applications to Theory - Pierre Del Moral and Spiridon Penev.pdf | non-English text |
+| 5402 | Strategic Thinking in Complex Problem Solving - Arnaud Chevallier.pdf | non-psychology / self-help (agent-judged) |
+| 5404 | Stress Management Workshop Guide.pdf | non-psychology / self-help (agent-judged) |
+| 5407 | Structuring the Thesis - Matching Method, Paradigm, Theories and Findings - David Kember & Michael Corbett (eds.).pdf | non-psychology / self-help (agent-judged) |
+| 5411 | Substance Abuse Treatment for Persons with Co-Occurring Disorders - Treatment Improvement Protocol 42 - SAMHSA.pdf | non-English text |
+| 5415 | Supportive Psychotherapy Manual  .pdf | non-English text |
+| 5421 | TA in Psychotherapy.pdf | non-psychology / self-help (agent-judged) |
+| 5422 | TEx (Talk on Excellence) for All Generation.pdf | non-psychology / self-help (agent-judged) |
+| 5424 | THE DYNAMICS OF PERSONALITY.pdf | non-psychology / self-help (agent-judged) |
+| 5425 | Taking Charge of Adult ADHD - Russell A. Barkley.pdf | non-psychology / self-help (agent-judged) |
+| 5426 | Taking the Fear Out of Data Analysis - Adamantios Diamantopoulos;Bodo B. Schlegelmilch;Georgios Halkias;.pdf | non-psychology / self-help (agent-judged) |
+| 5427 | Talk Like Ted - Carmine Gallo.pdf | non-psychology / self-help (agent-judged) |
+| 5431 | Team Building Activities Toolkit Club.pdf | non-psychology / self-help (agent-judged) |
 | 5432 | Team Building Templates Overview.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5433 | Team Leadership - Theories, Tools and Techniques - Drikus Kriek.pdf | non-psychology / self-help (agent-judged) |
+| 5435 | Test Theory - A Unified Treatment - McDonald, Roderick P.pdf | dup of Test Theory - A Unified Treatment - McDonald, Roderick P.pdf |
+| 5436 | Textbook of Antisocial Personality Disorder - Donald W. Black;Nathan J. Kolla;.pdf | non-English text |
+| 5437 | Textbook of Clinical Neuropsychiatry - Moore, David P.pdf | non-English text |
+| 5438 | Textbook of Forensic Psychiatry - Robert I. Simon & Liza H. Gold (eds.).pdf | non-English text |
+| 5439 | Textbook of Hospital Psychiatry, Second Edition - Harsh K. Trivedi, M.D., M.B.A.; Steven S. Sharfstein, M.D., M.P.A.pdf | non-English text |
+| 5440 | Textbook of Personality Disorders PDF.pdf | non-English text |
+| 5442 | Textbook of Traumatic Brain Injury 2 Edition 228x300 PDF  .pdf | non-English text |
+| 5445 | The American Psychiatric Association Publishing Textbook of Anxiety, Trauma, and OCD-Related Disorders - Naomi Simon;Eric Hollander;Barbara O. Rothbaum;Dan J. Stein;.pdf | non-English text |
+| 5446 | The American Psychiatric Association Publishing Textbook of Personality Disorders - Andrew E. Skodol;John M. Oldham;.pdf | non-English text |
+| 5448 | The American Psychiatric Publishing Textbook of Forensic Psychiatry - Robert I. Simon, Liza H. Gold.pdf | non-English text |
+| 5451 | The Analytic Attitude Roy Schaffer.pdf | non-psychology / self-help (agent-judged) |
+| 5464 | The Big Book Of Team Culture - Branislav Moga, Aleksandar Olic.pdf | non-psychology / self-help (agent-judged) |
+| 5466 | The Big Book of Conflict Resolution Games - Quick, Effective Activities to Improve Communication, Trust and Collaboration (Big Book Series) - Mary Scannell.pdf | non-psychology / self-help (agent-judged) |
+| 5472 | The Borderline Personality Disorder Workbook by Daniel J. Fox, PHD.pdf | non-psychology / self-help (agent-judged) |
+| 5476 | The Coaching Habit - Michael Bungay Stanier.pdf | non-psychology / self-help (agent-judged) |
+| 5482 | The Conflict of Interpretations Essays in - Paul Ricoeur  .pdf | non-psychology / self-help (agent-judged) |
 | 5483 | The Core Values.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5486 | The Crisis Kit PDF.pdf | non-psychology / self-help (agent-judged) |
 | 5488 | The Cycle of Anger - Therapist Aid LLC.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5492 | The Deleuze and Guattari Dictionary - Genosko, Gary, Young, Eugene B.pdf | non-psychology / self-help (agent-judged) |
+| 5501 | The End of Phenomenology - Sparrow, Tom.pdf | non-psychology / self-help (agent-judged) |
+| 5502 | The Essential Husserl by Dann Welton  .pdf | non-psychology / self-help (agent-judged) |
+| 5504 | The Evidence-Based Practitioner.pdf | non-psychology / self-help (agent-judged) |
+| 5505 | The Evolution of Human Pair Bonding Friendship and Sexual Attraction 1st Edition Michael R Kauth - Sarah Carter.pdf | non-psychology / self-help (agent-judged) |
+| 5506 | The Experiential Learning Toolkit - Blending Practice with Concepts - Colin Beard.pdf | non-psychology / self-help (agent-judged) |
+| 5508 | The Facilitator's Toolkit- Tools, Techniques and Tips For Effective Facilitation.pdf | non-psychology / self-help (agent-judged) |
+| 5509 | The Feminist Philosophy Reader - Alison Bailey - Justin Phillip Jimenez.pdf | non-psychology / self-help (agent-judged) |
+| 5511 | The Five Dysfunctions of a Team.pdf | OCR English pass: business/team leadership fable, not psychology, skipped |
+| 5512 | The Flight into The Unconscious.pdf | non-psychology / self-help (agent-judged) |
+| 5513 | The Generic Qualitative Approach to a Dissertation in the Social Sciences; A Step by Step Guide - Sandra Kostere.pdf | non-psychology / self-help (agent-judged) |
+| 5515 | The Good Research Guide - For Small-scale Social Research Projects - Martyn Denscombe.pdf | non-psychology / self-help (agent-judged) |
+| 5527 | The Intersubjective Perspective by Robert D Stolorow, George E. Atwood, Bernard Brandchaft.pdf | dup of obert D Stolorow, George E. Atwood, Bernard Brandchaft  .pdf |
+| 5530 | The Lacan Tradition Lionel Bailly Ebook Testbank Solutions Instant Open Format  .pdf | junk text: only front matter readable, chapter pages are scrambled word salad, no index |
+| 5531 | The Leadership Skills Handbook - Jo Owen.pdf | not psychology: business leadership skills handbook (Jo Owen) |
+| 5532 | The Leadership Skills Handbook - Jo Owen;.pdf | not psychology: business leadership skills handbook (Jo Owen) |
+| 5540 | The Manager As A Coach.pdf | Not psychology: HR / management performance coaching |
+| 5542 | The Mental Toughness Handbook.pdf | Not psychology: popular self-help (mental toughness), no index |
+| 5545 | The Mindfulness Solution - Ronald D. Siegel.pdf | non-psychology / self-help (agent-judged) |
+| 5551 | The Overthinking In Relationships Fix - Toxic Thoughts That Can Destroy Your Relationship And How To Fix Them - Rodney Noble.pdf | non-psychology / self-help (agent-judged) |
+| 5555 | The Philosophy Book - Big Ideas Simply Explained - Will Buckingham.pdf | non-psychology / self-help (agent-judged) |
+| 5556 | The Philosophy of Existentialism - Gabriel Marcel.pdf | non-psychology / self-help (agent-judged) |
+| 5559 | The Pocket Occupational Therapist For Families of Children With Special Needs (Cara Koscinski) ( ).pdf | non-psychology / self-help (agent-judged) |
+| 5563 | The Practical Playbook III - Working Together to Improve Maternal Health - Dorothy Cilenti, Alisahah Jackson, Natalie D. Hernandez, Lindsey Yates, Sarah Verbiest, J. Lloyd Michener & Brian C. Castrucci (eds.).pdf | non-psychology / self-help (agent-judged) |
+| 5580 | The Red Book - C.G. Jung.pdf | non-psychology / self-help (agent-judged) |
 | 5581 | The Red Book Jung.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5584 | The Routledge Handbook of Social Epistemology - Fricker, Miranda(Editor).pdf | non-psychology / self-help (agent-judged) |
+| 5585 | The Routledge Handbook of Social Work Theory - Malcolm Payne.pdf | non-psychology / self-help (agent-judged) |
+| 5586 | The Routledge International Handbook of Global Therapeutic Cultures - Daniel Nehring.pdf | non-psychology / self-help (agent-judged) |
 | 5587 | The SAGE Handbook of Qualitative Research 6th Edition ISBN 9781071836743, 1071836749 Full Text PDF.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5589 | The Search for Roots - Foreword - Lance Owens.pdf | non-psychology / self-help (agent-judged) |
+| 5590 | The Self-Esteem Regime - Clarissa Burt & Gary M. Krebs.pdf | non-psychology / self-help (agent-judged) |
+| 5591 | The Social Work Practicum, 8e - Cynthia L. Garthwait.pdf | non-psychology / self-help (agent-judged) |
+| 5597 | The Strengths Perspective in Social Work Practice (6th ed.) - Dennis Saleebey.pdf | non-psychology / self-help (agent-judged) |
+| 5598 | The Struggle Against Mourning  .docx | not a PDF (epub/other); convert later |
+| 5599 | The Systems Thinking Playbook - Exercises to Stretch and Build Learning and Systems Thinking Capabilities - Linda Booth Sweeney & Dennis Meadows.pdf | non-psychology / self-help (agent-judged) |
+| 5603 | The Theory of knowledge - classical and contemporary readings - Pojman, Louis P.pdf | non-psychology / self-help (agent-judged) |
+| 5611 | The Undiscovered Self.pdf | non-English text |
+| 5619 | The Workshop Survival Guide - How to design and teach educational workshops that work every time - Rob Fitzpatrick & Devin Hunt.pdf | not psychology (workshop design/teaching guide); no files |
+| 5624 | The manager's coaching toolkit - fast and simple solutions for busy managers - Allamby, David.pdf | Not psychology: managerial coaching toolkit (business/HR) |
 | 5626 | The psychodynamics of shame.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5627 | The relationship between shame and different types of anger - A theory-based investigation - Jennie Hejdenberg.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5629 | The-Wheel-of-Life.pdf.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5638 | Theory of Sampling and Sampling Practice Third Edition Francis R Pitard - Grace Robinson.pdf | non-psychology / self-help (agent-judged) |
+| 5639 | Theory-based treatment planning for marriage and family therapists - integrating theory and practice - Gehart, Diane R., 1969.pdf | non-English text |
+| 5643 | Thinking Strategically - The Competitive Edge in Business, Politics, and Everyday Life - Dixit, Avinash K. & Barry J. Nalebuff.pdf | non-psychology / self-help (agent-judged) |
+| 5644 | Thinking Teacher's Toolkit - Matthews, Ruth.,Lally, Jo.pdf | non-psychology / self-help (agent-judged) |
 | 5645 | Thomas Szanto and Hilge Landweer Eds The PDF.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5646 | Time Series for Data Science - Wayne A. Woodward.pdf | non-psychology / self-help (agent-judged) |
 | 5649 | Toni Wolff's Feminine Psyche Forms.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5650 | Totality and Infinity - Emmanuel Levinas, translated by Alphonso Lingis.pdf | non-psychology / self-help (agent-judged) |
+| 5653 | Training of Trainers- Facilitation Skills Guide.pdf | non-psychology / self-help (agent-judged) |
 | 5655 | Transference and Counter-transference issues in Gestalt Therapy - Helen kennedy.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5656 | Transference and Countertransference A Review.pdf | non-psychology / self-help (agent-judged) |
+| 5657 | Transference and Countertransference.pdf | non-psychology / self-help (agent-judged) |
+| 5660 | Trauma Recovery Workbook Guide - Derrick Martin.pdf | non-English text |
+| 5668 | Trauma-Informed Approach Handbook  .pdf | non-psychology / self-help (agent-judged) |
+| 5683 | Tuckman Print.indb.pdf | non-psychology / self-help (agent-judged) |
+| 5685 | US Letter ANXIETY n - Kristi cronan.pdf | non-psychology / self-help (agent-judged) |
+| 5686 | Ultimate Team Management Playbook.pdf | non-psychology / self-help (agent-judged) |
+| 5688 | Understand Statistics.pdf | non-psychology / self-help (agent-judged) |
 | 5690 | Understanding Anger Management Basics  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 5691 | Understanding Autistic Burnout Factors.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5692 | Understanding Chronic Anger Issues - Sasidharan R.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5694 | Understanding Emotional Intelligence  .pdf | non-psychology / self-help (agent-judged) |
 | 5699 | Understanding Jung's Symbols.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5701 | Understanding Phenomenology - Cerbone, David R.(Author).pdf | non-psychology / self-help (agent-judged) |
+| 5703 | Understanding Research Methods.pdf | non-psychology / self-help (agent-judged) |
+| 5704 | Understanding Research Methods; An Overview of the Essentials; 11 - Newhart Michelle.pdf | non-psychology / self-help (agent-judged) |
 | 5705 | Understanding Self-Compassion - Centre for Clinical Interventions.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5707 | Understanding Shame in Gestalt Therapy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5708 | Understanding Social Anxiety Workbook - Elsa Marsh.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5709 | Understanding Your Anger Style - Tracee Kinjo.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5710 | Understanding and Facilitating Adult Learning - Stephen Brookfield.pdf | OCR English pass; non-psychology: adult education/learning (Brookfield) |
 | 5713 | Understanding the believability and erotic value of ‘heterosexual’ men in gay pornography - Mark Kiss.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5714 | Unfuk Yourself, - Gary John Bishop.pdf | non-psychology / self-help (agent-judged) |
 | 5716 | Untitled 2 - Sugi Lanus.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5720 | Usage to User Interface Collaboratively designing and testing great UI - Jeff Patton.pdf | non-psychology / self-help (agent-judged) |
+| 5721 | Using R With Multivariate Statistics - Randall E. Schumacker.pdf | non-English text |
 | 5727 | WAYS OF COPING (Revised)*.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5730 | WSG Trailer.pdf | non-psychology / self-help (agent-judged) |
+| 5733 | What Computers Still Can't Do - Hubert L. Dreyfus.pdf | OCR English pass: Dreyfus, What Computers Still Cant Do (philosophy/AI); skipped |
 | 5738 | Wired for Love - Stan Tatkin.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5739 | Wise Leadership; A Toolbox for Sustainable Success - Eric H. Kessler.pdf | non-psychology / self-help (agent-judged) |
 | 5748 | Workplace Mental Health Policy Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5749 | Workplace Mental Health Solutions Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5750 | Workplace Mental Health Toolkit Guide.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5751 | Worksheet - Managing Frustration and Anger.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5752 | Worry Postponement Strategies.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5759 | Zizek The Indivisible Remainder On Schelling and Related Matters.pdf | non-psychology / self-help (agent-judged) |
 | 5762 | doi - 10.1016 - j.concog.2008.02.002.pdf | under 30 pages (leaflet/worksheet/article) |
+| 5763 | downmagaz.net - downmagaz.net.pdf | non-psychology / self-help (agent-judged) |
+| 5764 | hf_20261005_104151_ae142405-6acf-44eb-a8e3-29d7f2467e80.png | not a PDF (epub/other); convert later |
+| 5765 | hf_20261005_104210_6afe3f89-a51a-4f5f-8d91-0de52f7b9549.png | not a PDF (epub/other); convert later |
+| 5766 | hf_20261005_110439_108982ed-7d63-4685-9b68-03b4d847ae86.png | not a PDF (epub/other); convert later |
+| 5767 | hf_20261005_112311_533a5fc7-8c1d-4948-bbda-5d4a3ca893a5.png | not a PDF (epub/other); convert later |
+| 5768 | online_viewer_net.html | not a PDF (epub/other); convert later |
+| 5771 | the way of the dream (1987).pdf | dup of ../OCTOBER/The Way of The Dream (1987)  .pdf |
 | 5773 | استمارة التجربة السلوكية - دينا (The Worry Workbook).pdf | under 30 pages (leaflet/worksheet/article) |
+| 6001 | "Top 50 Questions To Ask Before You Get Engaged"- (Entrepreneur Version) Patrick Bet-David  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6004 | (طب نفسي وعلاجي 705) ٢٠٢٤  .docx | not a PDF (epub/other); convert later |
+| 6019 | 10 عادات يومية تدمر الثقة بالنفس  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6020 | 100 Questions To Ask Your Partner  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6021 | 1000 Questions To Ask Your Boyfriend  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6023 | 101 Essential Questions Before Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6024 | 101 Questions To Ask Before You Get Engaged PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 6025 | 101 Questions To Ask Each Other Before Getting Married  .pdf | non-psychology / self-help (agent-judged) |
+| 6028 | 13- أطفالنا والثقافة الجنسية (Christianlib.com)  .pdf | non-English text |
+| 6029 | 135 Personal Reflection Prompts  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6031 | 20 (Surprisingly Simple) Rules and Tools For A Great Marriage PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 6032 | 2026 Bible Study- Marriage & Lifestyle  .pdf | non-psychology / self-help (agent-judged) |
+| 6033 | 225 Long-Distance Relationship Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6034 | 25 Reasons for Wrong Relationships  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6036 | 260 Questions for Islamic Marriage Prep  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6037 | 276 Questions To Ask Before You Marry  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6042 | 36 Questions for Building Closeness  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6043 | 36 Questions to Deepen Connections  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6044 | 36 Questions to Foster Love  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6045 | 36 Questions to Ignite Love  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6047 | 45 لعبة ادارية تستخدم في التدريب بهدف كسر الجليد  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6048 | 491852890-Ld-Rebook.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6051 | 5 Steps To A Happy Marriage  .pdf | non-psychology / self-help (agent-judged) |
+| 6054 | 57 Killer Conversation Starters So You Can Talk To Anyone  .pdf | non-psychology / self-help (agent-judged) |
+| 6055 | 60 Things God Said About Sex Lester Sumrall  .pdf | non-psychology / self-help (agent-judged) |
+| 6058 | 646.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6059 | 7 Purposes of Marriage Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6060 | 7 Secrets To An Awesome Marriage Sample  .pdf | non-psychology / self-help (agent-judged) |
+| 6061 | 7 Stages of the Marriage Life Cycle  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6063 | A-Z of Marriage by Kingsley Okonkwo  .pdf | non-psychology / self-help (agent-judged) |
+| 6066 | Active Listening Skills Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6067 | Active Listening Skills Workshop Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6068 | Active Listening Skills and Techniques  .pdf | non-psychology / self-help (agent-judged) |
+| 6069 | Active Listening Skills, Examples and Exercises  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6070 | Answers for Your Marriage Guide  .pdf | non-psychology / self-help (agent-judged) |
+| 6071 | Arabic MHPSS TWG Guidelines  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6072 | Art of Powerful Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6073 | Biblical Foundations of Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6074 | Biblical Insights on Marriage and Divorce  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6075 | BigFiveInventory (1).pdf | under 30 pages (leaflet/worksheet/article) |
+| 6076 | BigFiveInventory.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6077 | Bioethics of Sexuality and Marriage  .pdf | non-psychology / self-help (agent-judged) |
+| 6078 | Building Love Maps in Relationships  .pdf | non-psychology / self-help (agent-judged) |
+| 6079 | CBT Techniques for Group Therapy Sessions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6083 | Character Development Questionnaire  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6085 | Choosing a Life Partner Wisely  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6086 | Christian Marriage and Discipline Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6088 | Comprehensive Premarital Questionnaire  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6089 | Conversation Starters for Couples  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6091 | Couples Counseling Intake Form  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6092 | Couples Therapy Intake Questionnaire  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6094 | DR Myles Munroe Reclaiming Gods Original Purpose For Your Life  .pdf | non-psychology / self-help (agent-judged) |
+| 6095 | Dating - A Biblical Guide by Faith A. Oyedepo S  .pdf | non-psychology / self-help (agent-judged) |
+| 6096 | Deep Questions for Couples and Friends  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6097 | Deep Questions to Strengthen Couples  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6098 | Diiferent Strategies  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6099 | Divorce, Marriage and Remarriage Kenneth E Hagin  .pdf | non-psychology / self-help (agent-judged) |
+| 6103 | Effective Open-Ended Questioning Techniques  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6104 | Effective Questioning Techniques  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6105 | Effective Socratic Questioning in Therapy  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6107 | Engaging Questions for Deep Conversations  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6108 | Engaging Truth or Dare Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6109 | Essential Questions Before Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6110 | Essential Therapy Questions for Clients  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6112 | Fatherhood Principle - Myles Munroe  .pdf | non-psychology / self-help (agent-judged) |
+| 6113 | Four Seasons of Marriage Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6114 | Freelancer-Agreement-FL-2026-01-SAMY-ATEF-SAMY-HABIB.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6115 | GROW Model Coaching Questions Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6116 | Gottman Relationship Checkup Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6117 | Grit-Scale.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6119 | Happy Marriage- Weeping Marriage Guide  .pdf | non-psychology / self-help (agent-judged) |
+| 6122 | His Needs, Her Needs- Marriage Insights  .pdf | non-psychology / self-help (agent-judged) |
+| 6123 | I Almost Ruined My Marriage - Eno Jerry  .pdf | OCR English pass: Eno Jerry, I Almost Ruined My Marriage, Christian self-help memoir, not psychology |
+| 6126 | Intimacy-Building Questions for Couples  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6127 | Jane Greene and Anthony M. Grant. Solution Focused Coaching Managing People in A Complex World 2003. Momentum  .pdf | non-psychology / self-help (agent-judged) |
+| 6128 | Kahn - Plato and The Socratic Dialogue  .pdf | OCR English pass; skipped: philosophy (Plato, Socratic dialogue) |
+| 6129 | Keys For Men - Myles Munroe  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6130 | Keys to a Lasting Christian Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6131 | Keys to a Successful Marriage  .pdf | non-psychology / self-help (agent-judged) |
+| 6132 | Kingdom Marriage- A Practical Guide  .pdf | non-psychology / self-help (agent-judged) |
+| 6139 | Laura Weiss, M.D. Roberts - The American Psychiatric Association Publishing Textbook of Psychiatry-American Psychiatric Publishing, Incorporated (2019)  .pdf | dup of an earlier queue file (same name and size) |
+| 6140 | MAML_Volume 3_Issue 3_Pages 262-289.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6141 | Marital Duties of Husbands and Wives  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6142 | Marriage Counseling Guide for Couples  .pdf | non-psychology / self-help (agent-judged) |
+| 6143 | Marriage Counseling Guide for Couples  2.pdf | non-psychology / self-help (agent-judged) |
+| 6144 | Marriage Covenant - David O. Oyedepo  .pdf | non-psychology / self-help (agent-judged) |
+| 6145 | Marriage Ethics For Singles  .pdf | non-psychology / self-help (agent-judged) |
+| 6146 | Marriage Reconciliation Handbook  .pdf | non-psychology / self-help (agent-judged) |
+| 6147 | Mastering the Art of Asking Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6148 | Mastering the Art of Conversation  .pdf | non-psychology / self-help (agent-judged) |
+| 6151 | Modifying Intermediate and Core Beliefs  .pdf | non-psychology / self-help (agent-judged) |
+| 6152 | Navigating Divorce- A Guide for Couples  .pdf | non-psychology / self-help (agent-judged) |
+| 6155 | Noor_Book_com_العلاج_المعرفي_السلوكي_لأضطراب_القلق_المعمم_دراسة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6157 | Open vs Closed Questions Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6158 | Personal Identity Audit Questionnaire  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6160 | Powerful Coaching Questions Toolkit  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6161 | Pre-Marriage Course Overview  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6165 | Psycho-Social Support (PSS) Pp. Arabic Version - Abdullah Abdulrahman - March.24.2019 - Last Update-1  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6166 | Psychological Diagnosis Using ICD-11  .pdf | dup of an earlier queue file (same name and size) |
+| 6171 | Questionology Workshop Guide by Warren Berger  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6172 | Reflective Listening Skills Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6173 | Relationship Resolutions Guide  .pdf | non-psychology / self-help (agent-judged) |
+| 6174 | Relationships, 365 Day Devotional Mylesunroe 377pg  .pdf | non-psychology / self-help (agent-judged) |
+| 6175 | SS COMPLETE CR 2026.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6176 | Save Marriage Mini Course  .pdf | non-psychology / self-help (agent-judged) |
+| 6177 | Save Your Marriage Alone Guide  .pdf | non-psychology / self-help (agent-judged) |
+| 6178 | Saving Your Marriage Before It Starts Sample  .pdf | non-psychology / self-help (agent-judged) |
+| 6179 | Seven Stages of Marriage Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6180 | SilveraMartinussenogDahl2001.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6181 | Single and Ready To Mingle - Gods Principles For Relating, Dating & Mating  .pdf | non-psychology / self-help (agent-judged) |
+| 6183 | Socrates A Guide For The Perplexed PDF  .pdf | non-psychology / self-help (agent-judged) |
+| 6184 | Socrates and Socratic Schools Overview  .pdf | non-psychology / self-help (agent-judged) |
+| 6185 | Socratic Dialogue in CBT Techniques  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6186 | Socratic Dialogue in CBT- Expert Insights  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6187 | Socratic Questioning Put Into Clinical Practice  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6188 | Socratic Questioning Techniques Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6189 | Socratic Questioning Techniques Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6190 | Socratic Questioning Techniques for Therapists  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6191 | Socratic Questioning Techniques in Therapy  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6192 | Socratic Questioning in CBT Therapy  .docx | not a PDF (epub/other); convert later |
+| 6193 | Socratic Questioning-- Changing Minds or Guiding Discovery?  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6194 | Socratic Questions for Reflective Writing  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6199 | Stages of Growth in Marriage Explained  .pdf | Skipped: 39-page Christian marriage and family study booklet, not psychology |
+| 6200 | Stress Book  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6201 | Study Guide To Psychiatry DSM-5  .pdf | dup of an earlier queue file (same name and size) |
+| 6203 | Ten Weeks to a Better Marriage Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6206 | Textbook of Psychopharmacology, 6th Ed.  .pdf | dup of an earlier queue file (same name and size) |
+| 6207 | The Art of Asking Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6213 | The Stages of Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6214 | Things I Wish I'd Known Before We Got Married PDF  .pdf | Not psychology: Bookey summary of marriage self-help (Gary Chapman) |
+| 6217 | Types of Questioning Techniques Explained  .doc | not a PDF (epub/other); convert later |
+| 6218 | Types of Questioning Techniques Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6219 | Understanding Conjugal Love in Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6220 | Understanding God’s Design for Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6221 | Understanding Singleness and Divorce  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6222 | Using the Socratic Method in Classrooms  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6223 | When Am I Ready - Kingsley Okonkwo  .pdf | Not psychology: Christian relationship/courtship self-help |
+| 6227 | getHLP_Sleep_Wake_Visual_Report.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6228 | islamic Spouse Selection Workbook  .pdf | Not psychology: Islamic spouse selection workbook |
+| 6229 | segel 2026.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6233 | اتفاقية الجلسات  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6239 | ادوية الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6246 | استمارة التجربة السلوكية — نرمين (The Worry Workbook).pdf | under 30 pages (leaflet/worksheet/article) |
+| 6252 | اضطرابات القلق.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6254 | اضطرابات_القلق_النفسي_لدى_الأطفال.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6255 | اضطرابات_القلق_لدى_الاطفال_في_مرحلة_الطفولة_المتأخرة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6263 | الارشاد_الأسري_و_الخدمات_التي_يقدمها_للأسرة_و_فق_استراتيجيات_الارشاد.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6264 | الارشاد_في_خدمة_الجماعة_واكساب_الفتاة_الجامعية_مهارات_التعامل_الأسري.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6291 | الأسرة المضطربة  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6295 | الأمراض_النفسية_وأثرها_على_السلوك.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6304 | الإرشاد_والعلاج_النفسي_الواقعي_وتطبيقاته_التربوية_في_الأسرة_والمدرسة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6305 | الإرشاد_والعلاج_النفسي_منظور_متکامل_.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6307 | الإسعافات الأوّلية النفسيّة  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6351 | التنشيط السلوكي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6356 | التوحد_والعلاج_بالمساج_لويزا_سيلفا_#rff404_رف_404.epub | not a PDF (epub/other); convert later |
+| 6366 | الحرمان العاطفي داخل الاسرة.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6367 | الحرمان العاطفي والمشكلات.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6371 | الحقيبة التدريبية القبعات الست فى التفكير  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6375 | الخجل راي كروزير.pdf | non-English text |
+| 6390 | الرجال من المريخ والنساء من الزهرة  .pdf | non-English text |
+| 6400 | السيكوسوماتيك العلائقية  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6421 | الصدمات النفسية بين الأجيال  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6427 | الطريقة السهلة للإقلاع عن الإباحية - ملخّص عربي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6438 | العلاج الأسري و الارشاد النفسي .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6440 | العلاج الجماعي  .doc | not a PDF (epub/other); convert later |
+| 6442 | العلاج السردي-1  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6445 | العلاج السلوكي بالغمر Flooding  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6451 | العلاج المعرفي السلوكي المعاصر.pdf | dup of an earlier queue file (same name and size) |
+| 6453 | العلاج المعرفي السلوكي للاكتئاب (1).pdf | under 30 pages (leaflet/worksheet/article) |
+| 6454 | العلاج المعرفي السلوكي للاكتئاب.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6456 | العلاج المعرفي السلوكي للقلق.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6457 | العلاج المعرفي السلوكي م.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6458 | العلاج المعرفي لمرض الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6462 | العلاج النفسي بالقرآن0.pdf | dup of an earlier queue file (same name and size) |
+| 6463 | العلاج النفسي بالموسيقى0.pdf | dup of an earlier queue file (same name and size) |
+| 6466 | العلاج بالتنفيس الانفعالي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6467 | العلاج بالسيكودراما  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6471 | العلاج بخط الزمن  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6476 | العلاج_السلوكي_المعرفي_ببساطة_CBT_د_ماثيو_مكاي.epub | not a PDF (epub/other); convert later |
+| 6491 | الفصام مازن الفقي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6561 | الوظائف المعرفية والسيرورات الذهنية-كاملا  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6562 | الوعي بجروح الطفولة# PDF  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6573 | أدوات العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6578 | أزمة_علم_النفس_المعاصر_جورج_بولتزير.epub | not a PDF (epub/other); convert later |
+| 6601 | أفكارك و مشاعرك  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6624 | إبدأ بأيجاد المعنى.epub | not a PDF (epub/other); convert later |
+| 6631 | إدارة_القلق_والضغوط.pptx | not a PDF (epub/other); convert later |
+| 6642 | إنكار الموت.epub | not a PDF (epub/other); convert later |
+| 6645 | بحث حول الخدمة الاجتماعية عند المسنين  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6646 | بحث شامل حول نموذج العلاج الجماعي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6647 | بحث عن العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6649 | برنامج الأنشطة اليومية لمرضى الإدمان - نموذج ماتريكس  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6651 | بطارية 3  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6660 | تشافي الطفل الداخلي وجرح الاب والام  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6673 | تقديم كتاب 3 في 1 CBT DBT ACT  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6675 | تمرين الامتنان ل 28 يوم  .docx | not a PDF (epub/other); convert later |
+| 6686 | جلسة ارشاد نفسي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6693 | حقيبة مهارات التفكير الناق  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6702 | دراسة عن الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6717 | دليل كتابة الكورس.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6720 | دليل_الأشخاص_شديدي_الحساسية_جوديث_أورلوف.epub | not a PDF (epub/other); convert later |
+| 6733 | ديناميكية_جلسات_العلاج_النفسي_الجماعي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6738 | رسائل الامتنان  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6740 | رؤية_معاصرة_في_الإرشاد_والعلاج_النفسي_النظرية_والتطبيق.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6741 | سجل العلاج النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6769 | طرق_مساعدة_لاختيار_العلاج_النفسي_غير_الدوائي_في_حالات_الصدمات_النفسية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6771 | طريقك الى التعافي  .doc | not a PDF (epub/other); convert later |
+| 6805 | علم النفس العصبي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6851 | فنيات العلاج السلوكي المعرفي (1).pdf | under 30 pages (leaflet/worksheet/article) |
+| 6901 | كتاب الطفل الذي بداخلك يجب أن يجد منزلا PDF - شتيفاني شتال  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6941 | كتيب المشاعر الأساسية  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6960 | كيفيةعمل (التقرير الاجتماعي ومتابعة الحالة  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6971 | لصوص الصحة النفسية - النبذة  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 6976 | لماذا اخشى ان اقول لك من انا  .pdf | non-English text |
+| 6989 | ما هو الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
+| 6990 | ما هو الفصام؟.docx | not a PDF (epub/other); convert later |
+| 7011 | مجموعات المساندة  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7012 | محاضرات في علم النفس الصحة علم النفس العصبي  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7045 | مقدمة فى العلاج الجمعىl م)  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7046 | مقدمة في علم الأدوية النفسية.pdf | non-English text |
+| 7053 | مقياس السلوك العدواني  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7054 | مقياس الشخصية النرجسية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 7061 | ملف الكاتب.pdf | under 30 pages (leaflet/worksheet/article) |
+| 7081 | نافذة جوهاري  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7089 | نظرية إدلر في الشخصية  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7091 | نظرية_الإرشاد_والعلاج_النفسي_الوجودي_بالمعنى_–_مقاربة_نفسية_إرشادية.pdf | under 30 pages (leaflet/worksheet/article) |
+| 7117 | ‎⁨الفصام_معلومات_للمرضى_و_عائلاتهم_pdf⁩.pdf | under 30 pages (leaflet/worksheet/article) |
+| 7125 | ⁨العلاج المخطط خطوة بخطوة⁩  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 7153 | ��ورشة الخرائط الذهنية�  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 8003 | 425 Key Terms for AP Psychology Test   .pdf | under 30 pages (leaflet/worksheet/article) |
+| 8015 | Encyclopedia of Educational Theory and Philosophy 1452230897  .pdf | non-psychology / self-help (agent-judged) |
+| 8016 | Encyclopedia of Ethics PDF   .pdf | non-psychology / self-help (agent-judged) |
+| 8019 | Encyclopedia of Statistics in Behavioral Science   .pdf | non-English text |
+| 8020 | Encyclopedia of The Mind  .pdf | dup of an earlier queue file (same name and size) |
+| 8023 | ICD-11 Framework for Personality Disorders  .pdf | dup of an earlier queue file (same name and size) |
+| 8025 | Oxford Dictionary of Psychology PDF  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 8027 | Psychology and Neuroscience Dictionary  .pdf | under 30 pages (leaflet/worksheet/article) |
+| 8030 | Techniques of Psychotherapy  .pdf | dup of an earlier queue file (same name and size) |
 
-### Scanned, no text layer (needs OCR) (754)
+### Scanned, no text layer (914)
 
 | Order | Book | Note |
 |---|---|---|
@@ -3864,7 +4376,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 59 | مقاييس الدافعية_وليام ميبل_ستيفن رونيك.pdf | no text layer (scanned); needs OCR first |
 | 60 | مقياس اللامبالاة الانفعالية_مجدي محمد الدسوقي.pdf | no text layer (scanned); needs OCR first |
 | 61 | مناهج البحث في العلوم التربوية والنفسية والاجتماعية_زكريا أحمد الشربيني_يسيرة صادق_محمد سامي محمد الأخضر_السيد خليل محمد.pdf | no text layer (scanned); needs OCR first |
-| 75 | The new management- democracy and enterprise are transforming organizations_Halal, William E.pdf | Business/management book (organizational democracy); not psychology |
 | 97 | اخلع رداء التوتر لـ لويس ليفي_لويس ليفي.pdf | no text layer (scanned); needs OCR first |
 | 98 | اضطراب العناد المتحدي (2).pdf | no text layer (scanned); needs OCR first |
 | 99 | اضطراب الهلع و ثورة العلاج المعرفي (2).pdf | no text layer (scanned); needs OCR first |
@@ -3880,7 +4391,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 119 | الغباء البشري_كارلو شيبولا.pdf | no text layer (scanned); needs OCR first |
 | 120 | الفحص+النفسي (2).pdf | no text layer (scanned); needs OCR first |
 | 121 | الفيزياء النفسية للتفاوض_د. محمد حامد.pdf | no text layer (scanned); needs OCR first |
-| 124 | المرجع الأساسي للذاكرة (2).pdf | no text layer (scanned); needs OCR first |
 | 127 | أسباب وأشخاص لـ ديريك بارفيت_ديريك بارفيت.pdf | no text layer (scanned); needs OCR first |
 | 129 | إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf | no text layer (scanned); needs OCR first |
 | 131 | تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf | no text layer (scanned); needs OCR first |
@@ -3894,12 +4404,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 141 | فن الارشاد النفسي السريري_روندا بايرن.pdf | no text layer (scanned); needs OCR first |
 | 142 | لا أستطيع التوقف عن التفكير_نانسي كوليير.pdf | no text layer (scanned); needs OCR first |
 | 143 | للتخلص من الإكتئاب_جيسي رايت.pdf | no text layer (scanned); needs OCR first |
-| 145 | معجم علم النفس ١ (2).pdf | no text layer (scanned); needs OCR first |
-| 146 | معجم علم النفس ٢ (2).pdf | no text layer (scanned); needs OCR first |
-| 147 | معجم علم النفس ٣ (2).pdf | no text layer (scanned); needs OCR first |
-| 148 | معجم علم النفس ٤ (2).pdf | no text layer (scanned); needs OCR first |
-| 149 | معجم علم النفس ٥ (2).pdf | no text layer (scanned); needs OCR first |
-| 150 | معجم علم النفس ٦ (2).pdf | no text layer (scanned); needs OCR first |
 | 152 | مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني.pdf | no text layer (scanned); needs OCR first |
 | 153 | مقياس الشخصية النرجسية (2).pdf | no text layer (scanned); needs OCR first |
 | 154 | مقياس العلاقة بين الأزواج.pdf (2).pdf | no text layer (scanned); needs OCR first |
@@ -3969,13 +4473,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 263 | نادي الاحتراق النفسي_عمرو صالح.pdf | no text layer (scanned); needs OCR first |
 | 265 | نظريات اتخاذ القرارات - منهج كمي_مفيد عبد الحسين الفضل.pdf | no text layer (scanned); needs OCR first |
 | 266 | نعمة عدم الكمال_برينيه براون.pdf | no text layer (scanned); needs OCR first |
-| 278 | Atlas of the Heart Mapping Meaningful Connection and the Language of Human Experience - Brene Brown - 2021.pdf | no text layer (scanned); needs OCR first |
 | 281 | Butcher Treatment Planning Inventory (BTPI™) (2).pdf | no text layer (scanned); needs OCR first |
 | 285 | cheqmark.io (2).pdf | no text layer (scanned); needs OCR first |
 | 286 | clinical arabic - E3CDE3CF (2).pdf | no text layer (scanned); needs OCR first |
 | 296 | decision paralysis - Kathryn Orr (2).pdf | no text layer (scanned); needs OCR first |
-| 301 | Dr.Ricardo munoz Therapy Manual for Cognitive-Behavioral Treatment of Depression - Ricardo F. Munoz (2).pdf | no text layer (scanned); needs OCR first |
-| 304 | Feeling Good, The New Good Mood Therapy (It has a silly (2).pdf | no text layer (scanned); needs OCR first |
 | 364 | اختفاء الذات عن نفسها ، دافيد لوبروتون - [AHMD] (2).pdf | no text layer (scanned); needs OCR first |
 | 365 | ادارة الغضب (2).pdf | no text layer (scanned); needs OCR first |
 | 367 | استراتيجيات العلاج النفسي المعرفي في علاج الذهان المبكر و الحاد (2).pdf | no text layer (scanned); needs OCR first |
@@ -4010,7 +4511,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 433 | الغباء العاطفي دين برنيت (2).pdf | no text layer (scanned); needs OCR first |
 | 435 | الفوبيا (2).pdf | no text layer (scanned); needs OCR first |
 | 441 | المجتمع السوي - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 443 | المرجع الدوائي فى الطب النفسي (2).pdf | no text layer (scanned); needs OCR first |
 | 444 | المشاورة حول الزواج (2).pdf | no text layer (scanned); needs OCR first |
 | 445 | المناعة الفكرية ـ د عبد الكريم بكار (2).pdf | no text layer (scanned); needs OCR first |
 | 446 | المؤمن الصادق - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
@@ -4027,10 +4527,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 467 | بطاريه الاختلالات الزواجية (2).pdf | no text layer (scanned); needs OCR first |
 | 468 | بطاقة ضريبية شيرا - تضامن (2).pdf | no text layer (scanned); needs OCR first |
 | 479 | إزالة الغموض عن اضطراب الشخصية الحدّية_روبرت أو. فريدل_ليندا أ. كوكس_كارين فريدل.pdf | no text layer (scanned); needs OCR first |
-| 506 | Managing and Organizations_Stewart R Clegg_Martin Kornberger_Tyrone Pitsis.pdf | no text layer (scanned); needs OCR first |
 | 512 | Psychological Assessment in Industrial Organizational Settings (2).pdf | no text layer (scanned); needs OCR first |
 | 520 | The Thomas-Kilmann Conflict Mode Instrument_Anthony.pdf | no text layer (scanned); needs OCR first |
-| 531 | Cognitive-behavioral treatment of borderline personality disorder_Marsha M. Linehan.pdf | no text layer (scanned); needs OCR first |
+| 523 | University of Bath_Andriana Rapti.pdf | PhD thesis from a School of Management on employee engagement/JD-R; HR/business-management, not scanned |
 | 618 | الارشاد النفسي من منظور فني وعلمي [INTRODUCTION TO CONUNSELING]_مراد علي سعد.pdf | no text layer (scanned); needs OCR first |
 | 619 | الإرشاد الجمعي التدخل والفنيات_سهام درويش أبو عيطة.pdf | no text layer (scanned); needs OCR first |
 | 620 | الباراسايكولجي - ظواهر وتفسيرات_سامي أحمد الموصّلي.pdf | no text layer (scanned); needs OCR first |
@@ -4153,18 +4652,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 787 | معنى الحب - عادل صادق.pdf | no text layer (scanned); needs OCR first |
 | 789 | منهج مهارات التفكير 1.pdf | no text layer (scanned); needs OCR first |
 | 790 | مواطن الضعف لديك - صفحات مفردة (2).pdf | no text layer (scanned); needs OCR first |
-| 811 | Calm the F*ck Down_Sarah Knight.pdf | no text layer (scanned); needs OCR first |
-| 834 | Flow_Mihaly Csikszentmihalyi.pdf | no text layer (scanned); needs OCR first |
-| 909 | The Psychology of Money_Morgan Housel.pdf | no text layer (scanned); needs OCR first |
-| 945 | Group Therapy Manual for Cognitive-Behavioral Treatment of Depression_Ricardo F. Munoz.pdf | no text layer (scanned); needs OCR first |
-| 980 | 100 Questions to Ask Before you Get Married- Critical discussion starters for couples who are preparing for marriage (Spiritual Growth by John Stange)_John Stange_Andrea Stange.pdf | no text layer (scanned); needs OCR first |
-| 986 | Communication in Marriage- How to Communicate with Your Spouse Without Fighting_Marcus Kusi_Ashley Kusi.pdf | no text layer (scanned); needs OCR first |
-| 988 | Counselling Couples (Counselling in Practice series) (2).pdf | no text layer (scanned); needs OCR first |
-| 992 | Couples in counselling - a consumer's guide to marriage counselling_Tony Gough.pdf | no text layer (scanned); needs OCR first |
-| 993 | Creative Marriage_Than.pdf | no text layer (scanned); needs OCR first |
-| 1016 | The approach to marriage- A course in marriage preparation (2).pdf | no text layer (scanned); needs OCR first |
-| 1023 | Metaphor Therapy_Using Client Generated Metaphors In.pdf | no text layer (scanned); needs OCR first |
-| 1027 | Psychotherapeutic Metaphors- A Guide To Theory And Practice (2).pdf | no text layer (scanned); needs OCR first |
 | 1075 | mood chart edited.pdf | no text layer (scanned); needs OCR first |
 | 1113 | دليل لعلاج الصدمة النفسية واضطرابات كرب ما بعد الصدمة - محمد نجيب أحمد الصبوة.pdf | no text layer (scanned); needs OCR first |
 | 2008 | ا,كتاب الاطفال المزعجون,دكتور مصطفي ابو سعد,.pdf | no text layer (scanned); needs OCR first |
@@ -4412,7 +4899,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3181 | new segel togary.pdf | no text layer (scanned); needs OCR first |
 | 3183 | p-51-f-356.pdf | no text layer (scanned); needs OCR first |
 | 3196 | tasgeel kema modafa.pdf | no text layer (scanned); needs OCR first |
-| 3197 | therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf | no text layer (scanned); needs OCR first |
 | 3201 | اختبار التوتر النفسي مجدي حبيب.pdf | no text layer (scanned); needs OCR first |
 | 3202 | اختبار الشخصية المتعدد اﻻوجه.pdf | no text layer (scanned); needs OCR first |
 | 3207 | الأناجيل الإزائية متى ومرقس ولوقا - الأب بولس الفغالي.pdf | no text layer (scanned); needs OCR first |
@@ -4420,32 +4906,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3220 | ساعة بساعة مع اناجيل اسبوع الالام.pdf | no text layer (scanned); needs OCR first |
 | 3222 | سيكولوجية الجماهير.pdf | no text layer (scanned); needs OCR first |
 | 3223 | شيكاغو علاء الأسواني - Alaa Al-Aswany.pdf | no text layer (scanned); needs OCR first |
-| 3268 | A Complete ABA Curriculum For Individuals On The Autism Spectrum With A Developmental Age of 1 4 Years Ebook.pdf | no text layer (scanned); needs OCR first |
-| 3279 | A Rulebook for Arguments (4th ed.) - Anthony Weston.pdf | no text layer (scanned); needs OCR first |
-| 3281 | A Whack On The Side of The Head - Roger Von Oech.pdf | no text layer (scanned); needs OCR first |
-| 3299 | Albert Ellis, Catharine Maclaren - Rational Emotive Behavior Therapy A Therapists Guide  .pdf | no text layer (scanned); needs OCR first |
-| 3300 | Alfred Adler - What Life Should Mean To You  .pdf | no text layer (scanned); needs OCR first |
-| 3320 | Beck Aaron Love Is Never Enough PDF  .pdf | no text layer (scanned); needs OCR first |
-| 3407 | Day R.A. How to Write and Publi.PDF - Robert A. Day.pdf | no text layer (scanned); needs OCR first |
-| 3432 | Experimental Psychology - Robert S. Woodworth & Harold Schlosberg.pdf | no text layer (scanned); needs OCR first |
-| 3462 | Goldberg & Stahl Practical Psychopharmacology 2021 PDF - Compressed  .pdf | no text layer (scanned); needs OCR first |
-| 3474 | How to Write and Publish a Scientific Paper - Robert A. Day & Barbara Gastel.pdf | no text layer (scanned); needs OCR first |
-| 3501 | Jung Black Books - Volumen 1  .pdf | no text layer (scanned); needs OCR first |
-| 3521 | Malcolm Gladwell PDF - Blink The Power of Thinking Without Thinking.pdf | no text layer (scanned); needs OCR first |
-| 3551 | Parallel Thinking PDF - Edward de Bono.pdf | no text layer (scanned); needs OCR first |
-| 3581 | Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein.pdf | no text layer (scanned); needs OCR first |
-| 3585 | Psychosynthesis - A Manual of Principles and Techniques ( ) PDF.pdf | no text layer (scanned); needs OCR first |
+| 3325 | Behavior Analysis- Foundations & Applications  .pdf | Duplicate of order 3323 (identical text); scanned once under 3323 |
+| 3386 | Critical Thinking  23.pdf | Duplicate copy of queue order 3385 (identical extracted text); not scanned. |
 | 3593 | Red Gray Bold Emotional Control Presentation (11.69 x 8.27 in) - Mina Moheb Maher.pdf | no text layer (scanned); needs OCR first |
-| 3628 | Study Guide To Psychiatry DSM-5  .pdf | no text layer (scanned); needs OCR first |
-| 3632 | Teach Yourself to Think - Edward de Bono.pdf | no text layer (scanned); needs OCR first |
-| 3646 | The Behavior of Organisms - An Experimental Analysis - B. F. Skinner.pdf | no text layer (scanned); needs OCR first |
-| 3650 | The Craft of Scientific Writing - Michael Alley.pdf | no text layer (scanned); needs OCR first |
-| 3665 | The Philosophy of Psychiatry  .pdf | no text layer (scanned); needs OCR first |
-| 3695 | Tolman, E (1967) - Purposive Behavior in Animals and Men.pdf | no text layer (scanned); needs OCR first |
-| 3698 | UNLOCK 2e READING WRITING & CRITICAL THINKING 4.pdf | no text layer (scanned); needs OCR first |
-| 3700 | Unlock 3 Listening Speaking Critical Thinking Students Book.pdf | no text layer (scanned); needs OCR first |
-| 3717 | Young Klosko Reinventing Your Life - Engleza  .pdf | no text layer (scanned); needs OCR first |
-| 3719 | data8 - upload - 0252 - 184 - PTIFF - 00001414.tif.pdf | no text layer (scanned); needs OCR first |
 | 3809 | 009901109H000342 - Ehab, A.pdf | no text layer (scanned); needs OCR first |
 | 3810 | 009910328H000649 - Nabil, A.pdf | no text layer (scanned); needs OCR first |
 | 3814 | 1-3.pdf | no text layer (scanned); needs OCR first |
@@ -4524,56 +4987,265 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4054 | دينا أحمد طه اسماعيل.pdf | no text layer (scanned); needs OCR first |
 | 4056 | شكراً لمن صوّر الكتاب; قمنا فقط بتخفيض حجمه https t.me Passion_1 - شكراً لمن صوّر الكتاب.pdf | no text layer (scanned); needs OCR first |
 | 4058 | فنيات العلاج المعرفي - روبرت.pdf | no text layer (scanned); needs OCR first |
-| 4070 | (Consciousness Studies) Jonathan Shear, Francisco J. Varela (Editors) - The View From Within - First-Person Approaches To The Study of Consciousness (Consciousness Studies) - Imprint Academic (1999)  .pdf | no text layer (scanned); needs OCR first |
-| 4074 | (Jungian Psychology, Vol. 2) Tom Laughlin - Jungian Theory and Therapy - Panarion Press (1982).pdf | no text layer (scanned); needs OCR first |
-| 4127 | 5 Forces Destroying Your Relationship.pdf | no text layer (scanned); needs OCR first |
-| 4134 | 625328171-Series-in-Affective-Science-Richard-J-Davidson-Klaus-R-Scherer-H-Hill-Goldsmith-Handbook-of-Affective-Sciences-Oxford-University-Press-USA.pdf | no text layer (scanned); needs OCR first |
-| 4176 | A Primer of Jungian Psychology (Calvi... ( ).pdf | no text layer (scanned); needs OCR first |
-| 4199 | Acceptance and Change in Couple Therapy  .pdf | no text layer (scanned); needs OCR first |
 | 4212 | Aggression Scale Manual.pdf | no text layer (scanned); needs OCR first |
-| 4265 | Applied Multivariate Research - Lawrence Meyers, Glenn Gamst, A.J.Guarino.pdf | no text layer (scanned); needs OCR first |
 | 4301 | BDI II Manual PDF.pdf | no text layer (scanned); needs OCR first |
-| 4463 | Contemporary approaches to Counselling and Psychotherapy.pdf | no text layer (scanned); needs OCR first |
-| 4497 | Creswell and Poth, 2018, Qualitative Inquiry 4th - Mr.Phi's e-Library - Page 1 - 646 / Flip PDF Online / PubHTML5.pdf | no text layer (scanned); needs OCR first |
-| 4505 | Crucial Conversations PDF - Crucial Conversations Tools For Talking When Stakes Are High.pdf | no text layer (scanned); needs OCR first |
-| 4509 | Current Psychotherapies 11th Edition Danny Wedding - Anthony Schmidt.pdf | Text layer is garbage after front matter (random-word OCR junk); no usable content; needs clean copy |
-| 4568 | DjVu Document.pdf | no text layer (scanned); needs OCR first |
-| 4570 | Doing RET Albert Ellis in Action  .pdf | no text layer (scanned); needs OCR first |
-| 4588 | Elementary Hydrostatics.pdf | no text layer (scanned); needs OCR first |
-| 4614 | Emotions - James Hillman.pdf | no text layer (scanned); needs OCR first |
 | 4633 | Erratum of the Four Fundamentals ... - - Jacques Lacan - Parasitic Ventures Press.pdf | no text layer (scanned); needs OCR first |
-| 4699 | Free Statistics Textbook PDF Download.pdf | no text layer (scanned); needs OCR first |
-| 4719 | General Social Work Practice - An Empowering Approach  .pdf | no text layer (scanned); needs OCR first |
-| 4739 | Group Counseling Strategies Overview  .pdf | no text layer (scanned); needs OCR first |
 | 4831 | Intentional Relationship in OT Practice  .pdf | no text layer (scanned); needs OCR first |
-| 4842 | Introducing Qualitative Research in Psychology 4e - Willig, Carla;.pdf | no text layer (scanned); needs OCR first |
-| 4857 | J2P and P2J Ver 1 - Qualitative Research Design.pdf | no text layer (scanned); needs OCR first |
 | 4861 | Janina Fisher Trauma Chart.pdf | no text layer (scanned); needs OCR first |
-| 4937 | M.Johnson The body in the mind Univ. Chicago Press.pdf | no text layer (scanned); needs OCR first |
-| 4946 | Man's Search For Meaning ( ).pdf | no text layer (scanned); needs OCR first |
-| 4952 | Manual For Neo - Ffi.pdf | no text layer (scanned); needs OCR first |
-| 5050 | Mindfulness-Based Relapse Preve - Sarah Bowen, Neha Chawla, G. Al PDF  .pdf | no text layer (scanned); needs OCR first |
-| 5051 | Mindfulness-Based Relapse Prevention for Addictive Behaviors - A Clinician's Guide - Sarah Bowen, Neha Chawla, G. Alan Marlatt PhD (2010).pdf | no text layer (scanned); needs OCR first |
-| 5060 | Modern Man in Search of A Soul.pdf | no text layer (scanned); needs OCR first |
-| 5071 | Multivariate Data Analysis.pdf | no text layer (scanned); needs OCR first |
-| 5082 | Narratology Introduction To The Theroy of Narrative, Third Ediction  .pdf | no text layer (scanned); needs OCR first |
-| 5119 | PATTON 2015 Qualitative Research & Evaluation Methods.pdf | no text layer (scanned); needs OCR first |
-| 5188 | Projection and Re-Collection in Jungian Psychology.pdf | no text layer (scanned); needs OCR first |
-| 5234 | Psychopathology - Andrew Samuels.pdf | no text layer (scanned); needs OCR first |
-| 5236 | Psychopathology Assessment for Social Workers  .pdf | no text layer (scanned); needs OCR first |
-| 5283 | Research Methodology  .pdf | no text layer (scanned); needs OCR first |
-| 5285 | Research Methodology - Ranjit Kumar.pdf | no text layer (scanned); needs OCR first |
-| 5455 | The Animus VOL 1 - KONICA MINOLTA bizhub PRO 1051.pdf | no text layer (scanned); needs OCR first |
-| 5458 | The Archetypal Imagination PDF - James Hollis.pdf | no text layer (scanned); needs OCR first |
-| 5465 | The Big Book of ACT Metephor  .pdf | no text layer (scanned); needs OCR first |
-| 5511 | The Five Dysfunctions of a Team.pdf | no text layer (scanned); needs OCR first |
-| 5536 | The Living Legacy of Trauma  .pdf | no text layer (scanned); needs OCR first |
-| 5608 | The Two Million Year Old Self.pdf | no text layer (scanned); needs OCR first |
-| 5710 | Understanding and Facilitating Adult Learning - Stephen Brookfield.pdf | no text layer (scanned); needs OCR first |
 | 5717 | Untitled-2 - Bellwood Max.pdf | no text layer (scanned); needs OCR first |
-| 5733 | What Computers Still Can't Do - Hubert L. Dreyfus.pdf | no text layer (scanned); needs OCR first |
+| 6015 | - ⁨مستقبل المشاعر⁩  .pdf | no text layer (scanned); needs OCR first |
+| 6026 | 1141.pdf | no text layer (scanned); needs OCR first |
+| 6039 | 2علم النفس المعرفي.pdf | no text layer (scanned); needs OCR first |
+| 6049 | 4_5810136366805158357.pdf | no text layer (scanned); needs OCR first |
+| 6056 | 601- مقاييس الشخصية 2  .pdf | no text layer (scanned); needs OCR first |
+| 6065 | APA_7_التوثيق_العلمي_للمراجع_وفق_الإصدار_السابع_5_1.pdf | no text layer (scanned); needs OCR first |
+| 6231 | ابدأ بالأهم ولو كان صعبا - 74255  .pdf | no text layer (scanned); needs OCR first |
+| 6232 | اتخاذ القرار وحل المشكلات ، جون آدير ، حصريات مجلة الابتسامة  .pdf | no text layer (scanned); needs OCR first |
+| 6238 | اختبارات القياس النفسي.pdf | no text layer (scanned); needs OCR first |
+| 6242 | ازالة القلق - جودسن بروير  .pdf | no text layer (scanned); needs OCR first |
+| 6248 | اضطراب الهلع و ثورة العلاج المعرفي السلوكي  .pdf | no text layer (scanned); needs OCR first |
+| 6251 | اضطرابات الشخصية أنماطها قياسها 2  .pdf | no text layer (scanned); needs OCR first |
+| 6269 | الاصول_الوثنية_للمسيحية_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6270 | الاضطرابات النفسية والعقلية محمد حسن غانم  .pdf | no text layer (scanned); needs OCR first |
+| 6272 | الاعيب يلعبها البشر  .pdf | no text layer (scanned); needs OCR first |
+| 6275 | الالتفات إلى ألم الآخرين  .pdf | no text layer (scanned); needs OCR first |
+| 6278 | الامراض النفسية الاجتماعية.pdf | no text layer (scanned); needs OCR first |
+| 6279 | الانا والنحن .. راينر فونك.pdf | no text layer (scanned); needs OCR first |
+| 6282 | الانسان يبحث عن نفسه-كارل يونغ  .pdf | no text layer (scanned); needs OCR first |
+| 6286 | الاهداف براين تريسي  .pdf | no text layer (scanned); needs OCR first |
+| 6287 | الأب الغني، الأب الفقير ـ  .pdf | no text layer (scanned); needs OCR first |
+| 6289 | الأساليب الإحصائية في العلوم النفسية والتربوية والإجتماعية  .pdf | no text layer (scanned); needs OCR first |
+| 6296 | الإحصاء الوصفي في العلوم النفسية والتربوية نادية عبد السلام  .pdf | no text layer (scanned); needs OCR first |
+| 6310 | الإنسان يبحث عن نفسه   ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6311 | الإنسان_ورموزه_سيكولوجيا_العقل_الباطن_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6313 | البحث - العلمي - مفهومه - وأدواته - وأساليبه ذوقان عبيدات  .pdf | no text layer (scanned); needs OCR first |
+| 6317 | البنية_النفسية_عند_الانسان_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6320 | التأثير - فن الاقناع PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6322 | التحكم_الخفي_بالإنسان_فيكتور_بافلوفيتش_شينوف.pdf | no text layer (scanned); needs OCR first |
+| 6323 | التحليل - النفسي - الفوري - ديفيد - ليبرمان المكتبة نت  .pdf | no text layer (scanned); needs OCR first |
+| 6324 | التحليل الذاتي ستيفن لا كنر  .pdf | no text layer (scanned); needs OCR first |
+| 6325 | التحليل النفسي للهستيريا - حالة دورا PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6327 | التخلف الإجتماعي مدخل إلى سيكولوجية  .pdf | no text layer (scanned); needs OCR first |
+| 6329 | التدريب على مهارات العلاج الجدلي السلوكيdbt الادلة واوراق العمل  .pdf | no text layer (scanned); needs OCR first |
+| 6340 | التغلب على اكتئاب المراهقين - كارول فيتزباتريك  .pdf | no text layer (scanned); needs OCR first |
+| 6343 | التفرد والنرجسية ، ماريو جاكوبي  .pdf | no text layer (scanned); needs OCR first |
+| 6345 | التفكير الرياضي في حل المشكلات  .pdf | no text layer (scanned); needs OCR first |
+| 6353 | التنقيب_في_أغوار_النفس_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6361 | الجنس و الصحة النفسية.pdf | no text layer (scanned); needs OCR first |
+| 6362 | الجنس ومعناه الإنساني - كوستى بندلي  .pdf | no text layer (scanned); needs OCR first |
+| 6363 | الحاضر والمستقبل  ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6368 | الحرمان من الأم - مكتبة علم النفس .pdf | no text layer (scanned); needs OCR first |
+| 6380 | الدراما و المسرح في العلاج النفسي PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6385 | الذكاء الانفعالي و علم النفس التربوي  .pdf | no text layer (scanned); needs OCR first |
+| 6392 | الرغبة وتفسيرها .pdf | no text layer (scanned); needs OCR first |
+| 6394 | الرواد النفسيون ، مايك جاي.pdf | no text layer (scanned); needs OCR first |
+| 6395 | الروح_في_الإنسان_والفن_والأدب_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6401 | الشامل في مهارات التفكير ثائر حسين  .pdf | no text layer (scanned); needs OCR first |
+| 6402 | الشخصية الإنسانية و اضطراباتها النفسية رؤية في اطار علم النفس الإيجابي  .pdf | no text layer (scanned); needs OCR first |
+| 6403 | الشخصية الحدية دليل عملي  .pdf | no text layer (scanned); needs OCR first |
+| 6405 | الشخصية النرجسية.pdf | no text layer (scanned); needs OCR first |
+| 6406 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل (1).pdf | no text layer (scanned); needs OCR first |
+| 6407 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل.pdf | no text layer (scanned); needs OCR first |
+| 6409 | الصحة النفسية  .pdf | no text layer (scanned); needs OCR first |
+| 6410 | الصحة النفسية - كتاب - حسن منسي - مكتبة كل الكتب  .pdf | no text layer (scanned); needs OCR first |
+| 6411 | الصحة النفسية ، سناء زهران.pdf | no text layer (scanned); needs OCR first |
+| 6412 | الصحة النفسية خلال مراحل العمر المختلفة  .pdf | no text layer (scanned); needs OCR first |
+| 6413 | الصحة النفسية ـ التكيف ـ فهمي.pdf | no text layer (scanned); needs OCR first |
+| 6417 | الصحة_النفسية_خلال_مراحل_العمر_المختلفة.pdf | no text layer (scanned); needs OCR first |
+| 6425 | الطب النفسي المعاصر 17 Ed 2017  .pdf | no text layer (scanned); needs OCR first |
+| 6436 | العلاج  المعرفي السلوكي المختصر.pdf | no text layer (scanned); needs OCR first |
+| 6444 | العلاج السلوكي المعرفي ببساطة CBT.pdf | no text layer (scanned); needs OCR first |
+| 6448 | العلاج المعرفي الاسس والابعاد.pdf | no text layer (scanned); needs OCR first |
+| 6450 | العلاج المعرفي السلوكي الإكتئاب.pdf | no text layer (scanned); needs OCR first |
+| 6452 | العلاج المعرفي السلوكي أُسُس وتطبيقات الأستاذ الدكتور عادل عبدالله محمد  .pdf | no text layer (scanned); needs OCR first |
+| 6461 | العلاج النفسي الذاتي بقوة التخيل.pdf | no text layer (scanned); needs OCR first |
+| 6465 | العلاج الوظيفى الدليل الشامل  .pdf | no text layer (scanned); needs OCR first |
+| 6468 | العلاج بالفن كمدخل للصحة النفسية.pdf | no text layer (scanned); needs OCR first |
+| 6469 | العلاج بالكلام ، جيفري بيرمان.pdf | no text layer (scanned); needs OCR first |
+| 6473 | العلاج-النفسى-السلوكى-.pdf | no text layer (scanned); needs OCR first |
+| 6479 | العلاج_المعرفي_والاضطرابات_الانفعالية.pdf | no text layer (scanned); needs OCR first |
+| 6481 | العلاج_النفسي_السلوكي_المعرفي_الحديث.pdf | no text layer (scanned); needs OCR first |
+| 6482 | العلاج_النفسي_السلوكي_المعرفي_الحديث_2.pdf | no text layer (scanned); needs OCR first |
+| 6486 | العلاج_بالكلام_إرفين_يالوم_وأدبيات_العلاج_النفسي.pdf | no text layer (scanned); needs OCR first |
+| 6487 | العلاج_بالنقر_تقنية_الحرية_النفسية_نيك_أورتنر.pdf | no text layer (scanned); needs OCR first |
+| 6496 | الفلسفة المادية وتفكيك الإنسان  .pdf | no text layer (scanned); needs OCR first |
+| 6503 | القياس والتقويم التربوى والنفسى  .pdf | no text layer (scanned); needs OCR first |
+| 6506 | الكتاب الاحمر    ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6523 | المدخل الى مناهج البحث العلمي - محمد محمد قاسم PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6524 | المدخل الي علم النفس التربوي.pdf | no text layer (scanned); needs OCR first |
+| 6526 | المرأة_واضطراباتها_النفسية_والعقلية.pdf | no text layer (scanned); needs OCR first |
+| 6532 | المرشد_في_العلاج_الاستعرافي_السلوكي.pdf | no text layer (scanned); needs OCR first |
+| 6538 | المقابلة الدافعية للتغيير  .pdf | no text layer (scanned); needs OCR first |
+| 6539 | المقابلة_في_الارشاد_و_العلاج_النفسي.pdf | no text layer (scanned); needs OCR first |
+| 6540 | المناهج التربوية-محمد حسن حمادات PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6545 | النازية_في_ضوء_علم_النفس_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6546 | النرجسية.pdf | no text layer (scanned); needs OCR first |
+| 6548 | النظريات الحديثة في تفسير السلوك الإجرامي  .pdf | no text layer (scanned); needs OCR first |
+| 6549 | النفس الخافية    ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6554 | الوسواس القهري دليل عملي للمريض .pdf | no text layer (scanned); needs OCR first |
+| 6555 | الوسواس القهري علاجه السلوكي.pdf | no text layer (scanned); needs OCR first |
+| 6556 | الوسواس القهري و علاجه السلوكي .pdf | no text layer (scanned); needs OCR first |
+| 6559 | الوسواس_القهري_من_منظور_عربي_إسلامي_.pdf | no text layer (scanned); needs OCR first |
+| 6560 | الوصول الي نعم. فن التفاوض  .pdf | no text layer (scanned); needs OCR first |
+| 6566 | انتصار الدين .pdf | no text layer (scanned); needs OCR first |
+| 6567 | انفعالات - جاك دريدا PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6568 | انفعالات النفس PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6569 | آرون_تي_بيك_العلاج_المعرفي_والاضطرابات_الانفعالية.pdf | no text layer (scanned); needs OCR first |
+| 6575 | أرض جديدة ، ايكهارت تول ، نسخة معالجة ومحفضة ، مجلة الابتسامة - 2 PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6579 | أساسيات التوافق النفسي والاضطربات السلوكية والانفعالية  .pdf | no text layer (scanned); needs OCR first |
+| 6581 | أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  .pdf | no text layer (scanned); needs OCR first |
+| 6582 | أساسيات علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 6586 | أساليب الإقناع  .pdf | no text layer (scanned); needs OCR first |
+| 6589 | أسباب للبقاء حياً PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6592 | أسس علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 6593 | أسس علم النفس العام - منصور وآخرون  .pdf | no text layer (scanned); needs OCR first |
+| 6594 | أسس علم النفس العام .pdf | no text layer (scanned); needs OCR first |
+| 6597 | أصول البحث العلمي ومناهجه  .pdf | no text layer (scanned); needs OCR first |
+| 6599 | أطلس علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 6629 | إدارة الغضب - جيل لندنفيلد PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6635 | إشكالية المنهج في هيرمينوطيقا بول ريكور ، نحو تأسيس هيرمينوطيقا للحوار  .pdf | no text layer (scanned); needs OCR first |
+| 6641 | إنفعالات النفس  .pdf | no text layer (scanned); needs OCR first |
+| 6650 | برنامج قراءة العقل الاصلي  .pdf | no text layer (scanned); needs OCR first |
+| 6656 | تحميل كتاب "الخروج عن النص"  .pdf | no text layer (scanned); needs OCR first |
+| 6664 | تطور_المتع_البشرية_رغبات_وقيود_لـ_.pdf | no text layer (scanned); needs OCR first |
+| 6665 | تعديل السلوك  .pdf | no text layer (scanned); needs OCR first |
+| 6669 | تفسير الأحلام - فرويد كاملة  .pdf | no text layer (scanned); needs OCR first |
+| 6670 | تقبل الذات  .pdf | no text layer (scanned); needs OCR first |
+| 6674 | تقنيات العلاج والتحليل النفسي.pdf | no text layer (scanned); needs OCR first |
+| 6683 | جدلية الأنا واللاوعي  ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6684 | جرح الرفض  .pdf | no text layer (scanned); needs OCR first |
+| 6685 | جروب شجرة الادمان  .pdf | no text layer (scanned); needs OCR first |
+| 6687 | حالة الآلة الإنسان  .pdf | no text layer (scanned); needs OCR first |
+| 6696 | خطة العلاج النفسي  .pdf | no text layer (scanned); needs OCR first |
+| 6698 | د حامد عبدالسلام زهران - التوجيه والارشاد النفسي  .pdf | no text layer (scanned); needs OCR first |
+| 6700 | دراسات في النفس الانسانية.pdf | no text layer (scanned); needs OCR first |
+| 6704 | دكتاتورية المستنيرين، روح الإنسانوية العابرة وأهدافها - أولغا تشيتفيريكوفا  .pdf | no text layer (scanned); needs OCR first |
+| 6728 | دور_اللاشعور_ومعنى_علم_النفس_للإنسان_الحديث_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6739 | رسائل_يونغ_وفرويد_ل_سيغموند_فرويد.pdf | no text layer (scanned); needs OCR first |
+| 6742 | سر_الزهرة_الذهبية_القوى_الروحية_وعلم_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6747 | سيكولوجيا العلاقات الجنسية  .pdf | no text layer (scanned); needs OCR first |
+| 6748 | سيكولوجيا_النمو_الإنساني_&_بين_الطفولة_والمراهقة1.pdf | no text layer (scanned); needs OCR first |
+| 6749 | سيكولوجية الاطفال ذوي الاحتياجات الخاصة مقدمة في التربية الخاصة مصطفى نور القمش PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6752 | سيكولوجية المرأة - زكريا ابراهيم  .pdf | no text layer (scanned); needs OCR first |
+| 6753 | سيكولوجية النمو- تطور النمو من الإخصاب حتى المراهقة  .pdf | no text layer (scanned); needs OCR first |
+| 6755 | سيكولوجية الهدوء النفسي  .pdf | no text layer (scanned); needs OCR first |
+| 6759 | سيكولوجية عسر القراءة كتاب PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6761 | سيكولوجية_العدوان_مجموعة_مؤلفين.pdf | no text layer (scanned); needs OCR first |
+| 6768 | طبائع الشخصيات - ثيوفراسطوس - مكتبة أبوالعيس  .pdf | no text layer (scanned); needs OCR first |
+| 6772 | ظواهيرية الإدراك موريس  .pdf | no text layer (scanned); needs OCR first |
+| 6773 | عادة الغضب في تربية الأولاد د. كارل سيميلروث  .pdf | no text layer (scanned); needs OCR first |
+| 6777 | عصر الفراغ الفردانية المعاصرة وتحولات ما بعد الحداثة جيل ليبوفتسكي 2  .pdf | no text layer (scanned); needs OCR first |
+| 6781 | علم  النفس  التحليلي   ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
+| 6782 | علم الاجتماع النشأة و التطور - عبد الله محمد عبد الرحمن - مكتبة شغف  .pdf | no text layer (scanned); needs OCR first |
+| 6783 | علم الامراض النفسية و العقلية الاسباب الاعراض التشخيص العلاج  .pdf | no text layer (scanned); needs OCR first |
+| 6786 | علم النفس   2.pdf | no text layer (scanned); needs OCR first |
+| 6787 | علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 6788 | علم النفس - كامل محمد محمد عويضة.pdf | no text layer (scanned); needs OCR first |
+| 6791 | علم النفس الاجتماعي.pdf | no text layer (scanned); needs OCR first |
+| 6793 | علم النفس الإجتماعي 2  .pdf | no text layer (scanned); needs OCR first |
+| 6796 | علم النفس التربوي  .pdf | no text layer (scanned); needs OCR first |
+| 6798 | علم النفس الجشطلت 3  .pdf | no text layer (scanned); needs OCR first |
+| 6799 | علم النفس الديني  .pdf | no text layer (scanned); needs OCR first |
+| 6800 | علم النفس الرياضي لمحمد حسن علاوي  .pdf | no text layer (scanned); needs OCR first |
+| 6801 | علم النفس الصحي هناء احمد محمد شويخ  .pdf | no text layer (scanned); needs OCR first |
+| 6802 | علم النفس الصناعي والتنظيمي  .pdf | no text layer (scanned); needs OCR first |
+| 6803 | علم النفس العام   3.pdf | no text layer (scanned); needs OCR first |
+| 6807 | علم النفس الفسيولوجى (الكتاب الازرق) ♦  .pdf | no text layer (scanned); needs OCR first |
+| 6812 | علم النفس المعرفي الجزء الثاني (مداخل ونماذج ونظريات) - فتحي مصطفى الزيات  .pdf | no text layer (scanned); needs OCR first |
+| 6814 | علم النفس المهني  .pdf | no text layer (scanned); needs OCR first |
+| 6816 | علم النفس دينا  .pdf | no text layer (scanned); needs OCR first |
+| 6817 | علم النفس في مائة عام - ج ل فلوجل.pdf | no text layer (scanned); needs OCR first |
+| 6819 | علم نفس الجماهير - سيجموند فرويد  .pdf | no text layer (scanned); needs OCR first |
+| 6824 | علم_ابنك_كيف_يكره_أخاه_عبد_الله_عبد_المعطي.pdf | no text layer (scanned); needs OCR first |
+| 6827 | علم_النفس_الارشادي_احمد_عبد_اللطيف.pdf | no text layer (scanned); needs OCR first |
+| 6829 | علم_النفس_التربوي_عبد_المجيد_نشواتي.pdf | no text layer (scanned); needs OCR first |
+| 6830 | علم_النفس_الحديث_ونتائجه_الاجتماعية.pdf | no text layer (scanned); needs OCR first |
+| 6832 | علمـ النفس التربوي (النظرية ♦ التطبيق)  .pdf | no text layer (scanned); needs OCR first |
+| 6833 | علمنف النمو مريم سليم  .pdf | no text layer (scanned); needs OCR first |
+| 6834 | عن العصيان - إريك فروم.pdf | no text layer (scanned); needs OCR first |
+| 6838 | فاعلية_العلاج_المعرفي_السلوكي_في_معالجة_بعض_اضطرابات_القلق.pdf | no text layer (scanned); needs OCR first |
+| 6842 | فـن_العلاج_النفسي_بواسطة_أنطوني_ستور_ترجمة_د_لطفي_فطيم.pdf | no text layer (scanned); needs OCR first |
+| 6843 | فقط أنصت  .pdf | no text layer (scanned); needs OCR first |
+| 6848 | فن الذكاء الاجتماعي  .pdf | no text layer (scanned); needs OCR first |
+| 6849 | فن اللامبالاة  .pdf | no text layer (scanned); needs OCR first |
+| 6852 | فنيات_العلاج_المعرفي_دليل_الممارسين.pdf | no text layer (scanned); needs OCR first |
+| 6853 | فهم الأمراض النفسية منطقيا ، دين برنيت  .pdf | no text layer (scanned); needs OCR first |
+| 6856 | في دايرة الرحلة محمد طه  .pdf | no text layer (scanned); needs OCR first |
+| 6862 | قانون لا يقبل الجدل في القيادة 21  .pdf | no text layer (scanned); needs OCR first |
+| 6864 | قدرات الدماغ الفائقه PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6868 | قلق السعي الى المكانة  .pdf | no text layer (scanned); needs OCR first |
+| 6870 | قواعد الحياة  .pdf | no text layer (scanned); needs OCR first |
+| 6872 | قوة الآن إيكارت تول  .pdf | no text layer (scanned); needs OCR first |
+| 6873 | قوة التفكير الايجابي في الاعمال - سكوت دبليو فنترلا  .pdf | no text layer (scanned); needs OCR first |
+| 6876 | قوة العادات  .pdf | no text layer (scanned); needs OCR first |
+| 6877 | قوة الغضب - أوسم وصفي  .pdf | no text layer (scanned); needs OCR first |
+| 6878 | قوة الفشل PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6879 | قياس الشخصية لأحمد عبدالخالق PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6882 | كتاب 100 طريقة للسعادة دليل الاشخاص المشغولين د.تيموثي جيه شارب  .pdf | no text layer (scanned); needs OCR first |
+| 6888 | كتاب التركيز الفائق - كريس بيلي  .pdf | no text layer (scanned); needs OCR first |
+| 6889 | كتاب التعثر في السعادة – دانييل جيلبرت  .pdf | no text layer (scanned); needs OCR first |
+| 6892 | كتاب التكيف النفسي مصطفي فهمي  .pdf | no text layer (scanned); needs OCR first |
+| 6898 | كتاب الشخصية القوية - ياسر الحزيمي (كامل)  .pdf | no text layer (scanned); needs OCR first |
+| 6900 | كتاب الطب النفسي المعاصر  .pdf | no text layer (scanned); needs OCR first |
+| 6902 | كتاب العلاج السلوكي المعرفي ببساطة CBT - ماثيو مكاي  .pdf | no text layer (scanned); needs OCR first |
+| 6904 | كتاب الفشل البناء لـ جون سى ماكسويل  .pdf | no text layer (scanned); needs OCR first |
+| 6905 | كتاب المرشد في العلاج النفسي .pdf | no text layer (scanned); needs OCR first |
+| 6907 | كتاب المعنى المسيحي للجنس - د. عادل حليم  .pdf | no text layer (scanned); needs OCR first |
+| 6914 | كتاب حكمة اليوم نحو النجاح  .pdf | no text layer (scanned); needs OCR first |
+| 6916 | كتاب ذاتي-التحليل الوظيفي للسلوك-لوفاس 2  .pdf | no text layer (scanned); needs OCR first |
+| 6917 | كتاب سيكولوجية المال PDF - مورجان هاوسل PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6918 | كتاب علاقات خطره (د محمد طه)  .pdf | no text layer (scanned); needs OCR first |
+| 6921 | كتاب علم النفس الفسيولوجي  .pdf | no text layer (scanned); needs OCR first |
+| 6928 | كتاب مدخل إلى العلاج النفسي الوجودي  .pdf | no text layer (scanned); needs OCR first |
+| 6930 | كتاب مشوار الحب والنضج - أوسم وصفي (www.christianlib.com)  .pdf | no text layer (scanned); needs OCR first |
+| 6933 | كتاب نظريات النمو مفاهيم وتطبيقات  .pdf | no text layer (scanned); needs OCR first |
+| 6937 | كتاب_استراتيجيات_العلاج_النفسي_المعرفي_في_علاج_الذهان_المبكر_و_الحاد.pdf | no text layer (scanned); needs OCR first |
+| 6962 | لا اريد المزيد من الجبن - ريتشارد تمبلر - عصير الكتب PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6964 | لا تكن لطيفا أكثر من اللازم  .pdf | no text layer (scanned); needs OCR first |
+| 6969 | لأ بطعم الفلامنكو  .pdf | no text layer (scanned); needs OCR first |
+| 6980 | لماذا يتصادم المريخ والزهرة  .pdf | no text layer (scanned); needs OCR first |
+| 6983 | لماذا_نكتئب_وكيف_نتعافى_،_همام_يحيى_1.pdf | no text layer (scanned); needs OCR first |
+| 6988 | ما تشعر به يمكنك علاجه جون جراي PDF  .pdf | no text layer (scanned); needs OCR first |
+| 6995 | مبادئ التوجيه والارشاد النفسي  .pdf | no text layer (scanned); needs OCR first |
+| 6998 | مبادئ علم النفس - وليم جيمس .  .pdf | no text layer (scanned); needs OCR first |
+| 6999 | مبادئ علم النفس 101 بول كلينمان  .pdf | no text layer (scanned); needs OCR first |
+| 7000 | مبادئ علم النفس التربوي.pdf | no text layer (scanned); needs OCR first |
+| 7005 | مت فارغا  .pdf | no text layer (scanned); needs OCR first |
+| 7006 | متاهات_النفس_و_ضوابط_علاجها_محاولة_في_العلاج_النفسي_النسقي_مع_مرشد.pdf | no text layer (scanned); needs OCR first |
+| 7010 | مجتمع الاحتراق النفسي لـ بيونغ ـ شول هان  .pdf | no text layer (scanned); needs OCR first |
+| 7017 | محاط بالمرضى النفسيين - توماس اريكسون - - Anna's Archive  .pdf | no text layer (scanned); needs OCR first |
+| 7021 | مختصر التحليل النفسي.pdf | no text layer (scanned); needs OCR first |
+| 7026 | مدخل الى علم النفس - عماد عبد الرحيم الزغول وعلي فالح الهنداوي  .pdf | no text layer (scanned); needs OCR first |
+| 7031 | مذكرات طبيب نفسي . إرفين يالوم.pdf | no text layer (scanned); needs OCR first |
+| 7047 | مقدمة في علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 7048 | مقدمه في علم النفس  .pdf | no text layer (scanned); needs OCR first |
+| 7051 | مقياس السلوك التكيفى  .pdf | no text layer (scanned); needs OCR first |
+| 7052 | مقياس السلوك التكيفى - Compressed  .pdf | no text layer (scanned); needs OCR first |
+| 7058 | ملاحظات_في_سايكولوجيا_الحرب_جاسم_كريم_حبيب_بغداد_1982م.pdf | no text layer (scanned); needs OCR first |
+| 7065 | من يشد خيوطك  .pdf | no text layer (scanned); needs OCR first |
+| 7068 | منهجية البحث العلمي في العوم الإنسانية تدريبات عملية - موريس أنجرس  .pdf | no text layer (scanned); needs OCR first |
+| 7069 | مهارات - التفكير - وسرعة - البديهة - وحقائب تدريبية محمد هاشم ريان  .pdf | no text layer (scanned); needs OCR first |
+| 7070 | مهارات احتواء المراهقين  .pdf | no text layer (scanned); needs OCR first |
+| 7074 | مهارات_في_الإرشاد_الوجودي_والعلاج_النفسي_،_آدمز_ديورزنو.pdf | no text layer (scanned); needs OCR first |
+| 7078 | موسوعة بلومزبري في فلسفة الطب النفسي-tercha 2023  .pdf | no text layer (scanned); needs OCR first |
+| 7083 | نظريات الارشاد و العلاج النفسي.pdf | no text layer (scanned); needs OCR first |
+| 7085 | نظريات الشخصية - ك. هول و ج. لندزي  .pdf | no text layer (scanned); needs OCR first |
+| 7086 | نظريات في اساليب الاقناع الدكتور  .pdf | no text layer (scanned); needs OCR first |
+| 7095 | نقد العقل الكلبي 1 بيتر سلوتردايك  .pdf | no text layer (scanned); needs OCR first |
+| 7104 | نيتشه_زرادشت_أسفار_الخير_والشر_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 7105 | نيتشه_زرادشت_مخلص_العصر_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
+| 7107 | هذه حياتك لاوقت للتجارب  .pdf | no text layer (scanned); needs OCR first |
+| 7116 | ‎⁨التاثير علم النفس الاقناع⁩.pdf | no text layer (scanned); needs OCR first |
+| 7136 | ⁨كتاب محاط بالحمقى PDF توماس اريكسون⁩  .pdf | no text layer (scanned); needs OCR first |
+| 7138 | ⁨معنى الحياة في العالم الحديث ـ عبد الله الوهيبي⁩  .pdf | no text layer (scanned); needs OCR first |
+| 7143 | ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس PDF  .pdf | no text layer (scanned); needs OCR first |
+| 7146 | ♣الأمراض النفسية  .pdf | no text layer (scanned); needs OCR first |
+| 7147 | ♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم  .pdf | no text layer (scanned); needs OCR first |
+| 7148 | ♦المرجع في الفروق الفردية في السلوك الاجتماعي  .pdf | no text layer (scanned); needs OCR first |
+| 7151 | ❐ مناهج البحث في التربية وعلم النفس لـ فان دالين  .pdf | no text layer (scanned); needs OCR first |
+| 7152 | ��أن تصير انسانا - كارل روجرز�  .pdf | no text layer (scanned); needs OCR first |
 
-### Not English (Arabic or other) (371)
+### Arabic / non-English (633)
 
 | Order | Book | Note |
 |---|---|---|
@@ -4702,15 +5374,11 @@ Single master record of the book-scanning project. Source of truth for status is
 | 734 | قائد الـ 360 درجة - ماكسويل,جون سي..pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 777 | كيف ينتشر السلوك ديمون سنتولا الصفاة.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 778 | ماتريكسPDF.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 788 | مكتبة نور المعاني مصطلحات في علم النفس (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 791 | نظريات الشخصية وقياسها.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 793 | ‎⁨التدريب على مهارات العلاج الجدلي السلوكي DBT الادلة واوراق العمل.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
 | 2010 | اضطراب الانتباه لدي الاطفال.pdf | Arabic text; needs a separate Arabic pass |
 | 2032 | التحليل النفسي وقضايا العصر.pdf | Arabic text; needs a separate Arabic pass |
 | 2034 | التربية الجنسية للأطفال - عبلة مرجان#إليك كتابي.pdf | Arabic text; needs a separate Arabic pass |
-| 2048 | العلاج المعرفي السلوكي لصعوبات التعلم.pdf | non-English text |
-| 2080 | علم نفس الذكاء - 2018 (2).pdf | non-English text |
-| 2081 | علم نفس الذكاء.pdf | non-English text |
 | 2095 | مشكلة الخجل الإجتماعي لدى الأطفال والمراهقين.pdf | Arabic text; needs a separate Arabic pass |
 | 2102 | الذكاءات المتععدة للاطفال1 - 2015.pdf | Arabic text; needs a separate Arabic pass |
 | 2103 | الذكاءات المتععدة للاطفال2 - 2015.pdf | Arabic text; needs a separate Arabic pass |
@@ -4766,35 +5434,18 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2210 | نظريات التعلم والتعلم0.pdf | Arabic text; needs a separate Arabic pass |
 | 2213 | نظريات العلاج النفسي0 (2).pdf | Arabic text; needs a separate Arabic pass |
 | 2214 | نظريات العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2259 | 2023__2023-3__(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-3)(cid-9)(cid-5)(cid-2) (cid-3)(cid-5) (cid-10)(cid-5)(cid-7)(cid-2)(cid-11)(cid-12)(cid-13)(cid-13)(cid-9)(cid-2)(cid-14) (cid-15)(cid-2)(_The Essential Guide.pdf | non-English text |
-| 2265 | 2025__Feb__(cid-7)(cid-7)(cid-27)(cid-7)(cid-16)(cid-17)(cid-25)(cid-26)(cid-10)(cid-7)(cid-24)(cid-7)(cid-17)(cid-19)(cid-14)(cid-20)(cid-7)(cid-21)(cid-2)(cid-9)(cid-2)(cid-7)(cid-22)(cid-4)(cid-2)(cid-12)(cid-23)_poste.pdf | non-English text |
-| 2269 | 2025__counselling__(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-3)(cid-9)(cid-5)(cid-2) (cid-3)(cid-5).pdf | non-English text |
 | 2276 | generic__Generic 5__(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)ا (cid-8)(cid-9)(cid-10)(cid-6)او (cid-2)(cid-6)(cid-12)(cid-5)(cid-6)ا (cid-13)(cid-14)(cid-4)(cid-5)(cid-15)(cid-6)ا ةرازو_Zeina.pdf | Arabic text; needs a separate Arabic pass |
 | 2277 | generic__Generic 5__ةة(cid-10)(cid-10)$$%%بب -- (cid-10)(cid-10)(cid-31)(cid-31)(cid-2)(cid-2) (cid-14)(cid-14)(cid-12)(cid-12)(cid-24)(cid-24)مم (cid-1)(cid-1)(cid-4)(cid-4)مم(cid-26)(cid-26)جج_E.pdf | Arabic text; needs a separate Arabic pass |
-| 2278 | generic__Generic 7__http---psycology.sudanforums.net.pdf | non-English text |
-| 2295 | generic__Generic 8__(cid-0)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-4)(cid-7)(cid-8)(cid-2)(cid-9)(cid-10)(cid-11)(cid-12)(cid-3)(cid-13)(cid-9)(cid-14)(cid-10).pdf | non-English text |
-| 2296 | generic__Generic 8__(cid-13)(cid-22) (cid-11)(cid-4)(cid-5)(cid-6) (cid-16)(cid-12)(cid-12)(cid-17) (cid-5)(cid-13)(cid-22)(cid-5)(cid-6)(cid-10)(cid-7)(cid-13)(cid-6)(cid-14)(cid-16)(cid-15)(cid-7)(cid-27)##.pdf | non-English text |
-| 2297 | generic__Generic 8__(cid-916)(cid-1000)(cid-919)(cid-910)(cid-913) -(cid-942)(cid-960)(cid-936)(cid-991)(cid-3)(cid-925)(cid-910)(cid-932)(cid-991)(cid-909)(cid-3)(cid-916)(cid-972)(cid-995)(cid-910)(cid-927).pdf | non-English text |
-| 2298 | generic__Generic 8__www.christianlib.com coptic-books.blogspot.com.pdf | non-English text |
-| 2299 | generic__Generic 9__(cid-11)%(cid-20)(cid-8)(cid-9)(cid-24)(cid-14)(cid-19) 0(cid-3)(1 (cid-5)(cid-27)(cid-11)((cid-8)(cid-9) (cid-24)(cid-14)(cid-19).(cid-24).pdf | non-English text |
-| 2300 | generic__Generic 9__(cid-172)(cid-139)(cid-198)(cid-122)(cid-165)(cid-261) (cid-173)(cid-165)(cid-197)(cid-194)(cid-192)(cid-125)(cid-165)(cid-3)(cid-89)(cid-166)(cid-227).pdf | non-English text |
-| 2302 | generic__Generic 9__(cid-359)(cid-186)(cid-368)(cid-356)(cid-387)(cid-3)(cid-348)(cid-339)(cid-186)(cid-353)(cid-387)(cid-338)(cid-3)(cid-343)(cid-186)(cid-374)(cid-390)(cid-339)(cid-350).pdf | non-English text |
 | 2303 | generic__Generic 9__(cid-6) (cid-6)(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-9)(cid-10)אو(cid-6)(cid-13)(cid-14)(cid-15)(cid-10)א(cid-6)ق(cid-3)(cid-17)(cid-18).pdf | Arabic text; needs a separate Arabic pass |
-| 2304 | generic__Generic 9__(cid-9)(cid-20)!(cid-4)(cid-14)ر (cid-17)(cid-21)(cid-4)#أو $%(cid-20)(cid-21)ا ت(cid-4)(cid-7)&%' يوذ )(cid-9)(cid-3)(cid-4)(cid-19)(cid-7)أ ت(cid-4)(cid-4)+و.pdf | non-English text |
 | 2350 | generic__Generic 7__Full page photo print_Administrator.pdf | Arabic text; needs a separate Arabic pass |
 | 2357 | generic__Generic 9__1. Baskı- İstanbul.pdf | Arabic text; needs a separate Arabic pass |
 | 2358 | generic__Generic 9__2_b.pdf | Arabic text; needs a separate Arabic pass |
-| 2362 | generic__Generic 9__Coverweb.pdf | non-English text |
 | 2364 | generic__Generic 9__Full page fax print_GrafxLand.pdf | Arabic text; needs a separate Arabic pass |
-| 2379 | generic__Generic 5__Microsoft Word - 1-CAPA-só de um lado.doc_Miguel Santos.pdf | non-English text |
-| 2382 | generic__Generic 6__Microsoft Word - $ASQ77092_supp_undefined_EC750E7E-0E0D-11E0-B5F1-4334F0E6BF1D.doc_svc-activepdf.pdf | non-English text |
 | 2383 | generic__Generic 6__Microsoft Word - 4.doc_E3DFC920C7E1E3DFD1E3C9.pdf | Arabic text; needs a separate Arabic pass |
 | 2384 | generic__Generic 6__Microsoft Word - 6314.doc.pdf | Arabic text; needs a separate Arabic pass |
-| 2386 | generic__Generic 6__Microsoft Word - halim these pub.doc.pdf | non-English text |
 | 2391 | generic__Generic 7__Microsoft Word - 8_rahmouni.pdf | Arabic text; needs a separate Arabic pass |
 | 2392 | generic__Generic 7__Microsoft Word - A_Anas.pdf | Arabic text; needs a separate Arabic pass |
 | 2394 | generic__Generic 7__Microsoft Word - ÇáäÓÎÉ ÇáßÇãáÉÇÇ.doc_ÝÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÇÑÓ.pdf | Arabic text; needs a separate Arabic pass |
-| 2395 | generic__Generic 7__Microsoft Word - Document1.pdf | non-English text |
 | 2402 | generic__Generic 7__Microsoft Word - Th.se_nassou.pdf | Arabic text; needs a separate Arabic pass |
 | 2404 | generic__Generic 7__Microsoft Word - ham_pc.pdf | Arabic text; needs a separate Arabic pass |
 | 2406 | generic__Generic 7__Microsoft Word - ƒU~1.DOC_حسان عربادي عبد الغني مغربي.pdf | Arabic text; needs a separate Arabic pass |
@@ -4803,18 +5454,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2409 | generic__Generic 7__Microsoft Word - كتاب الجنس والموت معتز عرفان.docx.pdf | Arabic text; needs a separate Arabic pass |
 | 2410 | generic__Generic 7__Microsoft Word - مجمع.doc_الصلوي.pdf | Arabic text; needs a separate Arabic pass |
 | 2411 | generic__Generic 7__Microsoft Word - مذكرة جاهزة_قيدوم فــــلة بوخنوفة عبد الوهــاب.pdf | Arabic text; needs a separate Arabic pass |
-| 2413 | generic__Generic 8__Microsoft Word - ÇÓÊÑÇÊÌíÇÊ ÇáÊÑÈíÉ ÇáÎÇÕÉ æÇáÎÏãÇÊ ÇáãÓÇäÏÉ ÇáãæÌå ááÃØÝÇá Ðæí ÇáÊæÍÏ.pdf | non-English text |
 | 2414 | generic__Generic 8__Microsoft Word - MD-Ershad.doc_ga.pdf | Arabic text; needs a separate Arabic pass |
 | 2415 | generic__Generic 8__Microsoft Word - الغلاف.doc_Mohamed.pdf | Arabic text; needs a separate Arabic pass |
 | 2416 | generic__Generic 9__Microsoft Word - '3'DJ( 'D9D', 'DFA3J_Badeea75.pdf | Arabic text; needs a separate Arabic pass |
 | 2417 | generic__Generic 9__Microsoft Word - ..... .....1_AYAD.pdf | Arabic text; needs a separate Arabic pass |
-| 2419 | generic__Generic 9__Microsoft Word - 1_شريط محمد الحسن المأمون بن عكي محند آكلي.pdf | non-English text |
 | 2421 | generic__Generic 9__Microsoft Word - 3_80.doc_genius.pdf | Arabic text; needs a separate Arabic pass |
-| 2422 | generic__Generic 9__Microsoft Word - 5_m.alkabeer.pdf | non-English text |
 | 2430 | generic__Generic 9__Microsoft Word - ãÍæ ÇáÃãíÉ ÇáÊÑÈæíÉ.doc_Abu Mennat Allah.pdf | Arabic text; needs a separate Arabic pass |
 | 2431 | generic__Generic 9__Microsoft Word - memoire naima_sybaspace.pdf | Arabic text; needs a separate Arabic pass |
 | 2433 | generic__Generic 9__Microsoft Word - البحث السادس_za.pdf | Arabic text; needs a separate Arabic pass |
-| 2434 | generic__Generic 9__Microsoft Word - البحث كامل1.doc_afreema.pdf | non-English text |
 | 2435 | generic__Generic 9__Microsoft Word - الغلاف_Mahy.pdf | Arabic text; needs a separate Arabic pass |
 | 2436 | generic__Generic 9__Microsoft Word - دراسة الحالة في علم النفس فكري لطيف متولي_Ayoub.pdf | Arabic text; needs a separate Arabic pass |
 | 2437 | generic__Generic 9__Microsoft Word - كتاب تشريح الغريزة معتز عرفان.docx.pdf | Arabic text; needs a separate Arabic pass |
@@ -4833,121 +5480,671 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3069 | MMPI-2 MMPI-2 RF.pdf | Arabic text; needs a separate Arabic pass |
 | 3088 | PFA.pdf | Arabic text; needs a separate Arabic pass |
 | 3089 | PSJ Volume 28 Issue العدد الأول Pages 25-93.pdf | Arabic text; needs a separate Arabic pass |
-| 3107 | SImAI jtdUIyil (2).pdf | non-English text |
-| 3138 | The Gale Encyclopedia of Mental Disorders, Vol. 1 - A-L - Ellen Thackery & Madeline Harris (eds.) (2003).pdf | non-English text |
-| 3144 | The SAGE Encyclopedia of Theory in Counseling and Psychotherapy, Vol. 1 - Neukrug, Edward S. (ed.) (2015) (SAGE Publications) (2015).pdf | non-English text |
 | 3176 | lkijoiolji.pdf | Arabic text; needs a separate Arabic pass |
 | 3204 | اختبارات و مفاتيح التصحيح.pdf | Arabic text; needs a separate Arabic pass |
-| 3205 | ازائيه الاناجيل الاربعه.pdf | non-English text |
 | 3212 | العادات الذرية - James Clear.pdf | Arabic text; needs a separate Arabic pass |
-| 3216 | تفسير سفر أيوب للقديس يوحنا ذهبي الفم الشماس نشأت مرجان.pdf | non-English text |
 | 3217 | حزمة-أوراق-عمل-العلاج-المعرفي-السلوكي-بول-كوكباني.pdf | Arabic text; needs a separate Arabic pass |
 | 3218 | دليل علاجي معرفي سلوكي لعلاج القلق العام.pdf | Arabic text; needs a separate Arabic pass |
 | 3221 | سفر اخنوخ كاملا - Bassem Soliman.pdf | Arabic text; needs a separate Arabic pass |
 | 3225 | قاموس الكتاب المقدس.pdf | Arabic text; needs a separate Arabic pass |
 | 3249 | مقياس كرب ما بعد الصدمة لديفيدسون.pdf | dup of ../need renaming/Arabic/others/مقياس كرب ما بعدالصدمة.pdf |
-| 3265 | @MBS MedicalBooksStore 2018 The PDF  .pdf | non-English text |
-| 3295 | Adler - Vol 12  .pdf | non-English text |
-| 3296 | Adult Psychiatry, 2nd Ed, 2005  .pdf | non-English text |
-| 3298 | Alan F Schatzberg Charles B  .pdf | non-English text |
-| 3314 | Argument Dialectics - The Place of Reasons in Logic.pdf | non-English text |
-| 3319 | Bayesian Analysis of Time Series; First Edition - Lyle D. Broemeling (2019).pdf | non-English text |
-| 3328 | Behavior Science Perspectives.pdf | non-English text |
-| 3344 | Bringing Psychotherapy Research to Life - Louis G. Castonguay, J. Christopher Muran, Lynne Angus, Jeffrey A. Hayes, Nicholas Ladany & Timothy Anderson (eds.).pdf | non-English text |
-| 3356 | Child and Adolescent Psychopharmacology- Clinical Manual of  .pdf | non-English text |
-| 3360 | Clinical Manual of Geriatric Psychiatry - Thakur, Mugdha E. (SRG)  .pdf | non-English text |
-| 3361 | Clinical Manual of Psychosomatic Medicine A Guide To Consultati  .pdf | non-English text |
-| 3362 | Clinical Manual of Psychosomatic Medicine PDF  .pdf | non-English text |
-| 3372 | Concise Guide To Brief Dynamic and Interpersonal Therapy, 2nd Edition PDF  .pdf | non-English text |
-| 3396 | Cummings  .pdf | non-English text |
-| 3401 | DSM-5® Handbook On The Cultural Formulation Interview  .pdf | non-English text |
-| 3411 | Dictionary of Behavior Therapy Techniques - Alan S. Bellack & Michel Hersen (eds.).pdf | non-English text |
-| 3414 | Doing Something Different - Solution-Focused Brief Therapy Practices - Thorana S. Nelson.pdf | non-English text |
-| 3450 | Fundamentals of Clinical Psychiatry - A Practical Handbook - Cambridge University Press (2025)  .pdf | non-English text |
-| 3458 | Geriatric Psychiatry Textbook, 5th Edition  .pdf | non-English text |
-| 3483 | International Handbook of Psychiatry PDF  .pdf | non-English text |
-| 3488 | Introduction to Psychometric Theory - Tenko Raykov and George A. Marcoulides (2011).pdf | non-English text |
-| 3491 | Introductory Statistics Using SPSS - Herschel E. Knapp.pdf | non-English text |
-| 3492 | Introductory Statistics Using SPSS - Herschel Knapp (2016).pdf | non-English text |
-| 3500 | Joseph P. Goldberg & Carrie L. Ernst & Stephen M. Stahl - Managing The Side Effects of Psychotropic Medications-American Psychiatric Publishing (2012) PDF  .pdf | non-English text |
-| 3514 | LSD Psychotherapy - Stanislav Grof MD (1977).pdf | non-English text |
-| 3523 | Managing Psychotropic Medication Side Effects  .pdf | non-English text |
-| 3540 | Motivation and Desire - William J. Freed.pdf | non-English text |
-| 3545 | Neuropsychiatry and Behavioral Neurology  .pdf | non-English text |
-| 3584 | Psychopharmacology - Child and Adolescent  .pdf | non-English text |
-| 3595 | Regression for Categorical Data - GERHARD TUTZ (2012).pdf | non-English text |
-| 3606 | SampleRegressionAnalysisAnIntuitiveGuide PDF.pdf | non-English text |
-| 3637 | Textbook of Geriatric Neuropsychiatry  .pdf | non-English text |
-| 3641 | The American Psychiatric Association Publishing Textbook of Suicide Risk Assessment and Management (3th Edition)  .pdf | non-English text |
-| 3794 | The Leadership Training Activity Book - 50 Exercises for Building Effective Leaders - Lois B. Hart & Charlotte S. Waisman.pdf | non-English text |
-| 3835 | 8c628646-001d-460d-9b42-8e019b2e5a16 - Medhat, M.pdf | non-English text |
-| 3978 | Sparkle Events - Portfolio - User, M. O.pdf | non-English text |
 | 4007 | dsm-5-ldlyl-ltshkhysy-wlhsyy-lkhms-bllg-lrby.pdf | Arabic text; needs a separate Arabic pass |
 | 4049 | بسم الله الرحمن الرحيم.pdf | Arabic text; needs a separate Arabic pass |
 | 4055 | سلسلة كتابات الآباء - 4.pdf | Arabic text; needs a separate Arabic pass |
-| 4104 | 2010 - Handbook of Diagnosis and Treatment of Bipolar Disorders - Ketter  .pdf | non-English text |
-| 4140 | 9781585623143.pdf.pdf | non-English text |
-| 4141 | 9781585623242.pdf.pdf | non-English text |
-| 4142 | 9781585627264.pdf.pdf | non-English text |
-| 4145 | ?p 86973- Practical-Resource-For-Investigating-Social-Science-Phenomena-Clara-E-Hill.pdf | non-English text |
-| 4157 | A Concise Introduction to Statistical Inference - Jacco Thijssen.pdf | non-English text |
-| 4194 | APA Handbook of Trauma Psychology volume 2 Trauma Practice.pdf | non-English text |
-| 4197 | APPTextbook of Hospital Psychiatry  .pdf | non-English text |
-| 4220 | American Psychiatric Publishing Textbook of Psychosomatic Medicine - Levenson, James L.pdf | non-English text |
-| 4263 | Applications of Good Psychiatric Management for Borderline Personality Disorder - Lois W. Choi-Kain;John G. Gunderson;.pdf | non-English text |
-| 4271 | Approaches to Art Therapy - Judith Aron Rubin.pdf | non-English text |
-| 4304 | Basic Statistics - A Step By Step Approach - Deepak Bhartu.pdf | non-English text |
-| 4305 | Basic Statistics - Muhammad Saleem Akhtar PDF.pdf | non-English text |
-| 4307 | Bayesian Psychometric Modeling - Roy Levy.pdf | non-English text |
-| 4341 | Borderline Personality Disorder  .pdf | non-English text |
-| 4360 | Business Partner B1+ CB.pdf | non-English text |
-| 4410 | Clinical Manual for Assessment and Treatment of Suicidal Patients - John A. Chiles.pdf | non-English text |
-| 4412 | Clinical Manual of Child and Adolescent Psychopharmacology - Robert L. Findling (ed.).pdf | non-English text |
-| 4453 | Conditions in Occupational Therapy - Effect on Occupational Performance - Ben J. Atchison, PhD, OTR - L, FAOTA & Diane Powers Dirette, PhD, OTL, FAOTA.pdf | non-English text |
-| 4462 | Contemporary Psychoanalysis in America - Leading Analysts Present Their Work - Cooper, Arnold M.pdf | non-English text |
-| 4514 | DSM-5 Self-Exam Questions Guide  .pdf | non-English text |
-| 4683 | Finch Bolin Kelley - Multilevel Modeling Using R.pdf | non-English text |
-| 4688 | Forensic Psychiatry.pdf | non-English text |
-| 4713 | GROWING UP AS THE SCAPEGOAT TO A NARCISSISTIC PARENTS - Jay J Reid.pdf | non-English text |
-| 4729 | Goal Setting Journal Guide.pdf | non-English text |
-| 4755 | Handbook of Gender Research in Psychology; Vol. 2 - Joan C. Chrisler, Donald R. McCrear.pdf | non-English text |
-| 4760 | Handbook of Regression Methods - Derek Scott Young.pdf | non-English text |
-| 4764 | Handbook of mentalizing in mental health practice.pdf | non-English text |
-| 4884 | Kielhofner's Model of Human Occupation - Theory and Application - Renee Taylor.pdf | non-English text |
-| 4932 | Louis G. Castonguay, Clara E. Hill (Eds.) - Transformation in Psychotherapy Corrective Experiences Across Cognitive Behavioral, Humanistic, And Psychodynamic Approaches-American Psychological Associa.pdf | non-English text |
-| 4965 | Mathematical Modeling for Business Analytics - William P. Fox.pdf | non-English text |
-| 4969 | Medical Illness and Schizophrenia - Jonathan M. Meyer, Henry A. Nasrallah.pdf | non-English text |
-| 4982 | Mental Health and Mental Disorders - Len Sperry.pdf | non-English text |
-| 5011 | Microsoft PowerPoint - Workshop Technology.pdf | non-English text |
-| 5038 | Mindfulness Techniques.pdf | non-English text |
-| 5059 | Modern Data Science with R - Benjamin S. Baumer, Daniel T. Kaplan & Nicholas J. Horton.pdf | non-English text |
-| 5068 | Motivational Interviewing for Mental Health Clinicians - Frey, Jennifer;Hall, Ali;.pdf | non-English text |
-| 5097 | Occupational Therapy Assessment Tools  .pdf | non-English text |
-| 5182 | Principles of Social Psychology.pdf | non-English text |
-| 5187 | Proceedings of the 7th Stress Workshop.pdf | non-English text |
-| 5196 | Psychiatric Genetics - Applications in Clinical Practice  .pdf | non-English text |
-| 5233 | Psychoneuroscience- Bridging Mind and Brain  .pdf | non-English text |
-| 5250 | Quantitative Methods for the Social Sciences - Daniel Stockemer.pdf | non-English text |
-| 5262 | Re-Write; A Trauma Workbook of Creative Writing and Recovery in Our New Normal - Duygu Balan.pdf | non-English text |
-| 5269 | RedesignLife Workbook.pdf | non-English text |
-| 5299 | Revision Notes in Psychiatry, Third Edition - Puri, Basant; Hall, Annie; Ho, Roger.pdf | non-English text |
-| 5401 | Stochastic Processes - From Applications to Theory - Pierre Del Moral and Spiridon Penev.pdf | non-English text |
-| 5411 | Substance Abuse Treatment for Persons with Co-Occurring Disorders - Treatment Improvement Protocol 42 - SAMHSA.pdf | non-English text |
-| 5415 | Supportive Psychotherapy Manual  .pdf | non-English text |
-| 5436 | Textbook of Antisocial Personality Disorder - Donald W. Black;Nathan J. Kolla;.pdf | non-English text |
-| 5437 | Textbook of Clinical Neuropsychiatry - Moore, David P.pdf | non-English text |
-| 5438 | Textbook of Forensic Psychiatry - Robert I. Simon & Liza H. Gold (eds.).pdf | non-English text |
-| 5439 | Textbook of Hospital Psychiatry, Second Edition - Harsh K. Trivedi, M.D., M.B.A.; Steven S. Sharfstein, M.D., M.P.A.pdf | non-English text |
-| 5440 | Textbook of Personality Disorders PDF.pdf | non-English text |
-| 5442 | Textbook of Traumatic Brain Injury 2 Edition 228x300 PDF  .pdf | non-English text |
-| 5445 | The American Psychiatric Association Publishing Textbook of Anxiety, Trauma, and OCD-Related Disorders - Naomi Simon;Eric Hollander;Barbara O. Rothbaum;Dan J. Stein;.pdf | non-English text |
-| 5446 | The American Psychiatric Association Publishing Textbook of Personality Disorders - Andrew E. Skodol;John M. Oldham;.pdf | non-English text |
-| 5448 | The American Psychiatric Publishing Textbook of Forensic Psychiatry - Robert I. Simon, Liza H. Gold.pdf | non-English text |
 | 5484 | The Courage to Be Disliked Overview.pdf | Arabic text; needs a separate Arabic pass |
-| 5611 | The Undiscovered Self.pdf | non-English text |
-| 5639 | Theory-based treatment planning for marriage and family therapists - integrating theory and practice - Gehart, Diane R., 1969.pdf | non-English text |
-| 5660 | Trauma Recovery Workbook Guide - Derrick Martin.pdf | non-English text |
-| 5721 | Using R With Multivariate Statistics - Randall E. Schumacker.pdf | non-English text |
+| 6002 | (009) العلاج الأسري الإيجابي 2021  .pdf | Arabic text; needs a separate Arabic pass |
+| 6003 | (Www.christianlib.com) كتاب هل يتحكم الله في كل شيء؟ - أر. سي. سبرول  .pdf | Arabic text; needs a separate Arabic pass |
+| 6005 | (طب نفسي وعلاجي 705) ٢٠٢٤  .pdf | Arabic text; needs a separate Arabic pass |
+| 6006 | (فكّر؛ لماذا عليك التشكيك في كل شيء) - غاي بي هاريسون - المشروع العراقي للترجمة PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6007 | - - كتاب علم النفس الطفل والمراهق (1) -  .pdf | Arabic text; needs a separate Arabic pass |
+| 6008 | - Ebook من اين ابدا رحلة التشافي 2  .pdf | Arabic text; needs a separate Arabic pass |
+| 6009 | - الاستعداد الزواجي - دليل المدرب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6010 | - المتدرب حقيبة الاستعداد الزواجي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6011 | - حقيبة الاستعداد الزواجي - 0  .pdf | Arabic text; needs a separate Arabic pass |
+| 6012 | - حقيبة الاستعداد الزواجي - 0  11.pdf | Arabic text; needs a separate Arabic pass |
+| 6014 | - كتاب أفكار يومية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6016 | -مطبوعة في مقياس علم النفس المرضي الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6017 | 013 علم نفس تعليمي 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6018 | 1. مدخل إلى علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6027 | 12 خطوة و 12 تقليد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6030 | 1الدليل الشامل في الاسعافات الاولية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6035 | 25 طريقة لتحسين الذكاء العاطفي في مكان العمل  .pdf | Arabic text; needs a separate Arabic pass |
+| 6040 | 3 300 سؤال وجواب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6046 | 365 خطوة للثقة بالنفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6052 | 50 Ideas To Practice Coaching Ebook DR Ahmed Magdy  .pdf | Arabic text; needs a separate Arabic pass |
+| 6053 | 5472387659135458352.pdf | Arabic text; needs a separate Arabic pass |
+| 6057 | 60249564.pdf | Arabic text; needs a separate Arabic pass |
+| 6062 | 9الرعاية النفسية في الازمات والطوارئ  .pdf | Arabic text; needs a separate Arabic pass |
+| 6093 | Critical Thinking Book  .pdf | Arabic text; needs a separate Arabic pass |
+| 6101 | Downloaded File  .pdf | Arabic text; needs a separate Arabic pass |
+| 6102 | Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6111 | Family System  .pdf | Arabic text; needs a separate Arabic pass |
+| 6120 | Health.pdf | Arabic text; needs a separate Arabic pass |
+| 6121 | Hidden Scars Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6124 | IASC MHPSS Minimum Service Package (Arabic)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6133 | Kotobati - كتاب الاساس في علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6134 | Kotobati - كتاب الاضطرابات النفسية والعصبية وفق DSM-5  .pdf | Arabic text; needs a separate Arabic pass |
+| 6135 | Kotobati - كتاب المختصر في الاضطرابات النفسية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6136 | Kotobati - كتاب المختصر في ميادين علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6137 | Kotobati - كتاب موت المعنى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6138 | LEKHAL Mustapha.pdf | Arabic text; needs a separate Arabic pass |
+| 6153 | Noor-Book.com الاكتئاب 2  .pdf | Arabic text; needs a separate Arabic pass |
+| 6154 | Noor-Book.com فقط للفتيات مخاطر الإباحية على الفتيات وكيفية التعافي من إدمانها 3  .pdf | Arabic text; needs a separate Arabic pass |
+| 6156 | OceanofPDF.com لماذا ننام اكتشف قوة النوم والأحلام Arabic Edition - ماثيو بول ووكر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6159 | Pfa Modul4 T2 Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6162 | Problem Solving حل المشكلات  .pdf | Arabic text; needs a separate Arabic pass |
+| 6163 | Pss Manual For Children and Adolescents - Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6164 | Psy3 الكتاب 1 - التمهيد - التشخيص السليم والطريق إلى الشعور  .pdf | Arabic text; needs a separate Arabic pass |
+| 6168 | Psychologically Fit  .pdf | Arabic text; needs a separate Arabic pass |
+| 6182 | Sociology Education Two2023 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6215 | Trauma.pdf | Arabic text; needs a separate Arabic pass |
+| 6226 | f22fdd01-8f76-4770-b5af-7228491faacb  .pdf | Arabic text; needs a separate Arabic pass |
+| 6230 | sycologys01037_فاعلية_العلاج_المعرفي.pdf | Arabic text; needs a separate Arabic pass |
+| 6234 | اجترار الأفكار والتسامح (مفاهيم ومعلومات ومقياس)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6235 | احتراف التطوير التنظيمي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6236 | اختبار تفهم الموضوع للأطفال في عيادات العلاج النفسي. الجزء الأول0000  .pdf | Arabic text; needs a separate Arabic pass |
+| 6237 | اختبار روشاخ  .pdf | Arabic text; needs a separate Arabic pass |
+| 6240 | ارشاد نفسي 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6245 | استشعر الخوف وأقدم على ما تخاف تقنيات 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6249 | اضطراب_فرط_الحركة_وتشتت_الانتباه_ADHD_من_الألف_إلى_الياء_لين_ماسكيل.pdf | Arabic text; needs a separate Arabic pass |
+| 6256 | اضطرابات_النوم_التنويم_المغناطيسي_التوتر_القلق_أفضل_طرق_المذاكرة.pdf | Arabic text; needs a separate Arabic pass |
+| 6257 | اعترافات نفسية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6260 | الاحتراق النفسي واستراتيجيات مواجهته  .pdf | Arabic text; needs a separate Arabic pass |
+| 6261 | الارشاد النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6262 | الارشاد بين النظرية والتطبيق  .pdf | Arabic text; needs a separate Arabic pass |
+| 6265 | الازرق زمالة المدمنين المجهولين  .pdf | Arabic text; needs a separate Arabic pass |
+| 6266 | الاستحقاق_الاكاديمي_وعلاقته_بالسعادة_الدراسية_لدى_طلبة_الجام.pdf | Arabic text; needs a separate Arabic pass |
+| 6268 | الاسعاف النفسي الاولي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6271 | الاعراض السلبية لدى مرضى الفصام.pdf | Arabic text; needs a separate Arabic pass |
+| 6273 | الاكتئاب وأساليب علاجه  .pdf | Arabic text; needs a separate Arabic pass |
+| 6276 | الامتنان - أسلوب حياة - لويز ل. هاي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6277 | الامراض النفسية 167WEBSITE  .pdf | Arabic text; needs a separate Arabic pass |
+| 6280 | الانا والهو  .pdf | Arabic text; needs a separate Arabic pass |
+| 6281 | الانثروبولوجيا الطبية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6284 | الانضباط مصيرا قوة ضبط النفس راين هوليداي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6299 | الإدمان_على_المخدرات_قراءة_سيكولوجية.pdf | Arabic text; needs a separate Arabic pass |
+| 6300 | الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6301 | الإرشاد الزواجي دليل المتدرب- الاصدار السابع  .pdf | Arabic text; needs a separate Arabic pass |
+| 6302 | الإرشاد النفسي والتربوي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6306 | الإسعافات الأولية ... دليل العاملين في الميدان PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6315 | البرنامج التدريبي لتعزيز مهارات العاملين في الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6316 | البشر موجز تاريخ الفشل وكيف أفسدنا كل شيء  .pdf | Arabic text; needs a separate Arabic pass |
+| 6321 | التأملات.pdf | Arabic text; needs a separate Arabic pass |
+| 6326 | التحويل و التحويل المضاد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6328 | التدخلات العلاجية النفسية لعلاج الادمان  .pdf | Arabic text; needs a separate Arabic pass |
+| 6332 | التشخيص النفسي الإكلينيكي الجزء 2  .pdf | Arabic text; needs a separate Arabic pass |
+| 6334 | التطوير التنظيمي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6335 | التعافي الوجداني من الإدمان الجنسي - 86015  .pdf | Arabic text; needs a separate Arabic pass |
+| 6336 | التعافي من الإدمان - إيهاب الخراط  .pdf | Arabic text; needs a separate Arabic pass |
+| 6337 | التعافي من الإدمان - برامج الوقاية من الانتكاسة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6338 | التعافي من العلاقات السامة ستيفاني مولتون ساركيس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6344 | التفرد_والنرجسية_سيكولوجيا_الذات_في_أعمال_يونج_وكوهت_ماريو_جاكوبي.pdf | Arabic text; needs a separate Arabic pass |
+| 6346 | التفكير السريع والبطي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6347 | التفكير الناقد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6348 | التفكير الناقد،منطق للحياة اليومية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6349 | التفكير النقدي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6355 | التوافق الزوجي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6364 | الحرب النفسية - نجيب أحمد المظفر.pdf | Arabic text; needs a separate Arabic pass |
+| 6365 | الحرب على الكسل  .pdf | Arabic text; needs a separate Arabic pass |
+| 6369 | الحرمان_العاطفي_الابوي_وعلاقته_بالاكتئاب_و_قلق_المستقبل.pdf | Arabic text; needs a separate Arabic pass |
+| 6370 | الحرمان_العاطفي_وعلاقته_بظهور_السلوك_العدواني.pdf | Arabic text; needs a separate Arabic pass |
+| 6372 | الحقيبة الوطنية لتدريب المقبلين والمقبالت على الزواج) المـادة العلميـة (  .pdf | Arabic text; needs a separate Arabic pass |
+| 6373 | الحقيبة كاملة دبلوم الإرشاد الأسري والزواجي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6376 | الخدمة الاجتماعية الإكلينيكية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6378 | الخطوات السبعة للشفاء من إدمان الإباحية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6379 | الدخان_واللهب_عن_الإبداع_والاضطراب_النفسي_شاكر_عبد_الحميد.pdf | Arabic text; needs a separate Arabic pass |
+| 6381 | الدعم النفسي الاجتماعي القائم على المجتمع المحلي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6382 | الدليل إلى فهم علاج القلق  .pdf | Arabic text; needs a separate Arabic pass |
+| 6386 | الذكاء الأنفعالي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6387 | الذكاء العاطفى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6388 | الذكاء العاطفي بالدارجة - أيوب الهرشال  .pdf | Arabic text; needs a separate Arabic pass |
+| 6389 | الذكاء العاطفي والذكاء الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6393 | الرهاب الاجتماعي عبدالله الحريري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6397 | السر في السكينة - راين هوليداي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6398 | السرطان ليس النهاية cancer not the end  .pdf | Arabic text; needs a separate Arabic pass |
+| 6404 | الشخصية المبرمجة - 66462 - Foulabook.com -  .pdf | Arabic text; needs a separate Arabic pass |
+| 6415 | الصحة النفسية و الدعم الاجتماعي النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6416 | الصحة ن ف  .pdf | Arabic text; needs a separate Arabic pass |
+| 6418 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية (1).pdf | Arabic text; needs a separate Arabic pass |
+| 6419 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية.pdf | Arabic text; needs a separate Arabic pass |
+| 6422 | الضغط_النفسي_لدى_الشخصية_النرجسية.pdf | Arabic text; needs a separate Arabic pass |
+| 6423 | الضغوط النفسية القاتل الخفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6426 | الطريق إلى قلب الرجل ketabpedia.com -  .pdf | Arabic text; needs a separate Arabic pass |
+| 6428 | الطفل الداخلي - أكرم العمري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6429 | الطمأنينة الفلسفية - كتاب - سعيد ناشيد - مكتبة كل الكتب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6431 | العادات السبع للناس الأكثر فاعلية (كوفي, ستيفن آر) (Z-Library)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6432 | العدد 239 - الاكتئاب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6434 | العقل قبل المزاج  .pdf | Arabic text; needs a separate Arabic pass |
+| 6437 | العلاج الأسري الإيجابي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6439 | العلاج التكاملي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6441 | العلاج الجمعي في الإدمان-إسراء سيد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6443 | العلاج السلوكي المعرفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6446 | العلاج السيكودينامي- ادلر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6447 | العلاج القائم علي التقبل لاضطرابات الاكل  .pdf | Arabic text; needs a separate Arabic pass |
+| 6449 | العلاج المعرفي السلوكي  .pdf | Non-English (Arabic) CBT book; text layer garbled |
+| 6455 | العلاج المعرفي السلوكي للذهان.pdf | Arabic-language book (Arabic CBT/psychosis text, garbled presentation-form text); non-English |
+| 6459 | العلاج النفسي الجماعي للاكتئلب.pdf | Arabic text; needs a separate Arabic pass |
+| 6460 | العلاج النفسي الجمعي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6464 | العلاج النفسي للاطفال.pdf | Arabic text; needs a separate Arabic pass |
+| 6470 | العلاج بالواقع  .pdf | Arabic text; needs a separate Arabic pass |
+| 6472 | العلاج-النفسى-الدينامى.pdf | Arabic text; needs a separate Arabic pass |
+| 6474 | العلاج_الجدلي_السلوكي_مدخل_علاجي_واعد.pdf | Arabic text; needs a separate Arabic pass |
+| 6480 | العلاج_النفسي_الديناميكي_قصير_الأمد.pdf | Arabic text; needs a separate Arabic pass |
+| 6483 | العلاج_النفسي_الصحة_النفسية_أساس_نجاح_الفرد_والمجتمع.pdf | Arabic text; needs a separate Arabic pass |
+| 6489 | العيش الطيب-موقع كتابي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6490 | الفصام (1).pdf | Arabic text; needs a separate Arabic pass |
+| 6492 | الفصام.pdf | Arabic text; needs a separate Arabic pass |
+| 6494 | الفقدان الغامض - خاصة للاستفادة الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6500 | القلق وأنواعه - أوسم وصفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6505 | الكتاب الابيض-طبعة أولى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6507 | الكتاب الأزرق  .pdf | Arabic text; needs a separate Arabic pass |
+| 6508 | الكتاب الكبير (تحديث 2 - 4 - 2025) - 250714 - 203002  .pdf | Arabic text; needs a separate Arabic pass |
+| 6509 | الكتاب_الأزرق_زمالة_المدمنين_المجهولين.pdf | Arabic text; needs a separate Arabic pass |
+| 6511 | الكلب اللاسود  .pdf | Arabic text; needs a separate Arabic pass |
+| 6513 | الكوتشنج التدريب بالمعايشة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6516 | الكيمياء العاطفية تارا بينيت جولمان  .pdf | Arabic text; needs a separate Arabic pass |
+| 6519 | المبادئ السبعة لإنجاح الزواج - جون إم جوتمان ونان سيلفر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6520 | المحاضرة الثانية حول الانتباه  .pdf | Arabic text; needs a separate Arabic pass |
+| 6521 | المخ الأبله  .pdf | Arabic text; needs a separate Arabic pass |
+| 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6531 | المرشد العلاجي في الطب النفسي.pdf | Arabic text; needs a separate Arabic pass |
+| 6533 | المرونة النفسية لدى المرأة المطلقة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6534 | المستشار في التوجيه والإرشاد النفسي والأسري الأول PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6542 | المهارات الاجتماعية - المفهوم و الوحدات و المحددات  .pdf | Arabic text; needs a separate Arabic pass |
+| 6543 | المهارات الاجتماعية - تدريب و تمارين و مناهج تقييم  .pdf | Arabic text; needs a separate Arabic pass |
+| 6544 | المهارات الحياتية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6547 | النسخة كاملة الطبعة الجديدة نقدي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6553 | الوحدة النفسية لدى المسنين المقيمين بدار العجزة 2023  .pdf | Arabic text; needs a separate Arabic pass |
+| 6557 | الوسواس_القهري_دليل_تثقيفي_للمصابين.pdf | Arabic text; needs a separate Arabic pass |
+| 6563 | الوعي.pdf | Arabic text; needs a separate Arabic pass |
+| 6565 | الى المنكسرة قلوبهم أدهم الشرقاوي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6571 | أتقن مشاعرك - تيبو موريس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6572 | أخطاء التفكير المعيقة للنهوض  .pdf | Arabic text; needs a separate Arabic pass |
+| 6576 | أريد أن أنام - هارييت جريفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6580 | أساسيات العلاقة الخاصة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6583 | أساسيات للدخول إلى عالم الكوتشينج  .pdf | Arabic text; needs a separate Arabic pass |
+| 6585 | أساطير العلاقات العاطفية..مايكل طارق شكرالله  .pdf | Arabic text; needs a separate Arabic pass |
+| 6590 | أسباب_وجيهة_للمشاعر_السيئة_راندولف_إم_نيس.pdf | Arabic text; needs a separate Arabic pass |
+| 6591 | أسرار التواصل الفعال بين العقلاني والعاطفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6598 | أطعم ذئب الخير برنامج أليكس للتعافي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6602 | أقوى من الإدمان كيف تهزم الإدمان وتعيد بناء نفسك الملف الثانى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6604 | ألاعيب نفسية - رانيا سامي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6621 | أنماط_التعلق_وعلاقتها_بالتوافق_النفسي_المدرسي_لدى_الطلبة_في_منطقة.pdf | Arabic text; needs a separate Arabic pass |
+| 6622 | أنواع معرفة النفس.pdf | Arabic text; needs a separate Arabic pass |
+| 6623 | أهم - خمسة - أشياء - يندم - عليها - المرء - عند - الموت بروني وير - موقع المكتبة.نت  .pdf | Arabic text; needs a separate Arabic pass |
+| 6627 | إدارة الأولويات  .pdf | Arabic text; needs a separate Arabic pass |
+| 6628 | إدارة الذات  .pdf | Arabic text; needs a separate Arabic pass |
+| 6632 | إدمان الانترنت وعلاقته بالشعور بالوحدة النفسية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6638 | إعترافات من على كرسى الطبيب النفسي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6648 | بحث في علم النفس - العوامل الخمسة الكبرى للشخصية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6652 | بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن.pdf | Arabic text; needs a separate Arabic pass |
+| 6654 | تأثيرات الإباحية على الدماغ  .pdf | Arabic text; needs a separate Arabic pass |
+| 6657 | تحميل كتاب ذكريات مدمن لسعد المحمود PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6662 | تصميم برامج الارشاد الاسري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6663 | تطور_المتع_البشرية_رغبات_وقيود_شارل_كورنريخ_#rff404_رف_404.pdf | Arabic text; needs a separate Arabic pass |
+| 6668 | تغلب على الاكتئاب بسرعـة أليكساندرا ماسي Maktbah.Net -  .pdf | Arabic text; needs a separate Arabic pass |
+| 6672 | تقدير الذات، ديفيد بيرنيز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6681 | ثلاثون يوماً للتغلب على الخجل  .pdf | Arabic text; needs a separate Arabic pass |
+| 6688 | حتى لا تصبح مريضا نفسيا هبة شلبي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6689 | حرر نفسك واخرج مما في رأسك حتى تعيش حياتك  .pdf | Arabic text; needs a separate Arabic pass |
+| 6690 | حزمة أوراق عمل العلاج المعرفي السلوكي بول كوكباني PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6692 | حقيبة المقبلين و المقبلات على الزواج  .pdf | Arabic text; needs a separate Arabic pass |
+| 6695 | خذها بقوة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6697 | خطوة نحو العمل (النصف الأول)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6699 | دائرة الإباحية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6701 | دراسة الحالة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6703 | دروس - في - علم - النفس الفيزيولوجي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6705 | دليل الاسعافات النفسية الاولية- لجمعيات الهلال الاحمر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6706 | دليل الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6707 | دليل الإرشاد الأسري - تصميم البرامج الإرشادية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6708 | دليل الإرشاد الأسري مشكلة الخيانة الزوجية وكيف يتعامل معها المرشد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
+| 6709 | دليل الدعم النفسي الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6710 | دليل العلاج التعرضي السردي باللغة العربية PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6711 | دليل النجاة لاضطراب ثنائي القطب the bipolar disorder guide  .pdf | Arabic text; needs a separate Arabic pass |
+| 6712 | دليل تأهيل المتعافين من الادمان  .pdf | Arabic text; needs a separate Arabic pass |
+| 6713 | دليل جلسات الدعم النفسى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6714 | دليل جلسات الدعم النفسي عايشة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6715 | دليل علاجي للرهاب الاجتماعي من سلسلة treatments that work  .pdf | Arabic text; needs a separate Arabic pass |
+| 6716 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6718 | دليل_الارشاد_الأسري_مشكلة_الطلاق_العاطفي.pdf | Arabic text; needs a separate Arabic pass |
+| 6719 | دليل_الأرشاد_الأسري_الجزء_التاسع_عن_الارشاد_الالكتروني_للدكتور.pdf | Arabic text; needs a separate Arabic pass |
+| 6721 | دليل_الإرشاد_النفسي_التربوي_رامي_الدولات_#rff404_رف_404.pdf | Arabic text; needs a separate Arabic pass |
+| 6724 | دليلك الشخصي للسعادة والنجاح  .pdf | Arabic text; needs a separate Arabic pass |
+| 6725 | دليلك لبرامج الإرشاد النفسي - كتاب - نبيل محمد الفحل - مكتبة كل الكتب  .pdf | Arabic text; needs a separate Arabic pass |
+| 6726 | دماغك في أثناء العمل - ديفيد روك  .pdf | Arabic text; needs a separate Arabic pass |
+| 6727 | دوائر اللذة - كريم الشاذلي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6729 | دورة الاسعافات الاولية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6730 | دورة المساعدة الذاتية المصغرة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6731 | دوره ادمان الاباحيه  .pdf | Arabic text; needs a separate Arabic pass |
+| 6732 | ديناميكية الجماعات في ضوء المنظور التربوي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6734 | ذكر شرقي منقرض - د. محمد طه  .pdf | Arabic text; needs a separate Arabic pass |
+| 6736 | رحلة لأعماق الوعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6737 | رحماني_جهيدة_بوزيني_سمية_علاقة_الحرمان_العاطفي_بدافعية_التعلم_لدى.pdf | Arabic text; needs a separate Arabic pass |
+| 6744 | سلطة التفاؤل السعادة نصائح علمية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6750 | سيكولوجية التعلق.pdf | Arabic text; needs a separate Arabic pass |
+| 6751 | سيكولوجية المراهقة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6754 | سيكولوجية النوم  .pdf | Arabic text; needs a separate Arabic pass |
+| 6758 | سيكولوجية عادات والسوكيات الذكيه (التعود العقلي) PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6770 | طريقة التفكير سيكيولوجية النجاح الجديدة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6774 | عبد_العزيز_عبد_الله_البريثن_2011_الارشاد_الأسري_عمان_دار_الشروق.pdf | Arabic text; needs a separate Arabic pass |
+| 6775 | عرض مادة التفكير المنهجي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6778 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج ACT أصبح بسيطًا  .pdf | Arabic text; needs a separate Arabic pass |
+| 6779 | علاقات خطرة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6784 | علم الانضباط الذاتي بيتر هولينز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6785 | علم التحكم الآلي النفسي ماكسويل مالتز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6789 | علم النفس الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6790 | علم النفس الاجتماعي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6792 | علم النفس الإجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6795 | علم النفس الإيجابي الكتاب المقرر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6797 | علم النفس التربوي علم النفس والأهداف PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6804 | علم النفس العام  .pdf | Arabic text; needs a separate Arabic pass |
+| 6806 | علم النفس العلاجى  .pdf | Arabic text; needs a separate Arabic pass |
+| 6808 | علم النفس الفسيولوجي-السنة الثانية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6809 | علم النفس المرضي بن دربال مليكة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6810 | علم النفس المرضي للحياة اليومية سيغموند فرويد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6811 | علم النفس المعرفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6813 | علم النفس المعنى و التطبيق  .pdf | Arabic text; needs a separate Arabic pass |
+| 6815 | علم النفس النمو2 PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6818 | علم نفس الأزمات PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6821 | علم نفس النمو أبو السعد والختاتنة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6822 | علم نفس النمو عادل الأشول  .pdf | Arabic text; needs a separate Arabic pass |
+| 6823 | علم نفس النمو من الطفولة إلى المراهقة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6831 | علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية.pdf | Arabic text; needs a separate Arabic pass |
+| 6839 | فاي_رحلة_من_الدماغ_إلى_الروح_نظرية_عصبية_في_تفسير_الوعي_جوليو_تونوني.pdf | Arabic text; needs a separate Arabic pass |
+| 6841 | فعالية_ممارسه_العلاج_المعرفي_السلوكي_فـي_خفض_اضطرابات_القلق_الاجتماعي.pdf | Arabic text; needs a separate Arabic pass |
+| 6846 | فن الامتنان طريقك الى السعادة الداخلية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6847 | فن التفكير الواضح  .pdf | Arabic text; needs a separate Arabic pass |
+| 6854 | فوبيا قراءة في سيكولوجية الخوف  .pdf | Arabic text; needs a separate Arabic pass |
+| 6865 | قصتي_المؤلمة_مع_الوسواس_المؤلف عبدالله.pdf | Arabic text; needs a separate Arabic pass |
+| 6866 | قصص المتعافين  .pdf | Arabic text; needs a separate Arabic pass |
+| 6867 | قلق الانفصال  .pdf | Arabic text; needs a separate Arabic pass |
+| 6869 | قلق المستقبل وسمات الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6871 | قوانين المؤسسات الصحية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6874 | قوة التفكيــر الايجــابي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6875 | قوة الرفض الإيجابي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6881 | كاثرين جيمس لرفع طاقة الأنوثة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6883 | كتاب اعترافات نفسية 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6884 | كتاب الارشاد النفسي د. صفاء  .pdf | Arabic text; needs a separate Arabic pass |
+| 6885 | كتاب الاكتئاب هناك مخرج - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6887 | كتاب الإساءة إلى الأطفال - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6890 | كتاب التفكير الخارق - جابرييل واينبرج ولورين ماكان  .pdf | Arabic text; needs a separate Arabic pass |
+| 6891 | كتاب التفكير الواضح - شين باريش  .pdf | Arabic text; needs a separate Arabic pass |
+| 6893 | كتاب الحياة المنطقية نحول الهدف  .pdf | Arabic text; needs a separate Arabic pass |
+| 6894 | كتاب الخروج من دائرة الراحة رؤية نعمة عمل PDF جورج فيروير  .pdf | Arabic text; needs a separate Arabic pass |
+| 6895 | كتاب الذكاء العاطفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6896 | كتاب الروحانية الناضجة وجدانيا - بيتر سكزيرو - ترجمة د. أوسم وصفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6897 | كتاب الشجاعة على التغيير  .pdf | Arabic text; needs a separate Arabic pass |
+| 6899 | كتاب الصورة الذاتية - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6903 | كتاب العلاج النفسي الديناميكي قصير الأمد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6906 | كتاب المشورة الفعالة نحو النضج المسيحي - لورانس ج. كراب الإبن (Www.christianlib.com)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6908 | كتاب أتقن تفكيرك - تيبو موريس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6909 | كتاب أحتاج إلى المساعدة إدمان العلاقات والجنس والمخدرات - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6910 | كتاب أفكار القلب كنز من الحكمة الداخلية PDF - لويز هاي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6911 | كتاب تجاوز مستويات الوعي PDF - ديفيد هاوكينز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6912 | كتاب تحليل الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6913 | كتاب تطوير الذات ومهارات الحياة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6915 | كتاب حياة الله في نفس الإنسان - هنري سكوجال  .pdf | Arabic text; needs a separate Arabic pass |
+| 6919 | كتاب علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6920 | كتاب علم النفس الرياضي د عامر الخيكاني واخرون  .pdf | Arabic text; needs a separate Arabic pass |
+| 6922 | كتاب قبل أن تبدأ النوفاب - ترجمة نوفاب بالدارجة  .pdf | Arabic text; needs a separate Arabic pass |
+| 6923 | كتاب قطعت قيودي - مفاهيم روحية للتحرر من قيود الإباحية - الراهب متى المقاري (Www.christianlib.com)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6924 | كتاب قواعد الدماغ جون مدينه  .pdf | Arabic text; needs a separate Arabic pass |
+| 6925 | كتاب قوة الانضباط الذاتي - بيتر هولينز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6927 | كتاب لماذا نفعل الأشياء التي نفعلها - علم النفس بإيجاز - جويل ليفي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6929 | كتاب مساري مهارات حياتية للعيش كما ينبغي محمد الأديمي  .pdf | Arabic text; needs a separate Arabic pass |
+| 6931 | كتاب معرفة الله والنفس - أوسم وصفي وماهر صموئيل PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 6932 | كتاب مهارات المشورة للدكتور أوسم وصفى  .pdf | Arabic counselling-skills book (coptic-books scan); text layer is garbled OCR junk; non-English |
+| 6934 | كتاب نموذج الحرية للتحرر من الإدمان للأبد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6935 | كتاب هدوء في عاصفة الهلع  .pdf | Arabic text; needs a separate Arabic pass |
+| 6936 | كتاب-العلاج-المعرفي-السلوكي.pdf | Arabic CBT book with garbled text layer; non-English |
+| 6938 | كتاب_العلاج_النفسي_بين_الفلسفات_الشرقية_والعلوم_الغربية.pdf | Arabic text; needs a separate Arabic pass |
+| 6946 | كن انت  .pdf | Arabic text; needs a separate Arabic pass |
+| 6947 | كن سويا الكتاب كامل - 251024 - 200305  .pdf | Arabic text; needs a separate Arabic pass |
+| 6948 | كيف تترك شخصًا نرجسيا د سارة ديفيز  .pdf | Arabic text; needs a separate Arabic pass |
+| 6950 | كيف تقطع علاقتك بهاتفك - مكتبة زاد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6951 | كيف تقلع عن الإباحية للإبد  .pdf | Arabic text; needs a separate Arabic pass |
+| 6952 | كيف توقف العادة السرية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6954 | كيف يستطيع تفكيرك ان يشفي جسدك  .pdf | Arabic text; needs a separate Arabic pass |
+| 6963 | لا تستطيع افساد يومي ! الن كلاين  .pdf | Arabic text; needs a separate Arabic pass |
+| 6965 | لا تهتم بصغائر الأمور فكل الأمور صغائر  .pdf | Arabic text; needs a separate Arabic pass |
+| 6966 | لا مزيد من الإنغماس فى هموم الآخرين  .pdf | Arabic text; needs a separate Arabic pass |
+| 6968 | لاتصدق كل ما تفكر فيه 6 أخطاء أساسية  .pdf | Arabic text; needs a separate Arabic pass |
+| 6970 | لحظات حضور  .pdf | Arabic text; needs a separate Arabic pass |
+| 6974 | لغات الحب الخمس  .pdf | Arabic text; needs a separate Arabic pass |
+| 6975 | لليوم فقط  .pdf | Arabic text; needs a separate Arabic pass |
+| 6978 | لماذا لا ينصت الرجال ولا تجيد المراة قراءة الخرائط  .pdf | Arabic text; needs a separate Arabic pass |
+| 6994 | مبادئ التواصل مع الذات  .pdf | Arabic text; needs a separate Arabic pass |
+| 6997 | مبادئ العلاج النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7007 | متاهة التواصل الإجتماعي في الفضاء العام نظرية في فلسفة الاتصال في عالم متغير  .pdf | Arabic text; needs a separate Arabic pass |
+| 7008 | متعاف قصص واقعية وحلول عملية لمشكلة ضعف الانتصاب الناتجة عن إدمان الإباحية PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 7013 | محاضرات في علم النفس المرضي للطفل و المراهق (  .pdf | Arabic text; needs a separate Arabic pass |
+| 7014 | محاضرات في علوم التربية  .pdf | Arabic text; needs a separate Arabic pass |
+| 7020 | محبة من يعاني من اضطراب ثنائي القطب  .pdf | Arabic text; needs a separate Arabic pass |
+| 7022 | مختصر أساليب العلاج النفسي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7023 | مدارس علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 7024 | مدارس علم النفس PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 7027 | مدخل إلى التفكير الناقد الطبعة الثانية أليك فيشر المكتبة نت  .pdf | Arabic text; needs a separate Arabic pass |
+| 7030 | مدى_فعالية_تقنيات_الفحص_العيادي_الاسقاطية_والموضوعية_في_تشخيص_الفصام.pdf | Arabic text; needs a separate Arabic pass |
+| 7033 | مراحل جلسة الكوتشينج  .pdf | Arabic text; needs a separate Arabic pass |
+| 7035 | مساري مهارات حياتية للعيش كما ينبغي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7036 | مشكل الخجل الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7037 | مصير الإنسان بين الفلسفة وعلم النفس  .pdf | Arabic text; needs a separate Arabic pass |
+| 7038 | مطبوعة وحدة اختبارات الشخصية علي تودرت نسيمة 2023  .pdf | Arabic text; needs a separate Arabic pass |
+| 7039 | مظاهر_الحرمان_في_رسوم_فان_كوخ_وفق_نظرية_الحاجات_عند_ماسلو.pdf | Arabic text; needs a separate Arabic pass |
+| 7040 | معالجة دماغ المدمن  .pdf | Arabic text; needs a separate Arabic pass |
+| 7044 | مقاربة المريض النفسي- الفصام .pdf | Arabic text; needs a separate Arabic pass |
+| 7049 | مقرر علم النفس السيبراني  .pdf | Arabic text; needs a separate Arabic pass |
+| 7050 | مقياس الاكتئاب النفسي للمسنين  .pdf | Arabic text; needs a separate Arabic pass |
+| 7055 | مقياس هيرمان لأنماط التفكير  .pdf | Arabic text; needs a separate Arabic pass |
+| 7056 | مكتبة كتوباتي الذكاء العاطفي 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 7057 | مكتبة نور هكذا تكلم زرداشت PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 7059 | ملخص كتاب اسرار النجاح بالعمل 50 طريقة للتفوق  .pdf | Arabic text; needs a separate Arabic pass |
+| 7060 | ملخصات 50 كتاب في مجال تطوير الذات PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 7063 | ممارسة العلاج النفسي .pdf | Arabic text; needs a separate Arabic pass |
+| 7064 | من منظور بيل  .pdf | Arabic text; needs a separate Arabic pass |
+| 7071 | مهارات التفكير وحل المشكلات  .pdf | Arabic text; needs a separate Arabic pass |
+| 7072 | مهارات تعزيز النجاح في الحياة تعديل  .pdf | Arabic text; needs a separate Arabic pass |
+| 7073 | مهارات_العلاج_المعرفي_السلوكي_والعلاج_الجدلي_لاضطراب_الشخصية_الحدية.pdf | Arabic text; needs a separate Arabic pass |
+| 7077 | موسوعة الجنس المقدس جديد نهائي 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 7080 | نادي الخامسة صباحا PDF  .pdf | Arabic text; needs a separate Arabic pass |
+| 7082 | نصائح لعلاج الوسواس القهري.pdf | Arabic text; needs a separate Arabic pass |
+| 7087 | نظريات_الشخصية_زياد_أمين_بركات_مكتبة_رف_404.pdf | Arabic text; needs a separate Arabic pass |
+| 7088 | نظرية الفستق 2 (فهد عامر الأحمدي (الأحمدي, فهد عامر) )  .pdf | Arabic text; needs a separate Arabic pass |
+| 7092 | نفس104-علم النفس البيولوجي-اسماعيل صادق  .pdf | Arabic text; needs a separate Arabic pass |
+| 7094 | نفق الأنا علم العقل وأسطورة الذات  .pdf | Arabic text; needs a separate Arabic pass |
+| 7097 | نماذج تقارير نفسية  .pdf | Arabic text; needs a separate Arabic pass |
+| 7099 | نمذجة_العلاقات_بين_المعتقدات_حول_عمليتي_الإرشاد_والعلاج_النفسي_والاتجاهات.pdf | Arabic text; needs a separate Arabic pass |
+| 7100 | نموذج الحرية؛ الهروب من فخ الإدمان والتعافي-1  .pdf | Arabic text; needs a separate Arabic pass |
+| 7101 | نموذج ماتريكس  .pdf | Arabic text; needs a separate Arabic pass |
+| 7102 | نهاية الاجهاد النفسي دون جوزيف جيووي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7108 | هل أنت غبي عاطفياً؛ رحلة التغيير لفهم نفسك وتحسين علاقتك بالآخرين  .pdf | Arabic text; needs a separate Arabic pass |
+| 7109 | هل يمكنني الحصول على الفرح في حياتي؟ - أر. سي. سبرول  .pdf | Arabic text; needs a separate Arabic pass |
+| 7110 | وحدة الوظائف المعرفية - Copie  .pdf | Arabic text; needs a separate Arabic pass |
+| 7111 | وخز المشاعر  .pdf | Arabic text; needs a separate Arabic pass |
+| 7114 | يمكنك شفاء حياتك - لويزا هاي  .pdf | Arabic text; needs a separate Arabic pass |
+| 7115 | يوميات و بشريات  .pdf | Arabic text; needs a separate Arabic pass |
+| 7118 | ‎⁨علم-النفس-الاجتماعي⁩.pdf | Arabic text; needs a separate Arabic pass |
+| 7119 | ⁨13 أمرا لا يفعله الأشخاص الأقوياء ذهنيا⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7120 | ⁨673829687 الإرشاد الزواجي دليل المتدرب الاصدار السابع⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7121 | ⁨الاحتراق النفسي⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7122 | ⁨الاكتئاب للمبتدئين لورا ال سميث⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7123 | ⁨الدعم النفسي⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7124 | ⁨الدماغ وكيف يطور بنيته و أداءه نورمان دويدج⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7126 | ⁨القوة الخفية للمشاعر - ميلاني دين⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7127 | ⁨الكتاب الصغير في علم النفس⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7128 | ⁨المحاضرة 7 ادارة الوقت وتحديد الأولويات⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7129 | ⁨أختصر - أصنع تأثيراً أكبر بكلام أقل⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7130 | ⁨تستطيع شفاء قلبك لويز هاي و ديفيد كيسلر ⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7131 | ⁨ربما عليك أن تكلم أحد - لوري غوتليب - (WeLib⁩.org)   .pdf | Arabic text; needs a separate Arabic pass |
+| 7132 | ⁨صياغة الحالة د⁩. نجيب الصبوة  .pdf | Arabic text; needs a separate Arabic pass |
+| 7133 | ⁨فن التركيز⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7134 | ⁨فن إدارة الضغوط النفسية-النسخة النهائية⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7135 | ⁨كتاب التغيير للأفضل PDF - فريق أخضر⁩  .pdf | Arabic text; needs a separate Arabic pass |
+| 7137 | ⁨مشاركة 'مداواة - جراحك - العاطفية - والنفسية - بيفرلي - إينجل⁩.pdf'  .pdf | Arabic text; needs a separate Arabic pass |
+| 7149 | ♦حقيبة أنماط-الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
+
+### Empty file (0 KB), needs a fresh copy (240)
+
+| Order | Book | Note |
+|---|---|---|
+| 6013 | - علم نفس قرآني جديد.pdf | empty file (0 KB); needs a fresh copy |
+| 6022 | 1001_فكرة_عن_الرياضيات_الأعداد_الهندسة_الجبر_علم_الإحصاء_#rff404.pdf | empty file (0 KB); needs a fresh copy |
+| 6050 | 4_هدايا_لمرهفي_الإحساس_،_كورتني_ماركساني.pdf | empty file (0 KB); needs a fresh copy |
+| 6064 | APAGuideدليل_صياغة_الأطروحات_والرسائل_الجامعية_العربية.pdf | empty file (0 KB); needs a fresh copy |
+| 6224 | _الإرشاد_الأسري_تصميم_البرامج_الإرشادية_1.pdf | empty file (0 KB); needs a fresh copy |
+| 6225 | _إنقاذا_للسواء,_ثورة_ضد_تضخم_التشخيص_النفسي,_شركات_الأدوية_الكبرى.pdf | empty file (0 KB); needs a fresh copy |
+| 6243 | استخدام_الطريقة_السقراطية_في_تقديم_المشورة_كاتارزينا_بيبولز_و_آدم.pdf | empty file (0 KB); needs a fresh copy |
+| 6244 | استراتيجيات_التدريس_في_ضوء_نتائج_أبحاث_الدماغ.pdf | empty file (0 KB); needs a fresh copy |
+| 6247 | اصنع وقتا أكثر  من المتاح.pdf | empty file (0 KB); needs a fresh copy |
+| 6250 | اضطراب_فرط_الحركة_ونقص_الانتباه_دليل_الآباء_كاثي_لافر_برادبري_وآخرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6253 | اضطرابات_الشخصية_دليل_المعالجين_نيل_بوكيان_وآخرون_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6258 | اعتن_بدماغك_وحسن_حياتك_ألبارو_بلباو.pdf | empty file (0 KB); needs a fresh copy |
+| 6259 | الابداع_العام_والخاص_ألكساندر_روشكا.pdf | empty file (0 KB); needs a fresh copy |
+| 6267 | الاستشارات_الإبداعية_للبالغين_تانيا_شارب_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6274 | الاكتئاب_اضطراب_العصر_الحديث_فهمه.pdf | empty file (0 KB); needs a fresh copy |
+| 6283 | الانسان_المستلب_وآفاق_الحرية_اريك_فروم.pdf | empty file (0 KB); needs a fresh copy |
+| 6285 | الانضباط_الأسطوري_للذات_بيتر_هولينز_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6288 | الأحكام، قيمة أن يساء فهمك.pdf | empty file (0 KB); needs a fresh copy |
+| 6290 | الأساليب_الإحصائية_في_علم_النفس_التربوي_دراسات_و_أنشطة.pdf | empty file (0 KB); needs a fresh copy |
+| 6292 | الألعاب_التربوية_و_تقنيات_إنتاجها_سيكولوجيا_و_تعليميا_و_عمليا.pdf | empty file (0 KB); needs a fresh copy |
+| 6293 | الأمراض_السيكوسوماتية_ج1_محمود_أبو_النيل.pdf | empty file (0 KB); needs a fresh copy |
+| 6294 | الأمراض_السيكوسوماتية_ج2_محمود_أبو_النيل.pdf | empty file (0 KB); needs a fresh copy |
+| 6297 | الإحصاء عاريا ، تشارلز ويلان.pdf | empty file (0 KB); needs a fresh copy |
+| 6298 | الإدمان_الرقمي_والمخدرات_الرقمية_مقاربة_نفسية.pdf | empty file (0 KB); needs a fresh copy |
+| 6303 | الإرشاد_التعاطفي_المعنى_والسياق_والأخلاقيات_والمهارات.pdf | empty file (0 KB); needs a fresh copy |
+| 6308 | الإنسان المهدور - مصطفى حجازي.pdf | empty file (0 KB); needs a fresh copy |
+| 6309 | الإنسان من أجل ذاته - إريك فروم.pdf | empty file (0 KB); needs a fresh copy |
+| 6312 | الإيذاء اللفظي ضد الأطفال.pdf | empty file (0 KB); needs a fresh copy |
+| 6314 | البحث_النوعي_في_التربية_و_علم_النفس،_يوسف_عبدالقادر_أبو_شندي_ثائر.pdf | empty file (0 KB); needs a fresh copy |
+| 6318 | التأثر_و_التأثير_عند_الأطفال_؛_دراسة_سيكولوجية_نفسية_اجتماعية_حسام.pdf | empty file (0 KB); needs a fresh copy |
+| 6319 | التأثر_و_التأثير_عند_الأطفال_دراسة_سيكولوجية_نفسية_تطبيقية.pdf | empty file (0 KB); needs a fresh copy |
+| 6330 | التربية الأسرية.pdf | empty file (0 KB); needs a fresh copy |
+| 6331 | التستوستيرون_سيرة_ذاتية_غير_مألوفة.pdf | empty file (0 KB); needs a fresh copy |
+| 6333 | التشخيص_الإكلينيكي_دليل_الاختبار_النفسي_التشخيصي.pdf | empty file (0 KB); needs a fresh copy |
+| 6339 | التعلم_خارج_المألوف_باربرا_أوكلي_وآخرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6341 | التغلب على اكتئاب المراهقين.pdf | empty file (0 KB); needs a fresh copy |
+| 6342 | التغلب_على_القلق_الاجتماعي_وبناء_الثقة_بالنفس_إليانور_لي_وآخرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6350 | التفكير_الناقد_طرح_الأسئلة_المناسبة_،_براون_كيلي.pdf | empty file (0 KB); needs a fresh copy |
+| 6352 | التنظيم_الانفعالي_وعلاقته_بأنماط_التعلق_لدى_الراشدين،_بخاري،_2021.pdf | empty file (0 KB); needs a fresh copy |
+| 6354 | التهذيب_الإيجابي_من_الألف_إلى_الياء.pdf | empty file (0 KB); needs a fresh copy |
+| 6357 | الثقة_بالمعلمين_الطريقة_الفنلندية_للوصول_إلى_مدارس_عالمية_المستوى.pdf | empty file (0 KB); needs a fresh copy |
+| 6358 | الجبيلة_أنماط_التعلق_وعلاقتها_بالسعادة.pdf | empty file (0 KB); needs a fresh copy |
+| 6359 | الجذور_البدائية_لسينما_الرعب_علم_النفس_التطوري_وتمثلات_الخوف.pdf | empty file (0 KB); needs a fresh copy |
+| 6360 | الجزء-الثاني-الاستدلال-الاحصائي.pdf | empty file (0 KB); needs a fresh copy |
+| 6374 | الحياة_مشاعر_،_مقالات_في_الصحة_النفسية_د_أسامة_عبد_الرؤوف_الجامع.pdf | empty file (0 KB); needs a fresh copy |
+| 6377 | الخصائص_السيكومترية_لمقياس_أنماط_التعلق_الوجداني،_٢٠٢٣.pdf | empty file (0 KB); needs a fresh copy |
+| 6383 | الدماغ والألم ، ريتشارد أمبرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6384 | الدماغ_الخلاق_،_علم_أعصاب_العبقرية.pdf | empty file (0 KB); needs a fresh copy |
+| 6391 | الرعاية_والخدمة_الاجتماعية_التطور_التاريخي،_المجالات،_الإدارة.pdf | empty file (0 KB); needs a fresh copy |
+| 6396 | الرؤى_السلوكية.pdf | empty file (0 KB); needs a fresh copy |
+| 6399 | السعادة_في_الثقافتين_الإسلامية_والغربية.pdf | empty file (0 KB); needs a fresh copy |
+| 6408 | الشريفين_نموذج_العلاقة_بين_تحالف_العمل_الإشرافي_وتقدير_الذات_الإرشادية.pdf | empty file (0 KB); needs a fresh copy |
+| 6414 | الصحة النفسية للمرأة.pdf | empty file (0 KB); needs a fresh copy |
+| 6420 | الصحة_النفسية_للعاملين_الجنائيين_وانعكاساتها_على_العمل_الجنائي.pdf | empty file (0 KB); needs a fresh copy |
+| 6424 | الضمور_أنماط_التعلق_والأمن_النفسي_لدى_المتزوجات_حديثًا.pdf | empty file (0 KB); needs a fresh copy |
+| 6430 | العاب أطفال التوحد.pdf | empty file (0 KB); needs a fresh copy |
+| 6433 | العقل في الليل ، آندريا روك.pdf | empty file (0 KB); needs a fresh copy |
+| 6435 | العقل_أقوى_من_الظروف_بيتر_هولينز_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6477 | العلاج_المعرفي_السلوكي_100_نقطة_أساسية_و_تكنيك.pdf | empty file (0 KB); needs a fresh copy |
+| 6478 | العلاج_المعرفي_السلوكي_لإضطرابات_الشخصية_دليل_عملى.pdf | empty file (0 KB); needs a fresh copy |
+| 6484 | العلاج_بالتقبل_والالتزام_للاكتئاب_والخزي_دليل_علمي.pdf | empty file (0 KB); needs a fresh copy |
+| 6485 | العلاج_بالقبول_والالتزام_100نقطة_رئيسية_وأسلوب.pdf | empty file (0 KB); needs a fresh copy |
+| 6488 | العلاقة_بين_أنماط_التعلق_وإدمان_الانترنت_لدى_طلبة_الصف_العاشر.pdf | empty file (0 KB); needs a fresh copy |
+| 6493 | الفعل بالكلمات L جون لانغشو أوستن.pdf | empty file (0 KB); needs a fresh copy |
+| 6495 | الفكاهة_والضحك_رؤية_جديدة_شاكر_عبد.pdf | empty file (0 KB); needs a fresh copy |
+| 6497 | القدرة_التنبؤية_لأنماط_التعلق_بالذكاء_الانفعالي.pdf | empty file (0 KB); needs a fresh copy |
+| 6498 | القدرة_التنبؤية_لمتغيرات_الشفقة_بالذات_والتحيزات_المعرفية_وأنماط.pdf | empty file (0 KB); needs a fresh copy |
+| 6499 | القلق والرهاب ، إدموند بورن.pdf | empty file (0 KB); needs a fresh copy |
+| 6501 | القلق-والاكتئاب.pdf | empty file (0 KB); needs a fresh copy |
+| 6502 | القواعد_الاجتماعية_وآداب_السلوك_المسكوت_عنها_باتريك_كينج_#rff404.pdf | empty file (0 KB); needs a fresh copy |
+| 6504 | الكايد_مساهمة_أنماط_التواصل_الزواجي_والتعلق_غير_الآمن_في_التنبؤ.pdf | empty file (0 KB); needs a fresh copy |
+| 6510 | الكتيب-الإرشادي-لضغوطات-العمل.pdf | empty file (0 KB); needs a fresh copy |
+| 6512 | الكلب_الأسود؛_رحلة_التعافي_من_الاكتئاب.pdf | empty file (0 KB); needs a fresh copy |
+| 6514 | الكورت ١ توسعة مجال الإدراك.pdf | empty file (0 KB); needs a fresh copy |
+| 6515 | الكورت ٤ الإبداع.pdf | empty file (0 KB); needs a fresh copy |
+| 6517 | اللاوعي ، إليزابيث رودينسكو.pdf | empty file (0 KB); needs a fresh copy |
+| 6518 | اللطف_وآثاره_الجانبية_الخمسة_د_ديفيد.pdf | empty file (0 KB); needs a fresh copy |
+| 6522 | المختصر_المفيد_فى_علم_النفس_البيئى.pdf | empty file (0 KB); needs a fresh copy |
+| 6525 | المدخل_إلى_علم_النفس_الحديث_،_ركس_نايت_مرجريت_نايت.pdf | empty file (0 KB); needs a fresh copy |
+| 6527 | المرجع الدوائي في الطب النفسي.pdf | empty file (0 KB); needs a fresh copy |
+| 6530 | المرجع_في_سوسيولوجيا_الدين_،_كتاب_أكسفورد.pdf | empty file (0 KB); needs a fresh copy |
+| 6535 | المشكلة_ليست_فيك_أنت_،_رماني_دورفاسولا.pdf | empty file (0 KB); needs a fresh copy |
+| 6541 | المناهج القائمة على المعايير.pdf | empty file (0 KB); needs a fresh copy |
+| 6550 | النموذج_البنائي_للعلاقات_بين_أنماط_الخوف_من_التعاطف_وخبرات_الحياة.pdf | empty file (0 KB); needs a fresh copy |
+| 6551 | النوستالجيا_وأنماط_التعلق_لدى_المتزوجين.pdf | empty file (0 KB); needs a fresh copy |
+| 6552 | الهروب من الحرية - إريك فروم.pdf | empty file (0 KB); needs a fresh copy |
+| 6558 | الوسواس_القهري_علاجه_السلوكي_والدوائي.pdf | empty file (0 KB); needs a fresh copy |
+| 6564 | الوقاية من القلق والاكتئاب.pdf | empty file (0 KB); needs a fresh copy |
+| 6570 | أبناء_بالغون_لوالدين_غير_ناضجين_عاطفيا.pdf | empty file (0 KB); needs a fresh copy |
+| 6574 | أربعة_دروس_في_التحليل_النفسي_—_مصطفى_صفوان.pdf | empty file (0 KB); needs a fresh copy |
+| 6577 | أزمة_الشباب_و_مشاكلة_بين_الواقع_و_الطموح_؛_رؤية_سيكولوجية_معاصرة.pdf | empty file (0 KB); needs a fresh copy |
+| 6584 | أساسيات_تأثير_الكلام_يوسف_ستيرنين.pdf | empty file (0 KB); needs a fresh copy |
+| 6587 | أساليب_التعامل_مع_المشكلات_السلوكية_والنفسية_للأطفال.pdf | empty file (0 KB); needs a fresh copy |
+| 6588 | أساليب_تقديم_الذات_واستراتيجيات_حل_الصراع_في_ضوء_أنماط_التعلق_الوجداني.pdf | empty file (0 KB); needs a fresh copy |
+| 6595 | أشباح في الدماغ.pdf | empty file (0 KB); needs a fresh copy |
+| 6596 | أشواق_الانسانية_سيكولوجية_العدالة_الاجتماعية♦♦.pdf | empty file (0 KB); needs a fresh copy |
+| 6600 | أفضل_اختبارات_القياسات_النفسية_مايك_بريون_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6603 | أكرهك لا تتركني ، مكتبة.pdf | empty file (0 KB); needs a fresh copy |
+| 6605 | ألف_باء_الصحة_النفسية_للأبناء_مجد_مارتيني.pdf | empty file (0 KB); needs a fresh copy |
+| 6606 | أنا تتحدث عن نفسها _عمرو شريف.pdf | empty file (0 KB); needs a fresh copy |
+| 6607 | أنتِ لستِ أمك . كارين أندرسون.pdf | empty file (0 KB); needs a fresh copy |
+| 6608 | أنماط التعلق والعوامل الخمسة.pdf | empty file (0 KB); needs a fresh copy |
+| 6609 | أنماط_التعلق_المنبئة_بالدافعية_الأكاديمية،_لوزاني،_2018.pdf | empty file (0 KB); needs a fresh copy |
+| 6610 | أنماط_التعلق_غير_الآمنة_المخططات_غير_التكيفية.pdf | empty file (0 KB); needs a fresh copy |
+| 6611 | أنماط_التعلق_لدى_الطلبة_المشمولين_بخدمات_الإرشاد.pdf | empty file (0 KB); needs a fresh copy |
+| 6612 | أنماط_التعلق_والتوافق_الاجتماعي_لدى_أطفال_الروضة.pdf | empty file (0 KB); needs a fresh copy |
+| 6613 | أنماط_التعلق_والرضا_الزواجي_لبنان.pdf | empty file (0 KB); needs a fresh copy |
+| 6614 | أنماط_التعلق_والرضا_الزواجي_والأليكسيثيميا.pdf | empty file (0 KB); needs a fresh copy |
+| 6615 | أنماط_التعلق_والعزو_والرضا_الزواجي_في_الأردن.pdf | empty file (0 KB); needs a fresh copy |
+| 6616 | أنماط_التعلق_وتقدير_الذات_والشعور_بالوحدة_جرادات.pdf | empty file (0 KB); needs a fresh copy |
+| 6617 | أنماط_التعلق_وحل_المشكلات_الاجتماعية_لدى_المراهقين.pdf | empty file (0 KB); needs a fresh copy |
+| 6618 | أنماط_التعلق_وحل_المشكلات_الاجتماعية،_أبو_غزال،_2014.pdf | empty file (0 KB); needs a fresh copy |
+| 6619 | أنماط_التعلق_ودافعية_الإنجاز_لدى_طلبة_الثانوية.pdf | empty file (0 KB); needs a fresh copy |
+| 6620 | أنماط_التعلق_وعلاقتها_بالتوافق_الشخصي_والاجتماعي_في_مرحلة_الطفولة.pdf | empty file (0 KB); needs a fresh copy |
+| 6625 | إخفاق_التواصل_كشف_الاسباب_الحقيقة_للاكتئاب_وكيف_نجد_الأمل_،_يوهان.pdf | empty file (0 KB); needs a fresh copy |
+| 6626 | إدارة الأزمات الأسس والتطبيقات.pdf | empty file (0 KB); needs a fresh copy |
+| 6630 | إدارة_العقل_لا_إدارة_الوقت_ديفيد_كادافي.pdf | empty file (0 KB); needs a fresh copy |
+| 6633 | إزالة القلق.pdf | empty file (0 KB); needs a fresh copy |
+| 6634 | إزالة_الغموض_عن_اضطراب_الشخصية_الحدية.pdf | empty file (0 KB); needs a fresh copy |
+| 6636 | إطلاق طاقات الحياة مصطفى حجازي.pdf | empty file (0 KB); needs a fresh copy |
+| 6637 | إعادة_برمجة_جهازك_العصبي_آنا_فيرجسون.pdf | empty file (0 KB); needs a fresh copy |
+| 6639 | إغواء_العقل_الباطن.pdf | empty file (0 KB); needs a fresh copy |
+| 6640 | إمبراطورية الخطأ ، جيرالد برونير.pdf | empty file (0 KB); needs a fresh copy |
+| 6643 | بالتأكيد_نعم_،_ربما_لا_كتاب_في_الفلسفة.pdf | empty file (0 KB); needs a fresh copy |
+| 6644 | بامون_وخلفي،_أنماط_التعلق_والذكاء_العاطفي_وعلاقتهما_بنوعية_العلاقة.pdf | empty file (0 KB); needs a fresh copy |
+| 6653 | بوذية_الزن_والتحليل_النفسي_إريك_فروم.pdf | empty file (0 KB); needs a fresh copy |
+| 6655 | تحليل رسومات الأطفال.pdf | empty file (0 KB); needs a fresh copy |
+| 6658 | تدفق_الإبداع_الاكتشاف_والاختراع_من_منظور_علم_النفس_ميهالي_سيزنتميهالي.pdf | empty file (0 KB); needs a fresh copy |
+| 6659 | تذكرة_نجاة_للانطوائيين_باتريك_كينغ.pdf | empty file (0 KB); needs a fresh copy |
+| 6661 | تشريح_التدميرية_البشرية_إريك_فروم_2.pdf | empty file (0 KB); needs a fresh copy |
+| 6666 | تعلم_كيف_تتعلم_بربارا_أوكلي_وآخرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6667 | تعليم_التفكير،_النظرية_والتطبيق_صالح_محمد_أبو_جادو،_محمد_بكر_نوفل.pdf | empty file (0 KB); needs a fresh copy |
+| 6671 | تقبلني دائما كما أنا.pdf | empty file (0 KB); needs a fresh copy |
+| 6676 | تمسك_بأطفالك_لماذا_ينبغي_أن_يكون_الآباء_أقرب_من_الأصدقاء.pdf | empty file (0 KB); needs a fresh copy |
+| 6677 | تنشئة عقل طفلك دون أن تفقد عقلك.pdf | empty file (0 KB); needs a fresh copy |
+| 6678 | تنظيم_الانفعال_كمتغير_وسيط_بين_أنماط_التعلق_واضطراب_الشخصية_التجنبية.pdf | empty file (0 KB); needs a fresh copy |
+| 6679 | تنظيم_الانفعال_وعلاقته_بأنماط_التعلق_بالشريك_لدى_المتزوجين_حديثًا.pdf | empty file (0 KB); needs a fresh copy |
+| 6680 | ثعابين_في_بذلات_العمل_،_عندما_يذهب_السيكوباتيون_إلى_العمل.pdf | empty file (0 KB); needs a fresh copy |
+| 6682 | جداول_النشاط_المصورة_للأطفال_التوحديون.pdf | empty file (0 KB); needs a fresh copy |
+| 6691 | حساس_جين_جرانيمان_وأندري_سولو_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6694 | حين_شاركنا_حياتنا_عبر_الإنترنت_ديفيد_أر_بريك.pdf | empty file (0 KB); needs a fresh copy |
+| 6722 | دليل_النجاة_للانطوائيين_باتريك_كينج_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6723 | دليل_توثيق_المراجع_في_البحوث_العلمية_وفق_نظام_جمعية_علم_النفس_الأمريكية.pdf | empty file (0 KB); needs a fresh copy |
+| 6735 | رأسي يتصدع سيكولوجية الملل.pdf | empty file (0 KB); needs a fresh copy |
+| 6743 | سلسلة_الإحصاء_والبحث_للعلوم_السلوكية_والنفسية_باستخدام_حزم_البرامج.pdf | empty file (0 KB); needs a fresh copy |
+| 6745 | سياسة_الإذلال_مجالات_القوة_والعجز_،_أوتا_فريفرت.pdf | empty file (0 KB); needs a fresh copy |
+| 6746 | سيكلوجية الإنسان المقهور.pdf | empty file (0 KB); needs a fresh copy |
+| 6756 | سيكولوجية أن تكون بخير ، جاري ود.pdf | empty file (0 KB); needs a fresh copy |
+| 6757 | سيكولوجية إدراك اللون والشكل.pdf | empty file (0 KB); needs a fresh copy |
+| 6760 | سيكولوجية_الأحلام_جوزيه_مالينوفسكي.pdf | empty file (0 KB); needs a fresh copy |
+| 6762 | سيكولوجية_المنتصر_أوريسون_سويت_ماردين_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6763 | سيكولوجية_وسائل_التواصل_الاجتماعي.pdf | empty file (0 KB); needs a fresh copy |
+| 6764 | شطحات_العقل_بين_الإبداع_والجنون_رافاييل_غايار.pdf | empty file (0 KB); needs a fresh copy |
+| 6765 | شفاء الطفل التائه بداخلك ، مكتبة.pdf | empty file (0 KB); needs a fresh copy |
+| 6766 | ضد الاكتئاب- خليل فاضل.pdf | empty file (0 KB); needs a fresh copy |
+| 6767 | ضعي_حداً_للتوتر_قبل_أن_يضع_حداً_لكي.pdf | empty file (0 KB); needs a fresh copy |
+| 6776 | عصر الأنا-اسماعيل عرفة.pdf | empty file (0 KB); needs a fresh copy |
+| 6780 | علاقة المخ بالأمعاء ، إمران ماير.pdf | empty file (0 KB); needs a fresh copy |
+| 6794 | علم النفس الإداري والصناعي.pdf | empty file (0 KB); needs a fresh copy |
+| 6820 | علم نفس الشواذ. أسعد الأمارة.pdf | empty file (0 KB); needs a fresh copy |
+| 6825 | علم_الأعصاب_للمختصين_في_علاج_أمراض_اللغة_والنطق.pdf | empty file (0 KB); needs a fresh copy |
+| 6826 | علم_الأمراض_العقلية_و_طرق_علاجها_إبراهيم_محمد_،_إسماعيل_محمود2_إبراهيم.pdf | empty file (0 KB); needs a fresh copy |
+| 6828 | علم_النفس_الإكلينيكي.pdf | empty file (0 KB); needs a fresh copy |
+| 6835 | عناصر_الاختيار_إريك_ج_جونسون_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6836 | غسيل_الأدمغة_تاريخ_التحكم_في_العقول_دانيال_بيك.pdf | empty file (0 KB); needs a fresh copy |
+| 6837 | غير_أفكارك_وأحدث_تغييرا_دائما_،_نيكولا_فينيولا.pdf | empty file (0 KB); needs a fresh copy |
+| 6840 | فرجينا_ساتير_2016_العلاج_الأسرى_المشترك_ترجمة_سهام_أبو_عيطة_عمان.pdf | empty file (0 KB); needs a fresh copy |
+| 6844 | فكر كأنك طبيب نفسي _باتريك كينغ.pdf | empty file (0 KB); needs a fresh copy |
+| 6845 | فكر وتصرف كأنك قط ستيفان جارنييه.pdf | empty file (0 KB); needs a fresh copy |
+| 6850 | فن_اختيار_أفضل_الموظفين.pdf | empty file (0 KB); needs a fresh copy |
+| 6855 | في تاريخ نشأة التحليل النفسي.pdf | empty file (0 KB); needs a fresh copy |
+| 6857 | في_الطب_النفسي_من_الحالة_إلى_العلاج.pdf | empty file (0 KB); needs a fresh copy |
+| 6858 | في_الطب_النفسي_و_علم_النفس_الإكلينيكي_سامر_جميل_رضوان.pdf | empty file (0 KB); needs a fresh copy |
+| 6859 | قاسم_أساليب_التعلق،_الثالوث_المظلم،_وخطط_حل_النزاع_بين_الزوجين.pdf | empty file (0 KB); needs a fresh copy |
+| 6863 | قبل_الإقناع,_طريقة_ثورية_للتأثير_و_الإقناع_روبرت_سيالديني.pdf | empty file (0 KB); needs a fresh copy |
+| 6880 | قيم وخصائص مدمني الانترنت.pdf | empty file (0 KB); needs a fresh copy |
+| 6886 | كتاب الأغاليط ، نجيب الحصادي.pdf | empty file (0 KB); needs a fresh copy |
+| 6940 | كتابة_البحوث_العلمية_و_رسائل_الدبلوم_و_الماجستير_و_الدكتوراة.pdf | empty file (0 KB); needs a fresh copy |
+| 6942 | كل_ما_تحتاج_معرفته_عن_علم_النفس_،_آلان_بورتر.pdf | empty file (0 KB); needs a fresh copy |
+| 6943 | كل_ما_تود_معرفته_عن_الصرع_والتشنجات_أحمد_الرميان_و_محم_جان.pdf | empty file (0 KB); needs a fresh copy |
+| 6944 | كلنا مرضى نفسيين ، إسماعيل عرفة.pdf | empty file (0 KB); needs a fresh copy |
+| 6949 | كيف تعاش الحياة أو حياة مونتاني.pdf | empty file (0 KB); needs a fresh copy |
+| 6953 | كيف نتقبل الناس ونتجنب إيذاءهم ؟.pdf | empty file (0 KB); needs a fresh copy |
+| 6955 | كيف_تكون_باحثا_؟_دليل_استراتيجى_للنجاح_الأكاديمي.pdf | empty file (0 KB); needs a fresh copy |
+| 6956 | كيف_تكون_طبيبا_متميزا_حسن_الأمين.pdf | empty file (0 KB); needs a fresh copy |
+| 6957 | كيف_تكون_معلما_بارعا_دليل_ميداني_دوغ_ليموف_وآخرون.pdf | empty file (0 KB); needs a fresh copy |
+| 6958 | كيف_توقف_الناس_ذوي_الأنا_المتعاظمة_من_تدمير_حياتك.pdf | empty file (0 KB); needs a fresh copy |
+| 6959 | كيف_نفكر_ونتعلم_جين_إليس_أورمرود.pdf | empty file (0 KB); needs a fresh copy |
+| 6967 | لا_تهتم_بصغائر_الأمور_ريتشارد_كارلسون.pdf | empty file (0 KB); needs a fresh copy |
+| 6973 | لعبة_التعلم_آنا_لورينا_فابريغا_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6977 | لماذا الحرب ؟ فرويد - أنشتاين.pdf | empty file (0 KB); needs a fresh copy |
+| 6979 | لماذا لم يخبرني أحد بهذا من قبل ؟.pdf | empty file (0 KB); needs a fresh copy |
+| 6981 | لماذا_بقيت_آليات_السيطرة_العاطفية.pdf | empty file (0 KB); needs a fresh copy |
+| 6982 | لماذا_نكتئب_وكيف_نتعافى_،_همام_يحيى.pdf | empty file (0 KB); needs a fresh copy |
+| 6984 | لماذا_يجرح_الحب_تجربة_الحب_في_زمن_الحداثة_،_إيفا_إيلوز.pdf | empty file (0 KB); needs a fresh copy |
+| 6985 | لماذا_يسيء_أبناؤنا_التصرف_وماذا_نفعل_حيال_ذلك.pdf | empty file (0 KB); needs a fresh copy |
+| 6986 | لماذا_يقلق_أبواك_من_هاتفك_،_دين_برنيت.pdf | empty file (0 KB); needs a fresh copy |
+| 6987 | لماذا_يقودك_أبواك_إلى_الجنون_،_دين_برنيت.pdf | empty file (0 KB); needs a fresh copy |
+| 6991 | ما_وراء_النظام_،_12_قاعدة_إضافية_للحياة.pdf | empty file (0 KB); needs a fresh copy |
+| 6992 | ماذا_تعني_لك_الحياة_ألفرد_أدلر_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 6993 | مبادئ الإحصاء والقياس الاجتماعي.pdf | empty file (0 KB); needs a fresh copy |
+| 6996 | مبادئ الصحة النفسية0.pdf | empty file (0 KB); needs a fresh copy |
+| 7001 | مبادئ_الارشاد_النفسي_سهام_درويش_ابو_عيطه.pdf | empty file (0 KB); needs a fresh copy |
+| 7002 | مبادئ_علم_النفس_العام_الدكتور_يوسف_مراد.pdf | empty file (0 KB); needs a fresh copy |
+| 7003 | مبارك_ومحمود_وحسن،_نمط_التعلق_بالشريك_الآخر_القلق_والمتجنب_كمنبئين.pdf | empty file (0 KB); needs a fresh copy |
+| 7004 | مباركي_وآخرون،_بناء_مقياس_لأنماط_تعلّق_الراشدين،_مباركي_خديجة_وآخرين،.pdf | empty file (0 KB); needs a fresh copy |
+| 7009 | متعلق ، أمير ليفين.pdf | empty file (0 KB); needs a fresh copy |
+| 7015 | محاضرات_الاحصاء_الرياضي_للسنة_الثالثة_الملف_النهائي_8.pdf | empty file (0 KB); needs a fresh copy |
+| 7016 | محاط بالانتكاسات ، توماس إريكسون.pdf | empty file (0 KB); needs a fresh copy |
+| 7018 | محاط بالنرجسيين ، توماس إريكسون.pdf | empty file (0 KB); needs a fresh copy |
+| 7019 | محاط_بالرؤساء_السيئين_والموظفين_الكسالى_،_توماس_إريكسون.pdf | empty file (0 KB); needs a fresh copy |
+| 7025 | مداواة_جراحك_العاطفية_والنفسية_بيفرلي_إينجل.pdf | empty file (0 KB); needs a fresh copy |
+| 7028 | مدخل_إلى_العلاج_النفسي_الوجودي.pdf | empty file (0 KB); needs a fresh copy |
+| 7029 | مدخل_في_الإحصاء_التربوي_عاطف_الرفوع.pdf | empty file (0 KB); needs a fresh copy |
+| 7032 | مذكرات طبيب نفسي ، إرفين يالوم.pdf | empty file (0 KB); needs a fresh copy |
+| 7034 | مرجع_إكلينيكي_في_الإضطرابات_النفسية_دليل_علاجي_تفصيلي.pdf | empty file (0 KB); needs a fresh copy |
+| 7041 | معنى الحياة - ألفريد أدلر.pdf | empty file (0 KB); needs a fresh copy |
+| 7042 | مفارقة_عدم_اليقين_آري_كروجلانسكي_#rff404_رف_404.pdf | empty file (0 KB); needs a fresh copy |
+| 7043 | مفاهيم أساسية فى الصحة النفسية111.pdf | empty file (0 KB); needs a fresh copy |
+| 7062 | ملول_وعبقري_،_إعادة_اكتشاف_فن_الشرود_المفقود.pdf | empty file (0 KB); needs a fresh copy |
+| 7066 | مناهج-وأساليب-البحث-العلمي.pdf | empty file (0 KB); needs a fresh copy |
+| 7067 | مناهج_البحث_في_علم_النفس_الإكلينيكي_والإرشادي_الصبوة.pdf | empty file (0 KB); needs a fresh copy |
+| 7075 | مواقع_التواصل_الاجتماعي_والسلوك_الإنساني.pdf | empty file (0 KB); needs a fresh copy |
+| 7076 | موت الأسرار ، عبد الله الوهيبي.pdf | empty file (0 KB); needs a fresh copy |
+| 7079 | مؤشر السعادة ، دافيد ماشادو.pdf | empty file (0 KB); needs a fresh copy |
+| 7084 | نظريات الإرشاد النفسي.pdf | empty file (0 KB); needs a fresh copy |
+| 7090 | نظرية_الألعاب.pdf | empty file (0 KB); needs a fresh copy |
+| 7093 | نفسية طفلك من سنة إلى 18 سنة.pdf | empty file (0 KB); needs a fresh copy |
+| 7096 | نقص_الانتباه_والنشاط_الزائد_لدى_الاطفال_Adhd.pdf | empty file (0 KB); needs a fresh copy |
+| 7098 | نمذجة_العلاقات_السببية_بين_الأفكار_اللاعقلانية_وموضع_الضبط_والتنمر.pdf | empty file (0 KB); needs a fresh copy |
+| 7103 | نهاية_النسيان_،_التنشئة_بين_وسائط_التواصل_الاجتماعي.pdf | empty file (0 KB); needs a fresh copy |
+| 7106 | هارون_أخي_ـ_عبد_اللطيف_خالد_القرين.pdf | empty file (0 KB); needs a fresh copy |
+| 7112 | وسائل_التواصل_الاجتماعي_في_مجال_التعلم_كاثرين_وزنياك_و_دانيال_تومال.pdf | empty file (0 KB); needs a fresh copy |
+| 7113 | وهم الطيبة ، أندريا ماثيوز.pdf | empty file (0 KB); needs a fresh copy |
+| 7139 | ▓ تأهيل ذوي الاحتياجات الخاصة.pdf | empty file (0 KB); needs a fresh copy |
+| 7140 | ▓_التدخل_المبكر_لذوي_الإعاقة_الفكرية_▓.pdf | empty file (0 KB); needs a fresh copy |
+| 7141 | ▓_الدليل_التشخيصي_والإحصائي_الأمريكي_الخامس_للإضطربات_النفسية_والعقلية.pdf | empty file (0 KB); needs a fresh copy |
+| 7142 | ▓_أسس_التنمية_المهنية_لمعلمي_ذوي_الاحتياجات_الخاصة_▓.pdf | empty file (0 KB); needs a fresh copy |
+| 7144 | ○العلاج_بالتقبل_والالتزام_للاكتئاب_والخزي_دليل_علمي.pdf | empty file (0 KB); needs a fresh copy |
+| 7145 | ◙_الإعاقات_المتعددة_المفاهيم_الأساسية_وضبط_جودة_البرامج_◙.pdf | empty file (0 KB); needs a fresh copy |
+
+### Unreadable / junk text (5)
+
+| Order | Book | Note |
+|---|---|---|
+| 115 | الشخص مفرط الحساسية (2).pdf | file unreadable/crashes PDF reader |
+| 6241 | اريد ان اموت ولكني اريد ان اكل تيتوكبوكي  .pdf | unreadable/corrupt PDF (probe failed) |
+| 6926 | كتاب كيف أنظم حياتي PDF - هارييت جريفي  .pdf | unreadable/corrupt PDF (probe failed) |
+| 6945 | كلير تشامبرلين لستُ بخير؟ It's Ok! 404  .pdf | unreadable/corrupt PDF (probe failed) |
+| 6961 | كُتيب نوبات الهلع  .pdf | unreadable/corrupt PDF (probe failed) |
+
+### Duplicate copy (3)
+
+| Order | Book | Note |
+|---|---|---|
+| 3392 | Critical Thinking Skills Success  .pdf | Duplicate copy of order 3391 (Starkey, Critical Thinking Skills Success; extracted text 99.99% identical) |
+| 3455 | General Psychopatology Vol I - K. J. (1997)  .pdf | Duplicate copy of order 3454 (identical extracted text) |
+| 6939 | كتاب_المرجع_في_علم_النفس_الفسيولوجي.pdf | duplicate copy of 2125 |
 
 ## Earlier phase: first 20 books (files `NEW_TERMS_book01..20`)
 

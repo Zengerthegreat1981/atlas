@@ -276,7 +276,7 @@
 275,2024-2/asa-27 with scoring - Manicavasagar - 2012.pdf,5,yes,80,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 276,2024-2/ASI3 - Alexander J. Shackman (2).pdf,2,yes,178,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 277,2024-2/Assessing your Current Feedback Skills - Laurie Cozart - 2019.pdf,3,yes,131,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-278,2024-2/Atlas of the Heart Mapping Meaningful Connection and the Language of Human Experience - Brene Brown - 2021.pdf,314,NO - needs OCR,5939,,skipped,,,,no text layer (scanned); needs OCR first
+278,2024-2/Atlas of the Heart Mapping Meaningful Connection and the Language of Human Experience - Brene Brown - 2021.pdf,314,NO - needs OCR,5939,index/notes (emotion chapters; no index),done,14,NEW_TERMS_final_0278.csv,2026-12-08,"Brene Brown; OCR English pass: contents and notes only, no index; few new items"
 279,2024-2/beautiful-you-a-daily-guide-to-radical-self-acceptance - Rosie Molinary - 2010.pdf,434,yes,8433,,skipped,0,,2026-12-02,"Not psychology proper: generic self-help daily guide to body image and self-acceptance (Beautiful You, Rosie Molinary), no index and little clinical content"
 280,2024-2/Borderline Personality Disorder For Dummies - Charles H. Elliott (2).pdf,387,yes,3159,index,done,44,NEW_TERMS_final_0280.csv,2026-12-02,BPD For Dummies (Elliott & Smith); index main entries curated; schema entries are the book's own schema framework (Ch. 19); source_page printed (PDF = printed + 20)
 281,2024-2/Butcher Treatment Planning Inventory (BTPI™) (2).pdf,46,NO - needs OCR,17387,,skipped,,,,no text layer (scanned); needs OCR first
@@ -299,10 +299,10 @@
 298,2024-2/downacademia.com diagnosing-and-changing-organizational-culture (2).pdf,290,yes,835,,skipped,0,,2026-12-02,"Not psychology: organizational culture / management (Cameron and Quinn, Diagnosing and Changing Organizational Culture, Competing Values Framework)"
 299,2024-2/Dr.Ricardo munoz -Manual for Group Cognitive-Behavioral Therapy of Major Depression - mdiaz - 2000.pdf,322,yes,5207,headings,done,10,NEW_TERMS_final_0299.csv,2026-12-02,"Group CBT Manual for Major Depression: Reality Management Approach (Munoz et al., 2000); no index, TOC/preface only; source_page printed"
 300,2024-2/dr.Ricardo munoz CBT-Client-English - mdiaz - 2008.pdf,242,yes,3686,headings,done,6,NEW_TERMS_final_0300.csv,2026-12-02,"Client's Guidebook Activities and Your Mood (Munoz et al., 2008); no index, TOC/headings only; source_page printed"
-301,2024-2/Dr.Ricardo munoz Therapy Manual for Cognitive-Behavioral Treatment of Depression - Ricardo F. Munoz (2).pdf,86,NO - needs OCR,2341,,skipped,,,,no text layer (scanned); needs OCR first
+301,2024-2/Dr.Ricardo munoz Therapy Manual for Cognitive-Behavioral Treatment of Depression - Ricardo F. Munoz (2).pdf,86,NO - needs OCR,2341,headings,done,1,NEW_TERMS_final_0301.csv,2026-12-08,"OCR English pass; few terms, therapy manual"
 302,2024-2/Emotional Abuse Workbook A Life Changing Guide to Overcome Anxiety - 2020.pdf,347,yes,1618,headings,done,2,NEW_TERMS_final_0302.csv,2026-12-02,"Real title: Emotional Abuse Workbook (Theresa J. Covert, 2020); popular self-help with psychology content; source_page = PDF page"
 303,2024-2/employee-engagement-survey-level-1 - this organization.pdf,10,yes,4967,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-304,"2024-2/Feeling Good, The New Good Mood Therapy (It has a silly (2).pdf",736,NO - needs OCR,9803,,skipped,,,,no text layer (scanned); needs OCR first
+304,"2024-2/Feeling Good, The New Good Mood Therapy (It has a silly (2).pdf",736,NO - needs OCR,9803,"index (Burns Feeling Good, index OCR; most terms already in log/master)",done,9,NEW_TERMS_final_0304.csv,2026-12-08,OCR English pass: 9 new terms
 305,2024-2/Feeling Good_ The New Mood Therapy Revised and Updated - David D. Burns M.D..pdf,577,yes,8758,index,done,36,NEW_TERMS_final_0305.csv,2026-12-02,"Real title: Feeling Good: The New Mood Therapy, Revised and Updated (David D. Burns); pages = printed index numbers of print edition"
 306,2024-2/Filling in the blank (2).pdf,10,yes,116,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 307,2024-2/finding-function-in-a-dysfunctional-organization (2).pdf,102,yes,504,,skipped,0,,2026-12-02,Not psychology: organizational behavior/management book (Finding Function in a Dysfunctional Organization)
@@ -504,7 +504,7 @@
 503,2025/International J. Soc. Sci. & Education_Dilek.pdf,10,yes,335,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 504,2025/Introduction to Industrial-Organizational Psychology_Ronald E. Riggio.pdf,547,yes,10814,index,done,95,NEW_TERMS_final_0504.csv,2026-12-02,Riggio I-O textbook; back index scanned; 95 kept (tagged I-O psychology; stats/methods tagged); generic HR/business dropped
 505,2025/Introduction to the Thomas-Kilmann_kneureuther.pdf,33,yes,723,,skipped,0,,2026-12-02,codex: promotional presentation for TKI product
-506,2025/Managing and Organizations_Stewart R Clegg_Martin Kornberger_Tyrone Pitsis.pdf,714,NO - needs OCR,49900,,skipped,,,,no text layer (scanned); needs OCR first
+506,2025/Managing and Organizations_Stewart R Clegg_Martin Kornberger_Tyrone Pitsis.pdf,714,NO - needs OCR,49900,,skipped,0,,2026-12-08,"OCR English pass. Skipped: management/organization studies, not psychology"
 507,2025/Negotiation and Conflict Management- Essays on Theory and Practice_I William Zartman.pdf,308,yes,1187,,skipped,0,,2026-12-02,gemini: IR/political science essays
 508,2025/Obiekwe Nduka_Timo Taari.pdf,32,yes,460,,skipped,0,,2026-12-02,gemini: short business thesis
 509,2025/P1-IML-SPH P2-IML-UKS QC-IML-UKS T1-IML - 2002.pdf,293,yes,2389,index,done,16,NEW_TERMS_final_0509.csv,2026-12-02,I-O edited volume; back index scanned; most entries generic/HR or already covered; kept named models/instruments only (tagged I-O)
@@ -529,7 +529,7 @@
 528,3/Cognitive Case Conceptualization A Guidebook for Practitioners - Lawrence D. Needleman - 1999.pdf,266,yes,1563,index,done,24,NEW_TERMS_final_0528.csv,2026-12-02,Needleman guidebook; subject index scanned; panic/OCD/depression CBT mostly covered
 529,3/Cognitive Therapy of Personality Disorders (2).pdf,433,yes,1402,index,done,41,NEW_TERMS_final_0529.csv,2026-12-02,Beck/Freeman PD text; subject index scanned; Cognitive Probes already taken from order 528
 530,3/Cognitive Therapy of Personality Disorders.pdf,528,yes,6435,index,done,57,NEW_TERMS_final_0530.csv,2026-12-02,Cognitive therapy of PDs; index scanned; most core CBT/schema/scale terms already covered; schema modes and forensic risk instruments new
-531,3/Cognitive-behavioral treatment of borderline personality disorder_Marsha M. Linehan.pdf,572,NO - needs OCR,91332,,skipped,,,,no text layer (scanned); needs OCR first
+531,3/Cognitive-behavioral treatment of borderline personality disorder_Marsha M. Linehan.pdf,572,NO - needs OCR,91332,index,done,28,NEW_TERMS_final_0531.csv,2026-12-08,"OCR English pass: index (DBT strategies, concepts); 28 new terms"
 532,3/Community Counsellor Training Toolkit- Module 1 Personal Growth Facilitator Manual_FHI.pdf,219,yes,3134,headings,done,3,NEW_TERMS_final_0532.csv,2026-12-02,Lay counsellor group-training manual; session headings only; most already covered or generic
 533,3/COMMUNITY DEVELOPMENT TOOLKIT_The International Council on Mining and Metals (ICMM).pdf,222,yes,4175,,skipped,,,2026-12-02,Not psychology: mining/community development toolkit (ICMM)
 534,3/Comparative Treatments for Psychological Disorders - Arthur Freeman.pdf,314,yes,741,index,done,11,NEW_TERMS_final_0534.csv,2026-12-02,BPD comparative treatments; index scanned; mostly covered; 8 modality chapters yielded few new items
@@ -809,7 +809,7 @@
 808,books downloaded on 14-1/Boundaries_Henry Cloud_John Townsend.pdf,357,yes,1949,headings,done,7,NEW_TERMS_final_0808.csv,2026-12-02,"Christian-psychology self-help; no index, TOC headings scanned; boundary-problem types and authors kept; most else generic or already covered; PDF pages"
 809,books downloaded on 14-1/Breaking Free from OCD_Paul M. Salkovskis.pdf,283,yes,5410,index,done,18,NEW_TERMS_final_0809.csv,2026-12-02,"OCD self-help; index scanned; 18 new (CBT-for-OCD concepts, subtypes, UK orgs); NICE, Scrupulosity, Reassurance Seeking, Thought-Action Fusion etc already covered; PDF pages"
 810,books downloaded on 14-1/Built to Last_Jim Collins_Jerry I. Porras.pdf,527,yes,5738,,skipped,,,2026-12-02,"Business management text (Collins and Porras), non-psychology"
-811,books downloaded on 14-1/Calm the F*ck Down_Sarah Knight.pdf,231,NO - needs OCR,3663,,skipped,,,,no text layer (scanned); needs OCR first
+811,books downloaded on 14-1/Calm the F*ck Down_Sarah Knight.pdf,231,NO - needs OCR,3663,,skipped,0,,2026-12-08,"OCR English pass: skipped, not psychology: humorous self-help (Calm the F*ck Down)"
 812,books downloaded on 14-1/CBT and Christianity_Michael L. Free.pdf,399,yes,3451,index,done,21,NEW_TERMS_final_0812.csv,2026-12-02,Faith-integrated CBT; index dominated by biblical items (dropped); kept cited psychologists and CBT/REBT/ICS concepts; PDF pages
 813,books downloaded on 14-1/CBT for Chronic Illness and Palliative Care_Nigel Sage.pdf,388,yes,1767,index,done,10,NEW_TERMS_final_0813.csv,2026-12-02,Workbook for illness/palliative care; index and toolkit headings scanned; generic CBT items already covered or dropped; PDF pages
 814,books downloaded on 14-1/CBT for Chronic Pain and Psychological Well-Being_Mark Carlson.pdf,278,yes,1603,index,done,14,NEW_TERMS_final_0814.csv,2026-12-02,TAG manual for chronic pain; index scanned; DBT/ORS/SRS/defense items already covered; PDF pages
@@ -832,7 +832,7 @@
 831,books downloaded on 14-1/Emotional Intelligence_Daniel Goleman.pdf,661,yes,2036,headings,done,8,NEW_TERMS_final_0831.csv,2026-12-02,No index in ebook; scanned TOC/key terms; PDF pages used
 832,books downloaded on 14-1/Encyclopedia of Cognitive Behavior Therapy_Arthur Freeman_Stephanie H. Felgoise_Arthur M. Nezu_Christine M. Nezu_Mark A. Reinecke.pdf,3,yes,2165,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 833,books downloaded on 14-1/Find Your Why_Simon Sinek_David Mead_Peter Docker.pdf,154,yes,3637,,skipped,0,,2026-12-02,Skipped: non-psychology (business leadership)
-834,books downloaded on 14-1/Flow_Mihaly Csikszentmihalyi.pdf,317,NO - needs OCR,14277,,skipped,,,,no text layer (scanned); needs OCR first
+834,books downloaded on 14-1/Flow_Mihaly Csikszentmihalyi.pdf,317,NO - needs OCR,14277,headings (contents; no index),done,7,NEW_TERMS_final_0834.csv,2026-12-08,"OCR English pass: Flow, no index, contents headings"
 835,books downloaded on 14-1/Give and Take_Adam Grant.pdf,260,yes,1612,,skipped,0,,2026-12-02,Skipped: non-psychology (business/organizational behavior trade book)
 836,books downloaded on 14-1/Good Leaders Ask Great Questions_John C. Maxwell.pdf,253,yes,1375,,skipped,0,,2026-12-02,Skipped: non-psychology (business leadership)
 837,books downloaded on 14-1/Good to Great_Jim Collins.pdf,334,yes,12172,,skipped,0,,2026-12-02,Skipped: non-psychology (business management)
@@ -907,7 +907,7 @@
 906,books downloaded on 14-1/The Power of Habit_Charles Duhigg.pdf,295,yes,1382,,done,2,NEW_TERMS_final_0906.csv,2026-12-02,grok
 907,books downloaded on 14-1/The Power of Positive Leadership_Jon Gordon.pdf,145,yes,1336,,skipped,0,,2026-12-02,"grok: non-psychology, leadership self-help"
 908,books downloaded on 14-1/The Power of Self-Esteem_Nathaniel Branden.pdf,60,yes,3240,,done,0,NEW_TERMS_final_0908.csv,2026-12-02,gemini; headings
-909,books downloaded on 14-1/The Psychology of Money_Morgan Housel.pdf,268,NO - needs OCR,3552,,skipped,,,,no text layer (scanned); needs OCR first
+909,books downloaded on 14-1/The Psychology of Money_Morgan Housel.pdf,268,NO - needs OCR,3552,,skipped,0,,2026-12-08,"OCR English pass: Housel, The Psychology of Money; personal finance/behavioral finance popular book, not psychology; no files written"
 910,books downloaded on 14-1/The Psychology of Selling_Brian Tracy.pdf,223,yes,1086,,skipped,0,,2026-12-02,"grok: non-psychology, sales manual"
 911,books downloaded on 14-1/The Purpose-Driven Life_Rick Warren.pdf,340,yes,3739,,skipped,0,,2026-12-02,"grok: non-psychology, Christian purpose book"
 912,books downloaded on 14-1/The Seven Habits of Highly Effective People_Stephen R. Covey.pdf,172,yes,1407,,skipped,0,,2026-12-02,"grok: non-psychology, management self-help"
@@ -943,7 +943,7 @@
 942,"counselling/group counselling/Group Counseling Kevin A. Fall - Fall, Kevin A.pdf",60,yes,843,,done,2,NEW_TERMS_final_0942.csv,2026-12-02,gemini
 943,"counselling/group counselling/Group Therapy Dr. Nina W Brown - Brown, D. N. W.pdf",196,yes,17810,,done,0,NEW_TERMS_final_0943.csv,2026-12-02,multi-agent batch; QC ok
 944,"counselling/group counselling/Group Therapy Homework Planner Louis J. Bevilacqua - Bevilacqua, L. J.pdf",300,yes,1022,,done,0,NEW_TERMS_final_0944.csv,2026-12-02,multi-agent batch; QC ok
-945,counselling/group counselling/Group Therapy Manual for Cognitive-Behavioral Treatment of Depression_Ricardo F. Munoz.pdf,87,NO - needs OCR,2968,,skipped,,,,no text layer (scanned); needs OCR first
+945,counselling/group counselling/Group Therapy Manual for Cognitive-Behavioral Treatment of Depression_Ricardo F. Munoz.pdf,87,NO - needs OCR,2968,headings,done,3,NEW_TERMS_final_0945.csv,2026-12-08,OCR English pass. Group CBT depression manual; most terms already in master
 946,"counselling/group counselling/Integrative group therapy : mobilizing coping abilities with the five-stage group - Ross, Mildred, OTR.pdf",220,yes,17286,,done,5,NEW_TERMS_final_0946.csv,2026-12-02,multi-agent batch; QC ok
 947,counselling/group counselling/INTERACTIVE GROUP THERAPY (2).pdf,369,yes,40990,,done,1,NEW_TERMS_final_0947.csv,2026-12-02,multi-agent batch; QC ok
 948,"counselling/group counselling/NEW DIRECTIONS IN GROUP THERAPY Irvin D. Yalom - Yalom, I. D.pdf",41,yes,803,,done,0,NEW_TERMS_final_0948.csv,2026-12-02,gemini
@@ -978,20 +978,20 @@
 977,key figures in history/Joseph Wolpe_Roger Poppen.pdf,244,yes,13156,,done,11,NEW_TERMS_final_0977.csv,2026-12-02,multi-agent batch; QC ok
 978,key figures in history/Ke y F i g u r e s i n C o u n s e l l i n g & P s y c h o t h e r a p y (2).pdf,169,yes,846,,done,8,NEW_TERMS_final_0978.csv,2026-12-02,multi-agent batch; QC ok
 979,key figures in history/Milton H. Erickson_Zeig_Jeffrey K_Munion_W. Michael.pdf,160,yes,7620,,done,10,NEW_TERMS_final_0979.csv,2026-12-02,multi-agent batch; QC ok
-980,marriage & family counselling and therapy/100 Questions to Ask Before you Get Married- Critical discussion starters for couples who are preparing for marriage (Spiritual Growth by John Stange)_John Stange_Andrea Stange.pdf,106,NO - needs OCR,262,,skipped,,,,no text layer (scanned); needs OCR first
+980,marriage & family counselling and therapy/100 Questions to Ask Before you Get Married- Critical discussion starters for couples who are preparing for marriage (Spiritual Growth by John Stange)_John Stange_Andrea Stange.pdf,106,NO - needs OCR,262,,skipped,0,,2026-12-08,"OCR English pass; tiny marriage question list, no terms worth scanning"
 981,marriage & family counselling and therapy/A Step-by-Step Guide to Communication Skills Training - Mandy Kotzman - Anne Kotzman - 2008.pdf,146,yes,9300,,skipped,0,,2026-12-02,non-psychology / self-help (agent-judged)
 982,marriage & family counselling and therapy/Adult Attachment and Couple Psychotherapy- The ‘Secure Base’ in Practice and Research_Christopher Clulow.pdf,253,yes,2399,,done,16,NEW_TERMS_final_0982.csv,2026-12-02,multi-agent batch; QC ok
 983,marriage & family counselling and therapy/ATTACHMENT PROCESSES IN COUPLE (2).pdf,432,yes,1527,,done,11,NEW_TERMS_final_0983.csv,2026-12-02,multi-agent batch; QC ok
 984,"marriage & family counselling and therapy/Collaborative Therapy with Multi-Stressed Families, Second Edition_William C. Madsen.pdf",401,yes,1513,,done,18,NEW_TERMS_final_0984.csv,2026-12-02,multi-agent batch; QC ok
 985,marriage & family counselling and therapy/Common Factors in Couple and Family Therapy - Douglas H. Sprenkle - Sean D. Davis - 2009.pdf,238,yes,1503,,done,16,NEW_TERMS_final_0985.csv,2026-12-02,multi-agent batch; QC ok
-986,marriage & family counselling and therapy/Communication in Marriage- How to Communicate with Your Spouse Without Fighting_Marcus Kusi_Ashley Kusi.pdf,68,NO - needs OCR,385,,skipped,,,,no text layer (scanned); needs OCR first
+986,marriage & family counselling and therapy/Communication in Marriage- How to Communicate with Your Spouse Without Fighting_Marcus Kusi_Ashley Kusi.pdf,68,NO - needs OCR,385,,skipped,0,,2026-12-08,"OCR English pass: marriage communication self-help, 68 pages; skipped"
 987,marriage & family counselling and therapy/Concise Guide to Marriage and Family Therapy_Eva C. Ritvo.pdf,273,yes,2072,,done,16,NEW_TERMS_final_0987.csv,2026-12-02,multi-agent batch; QC ok
-988,marriage & family counselling and therapy/Counselling Couples (Counselling in Practice series) (2).pdf,190,NO - needs OCR,48087,,skipped,,,,no text layer (scanned); needs OCR first
+988,marriage & family counselling and therapy/Counselling Couples (Counselling in Practice series) (2).pdf,190,NO - needs OCR,48087,index + references + text headings,done,12,NEW_TERMS_final_0988.csv,2026-12-08,OCR English pass: index and references
 989,marriage & family counselling and therapy/counselling in marriage problems (2).pdf,152,yes,6778,,done,0,NEW_TERMS_final_0989.csv,2026-12-02,multi-agent batch; QC ok
 990,marriage & family counselling and therapy/Couple Counselling_Martin. Payne.pdf,201,yes,3151,,done,1,NEW_TERMS_final_0990.csv,2026-12-02,multi-agent batch; QC ok
 991,marriage & family counselling and therapy/couple skills 2nd editions.vp_Tracy.pdf,324,yes,852,,done,0,NEW_TERMS_final_0991.csv,2026-12-02,multi-agent batch; QC ok
-992,marriage & family counselling and therapy/Couples in counselling - a consumer's guide to marriage counselling_Tony Gough.pdf,180,NO - needs OCR,8300,,skipped,,,,no text layer (scanned); needs OCR first
-993,marriage & family counselling and therapy/Creative Marriage_Than.pdf,293,NO - needs OCR,113223,,skipped,,,,no text layer (scanned); needs OCR first
+992,marriage & family counselling and therapy/Couples in counselling - a consumer's guide to marriage counselling_Tony Gough.pdf,180,NO - needs OCR,8300,index,done,17,NEW_TERMS_final_0992.csv,2026-12-08,OCR English pass; index names and marriage-counselling concepts
+993,marriage & family counselling and therapy/Creative Marriage_Than.pdf,293,NO - needs OCR,113223,index (OCR),done,8,NEW_TERMS_final_0993.csv,2026-12-08,OCR English pass: 8 new terms
 994,"marriage & family counselling and therapy/Essential Skills in Family Therapy, Second Edition- From the First Interview to Termination_JoEllen Patterson Phd, Lee Williams, Todd M. Edwards PhD, Claudia Grauf-Grounds Phd, Larry Chamow.pdf",305,yes,1499,,done,17,NEW_TERMS_final_0994.csv,2026-12-02,multi-agent batch; QC ok
 995,marriage & family counselling and therapy/Families & Family Therapy_Salvador Minuchin.pdf,281,yes,13555,,done,3,NEW_TERMS_final_0995.csv,2026-12-02,multi-agent batch; QC ok
 996,marriage & family counselling and therapy/Family Therapy Techniques_Salvador Minuchin_H. Charles Fishman.pdf,316,yes,16194,,done,6,NEW_TERMS_final_0996.csv,2026-12-02,multi-agent batch; QC ok
@@ -1014,18 +1014,18 @@
 1013,marriage & family counselling and therapy/Short-Term Couples Therapy (2).pdf,302,yes,6468,,done,0,,2026-12-02,gemini
 1014,marriage & family counselling and therapy/Sticking together - experiential activities for family counseling_Jackie S Gerstein.pdf,196,yes,9344,,done,4,NEW_TERMS_final_1014.csv,2026-12-02,gemini
 1015,"marriage & family counselling and therapy/The Anger Habit in Relationships- A Communication Workbook for Relationships, Marriages and Partnerships_Carl Semmelroth.pdf",157,yes,510,,done,0,,2026-12-02,gemini
-1016,marriage & family counselling and therapy/The approach to marriage- A course in marriage preparation (2).pdf,96,NO - needs OCR,4281,,skipped,,,,no text layer (scanned); needs OCR first
+1016,marriage & family counselling and therapy/The approach to marriage- A course in marriage preparation (2).pdf,96,NO - needs OCR,4281,contents,done,0,NEW_TERMS_final_1016.csv,2026-12-08,"OCR English pass. 1954 popular marriage-preparation guide; only single-mention authors, no new terms"
 1017,marriage & family counselling and therapy/The family counselling casebook_John C Gunzburg.pdf,312,yes,18461,,done,12,NEW_TERMS_final_1017.csv,2026-12-02,gemini
 1018,marriage & family counselling and therapy/The uses of product names and trademarks are denoted by initial_www.pdf,89,yes,1256,,skipped,0,,2026-12-02,"gemini: non-psychology, couples question book"
 1019,metaphors & stories/101 healing stories - using metaphors in therapy_George W. (George William) Burns.pdf,292,yes,17732,,done,0,NEW_TERMS_final_1019.csv,2026-12-02,multi-agent batch; QC ok
 1020,"metaphors & stories/Brief therapy - myths, methods, and metaphors_Zeig, Jeffrey K., 1947-_Gilligan, Stephen G., 1954-_Milton H. Erickson Foundation_International Congress on Ericksonian Approaches to Hypnosis_Psychotherapy (4th - 1988 - San Francisco_Calif.).pdf",520,yes,60960,headings,done,18,NEW_TERMS_final_1020.md,2026-12-02,No index (scanned OCR text); contents chapter authors and titles; printed pages
 1021,metaphors & stories/DBT Metaphors and Stories_James J. Esmail.pdf,227,yes,9193,,done,0,NEW_TERMS_final_1021.csv,2026-12-02,multi-agent batch; QC ok
 1022,metaphors & stories/Healing with Stories- Your Casebook Collection for Using Therapeutic Metaphors_George W. Burns.pdf,304,yes,1591,,done,3,NEW_TERMS_final_1022.csv,2026-12-02,multi-agent batch; QC ok
-1023,metaphors & stories/Metaphor Therapy_Using Client Generated Metaphors In.pdf,210,NO - needs OCR,14459,,skipped,,,,no text layer (scanned); needs OCR first
+1023,metaphors & stories/Metaphor Therapy_Using Client Generated Metaphors In.pdf,210,NO - needs OCR,14459,index + contents (OCR),done,17,NEW_TERMS_final_1023.csv,2026-12-08,OCR English pass; Metaphor Therapy (Kopp); subject index and contents; source_page = printed page
 1024,"metaphors & stories/Metaphorically Speaking- A Dictionary of 3,800 Picturesque Idiomatic Expressions (1990)_N. E. Renton.pdf",546,yes,7921,,skipped,,,2026-12-02,Not psychology: dictionary of idiomatic expressions
 1025,metaphors & stories/Metaphors of family systems theory - toward new constructions_Paul C Rosenblatt.pdf,256,yes,8674,,done,0,NEW_TERMS_final_1025.csv,2026-12-02,multi-agent batch; QC ok
 1026,"metaphors & stories/Oxford guide to metaphors in CBT - building cog?¦,Qıez=_‡ºRHi.pdf",276,yes,13990,,done,0,,2026-12-02,gemini
-1027,metaphors & stories/Psychotherapeutic Metaphors- A Guide To Theory And Practice (2).pdf,172,NO - needs OCR,7921,,skipped,,,,no text layer (scanned); needs OCR first
+1027,metaphors & stories/Psychotherapeutic Metaphors- A Guide To Theory And Practice (2).pdf,172,NO - needs OCR,7921,index,done,40,NEW_TERMS_final_1027.csv,2026-12-08,"OCR English pass: index (works, techniques, concepts); 40 new terms"
 1028,"metaphors & stories/Tales of enchantment - goal-oriented metaphors for adults and children in therapy_Lankton, Carol H., 1950-.pdf",440,yes,15565,,done,0,NEW_TERMS_final_1028.csv,2026-12-02,multi-agent batch; QC ok
 1029,metaphors & stories/The Cambridge Handbook of Metaphor and Thought_RAYMOND W. GIBBS_JR. (edt).pdf,566,yes,6787,index,done,7,NEW_TERMS_final_1029.csv,2026-12-02,"Subject index scanned; mostly linguistics/literature, metaphor topics largely covered by book05; source_page = printed page"
 1030,metaphors & stories/Transformative Power of Metaphor in Therapy_Sana. Loue.pdf,191,yes,1752,,done,11,NEW_TERMS_final_1030.csv,2026-12-02,gemini
@@ -2324,7 +2324,7 @@
 3194,../need renaming/new/spt-crc-v8-hirez-2012.pdf,1,yes,1053,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 3195,../need renaming/new/srgb.pdf,4,yes,178,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 3196,../need renaming/new/tasgeel kema modafa.pdf,1,NO - needs OCR,841,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
-3197,"../need renaming/new/therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf",86,NO - needs OCR,2321,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3197,"../need renaming/new/therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf",86,NO - needs OCR,2321,contents/body headings (full 86-page manual OCR),done,2,NEW_TERMS_final_3197.csv,2026-12-08,OCR English pass: CBT depression manual; most names/instruments already in master
 3198,../need renaming/new/tools.pdf,68,yes,1412,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3199,"../need renaming/new/treatment plan for therapists guide to brief cbtmanual - South Central Mirecc Mental Illness Research, Education and Clinical Center.pdf",164,yes,11297,,done,0,NEW_TERMS_final_3199.csv,2026-12-03,multi-agent batch; QC ok
 3200,../need renaming/new/zung self rated depression scale.pdf,2,yes,71,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -2395,7 +2395,7 @@
 3265,../need renaming/october 2/@MBS MedicalBooksStore 2018 The PDF  .pdf,1061,yes,30926,,skipped,,,2026-12-02,non-English text
 3266,../need renaming/october 2/A Brief Rhetoric PDF - An Insider's Guide To Academic Writing.pdf,372,yes,38530,,skipped,0,,2026-12-02,non-psychology / self-help (agent-judged)
 3267,../need renaming/october 2/A Century of psychology as science.pdf,1032,yes,62045,index,done,76,NEW_TERMS_final_3267.csv,2026-12-03,Subject index of 1032-pdf-page volume (index pdf pp.1007-1026); people only where full first names printed
-3268,../need renaming/october 2/A Complete ABA Curriculum For Individuals On The Autism Spectrum With A Developmental Age of 1 4 Years Ebook.pdf,496,NO - needs OCR,36583,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3268,../need renaming/october 2/A Complete ABA Curriculum For Individuals On The Autism Spectrum With A Developmental Age of 1 4 Years Ebook.pdf,496,NO - needs OCR,36583,"headings (contents and teaching-strategy sections, OCR)",done,12,NEW_TERMS_final_3268.csv,2026-12-08,"OCR English pass: ABA curriculum manual (Knapp, Turnbull); contents, ch.1-7 and references; most terms already in master"
 3269,"../need renaming/october 2/A Concise Guide to Writing a Thesis or Dissertation - Halyna M. Kornuta, Ron W. Germaine.pdf",135,yes,965,,skipped,,,2026-12-03,Not psychology: academic thesis/dissertation writing guide
 3270,"../need renaming/october 2/A General Introduction to Psychoanalysis, by Sigmund Freud - PDFBooksWorld - Sigmund Freud.pdf",373,yes,4404,headings,done,4,NEW_TERMS_final_3270.csv,2026-12-03,"No index; 28 lectures, headings and text scan; most Freudian terms already in log/master; names without printed first names dropped"
 3271,../need renaming/october 2/A Guide To Rational Living (First Edition) - Albert Ellis & Robert Harper  .pdf,194,yes,1379,headings,done,3,NEW_TERMS_final_3271.csv,2026-12-03,No index; 20 chapters scanned by headings and text; REBT terms almost all already in log/master
@@ -2406,9 +2406,9 @@
 3276,../need renaming/october 2/A Mind For Numbers - Barbara Oakley.pdf,269,yes,11376,,skipped,,,2026-12-03,Not psychology proper: study-skills / learning self-help for math and science (A Mind For Numbers)
 3277,"../need renaming/october 2/A Practitioner's Guide To Rational Emotive Therapy (First Edition) - Walen, DiGiuseppe & Wessler  .pdf",324,yes,35349,,done,4,NEW_TERMS_final_3277.csv,2026-12-03,multi-agent batch; QC ok
 3278,../need renaming/october 2/A Rhetoric of Argument - Jeanne Fahnestock & Marie Secor.pdf,398,yes,13737,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3279,../need renaming/october 2/A Rulebook for Arguments (4th ed.) - Anthony Weston.pdf,180,NO - needs OCR,4525,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3279,../need renaming/october 2/A Rulebook for Arguments (4th ed.) - Anthony Weston.pdf,180,NO - needs OCR,4525,,skipped,0,,2026-12-08,"OCR English pass. Skipped: argumentation/critical thinking rulebook, not psychology"
 3280,../need renaming/october 2/A Theory of Cognitive Dissonance - Leon Festinger.pdf,312,yes,16943,,done,3,NEW_TERMS_final_3280.csv,2026-12-03,multi-agent batch; QC ok
-3281,../need renaming/october 2/A Whack On The Side of The Head - Roger Von Oech.pdf,156,NO - needs OCR,4334,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3281,../need renaming/october 2/A Whack On The Side of The Head - Roger Von Oech.pdf,156,NO - needs OCR,4334,,skipped,0,,2026-12-08,OCR English pass; non-psychology: creativity self-help (Von Oech)
 3282,"../need renaming/october 2/A critical history and philosophy of psychology - diversity of context, thought, and practice - Richard Walsh & Thomas Teo & Angelina Baydala.pdf",1185,yes,12823,,done,7,NEW_TERMS_final_3282.csv,2026-12-03,multi-agent batch; QC ok
 3283,"../need renaming/october 2/A matter of consequences - part three of an autobiography - Skinner, B. F. (Burrhus Frederic), 1904-1990.pdf",460,yes,24804,,done,4,NEW_TERMS_final_3283.csv,2026-12-03,multi-agent batch; QC ok
 3284,../need renaming/october 2/A new psychology of men.pdf,424,yes,17283,,done,24,NEW_TERMS_final_3284.csv,2026-12-03,multi-agent batch; QC ok
@@ -2426,8 +2426,8 @@
 3296,"../need renaming/october 2/Adult Psychiatry, 2nd Ed, 2005  .pdf",508,yes,3244,,skipped,,,2026-12-02,non-English text
 3297,../need renaming/october 2/Aggression in Personality Disorders and Perversions (Otto Kernberg) (Z-Library)  .pdf,331,yes,25215,,done,12,NEW_TERMS_final_3297.csv,2026-12-03,multi-agent batch; QC ok
 3298,../need renaming/october 2/Alan F Schatzberg Charles B  .pdf,2879,yes,38824,,skipped,,,2026-12-02,non-English text
-3299,"../need renaming/october 2/Albert Ellis, Catharine Maclaren - Rational Emotive Behavior Therapy A Therapists Guide  .pdf",171,NO - needs OCR,12469,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
-3300,../need renaming/october 2/Alfred Adler - What Life Should Mean To You  .pdf,243,NO - needs OCR,21232,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3299,"../need renaming/october 2/Albert Ellis, Catharine Maclaren - Rational Emotive Behavior Therapy A Therapists Guide  .pdf",171,NO - needs OCR,12469,index,done,24,NEW_TERMS_final_3299.csv,2026-12-08,OCR English pass: index; REBT; 24 new terms
+3300,../need renaming/october 2/Alfred Adler - What Life Should Mean To You  .pdf,243,NO - needs OCR,21232,contents + text,done,2,NEW_TERMS_final_3300.csv,2026-12-08,"OCR English pass: Adler; few new terms, most already present"
 3301,../need renaming/october 2/Alfred Adler The Pattern of Life PDF - W. Beran Wolfe.pdf,272,yes,3783,,done,0,NEW_TERMS_final_3301.csv,2026-12-03,multi-agent batch; QC ok
 3302,"../need renaming/october 2/Altered states of consciousness - Tart, Charles T., 1937- comp.pdf",604,yes,53500,,done,23,NEW_TERMS_final_3302.csv,2026-12-03,multi-agent batch; QC ok
 3303,../need renaming/october 2/American Handbook of Psychiatry Volume 5 - Silvano Arieti PDF  .pdf,2513,yes,21097,,done,0,NEW_TERMS_final_3303.csv,2026-12-03,multi-agent batch; QC ok
@@ -2447,7 +2447,7 @@
 3317,../need renaming/october 2/Assertiveness Workbook- Empower Your Voice  .pdf,216,yes,2815,,done,0,NEW_TERMS_final_3317.csv,2026-12-03,multi-agent batch; QC ok
 3318,../need renaming/october 2/Author’s Preface - Jaan Valsiner.pdf,385,yes,5038,,done,3,NEW_TERMS_final_3318.csv,2026-12-03,multi-agent batch; QC ok
 3319,../need renaming/october 2/Bayesian Analysis of Time Series; First Edition - Lyle D. Broemeling (2019).pdf,293,yes,5957,,skipped,,,2026-12-02,non-English text
-3320,../need renaming/october 2/Beck Aaron Love Is Never Enough PDF  .pdf,431,NO - needs OCR,32062,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3320,../need renaming/october 2/Beck Aaron Love Is Never Enough PDF  .pdf,431,NO - needs OCR,32062,index,done,22,NEW_TERMS_final_3320.csv,2026-12-08,OCR English pass; index
 3321,../need renaming/october 2/Becoming A Critical Thinker Macmillan Study Skills.pdf,199,yes,2561,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3322,../need renaming/october 2/Becoming a Critical Thinker - Vincent Ryan Ruggiero.pdf,241,yes,3776,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3323,../need renaming/october 2/Behavior Analysis - Foundations and Applications to Psychology - Julian C. Leslie & Mark F. O'Reilly.pdf,499,yes,11520,index,done,51,NEW_TERMS_final_3323.csv,2026-12-03,Subject index scanned; source_page = PDF page; text identical to order 3325 (duplicate copy)
@@ -2534,7 +2534,7 @@
 3404,../need renaming/october 2/Dark Side of Inner Child - Stephen Wolinsky.pdf,193,yes,6400,index (printed pages),done,26,NEW_TERMS_final_3404.csv,2026-12-03,26 new terms; printed pages
 3405,../need renaming/october 2/Data Analysis and Approximate Models - Laurie Davies.pdf,318,yes,5414,,skipped,0,,2026-12-03,"Skipped: non-psychology (statistics monograph, Davies Data Analysis and Approximate Models); no psychology terms to scan."
 3406,../need renaming/october 2/Davanloo's ISTDP for Resistant Patients  .pdf,211,yes,9658,slides and outline (PDF pages),done,12,NEW_TERMS_final_3406.csv,2026-12-03,12 new terms; PDF page numbers used in source_page
-3407,../need renaming/october 2/Day R.A. How to Write and Publi.PDF - Robert A. Day.pdf,145,NO - needs OCR,11195,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3407,../need renaming/october 2/Day R.A. How to Write and Publi.PDF - Robert A. Day.pdf,145,NO - needs OCR,11195,,skipped,0,,2026-12-08,"OCR English pass: skipped, not psychology: scientific writing guide (How to Write and Publish a Scientific Paper)"
 3408,"../need renaming/october 2/Day, Robert Adams - Gastel, Barbara - How To Write and Publish A Scientific Paper-Greenwood, An Imprint of ABC-CLIO (2016).pdf",346,yes,4807,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3409,../need renaming/october 2/Demazeux & Singy Eds The DSM V 2015  .pdf,257,yes,2600,,done,4,NEW_TERMS_final_3409.csv,2026-12-03,multi-agent batch; QC ok
 3410,"../need renaming/october 2/Demystifying Academic Writing; Genres, Moves, Skills, and Strategies - Zhihui Fang (2021).pdf",287,yes,3038,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -2559,7 +2559,7 @@
 3429,../need renaming/october 2/Examination Notes in Psychiatry  .pdf,367,yes,2010,,done,20,NEW_TERMS_final_3429.csv,2026-12-03,multi-agent batch; QC ok
 3430,../need renaming/october 2/Existential Therapy in Singapore  .pdf,172,yes,3076,,done,25,NEW_TERMS_final_3430.csv,2026-12-03,multi-agent batch; QC ok
 3431,../need renaming/october 2/Experimental Design in Psychology; Ninth Edition A Case Approach - M. Kimberly MacLin.pdf,385,yes,9127,,done,0,NEW_TERMS_final_3431.csv,2026-12-03,multi-agent batch; QC ok
-3432,../need renaming/october 2/Experimental Psychology - Robert S. Woodworth & Harold Schlosberg.pdf,958,NO - needs OCR,133814,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3432,../need renaming/october 2/Experimental Psychology - Robert S. Woodworth & Harold Schlosberg.pdf,958,NO - needs OCR,133814,subject index,done,21,NEW_TERMS_final_3432.csv,2026-12-08,"OCR English pass: Woodworth & Schlosberg subject index (OCR two-column noisy); laws, illusions, scales"
 3433,../need renaming/october 2/Exploratory Causal Analysis With Time Series Data.pdf,149,yes,2176,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3434,../need renaming/october 2/Exploring Human Freedom and Responsibility  .pdf,161,yes,92895,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3435,../need renaming/october 2/Exploring the Psychology of Interest - Paul J. Silvia.pdf,272,yes,2966,,done,17,NEW_TERMS_final_3435.csv,2026-12-03,multi-agent batch; QC ok
@@ -2589,7 +2589,7 @@
 3459,"../need renaming/october 2/Gestalt Therapy - Excitement and Growth in the Human Personality - Frederick S. Perls, Ralph Hefferline & Paul Goodman.pdf",250,yes,1283,headings and table of contents,done,9,NEW_TERMS_final_3459.csv,2026-12-03,"Perls Hefferline Goodman Gestalt Therapy (Gestalt Journal Press ebook, no index); chapter pages from printed contents; core Gestalt terms already in master"
 3460,../need renaming/october 2/Gestalt Therapy- Growth in Personality  .pdf,496,yes,27926,index and table of contents,done,12,NEW_TERMS_final_3460.csv,2026-12-03,Julian Press scan of same work as 3459 (different text); terms not already taken by 3459 only; Vol 1 experiments
 3461,../need renaming/october 2/Glen O Gabbard Sallye M Wilkinson - Management of Countertransference With Borderline Patients 2000 Jason Aronson Inc - Libgenlc  .pdf,270,yes,3976,,done,1,NEW_TERMS_final_3461.csv,2026-12-03,multi-agent batch; QC ok
-3462,../need renaming/october 2/Goldberg & Stahl Practical Psychopharmacology 2021 PDF - Compressed  .pdf,624,NO - needs OCR,82556,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3462,../need renaming/october 2/Goldberg & Stahl Practical Psychopharmacology 2021 PDF - Compressed  .pdf,624,NO - needs OCR,82556,index,done,24,NEW_TERMS_final_3462.csv,2026-12-08,OCR English pass: Goldberg & Stahl Practical Psychopharmacology; back index; all drug entries already in log/master
 3463,"../need renaming/october 2/Goldfinch, A. (2015) - Rethinking Evolutionary Psychology.pdf",227,yes,3782,,done,5,NEW_TERMS_final_3463.csv,2026-12-03,multi-agent batch; QC ok
 3464,"../need renaming/october 2/Guide To Writing Empirical Papers, Theses, & Dissertations - 2002 - Writing Methodology - Garson.pdf",357,yes,3662,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3465,../need renaming/october 2/Handbook of Item Response Theory Volume One Models.pdf,607,yes,13958,,done,9,NEW_TERMS_final_3465.csv,2026-12-03,multi-agent batch; QC ok
@@ -2601,7 +2601,7 @@
 3471,../need renaming/october 2/Homework Assignments and Handouts for LGBTQ+ Clients; A Mental Health and Counseling Handbook - Joy S. Whitman.pdf,679,yes,7689,,done,16,NEW_TERMS_final_3471.csv,2026-12-03,multi-agent batch; QC ok
 3472,../need renaming/october 2/Horney's Critique of Freud's Anatomy as Destiny  .pdf,44,yes,852,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3473,../need renaming/october 2/How to Win Every Argument - The Use and Abuse of Logic (2006) - Madsen Pirie.pdf,196,yes,2433,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3474,../need renaming/october 2/How to Write and Publish a Scientific Paper - Robert A. Day & Barbara Gastel.pdf,300,NO - needs OCR,83341,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3474,../need renaming/october 2/How to Write and Publish a Scientific Paper - Robert A. Day & Barbara Gastel.pdf,300,NO - needs OCR,83341,,skipped,0,,2026-12-08,"OCR English pass. Skipped: scientific writing guide, not psychology"
 3475,"../need renaming/october 2/How to Write and Publish a Scientific Paper, 9th Edition - Gastel, Barbara;Day, Robert A.;.pdf",375,yes,24862,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3476,"../need renaming/october 2/How to Write and Publish a Scientific Paper, Eighth Edition - Barbara Gastel and Robert A. Day.pdf",346,yes,5626,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3477,../need renaming/october 2/Hypernomia and Hypersensible Symptoms  .pdf,229,yes,1466,,done,4,NEW_TERMS_final_3477.csv,2026-12-03,multi-agent batch; QC ok
@@ -2628,7 +2628,7 @@
 3498,"../need renaming/october 2/Jon Carlson, Steven Slavik - Techniques in Adleria PDF.pdf",517,yes,42525,,done,18,NEW_TERMS_final_3498.csv,2026-12-03,multi-agent batch; QC ok
 3499,../need renaming/october 2/Joseph M. Hilbe (2017) - Practical Guide To Logistic Regression.pdf,170,yes,4261,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3500,../need renaming/october 2/Joseph P. Goldberg & Carrie L. Ernst & Stephen M. Stahl - Managing The Side Effects of Psychotropic Medications-American Psychiatric Publishing (2012) PDF  .pdf,533,yes,6207,,skipped,,,2026-12-02,non-English text
-3501,../need renaming/october 2/Jung Black Books - Volumen 1  .pdf,98,NO - needs OCR,36420,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3501,../need renaming/october 2/Jung Black Books - Volumen 1  .pdf,98,NO - needs OCR,36420,headings,done,10,NEW_TERMS_final_3501.csv,2026-12-08,OCR English pass; Jung Black Books vol 1; only introduction and notes OCR; source_page = PDF page
 3502,../need renaming/october 2/Jung vs. Freud- A Philosophical Critique  .pdf,200,yes,8091,,done,5,NEW_TERMS_final_3502.csv,2026-12-03,multi-agent batch; QC ok
 3503,../need renaming/october 2/Jung's Collected Papers on Psychology  .pdf,456,yes,3463,,done,8,NEW_TERMS_final_3503.csv,2026-12-03,multi-agent batch; QC ok
 3504,../need renaming/october 2/Jung's Kabbalistic Visions Explored  .pdf,303,yes,14133,,done,5,NEW_TERMS_final_3504.csv,2026-12-03,multi-agent batch; QC ok
@@ -2648,7 +2648,7 @@
 3518,../need renaming/october 2/Logic Made Easy - Deborah J. Bennett.pdf,267,yes,4060,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3519,../need renaming/october 2/Logic Made Easy - How to Know When Language Deceives You - Deborah J. Bennett (2004).pdf,260,yes,3927,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3520,../need renaming/october 2/MORAL DISENGAGEMENT - How People Do Harm and Live With Themselves - Albert Bandura (2015).pdf,547,yes,9265,,done,10,NEW_TERMS_final_3520.csv,2026-12-03,multi-agent batch; QC ok
-3521,../need renaming/october 2/Malcolm Gladwell PDF - Blink The Power of Thinking Without Thinking.pdf,337,NO - needs OCR,37805,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3521,../need renaming/october 2/Malcolm Gladwell PDF - Blink The Power of Thinking Without Thinking.pdf,337,NO - needs OCR,37805,,skipped,0,,2026-12-08,"OCR English pass: popular science/business book (Gladwell, Blink), not psychology reference; skipped"
 3522,../need renaming/october 2/Malignant Self-Love- Narcissism Revisited (10th Ed. 2015) - EXCERPTS ONLY  .doc,0,-,1242,,skipped,,,2026-12-02,not a PDF (epub/other); convert later
 3523,../need renaming/october 2/Managing Psychotropic Medication Side Effects  .pdf,618,yes,15919,,skipped,,,2026-12-02,non-English text
 3524,../need renaming/october 2/Master Cognitive Biases for Better Thinking.pdf,3,yes,878,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -2678,7 +2678,7 @@
 3548,../need renaming/october 2/Opening Skinner's Box - Great Psychological Experiments - Lauren Slater.pdf,262,yes,1187,,done,1,NEW_TERMS_final_3548.csv,2026-12-03,multi-agent batch; QC ok
 3549,../need renaming/october 2/Opere Adler - Vol 4  .pdf,265,yes,1333,,done,2,NEW_TERMS_final_3549.csv,2026-12-03,multi-agent batch; QC ok
 3550,../need renaming/october 2/Otto Rank - Truth and Reality  .pdf,116,yes,8457,,done,0,NEW_TERMS_final_3550.csv,2026-12-03,multi-agent batch; QC ok
-3551,../need renaming/october 2/Parallel Thinking PDF - Edward de Bono.pdf,238,NO - needs OCR,7310,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3551,../need renaming/october 2/Parallel Thinking PDF - Edward de Bono.pdf,238,NO - needs OCR,7310,,skipped,0,,2026-12-08,"OCR English pass: de Bono Parallel Thinking, thinking skills/creativity, not psychology"
 3552,"../need renaming/october 2/Patricia Coughlin Della Selva, David Malan - Intensive Short Term Dynamic Psychotherapy - Theory and Techn  .pdf",272,yes,12076,,done,4,NEW_TERMS_final_3552.csv,2026-12-03,multi-agent batch; QC ok
 3553,../need renaming/october 2/Paul Terry - A Clinician's Guide To Understanding and Using Psychoanalysis in Practice-Routledge (2022)  .pdf,149,yes,5255,,done,9,NEW_TERMS_final_3553.csv,2026-12-03,multi-agent batch; QC ok
 3554,../need renaming/october 2/Person-Centred Counselling Training - Professor Dave Mearns (1997).pdf,247,yes,4330,,skipped,,,2026-12-02,dup of final (same bytes size): Person-Centred Counselling Training_Professor Dave Mearns.pd
@@ -2708,11 +2708,11 @@
 3578,"../need renaming/october 2/Psychology of The Unconscious A Study of The - Jung, C - G - (Carl Gustav), 1875-1961 - New York, Unknown, 1916 - Moffat, Yard and Company - 1550874 - Anna's Archive  .pdf",646,yes,34631,,done,1,NEW_TERMS_final_3578.csv,2026-12-03,multi-agent batch; QC ok
 3579,../need renaming/october 2/Psychology of Tthe Unconscious Book by Carl Jung  .pdf,646,yes,35274,,done,5,NEW_TERMS_final_3579.csv,2026-12-03,multi-agent batch; QC ok
 3580,../need renaming/october 2/Psychology of the Unconscious- Jung's Insights  .pdf,636,yes,14740,,done,0,NEW_TERMS_final_3580.csv,2026-12-03,multi-agent batch; QC ok
-3581,../need renaming/october 2/Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein.pdf,388,NO - needs OCR,44915,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3581,../need renaming/october 2/Psychometric Theory (3rd ed.) - Jum C. Nunnally & Ira H. Bernstein.pdf,388,NO - needs OCR,44915,index,done,34,NEW_TERMS_final_3581.csv,2026-12-08,OCR English pass; subject index; psychometric terms
 3582,../need renaming/october 2/Psychopathology and Philosophy of Mind  .pdf,307,yes,5423,,done,14,NEW_TERMS_final_3582.csv,2026-12-03,multi-agent batch; QC ok
 3583,../need renaming/october 2/Psychopathology of Rare and Unusual Syndromes  .pdf,274,yes,7180,,done,16,NEW_TERMS_final_3583.csv,2026-12-03,multi-agent batch; QC ok
 3584,../need renaming/october 2/Psychopharmacology - Child and Adolescent  .pdf,498,yes,5173,,skipped,,,2026-12-02,non-English text
-3585,../need renaming/october 2/Psychosynthesis - A Manual of Principles and Techniques ( ) PDF.pdf,337,NO - needs OCR,74800,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3585,../need renaming/october 2/Psychosynthesis - A Manual of Principles and Techniques ( ) PDF.pdf,337,NO - needs OCR,74800,index (OCR),done,17,NEW_TERMS_final_3585.csv,2026-12-08,OCR English pass: 17 new terms
 3586,../need renaming/october 2/Psychotic Disorders- Concepts & Treatments  .pdf,702,yes,14411,,done,15,NEW_TERMS_final_3586.csv,2026-12-03,multi-agent batch; QC ok
 3587,../need renaming/october 2/Q Methodology - Bruce McKeown & Dan B. Thomas.pdf,121,yes,2118,,done,7,NEW_TERMS_final_3587.csv,2026-12-03,multi-agent batch; QC ok
 3588,../need renaming/october 2/Rationality - From AI to Zombies - Eliezer Yudkowsky.pdf,1813,yes,18745,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -2755,11 +2755,11 @@
 3625,"../need renaming/october 2/Steven C. Hayes, Frank W. Bond, Dermot Barnes-Hol - ACT & Mindfulness at Work.pdf",186,yes,1771,,done,1,NEW_TERMS_final_3625.csv,2026-12-03,multi-agent batch; QC ok
 3626,"../need renaming/october 2/Structural Equation Modeling - Kaplan, David W.pdf",273,yes,2052,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3627,../need renaming/october 2/Student Successes With Thinking Maps.pdf,249,yes,15462,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3628,../need renaming/october 2/Study Guide To Psychiatry DSM-5  .pdf,508,NO - needs OCR,17889,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3628,../need renaming/october 2/Study Guide To Psychiatry DSM-5  .pdf,508,NO - needs OCR,17889,contents + answer-guide text,done,2,NEW_TERMS_final_3628.csv,2026-12-08,"OCR English pass: Q&A study guide, only last chapters OCR'd; most items already known"
 3629,../need renaming/october 2/Summary - Think Again - the Power of Knowing What You Don’t Know by Adam Grant - The 60 Minutes Summary.pdf,55,yes,333,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3630,"../need renaming/october 2/Superintelligence - Paths, Dangers, Strategies - Nick Bostrom.pdf",323,yes,3174,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3631,../need renaming/october 2/Teach Yourself How to Learn - Saundra Yancy McGuire & Stephanie McGuire.pdf,119,yes,1450,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3632,../need renaming/october 2/Teach Yourself to Think - Edward de Bono.pdf,138,NO - needs OCR,38999,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3632,../need renaming/october 2/Teach Yourself to Think - Edward de Bono.pdf,138,NO - needs OCR,38999,,skipped,0,,2026-12-08,"OCR English pass: de Bono, Teach Yourself to Think; thinking-skills self-help, not psychology; no files written"
 3633,../need renaming/october 2/Temperament - A Psychological Perspective - Jan Strelau & Alois Angleitner.pdf,484,yes,4531,,done,21,NEW_TERMS_final_3633.csv,2026-12-03,multi-agent batch; QC ok
 3634,../need renaming/october 2/Ten Mental Models For Learning Anything.pdf,22,yes,825,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 3635,"../need renaming/october 2/Test Theory - A Unified Treatment - McDonald, Roderick P.pdf",578,yes,6952,,done,36,NEW_TERMS_final_3635.csv,2026-12-03,multi-agent batch; QC ok
@@ -2773,11 +2773,11 @@
 3643,"../need renaming/october 2/The Art Of Contrary Thinking (1985) [Fifth and Enlarged Edition] - NEILL, Humphrey B.pdf",214,yes,6202,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3644,../need renaming/october 2/The Art of Logical Thinking - Or the Laws of Reasoning - William Walker Atkinson.pdf,210,yes,7720,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3645,../need renaming/october 2/The Art of Reading Minds - Henrik Fexeus.pdf,216,yes,14811,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3646,../need renaming/october 2/The Behavior of Organisms - An Experimental Analysis - B. F. Skinner.pdf,460,NO - needs OCR,37775,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3646,../need renaming/october 2/The Behavior of Organisms - An Experimental Analysis - B. F. Skinner.pdf,460,NO - needs OCR,37775,index,done,7,NEW_TERMS_final_3646.csv,2026-12-08,OCR English pass. Skinner 1938; most terms already in master
 3647,../need renaming/october 2/The Big Questions of Philosophy - David Kyle Johnson.pdf,287,yes,1905,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3648,"../need renaming/october 2/The Collected Clinical Works of Alfred Adler, Volume 1 - The Neurotic Character - Alfred Adler.pdf",305,yes,1877,index and table of contents,done,26,NEW_TERMS_final_3648.csv,2026-12-03,Adler Neurotic Character; Adlerian concepts mostly in log; kept absent concepts and historical psychiatrists; PDF page numbers
 3649,"../need renaming/october 2/The Collected Clinical Works of Alfred Adler, Volume 5 - Journal Articles 1921-1926 ( ) - Alfred Adler.pdf",237,yes,1071,table of contents and index,done,5,NEW_TERMS_final_3649.csv,2026-12-03,Adler journal articles vol 5; most concepts and names already covered; 5 new; PDF page numbers
-3650,../need renaming/october 2/The Craft of Scientific Writing - Michael Alley.pdf,247,NO - needs OCR,19840,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3650,../need renaming/october 2/The Craft of Scientific Writing - Michael Alley.pdf,247,NO - needs OCR,19840,,skipped,0,,2026-12-08,OCR English pass; non-psychology: scientific writing guide
 3651,../need renaming/october 2/The Critique of Psychology - Thomas Teo.pdf,246,yes,1124,,done,12,NEW_TERMS_final_3651.csv,2026-12-03,multi-agent batch; QC ok
 3652,../need renaming/october 2/The Dialogical Self in Psychotherapy - Hubert J.M.Hermans and Giancarlo Dimaggio (edt).pdf,293,yes,2522,index,done,20,NEW_TERMS_final_3652.csv,2026-12-03,"Dialogical Self in Psychotherapy; dialogical-self concepts, instruments and people; PDF page numbers"
 3653,../need renaming/october 2/The Dynamic Psychology of Early Buddhism - Rune E. A. Johansson.pdf,234,yes,37835,,done,2,NEW_TERMS_final_3653.csv,2026-12-03,multi-agent batch; QC ok
@@ -2792,7 +2792,7 @@
 3662,../need renaming/october 2/The New Psychology of Love - Robert J. Sternberg & Karin Weis.pdf,353,yes,3703,,done,9,NEW_TERMS_final_3662.csv,2026-12-03,multi-agent batch; QC ok
 3663,../need renaming/october 2/The Perspectives of Psychiatry - Paul R. McHugh  .pdf,483,yes,3540,,done,4,NEW_TERMS_final_3663.csv,2026-12-03,multi-agent batch; QC ok
 3664,"../need renaming/october 2/The Philosophy of Creativity - Paul, Elliot Samuel; Kaufman, Scott Barry;.pdf",337,yes,2681,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3665,../need renaming/october 2/The Philosophy of Psychiatry  .pdf,384,NO - needs OCR,13506,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3665,../need renaming/october 2/The Philosophy of Psychiatry  .pdf,384,NO - needs OCR,13506,index,done,76,NEW_TERMS_final_3665.csv,2026-12-08,OCR English pass: index (OCR pages 374-382 only; later index pages unavailable in source); 76 new terms
 3666,"../need renaming/october 2/The Psychiatric Interview - Daniel J. Carlat, M.D.pdf",371,yes,12112,,done,5,NEW_TERMS_final_3666.csv,2026-12-03,multi-agent batch; QC ok
 3667,../need renaming/october 2/The Psychology & Philosophy of Buddhism - DR. W. F. JAYASURIYA L.M.S. (CEYLON).pdf,386,yes,4677,,done,9,NEW_TERMS_final_3667.csv,2026-12-03,multi-agent batch; QC ok
 3668,../need renaming/october 2/The Researcher's Toolkit - The Complete Guide to Practitioner Research - David Wilkinson (edt).pdf,161,yes,2252,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -2822,12 +2822,12 @@
 3692,../need renaming/october 2/Thinking in Systems and Mental Models Think Like A Super Thinker by Marcus P. Dawson  .pdf,271,yes,959,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3693,"../need renaming/october 2/Tinywow - Yudofsky, Stuart C. - Hales, Robert E. - Clinical Manual of Neuropsychiatry-Lightning Source Inc (2012) (1) - 69022611  .pdf",472,yes,5408,,done,14,NEW_TERMS_final_3693.csv,2026-12-03,multi-agent batch; QC ok
 3694,../need renaming/october 2/Toaz - Info Differential Equations A Modeling Approachpdf PR  .pdf,121,yes,1428,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3695,"../need renaming/october 2/Tolman, E (1967) - Purposive Behavior in Animals and Men.pdf",495,NO - needs OCR,11839,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3695,"../need renaming/october 2/Tolman, E (1967) - Purposive Behavior in Animals and Men.pdf",495,NO - needs OCR,11839,subject index + glossary,done,13,NEW_TERMS_final_3695.csv,2026-12-08,OCR English pass: Tolman index and glossary
 3696,"../need renaming/october 2/Transformation through insight - enneatypes in life, literature, and clinical practice - Naranjo, Claudio.pdf",548,yes,25799,,done,4,NEW_TERMS_final_3696.csv,2026-12-03,multi-agent batch; QC ok
 3697,../need renaming/october 2/Treating Complex Traumatic Stress Disorders in Children and Adolescents by Ford Julian D PDF  .pdf,386,yes,3658,,done,10,NEW_TERMS_final_3697.csv,2026-12-03,multi-agent batch; QC ok
-3698,../need renaming/october 2/UNLOCK 2e READING WRITING & CRITICAL THINKING 4.pdf,208,NO - needs OCR,43367,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3698,../need renaming/october 2/UNLOCK 2e READING WRITING & CRITICAL THINKING 4.pdf,208,NO - needs OCR,43367,,skipped,0,,2026-12-08,OCR English pass; skipped: language textbook (Unlock reading/writing)
 3699,../need renaming/october 2/Understanding Affectivity and Paranoia  .pdf,123,yes,6982,,done,1,NEW_TERMS_final_3699.csv,2026-12-03,multi-agent batch; QC ok
-3700,../need renaming/october 2/Unlock 3 Listening Speaking Critical Thinking Students Book.pdf,226,NO - needs OCR,173140,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3700,../need renaming/october 2/Unlock 3 Listening Speaking Critical Thinking Students Book.pdf,226,NO - needs OCR,173140,,skipped,0,,2026-12-08,"OCR English pass: skipped, not psychology: ESL language textbook (Unlock 3 Listening Speaking Critical Thinking)"
 3701,../need renaming/october 2/Unlock 5 Reading Writing Critical Thinking Students Book  .pdf.crdownload,0,-,139515,,skipped,,,2026-12-02,not a PDF (epub/other); convert later
 3702,../need renaming/october 2/Unmasking Narcissism  .pdf,187,yes,4606,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3703,../need renaming/october 2/Untitled3213.pdf,588,yes,20932,,done,0,NEW_TERMS_final_3703.csv,2026-12-03,multi-agent batch; QC ok
@@ -2844,9 +2844,9 @@
 3714,../need renaming/october 2/Writing a Postgraduate Thesis or Dissertation - Tools for Success - Michael Hammond.pdf,173,yes,7563,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3715,../need renaming/october 2/Writing the Talking Cure - Jeffrey Berman;.pdf,338,yes,1844,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 3716,../need renaming/october 2/Yaroshevsky - A History of Psychology  .pdf,418,yes,21071,,done,0,NEW_TERMS_final_3716.csv,2026-12-03,multi-agent batch; QC ok
-3717,../need renaming/october 2/Young Klosko Reinventing Your Life - Engleza  .pdf,383,NO - needs OCR,74079,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3717,../need renaming/october 2/Young Klosko Reinventing Your Life - Engleza  .pdf,383,NO - needs OCR,74079,,skipped,0,,2026-12-08,"OCR English pass: self-help book (Reinventing Your Life), skipped per rules"
 3718,"../need renaming/october 2/Zero to One - Notes on Startups, or How to Build the Future - Peter Thiel & Blake Masters.pdf",200,yes,3122,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-3719,../need renaming/october 2/data8 - upload - 0252 - 184 - PTIFF - 00001414.tif.pdf,1414,NO - needs OCR,133279,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+3719,../need renaming/october 2/data8 - upload - 0252 - 184 - PTIFF - 00001414.tif.pdf,1414,NO - needs OCR,133279,index and contents (OCR),done,31,NEW_TERMS_final_3719.csv,2026-12-08,"OCR English pass: William James, Principles of Psychology (2 vols bound as one, 1414 scan pages); vol I contents and combined index; names mostly printed with initials only so thinkers omitted; pages are printed page numbers of vol I or II (see note per term)"
 3720,../need renaming/october 2/the behavior of organisms - b. f. skinner.pdf,476,yes,21362,,done,4,NEW_TERMS_final_3720.csv,2026-12-03,multi-agent batch; QC ok
 3721,../need renaming/october 2/استمارة التجربة السلوكية وسجل الأفكار — شريف (منسقة بدون تمرير أفقي).pdf,6,yes,143,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 3722,../need renaming/october 2/ورقة عمل إدارة الغضب المتدرجة — نرمين.pdf,9,yes,142,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -3197,11 +3197,11 @@
 4067,../OCTOBER/(Boss) Existential Foundations of Medicine and Psychology  .pdf,169,yes,1918,,done,3,NEW_TERMS_final_4067.csv,2026-12-03,multi-agent batch; QC ok
 4068,../OCTOBER/(Bulhan) Frantz Fanon and The Psychology of Oppression.pdf,314,yes,5231,,done,13,NEW_TERMS_final_4068.csv,2026-12-03,multi-agent batch; QC ok
 4069,"../OCTOBER/(Colin A. Ross (Auth.), Larry K. Michelson, Willia  .pdf",648,yes,71127,,done,80,NEW_TERMS_final_4069.csv,2026-12-03,multi-agent batch; QC ok
-4070,"../OCTOBER/(Consciousness Studies) Jonathan Shear, Francisco J. Varela (Editors) - The View From Within - First-Person Approaches To The Study of Consciousness (Consciousness Studies) - Imprint Academic (1999)  .pdf",322,NO - needs OCR,46523,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4070,"../OCTOBER/(Consciousness Studies) Jonathan Shear, Francisco J. Varela (Editors) - The View From Within - First-Person Approaches To The Study of Consciousness (Consciousness Studies) - Imprint Academic (1999)  .pdf",322,NO - needs OCR,46523,index,done,9,NEW_TERMS_final_4070.csv,2026-12-08,OCR English pass. First-person approaches to consciousness; index mostly already in master
 4071,../OCTOBER/(David L. Rennie) Person-Centred Counselling An E  .pdf,161,yes,460,,skipped,,,2026-12-02,dup of final (same bytes size): Person-Centred Counselling_An Experiential Approach.pdf
 4072,"../OCTOBER/(Durt, - Christoph - Fuchs, - Thomas - Tewes, - Christian) Embodiment, Enaction, and Culture PDF  .pdf",451,yes,16026,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4073,../OCTOBER/(INGLÉS) Göran Parment - 2026 - Metacognitive Therapy. Modern Approaches For Transdiagnostic Case Formulation and Treatment  .pdf,229,yes,2945,,done,12,NEW_TERMS_final_4073.csv,2026-12-03,multi-agent batch; QC ok
-4074,"../OCTOBER/(Jungian Psychology, Vol. 2) Tom Laughlin - Jungian Theory and Therapy - Panarion Press (1982).pdf",380,NO - needs OCR,18234,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4074,"../OCTOBER/(Jungian Psychology, Vol. 2) Tom Laughlin - Jungian Theory and Therapy - Panarion Press (1982).pdf",380,NO - needs OCR,18234,index + contents (OCR),done,27,NEW_TERMS_final_4074.csv,2026-12-08,OCR English pass; Laughlin Jungian Theory and Therapy; index A-P pages not OCR; printed page
 4075,../OCTOBER/(Mark Letteri) Heidegger and The Question of Psychology  .pdf,126,yes,2809,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4076,"../OCTOBER/(Mis)Understanding Freud with Lacan, Zizek, and Neuroscience.pdf",199,yes,3520,,done,2,NEW_TERMS_final_4076.csv,2026-12-03,multi-agent batch; QC ok
 4077,"../OCTOBER/(Palgrave Macmillan’s Critical Studies in Gender, Sexuality, and Culture) Robbie Duschinsky, Susan Walker (eds.) - Juliet Mitchell and the Lateral Axis_ Twenty-First-Century Psychoanalysis and Feminis  .pdf",289,yes,1638,,done,42,NEW_TERMS_final_4077.csv,2026-12-03,multi-agent batch; QC ok
@@ -3254,14 +3254,14 @@
 4124,../OCTOBER/429759640-How-to-Support-Mental-Health-at-Work.pdf,44,yes,148,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4125,../OCTOBER/45 Techniques Every Counselor Should Know - Bradley T. Erford.pdf,337,yes,5635,,done,5,NEW_TERMS_final_4125.csv,2026-12-03,multi-agent batch; QC ok
 4126,../OCTOBER/4566-trauma revised 2017V3.indd.pdf,406,yes,3931,,done,8,NEW_TERMS_final_4126.csv,2026-12-03,multi-agent batch; QC ok
-4127,../OCTOBER/5 Forces Destroying Your Relationship.pdf,207,NO - needs OCR,68816,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4127,../OCTOBER/5 Forces Destroying Your Relationship.pdf,207,NO - needs OCR,68816,,skipped,0,,2026-12-08,OCR English pass: relationship self-help booklet; skipped
 4128,../OCTOBER/50 Activities For Developing Emotional Intelligence.pdf,28,yes,575,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4129,"../OCTOBER/50 Concepts for a Critical Phenomenology - Weiss, Gail; Salamon, Gayle; Murphy, Ann V.pdf",384,yes,3414,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4130,../OCTOBER/50+ Art Therapy Exercises.pdf,62,yes,13105,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4131,../OCTOBER/51 Tips for Leadership Training - Bundle.pdf,127,yes,2620,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4132,../OCTOBER/54451 Txt.pdf,196,yes,2840,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4133,../OCTOBER/58849 text.pdf.pdf,291,yes,2103,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-4134,../OCTOBER/625328171-Series-in-Affective-Science-Richard-J-Davidson-Klaus-R-Scherer-H-Hill-Goldsmith-Handbook-of-Affective-Sciences-Oxford-University-Press-USA.pdf,1209,NO - needs OCR,116820,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4134,../OCTOBER/625328171-Series-in-Affective-Science-Richard-J-Davidson-Klaus-R-Scherer-H-Hill-Goldsmith-Handbook-of-Affective-Sciences-Oxford-University-Press-USA.pdf,1209,NO - needs OCR,116820,subject index,done,30,NEW_TERMS_final_4134.csv,2026-12-08,"OCR English pass: Handbook of Affective Sciences subject index (names given as initials, skipped)"
 4135,../OCTOBER/87473.pdf.pdf,318,yes,26240,,done,46,NEW_TERMS_final_4135.csv,2026-12-03,multi-agent batch; QC ok
 4136,../OCTOBER/9 smart habits of people with high emotional intelligence.pdf,116,yes,549,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4137,../OCTOBER/975925593-International-Handbook-of-Human-Response-to-Trauma-Plenum-Harold-Kudler-Auth-Arieh-Y-Shalev-Rachel-Yehuda-Springer-Series-on-Stress-and.pdf,477,yes,11921,,done,15,NEW_TERMS_final_4137.csv,2026-12-03,multi-agent batch; QC ok
@@ -3303,7 +3303,7 @@
 4173,../OCTOBER/A Perilous Calling - The Hazards of Psychotherapy Practice - Michael B. Sussman.pdf,1017,yes,6935,,done,0,NEW_TERMS_final_4173.csv,2026-12-03,multi-agent batch; QC ok
 4174,"../OCTOBER/A Practical Approach to Trauma - Dass-Brailsford, Priscilla.pdf",385,yes,2071,,done,6,NEW_TERMS_final_4174.csv,2026-12-03,multi-agent batch; QC ok
 4175,../OCTOBER/A Practitioner's Guide-American Psychological Association (2021) - Leslie S. Greenberg PHD - Changing Emotion With Emotion.pdf,379,yes,1390,,done,6,NEW_TERMS_final_4175.csv,2026-12-03,multi-agent batch; QC ok
-4176,../OCTOBER/A Primer of Jungian Psychology (Calvi... ( ).pdf,147,NO - needs OCR,21954,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4176,../OCTOBER/A Primer of Jungian Psychology (Calvi... ( ).pdf,147,NO - needs OCR,21954,index,done,17,NEW_TERMS_final_4176.csv,2026-12-08,OCR English pass; index
 4177,"../OCTOBER/A Process Model - Gendlin, Eugene; Parker, Robert A.;.pdf",305,yes,993,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4178,../OCTOBER/A Psychoanalyst on the Couch.pdf,108,yes,819,,done,6,NEW_TERMS_final_4178.csv,2026-12-03,multi-agent batch; QC ok
 4179,../OCTOBER/A Psychoanalytic Approach to Sexual Difference - Jennifer Yusin;.pdf,105,yes,4118,,done,10,NEW_TERMS_final_4179.csv,2026-12-03,multi-agent batch; QC ok
@@ -3326,7 +3326,7 @@
 4196,../OCTOBER/APPLIED REGRESSION ANALYSIS AND GENERALIZED LINEAR MODELS Fox 2008.pdf,103,yes,62786,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4197,../OCTOBER/APPTextbook of Hospital Psychiatry  .pdf,530,yes,13044,,skipped,,,2026-12-02,non-English text
 4198,../OCTOBER/Abstract Concepts and the Embodied Mind - Guy Dove;.pdf,281,yes,14367,,done,27,NEW_TERMS_final_4198.csv,2026-12-03,multi-agent batch; QC ok
-4199,../OCTOBER/Acceptance and Change in Couple Therapy  .pdf,298,NO - needs OCR,3313,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4199,../OCTOBER/Acceptance and Change in Couple Therapy  .pdf,298,NO - needs OCR,3313,index (OCR) and headings,done,17,NEW_TERMS_final_4199.csv,2026-12-08,OCR English pass: 17 new terms
 4200,../OCTOBER/Acceptance and Commitment Therapy Responses To Frequently Asked Questions - Dawn Johnson.pdf,197,yes,2295,,done,3,NEW_TERMS_final_4200.csv,2026-12-03,multi-agent batch; QC ok
 4201,../OCTOBER/Active Imagination Encounters With The Soul.pdf,266,yes,7257,,done,0,NEW_TERMS_final_4201.csv,2026-12-03,multi-agent batch; QC ok
 4202,../OCTOBER/Acts of meaning - Jerome Bruner.pdf,200,yes,6349,,done,3,NEW_TERMS_final_4202.csv,2026-12-03,multi-agent batch; QC ok
@@ -3392,7 +3392,7 @@
 4262,../OCTOBER/Anya Daly (Auth.) - Merleau-Ponty and The Ethics of Intersubjectivity-Palgrave Macmillan UK (2016) PDF  .pdf,325,yes,5148,,skipped,,,2026-12-03,Not psychology: philosophy (Merleau-Ponty phenomenology and ethics)
 4263,../OCTOBER/Applications of Good Psychiatric Management for Borderline Personality Disorder - Lois W. Choi-Kain;John G. Gunderson;.pdf,412,yes,3953,,skipped,,,2026-12-02,non-English text
 4264,"../OCTOBER/Applied Categorical and Count Data Analysis - Tu, Xin M., Tang, Wan, He, Hua.pdf",380,yes,2228,,skipped,,,2026-12-03,Not psychology: statistics-only textbook (categorical and count data analysis)
-4265,"../OCTOBER/Applied Multivariate Research - Lawrence Meyers, Glenn Gamst, A.J.Guarino.pdf",680,NO - needs OCR,75203,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4265,"../OCTOBER/Applied Multivariate Research - Lawrence Meyers, Glenn Gamst, A.J.Guarino.pdf",680,NO - needs OCR,75203,,skipped,0,,2026-12-08,"OCR English pass: pure multivariate statistics / research methods, skipped"
 4266,"../OCTOBER/Applied Narrative Psychology - Nigel Hunt - New, 2024 - Cambridge University Press - 9781009245319 - Anna's Archive  .pdf",197,yes,1368,index,done,8,NEW_TERMS_final_4266.csv,2026-12-03,Index; 8 new after dedupe vs log/master/outputs
 4267,../OCTOBER/Applied Psychology for Social Work - Second Edition - EWAN INGLEBY.pdf,145,yes,1483,index,done,10,NEW_TERMS_final_4267.csv,2026-12-03,"Index; short social-work psychology intro, 10 new after dedupe"
 4268,"../OCTOBER/Applied Social Psychology - Semin, G. R.; Fiedler, Klaus.pdf",505,yes,12537,index,done,43,NEW_TERMS_final_4268.csv,2026-12-03,Subject index; 43 new after dedupe; page numbers are printed pages
@@ -3590,7 +3590,7 @@
 4460,"../OCTOBER/Constructions and the Analytic Field - History, Scenes and Destiny - Domenico Chianese.pdf",249,yes,1633,,done,6,NEW_TERMS_final_4460.csv,2026-12-03,multi-agent batch; QC ok
 4461,"../OCTOBER/Contemporary Human Behavior Theory - A Critical Perspective For Social Work (Susan P. Robbins, Pranab Chatterjee, Edward R. Canda)  .pdf",510,yes,3561,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4462,"../OCTOBER/Contemporary Psychoanalysis in America - Leading Analysts Present Their Work - Cooper, Arnold M.pdf",800,yes,4169,,skipped,,,2026-12-02,non-English text
-4463,../OCTOBER/Contemporary approaches to Counselling and Psychotherapy.pdf,456,NO - needs OCR,64157,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4463,../OCTOBER/Contemporary approaches to Counselling and Psychotherapy.pdf,456,NO - needs OCR,64157,glossary and subject index (OCR),done,6,NEW_TERMS_final_4463.csv,2026-12-08,"OCR English pass: Burke, Contemporary Approaches to Psychotherapy and Counseling; index heavily covered by master"
 4464,../OCTOBER/Content and Consciousness Revisited- Carlos Muñoz-Suárez Felipe de Brigard Editors  .pdf,233,yes,2680,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4465,"../OCTOBER/Contexts of Being - the Intersubjective Foundations of Psychological Life - Stolorow, Robert D; Atwood, George E.pdf",162,yes,13654,,done,7,NEW_TERMS_final_4465.csv,2026-12-03,multi-agent batch; QC ok
 4466,"../OCTOBER/Continuing Bonds in Bereavement - New Directions for Research and Practice - Klass, Dennis (Editor).pdf",379,yes,3034,,done,3,NEW_TERMS_final_4466.csv,2026-12-03,multi-agent batch; QC ok
@@ -3624,7 +3624,7 @@
 4494,../OCTOBER/Cream and Black Vinyl Renaissance Presentation.pdf,159,yes,4007,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4495,"../OCTOBER/Creative Readings - Ogden, Thomas H.pdf",216,yes,722,,done,4,NEW_TERMS_final_4495.csv,2026-12-03,multi-agent batch; QC ok
 4496,../OCTOBER/CreativeFacilitation - Viv Mcmaster and Johnnie Moore.pdf,76,yes,4039,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-4497,"../OCTOBER/Creswell and Poth, 2018, Qualitative Inquiry 4th - Mr.Phi's e-Library - Page 1 - 646 | Flip PDF Online | PubHTML5.pdf",646,NO - needs OCR,171818,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4497,"../OCTOBER/Creswell and Poth, 2018, Qualitative Inquiry 4th - Mr.Phi's e-Library - Page 1 - 646 | Flip PDF Online | PubHTML5.pdf",646,NO - needs OCR,171818,,skipped,0,,2026-12-08,OCR English pass. Skipped: qualitative research methodology textbook (pure research methods)
 4498,../OCTOBER/Creswell's Research Design 6th Edition - mohamed ait mesaoud.pdf,16,yes,301,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4499,../OCTOBER/Crisis Integration With Acceptance and Commitment Therapy Theory and Practice.pdf,254,yes,3593,,done,6,NEW_TERMS_final_4499.csv,2026-12-03,multi-agent batch; QC ok
 4500,../OCTOBER/Crisis Intervention - Alan A. Cavaiola & Joseph E. Colford.pdf,574,yes,4615,,done,11,NEW_TERMS_final_4500.csv,2026-12-03,multi-agent batch; QC ok
@@ -3632,7 +3632,7 @@
 4502,../OCTOBER/Critical Perspectives ( ) - Personality Theories.pdf,720,yes,10110,,done,10,NEW_TERMS_final_4502.csv,2026-12-03,multi-agent batch; QC ok
 4503,../OCTOBER/Critical Realism for Psychologists; First Edition - David Pilgrim.pdf,229,yes,6174,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4504,../OCTOBER/Cross-Cultural Research Methods in Psychology - David Matsumoto and Fons J. R. van de Vijver (edt).pdf,406,yes,3357,,done,2,NEW_TERMS_final_4504.csv,2026-12-03,multi-agent batch; QC ok
-4505,../OCTOBER/Crucial Conversations PDF - Crucial Conversations Tools For Talking When Stakes Are High.pdf,92,NO - needs OCR,32709,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4505,../OCTOBER/Crucial Conversations PDF - Crucial Conversations Tools For Talking When Stakes Are High.pdf,92,NO - needs OCR,32709,,skipped,0,,2026-12-08,OCR English pass; non-psychology: business/self-help communication (Crucial Conversations)
 4506,../OCTOBER/Cultural and Social Justice Counseling- Farah A. Ibrahim Jianna R. Heuer  .pdf,280,yes,3280,,done,4,NEW_TERMS_final_4506.csv,2026-12-03,multi-agent batch; QC ok
 4507,../OCTOBER/Culture and Reflexivity in Systemic Psychotherapy  .pdf,105,yes,373,,done,3,NEW_TERMS_final_4507.csv,2026-12-03,multi-agent batch; QC ok
 4508,../OCTOBER/Current Approaches To Metaphor Analysis in Discourse PDF.pdf,389,yes,7552,,skipped,0,,2026-12-03,Linguistics/discourse analysis of metaphor; not psychology
@@ -3695,9 +3695,9 @@
 4565,../OCTOBER/Distinguishing Bipolar and Borderline Traits.pdf,10,yes,4679,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4566,../OCTOBER/Distress Tolerance Decision Tree.pdf,1,yes,97,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4567,../OCTOBER/Divorce Recovery Workbook Overview  .pdf,217,yes,4239,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-4568,../OCTOBER/DjVu Document.pdf,1145,NO - needs OCR,166515,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4568,../OCTOBER/DjVu Document.pdf,1145,NO - needs OCR,166515,,skipped,0,,2026-12-08,"OCR English pass: SAGE Handbook of Qualitative Research (research methods, not psychology); skipped"
 4569,../OCTOBER/Documentation Manual for Occupational Therapy - Crystal A. Gateley;.pdf,275,yes,4392,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-4570,../OCTOBER/Doing RET Albert Ellis in Action  .pdf,194,NO - needs OCR,80845,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4570,../OCTOBER/Doing RET Albert Ellis in Action  .pdf,194,NO - needs OCR,80845,index + contents,done,9,NEW_TERMS_final_4570.csv,2026-12-08,OCR English pass: Doing RET
 4571,../OCTOBER/Donald Meltzer - A Contemporary Introduction (Routledge Introductions To Contemporary Psychoanalysis)  .pdf,171,yes,4173,,done,12,NEW_TERMS_final_4571.csv,2026-12-03,multi-agent batch; QC ok
 4572,../OCTOBER/Donald Winnicott Memorial Lecture.pdf,41,yes,1407,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4573,"../OCTOBER/Dream & existence - Foucault, Michel.pdf",116,yes,4668,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -3715,7 +3715,7 @@
 4585,"../OCTOBER/Effective Treatments for PTSD, Third Edition - Forbes, David; Bisson, Jonathan I.; Monson, Candice M.pdf",579,yes,5519,,done,69,NEW_TERMS_final_4585.csv,2026-12-03,multi-agent batch; QC ok
 4586,../OCTOBER/Ego Psychology- Theory & Practice Insights  .pdf.crdownload,0,-,3569,,skipped,,,2026-12-02,not a PDF (epub/other); convert later
 4587,../OCTOBER/Ego Strength Assessment Inventory.pdf,5,yes,1536,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
-4588,../OCTOBER/Elementary Hydrostatics.pdf,797,NO - needs OCR,32691,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4588,../OCTOBER/Elementary Hydrostatics.pdf,797,NO - needs OCR,32691,,skipped,0,,2026-12-08,OCR English pass; skipped: physics (hydrostatics)
 4589,../OCTOBER/Elizabeth L. Auchincloss - The Psychoanalytic Model of The Mind-Amer Psychiatric Pub (2015) - 1677933330195 - 1677933776104  .pdf,333,yes,2765,,done,26,NEW_TERMS_final_4589.csv,2026-12-03,multi-agent batch; QC ok
 4590,"../OCTOBER/Embodiment and Cognitive Science - RAYMOND W.GIBBS, JR.pdf",347,yes,3183,,done,12,NEW_TERMS_final_4590.csv,2026-12-03,multi-agent batch; QC ok
 4591,"../OCTOBER/Emergency Psychiatry - Michael H. Allen, John M. Moore & Michelle B. Riba (eds.).pdf",217,yes,928,,done,5,NEW_TERMS_final_4591.csv,2026-12-03,multi-agent batch; QC ok
@@ -3741,7 +3741,7 @@
 4611,../OCTOBER/Emotional Maturity Scale Questionnaire.pdf,4,yes,926,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4612,../OCTOBER/Emotional Understanding in Psychoanalysis  .pdf.crdownload,0,-,4873,,skipped,,,2026-12-02,not a PDF (epub/other); convert later
 4613,../OCTOBER/Emotional intelligence for leaders - Margaret Haffenden.pdf,77,yes,2629,contents headings (EI for leaders),done,0,NEW_TERMS_final_4613.csv,2026-12-03,"zero new terms; leadership-oriented EI, only Goleman"
-4614,../OCTOBER/Emotions - James Hillman.pdf,272,NO - needs OCR,5873,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4614,../OCTOBER/Emotions - James Hillman.pdf,272,NO - needs OCR,5873,"headings (OCR, only partial sample pages available)",done,6,NEW_TERMS_final_4614.csv,2026-12-08,OCR English pass: 6 new terms
 4615,../OCTOBER/Emotions Value and Agency 1st edition by Christine Tappolet 0191089427 9780191089428 - Jessica Kelly.pdf,188,yes,1015,contents,skipped,,,2026-12-03,philosophy of emotion (Tappolet); not psychology
 4616,"../OCTOBER/Empathy Philosophical and Psychological Perspectives - Goldie, Peter.,Coplan, Amy.pdf",431,yes,2377,,done,11,NEW_TERMS_final_4616.csv,2026-12-03,multi-agent batch; QC ok
 4617,"../OCTOBER/Enaction - Stewart, John Robert,Gapenne, Olivier.,Di Paolo, Ezequiel A.pdf",483,yes,2098,,done,2,NEW_TERMS_final_4617.csv,2026-12-03,multi-agent batch; QC ok
@@ -3826,7 +3826,7 @@
 4696,"../OCTOBER/Foundations of Mental Health Counseling, 4th Edition - Artis J. Palmo, William J. Weikel, David P.Borsos (2011).pdf",508,yes,2022,,done,0,NEW_TERMS_final_4696.csv,2026-12-03,multi-agent batch; QC ok
 4697,"../OCTOBER/Foundations of behavioral research - Kerlinger, Fred N. (Fred Nichols), 1910.pdf",696,yes,32245,,done,2,NEW_TERMS_final_4697.csv,2026-12-03,multi-agent batch; QC ok
 4698,../OCTOBER/Fox 2016 PDF.pdf,817,yes,14071,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-4699,../OCTOBER/Free Statistics Textbook PDF Download.pdf,407,NO - needs OCR,61728,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4699,../OCTOBER/Free Statistics Textbook PDF Download.pdf,407,NO - needs OCR,61728,,skipped,0,,2026-12-08,"OCR English pass: pure statistics textbook, skipped"
 4700,../OCTOBER/Freud Teaches Psychotherapy 2nd Ed  .pdf,889,yes,2527,,done,0,NEW_TERMS_final_4700.csv,2026-12-03,multi-agent batch; QC ok
 4701,../OCTOBER/Freud and Object Relations Theory - Jill Savege Scharff.pdf,35,yes,710,,done,0,NEW_TERMS_final_4701.csv,2026-12-03,multi-agent batch; QC ok
 4702,../OCTOBER/From Instinct to Self - Selected Papers of W.R.D. Fairbairn Volume 1 - David E. Scharff.pdf,332,yes,8215,,done,3,NEW_TERMS_final_4702.csv,2026-12-03,multi-agent batch; QC ok
@@ -3846,7 +3846,7 @@
 4716,"../OCTOBER/Gaslighting - How to Recover from Narcissistic Abuse and Toxic Relationships - Chan, Diletta.pdf",103,yes,2416,,done,0,NEW_TERMS_final_4716.csv,2026-12-03,multi-agent batch; QC ok
 4717,"../OCTOBER/Gender and Psychology - Deconstructing Feminist Psychology - Burman, Erica(Editor).pdf",222,yes,3646,,done,2,NEW_TERMS_final_4717.csv,2026-12-03,multi-agent batch; QC ok
 4718,"../OCTOBER/Gender, Identifications, and Identities - Dialogues at the Edges - Frances Thomson-Salo.pdf",183,yes,2258,,done,8,NEW_TERMS_final_4718.csv,2026-12-03,multi-agent batch; QC ok
-4719,../OCTOBER/General Social Work Practice - An Empowering Approach  .pdf,516,NO - needs OCR,49356,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4719,../OCTOBER/General Social Work Practice - An Empowering Approach  .pdf,516,NO - needs OCR,49356,subject index (OCR),done,10,NEW_TERMS_final_4719.csv,2026-12-08,"OCR English pass: Miley et al, General Social Work Practice (empowering approach); social work text, only psychology-relevant items kept"
 4720,../OCTOBER/Generalized Anxiety Disorder - Advances in Research and Practice - Richard G. Heimberg.pdf,465,yes,2272,,done,2,NEW_TERMS_final_4720.csv,2026-12-03,multi-agent batch; QC ok
 4721,../OCTOBER/Generalized Linear Models - Ulf Olsson.pdf,243,yes,2024,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4722,"../OCTOBER/Gestalt Therapy - Perls, Frederick S. & Hefferline, Ralph & Goodman, Paul.pdf",595,yes,2278,,done,1,NEW_TERMS_final_4722.csv,2026-12-03,multi-agent batch; QC ok
@@ -3866,7 +3866,7 @@
 4736,../OCTOBER/Green’s Child and Adolescent Clinical Psychopharmacology - William M. Klykylo.pdf,426,yes,5678,,done,6,NEW_TERMS_final_4736.csv,2026-12-03,multi-agent batch; QC ok
 4737,../OCTOBER/Grieving Relentless Hope and Acceptance  .pdf,66,yes,854,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4738,../OCTOBER/Grotstein V2.indb.pdf,305,yes,1199,,done,8,NEW_TERMS_final_4738.csv,2026-12-03,multi-agent batch; QC ok
-4739,../OCTOBER/Group Counseling Strategies Overview  .pdf,62,NO - needs OCR,28681,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4739,../OCTOBER/Group Counseling Strategies Overview  .pdf,62,NO - needs OCR,28681,contents,done,6,NEW_TERMS_final_4739.csv,2026-12-08,"OCR English pass. Group counseling textbook excerpt (62 pages, contents only)"
 4740,../OCTOBER/Group Counseling Strategies and Skills 8th Edition - Jason Adams.pdf,179,yes,2653,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4741,../OCTOBER/Group Facilitation - John Heron.pdf,200,yes,11590,,done,5,NEW_TERMS_final_4741.csv,2026-12-03,multi-agent batch; QC ok
 4742,../OCTOBER/Groups A Counseling Specialty 7th Edition - Maria Stewart.pdf,183,yes,846,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -3969,7 +3969,7 @@
 4839,../OCTOBER/Interviewing For Qualitative Inquiry A Relational Approach 1st Edition Ruthellen Josselson Ebook Testbank Solutions Optimized Page Format.pdf,80,yes,1134,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 4840,"../OCTOBER/Interviewing for Qualitative Inquiry - Josselson, Ruthellen.pdf",226,yes,2378,,done,0,NEW_TERMS_final_4840.csv,2026-12-03,multi-agent batch; QC ok
 4841,../OCTOBER/Intolerance of Uncertainty.pdf,6,yes,453,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
-4842,"../OCTOBER/Introducing Qualitative Research in Psychology 4e - Willig, Carla;.pdf",256,NO - needs OCR,49828,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4842,"../OCTOBER/Introducing Qualitative Research in Psychology 4e - Willig, Carla;.pdf",256,NO - needs OCR,49828,index + contents (OCR),done,28,NEW_TERMS_final_4842.csv,2026-12-08,OCR English pass; Willig qualitative research in psychology; judged psychology methods (borderline); printed page
 4843,../OCTOBER/Introduction To Psychology Text.pdf,409,yes,11622,,done,0,NEW_TERMS_final_4843.csv,2026-12-03,multi-agent batch; QC ok
 4844,../OCTOBER/Introduction to Counseling - Michael S. Nystul.pdf,1067,yes,9506,,done,12,NEW_TERMS_final_4844.csv,2026-12-03,multi-agent batch; QC ok
 4845,../OCTOBER/Introduction to Functional Data Analysis.pdf,307,yes,7926,none,skipped,0,,2026-12-03,"statistics only (functional data analysis), not psychology"
@@ -3984,7 +3984,7 @@
 4854,"../OCTOBER/Isabel Clarke, Hazel Nicholls - Third Wave CBT Integration For Individuals and Teams - Comprehend, Cope and Connect (2017, Routledge)  .pdf",185,yes,6777,index,done,9,NEW_TERMS_final_4854.csv,2026-12-03,Clarke and Nicholls third wave CBT; local NHS services and acronyms dropped
 4855,../OCTOBER/Issues and Ethics in the Helping Professions 8th Edition Gerald Gerald Corey Corey - Ruth Phillips.pdf,197,yes,795,,skipped,0,,2026-12-03,Junk text: after front matter pages 12-197 are random unrelated Project Gutenberg text; no usable content
 4856,../OCTOBER/It Wasn't Your Fault - Beverly Engel.pdf,239,yes,1253,,skipped,0,,2026-12-03,"Self-help book for abuse survivors (no index, no glossary); not a scholarly psychology text"
-4857,../OCTOBER/J2P and P2J Ver 1 - Qualitative Research Design.pdf,184,NO - needs OCR,4262,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4857,../OCTOBER/J2P and P2J Ver 1 - Qualitative Research Design.pdf,184,NO - needs OCR,4262,,skipped,0,,2026-12-08,OCR English pass: qualitative research design (research methods); skipped
 4858,../OCTOBER/James Hillman-Re-Visioning Psychology-Harper & Row (1975).pdf,271,yes,20459,"index (subject and names, PDF pages 266-271; not caught by dump tool)",done,14,NEW_TERMS_final_4858.csv,2026-12-03,Hillman Re-Visioning Psychology; archetypal psychology terms
 4859,../OCTOBER/James Hollis - The Archetypal Imagination.pdf,156,yes,73951,index (PDF pages 150-152) plus contents,done,7,NEW_TERMS_final_4859.csv,2026-12-03,Hollis Archetypal Imagination; James Hollis already in log
 4860,"../OCTOBER/Jane E. Fisher, William T. O'Donohue - Practitioner's Guide To Evidence-Based Psychotherapy (2006) PDF  .pdf",760,yes,4890,index (PDF pages 751-760),done,37,NEW_TERMS_final_4860.csv,2026-12-03,"Fisher and ODonohue practitioner guide; mostly disorders and drugs already known, kept scales and techniques"
@@ -4064,7 +4064,7 @@
 4934,"../OCTOBER/Love Relations - Normality and Pathology - Kernberg, Otto F.pdf",222,yes,1048,index + contents headings,done,5,NEW_TERMS_final_4934.csv,2026-12-03,"Kernberg; OCR index garbled, initials only, terms from headings"
 4935,../OCTOBER/Love and Hate in Psychoanalysis.pdf,282,yes,29424,index,done,5,NEW_TERMS_final_4935.csv,2026-12-03,Gabbard; index mostly initials only
 4936,"../OCTOBER/Luciano L'Abate (Auth.) - Concreteness and Specificity in Clinical Psychology - Evaluations and Interventions (2015, Springer) (10.1007 - 978-3-319-13284-6) - Libgen - Li   .pdf",363,yes,7493,index + headings,done,0,NEW_TERMS_final_4936.csv,2026-12-03,All real terms already in Atlas; zero new
-4937,../OCTOBER/M.Johnson The body in the mind Univ. Chicago Press.pdf,268,NO - needs OCR,12719,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4937,../OCTOBER/M.Johnson The body in the mind Univ. Chicago Press.pdf,268,NO - needs OCR,12719,,skipped,0,,2026-12-08,"OCR English pass: Johnson Body in the Mind, philosophy/cognitive linguistics of meaning, not psychology proper"
 4938,../OCTOBER/MANAGING EMOTIONS IN POSITIVE WAYS - Ministry of Education.pdf,36,yes,1211,headings,skipped,0,,2026-12-03,"Classroom slide deck on managing emotions, 36 pages, no index or terms worth scanning; no files written"
 4939,../OCTOBER/MBSR Course Handbook Overview.pdf,11,yes,956,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4940,../OCTOBER/MOODJUICE - Shyness & Social Anxiety - Self-help Guide - ric engelhardt.pdf,21,yes,768,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -4073,13 +4073,13 @@
 4943,../OCTOBER/Making Sense of Adult ADHD Booklet.pdf,20,yes,571,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4944,../OCTOBER/Malingering in Psychiatric Injury Analysis  .pdf,931,yes,7932,index,done,71,NEW_TERMS_final_4944.csv,2026-12-03,Malingering forensic book; subject index; mostly tests and legal items; pages approximate
 4945,../OCTOBER/Man and His Symbols by C. G. Jung-Pages-1-50.pdf,58,yes,70606,headings,done,1,NEW_TERMS_final_4945.csv,2026-12-03,Man and His Symbols pages 1-50 only (Jung); no index; most terms already known
-4946,../OCTOBER/Man's Search For Meaning ( ).pdf,187,NO - needs OCR,6390,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4946,../OCTOBER/Man's Search For Meaning ( ).pdf,187,NO - needs OCR,6390,headings (OCR of Part Two and bibliography),done,9,NEW_TERMS_final_4946.csv,2026-12-08,OCR English pass; extra OCR pp 101-150
 4947,../OCTOBER/Managing Anger Workbook.pdf,24,yes,2069,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4948,../OCTOBER/Managing People for the First Time - Gaining Commitment and Improving Performance - Julie Lewthwaite (2007).pdf,355,yes,5127,contents,skipped,0,,2026-12-03,Not psychology: HR/management book (Managing People for the First Time)
 4949,"../OCTOBER/Managing Social Anxiety - A Cognitive–Behavioral Therapy Approach, Therapist Guide - Hope, Debra A.pdf",223,yes,3540,headings,done,6,NEW_TERMS_final_4949.csv,2026-12-03,Social anxiety CBT therapist guide; headings and appendix measures
 4950,../OCTOBER/Managing Social Anxiety- A Guide.pdf,13,yes,549,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 4951,../OCTOBER/Manual 2day Intensive Couples Therapy Level 1 Training  .pdf,77,yes,1937,headings,done,7,NEW_TERMS_final_4951.csv,2026-12-03,Couples therapy training slides (77 pages); headings; page numbers are PDF pages
-4952,../OCTOBER/Manual For Neo - Ffi.pdf,97,NO - needs OCR,20026,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+4952,../OCTOBER/Manual For Neo - Ffi.pdf,97,NO - needs OCR,20026,appendices only (test manual; terms already covered),done,0,NEW_TERMS_final_4952.csv,2026-12-08,"OCR English pass: 0 new terms; zero new, NEO PI-R manual already covered"
 4953,../OCTOBER/Maps of meaning| The Architecture of belief - Jordan B. Peterson.pdf,607,yes,5270,index,done,20,NEW_TERMS_final_4953.csv,2026-12-03,Peterson Maps of Meaning; index plus contents headings; surname-only cited authors dropped
 4954,"../OCTOBER/Margot Waddell - On Adolescence (2018, Routledge)  .pdf",301,yes,2101,,done,7,NEW_TERMS_final_4954.csv,2026-12-03,multi-agent batch; QC ok
 4955,"../OCTOBER/Marie-Louise Von Franz, Archetypal Symbols in Fairytales Vol 1.pdf",26,yes,20200,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -4177,8 +4177,8 @@
 5047,"../OCTOBER/Mindfulness-Based Cognitive Therapy - Woods, Susan L.;Rockman, Patricia.;Collins, Evan.;Segal, Zindel V.;.pdf",223,yes,3057,,done,12,NEW_TERMS_final_5047.csv,2026-12-03,multi-agent batch; QC ok
 5048,../OCTOBER/Mindfulness-Based Cognitive Therapy Overview.pdf,55,yes,2955,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5049,../OCTOBER/Mindfulness-Based Emotional Balance Workbook.pdf,218,yes,3679,,done,0,NEW_TERMS_final_5049.csv,2026-12-03,multi-agent batch; QC ok
-5050,"../OCTOBER/Mindfulness-Based Relapse Preve - Sarah Bowen, Neha Chawla, G. Al PDF  .pdf",202,NO - needs OCR,5373,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
-5051,"../OCTOBER/Mindfulness-Based Relapse Prevention for Addictive Behaviors - A Clinician's Guide - Sarah Bowen, Neha Chawla, G. Alan Marlatt PhD (2010).pdf",202,NO - needs OCR,5373,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5050,"../OCTOBER/Mindfulness-Based Relapse Preve - Sarah Bowen, Neha Chawla, G. Al PDF  .pdf",202,NO - needs OCR,5373,index + contents,done,5,NEW_TERMS_final_5050.csv,2026-12-08,OCR English pass: MBRP manual index
+5051,"../OCTOBER/Mindfulness-Based Relapse Prevention for Addictive Behaviors - A Clinician's Guide - Sarah Bowen, Neha Chawla, G. Alan Marlatt PhD (2010).pdf",202,NO - needs OCR,5373,index (OCR),done,6,NEW_TERMS_final_5051.csv,2026-12-08,"OCR English pass: Bowen, Chawla, Marlatt, Mindfulness-Based Relapse Prevention; most concepts already in master"
 5052,../OCTOBER/Mindfulness-Based Stress Reduction Activities Workbook.pdf,43,yes,648,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5053,../OCTOBER/Mindfulness-based and Cognitive-behavior Therapy for Anger-management - an Integrated Approach - Jeffrey R. Kelly.pdf,316,yes,3414,,done,0,NEW_TERMS_final_5053.csv,2026-12-03,multi-agent batch; QC ok
 5054,"../OCTOBER/Minding the Body - Lemma, Alessandra.pdf",211,yes,1007,,done,5,NEW_TERMS_final_5054.csv,2026-12-03,multi-agent batch; QC ok
@@ -4187,7 +4187,7 @@
 5057,../OCTOBER/Mirror Neurons and the Evolution of Brain and Language - Edited by Maxim I. Stamenov and Vittorio Gallese.pdf,401,yes,6330,,done,8,NEW_TERMS_final_5057.csv,2026-12-03,multi-agent batch; QC ok
 5058,../OCTOBER/Mistress of Her Own Thoughts - Ella Freeman Sharpe & the Practice of Psychoanalysis - M. J. Whelan.pdf,268,yes,16104,,done,2,NEW_TERMS_final_5058.csv,2026-12-03,multi-agent batch; QC ok
 5059,"../OCTOBER/Modern Data Science with R - Benjamin S. Baumer, Daniel T. Kaplan & Nicholas J. Horton.pdf",578,yes,12269,,skipped,,,2026-12-02,non-English text
-5060,../OCTOBER/Modern Man in Search of A Soul.pdf,294,NO - needs OCR,10153,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5060,../OCTOBER/Modern Man in Search of A Soul.pdf,294,NO - needs OCR,10153,headings,done,11,NEW_TERMS_final_5060.csv,2026-12-08,OCR English pass; Modern Man in Search of a Soul; contents essays; no index OCR; printed page
 5061,../OCTOBER/Modern Psychometrics; The Science of Psychological Assessment; 4 - Rust John.pdf,195,yes,5442,,done,3,NEW_TERMS_final_5061.csv,2026-12-03,multi-agent batch; QC ok
 5062,../OCTOBER/Modern Social Work Theory (5th ed.) - Malcolm Payne.pdf,596,yes,19070,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5063,../OCTOBER/Module 10 - Challenging Maladaptive Thoughts and Beliefs.pdf,7,yes,77,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -4198,7 +4198,7 @@
 5068,"../OCTOBER/Motivational Interviewing for Mental Health Clinicians - Frey, Jennifer;Hall, Ali;.pdf",344,yes,2502,,skipped,,,2026-12-02,non-English text
 5069,../OCTOBER/Multicultural Care - A Clinician's Guide to Cultural Competence (Psychologists in Independent Practice Books) - Lillian Comas-Díaz.pdf,248,yes,3122,,done,16,NEW_TERMS_final_5069.csv,2026-12-03,multi-agent batch; QC ok
 5070,"../OCTOBER/Multivariate Data Analysis - An introduction to Multivariate Analysis, Process Analytical Technology and Quality by Design - Kim Esbensen & Brad Swarbrick & Frank Westad.pdf",948,yes,24193,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-5071,../OCTOBER/Multivariate Data Analysis.pdf,758,NO - needs OCR,11173,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5071,../OCTOBER/Multivariate Data Analysis.pdf,758,NO - needs OCR,11173,,skipped,0,,2026-12-08,OCR English pass: Multivariate Data Analysis (statistics); skipped
 5072,../OCTOBER/Multivariate Statistical Inference and Applications.pdf,634,yes,3735,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5073,"../OCTOBER/Multivariate Statistics Made Simple - A Practical Approach - Sarma, K. V. S.pdf",259,yes,3358,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5074,../OCTOBER/Must Read Supply Chain and Logistics Management Made Easy.pdf,425,yes,9044,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -4209,7 +4209,7 @@
 5079,../OCTOBER/Narrative Theory and the Cognitive Sciences - David Herman.pdf,377,yes,6210,,done,1,NEW_TERMS_final_5079.csv,2026-12-03,multi-agent batch; QC ok
 5080,"../OCTOBER/Narrative Therapy - Madigan, Stephen;.pdf",239,yes,947,,done,9,NEW_TERMS_final_5080.csv,2026-12-03,multi-agent batch; QC ok
 5081,"../OCTOBER/Narrative means to therapeutic ends - White, Michael (Michael Kingsley).pdf",264,yes,19490,,done,5,NEW_TERMS_final_5081.csv,2026-12-03,multi-agent batch; QC ok
-5082,"../OCTOBER/Narratology Introduction To The Theroy of Narrative, Third Ediction  .pdf",249,NO - needs OCR,10311,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5082,"../OCTOBER/Narratology Introduction To The Theroy of Narrative, Third Ediction  .pdf",249,NO - needs OCR,10311,,skipped,0,,2026-12-08,"OCR English pass: Bal Narratology, literary theory, not psychology"
 5083,../OCTOBER/Navigating Narcissistic Relationships Workbook - Neil J. Lavender & Alan Cavaiola.pdf,191,yes,1060,,done,4,NEW_TERMS_final_5083.csv,2026-12-03,multi-agent batch; QC ok
 5084,"../OCTOBER/Neenan, Dryden PDF - REBT in A Nutshell.pdf",99,yes,287,,done,3,NEW_TERMS_final_5084.csv,2026-12-03,multi-agent batch; QC ok
 5085,../OCTOBER/Negativity in Psychoanalysis - Duane Rousselle;Mark Gerard Murphy;.pdf,243,yes,7072,,done,6,NEW_TERMS_final_5085.csv,2026-12-03,multi-agent batch; QC ok
@@ -4246,7 +4246,7 @@
 5116,../OCTOBER/Overview of Psychology's Theoretical Approaches.pdf,240,yes,1735,Glossary + Index,done,11,NEW_TERMS_final_5116.csv,2026-12-03,UK A-level style theoretical approaches textbook; mostly duplicates
 5117,../OCTOBER/Overview of Reality Therapy Concepts.pdf,176,yes,1315,Glossary + headings,done,10,NEW_TERMS_final_5117.csv,2026-12-03,Reality therapy; most terms already present
 5118,../OCTOBER/PART 1 (FACILITATING LEARNING) INTRODUCTION MODULE 1 METACOGNITION.pdf,33,yes,744,headings,done,6,NEW_TERMS_final_5118.csv,2026-12-03,33-page metacognition lecture slides (Philippine education course); page numbers are PDF slide numbers
-5119,../OCTOBER/PATTON 2015 Qualitative Research & Evaluation Methods.pdf,834,NO - needs OCR,317585,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5119,../OCTOBER/PATTON 2015 Qualitative Research & Evaluation Methods.pdf,834,NO - needs OCR,317585,,skipped,0,,2026-12-08,"OCR English pass; skipped: qualitative research methods, not psychology"
 5120,../OCTOBER/PCL-5 PTSD Checklist and Scoring Guide - Patty Cabrera.pdf,2,yes,49,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 5121,../OCTOBER/PDF Room - Identifying and Understanding The Narcissistic Personality.pdf,256,yes,7207,Index,done,40,NEW_TERMS_final_5121.csv,2026-12-03,Narcissistic personality; most already covered
 5122,"../OCTOBER/PDF generated by ""Newgen sugumar"" - C. V. Haldipur;James L. Knoll IV;Eric v. d. Luft;.pdf",325,yes,2856,Index,done,65,NEW_TERMS_final_5122.csv,2026-12-03,Philosophy of psychiatry and law; generic index words skipped
@@ -4315,7 +4315,7 @@
 5185,../OCTOBER/Probability and Statistical Inference; From Basic Principles to Advanced Models - Miltiadis C. Mavrakakis.pdf,444,yes,5797,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5186,../OCTOBER/Problem of the Puer Aeternus.pdf,303,yes,2993,,done,0,NEW_TERMS_final_5186.csv,2026-12-03,multi-agent batch; QC ok
 5187,../OCTOBER/Proceedings of the 7th Stress Workshop.pdf,246,yes,16015,,skipped,,,2026-12-02,non-English text
-5188,../OCTOBER/Projection and Re-Collection in Jungian Psychology.pdf,149,NO - needs OCR,26378,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5188,../OCTOBER/Projection and Re-Collection in Jungian Psychology.pdf,149,NO - needs OCR,26378,"index (OCR; OCR text is Personal Mythology by Feinstein and Krippner, not the filename title)",done,15,NEW_TERMS_final_5188.csv,2026-12-08,OCR English pass: 15 new terms
 5189,"../OCTOBER/Projection and re-collection in Jungian psychology - reflections of the soul - Franz, Marie-Luise von, 1915-1998.pdf",268,yes,12165,index,done,16,NEW_TERMS_final_5189.csv,2026-12-03,"Index (names+subjects), source_page printed; Jungian projection book (von Franz)"
 5190,../OCTOBER/Projective Identification; A Contemporary Introduction - Robert Waska.pdf,131,yes,4468,index,done,8,NEW_TERMS_final_5190.csv,2026-12-03,Index; Waska projective identification; Brunet/Casoni dropped as single mention
 5191,"../OCTOBER/Prolonged Exposure Therapy for PTSD - Emotional Processing of Traumatic Experiences - Foa, Edna B.pdf",196,yes,3417,headings,done,4,NEW_TERMS_final_5191.csv,2026-12-03,"No index; TOC + bold headings; printed pages (PE book, Foa)"
@@ -4361,9 +4361,9 @@
 5231,"../OCTOBER/Psychology of Attitudes - Alice H. Eagly, Shelly Chaiken.pdf",816,yes,36576,,done,7,NEW_TERMS_final_5231.csv,2026-12-03,multi-agent batch; QC ok
 5232,../OCTOBER/Psychometric Methods Theory into Practice - Larry R. Price.pdf,570,yes,15728,,done,0,NEW_TERMS_final_5232.csv,2026-12-03,multi-agent batch; QC ok
 5233,../OCTOBER/Psychoneuroscience- Bridging Mind and Brain  .pdf,378,yes,23426,,skipped,,,2026-12-02,non-English text
-5234,../OCTOBER/Psychopathology - Andrew Samuels.pdf,184,NO - needs OCR,22233,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5234,../OCTOBER/Psychopathology - Andrew Samuels.pdf,184,NO - needs OCR,22233,contents + index + contributors,done,18,NEW_TERMS_final_5234.csv,2026-12-08,OCR English pass: Jungian psychopathology papers; index names mostly initials only
 5235,"../OCTOBER/Psychopathology - Samuels, Andrew.pdf",371,yes,21543,,done,1,NEW_TERMS_final_5235.csv,2026-12-03,multi-agent batch; QC ok
-5236,../OCTOBER/Psychopathology Assessment for Social Workers  .pdf,62,NO - needs OCR,18130,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5236,../OCTOBER/Psychopathology Assessment for Social Workers  .pdf,62,NO - needs OCR,18130,contents (OCR),done,4,NEW_TERMS_final_5236.csv,2026-12-08,"OCR English pass: Gray, Psychopathology: Competency-Based Assessment Model for Social Workers; PDF has only 62 pages (front matter and ch.1 partial); DSM disorders already in log"
 5237,../OCTOBER/Psychopathology and Philosophy of Mind; What Mental Disorders Can Tell Us About Our Minds - Valentina Cardella.pdf,307,yes,5423,,done,6,NEW_TERMS_final_5237.csv,2026-12-03,multi-agent batch; QC ok
 5238,../OCTOBER/Psychopathology in the Genome and Neuroscience Era - Charles F. Zorumski & Eugene H. Rubin (eds.).pdf,254,yes,2969,,done,4,NEW_TERMS_final_5238.csv,2026-12-03,multi-agent batch; QC ok
 5239,../OCTOBER/Psychopathology of the Situation in Gestalt Therapy; A Field-oriented Approach - Margherita Spagnuolo Lobb.pdf,317,yes,4198,,done,13,NEW_TERMS_final_5239.csv,2026-12-03,multi-agent batch; QC ok
@@ -4410,9 +4410,9 @@
 5280,../OCTOBER/Rereading Freud Psychoanalysis Through Philosophy.pdf,241,yes,850,index,done,3,NEW_TERMS_final_5280.csv,2026-12-03,Subject index; mostly standard Freud terms already known
 5281,../OCTOBER/Resampling Methods For Dependent Data.pdf,382,yes,32799,index,skipped,0,,2026-12-03,"Skipped: pure mathematical statistics (bootstrap for time series), no psychology content"
 5282,../OCTOBER/Research Design and Methods - Kimberley A. Cox & Linda M. Crawford & John H. Hitchcock.pdf,517,yes,8124,index,skipped,0,,2026-12-03,"Skipped: general social-science research methods text (education/policy), no psychology-specific terms"
-5283,../OCTOBER/Research Methodology  .pdf,130,NO - needs OCR,5529,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5283,../OCTOBER/Research Methodology  .pdf,130,NO - needs OCR,5529,,skipped,0,,2026-12-08,OCR English pass. Skipped: general research methodology textbook (pure research methods)
 5284,../OCTOBER/Research Methodology - Herman Aguinis;.pdf,617,yes,10442,,done,4,NEW_TERMS_final_5284.csv,2026-12-03,multi-agent batch; QC ok
-5285,../OCTOBER/Research Methodology - Ranjit Kumar.pdf,655,NO - needs OCR,19865,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5285,../OCTOBER/Research Methodology - Ranjit Kumar.pdf,655,NO - needs OCR,19865,,skipped,0,,2026-12-08,OCR English pass; non-psychology: generic research methodology textbook
 5286,"../OCTOBER/Research Methods - Concepts and Connections - Passer, Michael;.pdf",1627,yes,61348,,done,1,NEW_TERMS_final_5286.csv,2026-12-03,multi-agent batch; QC ok
 5287,../OCTOBER/Research Methods and Statistics for Public and Nonprofit Administrators - Masami Nishishiba.pdf,393,yes,11964,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5288,../OCTOBER/Research Methods and Statistics.pdf,27,yes,281,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -4582,17 +4582,17 @@
 5452,"../OCTOBER/The Anatomy of A Couples Therapy Session The 50 Minute Hour in Eight Stages (Leavitt, Judith P) (Z-Library)  .pdf",210,yes,1747,,done,1,NEW_TERMS_final_5452.csv,2026-12-03,multi-agent batch; QC ok
 5453,"../OCTOBER/The Anger Management Workbook - Nay, W. Robert;.pdf",298,yes,4770,,done,0,NEW_TERMS_final_5453.csv,2026-12-03,multi-agent batch; QC ok
 5454,../OCTOBER/The Anger Workbook (Compassion Focused Therapy) - Russell Kolts.pdf,383,yes,2751,,done,1,NEW_TERMS_final_5454.csv,2026-12-03,multi-agent batch; QC ok
-5455,../OCTOBER/The Animus VOL 1 - KONICA MINOLTA bizhub PRO 1051.pdf,327,NO - needs OCR,61035,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5455,../OCTOBER/The Animus VOL 1 - KONICA MINOLTA bizhub PRO 1051.pdf,327,NO - needs OCR,61035,contents + foreword (no index in vol 1),done,2,NEW_TERMS_final_5455.csv,2026-12-08,"OCR English pass: Jungian animus; index is in volume 2, most concepts already present"
 5456,"../OCTOBER/The Anna Freud Tradition - Raphael-Leff, Joan,Malberg, Norka.pdf",449,yes,1103,,done,2,NEW_TERMS_final_5456.csv,2026-12-03,multi-agent batch; QC ok
 5457,"../OCTOBER/The Anti-Anxiety Program, Second Edition - Norton, Peter J.; Antony, Martin M.;.pdf",259,yes,2902,,done,1,NEW_TERMS_final_5457.csv,2026-12-03,multi-agent batch; QC ok
-5458,../OCTOBER/The Archetypal Imagination PDF - James Hollis.pdf,164,NO - needs OCR,19748,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5458,../OCTOBER/The Archetypal Imagination PDF - James Hollis.pdf,164,NO - needs OCR,19748,index,done,2,NEW_TERMS_final_5458.csv,2026-12-08,OCR English pass; index (names with full first names only)
 5459,"../OCTOBER/The Assertiveness Guide for Women - How to Communicate Your Needs, Set Healthy Boundaries, and Transform Your Relationships - Julie de Azevedo Hanks.pdf",221,yes,9075,,done,1,NEW_TERMS_final_5459.csv,2026-12-03,multi-agent batch; QC ok
 5460,../OCTOBER/The Astrological World of Jung’s 'Liber Novus' - Liz Greene.pdf,227,yes,14278,,done,0,NEW_TERMS_final_5460.csv,2026-12-03,multi-agent batch; QC ok
 5461,"../OCTOBER/The Attachment Theory Workbook - Powerful Tools to Promote Understanding, Increase Stability, and Build Lasting Relationships - Annie Chen LMFT.pdf",194,yes,1048,,done,0,NEW_TERMS_final_5461.csv,2026-12-03,multi-agent batch; QC ok
 5462,../OCTOBER/The Basics of Psychotherapy - Bruce E. Wampold.pdf,201,yes,932,,done,0,NEW_TERMS_final_5462.csv,2026-12-03,multi-agent batch; QC ok
 5463,../OCTOBER/The Basics of Psychotherapy An Introduction to Theory and Practice 2nd Ed 2nd Edition Bruce E Wampold - Ronald Davis.pdf,182,yes,715,,done,0,NEW_TERMS_final_5463.csv,2026-12-03,multi-agent batch; QC ok
 5464,"../OCTOBER/The Big Book Of Team Culture - Branislav Moga, Aleksandar Olic.pdf",231,yes,9580,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-5465,../OCTOBER/The Big Book of ACT Metephor  .pdf,262,NO - needs OCR,11586,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5465,../OCTOBER/The Big Book of ACT Metephor  .pdf,262,NO - needs OCR,11586,"headings and list of exercises (OCR, preview-limited)",done,9,NEW_TERMS_final_5465.csv,2026-12-08,OCR English pass: 9 new terms
 5466,"../OCTOBER/The Big Book of Conflict Resolution Games - Quick, Effective Activities to Improve Communication, Trust and Collaboration (Big Book Series) - Mary Scannell.pdf",240,yes,1755,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5467,../OCTOBER/The Bodily Roots of Experience in Psychotherapy (Ruella Frank)  .pdf,189,yes,3467,,done,9,NEW_TERMS_final_5467.csv,2026-12-03,multi-agent batch; QC ok
 5468,../OCTOBER/The Bodily Unconscious in Psychoanalytic Technique - Sebastian Leikert;.pdf,221,yes,4270,,done,12,NEW_TERMS_final_5468.csv,2026-12-03,multi-agent batch; QC ok
@@ -4638,7 +4638,7 @@
 5508,"../OCTOBER/The Facilitator's Toolkit- Tools, Techniques and Tips For Effective Facilitation.pdf",108,yes,540,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5509,../OCTOBER/The Feminist Philosophy Reader - Alison Bailey - Justin Phillip Jimenez.pdf,914,yes,13254,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5510,../OCTOBER/The Field Guide to Better Results - Scott D. Miller;Daryl Chow;Sam Malins;Mark A. Hubble;.pdf,275,yes,4156,,done,12,NEW_TERMS_final_5510.csv,2026-12-03,multi-agent batch; QC ok
-5511,../OCTOBER/The Five Dysfunctions of a Team.pdf,123,NO - needs OCR,10983,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5511,../OCTOBER/The Five Dysfunctions of a Team.pdf,123,NO - needs OCR,10983,,skipped,0,,2026-12-08,"OCR English pass: business/team leadership fable, not psychology, skipped"
 5512,../OCTOBER/The Flight into The Unconscious.pdf,47,yes,12871,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5513,../OCTOBER/The Generic Qualitative Approach to a Dissertation in the Social Sciences; A Step by Step Guide - Sandra Kostere.pdf,105,yes,1468,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5514,../OCTOBER/The Genogram Casebook - Monica McGoldrick.pdf,314,yes,4011,,done,3,NEW_TERMS_final_5514.csv,2026-12-03,multi-agent batch; QC ok
@@ -4663,7 +4663,7 @@
 5533,"../OCTOBER/The Library of Object Relations David E. Scharff, Jill Scharff - Object Relations Individual  .pdf",654,yes,8496,index,done,19,NEW_TERMS_final_5533.csv,2026-12-03,Scharff Object Relations Individual Therapy; index uses initials for people
 5534,../OCTOBER/The Life Cycle Completed (Extended Version) - Erik H. Erikson.pdf,112,yes,968,headings,done,14,NEW_TERMS_final_5534.csv,2026-12-03,Erikson Life Cycle Completed; headings/italics; page = PDF page; most Erikson terms already in Atlas
 5535,../OCTOBER/The Little ACT Workbook - An Introduction to Acceptance and Commitment Therapy - Michael Sinclair & Matthew Beadman.pdf,143,yes,2153,headings,done,9,NEW_TERMS_final_5535.csv,2026-12-03,Little ACT Workbook; headings; page = PDF page; most ACT metaphors already in Atlas
-5536,../OCTOBER/The Living Legacy of Trauma  .pdf,47,NO - needs OCR,11599,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5536,../OCTOBER/The Living Legacy of Trauma  .pdf,47,NO - needs OCR,11599,headings (OCR),done,10,NEW_TERMS_final_5536.csv,2026-12-08,"OCR English pass: Fisher, The Living Legacy of Trauma (47-page workbook); source_page = PDF page"
 5537,../OCTOBER/The Living Symbol.pdf,502,yes,53035,index,done,17,NEW_TERMS_final_5537.csv,2026-12-03,"Jungian case study; index of concepts, most already in Atlas"
 5538,../OCTOBER/The Logic of Sexuation - The Logic of Sexuation - Ellie Ragland-Sullivan.pdf,229,yes,1060,index,done,14,NEW_TERMS_final_5538.csv,2026-12-03,Lacanian logic of sexuation; Lacanian topology and Schreber terms
 5539,../OCTOBER/The Loss of Sadness (2007) Horwitz  .pdf,304,yes,3423,index,done,32,NEW_TERMS_final_5539.csv,2026-12-03,"Horwitz and Wakefield; history of depression, people and studies"
@@ -4735,7 +4735,7 @@
 5605,"../OCTOBER/The Therapeutic Use of Self - Counselling practice, research and supervision - Val Wosket.pdf",267,yes,880,Index,done,7,NEW_TERMS_final_5605.csv,2026-12-03,
 5606,../OCTOBER/The Transforming Power Of Affect - A Model For Accelerated Change - Diana Fosha.pdf,503,yes,7248,headings,done,13,NEW_TERMS_final_5606.csv,2026-12-03,index missing from PDF; terms from intro and chapter text
 5607,"../OCTOBER/The Treatment of Anxiety Disorders - Clinician Guides and Patient Manuals, Second Edition - Gavin Andrews, Mark Creamer, Rocco Crino, Caroline Hunt, Lisa Lampe and Andrew Page.pdf",624,yes,6064,Index,done,3,NEW_TERMS_final_5607.csv,2026-12-03,
-5608,../OCTOBER/The Two Million Year Old Self.pdf,163,NO - needs OCR,18761,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5608,../OCTOBER/The Two Million Year Old Self.pdf,163,NO - needs OCR,18761,index,done,22,NEW_TERMS_final_5608.csv,2026-12-08,OCR English pass. Stevens Jungian/ethology; index plus 9 extra OCR pages (150-158)
 5609,../OCTOBER/The Unapologetic Guide to Black Mental Health - Rheeda Walker.pdf,223,yes,2166,headings,done,2,NEW_TERMS_final_5609.csv,2026-12-03,no index; self-help style
 5610,../OCTOBER/The Undervalued Self - Elaine N. Aron.pdf,180,yes,945,headings,done,4,NEW_TERMS_final_5610.csv,2026-12-03,no index; self-help style
 5611,../OCTOBER/The Undiscovered Self.pdf,90,yes,11994,,skipped,,,2026-12-02,non-English text
@@ -4837,7 +4837,7 @@
 5707,../OCTOBER/Understanding Shame in Gestalt Therapy.pdf,24,yes,8195,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 5708,../OCTOBER/Understanding Social Anxiety Workbook - Elsa Marsh.pdf,28,yes,552,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
 5709,../OCTOBER/Understanding Your Anger Style - Tracee Kinjo.pdf,2,yes,102,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
-5710,../OCTOBER/Understanding and Facilitating Adult Learning - Stephen Brookfield.pdf,392,NO - needs OCR,39770,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5710,../OCTOBER/Understanding and Facilitating Adult Learning - Stephen Brookfield.pdf,392,NO - needs OCR,39770,,skipped,0,,2026-12-08,OCR English pass; non-psychology: adult education/learning (Brookfield)
 5711,../OCTOBER/Understanding and Treating Obsessive-Compulsive Disorder - A Cognitive-Behavioral Approach - Jonathan S. Abramowitz.pdf,409,yes,5107,,done,3,NEW_TERMS_final_5711.csv,2026-12-03,multi-agent batch; QC ok
 5712,"../OCTOBER/Understanding dreams - Mattoon, Mary Ann.pdf",276,yes,11237,,done,2,NEW_TERMS_final_5712.csv,2026-12-03,multi-agent batch; QC ok
 5713,../OCTOBER/Understanding the believability and erotic value of ‘heterosexual’ men in gay pornography - Mark Kiss.pdf,25,yes,2199,,skipped,,,2026-12-02,under 30 pages (leaflet/worksheet/article)
@@ -4860,7 +4860,7 @@
 5730,../OCTOBER/WSG Trailer.pdf,60,yes,4576,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
 5731,../OCTOBER/What Alive Means. T. H. Ogden.pdf,106,yes,2157,,done,0,NEW_TERMS_final_5731.csv,2026-12-03,multi-agent batch; QC ok
 5732,../OCTOBER/What Alive Means; Psychoanalytic Explorations - Thomas H. Ogden.pdf,135,yes,1403,,done,0,NEW_TERMS_final_5732.csv,2026-12-03,multi-agent batch; QC ok
-5733,../OCTOBER/What Computers Still Can't Do - Hubert L. Dreyfus.pdf,409,NO - needs OCR,31524,,skipped,,,2026-12-02,no text layer (scanned); needs OCR first
+5733,../OCTOBER/What Computers Still Can't Do - Hubert L. Dreyfus.pdf,409,NO - needs OCR,31524,,skipped,0,,2026-12-08,"OCR English pass: Dreyfus, What Computers Still Cant Do (philosophy/AI); skipped"
 5734,"../OCTOBER/When Psychological Problems Mask Medical Disorders, Second Edition - Morrison, James;.pdf",257,yes,3466,,done,1,NEW_TERMS_final_5734.csv,2026-12-03,multi-agent batch; QC ok
 5735,../OCTOBER/When the Body Speaks; A British-Italian Dialogue - Donald Campbell.pdf,313,yes,5745,,done,0,NEW_TERMS_final_5735.csv,2026-12-03,multi-agent batch; QC ok
 5736,"../OCTOBER/Winnicott and Kohut on Intersubjectivity and Complex Disorders - New Perspectives for Psychoanalysis, Psychotherapy and Psychiatry - Carlos Nemirovsky.pdf",163,yes,5229,,done,1,NEW_TERMS_final_5736.csv,2026-12-03,multi-agent batch; QC ok
@@ -5023,12 +5023,12 @@
 6120,../NOV 26/Health.pdf,82,yes,9034,,skipped,,,2026-12-08,Arabic text; needs a separate Arabic pass
 6121,../NOV 26/Hidden Scars Arabic  .pdf,52,yes,1142,,skipped,,,2026-12-08,Arabic text; needs a separate Arabic pass
 6122,"../NOV 26/His Needs, Her Needs- Marriage Insights  .pdf",163,yes,2448,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-6123,../NOV 26/I Almost Ruined My Marriage - Eno Jerry  .pdf,80,NO - needs OCR,13406,,skipped,,,2026-12-08,no text layer (scanned); needs OCR first
+6123,../NOV 26/I Almost Ruined My Marriage - Eno Jerry  .pdf,80,NO - needs OCR,13406,,skipped,0,,2026-12-08,"OCR English pass: Eno Jerry, I Almost Ruined My Marriage, Christian self-help memoir, not psychology"
 6124,../NOV 26/IASC MHPSS Minimum Service Package (Arabic)  .pdf,93,yes,14976,,skipped,,,2026-12-08,Arabic text; needs a separate Arabic pass
 6125,../NOV 26/ICD-11 Framework for Personality Disorders  .pdf,1020,yes,7808,,done,0,NEW_TERMS_final_6125.csv,2026-12-03,multi-agent batch; QC ok
 6126,../NOV 26/Intimacy-Building Questions for Couples  .pdf,3,yes,88,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
 6127,../NOV 26/Jane Greene and Anthony M. Grant. Solution Focused Coaching Managing People in A Complex World 2003. Momentum  .pdf,209,yes,1456,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
-6128,../NOV 26/Kahn - Plato and The Socratic Dialogue  .pdf,453,NO - needs OCR,20044,,skipped,,,2026-12-08,no text layer (scanned); needs OCR first
+6128,../NOV 26/Kahn - Plato and The Socratic Dialogue  .pdf,453,NO - needs OCR,20044,,skipped,0,,2026-12-08,"OCR English pass; skipped: philosophy (Plato, Socratic dialogue)"
 6129,../NOV 26/Keys For Men - Myles Munroe  .pdf,28,yes,293,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
 6130,../NOV 26/Keys to a Lasting Christian Marriage  .pdf,6,yes,671,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
 6131,../NOV 26/Keys to a Successful Marriage  .pdf,117,yes,700,,skipped,0,,2026-12-03,non-psychology / self-help (agent-judged)
@@ -6057,7 +6057,7 @@
 8001,"../psych encyclopedia/(APA Reference Books) Sheldon, Ph.D. Zedeck, Sheldon, Ph.D. Zedeck-APA Dictionary of Statistics and Research Methods-American Psychological Association (APA) (2013)   .pdf",448,yes,27340,headwords,done,90,NEW_TERMS_final_8001.csv,2026-12-08,"APA Dictionary of Statistics and Research Methods; OCR headword scan; generic statistics terms dropped, kept psychology-relevant research-methods, effects, biases, named tests"
 8002,"../psych encyclopedia/(Jon Roeckelein) Dictionary of Theories, Laws, and  .pdf",178,yes,799,headwords,done,71,NEW_TERMS_final_8002.csv,2026-12-08,"Dictionary of Theories, Laws, and Concepts in Psychology (Roeckelein); PDF is only an excerpt (entries A to Conflict); all-caps entry headwords; generic Theories-of X cross-reference headings dropped"
 8003,../psych encyclopedia/425 Key Terms for AP Psychology Test   .pdf,27,yes,529,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
-8004,../psych encyclopedia/A Dictionary of Psycholgy - James Drever   .pdf,324,NO - needs OCR,92327,,skipped,,,2026-12-08,no text layer (scanned); needs OCR first
+8004,../psych encyclopedia/A Dictionary of Psycholgy - James Drever   .pdf,324,NO - needs OCR,92327,headwords,done,188,NEW_TERMS_final_8004.csv,2026-12-08,"OCR English dictionary pass: Drever Dictionary of Psychology 1952, ~4000 headwords scanned; most already in master (earlier pass); 188 new; page = OCR page marker"
 8005,"../psych encyclopedia/A Lexicon of Psychology, Psychiatry and Psychoanalysis - (2015)   .pdf",490,yes,19887,,done,2,NEW_TERMS_final_8005.csv,2026-12-03,multi-agent batch; QC ok
 8006,"../psych encyclopedia/A Students Dictionary of Psychology and Neuroscience, 7th Edition (Hayes, Nicky, Stratton, Peter)   .pdf",435,yes,9781,,done,25,NEW_TERMS_final_8006.csv,2026-12-03,multi-agent batch; QC ok
 8007,../psych encyclopedia/APA College Dictionary of Psychology   .pdf,491,yes,30025,headwords,done,854,NEW_TERMS_final_8007.csv,2026-12-08,Headwords from OCR text (block-first-line parsing) + historical figures appendix; source_page = PDF page; atlas_check + slug/variant checks; generic/anatomy/stat items dropped
@@ -6081,11 +6081,11 @@
 8025,../psych encyclopedia/Oxford Dictionary of Psychology PDF  .pdf,3,yes,69,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
 8026,../psych encyclopedia/Personality Disorders and The Five Factor Model of Personality PDFDrive   .pdf,459,yes,8685,,done,12,NEW_TERMS_final_8026.csv,2026-12-03,multi-agent batch; QC ok
 8027,../psych encyclopedia/Psychology and Neuroscience Dictionary  .pdf,16,yes,3777,,skipped,,,2026-12-08,under 30 pages (leaflet/worksheet/article)
-8028,"../psych encyclopedia/Raymond J. Corsini - The Corsini Encyclopedia of Psychology and Behavioral Science, Volume 1 1 (John Wiley & Sons)   .pdf",572,NO - needs OCR,61258,,skipped,,,2026-12-08,no text layer (scanned); needs OCR first
+8028,"../psych encyclopedia/Raymond J. Corsini - The Corsini Encyclopedia of Psychology and Behavioral Science, Volume 1 1 (John Wiley & Sons)   .pdf",572,NO - needs OCR,61258,,pending,,,2026-12-08,English dictionary; full OCR pass 2026-12-08
 8029,../psych encyclopedia/Research Methods in Psychology- APA Handbook of   .pdf,748,yes,35999,,done,1,NEW_TERMS_final_8029.csv,2026-12-03,multi-agent batch; QC ok
 8030,../psych encyclopedia/Techniques of Psychotherapy  .pdf,,,11862,,skipped,,,2026-12-08,dup of an earlier queue file (same name and size)
 8031,../psych encyclopedia/Textbook of Personality Disorders   .pdf,618,yes,4987,,done,26,NEW_TERMS_final_8031.csv,2026-12-03,multi-agent batch; QC ok
 8032,"../psych encyclopedia/The Encyclopedia of Phobias, Fears, and Anxieties  .pdf",643,yes,5244,,done,397,NEW_TERMS_final_8032.csv,2026-12-03,multi-agent batch; QC ok
-8033,../psych encyclopedia/The Penguin Dictionary of Psychology   .pdf,320,NO - needs OCR,47428,,skipped,,,2026-12-08,no text layer (scanned); needs OCR first
+8033,../psych encyclopedia/The Penguin Dictionary of Psychology   .pdf,320,NO - needs OCR,47428,headwords,done,147,NEW_TERMS_final_8033.csv,2026-12-08,"OCR English dictionary pass: 3,896 headwords extracted, 147 new psychology terms after dedupe (old 1947 Drever dictionary, mostly physiology/psychophysics headwords dropped)"
 8034,../psych encyclopedia/The SAGE Encyclopedia of   -Theory Counseling Psychotherapy- .pdf,616,yes,2411,,done,39,NEW_TERMS_final_8034.csv,2026-12-03,multi-agent batch; QC ok
 8035,../psych encyclopedia/encyclopedia of The History of Psychological Theories .pdf,1254,yes,13951,,done,7,NEW_TERMS_final_8035.csv,2026-12-03,multi-agent batch; QC ok
