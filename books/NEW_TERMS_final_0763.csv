@@ -1,0 +1,9 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Inhibitory Control Training,تثبيط التدريب,tec-inhibitory-control-training,عربي فقط,technique,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,208,English translated; source is PDF page 208; heading literally printed as تثبيط التدريب; surrounding text specifies inhibition training
+2,Memory Destabilization,زعزعة استقرار الذّكريات,con-memory-destabilization,عربي فقط,concept,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,216,English translated; source is PDF page 216
+3,Memory Erasure,محو الذّكريات,con-memory-erasure,عربي فقط,concept,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,214,English translated; source is PDF page 214
+4,Model-Based Reinforcement Learning,التّعلّم المعزّز القائم على النماذج,con-model-based-reinforcement-learning,عربي فقط,concept,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,6,English translated; source is PDF page 6
+5,Model-Free Reinforcement Learning,التّعلّم المعزّز الخالي من النّماذج,con-model-free-reinforcement-learning,عربي فقط,concept,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,6,English translated; source is PDF page 6
+6,Oculomotor Delayed Response Task,مهمّة الاستجابة المتأخّرة لمحرّك العين,ins-oculomotor-delayed-response-task,عربي فقط,instrument,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,10,English translated; source is PDF page 10; named task in list of illustrations
+7,Two-Step Learning Task,مهمّة التعلّم ذات الخطوتين,ins-two-step-learning-task,عربي فقط,instrument,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,9,English translated; source is PDF page 9; named task in list of illustrations
+8,Working Memory Training,تدريب الذاكرة العاملة,tec-working-memory-training,عربي فقط,technique,psychology,كتاب صعوبة التخلص من العادات راسل أ. بولدراك,208,English translated; source is PDF page 208

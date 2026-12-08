@@ -1,0 +1,5 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Comprehensive Sleep Disorders Questionnaire,استخبار اضطرابات النوم الشامل,ins-comprehensive-sleep-disorders-questionnaire,عربي فقط,instrument,psychiatry,"النوم_المشكلات, التشخيص, العلاج",7,English translated. Questionnaire explicitly named in contents; locally presented sleep assessment.
+2,Hypnic Jerks,قفزات النوم,con-hypnic-jerks,عربي فقط,concept,psychiatry,"النوم_المشكلات, التشخيص, العلاج",6,English translated.
+3,Sleep Bruxism,الجز على الأسنان أثناء النوم,dis-sleep-bruxism,عربي فقط,disorder,psychiatry,"النوم_المشكلات, التشخيص, العلاج",7,English translated.
+4,Sleep-Related Rhythmic Movement Disorder,أرجحة الرأس أثناء النوم,dis-sleep-related-rhythmic-movement-disorder,عربي فقط,disorder,psychiatry,"النوم_المشكلات, التشخيص, العلاج",7,English translated. Sleep-related head rocking; narrower than the logged umbrella Sleep-Related Movement Disorders.

@@ -1,0 +1,5 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Adjustment Control Scale,مقياس ضبط التوافق,ins-adjustment-control-scale,عربي فقط,instrument,psychology,قياس الشخصية_محمد شحادة ربيع,532,English translated; subscale of the Riyadh-Minnesota inventory
+2,Intolerance Scale,مقياس التعصب,ins-intolerance-scale,عربي فقط,instrument,psychology,قياس الشخصية_محمد شحادة ربيع,532,English translated; prejudice subscale of the Riyadh-Minnesota inventory
+3,Revised UCLA Loneliness Scale,اختبار الشعور بالوحدة,ins-revised-ucla-loneliness-scale,عربي + إنجليزي,instrument,psychology,قياس الشخصية_محمد شحادة ربيع,604,
+4,Riyadh-Minnesota Personality Inventory,اختبار الرياض مينيسوتا للشخصية,ins-riyadh-minnesota-personality-inventory,عربي فقط,instrument,psychology,قياس الشخصية_محمد شحادة ربيع,542,English translated; Saudi adaptation of the MMPI

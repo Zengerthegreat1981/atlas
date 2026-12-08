@@ -1,0 +1,11 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Body and Health Questionnaire,استبيان الجسد والصحة,ins-body-and-health-questionnaire,عربي فقط,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,401,"English translated; Heller and Rief, 1997, somatoform cognitions"
+2,Dissociative Scale,مقياس التفكك,ins-dissociative-scale,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,371,"Book prints Dissociative Scale; Dornbusch, Bischoff and Straube, 2004, 37 items"
+3,Hamburg Pain Adjective List,قائمة هامبورغ لصفات الألم,ins-hamburg-pain-adjective-list,عربي فقط,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,417,English translated; Hamburger Schmerzadjektivliste
+4,Illness Attitude Scale,مقياس الاتجاهات المرضية,ins-illness-attitude-scale,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,401,Printed English
+5,International Scales for Hypochondria,المقاييس العالمية للمراق,ins-international-scales-for-hypochondria,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,401,Printed English; Hiller and Rief bundle of the Whiteley Index and the Illness Attitude Scale
+6,Pain Perception Scale,مقياس الإحساس بالألم,ins-pain-perception-scale,عربي فقط,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,417,"English translated; Geissner SES, 1992"
+7,Scale for the Assessment of Illness Behavior,مقياس تقييم سلوك المرض,ins-scale-for-the-assessment-of-illness-behavior,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,402,"Printed English; Rief and colleagues, 2003"
+8,Screening for Somatoform Symptoms,أداة فرز للاضطرابات جسدية الشكل,ins-screening-for-somatoform-symptoms,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,401,"Book prints Screening for Somatoform; Rief, Hiller and Heuser SOMS"
+9,Somatic Dissociation Questionnaire,استخبار التفكك الجسدي,ins-somatic-dissociation-questionnaire,عربي + إنجليزي,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,371,Printed English; Nijenhuis SDQ-20 discussed in the same section
+10,Tubingen Pain Behavior Scale,مقياس توبنغن لسلوك الألم,ins-tubingen-pain-behavior-scale,عربي فقط,instrument,psychiatry,التشخيص النفسي الإكلينيكي الجزء 2  ,423,"English translated; Flor, 1991"

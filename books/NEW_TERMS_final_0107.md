@@ -10,7 +10,6 @@ Terms: 16
 | 4 | Burning Bridges and Building New Ones | إحراق الجسور وبناء أخرى جديدة | tec-burning-bridges-building-new-ones | technique | psychology | عربي + إنجليزي | 10 |
 | 5 | Changing Body Chemistry | التغيير في كيمياء الجسم | tec-changing-body-chemistry | technique | psychology | عربي فقط | 10 |
 | 6 | Coping Ahead | التعامل المسبق | tec-coping-ahead | technique | psychology | عربي فقط | 13 |
-| 7 | Effectiveness (Mindfulness Skill) | التأثير | tec-effectiveness-mindfulness-skill | technique | psychology | عربي فقط | 11 |
 | 8 | Half-Smiling and Willing Hands | نصف الابتسامة والأيادي الهادئة | tec-half-smiling-willing-hands | technique | psychology | عربي + إنجليزي | 420 |
 | 9 | Mindfulness of Current Thoughts | اليقظة الذهنية بالأفكار الحالية | tec-mindfulness-of-current-thoughts | technique | psychology | عربي + إنجليزي | 421 |
 | 10 | Nightmare Protocol | دليل التعامل مع الكوابيس | tec-nightmare-protocol | technique | psychology | عربي + إنجليزي | 13 |

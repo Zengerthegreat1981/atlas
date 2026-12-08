@@ -1,0 +1,13 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,American Sign Language,لغة الإشارة الأمريكية,tec-american-sign-language,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),103,Glossary headword
+2,Augmentative and Alternative Communication,التواصل المعزز والبديل,tec-augmentative-alternative-communication,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),104,Glossary headword
+3,British Sign Language,لغة الإشارة البريطانية,tec-british-sign-language,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),104,Glossary headword
+4,Classic Autism,التوحد الكلاسيكي,dis-classic-autism,عربي + إنجليزي,disorder,psychiatry,التوحد و اضطرابات التواصل 3 (2),105,Glossary headword
+5,Delayed Echolalia,المصاداة المتأخرة,con-delayed-echolalia,عربي + إنجليزي,concept,psychology,التوحد و اضطرابات التواصل 3 (2),105,Glossary headword
+6,Hypersensitivity,الحساسية الزائدة,con-hypersensitivity,عربي + إنجليزي,concept,psychology,التوحد و اضطرابات التواصل 3 (2),108,Glossary headword; sensory
+7,Hyposensitivity,نقص الحساسية,con-hyposensitivity,عربي + إنجليزي,concept,psychology,التوحد و اضطرابات التواصل 3 (2),108,Glossary headword; sensory
+8,Makaton Sign Language,لغة ماكاتون الإشارية,tec-makaton-sign-language,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),109,Glossary headword
+9,Motor Apraxia,الأبراكسيا الحركية,dis-motor-apraxia,عربي + إنجليزي,disorder,psychiatry,التوحد و اضطرابات التواصل 3 (2),110,Glossary headword
+10,Speech and Language Delay,التأخر النطقي واللغوي,dis-speech-language-delay,عربي + إنجليزي,disorder,psychiatry,التوحد و اضطرابات التواصل 3 (2),114,Glossary headword
+11,Visual Schedule,الجدول البصري,tec-visual-schedule,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),115,Glossary headword
+12,Work Systems,أنظمة العمل,tec-work-systems,عربي + إنجليزي,technique,psychology,التوحد و اضطرابات التواصل 3 (2),115,Glossary headword; TEACCH work systems

@@ -1,0 +1,5 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Butcher Treatment Planning Inventory Symptom Monitoring Form,شكل مراقبة الأعراض,ins-butcher-symptom-monitoring-form,عربي + إنجليزي,instrument,psychiatry,التخطيط للعلاج النفسي0 - 2011,387,English printed Symptom Monitoring Form; short form of the BTPI
+2,General Pathology Composite,المركب المرضي العام,ins-general-pathology-composite,عربي + إنجليزي,instrument,psychiatry,التخطيط للعلاج النفسي0 - 2011,388,BTPI composite; English printed
+3,Minnesota Treatment Assessment Project,مشروع مينيسوتا لتقييم العلاج النفسي,stu-minnesota-treatment-assessment-project,عربي فقط,study,psychiatry,التخطيط للعلاج النفسي0 - 2011,389,English translated; appendix name for the BTPI field project
+4,Treatment Difficulty Composite,مركب صعوبة العلاج,ins-treatment-difficulty-composite,عربي + إنجليزي,instrument,psychiatry,التخطيط للعلاج النفسي0 - 2011,388,BTPI composite; English printed

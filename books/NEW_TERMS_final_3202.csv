@@ -1,0 +1,13 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Attia Mahmoud Hana,عطية محمود هنا,thk-attia-mahmoud-hana,عربي فقط,thinker,psychology,اختبار الشخصية المتعدد اﻻوجه,9,English transliterated; co-adapter of the Arabic MMPI
+2,Authority Conflict,صراع السلطة,ins-authority-conflict,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,6,English translated; Wiggins content scale
+3,Carelessness Scale,مقياس الإهمال,ins-carelessness-scale,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,5,English translated; MMPI validity scale in the TOC
+4,Dissimulation Scale,مقياس المحاكاة,ins-dissimulation-scale,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,5,English translated; MMPI Ds scale
+5,F-K Index,مؤشر ف-ك,ins-fk-index,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,5,English translated; MMPI validity index in the manual TOC
+6,Louis Kamel Melika,لويس كامل مليكة,thk-louis-kamel-melika,عربي فقط,thinker,psychology,اختبار الشخصية المتعدد اﻻوجه,1,English transliterated; author of the Arabic MMPI manual
+7,Manifest Hostility,العدائية الظاهرة,ins-manifest-hostility,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,7,English translated; Wiggins content scale
+8,Mohamed Emad El-Din Ismail,محمد عماد الدين اسماعيل,thk-mohamed-emad-el-din-ismail,عربي فقط,thinker,psychology,اختبار الشخصية المتعدد اﻻوجه,9,English transliterated; co-adapter of the Arabic MMPI
+9,Poor Health,ضعف الصحة,ins-poor-health,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,7,English translated; Wiggins content scale
+10,Religious Fundamentalism,الأصولية الدينية,ins-religious-fundamentalism,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,6,English translated; Wiggins content scale
+11,Social Maladjustment,التوافق الاجتماعي اللاسوي,ins-social-maladjustment,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,6,English translated; Wiggins content scale
+12,Test-Retest Index,مؤشر الاختبار وإعادة الاختبار,ins-test-retest-index,عربي فقط,instrument,psychology,اختبار الشخصية المتعدد اﻻوجه,5,English translated; MMPI TR index

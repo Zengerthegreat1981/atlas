@@ -1,0 +1,11 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Beck Rorschach System,بروتوكول بيك للرورشاخ,ins-beck-rorschach-system,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,717,Scoring system named in the Rorschach entry
+2,Cornell Index,اختبار كورنيل,ins-cornell-index,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,713,101-item Weider screen; book also titles it a psychosomatic Cornell test. Distinct from Cornell Medical Index
+3,Full-Range Picture Vocabulary Test,اختبار المفردات-الصور الشامل,ins-full-range-picture-vocabulary-test,عربي + إنجليزي,instrument,psychology,علم النفس العيادي_محمود ياسين,705,Sundberg and Tyler list; book prints the English name
+4,Guilford-Martin GAMIN Inventory,قائمة جيلفورد-مارتن GAMIN,ins-guilford-martin-gamin-inventory,عربي + إنجليزي,instrument,psychology,علم النفس العيادي_محمود ياسين,646,Second Guilford-Martin inventory; book cites STDCR and GAMIN together
+5,Guilford-Martin STDCR Inventory,قائمة جيلفورد-مارتن STDCR,ins-guilford-martin-stdcr-inventory,عربي + إنجليزي,instrument,psychology,علم النفس العيادي_محمود ياسين,645,English name standard; book prints Joy P. Guilford and Howard Martin and STDCR
+6,Hanfmann-Kasanin Concept Formation Test,اختبار هنفمان وكازانين لتكوين المفهوم,ins-hanfmann-kasanin-concept-formation-test,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,707,Book also calls it the Vygotsky concept-formation test; same instrument
+7,Hospital Adjustment Scale,مقياس التوافق بالمستشفى,ins-hospital-adjustment-scale,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,721,Book prints Hospital Adjustment Scale (HAS)
+8,Kent Emergency Scales,مجموعات كنت للمقاييس للطوارئ,ins-kent-emergency-scales,عربي + إنجليزي,instrument,psychology,علم النفس العيادي_محمود ياسين,705,Book prints Kent Series of Emergency Scales (Kent E-G-Y)
+9,Klopfer Rorschach System,بروتوكول كلوبفر للرورشاخ,ins-klopfer-rorschach-system,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,717,Scoring system named in the Rorschach entry
+10,Weigl Color-Form Sorting Test,اختبار ويجل لفرز اللون والشكل,ins-weigl-color-form-sorting-test,عربي + إنجليزي,instrument,psychiatry,علم النفس العيادي_محمود ياسين,708,Named inside the Goldstein-Scheerer entry as a standalone sort

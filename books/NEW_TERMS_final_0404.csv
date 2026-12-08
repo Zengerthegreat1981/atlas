@@ -1,0 +1,13 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Behavioral Insights,الرؤى السلوكية,con-behavioral-insights,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),136,English translated
+2,Behavioural Insights Team,فريق الرؤى السلوكية,org-behavioural-insights-team,عربي فقط,organization,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),136,English translated
+3,Compromise Effect,تأثير الحل الوسط,con-compromise-effect,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),134,English translated
+4,Dark Patterns,الأنماط المظلمة,con-dark-patterns,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),134,English translated
+5,Default Option,الخيار التلقائي,con-default-option,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),135,English translated
+6,EAST Framework,إيست,tec-east-framework,عربي + إنجليزي,technique,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),134,Book prints EAST
+7,Framing,التأطير,con-framing,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),134,English translated; distinct from reframing
+8,Nudge,الدفع,tec-nudge,عربي فقط,technique,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),135,English translated
+9,Omission Bias,انحياز الإغفال,con-omission-bias,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),133,English translated
+10,Sludge,التثبيط,con-sludge,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),135,English translated; friction used as a dark pattern
+11,Social Norms,المعايير الاجتماعية,con-social-norms,عربي فقط,concept,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),136,English translated
+12,Temptation Bundling,ربط المغريات,tec-temptation-bundling,عربي فقط,technique,psychology,الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2),136,English translated
