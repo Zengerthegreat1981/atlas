@@ -6022,23 +6022,23 @@
 7119,../NOV 26/⁨13 أمرا لا يفعله الأشخاص الأقوياء ذهنيا⁩  .pdf,271,yes,7248,headings,done,0,NEW_TERMS_final_7119.csv,2026-12-08,Arabic pass; partial OCR; Mental-strength self-help; contents and available ending reviewed; mental strength duplicates Mental Toughness; no new terms.
 7120,../NOV 26/⁨673829687 الإرشاد الزواجي دليل المتدرب الاصدار السابع⁩  .pdf,74,yes,4489,headings,done,2,NEW_TERMS_final_7120.csv,2026-12-08,Arabic pass; partial OCR; Family and marital counselling manual; contents and section headings checked; distinct fuzzy hits manually retained.
 7121,../NOV 26/⁨الاحتراق النفسي⁩  .pdf,117,yes,3043,headings; scales,done,1,NEW_TERMS_final_7121.csv,2026-12-08,Arabic pass; partial OCR; Burnout and coping monograph; contents and available final measurement section checked; Vitaliano revised checklist retained.
-7122,../NOV 26/⁨الاكتئاب للمبتدئين لورا ال سميث⁩  .pdf,605,yes,12691,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7123,../NOV 26/⁨الدعم النفسي⁩  .pdf,42,yes,3359,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7124,../NOV 26/⁨الدماغ وكيف يطور بنيته و أداءه نورمان دويدج⁩  .pdf,234,yes,3319,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7122,../NOV 26/⁨الاكتئاب للمبتدئين لورا ال سميث⁩  .pdf,605,yes,12691,"resources list (recommended books, orgs); mid-book not OCRd",done,10,NEW_TERMS_final_7122.csv,2026-12-08,Arabic pass: depression self-help; only contents/resources OCRd
+7123,../NOV 26/⁨الدعم النفسي⁩  .pdf,42,yes,3359,full text (IASC M&E framework),done,4,NEW_TERMS_final_7123.csv,2026-12-08,Arabic pass: MHPSS framework
+7124,../NOV 26/⁨الدماغ وكيف يطور بنيته و أداءه نورمان دويدج⁩  .pdf,234,yes,3319,prologue + notes,done,5,NEW_TERMS_final_7124.csv,2026-12-08,Arabic pass: popular neuroplasticity book
 7125,../NOV 26/⁨العلاج المخطط خطوة بخطوة⁩  .pdf,18,yes,704,contents/technique and mode names,done,3,NEW_TERMS_final_7125.csv,2026-12-08,Arabic pass; most terms already in master
-7126,../NOV 26/⁨القوة الخفية للمشاعر - ميلاني دين⁩  .pdf,233,yes,1863,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7127,../NOV 26/⁨الكتاب الصغير في علم النفس⁩  .pdf,89,yes,3033,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7128,../NOV 26/⁨المحاضرة 7 ادارة الوقت وتحديد الأولويات⁩  .pdf,44,yes,2102,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7129,../NOV 26/⁨أختصر - أصنع تأثيراً أكبر بكلام أقل⁩  .pdf,252,yes,4886,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7130,../NOV 26/⁨تستطيع شفاء قلبك لويز هاي و ديفيد كيسلر ⁩  .pdf,361,yes,1726,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7131,../NOV 26/⁨ربما عليك أن تكلم أحد - لوري غوتليب - (WeLib⁩.org)   .pdf,362,yes,1739,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7132,../NOV 26/⁨صياغة الحالة د⁩. نجيب الصبوة  .pdf,40,yes,984,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7133,../NOV 26/⁨فن التركيز⁩  .pdf,142,yes,1958,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7126,../NOV 26/⁨القوة الخفية للمشاعر - ميلاني دين⁩  .pdf,233,yes,1863,,skipped,0,,2026-12-08,"Arabic pass: skipped, energy/law-of-attraction self-help, not psychology"
+7127,../NOV 26/⁨الكتاب الصغير في علم النفس⁩  .pdf,89,yes,3033,full text (intro psychology book),done,10,NEW_TERMS_final_7127.csv,2026-12-08,Arabic pass: most names/concepts already DUP
+7128,../NOV 26/⁨المحاضرة 7 ادارة الوقت وتحديد الأولويات⁩  .pdf,44,yes,2102,,skipped,0,,2026-12-08,"Arabic pass: skipped, time management life-skills lecture, not psychology"
+7129,../NOV 26/⁨أختصر - أصنع تأثيراً أكبر بكلام أقل⁩  .pdf,252,yes,4886,,skipped,0,,2026-12-08,"Arabic pass: skipped, communication/business book, not psychology"
+7130,../NOV 26/⁨تستطيع شفاء قلبك لويز هاي و ديفيد كيسلر ⁩  .pdf,361,yes,1726,tail pages (grief self-help),done,1,NEW_TERMS_final_7130.csv,2026-12-08,"Arabic pass: grief self-help affirmations, few terms"
+7131,../NOV 26/⁨ربما عليك أن تكلم أحد - لوري غوتليب - (WeLib⁩.org)   .pdf,362,yes,1739,tail pages (therapy memoir),done,3,NEW_TERMS_final_7131.csv,2026-12-08,"Arabic pass: therapist memoir, few terms"
+7132,../NOV 26/⁨صياغة الحالة د⁩. نجيب الصبوة  .pdf,40,yes,984,full text (case formulation CBT/DBT paper),done,3,NEW_TERMS_final_7132.csv,2026-12-08,Arabic pass: most terms already DUP
+7133,../NOV 26/⁨فن التركيز⁩  .pdf,142,yes,1958,contents/chapters + body headings (partial OCR),done,2,NEW_TERMS_final_7133.csv,2026-12-08,Arabic pass: popular concentration book; few new terms
 7134,../NOV 26/⁨فن إدارة الضغوط النفسية-النسخة النهائية⁩  .pdf,33,yes,3119,contents/therapy headings,done,2,NEW_TERMS_final_7134.csv,2026-12-08,Arabic pass; most terms already in master
-7135,../NOV 26/⁨كتاب التغيير للأفضل PDF - فريق أخضر⁩  .pdf,274,yes,2594,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7136,../NOV 26/⁨كتاب محاط بالحمقى PDF توماس اريكسون⁩  .pdf,320,NO - needs OCR,12920,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7137,../NOV 26/⁨مشاركة 'مداواة - جراحك - العاطفية - والنفسية - بيفرلي - إينجل⁩.pdf'  .pdf,252,yes,2067,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7138,../NOV 26/⁨معنى الحياة في العالم الحديث ـ عبد الله الوهيبي⁩  .pdf,457,NO - needs OCR,6556,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7135,../NOV 26/⁨كتاب التغيير للأفضل PDF - فريق أخضر⁩  .pdf,274,yes,2594,contents + chapter divider pages (book summaries),done,9,NEW_TERMS_final_7135.csv,2026-12-08,Arabic pass: self-development summaries; works and CBT concepts
+7136,../NOV 26/⁨كتاب محاط بالحمقى PDF توماس اريكسون⁩  .pdf,320,NO - needs OCR,12920,contents + body (DISC colour types),done,5,NEW_TERMS_final_7136.csv,2026-12-08,Arabic pass: Surrounded by Idiots; DISC already in Atlas
+7137,../NOV 26/⁨مشاركة 'مداواة - جراحك - العاطفية - والنفسية - بيفرلي - إينجل⁩.pdf'  .pdf,252,yes,2067,intro + references (partial OCR),done,3,NEW_TERMS_final_7137.csv,2026-12-08,Arabic pass: Beverly Engel mirror therapy; most concepts already in Atlas
+7138,../NOV 26/⁨معنى الحياة في العالم الحديث ـ عبد الله الوهيبي⁩  .pdf,457,NO - needs OCR,6556,none,skipped,0,,2026-12-08,"Arabic pass: skipped - philosophy/sociology/Islamic thought on meaning of life, not psychology"
 7139,../NOV 26/▓ تأهيل ذوي الاحتياجات الخاصة.pdf,,,0,,skipped,,,2026-12-08,empty file (0 KB); needs a fresh copy
 7140,../NOV 26/▓_التدخل_المبكر_لذوي_الإعاقة_الفكرية_▓.pdf,,,0,,skipped,,,2026-12-08,empty file (0 KB); needs a fresh copy
 7141,../NOV 26/▓_الدليل_التشخيصي_والإحصائي_الأمريكي_الخامس_للإضطربات_النفسية_والعقلية.pdf,,,0,,skipped,,,2026-12-08,empty file (0 KB); needs a fresh copy
@@ -6046,13 +6046,13 @@
 7143,../NOV 26/◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس PDF  .pdf,867,NO - needs OCR,53958,"glossary (ثبت المصطلحات, Arabic-English pairs)",done,77,NEW_TERMS_final_7143.csv,2026-12-08,"Arabic pass: OCR complete 867 pages; glossary pp816-846 aligned by hand, generic/stat terms dropped"
 7144,../NOV 26/○العلاج_بالتقبل_والالتزام_للاكتئاب_والخزي_دليل_علمي.pdf,,,0,,skipped,,,2026-12-08,empty file (0 KB); needs a fresh copy
 7145,../NOV 26/◙_الإعاقات_المتعددة_المفاهيم_الأساسية_وضبط_جودة_البرامج_◙.pdf,,,0,,skipped,,,2026-12-08,empty file (0 KB); needs a fresh copy
-7146,../NOV 26/♣الأمراض النفسية  .pdf,254,NO - needs OCR,3517,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7147,../NOV 26/♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم  .pdf,645,NO - needs OCR,6794,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7146,../NOV 26/♣الأمراض النفسية  .pdf,254,NO - needs OCR,3517,"index (فهرس) + chapter headings, extra OCR p13-112",done,10,NEW_TERMS_final_7146.csv,2026-12-08,Arabic pass: child psychiatric disorders and behaviour problems
+7147,../NOV 26/♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم  .pdf,645,NO - needs OCR,6794,"body headings with printed English (dysgraphia, dyscalculia, tests)",done,19,NEW_TERMS_final_7147.csv,2026-12-08,Arabic pass: gifted with learning disabilities; contents not OCR-readable
 7148,../NOV 26/♦المرجع في الفروق الفردية في السلوك الاجتماعي  .pdf,1174,NO - needs OCR,15120,chapter titles + named scales/models in body (Handbook of Individual Differences; no glossary),done,29,NEW_TERMS_final_7148.csv,2026-12-08,"Arabic ref pass: textbook not dictionary, terms from headings and named measures; English translated mostly"
-7149,../NOV 26/♦حقيبة أنماط-الشخصية  .pdf,41,yes,745,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7149,../NOV 26/♦حقيبة أنماط-الشخصية  .pdf,41,yes,745,MBTI type list in body,done,12,NEW_TERMS_final_7149.csv,2026-12-08,"Arabic pass: MBTI training kit; 12 of 16 types read from OCR, rest already in Atlas or unreadable"
 7150,../NOV 26/♦مفاهيم سيكولوجية في علم النفس وطرائق التدريس  .pdf,407,yes,2013,chapter/section headings + defined concepts,done,25,NEW_TERMS_final_7150.csv,2026-12-08,"Arabic ref pass; ch1-3 and 6 psychology, teaching-methods strategies dropped; English translated; source_page=OCR page index"
-7151,../NOV 26/❐ مناهج البحث في التربية وعلم النفس لـ فان دالين  .pdf,659,NO - needs OCR,39078,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
-7152,../NOV 26/��أن تصير انسانا - كارل روجرز�  .pdf,568,NO - needs OCR,619667,,pending,,,2026-12-08,Arabic pass (partial OCR); re-queued 2026-12-08
+7151,../NOV 26/❐ مناهج البحث في التربية وعلم النفس لـ فان دالين  .pdf,659,NO - needs OCR,39078,none,skipped,0,,2026-12-08,Arabic pass: skipped - educational research methods and statistics; no psychology terms in OCR portion
+7152,../NOV 26/��أن تصير انسانا - كارل روجرز�  .pdf,568,NO - needs OCR,619667,contents + body headings,done,3,NEW_TERMS_final_7152.csv,2026-12-08,Arabic pass: Rogers On Becoming a Person; most concepts already in Atlas
 7153,../NOV 26/��ورشة الخرائط الذهنية�  .pdf,17,yes,1556,slides,done,2,NEW_TERMS_final_7153.csv,2026-12-08,Arabic pass; most terms already in master
 8001,"../psych encyclopedia/(APA Reference Books) Sheldon, Ph.D. Zedeck, Sheldon, Ph.D. Zedeck-APA Dictionary of Statistics and Research Methods-American Psychological Association (APA) (2013)   .pdf",448,yes,27340,headwords,done,90,NEW_TERMS_final_8001.csv,2026-12-08,"APA Dictionary of Statistics and Research Methods; OCR headword scan; generic statistics terms dropped, kept psychology-relevant research-methods, effects, biases, named tests"
 8002,"../psych encyclopedia/(Jon Roeckelein) Dictionary of Theories, Laws, and  .pdf",178,yes,799,headwords,done,71,NEW_TERMS_final_8002.csv,2026-12-08,"Dictionary of Theories, Laws, and Concepts in Psychology (Roeckelein); PDF is only an excerpt (entries A to Conflict); all-caps entry headwords; generic Theories-of X cross-reference headings dropped"
