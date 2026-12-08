@@ -1,0 +1,16 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Accountability Techniques,فنيات المسئولية,tec-accountability-techniques,عربي + إنجليزي,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,507,English printed in book
+2,Clarification Technique,فنية الإيضاح,tec-clarification-technique,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,468,English translated
+3,Counseling Supervisor,المشرف الإرشادي,con-counseling-supervisor,عربي + إنجليزي,concept,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,520,English printed in book
+4,Critical Listening,الإنصات الانتقادي,tec-critical-listening,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,466,English translated
+5,Empathic Listening,الإنصات التعاطفي,tec-empathic-listening,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,466,English translated
+6,Interaction Techniques,فنيات التفاعل,tec-interaction-techniques,عربي + إنجليزي,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,471,English printed in book
+7,Listening Technique,فنية الإنصات,tec-listening-technique,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,466,English translated
+8,Pre-Interview,مقابلة تمهيدية,proc-pre-interview,عربي + إنجليزي,procedure,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,562,English printed in glossary
+9,Reaction Techniques,فنيات رد الفعل,tec-reaction-techniques,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,465,English translated
+10,Reflection Technique,فنية الانعكاس,tec-reflection-technique,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,467,English translated
+11,Restatement Technique,فنية إعادة العبارات,tec-restatement-technique,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,466,English translated
+12,Technique of Feedback,فنية التغذية الرجعية,tec-technique-of-feedback,عربي + إنجليزي,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,488,English printed in book
+13,Technique of Interpretation,فنية التفسير,tec-technique-of-interpretation,عربي + إنجليزي,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,476,English printed in book
+14,Technique of Silence,فنية الصمت,tec-technique-of-silence,عربي فقط,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,465,English translated
+15,Training Practicum Technique,فنية الممارسة التدريبية,tec-training-practicum-technique,عربي + إنجليزي,technique,psychology,المقابلة_في_الارشاد_و_العلاج_النفسي,513,English printed in book

@@ -1,0 +1,14 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Benzhexol,البنزكسول,tec-benzhexol,عربي فقط,technique,psychiatry,الصحة ن ف  ,384,English translated (drug)
+2,Culture and Mental Disorder,الثقافة والاضطراب النفسي,con-culture-and-mental-disorder,عربي فقط,concept,psychology,الصحة ن ف  ,7,English translated
+3,Dextropropoxyphene,ديكستر بربروكسفين,tec-dextropropoxyphene,عربي فقط,technique,psychiatry,الصحة ن ف  ,384,English translated (drug)
+4,Early Intervention for At-Risk Children,التدخل المبكر مع الأطفال المعرضين,proc-early-intervention-at-risk-children,عربي فقط,procedure,psychology,الصحة ن ف  ,381,English translated
+5,Early-Onset Dementia,خرف الشيخوخة المبكر,dis-early-onset-dementia,عربي فقط,disorder,psychiatry,الصحة ن ف  ,390,English translated
+6,Gender and Suicide,الجندر والانتحار,con-gender-and-suicide,عربي فقط,concept,psychology,الصحة ن ف  ,8,English translated
+7,Mental Health Promotion in Schools,تعزيز الصحة النفسية في المدارس,proc-mental-health-promotion-in-schools,عربي فقط,procedure,psychology,الصحة ن ف  ,379,English translated
+8,Phenobarbitone,فينو باربيتون,tec-phenobarbitone,عربي فقط,technique,psychiatry,الصحة ن ف  ,389,English translated (drug)
+9,Problem-Solving Approach in Mental Health,مقاربة حل المشكلات في الصحة النفسية,tec-problem-solving-approach-mental-health,عربي فقط,technique,psychology,الصحة ن ف  ,8,English translated
+10,Relaxation and Breathing Exercises,تمارين الاسترخاء والتنفس,tec-relaxation-and-breathing-exercises,عربي فقط,technique,psychology,الصحة ن ف  ,8,English translated
+11,Social Stigma and Mental Disorder,الوصمة الاجتماعية والاضطراب النفسي,con-social-stigma-and-mental-disorder,عربي فقط,concept,psychology,الصحة ن ف  ,393,English translated
+12,Where There Is No Psychiatrist,حيث لا يوجد طبيب نفسي,wrk-where-there-is-no-psychiatrist,عربي + إنجليزي,work,psychiatry,الصحة ن ف  ,1,Vikram Patel handbook (English title printed on copyright page)
+13,Withdrawal Syndrome,متلازمة الإقلاع عن الإدمان,syn-withdrawal-syndrome-addiction,عربي + إنجليزي,syndrome,psychiatry,الصحة ن ف  ,328,English printed in glossary

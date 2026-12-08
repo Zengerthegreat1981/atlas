@@ -5,11 +5,11 @@ Single master record of the book-scanning project. Source of truth for status is
 ## Totals
 
 - Books in queue: 6090 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)
-- Done (scanned, terms written): 2696 (final: 781, 2022/other/unrenamed/need renaming/OCTOBER: 1609, NOV 26: 280, psych encyclopedia: 26)
-- Skipped: 3030
-- Pending: 364
+- Done (scanned, terms written): 2919 (final: 781, 2022/other/unrenamed/need renaming/OCTOBER: 1609, NOV 26: 503, psych encyclopedia: 26)
+- Skipped: 3095
+- Pending: 76
 - Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.
-- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (33,479 terms, 2,576 files, 0 duplicates at last merge)
+- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (34,712 terms, 2,774 files, 0 duplicates at last merge)
 
 ## How to continue
 
@@ -2497,9 +2497,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6291 | الأسرة المضطربة  .pdf [Arabic] | 0 |  |
 | 6295 | الأمراض_النفسية_وأثرها_على_السلوك.pdf [Arabic] | 1 | NEW_TERMS_final_6295.csv |
 | 6299 | الإدمان_على_المخدرات_قراءة_سيكولوجية.pdf [Arabic] | 12 | NEW_TERMS_final_6299.csv |
+| 6300 | الإرشاد الأسري  .pdf [Arabic] | 3 | NEW_TERMS_final_6300.csv |
+| 6301 | الإرشاد الزواجي دليل المتدرب- الاصدار السابع  .pdf [Arabic] | 3 | NEW_TERMS_final_6301.csv |
+| 6302 | الإرشاد النفسي والتربوي  .pdf [Arabic] | 3 | NEW_TERMS_final_6302.csv |
 | 6304 | الإرشاد_والعلاج_النفسي_الواقعي_وتطبيقاته_التربوية_في_الأسرة_والمدرسة.pdf [Arabic] | 0 |  |
 | 6305 | الإرشاد_والعلاج_النفسي_منظور_متکامل_.pdf [Arabic] | 5 | NEW_TERMS_final_6305.csv |
 | 6307 | الإسعافات الأوّلية النفسيّة  .pdf [Arabic] | 0 |  |
+| 6310 | الإنسان يبحث عن نفسه   ل كارل يونغ.pdf [Arabic] | 3 | NEW_TERMS_final_6310.csv |
+| 6311 | الإنسان_ورموزه_سيكولوجيا_العقل_الباطن_ل_كارل_يونغ.pdf [Arabic] | 0 |  |
+| 6315 | البرنامج التدريبي لتعزيز مهارات العاملين في الإرشاد الأسري  .pdf [Arabic] | 6 | NEW_TERMS_final_6315.csv |
+| 6317 | البنية_النفسية_عند_الانسان_ل_كارل_يونغ.pdf [Arabic] | 6 | NEW_TERMS_final_6317.csv |
+| 6320 | التأثير - فن الاقناع PDF  .pdf [Arabic] | 2 | NEW_TERMS_final_6320.csv |
 | 6322 | التحكم_الخفي_بالإنسان_فيكتور_بافلوفيتش_شينوف.pdf [Arabic] | 0 | NEW_TERMS_final_6322.csv |
 | 6323 | التحليل - النفسي - الفوري - ديفيد - ليبرمان المكتبة نت  .pdf [Arabic] | 0 | NEW_TERMS_final_6323.csv |
 | 6324 | التحليل الذاتي ستيفن لا كنر  .pdf [Arabic] | 0 | NEW_TERMS_final_6324.csv |
@@ -2537,20 +2545,62 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6393 | الرهاب الاجتماعي عبدالله الحريري  .pdf [Arabic] | 2 | NEW_TERMS_final_6393.csv |
 | 6394 | الرواد النفسيون ، مايك جاي.pdf [Arabic] | 13 | NEW_TERMS_final_6394.csv |
 | 6403 | الشخصية الحدية دليل عملي  .pdf [Arabic] | 14 | NEW_TERMS_final_6403.csv |
+| 6404 | الشخصية المبرمجة - 66462 - Foulabook.com -  .pdf [Arabic] | 3 | NEW_TERMS_final_6404.csv |
+| 6405 | الشخصية النرجسية.pdf [Arabic] | 2 | NEW_TERMS_final_6405.csv |
+| 6409 | الصحة النفسية  .pdf [Arabic] | 5 | NEW_TERMS_final_6409.csv |
+| 6410 | الصحة النفسية - كتاب - حسن منسي - مكتبة كل الكتب  .pdf [Arabic] | 8 | NEW_TERMS_final_6410.csv |
+| 6411 | الصحة النفسية ، سناء زهران.pdf [Arabic] | 6 | NEW_TERMS_final_6411.csv |
+| 6412 | الصحة النفسية خلال مراحل العمر المختلفة  .pdf [Arabic] | 3 | NEW_TERMS_final_6412.csv |
 | 6415 | الصحة النفسية و الدعم الاجتماعي النفسي  .pdf [Arabic] | 4 | NEW_TERMS_final_6415.csv |
+| 6416 | الصحة ن ف  .pdf [Arabic] | 13 | NEW_TERMS_final_6416.csv |
+| 6418 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية (1).pdf [Arabic] | 4 | NEW_TERMS_final_6418.csv |
+| 6422 | الضغط_النفسي_لدى_الشخصية_النرجسية.pdf [Arabic] | 3 | NEW_TERMS_final_6422.csv |
+| 6423 | الضغوط النفسية القاتل الخفي  .pdf [Arabic] | 14 | NEW_TERMS_final_6423.csv |
+| 6425 | الطب النفسي المعاصر 17 Ed 2017  .pdf [Arabic] | 27 | NEW_TERMS_final_6425.csv |
+| 6428 | الطفل الداخلي - أكرم العمري  .pdf [Arabic] | 8 | NEW_TERMS_final_6428.csv |
+| 6432 | العدد 239 - الاكتئاب  .pdf [Arabic] | 17 | NEW_TERMS_final_6432.csv |
+| 6434 | العقل قبل المزاج  .pdf [Arabic] | 7 | NEW_TERMS_final_6434.csv |
+| 6436 | العلاج  المعرفي السلوكي المختصر.pdf [Arabic] | 7 | NEW_TERMS_final_6436.csv |
+| 6437 | العلاج الأسري الإيجابي  .pdf [Arabic] | 8 | NEW_TERMS_final_6437.csv |
 | 6438 | العلاج الأسري و الارشاد النفسي .pdf [Arabic] | 0 |  |
+| 6439 | العلاج التكاملي  .pdf [Arabic] | 8 | NEW_TERMS_final_6439.csv |
 | 6440 | العلاج الجماعي  .doc [Arabic] | 12 | NEW_TERMS_final_6440.csv |
 | 6441 | العلاج الجمعي في الإدمان-إسراء سيد  .pdf [Arabic] | 1 | NEW_TERMS_final_6441.csv |
 | 6442 | العلاج السردي-1  .pdf [Arabic] | 1 | NEW_TERMS_final_6442.csv |
+| 6443 | العلاج السلوكي المعرفي  .pdf [Arabic] | 7 | NEW_TERMS_final_6443.csv |
+| 6444 | العلاج السلوكي المعرفي ببساطة CBT.pdf [Arabic] | 1 | NEW_TERMS_final_6444.csv |
 | 6445 | العلاج السلوكي بالغمر Flooding  .pdf [Arabic] | 1 | NEW_TERMS_final_6445.csv |
+| 6446 | العلاج السيكودينامي- ادلر  .pdf [Arabic] | 1 | NEW_TERMS_final_6446.csv |
+| 6447 | العلاج القائم علي التقبل لاضطرابات الاكل  .pdf [Arabic] | 3 | NEW_TERMS_final_6447.csv |
+| 6448 | العلاج المعرفي الاسس والابعاد.pdf [Arabic] | 1 | NEW_TERMS_final_6448.csv |
+| 6449 | العلاج المعرفي السلوكي  .pdf [Arabic] | 1 | NEW_TERMS_final_6449.csv |
+| 6450 | العلاج المعرفي السلوكي الإكتئاب.pdf [Arabic] | 0 |  |
+| 6452 | العلاج المعرفي السلوكي أُسُس وتطبيقات الأستاذ الدكتور عادل عبدالله محمد  .pdf [Arabic] | 4 | NEW_TERMS_final_6452.csv |
 | 6453 | العلاج المعرفي السلوكي للاكتئاب (1).pdf [Arabic] | 6 | NEW_TERMS_final_6453.csv |
+| 6455 | العلاج المعرفي السلوكي للذهان.pdf [Arabic] | 6 | NEW_TERMS_final_6455.csv |
 | 6456 | العلاج المعرفي السلوكي للقلق.pdf [Arabic] | 2 | NEW_TERMS_final_6456.csv |
 | 6458 | العلاج المعرفي لمرض الفصام.pdf [Arabic] | 1 | NEW_TERMS_final_6458.csv |
+| 6459 | العلاج النفسي الجماعي للاكتئلب.pdf [Arabic] | 1 | NEW_TERMS_final_6459.csv |
+| 6460 | العلاج النفسي الجمعي PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6460.csv |
+| 6461 | العلاج النفسي الذاتي بقوة التخيل.pdf [Arabic] | 1 | NEW_TERMS_final_6461.csv |
+| 6464 | العلاج النفسي للاطفال.pdf [Arabic] | 0 |  |
+| 6465 | العلاج الوظيفى الدليل الشامل  .pdf [Arabic] | 1 | NEW_TERMS_final_6465.csv |
 | 6466 | العلاج بالتنفيس الانفعالي  .pdf [Arabic] | 0 |  |
 | 6467 | العلاج بالسيكودراما  .pdf [Arabic] | 4 | NEW_TERMS_final_6467.csv |
+| 6468 | العلاج بالفن كمدخل للصحة النفسية.pdf [Arabic] | 1 | NEW_TERMS_final_6468.csv |
+| 6469 | العلاج بالكلام ، جيفري بيرمان.pdf [Arabic] | 1 | NEW_TERMS_final_6469.csv |
+| 6470 | العلاج بالواقع  .pdf [Arabic] | 4 | NEW_TERMS_final_6470.csv |
 | 6471 | العلاج بخط الزمن  .pdf [Arabic] | 0 |  |
+| 6472 | العلاج-النفسى-الدينامى.pdf [Arabic] | 0 |  |
+| 6473 | العلاج-النفسى-السلوكى-.pdf [Arabic] | 5 | NEW_TERMS_final_6473.csv |
+| 6474 | العلاج_الجدلي_السلوكي_مدخل_علاجي_واعد.pdf [Arabic] | 1 | NEW_TERMS_final_6474.csv |
 | 6475 | العلاج_الجماعي_و_الدراما_النفسية_مع_الأطفال_2017.pdf | 1 | NEW_TERMS_final_6475.csv |
 | 6476 | العلاج_السلوكي_المعرفي_ببساطة_CBT_د_ماثيو_مكاي.epub [Arabic] | 6 | NEW_TERMS_final_6476.csv |
+| 6479 | العلاج_المعرفي_والاضطرابات_الانفعالية.pdf [Arabic] | 5 | NEW_TERMS_final_6479.csv |
+| 6480 | العلاج_النفسي_الديناميكي_قصير_الأمد.pdf [Arabic] | 3 | NEW_TERMS_final_6480.csv |
+| 6481 | العلاج_النفسي_السلوكي_المعرفي_الحديث.pdf [Arabic] | 0 |  |
+| 6482 | العلاج_النفسي_السلوكي_المعرفي_الحديث_2.pdf [Arabic] | 2 | NEW_TERMS_final_6482.csv |
+| 6483 | العلاج_النفسي_الصحة_النفسية_أساس_نجاح_الفرد_والمجتمع.pdf [Arabic] | 4 | NEW_TERMS_final_6483.csv |
 | 6486 | العلاج_بالكلام_إرفين_يالوم_وأدبيات_العلاج_النفسي.pdf [Arabic] | 12 | NEW_TERMS_final_6486.csv |
 | 6487 | العلاج_بالنقر_تقنية_الحرية_النفسية_نيك_أورتنر.pdf [Arabic] | 0 | NEW_TERMS_final_6487.csv |
 | 6490 | الفصام (1).pdf [Arabic] | 0 | NEW_TERMS_final_6490.csv |
@@ -2573,15 +2623,39 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6528 | المرجع في الارشاد التربوي - هدى الحسيني بيبي PDF  .pdf [Arabic] | 17 | NEW_TERMS_final_6528.csv |
 | 6531 | المرشد العلاجي في الطب النفسي.pdf [Arabic] | 5 | NEW_TERMS_final_6531.csv |
 | 6532 | المرشد_في_العلاج_الاستعرافي_السلوكي.pdf [Arabic] | 2 | NEW_TERMS_final_6532.csv |
+| 6533 | المرونة النفسية لدى المرأة المطلقة  .pdf [Arabic] | 0 |  |
+| 6534 | المستشار في التوجيه والإرشاد النفسي والأسري الأول PDF  .pdf [Arabic] | 4 | NEW_TERMS_final_6534.csv |
 | 6536 | المعجم_الموسوعي_للتحليل_النفسي_ج (1).pdf [Arabic] | 26 | NEW_TERMS_final_6536.csv |
 | 6537 | المعجم_الموسوعي_للتحليل_النفسي_ج.pdf [Arabic] | 18 | NEW_TERMS_final_6537.csv |
+| 6538 | المقابلة الدافعية للتغيير  .pdf [Arabic] | 0 |  |
+| 6539 | المقابلة_في_الارشاد_و_العلاج_النفسي.pdf [Arabic] | 16 | NEW_TERMS_final_6539.csv |
+| 6542 | المهارات الاجتماعية - المفهوم و الوحدات و المحددات  .pdf [Arabic] | 2 | NEW_TERMS_final_6542.csv |
+| 6543 | المهارات الاجتماعية - تدريب و تمارين و مناهج تقييم  .pdf [Arabic] | 5 | NEW_TERMS_final_6543.csv |
 | 6544 | المهارات الحياتية  .pdf [Arabic] | 0 |  |
+| 6545 | النازية_في_ضوء_علم_النفس_ل_كارل_يونغ.pdf [Arabic] | 0 |  |
+| 6546 | النرجسية.pdf [Arabic] | 3 | NEW_TERMS_final_6546.csv |
+| 6547 | النسخة كاملة الطبعة الجديدة نقدي PDF  .pdf [Arabic] | 3 | NEW_TERMS_final_6547.csv |
+| 6548 | النظريات الحديثة في تفسير السلوك الإجرامي  .pdf [Arabic] | 7 | NEW_TERMS_final_6548.csv |
+| 6549 | النفس الخافية    ل كارل يونغ.pdf [Arabic] | 0 |  |
 | 6554 | الوسواس القهري دليل عملي للمريض .pdf [Arabic] | 11 | NEW_TERMS_final_6554.csv |
+| 6555 | الوسواس القهري علاجه السلوكي.pdf [Arabic] | 1 | NEW_TERMS_final_6555.csv |
+| 6557 | الوسواس_القهري_دليل_تثقيفي_للمصابين.pdf [Arabic] | 4 | NEW_TERMS_final_6557.csv |
+| 6559 | الوسواس_القهري_من_منظور_عربي_إسلامي_.pdf [Arabic] | 5 | NEW_TERMS_final_6559.csv |
 | 6561 | الوظائف المعرفية والسيرورات الذهنية-كاملا  .pdf [Arabic] | 7 | NEW_TERMS_final_6561.csv |
 | 6562 | الوعي بجروح الطفولة# PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6562.csv |
+| 6569 | آرون_تي_بيك_العلاج_المعرفي_والاضطرابات_الانفعالية.pdf [Arabic] | 7 | NEW_TERMS_final_6569.csv |
+| 6571 | أتقن مشاعرك - تيبو موريس  .pdf [Arabic] | 3 | NEW_TERMS_final_6571.csv |
+| 6572 | أخطاء التفكير المعيقة للنهوض  .pdf [Arabic] | 8 | NEW_TERMS_final_6572.csv |
 | 6573 | أدوات العلاج المعرفي السلوكي.pdf [Arabic] | 2 | NEW_TERMS_final_6573.csv |
+| 6575 | أرض جديدة ، ايكهارت تول ، نسخة معالجة ومحفضة ، مجلة الابتسامة - 2 PDF  .pdf [Arabic] | 4 | NEW_TERMS_final_6575.csv |
 | 6578 | أزمة_علم_النفس_المعاصر_جورج_بولتزير.epub [Arabic] | 3 | NEW_TERMS_final_6578.csv |
+| 6579 | أساسيات التوافق النفسي والاضطربات السلوكية والانفعالية  .pdf [Arabic] | 9 | NEW_TERMS_final_6579.csv |
+| 6581 | أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  .pdf [Arabic] | 19 | NEW_TERMS_final_6581.csv |
+| 6582 | أساسيات علم النفس  .pdf [Arabic] | 8 | NEW_TERMS_final_6582.csv |
 | 6583 | أساسيات للدخول إلى عالم الكوتشينج  .pdf [Arabic] | 0 |  |
+| 6585 | أساطير العلاقات العاطفية..مايكل طارق شكرالله  .pdf [Arabic] | 0 |  |
+| 6586 | أساليب الإقناع  .pdf [Arabic] | 5 | NEW_TERMS_final_6586.csv |
+| 6590 | أسباب_وجيهة_للمشاعر_السيئة_راندولف_إم_نيس.pdf [Arabic] | 7 | NEW_TERMS_final_6590.csv |
 | 6591 | أسرار التواصل الفعال بين العقلاني والعاطفي  .pdf [Arabic] | 0 | NEW_TERMS_final_6591.csv |
 | 6592 | أسس علم النفس  .pdf [Arabic] | 0 | NEW_TERMS_final_6592.csv |
 | 6593 | أسس علم النفس العام - منصور وآخرون  .pdf [Arabic] | 1 | NEW_TERMS_final_6593.csv |
@@ -2591,16 +2665,47 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6602 | أقوى من الإدمان كيف تهزم الإدمان وتعيد بناء نفسك الملف الثانى  .pdf [Arabic] | 0 |  |
 | 6604 | ألاعيب نفسية - رانيا سامي  .pdf [Arabic] | 1 | NEW_TERMS_final_6604.csv |
 | 6621 | أنماط_التعلق_وعلاقتها_بالتوافق_النفسي_المدرسي_لدى_الطلبة_في_منطقة.pdf [Arabic] | 0 | NEW_TERMS_final_6621.csv |
+| 6629 | إدارة الغضب - جيل لندنفيلد PDF  .pdf [Arabic] | 5 | NEW_TERMS_final_6629.csv |
 | 6632 | إدمان الانترنت وعلاقته بالشعور بالوحدة النفسية  .pdf [Arabic] | 2 | NEW_TERMS_final_6632.csv |
+| 6638 | إعترافات من على كرسى الطبيب النفسي PDF  .pdf [Arabic] | 3 | NEW_TERMS_final_6638.csv |
+| 6641 | إنفعالات النفس  .pdf [Arabic] | 1 | NEW_TERMS_final_6641.csv |
 | 6646 | بحث شامل حول نموذج العلاج الجماعي  .pdf [Arabic] | 6 | NEW_TERMS_final_6646.csv |
 | 6647 | بحث عن العلاج المعرفي السلوكي.pdf [Arabic] | 3 | NEW_TERMS_final_6647.csv |
+| 6648 | بحث في علم النفس - العوامل الخمسة الكبرى للشخصية  .pdf [Arabic] | 1 | NEW_TERMS_final_6648.csv |
+| 6650 | برنامج قراءة العقل الاصلي  .pdf [Arabic] | 6 | NEW_TERMS_final_6650.csv |
+| 6652 | بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن.pdf [Arabic] | 5 | NEW_TERMS_final_6652.csv |
+| 6654 | تأثيرات الإباحية على الدماغ  .pdf [Arabic] | 2 | NEW_TERMS_final_6654.csv |
+| 6656 | تحميل كتاب "الخروج عن النص"  .pdf [Arabic] | 2 | NEW_TERMS_final_6656.csv |
+| 6657 | تحميل كتاب ذكريات مدمن لسعد المحمود PDF  .pdf [Arabic] | 0 |  |
 | 6660 | تشافي الطفل الداخلي وجرح الاب والام  .pdf [Arabic] | 3 | NEW_TERMS_final_6660.csv |
+| 6662 | تصميم برامج الارشاد الاسري  .pdf [Arabic] | 5 | NEW_TERMS_final_6662.csv |
+| 6663 | تطور_المتع_البشرية_رغبات_وقيود_شارل_كورنريخ_#rff404_رف_404.pdf [Arabic] | 2 | NEW_TERMS_final_6663.csv |
+| 6665 | تعديل السلوك  .pdf [Arabic] | 8 | NEW_TERMS_final_6665.csv |
+| 6668 | تغلب على الاكتئاب بسرعـة أليكساندرا ماسي Maktbah.Net -  .pdf [Arabic] | 8 | NEW_TERMS_final_6668.csv |
+| 6669 | تفسير الأحلام - فرويد كاملة  .pdf [Arabic] | 21 | NEW_TERMS_final_6669.csv |
+| 6670 | تقبل الذات  .pdf [Arabic] | 7 | NEW_TERMS_final_6670.csv |
 | 6672 | تقدير الذات، ديفيد بيرنيز  .pdf [Arabic] | 0 |  |
 | 6673 | تقديم كتاب 3 في 1 CBT DBT ACT  .pdf [Arabic] | 1 | NEW_TERMS_final_6673.csv |
+| 6674 | تقنيات العلاج والتحليل النفسي.pdf [Arabic] | 18 | NEW_TERMS_final_6674.csv |
 | 6675 | تمرين الامتنان ل 28 يوم  .docx [Arabic] | 1 | NEW_TERMS_final_6675.csv |
+| 6681 | ثلاثون يوماً للتغلب على الخجل  .pdf [Arabic] | 10 | NEW_TERMS_final_6681.csv |
+| 6683 | جدلية الأنا واللاوعي  ل كارل يونغ.pdf [Arabic] | 5 | NEW_TERMS_final_6683.csv |
 | 6684 | جرح الرفض  .pdf [Arabic] | 2 | NEW_TERMS_final_6684.csv |
 | 6685 | جروب شجرة الادمان  .pdf [Arabic] | 3 | NEW_TERMS_final_6685.csv |
 | 6686 | جلسة ارشاد نفسي  .pdf [Arabic] | 6 | NEW_TERMS_final_6686.csv |
+| 6688 | حتى لا تصبح مريضا نفسيا هبة شلبي  .pdf [Arabic] | 0 |  |
+| 6689 | حرر نفسك واخرج مما في رأسك حتى تعيش حياتك  .pdf [Arabic] | 2 | NEW_TERMS_final_6689.csv |
+| 6690 | حزمة أوراق عمل العلاج المعرفي السلوكي بول كوكباني PDF  .pdf [Arabic] | 6 | NEW_TERMS_final_6690.csv |
+| 6692 | حقيبة المقبلين و المقبلات على الزواج  .pdf [Arabic] | 2 | NEW_TERMS_final_6692.csv |
+| 6696 | خطة العلاج النفسي  .pdf [Arabic] | 13 | NEW_TERMS_final_6696.csv |
+| 6697 | خطوة نحو العمل (النصف الأول)  .pdf [Arabic] | 0 |  |
+| 6698 | د حامد عبدالسلام زهران - التوجيه والارشاد النفسي  .pdf [Arabic] | 8 | NEW_TERMS_final_6698.csv |
+| 6699 | دائرة الإباحية  .pdf [Arabic] | 5 | NEW_TERMS_final_6699.csv |
+| 6700 | دراسات في النفس الانسانية.pdf [Arabic] | 4 | NEW_TERMS_final_6700.csv |
+| 6701 | دراسة الحالة  .pdf [Arabic] | 6 | NEW_TERMS_final_6701.csv |
+| 6703 | دروس - في - علم - النفس الفيزيولوجي  .pdf [Arabic] | 3 | NEW_TERMS_final_6703.csv |
+| 6705 | دليل الاسعافات النفسية الاولية- لجمعيات الهلال الاحمر  .pdf [Arabic] | 4 | NEW_TERMS_final_6705.csv |
+| 6706 | دليل الإرشاد الأسري  .pdf [Arabic] | 7 | NEW_TERMS_final_6706.csv |
 | 6707 | دليل الإرشاد الأسري - تصميم البرامج الإرشادية  .pdf [Arabic] | 0 | NEW_TERMS_final_6707.csv |
 | 6708 | دليل الإرشاد الأسري مشكلة الخيانة الزوجية وكيف يتعامل معها المرشد الأسري  .pdf [Arabic] | 0 | NEW_TERMS_final_6708.csv |
 | 6709 | دليل الدعم النفسي الاجتماعي  .pdf [Arabic] | 0 | NEW_TERMS_final_6709.csv |
@@ -2617,8 +2722,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6724 | دليلك الشخصي للسعادة والنجاح  .pdf [Arabic] | 0 | NEW_TERMS_final_6724.csv |
 | 6725 | دليلك لبرامج الإرشاد النفسي - كتاب - نبيل محمد الفحل - مكتبة كل الكتب  .pdf [Arabic] | 1 | NEW_TERMS_final_6725.csv |
 | 6726 | دماغك في أثناء العمل - ديفيد روك  .pdf [Arabic] | 8 | NEW_TERMS_final_6726.csv |
+| 6728 | دور_اللاشعور_ومعنى_علم_النفس_للإنسان_الحديث_ل_كارل_يونغ.pdf [Arabic] | 6 | NEW_TERMS_final_6728.csv |
+| 6730 | دورة المساعدة الذاتية المصغرة  .pdf [Arabic] | 8 | NEW_TERMS_final_6730.csv |
+| 6731 | دوره ادمان الاباحيه  .pdf [Arabic] | 2 | NEW_TERMS_final_6731.csv |
+| 6732 | ديناميكية الجماعات في ضوء المنظور التربوي  .pdf [Arabic] | 4 | NEW_TERMS_final_6732.csv |
 | 6733 | ديناميكية_جلسات_العلاج_النفسي_الجماعي.pdf [Arabic] | 4 | NEW_TERMS_final_6733.csv |
+| 6734 | ذكر شرقي منقرض - د. محمد طه  .pdf [Arabic] | 2 | NEW_TERMS_final_6734.csv |
+| 6737 | رحماني_جهيدة_بوزيني_سمية_علاقة_الحرمان_العاطفي_بدافعية_التعلم_لدى.pdf [Arabic] | 0 |  |
+| 6739 | رسائل_يونغ_وفرويد_ل_سيغموند_فرويد.pdf [Arabic] | 11 | NEW_TERMS_final_6739.csv |
 | 6740 | رؤية_معاصرة_في_الإرشاد_والعلاج_النفسي_النظرية_والتطبيق.pdf [Arabic] | 2 | NEW_TERMS_final_6740.csv |
+| 6742 | سر_الزهرة_الذهبية_القوى_الروحية_وعلم_ل_كارل_يونغ.pdf [Arabic] | 2 | NEW_TERMS_final_6742.csv |
+| 6744 | سلطة التفاؤل السعادة نصائح علمية  .pdf [Arabic] | 4 | NEW_TERMS_final_6744.csv |
 | 6747 | سيكولوجيا العلاقات الجنسية  .pdf [Arabic] | 1 | NEW_TERMS_final_6747.csv |
 | 6748 | سيكولوجيا_النمو_الإنساني_&_بين_الطفولة_والمراهقة1.pdf [Arabic] | 0 |  |
 | 6749 | سيكولوجية الاطفال ذوي الاحتياجات الخاصة مقدمة في التربية الخاصة مصطفى نور القمش PDF  .pdf [Arabic] | 0 |  |
@@ -2632,7 +2746,15 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6759 | سيكولوجية عسر القراءة كتاب PDF  .pdf [Arabic] | 0 |  |
 | 6761 | سيكولوجية_العدوان_مجموعة_مؤلفين.pdf [Arabic] | 0 |  |
 | 6769 | طرق_مساعدة_لاختيار_العلاج_النفسي_غير_الدوائي_في_حالات_الصدمات_النفسية.pdf [Arabic] | 1 | NEW_TERMS_final_6769.csv |
+| 6770 | طريقة التفكير سيكيولوجية النجاح الجديدة  .pdf [Arabic] | 1 | NEW_TERMS_final_6770.csv |
 | 6771 | طريقك الى التعافي  .doc [Arabic] | 11 | NEW_TERMS_final_6771.csv |
+| 6772 | ظواهيرية الإدراك موريس  .pdf [Arabic] | 1 | NEW_TERMS_final_6772.csv |
+| 6773 | عادة الغضب في تربية الأولاد د. كارل سيميلروث  .pdf [Arabic] | 6 | NEW_TERMS_final_6773.csv |
+| 6774 | عبد_العزيز_عبد_الله_البريثن_2011_الارشاد_الأسري_عمان_دار_الشروق.pdf [Arabic] | 8 | NEW_TERMS_final_6774.csv |
+| 6778 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج ACT أصبح بسيطًا  .pdf [Arabic] | 0 |  |
+| 6779 | علاقات خطرة  .pdf [Arabic] | 2 | NEW_TERMS_final_6779.csv |
+| 6781 | علم  النفس  التحليلي   ل كارل يونغ.pdf [Arabic] | 3 | NEW_TERMS_final_6781.csv |
+| 6783 | علم الامراض النفسية و العقلية الاسباب الاعراض التشخيص العلاج  .pdf [Arabic] | 18 | NEW_TERMS_final_6783.csv |
 | 6784 | علم الانضباط الذاتي بيتر هولينز  .pdf [Arabic] | 2 | NEW_TERMS_final_6784.csv |
 | 6785 | علم التحكم الآلي النفسي ماكسويل مالتز  .pdf [Arabic] | 3 | NEW_TERMS_final_6785.csv |
 | 6787 | علم النفس  .pdf [Arabic] | 28 | NEW_TERMS_final_6787.csv |
@@ -2644,7 +2766,19 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6793 | علم النفس الإجتماعي 2  .pdf [Arabic] | 4 | NEW_TERMS_final_6793.csv |
 | 6795 | علم النفس الإيجابي الكتاب المقرر  .pdf [Arabic] | 2 | NEW_TERMS_final_6795.csv |
 | 6796 | علم النفس التربوي  .pdf [Arabic] | 2 | NEW_TERMS_final_6796.csv |
+| 6797 | علم النفس التربوي علم النفس والأهداف PDF  .pdf [Arabic] | 20 | NEW_TERMS_final_6797.csv |
+| 6798 | علم النفس الجشطلت 3  .pdf [Arabic] | 23 | NEW_TERMS_final_6798.csv |
+| 6799 | علم النفس الديني  .pdf [Arabic] | 1 | NEW_TERMS_final_6799.csv |
+| 6800 | علم النفس الرياضي لمحمد حسن علاوي  .pdf [Arabic] | 15 | NEW_TERMS_final_6800.csv |
+| 6801 | علم النفس الصحي هناء احمد محمد شويخ  .pdf [Arabic] | 26 | NEW_TERMS_final_6801.csv |
+| 6802 | علم النفس الصناعي والتنظيمي  .pdf [Arabic] | 15 | NEW_TERMS_final_6802.csv |
+| 6803 | علم النفس العام   3.pdf [Arabic] | 6 | NEW_TERMS_final_6803.csv |
+| 6804 | علم النفس العام  .pdf [Arabic] | 5 | NEW_TERMS_final_6804.csv |
 | 6805 | علم النفس العصبي  .pdf [Arabic] | 3 | NEW_TERMS_final_6805.csv |
+| 6806 | علم النفس العلاجى  .pdf [Arabic] | 4 | NEW_TERMS_final_6806.csv |
+| 6807 | علم النفس الفسيولوجى (الكتاب الازرق) ♦  .pdf [Arabic] | 89 | NEW_TERMS_final_6807.csv |
+| 6808 | علم النفس الفسيولوجي-السنة الثانية  .pdf [Arabic] | 6 | NEW_TERMS_final_6808.csv |
+| 6809 | علم النفس المرضي بن دربال مليكة  .pdf [Arabic] | 13 | NEW_TERMS_final_6809.csv |
 | 6810 | علم النفس المرضي للحياة اليومية سيغموند فرويد  .pdf [Arabic] | 3 | NEW_TERMS_final_6810.csv |
 | 6811 | علم النفس المعرفي  .pdf [Arabic] | 0 | NEW_TERMS_final_6811.csv |
 | 6812 | علم النفس المعرفي الجزء الثاني (مداخل ونماذج ونظريات) - فتحي مصطفى الزيات  .pdf [Arabic] | 5 | NEW_TERMS_final_6812.csv |
@@ -2657,11 +2791,41 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6819 | علم نفس الجماهير - سيجموند فرويد  .pdf [Arabic] | 1 | NEW_TERMS_final_6819.csv |
 | 6821 | علم نفس النمو أبو السعد والختاتنة  .pdf [Arabic] | 0 | NEW_TERMS_final_6821.csv |
 | 6822 | علم نفس النمو عادل الأشول  .pdf [Arabic] | 2 | NEW_TERMS_final_6822.csv |
+| 6823 | علم نفس النمو من الطفولة إلى المراهقة  .pdf [Arabic] | 3 | NEW_TERMS_final_6823.csv |
+| 6824 | علم_ابنك_كيف_يكره_أخاه_عبد_الله_عبد_المعطي.pdf [Arabic] | 1 | NEW_TERMS_final_6824.csv |
+| 6827 | علم_النفس_الارشادي_احمد_عبد_اللطيف.pdf [Arabic] | 12 | NEW_TERMS_final_6827.csv |
+| 6829 | علم_النفس_التربوي_عبد_المجيد_نشواتي.pdf [Arabic] | 21 | NEW_TERMS_final_6829.csv |
+| 6830 | علم_النفس_الحديث_ونتائجه_الاجتماعية.pdf [Arabic] | 1 | NEW_TERMS_final_6830.csv |
+| 6831 | علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية.pdf [Arabic] | 13 | NEW_TERMS_final_6831.csv |
+| 6832 | علمـ النفس التربوي (النظرية ♦ التطبيق)  .pdf [Arabic] | 13 | NEW_TERMS_final_6832.csv |
+| 6833 | علمنف النمو مريم سليم  .pdf [Arabic] | 11 | NEW_TERMS_final_6833.csv |
+| 6834 | عن العصيان - إريك فروم.pdf [Arabic] | 4 | NEW_TERMS_final_6834.csv |
+| 6838 | فاعلية_العلاج_المعرفي_السلوكي_في_معالجة_بعض_اضطرابات_القلق.pdf [Arabic] | 3 | NEW_TERMS_final_6838.csv |
+| 6839 | فاي_رحلة_من_الدماغ_إلى_الروح_نظرية_عصبية_في_تفسير_الوعي_جوليو_تونوني.pdf [Arabic] | 3 | NEW_TERMS_final_6839.csv |
 | 6841 | فعالية_ممارسه_العلاج_المعرفي_السلوكي_فـي_خفض_اضطرابات_القلق_الاجتماعي.pdf [Arabic] | 3 | NEW_TERMS_final_6841.csv |
+| 6842 | فـن_العلاج_النفسي_بواسطة_أنطوني_ستور_ترجمة_د_لطفي_فطيم.pdf [Arabic] | 5 | NEW_TERMS_final_6842.csv |
+| 6846 | فن الامتنان طريقك الى السعادة الداخلية  .pdf [Arabic] | 3 | NEW_TERMS_final_6846.csv |
+| 6847 | فن التفكير الواضح  .pdf [Arabic] | 18 | NEW_TERMS_final_6847.csv |
+| 6848 | فن الذكاء الاجتماعي  .pdf [Arabic] | 3 | NEW_TERMS_final_6848.csv |
+| 6849 | فن اللامبالاة  .pdf [Arabic] | 6 | NEW_TERMS_final_6849.csv |
 | 6851 | فنيات العلاج السلوكي المعرفي (1).pdf [Arabic] | 1 | NEW_TERMS_final_6851.csv |
 | 6852 | فنيات_العلاج_المعرفي_دليل_الممارسين.pdf [Arabic] | 98 | NEW_TERMS_final_6852.csv |
+| 6853 | فهم الأمراض النفسية منطقيا ، دين برنيت  .pdf [Arabic] | 16 | NEW_TERMS_final_6853.csv |
+| 6854 | فوبيا قراءة في سيكولوجية الخوف  .pdf [Arabic] | 39 | NEW_TERMS_final_6854.csv |
+| 6856 | في دايرة الرحلة محمد طه  .pdf [Arabic] | 5 | NEW_TERMS_final_6856.csv |
 | 6860 | قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران  .pdf [Arabic] | 180 | NEW_TERMS_final_6860.csv |
 | 6861 | قاموس مصطلحات علم النفس  .pdf [Arabic] | 54 | NEW_TERMS_final_6861.csv |
+| 6865 | قصتي_المؤلمة_مع_الوسواس_المؤلف عبدالله.pdf [Arabic] | 2 | NEW_TERMS_final_6865.csv |
+| 6866 | قصص المتعافين  .pdf [Arabic] | 3 | NEW_TERMS_final_6866.csv |
+| 6876 | قوة العادات  .pdf [Arabic] | 2 | NEW_TERMS_final_6876.csv |
+| 6879 | قياس الشخصية لأحمد عبدالخالق PDF  .pdf [Arabic] | 20 | NEW_TERMS_final_6879.csv |
+| 6882 | كتاب 100 طريقة للسعادة دليل الاشخاص المشغولين د.تيموثي جيه شارب  .pdf [Arabic] | 12 | NEW_TERMS_final_6882.csv |
+| 6884 | كتاب الارشاد النفسي د. صفاء  .pdf [Arabic] | 11 | NEW_TERMS_final_6884.csv |
+| 6885 | كتاب الاكتئاب هناك مخرج - أوسم وصفي PDF  .pdf [Arabic] | 6 | NEW_TERMS_final_6885.csv |
+| 6887 | كتاب الإساءة إلى الأطفال - أوسم وصفي PDF  .pdf [Arabic] | 11 | NEW_TERMS_final_6887.csv |
+| 6889 | كتاب التعثر في السعادة – دانييل جيلبرت  .pdf [Arabic] | 6 | NEW_TERMS_final_6889.csv |
+| 6890 | كتاب التفكير الخارق - جابرييل واينبرج ولورين ماكان  .pdf [Arabic] | 1 | NEW_TERMS_final_6890.csv |
+| 6892 | كتاب التكيف النفسي مصطفي فهمي  .pdf [Arabic] | 9 | NEW_TERMS_final_6892.csv |
 | 6895 | كتاب الذكاء العاطفي  .pdf [Arabic] | 0 |  |
 | 6898 | كتاب الشخصية القوية - ياسر الحزيمي (كامل)  .pdf [Arabic] | 0 |  |
 | 6899 | كتاب الصورة الذاتية - أوسم وصفي PDF  .pdf [Arabic] | 0 |  |
@@ -2670,15 +2834,74 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6902 | كتاب العلاج السلوكي المعرفي ببساطة CBT - ماثيو مكاي  .pdf [Arabic] | 0 |  |
 | 6903 | كتاب العلاج النفسي الديناميكي قصير الأمد  .pdf [Arabic] | 3 | NEW_TERMS_final_6903.csv |
 | 6905 | كتاب المرشد في العلاج النفسي .pdf [Arabic] | 0 |  |
+| 6906 | كتاب المشورة الفعالة نحو النضج المسيحي - لورانس ج. كراب الإبن (Www.christianlib.com)  .pdf [Arabic] | 6 | NEW_TERMS_final_6906.csv |
+| 6908 | كتاب أتقن تفكيرك - تيبو موريس  .pdf [Arabic] | 1 | NEW_TERMS_final_6908.csv |
+| 6909 | كتاب أحتاج إلى المساعدة إدمان العلاقات والجنس والمخدرات - أوسم وصفي PDF  .pdf [Arabic] | 2 | NEW_TERMS_final_6909.csv |
+| 6910 | كتاب أفكار القلب كنز من الحكمة الداخلية PDF - لويز هاي  .pdf [Arabic] | 2 | NEW_TERMS_final_6910.csv |
+| 6911 | كتاب تجاوز مستويات الوعي PDF - ديفيد هاوكينز  .pdf [Arabic] | 8 | NEW_TERMS_final_6911.csv |
+| 6912 | كتاب تحليل الشخصية  .pdf [Arabic] | 4 | NEW_TERMS_final_6912.csv |
+| 6913 | كتاب تطوير الذات ومهارات الحياة  .pdf [Arabic] | 1 | NEW_TERMS_final_6913.csv |
+| 6914 | كتاب حكمة اليوم نحو النجاح  .pdf [Arabic] | 0 |  |
+| 6916 | كتاب ذاتي-التحليل الوظيفي للسلوك-لوفاس 2  .pdf [Arabic] | 3 | NEW_TERMS_final_6916.csv |
+| 6917 | كتاب سيكولوجية المال PDF - مورجان هاوسل PDF  .pdf [Arabic] | 6 | NEW_TERMS_final_6917.csv |
+| 6918 | كتاب علاقات خطره (د محمد طه)  .pdf [Arabic] | 4 | NEW_TERMS_final_6918.csv |
+| 6919 | كتاب علم النفس  .pdf [Arabic] | 15 | NEW_TERMS_final_6919.csv |
+| 6920 | كتاب علم النفس الرياضي د عامر الخيكاني واخرون  .pdf [Arabic] | 21 | NEW_TERMS_final_6920.csv |
+| 6921 | كتاب علم النفس الفسيولوجي  .pdf [Arabic] | 4 | NEW_TERMS_final_6921.csv |
+| 6925 | كتاب قوة الانضباط الذاتي - بيتر هولينز  .pdf [Arabic] | 2 | NEW_TERMS_final_6925.csv |
+| 6927 | كتاب لماذا نفعل الأشياء التي نفعلها - علم النفس بإيجاز - جويل ليفي  .pdf [Arabic] | 10 | NEW_TERMS_final_6927.csv |
+| 6928 | كتاب مدخل إلى العلاج النفسي الوجودي  .pdf [Arabic] | 11 | NEW_TERMS_final_6928.csv |
+| 6930 | كتاب مشوار الحب والنضج - أوسم وصفي (www.christianlib.com)  .pdf [Arabic] | 0 |  |
+| 6932 | كتاب مهارات المشورة للدكتور أوسم وصفى  .pdf [Arabic] | 21 | NEW_TERMS_final_6932.csv |
 | 6933 | كتاب نظريات النمو مفاهيم وتطبيقات  .pdf [Arabic] | 43 | NEW_TERMS_final_6933.csv |
+| 6934 | كتاب نموذج الحرية للتحرر من الإدمان للأبد  .pdf [Arabic] | 5 | NEW_TERMS_final_6934.csv |
+| 6935 | كتاب هدوء في عاصفة الهلع  .pdf [Arabic] | 5 | NEW_TERMS_final_6935.csv |
+| 6936 | كتاب-العلاج-المعرفي-السلوكي.pdf [Arabic] | 6 | NEW_TERMS_final_6936.csv |
+| 6937 | كتاب_استراتيجيات_العلاج_النفسي_المعرفي_في_علاج_الذهان_المبكر_و_الحاد.pdf [Arabic] | 27 | NEW_TERMS_final_6937.csv |
+| 6938 | كتاب_العلاج_النفسي_بين_الفلسفات_الشرقية_والعلوم_الغربية.pdf [Arabic] | 7 | NEW_TERMS_final_6938.csv |
+| 6947 | كن سويا الكتاب كامل - 251024 - 200305  .pdf [Arabic] | 0 |  |
+| 6948 | كيف تترك شخصًا نرجسيا د سارة ديفيز  .pdf [Arabic] | 5 | NEW_TERMS_final_6948.csv |
+| 6950 | كيف تقطع علاقتك بهاتفك - مكتبة زاد  .pdf [Arabic] | 7 | NEW_TERMS_final_6950.csv |
+| 6951 | كيف تقلع عن الإباحية للإبد  .pdf [Arabic] | 3 | NEW_TERMS_final_6951.csv |
+| 6952 | كيف توقف العادة السرية  .pdf [Arabic] | 1 | NEW_TERMS_final_6952.csv |
+| 6954 | كيف يستطيع تفكيرك ان يشفي جسدك  .pdf [Arabic] | 1 | NEW_TERMS_final_6954.csv |
 | 6960 | كيفيةعمل (التقرير الاجتماعي ومتابعة الحالة  .pdf [Arabic] | 1 | NEW_TERMS_final_6960.csv |
+| 6963 | لا تستطيع افساد يومي ! الن كلاين  .pdf [Arabic] | 0 | NEW_TERMS_final_6963.csv |
+| 6964 | لا تكن لطيفا أكثر من اللازم  .pdf [Arabic] | 0 | NEW_TERMS_final_6964.csv |
+| 6965 | لا تهتم بصغائر الأمور فكل الأمور صغائر  .pdf [Arabic] | 0 | NEW_TERMS_final_6965.csv |
+| 6966 | لا مزيد من الإنغماس فى هموم الآخرين  .pdf [Arabic] | 0 | NEW_TERMS_final_6966.csv |
+| 6968 | لاتصدق كل ما تفكر فيه 6 أخطاء أساسية  .pdf [Arabic] | 0 | NEW_TERMS_final_6968.csv |
+| 6969 | لأ بطعم الفلامنكو  .pdf [Arabic] | 1 | NEW_TERMS_final_6969.csv |
+| 6970 | لحظات حضور  .pdf [Arabic] | 0 | NEW_TERMS_final_6970.csv |
 | 6971 | لصوص الصحة النفسية - النبذة  .pdf [Arabic] | 1 | NEW_TERMS_final_6971.csv |
 | 6972 | لعب_الأدوار_في_العلاج_النفسي_دليل_المعالج.pdf | 6 | NEW_TERMS_final_6972.csv |
+| 6974 | لغات الحب الخمس  .pdf [Arabic] | 6 | NEW_TERMS_final_6974.csv |
+| 6975 | لليوم فقط  .pdf [Arabic] | 1 | NEW_TERMS_final_6975.csv |
+| 6976 | لماذا اخشى ان اقول لك من انا  .pdf [Arabic] | 0 | NEW_TERMS_final_6976.csv |
+| 6978 | لماذا لا ينصت الرجال ولا تجيد المراة قراءة الخرائط  .pdf [Arabic] | 0 | NEW_TERMS_final_6978.csv |
+| 6980 | لماذا يتصادم المريخ والزهرة  .pdf [Arabic] | 0 | NEW_TERMS_final_6980.csv |
+| 6983 | لماذا_نكتئب_وكيف_نتعافى_،_همام_يحيى_1.pdf [Arabic] | 0 | NEW_TERMS_final_6983.csv |
 | 6988 | ما تشعر به يمكنك علاجه جون جراي PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6988.csv |
 | 6989 | ما هو الفصام.pdf [Arabic] | 3 | NEW_TERMS_final_6989.csv |
 | 6990 | ما هو الفصام؟.docx [Arabic] | 12 | NEW_TERMS_final_6990.csv |
+| 6994 | مبادئ التواصل مع الذات  .pdf [Arabic] | 0 | NEW_TERMS_final_6994.csv |
+| 6995 | مبادئ التوجيه والارشاد النفسي  .pdf [Arabic] | 1 | NEW_TERMS_final_6995.csv |
+| 6997 | مبادئ العلاج النفسي  .pdf [Arabic] | 0 | NEW_TERMS_final_6997.csv |
+| 6998 | مبادئ علم النفس - وليم جيمس .  .pdf [Arabic] | 0 | NEW_TERMS_final_6998.csv |
+| 7000 | مبادئ علم النفس التربوي.pdf [Arabic] | 6 | NEW_TERMS_final_7000.csv |
+| 7006 | متاهات_النفس_و_ضوابط_علاجها_محاولة_في_العلاج_النفسي_النسقي_مع_مرشد.pdf [Arabic] | 8 | NEW_TERMS_final_7006.csv |
+| 7008 | متعاف قصص واقعية وحلول عملية لمشكلة ضعف الانتصاب الناتجة عن إدمان الإباحية PDF  .pdf [Arabic] | 0 | NEW_TERMS_final_7008.csv |
 | 7011 | مجموعات المساندة  .pdf [Arabic] | 6 | NEW_TERMS_final_7011.csv |
 | 7012 | محاضرات في علم النفس الصحة علم النفس العصبي  .pdf [Arabic] | 5 | NEW_TERMS_final_7012.csv |
+| 7013 | محاضرات في علم النفس المرضي للطفل و المراهق (  .pdf [Arabic] | 1 | NEW_TERMS_final_7013.csv |
+| 7014 | محاضرات في علوم التربية  .pdf [Arabic] | 4 | NEW_TERMS_final_7014.csv |
+| 7017 | محاط بالمرضى النفسيين - توماس اريكسون - - Anna's Archive  .pdf [Arabic] | 0 | NEW_TERMS_final_7017.csv |
+| 7020 | محبة من يعاني من اضطراب ثنائي القطب  .pdf [Arabic] | 0 | NEW_TERMS_final_7020.csv |
+| 7021 | مختصر التحليل النفسي.pdf [Arabic] | 0 | NEW_TERMS_final_7021.csv |
+| 7022 | مختصر أساليب العلاج النفسي  .pdf [Arabic] | 0 | NEW_TERMS_final_7022.csv |
+| 7024 | مدارس علم النفس PDF  .pdf [Arabic] | 0 | NEW_TERMS_final_7024.csv |
+| 7026 | مدخل الى علم النفس - عماد عبد الرحيم الزغول وعلي فالح الهنداوي  .pdf [Arabic] | 10 | NEW_TERMS_final_7026.csv |
+| 7027 | مدخل إلى التفكير الناقد الطبعة الثانية أليك فيشر المكتبة نت  .pdf [Arabic] | 2 | NEW_TERMS_final_7027.csv |
 | 7039 | مظاهر_الحرمان_في_رسوم_فان_كوخ_وفق_نظرية_الحاجات_عند_ماسلو.pdf [Arabic] | 8 | NEW_TERMS_final_7039.csv |
 | 7044 | مقاربة المريض النفسي- الفصام .pdf [Arabic] | 5 | NEW_TERMS_final_7044.csv |
 | 7045 | مقدمة فى العلاج الجمعىl م)  .pdf [Arabic] | 3 | NEW_TERMS_final_7045.csv |
@@ -4808,7 +5031,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 8027 | Psychology and Neuroscience Dictionary  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 8030 | Techniques of Psychotherapy  .pdf | dup of an earlier queue file (same name and size) |
 
-### Arabic / non-English (455)
+### Arabic / non-English (520)
 
 | Order | Book | Note |
 |---|---|---|
@@ -5214,6 +5437,10 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6286 | الاهداف براين تريسي  .pdf | Arabic pass; Brian Tracy goal-setting self-help/management |
 | 6287 | الأب الغني، الأب الفقير ـ  .pdf | Arabic pass; personal finance, not psychology |
 | 6296 | الإحصاء الوصفي في العلوم النفسية والتربوية نادية عبد السلام  .pdf | Arabic pass; descriptive statistics, pure statistics (same topic as 6289) |
+| 6306 | الإسعافات الأولية ... دليل العاملين في الميدان PDF  .pdf | Arabic pass: first aid manual, not psychology |
+| 6313 | البحث - العلمي - مفهومه - وأدواته - وأساليبه ذوقان عبيدات  .pdf | Arabic pass: general scientific research methods textbook, not psychology |
+| 6316 | البشر موجز تاريخ الفشل وكيف أفسدنا كل شيء  .pdf | Arabic pass: popular history (history of human failure), not psychology |
+| 6321 | التأملات.pdf | Arabic pass: Marcus Aurelius Meditations, philosophy, not psychology |
 | 6334 | التطوير التنظيمي  .pdf | Arabic pass; organizational-development and HR manual, not psychology |
 | 6337 | التعافي من الإدمان - برامج الوقاية من الانتكاسة  .pdf | Arabic pass; duplicate title of 6336, recovery from addiction counseling manual |
 | 6343 | التفرد والنرجسية ، ماريو جاكوبي  .pdf | Arabic pass: duplicate of 6344 (same Jacoby, Individuation and Narcissism). |
@@ -5235,9 +5462,15 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6397 | السر في السكينة - راين هوليداي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6398 | السرطان ليس النهاية cancer not the end  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6401 | الشامل في مهارات التفكير ثائر حسين  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6402 | الشخصية الإنسانية و اضطراباتها النفسية رؤية في اطار علم النفس الإيجابي  .pdf | Arabic pass: OCR garbled, only generic/dup terms |
+| 6406 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل (1).pdf | Arabic pass: duplicate of 6405 (same book, Al-Buhairi) |
+| 6413 | الصحة النفسية ـ التكيف ـ فهمي.pdf | Arabic pass: duplicate of 6409 (Mustafa Fahmi, same book) |
 | 6419 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية.pdf | Arabic text; needs a separate Arabic pass |
 | 6421 | الصدمات النفسية بين الأجيال  .pdf | Arabic pass; interview transcript, all terms already in Atlas |
+| 6426 | الطريق إلى قلب الرجل ketabpedia.com -  .pdf | Arabic pass; skipped: not psychology (relationships/dating advice) |
 | 6427 | الطريقة السهلة للإقلاع عن الإباحية - ملخّص عربي  .pdf | Arabic pass; popular addiction self-help summary, all terms dup |
+| 6429 | الطمأنينة الفلسفية - كتاب - سعيد ناشيد - مكتبة كل الكتب  .pdf | Arabic pass; skipped: philosophy book, not psychology |
+| 6431 | العادات السبع للناس الأكثر فاعلية (كوفي, ستيفن آر) (Z-Library)  .pdf | Arabic pass; skipped: management/self-help (7 Habits), not psychology |
 | 6457 | العلاج المعرفي السلوكي م.pdf | Arabic pass; duplicate of 6453 |
 | 6489 | العيش الطيب-موقع كتابي  .pdf | Arabic pass: popular spirituality and energy self-help, not psychology |
 | 6492 | الفصام.pdf | Arabic text; needs a separate Arabic pass |
@@ -5245,24 +5478,79 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6513 | الكوتشنج التدريب بالمعايشة  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6523 | المدخل الى مناهج البحث العلمي - محمد محمد قاسم PDF  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic ref pass: skipped - research-methods textbook in running prose (24 chapters), no glossary, index or headword entries; not dictionary/encyclopedia style |
+| 6540 | المناهج التربوية-محمد حسن حمادات PDF  .pdf | Arabic pass; educational curricula, not psychology |
+| 6553 | الوحدة النفسية لدى المسنين المقيمين بدار العجزة 2023  .pdf | Arabic pass; thesis on loneliness in elderly; theory chapters not OCR'd, no new terms in OCR'd pages |
+| 6556 | الوسواس القهري و علاجه السلوكي .pdf | Arabic pass; duplicate of 6555 (identical text) |
+| 6560 | الوصول الي نعم. فن التفاوض  .pdf | Arabic pass; negotiation (Getting to Yes), not psychology |
+| 6563 | الوعي.pdf | Arabic pass; Consciousness: A Very Short Introduction; philosophy, only terms already in Atlas |
+| 6565 | الى المنكسرة قلوبهم أدهم الشرقاوي  .pdf | Arabic pass; popular religious/literary essays, not psychology |
+| 6566 | انتصار الدين .pdf | Arabic pass; Lacan religion lectures; philosophical, no usable new terms |
+| 6567 | انفعالات - جاك دريدا PDF  .pdf | Arabic pass; Derrida Passions; philosophy |
+| 6568 | انفعالات النفس PDF  .pdf | Arabic pass; Descartes Passions of the Soul; philosophy |
+| 6576 | أريد أن أنام - هارييت جريفي  .pdf | Arabic pass: skipped, sleep-health advice book, not psychology |
+| 6580 | أساسيات العلاقة الخاصة  .pdf | Arabic pass: skipped, religious marital/sex guide, not psychology |
+| 6589 | أسباب للبقاء حياً PDF  .pdf | Arabic pass: skipped, personal depression memoir, no term source |
 | 6594 | أسس علم النفس العام .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6597 | أصول البحث العلمي ومناهجه  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6622 | أنواع معرفة النفس.pdf | Arabic pass: skipped: Islamic philosophy/gnosis (religion), not psychology |
 | 6623 | أهم - خمسة - أشياء - يندم - عليها - المرء - عند - الموت بروني وير - موقع المكتبة.نت  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6627 | إدارة الأولويات  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
 | 6628 | إدارة الذات  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6635 | إشكالية المنهج في هيرمينوطيقا بول ريكور ، نحو تأسيس هيرمينوطيقا للحوار  .pdf | Arabic pass: philosophy (Ricoeur hermeneutics), not psychology |
 | 6645 | بحث حول الخدمة الاجتماعية عند المسنين  .pdf | Arabic pass: social work for the elderly, not psychology |
+| 6664 | تطور_المتع_البشرية_رغبات_وقيود_لـ_.pdf | Arabic pass: sociology of pleasures (Kornreich), index is generic words |
+| 6687 | حالة الآلة الإنسان  .pdf | Arabic pass: Dewey 303.48 sociology of technology |
 | 6693 | حقيبة مهارات التفكير الناق  .pdf | Arabic pass: critical thinking training program, education skills not psychology terms |
+| 6695 | خذها بقوة  .pdf | Arabic pass: not psychology, success/self-help motivation |
+| 6704 | دكتاتورية المستنيرين، روح الإنسانوية العابرة وأهدافها - أولغا تشيتفيريكوفا  .pdf | Arabic pass: not psychology, politics/ideology (humanism) |
 | 6717 | دليل كتابة الكورس.pdf | Arabic pass: course-writing/legal guide for a product, not psychology |
+| 6727 | دوائر اللذة - كريم الشاذلي  .pdf | Arabic pass; popular sexual-relations guide, no named terms |
+| 6729 | دورة الاسعافات الاولية  .pdf | Arabic pass; first aid, not psychology |
+| 6736 | رحلة لأعماق الوعي  .pdf | Arabic pass; popular self-awareness essays, no named terms |
 | 6738 | رسائل الامتنان  .pdf | Arabic pass; Law-of-attraction gratitude letters, not psychology |
 | 6741 | سجل العلاج النفسي.pdf | Arabic pass; Blank supervision logbook form, no terms |
+| 6768 | طبائع الشخصيات - ثيوفراسطوس - مكتبة أبوالعيس  .pdf | Arabic pass: not psychology (ancient Greek character sketches, literature/philosophy) |
+| 6775 | عرض مادة التفكير المنهجي  .pdf | Arabic pass: not psychology (Islamic methodological-thinking training slides) |
+| 6777 | عصر الفراغ الفردانية المعاصرة وتحولات ما بعد الحداثة جيل ليبوفتسكي 2  .pdf | Arabic pass: not psychology (sociology/philosophy of postmodern individualism, Lipovetsky) |
+| 6782 | علم الاجتماع النشأة و التطور - عبد الله محمد عبد الرحمن - مكتبة شغف  .pdf | Arabic pass: not psychology (general sociology textbook) |
 | 6786 | علم النفس   2.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6843 | فقط أنصت  .pdf | Arabic pass: skipped - business/communication self-help (Just Listen), not psychology; index is generic phrases |
+| 6862 | قانون لا يقبل الجدل في القيادة 21  .pdf | Arabic pass: skipped - leadership/management (21 Laws of Leadership), not psychology |
+| 6864 | قدرات الدماغ الفائقه PDF  .pdf | Arabic pass: skipped - parapsychology/pseudoscience (own physics theories), no contents or index |
+| 6867 | قلق الانفصال  .pdf | Arabic pass: Thesis (separation anxiety / Eysenck); contents + pp13-60 read: all concepts already in Atlas |
+| 6868 | قلق السعي الى المكانة  .pdf | Arabic pass: Popular philosophy (De Botton); only Status Anxiety, already in Atlas |
+| 6869 | قلق المستقبل وسمات الشخصية  .pdf | Arabic pass: Thesis (future anxiety / Big Five); contents + pp13-70 read: all concepts already in Atlas |
+| 6870 | قواعد الحياة  .pdf | Arabic pass: Self-help life rules, no psychology terms |
+| 6871 | قوانين المؤسسات الصحية  .pdf | Arabic pass: Health-institution law/management, not psychology |
+| 6872 | قوة الآن إيكارت تول  .pdf | Arabic pass: Spiritual teaching (Tolle); Pain-Body already in Atlas |
+| 6873 | قوة التفكير الايجابي في الاعمال - سكوت دبليو فنترلا  .pdf | Arabic pass: Business positive-thinking management book; no new terms |
+| 6874 | قوة التفكيــر الايجــابي  .pdf | Arabic pass: Popular positive-thinking self-help; terms already in Atlas |
+| 6875 | قوة الرفض الإيجابي  .pdf | Arabic pass: Negotiation/management (Ury), not psychology |
+| 6877 | قوة الغضب - أوسم وصفي  .pdf | Arabic pass: Popular anger/emotion book (partial OCR chapters); terms already in Atlas |
+| 6878 | قوة الفشل PDF  .pdf | Arabic pass: Self-help on failure; no new terms |
+| 6881 | كاثرين جيمس لرفع طاقة الأنوثة  .pdf | Arabic pass: skipped, popular femininity/dating self-help, not psychology |
+| 6883 | كتاب اعترافات نفسية 1  .pdf | Arabic pass: skipped, a novel (رواية), not psychology |
+| 6888 | كتاب التركيز الفائق - كريس بيلي  .pdf | Arabic pass: skipped, productivity/time-management book, not psychology |
+| 6891 | كتاب التفكير الواضح - شين باريش  .pdf | Arabic pass: skipped, general decision-making/self-improvement, not psychology |
 | 6893 | كتاب الحياة المنطقية نحول الهدف  .pdf | Arabic pass: Rick Warren Purpose Driven Life; Christian devotion, not psychology |
 | 6894 | كتاب الخروج من دائرة الراحة رؤية نعمة عمل PDF جورج فيروير  .pdf | Arabic pass: George Verwer comfort-zone missions book; religion, not psychology |
 | 6896 | كتاب الروحانية الناضجة وجدانيا - بيتر سكزيرو - ترجمة د. أوسم وصفي  .pdf | Arabic pass: Scazzero Emotionally Healthy Spirituality; Christian spirituality |
 | 6897 | كتاب الشجاعة على التغيير  .pdf | Arabic pass: Al-Anon Courage to Change daily reader; no glossary or technical headwords |
 | 6904 | كتاب الفشل البناء لـ جون سى ماكسويل  .pdf | Arabic pass: Maxwell Failing Forward; business success book, not psychology |
+| 6907 | كتاب المعنى المسيحي للجنس - د. عادل حليم  .pdf | Arabic pass: skipped, Christian sexual ethics/theology, not psychology |
+| 6915 | كتاب حياة الله في نفس الإنسان - هنري سكوجال  .pdf | Arabic pass: skipped, Christian devotional classic (Scougal), not psychology |
+| 6922 | كتاب قبل أن تبدأ النوفاب - ترجمة نوفاب بالدارجة  .pdf | Arabic pass: NoFap self-help (abstinence guide), not a psychology term source |
+| 6923 | كتاب قطعت قيودي - مفاهيم روحية للتحرر من قيود الإباحية - الراهب متى المقاري (Www.christianlib.com)  .pdf | Arabic pass: Christian spiritual guide on pornography, religion not psychology |
+| 6924 | كتاب قواعد الدماغ جون مدينه  .pdf | Arabic pass: biology of ageing and longevity (genes, telomeres), not psychology |
+| 6929 | كتاب مساري مهارات حياتية للعيش كما ينبغي محمد الأديمي  .pdf | Arabic pass: youth life-skills self-help; generic chapter titles, no psychology terms |
+| 6931 | كتاب معرفة الله والنفس - أوسم وصفي وماهر صموئيل PDF  .pdf | Arabic pass: not psychology (Christian spiritual-growth book, knowing God and self) |
 | 6941 | كتيب المشاعر الأساسية  .pdf | Arabic pass; Popular emotions marketing booklet, no named techniques |
+| 6946 | كن انت  .pdf | Arabic pass: not psychology (spiritual / new-age self-development) |
+| 6962 | لا اريد المزيد من الجبن - ريتشارد تمبلر - عصير الكتب PDF  .pdf | Arabic pass: Skipped: career change/job-search advice, outside psychology/counselling scope; source_page=PDF OCR marker |
+| 7005 | مت فارغا  .pdf | Arabic pass; Work/productivity and creative self-help; outside psychology scope |
+| 7007 | متاهة التواصل الإجتماعي في الفضاء العام نظرية في فلسفة الاتصال في عالم متغير  .pdf | Arabic pass; Media studies and philosophy of communication; outside psychology scope |
+| 7010 | مجتمع الاحتراق النفسي لـ بيونغ ـ شول هان  .pdf | Arabic pass; skipped: philosophical/social-critical essay by Byung-Chul Han, not a psychology or clinical reference; contents reviewed. |
+| 7023 | مدارس علم النفس  .pdf | Arabic pass; skipped: same title and author as 7024, 2025 second edition of Schools of Psychology; processed 7024 with available contents. |
 | 7055 | مقياس هيرمان لأنماط التفكير  .pdf | Arabic text; needs a separate Arabic pass |
 | 7059 | ملخص كتاب اسرار النجاح بالعمل 50 طريقة للتفوق  .pdf | Arabic pass: skipped, not psychology (workplace success tips book summary, management/self-help) |
 | 7073 | مهارات_العلاج_المعرفي_السلوكي_والعلاج_الجدلي_لاضطراب_الشخصية_الحدية.pdf | Arabic text; needs a separate Arabic pass |

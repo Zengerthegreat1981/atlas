@@ -1,0 +1,22 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Baseline,الخط القاعدي,con-baseline-operant-level,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,575,Operant level
+2,Confirmation Reinforcement,التعزيز التثبيتي,tec-confirmation-reinforcement,عربي + إنجليزي,technique,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,574,Programmed learning
+3,Criterion-Referenced Measurement,القياس المعتمد على المحك,proc-criterion-referenced-measurement,عربي + إنجليزي,procedure,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,597,Printed as Criterion-Referenced
+4,Essay Tests,الاختبارات المقالية,ins-essay-tests,عربي + إنجليزي,instrument,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,615,Educational measurement
+5,Expository Teaching,التعليم الشرحي,tec-expository-teaching,عربي فقط,technique,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,545,English translated
+6,Feedback,التغذية الراجعة,con-feedback-motor-learning,عربي فقط,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,515,English translated
+7,Formal Discipline,الترويض الشكلي,sch-formal-discipline-doctrine,عربي + إنجليزي,school,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,525,Transfer of training
+8,Hierarchical Teaching Model,نموذج التعليم الهرمي,sch-hierarchical-teaching-model,عربي + إنجليزي,school,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,582,Gagne
+9,Identical Elements Theory,نظرية العناصر المتماثلة,sch-identical-elements-theory,عربي + إنجليزي,school,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,525,Thorndike; transfer of training
+10,Inductive Thinking,التفكير الاستقرائي,con-inductive-thinking-teaching-model,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,562,Teaching model
+11,Informational Stress,الانعصاب المعلوماتي,con-informational-stress,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,513,Motor learning
+12,Learning to Learn,تعلم التعلم,con-learning-to-learn,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,531,Transfer of learning
+13,Massed Practice,التدريب المستمر,tec-massed-practice-motor,عربي فقط,technique,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,512,English translated; continuous practice without rest
+14,Matching Test,اختبار المطابقة,ins-matching-test,عربي + إنجليزي,instrument,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,622,Educational measurement
+15,Mediation Theory,نظرية التوسط,sch-mediation-theory-transfer,عربي + إنجليزي,school,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,521,Transfer of learning
+16,Motor Learning,التعلم الحركي,con-motor-learning-educational,عربي فقط,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,512,English translated
+17,Norm-Referenced Measurement,القياس المعتمد على المعيار,proc-norm-referenced-measurement,عربي + إنجليزي,procedure,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,597,Printed as Norm-Referenced
+18,Problem-Solving Learning,تعلم حل المشكلة,con-problem-solving-learning-gagne,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,590,Gagne hierarchy
+19,Spiral Curriculum,المنهاج اللولبي,con-spiral-curriculum,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,560,Bruner
+20,Usability,قابلية الاستعمال,con-usability-test-property,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,597,Test property besides validity and reliability
+21,Warm-Up Effect,الاستعداد التمهيدي,con-warm-up-effect-learning,عربي + إنجليزي,concept,psychology,علم_النفس_التربوي_عبد_المجيد_نشواتي,532,Printed as Warm-Up

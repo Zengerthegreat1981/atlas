@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Empirical Reliability,الثبات الأمبريقي,con-empirical-reliability,عربي + إنجليزي,concept,psychology,بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن,43,English printed
+2,Item Discrimination Parameter,معلم التمييز,con-item-discrimination-parameter,عربي فقط,concept,psychology,بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن,26,English translated
+3,Schizophrenia Detection Scale,مقياس الكشف عن مرض الفصام,ins-schizophrenia-detection-scale,عربي فقط,instrument,psychiatry,بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن,1,37-item scale built in Jordan by Hadeel Al-Hawawsheh with IRT; English translated
+4,Speededness,التحرر من السرعة,con-speededness,عربي + إنجليزي,concept,psychology,بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن,28,IRT assumption; English printed
+5,Unidimensionality,أحادية البعد,con-unidimensionality,عربي + إنجليزي,concept,psychology,بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن,27,IRT assumption; English printed

@@ -1,0 +1,14 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Academic Delay,التأخر الدراسي,con-academic-delay,عربي فقط,concept,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,10,English translated
+2,Adolescent Psychology,سيكولوجية المراهقة,sch-adolescent-psychology,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,11,English translated
+3,Adult Psychology,سيكولوجية الراشد,sch-adult-psychology,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,12,English translated
+4,Adult Psychopathology,علم النفس المرضي للراشد,sch-adult-psychopathology,عربي فقط,school,psychiatry,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,8,English translated
+5,Consumer Behavior,سلوك المستهلك,con-consumer-behavior,عربي فقط,concept,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,8,English translated
+6,Life Engagement,الاندماج في الحياة,con-life-engagement,عربي فقط,concept,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,9,English translated; positive psychology axis
+7,Mental Workload,العبء الذهني,con-mental-workload-ergonomics,عربي فقط,concept,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,9,English translated
+8,Orthophony,الأرطفونيا,sch-orthophony-speech-therapy,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,12,English translated; speech and language therapy field
+9,Psychological Effects of New Media,الآثار النفسية للإعلام الجديد,con-psychological-effects-of-new-media,عربي فقط,concept,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,11,English translated
+10,Psychology of Aging,سيكولوجية الشيخوخة,sch-psychology-of-aging,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,12,English translated
+11,Psychology of Rumor,علم النفس والشائعة,sch-psychology-of-rumor,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,11,English translated
+12,Psychology of Wars and Disasters,علم النفس والحروب والكوارث,sch-psychology-of-wars-and-disasters,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,11,English translated
+13,Work and Organizational Psychology,علم النفس العمل والتنظيم,sch-work-and-organizational-psychology-axis,عربي فقط,school,psychology,علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية,8,English translated; conference axis

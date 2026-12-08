@@ -1,0 +1,20 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Criterion-Referenced Interpretation,المرجع المحكي,con-criterion-referenced-interpretation,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,9,English translated
+2,Descriptive Numerical Rating Scale,سلم التقدير العددي الوصفي,ins-descriptive-numerical-rating-scale,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,11,English translated
+3,Differential Values Inventory,قائمة القيم الفارقة,ins-differential-values-inventory,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+4,Graphic Descriptive Rating Scale,سلم التقدير البياني الوصفي,ins-graphic-descriptive-rating-scale,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,11,English translated
+5,Graphic Verbal Rating Scale,سلم التقدير البياني اللفظي,ins-graphic-verbal-rating-scale,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,11,English translated
+6,Guilford Creativity Tests,اختبارات جلفورد للقدرات الإبداعية,ins-guilford-creativity-tests,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,9,English translated
+7,Internal Consistency Reliability,الثبات بالاتساق بين البنود,con-internal-consistency-reliability,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,471,English translated
+8,Item Difficulty,صعوبة البند,con-item-difficulty,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,469,English translated
+9,Item Validity,صدق البند,con-item-validity,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,8,English translated
+10,Jung Word Association Test,اختبار تداعي الكلمات عند يونغ,ins-jung-word-association-test,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+11,Kent-Rosanoff Free Association Test,قائمة كنت روزانوف للتداعي اللفظي,ins-kent-rosanoff-free-association-test,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+12,Likert Method of Summated Ratings,طريقة ليكرت للتقديرات التجميعية,tec-likert-method-of-summated-ratings,عربي فقط,technique,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+13,Middlesex Hospital Questionnaire,استخبار مستشفى ميدل ساكس للاضطرابات النفسية,ins-middlesex-hospital-questionnaire,عربي فقط,instrument,psychiatry,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,9,English translated
+14,Norm-Referenced Interpretation,المرجع المعياري,con-norm-referenced-interpretation,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,9,English translated
+15,Rapaport Word Association Test,اختبار تداعي الكلمات عند رابابورت,ins-rapaport-word-association-test,عربي فقط,instrument,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+16,Reliability of Speed Tests,ثبات اختبارات السرعة,con-reliability-of-speed-tests,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,9,English translated
+17,Thurstone Paired Comparison Method,طريقة المقارنة الزوجية لثرستون,tec-thurstone-paired-comparison-method,عربي فقط,technique,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated
+18,Translation Validity,صدق الترجمة,con-translation-validity,عربي فقط,concept,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,470,English translated
+19,Word Association Technique,تداعي الكلمات,tec-word-association-technique,عربي فقط,technique,psychology,أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  ,10,English translated

@@ -1,0 +1,16 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Employee Morale,الروح المعنوية للعاملين,con-employee-morale,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,12,Arabic pass; English translated
+2,Factor Comparison Method,طريقة مقارنة العوامل,proc-factor-comparison-method,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,339,Arabic pass; English translated
+3,Fatigue and Boredom at Work,التعب والملل,con-fatigue-and-boredom-at-work,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,332,Arabic pass; English translated
+4,Individual Analysis,تحليل الفرد,proc-individual-analysis,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,362,Arabic pass; English translated
+5,Industrial Accidents,الحوادث الصناعية,con-industrial-accidents,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,contents,Arabic pass; English translated
+6,Job Analysis Form,استمارة تحليل العمل,ins-job-analysis-form,عربي فقط,instrument,psychology,علم النفس الصناعي والتنظيمي  ,362,Arabic pass; English translated
+7,Job Grading Method,طريقة الفئات,proc-job-grading-method,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,339,Arabic pass; English translated
+8,Physical Working Conditions,ظروف العمل الطبيعية,con-physical-working-conditions,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,362,Arabic pass; English translated
+9,Point Method,طريقة النقط,proc-point-method,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,339,Arabic pass; English translated
+10,Production Curve,منحنى الإنتاج,con-production-curve,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,363,Arabic pass; English translated
+11,Psychology of Management and Organization,سيكولوجية الإدارة والتنظيم,sch-psychology-of-management-and-organization,عربي فقط,school,psychology,علم النفس الصناعي والتنظيمي  ,363,Arabic pass; English translated
+12,Ranking Method,طريقة الترتيب,proc-ranking-method,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,339,Arabic pass; English translated
+13,Shift Work,نوبات العمل,con-shift-work,عربي فقط,concept,psychology,علم النفس الصناعي والتنظيمي  ,contents,Arabic pass; English translated
+14,Vocational Rehabilitation,التأهيل المهني,proc-vocational-rehabilitation,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,331,Arabic pass; English translated
+15,Vocational Transfer,النقل المهني,proc-vocational-transfer,عربي فقط,procedure,psychology,علم النفس الصناعي والتنظيمي  ,362,Arabic pass; English translated

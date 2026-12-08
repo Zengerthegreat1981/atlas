@@ -1,0 +1,14 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Academic Problem,مشاكل الدراسة,con-academic-problem,عربي فقط,concept,psychology,خطة العلاج النفسي  ,189,English translated
+2,Adjustment Disorder with Anxiety,اضطراب التوافق المصحوب بالقلق,dis-adjustment-disorder-with-anxiety,عربي + إنجليزي,disorder,psychiatry,خطة العلاج النفسي  ,170,
+3,Adjustment Disorder with Disturbance of Conduct,اضطراب التوافق المصحوب باضطراب السلوك,dis-adjustment-disorder-with-disturbance-of-conduct,عربي + إنجليزي,disorder,psychiatry,خطة العلاج النفسي  ,170,
+4,Borderline Intellectual Functioning,الأداء المعرفي البيني,dis-borderline-intellectual-functioning,عربي + إنجليزي,disorder,psychiatry,خطة العلاج النفسي  ,163,
+5,Cognitive Disorder Not Otherwise Specified,اضطراب معرفي لم يسبق تصنيفه,dis-cognitive-disorder-not-otherwise-specified,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,182,English translated
+6,Impulse Control Disorder Not Otherwise Specified,اضطراب تحكم في النزعة لم يسبق تصنيفه,dis-impulse-control-disorder-not-otherwise-specified,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,179,English translated
+7,Mild Mental Retardation,التخلف العقلي الطفيف,dis-mild-mental-retardation,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,183,English translated
+8,Night Terror Disorder,اضطراب الفزع الليلي,dis-night-terror-disorder,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,176,English translated
+9,Occupational Problem,مشاكل العمل,con-occupational-problem,عربي فقط,concept,psychology,خطة العلاج النفسي  ,189,English translated
+10,Polysubstance Dependence,إدمان مواد متعددة,dis-polysubstance-dependence,عربي + إنجليزي,disorder,psychiatry,خطة العلاج النفسي  ,164,
+11,Relapsed Addict,المدمن المنتكس,con-relapsed-addict,عربي فقط,concept,psychiatry,خطة العلاج النفسي  ,194,English translated
+12,Sexual Disorder Not Otherwise Specified,اضطراب جنسي لم يسبق تصنيفه,dis-sexual-disorder-not-otherwise-specified,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,180,English translated
+13,Sleepwalking Disorder,اضطراب المشي أثناء النوم,dis-sleepwalking-disorder,عربي فقط,disorder,psychiatry,خطة العلاج النفسي  ,177,English translated
