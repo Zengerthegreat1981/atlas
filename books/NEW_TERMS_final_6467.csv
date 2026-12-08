@@ -1,0 +1,5 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Physiodrama,الفيزيودراما,tec-physiodrama,عربي فقط,technique,psychology,العلاج بالسيكودراما  ,11,English translated
+2,Psychodance,الرقص النفسي,tec-psychodance,عربي فقط,technique,psychology,العلاج بالسيكودراما  ,11,English translated
+3,Psychomusic,الموسيقى النفسية,tec-psychomusic,عربي فقط,technique,psychology,العلاج بالسيكودراما  ,11,English translated
+4,Warm-Up Phase in Psychodrama,مرحلة التهيئة أو الإحماء,proc-psychodrama-warm-up-phase,عربي فقط,procedure,psychology,العلاج بالسيكودراما  ,7,English translated

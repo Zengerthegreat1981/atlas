@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Chemical Therapy,العلاج الكيمياوي,tec-chemical-therapy,عربي فقط,technique,psychiatry,generic__Generic 9__مستند جديد_CamScanner,6,English translated; from contents
+2,Criminal Biology,علم البيولوجيا الجنائي,sch-criminal-biology,عربي فقط,school,psychology,generic__Generic 9__مستند جديد_CamScanner,1,English translated; from contents
+3,Criminal Sociology,علم الاجتماع الجنائي,sch-criminal-sociology,عربي فقط,school,psychology,generic__Generic 9__مستند جديد_CamScanner,1,English translated; from contents
+4,Delusional Psychosis,ذهان الهذاء,dis-delusional-psychosis,عربي فقط,disorder,psychiatry,generic__Generic 9__مستند جديد_CamScanner,6,English translated; from contents
+5,Dominant Sentiment,العاطفة السائدة,con-dominant-sentiment,عربي فقط,concept,psychology,generic__Generic 9__مستند جديد_CamScanner,4,English translated; from contents
+6,Extraverted Personality,الشخصية الانبساطية,con-extraverted-personality,عربي فقط,concept,psychology,generic__Generic 9__مستند جديد_CamScanner,8,English translated; from contents
+7,Feigned Mental Disorder,تصنع الإصابة بعاهة في العقل,dis-feigned-mental-disorder,عربي فقط,disorder,psychiatry,generic__Generic 9__مستند جديد_CamScanner,7,English translated; from contents
+8,Hysteria of Delusional Beliefs,هستيريا المعتقدات الوهمية,dis-hysteria-of-delusional-beliefs,عربي فقط,disorder,psychiatry,generic__Generic 9__مستند جديد_CamScanner,5,English translated; from contents
+9,Insulin Therapy,العلاج بالأنسولين,tec-insulin-therapy,عربي فقط,technique,psychiatry,generic__Generic 9__مستند جديد_CamScanner,6,English translated; from contents
+10,Introverted Personality,الشخصية الانطوائية,con-introverted-personality,عربي فقط,concept,psychology,generic__Generic 9__مستند جديد_CamScanner,8,English translated; from contents
+11,Judicial Psychology,علم النفس القضائي,sch-judicial-psychology,عربي فقط,school,psychology,generic__Generic 9__مستند جديد_CamScanner,2,English translated; from contents
+12,Obsessive Hysteria,الهستيريا التسلطية,dis-obsessive-hysteria,عربي فقط,disorder,psychiatry,generic__Generic 9__مستند جديد_CamScanner,5,English translated; from contents
+13,Psychological Complexes,العقد النفسية,con-psychological-complexes,عربي فقط,concept,psychology,generic__Generic 9__مستند جديد_CamScanner,4,English translated; from contents
+14,Psychological Retardation,التخلف النفسي,con-psychological-retardation,عربي فقط,concept,psychology,generic__Generic 9__مستند جديد_CamScanner,7,English translated; from contents

@@ -1,0 +1,13 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Addiction and Post-Traumatic Stress,الإدمان وحالة إجهاد ما بعد الصدمة,con-addiction-and-post-traumatic-stress,عربي فقط,concept,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,9,English translated
+2,Compulsive Drug User,المتعاطي القهري,con-compulsive-drug-user,عربي فقط,concept,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,18,English translated
+3,DSM-IV Substance Dependence Criteria,معايير الاعتماد على مواد مخدرة حسب DSM4,ins-dsm-iv-substance-dependence-criteria,عربي فقط,instrument,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,24,English translated
+4,Experimental Drug User,المتعاطي المجرب,con-experimental-drug-user,عربي فقط,concept,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,18,English translated
+5,Family Therapy for Addiction,العلاج الأسري للإدمان,tec-family-therapy-for-addiction,عربي فقط,technique,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,43,English translated
+6,ICD-10 Addiction Criteria,المعايير التشخيصية للإدمان في CIM10,ins-icd-10-addiction-criteria,عربي فقط,instrument,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,28,English translated
+7,Integrated Institutional Treatment,العلاج المؤسساتي المتكامل,tec-integrated-institutional-treatment,عربي فقط,technique,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,44,English translated
+8,Occasional Drug User,المتعاطي العرضي,con-occasional-drug-user,عربي فقط,concept,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,18,English translated
+9,Primary Prevention of Addiction,الوقاية من المستوى الأول,tec-primary-prevention-of-addiction,عربي فقط,technique,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,41,English translated
+10,Regular Drug User,المتعاطي المنتظم,con-regular-drug-user,عربي فقط,concept,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,18,English translated
+11,Secondary Prevention of Addiction,الوقاية من المستوى الثاني,tec-secondary-prevention-of-addiction,عربي فقط,technique,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,41,English translated
+12,Tertiary Prevention of Addiction,الوقاية من المستوى الثالث,tec-tertiary-prevention-of-addiction,عربي فقط,technique,psychiatry,الإدمان_على_المخدرات_قراءة_سيكولوجية,41,English translated

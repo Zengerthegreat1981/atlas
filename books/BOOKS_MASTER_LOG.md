@@ -5,11 +5,11 @@ Single master record of the book-scanning project. Source of truth for status is
 ## Totals
 
 - Books in queue: 6090 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)
-- Done (scanned, terms written): 1874 (final: 414, 2022/other/unrenamed/need renaming/OCTOBER: 1384, NOV 26: 50, psych encyclopedia: 26)
-- Skipped: 4216
-- Pending: 0
+- Done (scanned, terms written): 2696 (final: 781, 2022/other/unrenamed/need renaming/OCTOBER: 1609, NOV 26: 280, psych encyclopedia: 26)
+- Skipped: 3030
+- Pending: 364
 - Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.
-- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (31,010 terms, 1,892 files, 0 duplicates at last merge)
+- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (33,479 terms, 2,576 files, 0 duplicates at last merge)
 
 ## How to continue
 
@@ -24,6 +24,7 @@ Single master record of the book-scanning project. Source of truth for status is
 
 | Order | Book | New terms | Output file |
 |---|---|---|---|
+| 2 | 7 شخصيات تسمم حياتكم_أندرو فيولر.pdf [Arabic] | 1 | NEW_TERMS_final_0002.csv |
 | 3 | A Practitioner's Guide to Rational Emotive Behavior Therapy_Raymond A. DiGiuseppe_Kristene A. Doyle_Windy Dryden_Wouter Backx.pdf | 91 | NEW_TERMS_final_0003.csv |
 | 4 | ACT for Depression_Robert D. Zettle.pdf | 88 | NEW_TERMS_final_0004.csv |
 | 5 | ACT on Life Not on Anger_Georg H. Eifert_Matthew McKay_John P. Forsyth.pdf | 23 | NEW_TERMS_final_0005.csv |
@@ -32,6 +33,44 @@ Single master record of the book-scanning project. Source of truth for status is
 | 8 | Beating Depression_Stefan Cembrowicz_Dorcas Kingham.pdf | 25 | NEW_TERMS_final_0008.csv |
 | 9 | Behavior and Personality_Arthur W. Staats.pdf | 37 | NEW_TERMS_final_0009.csv |
 | 12 | Principles of Psychopharmacology for Mental Health Professionals_Jeffrey E. Kelsey_D. Jeffrey Newport_Charles B. Nemeroff.pdf | 70 | NEW_TERMS_final_0012.csv |
+| 13 | اختيارات القياس النفسي_فيليب كازنر_كين راسل.pdf [Arabic] | 2 | NEW_TERMS_final_0013.csv |
+| 15 | اضطراب السلوك الفوضوي_مجدي محمد الدسوقي.pdf [Arabic] | 11 | NEW_TERMS_final_0015.csv |
+| 16 | الاستراتيجيات الإرشادية_حلمة موسى.pdf [Arabic] | 5 | NEW_TERMS_final_0016.csv |
+| 17 | الإرشاد الأسري_عبدالعزيز عبدالله الربيش.pdf [Arabic] | 10 | NEW_TERMS_final_0017.csv |
+| 18 | الإضرابات اللغوية عند الفصام_بوفلة بوخميس.pdf [Arabic] | 15 | NEW_TERMS_final_0018.csv |
+| 19 | التخلف الاجتماعي_مصطفى حجازي.pdf [Arabic] | 25 | NEW_TERMS_final_0019.csv |
+| 21 | التواصل غير اللفظي لغة حيـــاة_مارشال روزنبرج.pdf [Arabic] | 3 | NEW_TERMS_final_0021.csv |
+| 22 | الحب السميك_محمد الشامي.pdf [Arabic] | 5 | NEW_TERMS_final_0022.csv |
+| 23 | الذكاء العاطفي_ياسر العيتي.pdf [Arabic] | 2 | NEW_TERMS_final_0023.csv |
+| 24 | الضغوط والازمات النفسية_فاطمة عبد الرحيم العواسين.pdf [Arabic] | 8 | NEW_TERMS_final_0024.csv |
+| 25 | الطبيعة البشرية_ألفريد آدلر.pdf [Arabic] | 7 | NEW_TERMS_final_0025.csv |
+| 26 | العقل الباطن_سيغموند فرويد.pdf [Arabic] | 1 | NEW_TERMS_final_0026.csv |
+| 27 | العلاج المعرفي السلوكي المعاصر_ريموند أكيـل جـي.pdf [Arabic] | 1 | NEW_TERMS_final_0027.csv |
+| 28 | العلاج المعرفي_جوديث بـــاك.pdf [Arabic] | 4 | NEW_TERMS_final_0028.csv |
+| 29 | المشاعر اللافة_إيلى عنايت.pdf [Arabic] | 3 | NEW_TERMS_final_0029.csv |
+| 30 | الهدوء_سوزان كين.pdf [Arabic] | 11 | NEW_TERMS_final_0030.csv |
+| 32 | أهم 50 كتابًا في علم النفس_توم باتلر-باودن.pdf [Arabic] | 30 | NEW_TERMS_final_0032.csv |
+| 33 | إرادة المعنى_إميل فرانكل.pdf [Arabic] | 3 | NEW_TERMS_final_0033.csv |
+| 35 | بناء الاختبارات والمقاييس في علم النفس_سعدية شكرى علي عبد الفتاح.pdf [Arabic] | 2 | NEW_TERMS_final_0035.csv |
+| 38 | دماغك على الإباحية_غاري ويلسون.pdf [Arabic] | 14 | NEW_TERMS_final_0038 |
+| 39 | سيكولوجية البيئة الأسرية والحياة_سعد عبد الرحمن_سحر فاروق.pdf [Arabic] | 0 |  |
+| 40 | سيكولوجيتك في الحياة كيف تبنيها؟_ألفرد آدلر.pdf [Arabic] | 0 |  |
+| 42 | عقل منفتح على العالم_ستيفن جونسون.pdf [Arabic] | 5 | NEW_TERMS_final_0042 |
+| 43 | علم النفس التطوري_دافيد باس.pdf [Arabic] | 41 | NEW_TERMS_final_0043 |
+| 44 | علم النفس التطوري_ديان إيتشنر_أوسكار زاريت.pdf [Arabic] | 16 | NEW_TERMS_final_0044 |
+| 45 | علم النفس التفاوضي فيه مواجهة الأزمة_رياض نايل العسمي_إيمان مخيمر.pdf [Arabic] | 10 | NEW_TERMS_final_0045 |
+| 47 | قراءات في علم النفس_عبد الله جاد محمود.pdf [Arabic] | 1 | NEW_TERMS_final_0047 |
+| 49 | قوة التركيز وتنشيط الذاكرة_مدحت محمد ابو النصر.pdf [Arabic] | 2 | NEW_TERMS_final_0049.csv |
+| 50 | كيف تستعيد زوجتك قبل فوات الأوان_جاري سمولي_جريج سمولي_دبيورا سمولي.pdf [Arabic] | 1 | NEW_TERMS_final_0050.csv |
+| 52 | لماذا نحب؟_هيلين فيشر.pdf [Arabic] | 2 | NEW_TERMS_final_0052.csv |
+| 53 | مبادئ العلاج النفسي واتجاهاته_عائشة عبدالعزيز نحوي.pdf [Arabic] | 1 | NEW_TERMS_final_0053.csv |
+| 54 | مجموعة مقالات في علم النفس التطوري_ساتوش كانازاوا_جاد سعد.pdf [Arabic] | 4 | NEW_TERMS_final_0054.csv |
+| 55 | مرض القلق_أفـيـد فـيـهـان.pdf [Arabic] | 8 | NEW_TERMS_final_0055.csv |
+| 56 | مركز اللذة_مورتن ل. كريستيانسن.pdf [Arabic] | 7 | NEW_TERMS_final_0056.csv |
+| 58 | معنى الحياة_ألفريد آدر.pdf [Arabic] | 4 | NEW_TERMS_final_0058.csv |
+| 59 | مقاييس الدافعية_وليام ميبل_ستيفن رونيك.pdf [Arabic] | 2 | NEW_TERMS_final_0059.csv |
+| 60 | مقياس اللامبالاة الانفعالية_مجدي محمد الدسوقي.pdf [Arabic] | 6 | NEW_TERMS_final_0060.csv |
+| 62 | [Cognitive Behavioural Therapy]_بدني.pdf [Arabic] | 6 | NEW_TERMS_final_0062.csv |
 | 63 | Management Guidelines for Anxiety Disorders in Children and Adolescents_Prabhat Sitholey_Anil Nischal.pdf | 21 | NEW_TERMS_final_0063.csv |
 | 64 | Position Paper on New Schema Mode Inventory 1_Arntz, Arnoud.pdf | 34 | NEW_TERMS_final_0064.csv |
 | 65 | The Angry Therapist- A No BS Guide to Finding and Living Your Own Truth_John Kim.pdf | 4 | NEW_TERMS_final_0065.csv |
@@ -56,21 +95,132 @@ Single master record of the book-scanning project. Source of truth for status is
 | 93 | Work Psychology- Understanding Human Behaviour in the Workplace_John Arnold_Raymond C. Parkes.pdf | 77 | NEW_TERMS_final_0093.csv |
 | 94 | Work, personality and psychological distress- direct and moderating effects of the Big Five personality traits_Claudia Di Sanza.pdf | 9 | NEW_TERMS_final_0094.csv |
 | 96 | Write Yourself- Creative Writing and Personal Development_Celia Hunt.pdf | 15 | NEW_TERMS_final_0096.csv |
+| 98 | اضطراب العناد المتحدي (2).pdf [Arabic] | 5 | NEW_TERMS_final_0098.csv |
+| 99 | اضطراب الهلع و ثورة العلاج المعرفي (2).pdf [Arabic] | 10 | NEW_TERMS_final_0099.csv |
+| 100 | اضطراب الوسواس القهري - 1994 (2).pdf [Arabic] | 5 | NEW_TERMS_final_0100.csv |
+| 101 | اضطرابات الهلع (2).pdf [Arabic] | 2 | NEW_TERMS_final_0101.csv |
+| 102 | اضطرابات الهوية الجنسية (2).pdf [Arabic] | 1 | NEW_TERMS_final_0102.csv |
+| 103 | الانتباه لاضطراب الشخصية الحدية - خفف من معاناتك باستخدام المهارة الأساسية في العلاج السلوكي الجدلي_بليز أجيري_جيليان جالين.pdf [Arabic] | 2 | NEW_TERMS_final_0103.csv |
+| 104 | الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2).pdf [Arabic] | 35 | NEW_TERMS_final_0104.csv |
+| 107 | التدريب على مهارات العلاج الجدلي السلوكي [DBT] الادلة واوراق العمل.[pdf per] (2).pdf [Arabic] | 16 | NEW_TERMS_final_0107.csv |
+| 108 | التشخيص - محمد سالم القرني - مجدة السيد الكشي - 2017.pdf [Arabic] | 7 | NEW_TERMS_final_0108.csv |
+| 109 | التوافق الزواجي وعلاقته ببعض السمات الشخصية (2).pdf [Arabic] | 3 | NEW_TERMS_final_0109.csv |
+| 110 | الجسد لاينسي دور الدماغ والعقل والجسد في التعافي من الصدمات (2).pdf [Arabic] | 6 | NEW_TERMS_final_0110.csv |
+| 111 | الحياة النفسية تحليل علمي لشخصية الفرد_ألفرد أدلر.pdf [Arabic] | 2 | NEW_TERMS_final_0111.csv |
 | 112 | الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا.pdf [Arabic] | 15 | NEW_TERMS_final_0112.csv |
+| 113 | السعادة الحقيقية_مارتن سليجمان.pdf [Arabic] | 13 | NEW_TERMS_final_0113.csv |
+| 116 | العلاج المعرفى السلوكى 100 نقطة اساسية وتكنيك[Fatma] (2).pdf [Arabic] | 16 | NEW_TERMS_final_0116.csv |
+| 117 | العلاج بالتقبل والالتزام (2).pdf [Arabic] | 0 |  |
+| 118 | العلاج-النفسي-التدعيمي (2).pdf [Arabic] | 5 | NEW_TERMS_final_0118.csv |
+| 120 | الفحص+النفسي (2).pdf [Arabic] | 4 | NEW_TERMS_final_0120.csv |
+| 122 | القلق الاجتماعي الرهاب_[R M].pdf [Arabic] | 4 | NEW_TERMS_final_0122.csv |
+| 123 | القيادة والصحة العقلية للموظفين (2).pdf [Arabic] | 1 | NEW_TERMS_final_0123.csv |
 | 124 | المرجع الأساسي للذاكرة (2).pdf [Arabic] | 29 | NEW_TERMS_final_0124.csv |
+| 125 | الهستيريا - تعريف الهستيريا (2).pdf [Arabic] | 7 | NEW_TERMS_final_0125.csv |
+| 126 | الوسواس القهرى_[ILYES BELBALI].pdf [Arabic] | 2 | NEW_TERMS_final_0126.csv |
+| 128 | إدمان المخدرات الرقمية (حقيقة أم خيال)_نزار الصالح.pdf [Arabic] | 9 | NEW_TERMS_final_0128.csv |
+| 131 | تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf [Arabic] | 10 | NEW_TERMS_final_0131.csv |
+| 132 | تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني.pdf [Arabic] | 5 | NEW_TERMS_final_0132.csv |
+| 133 | دلبل المقاييس والاختبارات النفسية (2).pdf [Arabic] | 8 | NEW_TERMS_final_0133.csv |
 | 134 | دليل المقاييس والاختبارات (2).pdf [Arabic] | 22 | NEW_TERMS_final_0134.csv |
+| 135 | دليل-مقياس-التكيف-اﻻجتماعي (2).pdf [Arabic] | 4 | NEW_TERMS_final_0135.csv |
+| 136 | سمات الشخصية (2).pdf [Arabic] | 2 | NEW_TERMS_final_0136.csv |
+| 137 | عادات العقل و الفاعلية الذاتية (2).pdf [Arabic] | 5 | NEW_TERMS_final_0137.csv |
+| 138 | علاج التقبل والالتزام_عمرو محمد.pdf [Arabic] | 0 |  |
+| 139 | علاج_الادمان_على_الاباحية_مجموعة_مؤلفين.pdf [Arabic] | 2 | NEW_TERMS_final_0139.csv |
+| 140 | علم النفس الديني_سيرل برت.pdf [Arabic] | 4 | NEW_TERMS_final_0140.csv |
+| 141 | فن الارشاد النفسي السريري_روندا بايرن.pdf [Arabic] | 3 | NEW_TERMS_final_0141.csv |
+| 142 | لا أستطيع التوقف عن التفكير_نانسي كوليير.pdf [Arabic] | 4 | NEW_TERMS_final_0142.csv |
+| 143 | للتخلص من الإكتئاب_جيسي رايت.pdf [Arabic] | 52 | NEW_TERMS_final_0143.csv |
 | 145 | معجم علم النفس ١ (2).pdf [Arabic] | 8 | NEW_TERMS_final_0145.csv |
 | 146 | معجم علم النفس ٢ (2).pdf [Arabic] | 14 | NEW_TERMS_final_0146.csv |
 | 147 | معجم علم النفس ٣ (2).pdf [Arabic] | 38 | NEW_TERMS_final_0147.csv |
 | 148 | معجم علم النفس ٤ (2).pdf [Arabic] | 34 | NEW_TERMS_final_0148.csv |
 | 149 | معجم علم النفس ٥ (2).pdf [Arabic] | 21 | NEW_TERMS_final_149.csv |
 | 150 | معجم علم النفس ٦ (2).pdf [Arabic] | 101 | NEW_TERMS_final_0150.csv |
+| 151 | مفتاح تصحيح المقاييس الاكلينيكية - اختبار منيسوتا المتعدد الأوجه للشخصية (2).pdf [Arabic] | 1 | NEW_TERMS_final_0151.csv |
+| 152 | مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني.pdf [Arabic] | 8 | NEW_TERMS_final_0152.csv |
+| 153 | مقياس الشخصية النرجسية (2).pdf [Arabic] | 7 | NEW_TERMS_final_0153.csv |
+| 155 | ميادين علم النفس - ج ب جليفورد (المجلد 1)_ج ب جليفورد.pdf [Arabic] | 7 | NEW_TERMS_final_0155.csv |
+| 156 | ميادين علم النفس - ج ب جليفورد (المجلد 2)_ج ب جليفورد.pdf [Arabic] | 6 | NEW_TERMS_final_0156.csv |
+| 157 | نظريات الشخصية_لندزي.pdf [Arabic] | 19 | NEW_TERMS_final_0157.csv |
+| 158 | 100 طريقة للسعادة - دليل للأشخاص المشغولين_تيموثي جيه. شارب.pdf [Arabic] | 0 | NEW_TERMS_final_0158.csv |
+| 159 | 50 حالة نفسية_محمد بن عبدالله الصغير.pdf [Arabic] | 0 | NEW_TERMS_final_0159.csv |
+| 160 | التحصيل الدراسي في ضوء قلق الاختبار - الدافعية للإنجاز والنوع لدى طلاب المرحلة الثانوية (2).pdf [Arabic] | 0 | NEW_TERMS_final_0160.csv |
+| 161 | الحزن الخبيث - تشريح الاكتئاب_لويس وولبرت.pdf [Arabic] | 4 | NEW_TERMS_final_0161.csv |
+| 162 | الخصائص السيكومترية لبطارية التقييم السلوكي لمتلازمة الخلل في الوظائف التنفيذية عند عينة من مرضى الإصابة الدماغية في الأردن_هاني سليمان داود.pdf [Arabic] | 6 | NEW_TERMS_final_0162.csv |
+| 163 | الوسواس القهري وعلاقته بالعوامل الخمسة الكبرى للشخصية (2).pdf [Arabic] | 1 | NEW_TERMS_final_0163.csv |
+| 165 | بطارية مودزلي لاضطراب الوسواس القهري ([MOCI])_راخمان_هودجسون.pdf [Arabic] | 4 | NEW_TERMS_final_0165.csv |
+| 166 | تحسين التفكير بطريقة القبعات الست_إدوارد دوبونو.pdf [Arabic] | 0 | NEW_TERMS_final_0166.csv |
+| 167 | تشريح التدميرية البشرية - الجزء الأول_إريك فروم.pdf [Arabic] | 1 | NEW_TERMS_final_0167.csv |
+| 169 | تعديل السلوك البشري_هارولد ريجنالد بيتنش.pdf [Arabic] | 3 | NEW_TERMS_final_0169.csv |
+| 170 | تقنيات العلاج والتحليل النفسي_شيراز محمد خضر.pdf [Arabic] | 0 | NEW_TERMS_final_0170.csv |
+| 171 | تقنين مقياس الذكاء الانفعالي المصور للأطفال - رجاء أبوعلام - 2017.pdf [Arabic] | 1 | NEW_TERMS_final_0171.csv |
+| 175 | جغرافية الفكر_ريتشارد إي نيسبت.pdf [Arabic] | 10 | NEW_TERMS_final_0175.csv |
+| 180 | حب الحياة_إريك فروم.pdf [Arabic] | 2 | NEW_TERMS_final_0180.csv |
+| 183 | دراسة الحالة_محمد عادل - [LAZER].pdf [Arabic] | 2 | NEW_TERMS_final_0183.csv |
 | 186 | دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا - 2017.pdf [Arabic] | 14 | NEW_TERMS_final_0186.csv |
 | 188 | دليل الممارسة لإدارة الغضب_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 7 | NEW_TERMS_final_0188.csv |
 | 189 | دليل الممارسة لعلاج اضطراب الهلع_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 10 | NEW_TERMS_final_0189.csv |
 | 190 | دليل الممارسة لعلاج القلق الاجتماعي_جان غو_لويس شالو_تانه-لان نغو.pdf [Arabic] | 8 | NEW_TERMS_final_0190.csv |
 | 191 | دليل عملي تكاملي لعلاج ما بعد الصدمة_محمد نجيب أحمد الصيود.pdf [Arabic] | 17 | NEW_TERMS_final_0191.csv |
+| 192 | دليل مهارات توكيد الذات (2).pdf [Arabic] | 7 | NEW_TERMS_final_0192.csv |
+| 193 | دماغك يخدعك - كيف يشكل الدماغ الآراء والتصورات_ألبرت مخنير.pdf [Arabic] | 0 | NEW_TERMS_final_0193.csv |
+| 194 | دور العلاج النسقي البنيوي الأسري في تحسين التواصل داخل الأسرة_بندوبة.pdf [Arabic] | 9 | NEW_TERMS_final_0194.csv |
+| 195 | رأسي يتصدع - سيكولوجية الملل_جيمس دانكبرت_جون د. إيبستود.pdf [Arabic] | 0 | NEW_TERMS_final_0195.csv |
+| 196 | سيكولوجيا الأمراض النفسية الجسمية_ناصر محيي الدين الملوحي.pdf [Arabic] | 9 | NEW_TERMS_final_0196.csv |
+| 197 | سيكولوجية التعلق_حامد عادل عبد الخالق_علي عبد الرحيم صالح.pdf [Arabic] | 5 | NEW_TERMS_final_0197.csv |
+| 199 | صفحة العلاج المعرفي السلوكي (2).pdf [Arabic] | 3 | NEW_TERMS_final_0199.csv |
+| 201 | علاقات خطرة_محمد حلمي محمد.pdf [Arabic] | 0 | NEW_TERMS_final_0201.csv |
+| 202 | علم النفس الإكلينيكي_سوزان لويلين_كيتي آفيس فان دورن.pdf [Arabic] | 0 | NEW_TERMS_final_0202.csv |
+| 203 | علم النفس التجريبي_علي عودة محمد.pdf [Arabic] | 2 | NEW_TERMS_final_0203.csv |
+| 204 | علم النفس العيادي_محمود ياسين.pdf [Arabic] | 10 | NEW_TERMS_final_0204.csv |
+| 205 | علم النفس اللوني - الرمزية اللونية_جمعه دراز.pdf [Arabic] | 0 |  |
+| 206 | علم النفس المرضي والعلاج النفسي (2).pdf [Arabic] | 0 |  |
+| 207 | عن العصيان_إريك فروم.pdf [Arabic] | 0 |  |
 | 208 | عين العقل - دليل المعالج المعرفي لتنمية التفكير العقلاني الإيجابي_عبد الستار إبراهيم.pdf [Arabic] | 12 | NEW_TERMS_final_0208.csv |
+| 210 | فاعلية العلاج المعرفي السلوكي في التخفيف من العوامل الشخصية المؤدية لإدمان المخدرات (2).pdf [Arabic] | 2 | NEW_TERMS_final_0210.csv |
+| 211 | فعالية برنامج التدخل المهني بالنموذج العلاج المعرفي السلوكي (2).pdf [Arabic] | 1 | NEW_TERMS_final_0211.csv |
+| 213 | فكر كأنك طبيب نفسي_باتريك كينغ.pdf [Arabic] | 0 |  |
+| 214 | فلسفة النفس والشذوذ_عبد الله حسين.pdf [Arabic] | 0 |  |
+| 216 | فنيات الإرشاد الزواجي - أساليب عملية وأخرى_صفاء إسماعيل.pdf [Arabic] | 0 |  |
+| 217 | فنيات وأساليب العملية الإرشادية_عبد الرحمن محمصاني.pdf [Arabic] | 0 |  |
+| 218 | قائمة ميكانيزمات الدفاع_إبليفيتش_جليزر.pdf [Arabic] | 2 | NEW_TERMS_final_0218.csv |
+| 219 | قياس الشخصية_محمد شحادة ربيع.pdf [Arabic] | 4 | NEW_TERMS_final_0219.csv |
+| 220 | كيف أكون سعيداً_هارييت جريفي.pdf [Arabic] | 0 |  |
+| 221 | كينونة الإنسان_إيريش فروم.pdf [Arabic] | 0 | NEW_TERMS_final_0221.csv |
+| 222 | للذين تعتصرهم الحياة_هارولد فينك.pdf [Arabic] | 0 | NEW_TERMS_final_0222.csv |
+| 223 | لماذا الجنس للمتعة_جاريد دايموند.pdf [Arabic] | 2 | NEW_TERMS_final_0223.csv |
+| 224 | ما وراء الأوهام_إيريك فروم.pdf [Arabic] | 0 | NEW_TERMS_final_0224.csv |
+| 226 | مباريات سيكولوجية_عادل صادق.pdf [Arabic] | 11 | NEW_TERMS_final_0226.csv |
+| 228 | مجتمع الاحتراق النفسي_بيونغ-شول هان.pdf [Arabic] | 0 | NEW_TERMS_final_0228.csv |
+| 229 | محاط بالحمقى - الأنماط الأربعة للسلوك البشري_توماس إريكسون.pdf [Arabic] | 1 | NEW_TERMS_final_0229.csv |
+| 230 | محاط بالمرضى النفسيين_توماس إريكسون.pdf [Arabic] | 0 | NEW_TERMS_final_0230.csv |
+| 231 | مدخل إلى العلاج النفسي الوجودي_رولو ماي_إرفين يالوم.pdf [Arabic] | 1 | NEW_TERMS_final_0231.csv |
+| 232 | مدى فعالية العلاج العقلاني الانفعالي في التخفيف من قلق الانزعاج (2).pdf [Arabic] | 3 | NEW_TERMS_final_0232.csv |
+| 233 | مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي_دينية ه. بارلو.pdf [Arabic] | 37 | NEW_TERMS_final_0233.csv |
+| 235 | مقاييس اضطرابات النوم_طارق أحمد السيد دويدار_ألفت حسين فهمي يكن.pdf [Arabic] | 2 | NEW_TERMS_final_0235.csv |
+| 236 | مقاييس الشخصية - الجزء الأول (2).pdf [Arabic] | 1 | NEW_TERMS_final_0236.csv |
+| 237 | مقاييس الشخصية - الجزء الثاني (2).pdf [Arabic] | 0 | NEW_TERMS_final_0237.csv |
+| 240 | مقياس الاتجاهات - تصميم مقياس اتجاهات المرأة نحو تعلم العلوم - 2020.pdf [Arabic] | 1 | NEW_TERMS_final_0240.csv |
+| 241 | مقياس الاحتراق النفسي المهني - كراسة الإجابة_فريق عبد القادر محمد_السيد محمد راغب.pdf [Arabic] | 6 | NEW_TERMS_final_0241.csv |
+| 242 | مقياس التشوهات المعرفية للشباب الجامعي_صلاح الدين_لمياء عبدالرازق.pdf [Arabic] | 4 | NEW_TERMS_final_0242.csv |
+| 247 | مقياس التقدير التشخيصي لصعوبات السلوك الاجتماعي والانفعالي_فتحي مصطفى الزيات.pdf [Arabic] | 2 | NEW_TERMS_final_0247.csv |
+| 248 | مقياس الذكاء الوجداني لبار وجيمس باركر - 2015.pdf [Arabic] | 5 | NEW_TERMS_final_0248.csv |
+| 249 | مقياس المرونة النفسية - كما هو الحال لدى البالغين_رياض العاسمي.pdf [Arabic] | 4 | NEW_TERMS_final_0249.csv |
+| 250 | مقياس إدراك الانفعالات - كراسة التعليمات_سولاس ماريام دادو.pdf [Arabic] | 1 | NEW_TERMS_final_0250.csv |
+| 251 | مقياس تشخيص معيار جودة الحياة (للعاديين وغير العاديين) - كراسة التعليمات_زينب محمود شقير.pdf [Arabic] | 1 | NEW_TERMS_final_0251.csv |
+| 252 | مقياس دافعية الإنجاز_كمال مصطفى حزين_عثمان.pdf [Arabic] | 0 |  |
+| 254 | مقياس هيرمان لأنماط التفكير (2).pdf [Arabic] | 3 | NEW_TERMS_final_0254.csv |
+| 256 | ملزمة المراجعة النهائية_[LAZER].pdf [Arabic] | 3 | NEW_TERMS_final_0256.csv |
+| 257 | ممارسة العلاج المعرفي السلوكي للتخفيف من حدة الرهاب الاجتماعي لدى طلاب الخدمة الاجتماعية_صفاء عادل مدبولي.pdf [Arabic] | 0 | NEW_TERMS_final_0257.csv |
+| 258 | ممارسة العلاج بالوعي الكامل خطوة خطوة_كريستن ميبابل سارون.pdf [Arabic] | 0 | NEW_TERMS_final_0258.csv |
+| 259 | من أسرار العقل - الإدراك خارج الجسد، الأشباح الضاجة، الإدراك_غدويس_غروست.pdf [Arabic] | 0 | NEW_TERMS_final_0259.csv |
+| 261 | مهارات العلاج المعرفي السلوكي والعلاج الجدلي لاضطراب الشخصية الحدية (2).pdf [Arabic] | 0 | NEW_TERMS_final_0261.csv |
+| 263 | نادي الاحتراق النفسي_عمرو صالح.pdf [Arabic] | 2 | NEW_TERMS_final_0263.csv |
+| 266 | نعمة عدم الكمال_برينيه براون.pdf [Arabic] | 0 |  |
+| 267 | [education03920] قياس الشخصية الحدية - [ahmed] (2).pdf [Arabic] | 4 | NEW_TERMS_final_0267.csv |
+| 268 | [Share] مقترح نموذج مختصر لبرنامج ماتريكس لعلاج الإدمان - الجلعاث الٙشدًت واالإؽتر - 2022.pdf [Arabic] | 0 |  |
 | 269 | A Compendium of Psychosocial Measures_ Assessment of People with Serious Mental Illness in the Community - any means.pdf | 282 | NEW_TERMS_final_0269.csv |
 | 273 | APA Handbook of Testing and Assessment in Psychology, Vol. 1_ Test Theory and Testing and Assessment in Industrial and Organizational Psychology - Kurt F. Geisinger.pdf | 47 | NEW_TERMS_final_0273.csv |
 | 274 | APA handbook of testing and assessment in psychology, Vol. 2, Testing and assessment in clinical and counseling psychology - K. F. Geisinger - Vol 2.pdf | 92 | NEW_TERMS_final_0274.csv |
@@ -112,9 +262,94 @@ Single master record of the book-scanning project. Source of truth for status is
 | 360 | the-strength-of-selfacceptance-2013pdf-pdf-free - the Publisher.pdf | 36 | NEW_TERMS_final_0360.csv |
 | 361 | treatment plan - therapists_guide_to_brief_cbtmanual.pdf | 8 | NEW_TERMS_final_0361.csv |
 | 362 | Workbook for Adult Children of Emotionally Immature Parents How - Wright Publishers - 2022.pdf | 6 | NEW_TERMS_final_0362.csv |
+| 365 | ادارة الغضب (2).pdf [Arabic] | 0 |  |
+| 366 | ازمة منتصف العمر والطلاق العاطفي رسالة ماستر - [TCPDF] (2).pdf [Arabic] | 0 |  |
+| 367 | استراتيجيات العلاج النفسي المعرفي في علاج الذهان المبكر و الحاد (2).pdf [Arabic] | 1 | NEW_TERMS_final_0367.csv |
+| 368 | استراتيجية العلاج المعرفي السلوكي لمحاولي الانتحار عن طريق تصحيح - جامعة محمد لمين دباغين - 2023.pdf [Arabic] | 3 | NEW_TERMS_final_0368.csv |
+| 369 | اسس العلاج الاسري-محول-1 - [Dr.Mansour] - 2019.pdf [Arabic] | 7 | NEW_TERMS_final_0369.csv |
+| 370 | اضطراب الشخصية الحدية (2).pdf [Arabic] | 0 |  |
+| 371 | اضطرابات التعلق مقاربة نفسية عيادية - زروالي لطيفة - 2023.pdf [Arabic] | 2 | NEW_TERMS_final_0371.csv |
+| 372 | اضطرابات التواصل المفهوم التشخيص العلاج - عصام النمر جامعة طيبو (2).pdf [Arabic] | 1 | NEW_TERMS_final_0372.csv |
+| 373 | اضطرابات النوم (2).pdf [Arabic] | 1 | NEW_TERMS_final_0373.csv |
+| 374 | الاحتراق النفسي لدى الشخصية التجنبية - [Master] (2).pdf [Arabic] | 0 |  |
+| 375 | الاحتراق النفسي لدى الممرضين العاملين بمصالح مكافحة السرطان - روندا بايرن (2).pdf [Arabic] | 3 | NEW_TERMS_final_0375.csv |
+| 376 | الاحلام اريك فروم (2).pdf [Arabic] | 1 | NEW_TERMS_final_0376.csv |
+| 377 | الارشاد الاسري (2).pdf [Arabic] | 0 |  |
+| 378 | الاضطرابات الناتجة عن الصدمة النفسية (2).PDF [Arabic] | 9 | NEW_TERMS_final_0378.csv |
+| 379 | الافكار اللاعقلانية والوسواس القهري رسالة ماستر - 2015.pdf [Arabic] | 1 | NEW_TERMS_final_0379.csv |
+| 380 | الاكتئاب - الريا م ش - 2013.pdf [Arabic] | 5 | NEW_TERMS_final_0380.csv |
+| 381 | الاكتئاب المرض والعلاج (2).pdf [Arabic] | 0 |  |
+| 384 | الالم النفسي والعضوي_د. - عادل صادق.pdf [Arabic] | 0 |  |
+| 385 | الانتباه الارادي - [fitoo] (2).pdf [Arabic] | 1 | NEW_TERMS_final_0385.csv |
+| 386 | الانتباه والقبول.لعلاج الاكتئاب_[Twitter] - [NAPS2].pdf [Arabic] | 0 |  |
+| 388 | الأمراض السيكوسوماتية النفسجسمية (2).pdf [Arabic] | 2 | NEW_TERMS_final_0388.csv |
+| 389 | الإنسان من أجل ذاته - إريك فروم (2).pdf [Arabic] | 3 | NEW_TERMS_final_0389.csv |
+| 390 | التحرر من الأكل العاطفي بوب ماكينا (2).pdf [Arabic] | 0 |  |
+| 392 | التشوهات المعرفية وعلاقتها بالاكتئاب [Ahmed Aimh] - [Zeina] (2).pdf [Arabic] | 3 | NEW_TERMS_final_0392.csv |
+| 393 | التعامل مع الضغوط النفسية (2).pdf [Arabic] | 0 | NEW_TERMS_final_0393.csv |
+| 394 | التوافق الزواجى - مفهومالتوافق (2).pdf [Arabic] | 7 | NEW_TERMS_final_0394.csv |
+| 395 | الجرأة بعظمة_برينيه براون.pdf [Arabic] | 0 | NEW_TERMS_final_0395.csv |
+| 397 | الحد من الضغط النفسي - ليندا ليرهوبت (2).pdf [Arabic] | 1 | NEW_TERMS_final_0397.csv |
 | 398 | الدليل المساعد لكيفية التعامل مع اضطراب ما بعد الصدمة - فريق مبادرة نَفْس نوره ف - 2022.pdf [Arabic] | 5 | NEW_TERMS_final_0398.csv |
+| 399 | الدماغ والعقل والجسم في عملية الشفاء من الصدمة النفسية (2).pdf [Arabic] | 0 | NEW_TERMS_final_0399.csv |
+| 400 | الدين والتحليل النفسي - إريك فروم (2).pdf [Arabic] | 0 | NEW_TERMS_final_0400.csv |
+| 401 | الذكاء الانفعالي و الاجتماعي وعلاقتهما بالشعور بالسعاده - [ITEC] (2).pdf [Arabic] | 0 | NEW_TERMS_final_0401.csv |
+| 403 | الذكاء الوجداني و التوافق الزواجي لدي الزوجات في الأسر حديثة التكوين 2 (2).pdf [Arabic] | 1 | NEW_TERMS_final_0403.csv |
+| 404 | الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2).pdf [Arabic] | 12 | NEW_TERMS_final_0404.csv |
+| 406 | الشعور بالذنب كوسيط للعلاقة بين الاحتراق النفسي والاضطرابات السيكوسوماتية - [lenovo] - د مساح صاحل حمنىد حمند - 2023.pdf [Arabic] | 0 | NEW_TERMS_final_0406.csv |
+| 407 | الصحة النفسية في السجون - مصطفى حجازي - ه كل من (شارون كريتوف وأوليفيا روب) - 2018.pdf [Arabic] | 2 | NEW_TERMS_final_0407.csv |
+| 408 | الصدمة النفسية في الدليل التشخيصي - ينظر إلى هذا الدليل (2).pdf [Arabic] | 2 | NEW_TERMS_final_0408.csv |
+| 409 | الصلابة النفسية والتكيف الانفعالي (2).pdf [Arabic] | 1 | NEW_TERMS_final_0409.csv |
+| 410 | الطب النفسي - توم بيرنز - توم بيرنز ؛ ترجمة حسين العبري ؛ مراجعة ش - 2021.pdf [Arabic] | 19 | NEW_TERMS_final_0410.csv |
+| 411 | العلاج الاسري الايجابي - [Nossrat Peseschkian] - 2000.pdf [Arabic] | 0 | NEW_TERMS_final_0411.csv |
+| 412 | العلاج الاسري المشترك (2).pdf [Arabic] | 1 | NEW_TERMS_final_0412.csv |
+| 413 | العلاج الاسري النسقي - الى اي مدى يساىم البرنامج (2).pdf [Arabic] | 0 | NEW_TERMS_final_0413.csv |
+| 414 | العلاج الاسري وموجهة الخلافات الاسرية (2).pdf [Arabic] | 0 | NEW_TERMS_final_0414.csv |
+| 415 | العلاج التخطيطي - [https] (2).pdf [Arabic] | 0 | NEW_TERMS_final_0415.csv |
+| 416 | العلاج التكاملي للمصابين باضطراب فرط الحركة وت - [Ruaa] - سالم عبد هللا الزبيدي.pdf [Arabic] | 5 | NEW_TERMS_final_0416.csv |
+| 417 | العلاج الزواجي السلوكي - الخلافــات الزوجيــة - الدكتورة إكرام بنت محمد الصالح - 2017.pdf [Arabic] | 0 | NEW_TERMS_final_0417.csv |
+| 419 | العلاج السلوكي في حالات خاصة - عبدالرحمن العيسوي (2).pdf [Arabic] | 0 | NEW_TERMS_final_0419.csv |
+| 420 | العلاج العقلاني لخفض اضطراب الوسواس القهري (2).pdf [Arabic] | 0 | NEW_TERMS_final_0420.csv |
+| 421 | العلاج المتمركز حول الحل (2).pdf [Arabic] | 5 | NEW_TERMS_final_0421.csv |
+| 422 | العلاج المتمركز حول العميل عند المطلقات pdf - [Russell] - 1992 - [Vol 30].pdf [Arabic] | 2 | NEW_TERMS_final_0422.csv |
+| 423 | العلاج المتمركز حول العميل في تنمية التعاطف - [safaa sadek] - ([Thomas Jefferson], 2001).pdf [Arabic] | 1 | NEW_TERMS_final_0423.csv |
+| 424 | العلاج المعرفى السلوكى (2).pdf [Arabic] | 0 | NEW_TERMS_final_0424.csv |
+| 425 | العلاج المعرفي السلوكي الإيجابي الموجة الرابعة من العلاجات المعرفية - علم النفس الإيجابي - 2022.pdf [Arabic] | 2 | NEW_TERMS_final_0425.csv |
+| 426 | العلاج المعرفي السلوكي كمدخل لمواجهة الطلاق بالضرر بحث - [KSA] - علي حسني عيذان احملميذ.pdf [Arabic] | 0 |  |
+| 427 | العلاج المعرفي الصدمة - [Nick Grey] (2).pdf [Arabic] | 4 | NEW_TERMS_final_0427.csv |
+| 428 | العلاج المعرفي والاضطرابات الانفعالية - آرون بيك (2).pdf [Arabic] | 4 | NEW_TERMS_final_0428.csv |
+| 429 | العلاج المنضومي - [Adel Nada] - 2019.pdf [Arabic] | 12 | NEW_TERMS_final_0429.csv |
+| 430 | العلاج النفسي الجماعي للاكتئلب - لأغــراض البيــع أو التوز - 2016.pdf [Arabic] | 3 | NEW_TERMS_final_0430.csv |
+| 431 | العلاج النفسي الحديث قوة للإنسان - عبد الستار إبراهيم (2).pdf [Arabic] | 0 | NEW_TERMS_final_0431.csv |
+| 432 | العملية الارشادية والعلاجية محمد (2).pdf [Arabic] | 6 | NEW_TERMS_final_0432.csv |
+| 433 | الغباء العاطفي دين برنيت (2).pdf [Arabic] | 1 | NEW_TERMS_final_0433.csv |
+| 434 | الفصام - [hala] (2).pdf [Arabic] | 1 | NEW_TERMS_final_0434.csv |
+| 435 | الفوبيا (2).pdf [Arabic] | 3 | NEW_TERMS_final_0435.csv |
+| 437 | القلق وأنواعه - أوسم وصفي - 2012.pdf [Arabic] | 0 | NEW_TERMS_final_0437.csv |
+| 438 | الكتاب الأزرق - [Bahrain Gas] - 2000.pdf [Arabic] | 1 | NEW_TERMS_final_0438.csv |
+| 439 | الكلب الأسود؛ رحلة التعافي من الاكتئاب - محمد الشامي - 2002.pdf [Arabic] | 3 | NEW_TERMS_final_0439.csv |
+| 440 | الكيمياء العاطفية - تارابينيت جولمان (2).pdf [Arabic] | 1 | NEW_TERMS_final_0440.csv |
+| 441 | المجتمع السوي - إريك فروم (2).pdf [Arabic] | 5 | NEW_TERMS_final_0441.csv |
+| 442 | المراجعة النهائية - [LAZER] (2).pdf [Arabic] | 0 |  |
 | 443 | المرجع الدوائي فى الطب النفسي (2).pdf [Arabic] | 41 | NEW_TERMS_final_0443.csv |
+| 444 | المشاورة حول الزواج (2).pdf [Arabic] | 1 | NEW_TERMS_final_0444.csv |
+| 446 | المؤمن الصادق - إريك فروم (2).pdf [Arabic] | 2 | NEW_TERMS_final_0446.csv |
+| 447 | النوم_المشكلات, التشخيص, العلاج.pdf [Arabic] | 4 | NEW_TERMS_final_0447.csv |
+| 448 | الهندسة النفسية_إدارة الجسد و تشكيل الشخصية.[AIMH].pdf [Arabic] | 0 | NEW_TERMS_final_0448.csv |
+| 449 | الوسواس القهري - المادة العلمية (2).pdf [Arabic] | 4 | NEW_TERMS_final_0449.csv |
+| 451 | اليقظه الذهنيه - ستيفن ماكنززي د (2).pdf [Arabic] | 7 | NEW_TERMS_final_0451.csv |
+| 452 | انماط الشخصية وفق نظرية الانيكرام (2).pdf [Arabic] | 5 | NEW_TERMS_final_0452.csv |
+| 454 | أثر برنامج مستند إلى العلاج المعرفي السلوكي على خفض مستوى القلق - [soulaf] - 2022.pdf [Arabic] | 0 |  |
+| 455 | أدوات هاريس للعلاج بالتقبل والالتزام - [https] - [Vol 2].pdf [Arabic] | 1 | NEW_TERMS_final_0455.csv |
+| 460 | إرادة المعنى فيكتور إيميل فرانكل - فيكتور إيميل فرانكل (2).pdf [Arabic] | 1 | NEW_TERMS_final_0460.csv |
+| 463 | إزالة الغموض عن اضطراب الشخصية الحدية - [https] (2).pdf [Arabic] | 3 | NEW_TERMS_final_0463.csv |
+| 466 | برنامج معرفي سلوكي لتعديل المخططات المعرفية اللاتكيفية وتخفيف بعض - [tiba] - 2016.pdf [Arabic] | 0 | NEW_TERMS_final_0466.csv |
+| 467 | بطاريه الاختلالات الزواجية (2).pdf [Arabic] | 7 | NEW_TERMS_final_0467.csv |
+| 469 | تأثير تطبيق (التيك توك) على الثقافة الجنسية لدى المراهقين - 2022.pdf [Arabic] | 0 | NEW_TERMS_final_0469.csv |
 | 474 | 5-Minute Self-Discipline Exercises_Christine Li, PhD.pdf | 1 | NEW_TERMS_final_0474.csv |
+| 478 | العلاج بالتفكير_حمود العبري.pdf [Arabic] | 2 | NEW_TERMS_final_0478.csv |
+| 479 | إزالة الغموض عن اضطراب الشخصية الحدّية_روبرت أو. فريدل_ليندا أ. كوكس_كارين فريدل.pdf [Arabic] | 4 | NEW_TERMS_final_0479.csv |
+| 480 | مختصر كتاب ١٠٠ فكرة لإدارة سلوك الطلاب والطالبات_سليمان بن أحمد السويد.pdf [Arabic] | 0 | NEW_TERMS_final_0480.csv |
 | 486 | Conflict Management A Practical Guide to Developing Negotiation Strategies - Barbara A. Budjac Corvette - 2014.pdf | 14 | NEW_TERMS_final_0486.csv |
 | 498 | Examining the effect of Positive Psychology Interventions to improve psychological wellbeing, workplace motivation and re-employment prospects in North Wales - Kate Isherwood - 2019.pdf | 10 | NEW_TERMS_final_0498.csv |
 | 504 | Introduction to Industrial-Organizational Psychology_Ronald E. Riggio.pdf | 95 | NEW_TERMS_final_0504.csv |
@@ -194,15 +429,145 @@ Single master record of the book-scanning project. Source of truth for status is
 | 611 | Telling Yourself the Truth - Find Your Way Out of Depression, Anxiety, Fear, Anger, and Other Common Problems by Applying the Principles of Misbelief Therapy_William Backus.pdf | 2 | NEW_TERMS_final_0611.csv |
 | 614 | The ENCYCLOPEDIA_ELLEN THACKERY AND MADELINE HARRIS, EDITORS.pdf | 9 | NEW_TERMS_final_0614.csv |
 | 615 | The Premium Counselling Relationship Manual - Neerja Chowdhary - Hamid Dabholkar - 2013.pdf | 4 | NEW_TERMS_final_0615.csv |
+| 618 | الارشاد النفسي من منظور فني وعلمي [INTRODUCTION TO CONUNSELING]_مراد علي سعد.pdf [Arabic] | 0 | NEW_TERMS_final_0618.csv |
+| 619 | الإرشاد الجمعي التدخل والفنيات_سهام درويش أبو عيطة.pdf [Arabic] | 0 | NEW_TERMS_final_0619.csv |
+| 620 | الباراسايكولجي - ظواهر وتفسيرات_سامي أحمد الموصّلي.pdf [Arabic] | 0 | NEW_TERMS_final_0620.csv |
+| 621 | التجريب في علم النفس_فاتن صلاح عبد الصادق.pdf [Arabic] | 0 | NEW_TERMS_final_0621.csv |
+| 622 | التكيف مشكلات وحلول_ثائر أحمد غباري.pdf [Arabic] | 1 | NEW_TERMS_final_0622.csv |
+| 623 | أسس تشخيص الإضطرابات السلوكية_خالد إبراهيم الفخرانى.pdf [Arabic] | 2 | NEW_TERMS_final_0623.csv |
+| 624 | تشظي الذات وتحلل الشخصية وعلاقتهما بالكرب النفسي_شيماء نجم صفر.pdf [Arabic] | 2 | NEW_TERMS_final_0624.csv |
+| 625 | تعليم التفكير ومهاراته تدريبات وتطبيقات عملية_سعيد عبد العزيز.pdf [Arabic] | 0 | NEW_TERMS_final_0625.csv |
+| 626 | دراسات الطفولة والصحة النفسية قلق الموت من السرطان_أحمد يحيى عبدالمنعم.pdf [Arabic] | 0 | NEW_TERMS_final_0626.csv |
+| 627 | سلسلة المراجع فى التربية وعلم النفس الكتاب الثامن والعشرون التَاءِرزُ المتَعَدَّدَة وَالفَهَمى تنمية وتعميق_نمية وتعميقا الدكتور.pdf [Arabic] | 0 | NEW_TERMS_final_0627.csv |
 | 628 | سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العلاج لساوكي العرفي لنمية الموكيدية ومهارت العياة الاجتماعية_منتدى سور الأزبكية دكتور عبد الستار إبراهيم.pdf [Arabic] | 8 | NEW_TERMS_final_0628.csv |
+| 629 | سلسلة علم نفس الفن 2 سيكولوجية الألوان_خالد محمد عبدالغني.pdf [Arabic] | 0 | NEW_TERMS_final_0629.csv |
+| 630 | سيكولوجية إدارة الضغوط الفنيات- البرامج - التطبيقات_تيري لوكر اولجاجريجسون.pdf [Arabic] | 0 | NEW_TERMS_final_0630.csv |
+| 631 | علم النفس الارشادى والعلاج النفسى_على السيد سليمان.pdf [Arabic] | 2 | NEW_TERMS_final_0631.csv |
+| 632 | علم النفس الأسري_علاء الدين كفافي.pdf [Arabic] | 1 | NEW_TERMS_final_0632.csv |
+| 633 | علم النفس والتاريخ_ريكان ابراهيم.pdf [Arabic] | 0 | NEW_TERMS_final_0633.csv |
+| 634 | علم نفس الشواد_أسعد شريف الامارة.pdf [Arabic] | 1 | NEW_TERMS_final_0634.csv |
+| 635 | مجمع الصاف التجاري - الطابق الأول_[Psychology of The Future] الدكتور.pdf [Arabic] | 0 | NEW_TERMS_final_0635.csv |
+| 636 | مظرية الذكاءات المتعَدذه_محمَّد عر الهادى حيتين.pdf [Arabic] | 0 | NEW_TERMS_final_0636.csv |
+| 637 | مقياس مطبق لدى أشهر المؤسسات ومنها [Intel], [CocaCola], [IBM], [Motorola], [Texas University], [General electric] أهم تطبيقاته التخطيط الاستراتيجي والتشغيلي، شغل_مصطفى قسيم الهيلات.pdf [Arabic] | 0 | NEW_TERMS_final_0637.csv |
+| 638 | من هو العبقري؟ (2).pdf [Arabic] | 0 | NEW_TERMS_final_0638.csv |
+| 639 | نظريات الإرشاد والعلاج النفسي_كمال يوسف بلان.pdf [Arabic] | 0 | NEW_TERMS_final_0639.csv |
+| 640 | نظريات الإرشاد_سهام درويش أبو عيطة.pdf [Arabic] | 5 | NEW_TERMS_final_0640.csv |
+| 641 | نظريات الشخصية_أيوب لطفي مخدوم.pdf [Arabic] | 0 | NEW_TERMS_final_0641.csv |
+| 642 | نظرية تريز (TRIZ) وتطبيقاتها في مهارات [التفكير_عبد الامير عبود الشمسي.pdf [Arabic] | 3 | NEW_TERMS_final_0642.csv |
+| 643 | نظرية نماذج تطبيقية الذكاءات المتعددة تم تأليف هذا الكتاب_خير سليمان شواهين.pdf [Arabic] | 0 | NEW_TERMS_final_0643.csv |
 | 645 | “Building on the foundation of schema therapy as laid by Jeffrey Young, the authors bring schema therapy into the third wave of therapies; in context and the actual effects_Bruce A. Stevens, PhD.pdf | 15 | NEW_TERMS_final_0645.csv |
 | 646 | “DBT Made Simple is an incredibly useful book that distills key elements of DBT into a clear, concise and practical guide. Illuminating clinical examples bring to life several DBT strategies and princ_Guide to Dialectical.pdf | 0 | NEW_TERMS_final_0646.csv |
 | 648 | The Big Book of ACT Metaphors_Jill A. Stoddard_Niloofar Afari.pdf | 31 | NEW_TERMS_final_0648.csv |
 | 649 | الدليل النهائي لاستخدام [ACT] لعلاج الإجهاد والقلق والاكتئاب والوسواس القهري_كرايج هوفمان.pdf [Arabic] | 0 |  |
+| 650 | أدوات هاريس للعلاج بالتقبل والالتزام_روس هاريس.pdf [Arabic] | 8 | NEW_TERMS_final_0650.csv |
+| 651 | برنامج القبول والالتزام للتعامل مع الأزمات_روس هاريس.pdf [Arabic] | 1 | NEW_TERMS_final_0651.csv |
+| 652 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج [ACT] أصبح بسيطًا_روس هاريس.pdf [Arabic] | 0 | NEW_TERMS_final_0652.csv |
+| 654 | 611 طريقة لتقدير الذات - مكتبة مخطوطات وكتب (2).pdf [Arabic] | 0 | NEW_TERMS_final_0654.csv |
+| 655 | االعقل واستخدام طاقته القصوى (2).pdf [Arabic] | 2 | NEW_TERMS_final_0655.csv |
+| 656 | استرح - كيم بانج.pdf [Arabic] | 1 | NEW_TERMS_final_0656.csv |
+| 657 | اضطراب الشخصية الحدية الشبح القاتل 50392 (2).pdf [Arabic] | 1 | NEW_TERMS_final_0657.csv |
+| 659 | اضطرابات الاكل - (2).pdf [Arabic] | 0 |  |
+| 660 | اضطرابات الشخصية أنماطها قياسها (2).pdf [Arabic] | 10 | NEW_TERMS_final_0660.csv |
+| 661 | الارشاد الاسري دراسة الحالة - عز وجل - نخبة من املختصني واملختصات (2017).pdf [Arabic] | 0 | NEW_TERMS_final_0661.csv |
+| 662 | الارشاد والعلاج النفسي الاسري (2).pdf [Arabic] | 8 | NEW_TERMS_final_0662.csv |
+| 663 | الاضرابات النفسية و العقلية و السلوكية (الوبائيات -التعريف-محاكات التشخيص-الاسباب-العلاج-المال و المسار).pdf [Arabic] | 0 | NEW_TERMS_final_0663.csv |
+| 664 | الاضطرابات الانفعالية والسلوكية لدى الأطفال - عماد عبد الرحيم الزغول (2006).pdf [Arabic] | 0 | NEW_TERMS_final_0664.csv |
+| 665 | الاضطرابات السلوكية للاطفال عادل عبدالله (2).pdf [Arabic] | 1 | NEW_TERMS_final_0665.csv |
+| 666 | الاكتئاب مرض العصر اسبابه و انواعه و علاجه (2).pdf [Arabic] | 0 | NEW_TERMS_final_0666.csv |
+| 667 | الأفكار والمشاعر : السيطرة على حالاتك المزاجية وعلى حياتك - Matthew McKay & Patrick Fanning.pdf [Arabic] | 0 | NEW_TERMS_final_0667.csv |
+| 668 | الإرشاد التعاطفي المعنى والسياق والأخلاقيات والمهارات (2).pdf [Arabic] | 5 | NEW_TERMS_final_0668.csv |
+| 669 | الإسترخاء علاج نفسي - (2).pdf [Arabic] | 0 |  |
+| 670 | التشخيص.pdf [Arabic] | 0 | NEW_TERMS_final_0670.csv |
 | 671 | التغلب على اكتئاب المراهقين دليل الأبوين (2).pdf [Arabic] | 4 | NEW_TERMS_final_0671.csv |
+| 672 | التفكير الإيجابي - (2).pdf [Arabic] | 1 | NEW_TERMS_final_0672.csv |
+| 673 | التفكير السريع والبطيء - دانيال كانمان.pdf [Arabic] | 0 | NEW_TERMS_final_0673.csv |
+| 675 | الخصائص السيكومترية لمقياس تقدير أعراض اضطراب السلوك الفوضوي لدي فئات عمرية مختلفة - الدسوقي، مجدي محمد محمد.pdf [Arabic] | 3 | NEW_TERMS_final_0675.csv |
+| 676 | الدراسة التطورية للقلق (2).pdf [Arabic] | 2 | NEW_TERMS_final_0676.csv |
+| 677 | الرضا النفسى (2).pdf [Arabic] | 0 | NEW_TERMS_final_0677.csv |
+| 679 | الشخصية مقوماتها سلوكها علاقتها بالتعلم (2).pdf [Arabic] | 2 | NEW_TERMS_final_0679.csv |
+| 680 | الصحة النفسية للحامل ٠٠٠٠.pdf [Arabic] | 0 |  |
+| 681 | الصراعات النفسية الاجتماعية وعلاقتها بظهور السلوك العدواني لدى المراهقدراسة.pdf [Arabic] | 2 | NEW_TERMS_final_0681.csv |
+| 682 | العلاج السلوكى عبد الستار.pdf [Arabic] | 1 | NEW_TERMS_final_0682.csv |
+| 683 | العلاج السلوكي الجدلي DBT - رياض نايل العاسمي.pdf [Arabic] | 2 | NEW_TERMS_final_0683.csv |
+| 685 | العلاج المعرفي السلوكي لاضطراب الوسواس القهري (2).pdf [Arabic] | 1 | NEW_TERMS_final_0685.csv |
+| 686 | العلاج المعرفي السلوكي لأضطرابات الشخصية.pdf [Arabic] | 1 | NEW_TERMS_final_0686.csv |
+| 687 | العلاج المعرفي السلوكي للاجهاد المهني في العمل.pdf [Arabic] | 6 | NEW_TERMS_final_0687.csv |
+| 690 | العلاج النفسي السلوكي المعرفي الحديث-عبد الستار ابراهيم - عبد الستار إبراهيم (2).pdf [Arabic] | 0 |  |
+| 691 | العلاج النفسي وتعديل السلوك الانساني بطريقة الاضداد - يوسف مدن (2).pdf [Arabic] | 1 | NEW_TERMS_final_0691.csv |
+| 692 | العلاج+النفسى+السلوكى(1).pdf [Arabic] | 2 | NEW_TERMS_final_0692.csv |
+| 693 | الغضب لــ ويليام جراي ديفور (2).pdf [Arabic] | 0 |  |
+| 694 | الغيرة والخيانة - عادل صادق.pdf [Arabic] | 0 |  |
+| 696 | الكلمات و تأثيرها على العقل - أندرو نيوبيرغ و مارك روبرت والدمان.pdf [Arabic] | 0 |  |
+| 697 | المرونة العصبية - محب كوستاندي.pdf [Arabic] | 1 | NEW_TERMS_final_0697.csv |
+| 699 | الوسواس القهري علاجه السلوكي والدوائي - لي باير.pdf [Arabic] | 0 |  |
+| 700 | الوسواس القهري مرض نفسي أم أحاديث شيطانية - د. طارق بن علي الحبيب.pdf [Arabic] | 0 |  |
+| 701 | اليقظة+الذ+هنية.pdf [Arabic] | 0 |  |
+| 702 | اليقظة+الذهنية (2).pdf [Arabic] | 0 |  |
+| 703 | اٌفٌظو قرتحت لا كوجرأ [abdelrhman].pdf [Arabic] | 0 |  |
+| 704 | أدوات هاريس.pdf [Arabic] | 1 | NEW_TERMS_final_0704.csv |
+| 705 | أزمة تعلق - د. ماهر عبد الحميد.pdf [Arabic] | 1 | NEW_TERMS_final_0705.csv |
+| 707 | أعراض الكرب التالية للصدمة وعلاقته بالذاكرة لدى مرض السرطان - روندا بايرن (2).pdf [Arabic] | 0 |  |
+| 708 | ةلئاعلا بيبط بتك رعذلا تابونو قلقلا (2013).pdf [Arabic] | 0 |  |
+| 710 | تأثير تطبيق التيك توك علي الثقافة الجنسية لدي المراهقين.pdf [Arabic] | 0 |  |
+| 711 | تشخيص الأمراض النفسية للراشدين.pdf [Arabic] | 1 | NEW_TERMS_final_0711.csv |
+| 712 | تعديل وبناء سلوك الاطفال.pdf [Arabic] | 3 | NEW_TERMS_final_0712.csv |
+| 714 | تمسك بأطفالك جوردون نيوفيلد وجابور ماتيه.pdf [Arabic] | 21 | NEW_TERMS_final_0714.csv |
+| 716 | دليل الارشاد الاسري الالكتروني - مَُمَّــد بــن إبراهيــم (2).pdf [Arabic] | 0 |  |
 | 717 | دليل الإرشاد الأسري - عبد الله بن ناصر السدحان (2018).pdf [Arabic] | 2 | NEW_TERMS_final_0717.csv |
+| 718 | دليل العلاج المعرفي السلوكي الموجز.pdf [Arabic] | 1 | NEW_TERMS_final_0718.csv |
 | 719 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب - كيرك ستروساهل (2018).pdf [Arabic] | 18 | NEW_TERMS_final_0719.csv |
+| 720 | دليل معززى الصحة النفسية.pdf [Arabic] | 0 |  |
+| 722 | سيكولوجية الغضب والأفكار اللاعقلانية - مروة مندي عبد اللطيف أحمد.pdf [Arabic] | 1 | NEW_TERMS_final_0722.csv |
+| 724 | ضد-الإكتئاب.pdf [Arabic] | 5 | NEW_TERMS_final_0724.csv |
+| 725 | عالج نفسك من القلق والتوتر (2).pdf [Arabic] | 0 |  |
+| 726 | عقول مشتتة جابور ماتيه.pdf [Arabic] | 1 | NEW_TERMS_final_0726.csv |
+| 727 | علم النفس المرضي - أمثال هادي الحويلة - فاطمة سلامة عياد.pdf [Arabic] | 0 |  |
+| 728 | عندما يقول الجسد لا جابور ماتيه.pdf [Arabic] | 1 | NEW_TERMS_final_0728.csv |
+| 729 | فاعلية التدريب على اليقظة العقلية كمدخل سلوكي جدلي في خفض صعوبات التنظيم الإنفعالي لدى الطالبات ذوات اضطراب الشخصية الحدية وأثره على أعراض هذا الاضطراب - أبو زيد، أحمد محمد جاد الرب. قسم التربية الخاصة، كلية الشرق العربي للدراسات العليا.pdf [Arabic] | 0 |  |
+| 730 | فخ التعلق - الشيماء عبد العال.pdf [Arabic] | 0 | NEW_TERMS_final_0730.csv |
+| 731 | فقدان الشهية العصبي-1 (2).pdf [Arabic] | 0 | NEW_TERMS_final_0731.csv |
+| 742 | كتاب الحب احسن دواء.pdf [Arabic] | 1 | NEW_TERMS_final_0742.csv |
+| 743 | كتاب الذكاء المرح أنتوني دي بيندت.pdf [Arabic] | 3 | NEW_TERMS_final_0743.csv |
+| 744 | كتاب الرجل الذي ظن أن العمل حياته ناومي شراغاي.pdf [Arabic] | 0 | NEW_TERMS_final_0744.csv |
+| 745 | كتاب الزوج أول من يشكو.pdf [Arabic] | 0 | NEW_TERMS_final_0745.csv |
+| 746 | كتاب الشعور الجيد ديفيد دي. بيرنز.pdf [Arabic] | 1 | NEW_TERMS_final_0746.csv |
+| 747 | كتاب الطلاق ليس حلًا.pdf [Arabic] | 0 | NEW_TERMS_final_0747.csv |
+| 748 | كتاب العلاج التخطيطي لاضطراب الشخصية الحدية أرنود أرنتز وهاني فان جندرين.pdf [Arabic] | 0 | NEW_TERMS_final_0748.csv |
+| 749 | كتاب العلاج السلوكي المعرفي ببساطة [CBT] ماثيو مكاي.pdf [Arabic] | 0 | NEW_TERMS_final_0749.csv |
+| 751 | كتاب الغباء العاطفي دين برنيت.pdf [Arabic] | 1 | NEW_TERMS_final_0751.csv |
+| 752 | كتاب القلق هو العدو نك ترينتون.pdf [Arabic] | 1 | NEW_TERMS_final_0752.csv |
+| 753 | كتاب المرونة النفسية بندر آل جلالة.pdf [Arabic] | 0 | NEW_TERMS_final_0753.csv |
+| 754 | كتاب المنهج الذي لا يدرس خولة فؤاد علي.pdf [Arabic] | 0 | NEW_TERMS_final_0754.csv |
+| 756 | كتاب امرأة في محنة.pdf [Arabic] | 0 | NEW_TERMS_final_0756.csv |
+| 757 | كتاب أبي الذي أكره عماد رشاد عثمان.pdf [Arabic] | 0 | NEW_TERMS_final_0757.csv |
+| 758 | كتاب أحببت وغداً PDF عماد رشاد عثمان.pdf [Arabic] | 3 | NEW_TERMS_final_0758.csv |
+| 760 | كتاب حب بلا زواج وزواج بلا حب.pdf [Arabic] | 0 | NEW_TERMS_final_0760.csv |
+| 761 | كتاب روعة الزواج د. عادل صادق.pdf [Arabic] | 0 | NEW_TERMS_final_0761.csv |
+| 762 | كتاب سطوة العواطف دافيد ساندر.pdf [Arabic] | 1 | NEW_TERMS_final_0762.csv |
+| 763 | كتاب صعوبة التخلص من العادات راسل أ. بولدراك.pdf [Arabic] | 8 | NEW_TERMS_final_0763.csv |
+| 764 | كتاب ضعي حدا للتوتر قبل أن يضع حدا لك كيفن ليمان.pdf [Arabic] | 1 | NEW_TERMS_final_0764.csv |
+| 765 | كتاب ظلام في رأسي رانيا سامي.pdf [Arabic] | 0 | NEW_TERMS_final_0765.csv |
+| 766 | كتاب فن احتواء الذات هال ستون وسيدرا ستون.pdf [Arabic] | 8 | NEW_TERMS_final_0766.csv |
+| 768 | كتاب قوانين التحرر من الصراع النفسي PDF يوسف الحسني.pdf [Arabic] | 1 | NEW_TERMS_final_0768.csv |
+| 769 | كتاب متعة عدم الكمال ديمون زهاريادس.pdf [Arabic] | 2 | NEW_TERMS_final_0769.csv |
+| 770 | كتاب متعلق أمير ليفين وراشيل إس إف هيلر.pdf [Arabic] | 0 |  |
+| 771 | كتاب مساحة نفسية مصطفى النحاس.pdf [Arabic] | 0 |  |
+| 772 | كتاب ممتلئ بالفراغ عماد رشاد عثمان.pdf [Arabic] | 0 |  |
+| 773 | كتاب هبة العلاج النفسي إرفين يالوم.pdf [Arabic] | 0 |  |
+| 774 | كتاب وهم المعرفة ستيفن سلومان وفيليب فيرنباخ.pdf [Arabic] | 5 | NEW_TERMS_final_0774.csv |
+| 775 | كيف تقوم بالدراسة الاكلينكية الجزء الاول سامية القطان - [mohamed] (2).pdf [Arabic] | 4 | NEW_TERMS_final_0775.csv |
+| 778 | ماتريكسPDF.pdf [Arabic] | 0 | NEW_TERMS_final_0778.csv |
+| 780 | مبادئ علم النفس 101 بول كلينمان (2).pdf [Arabic] | 0 | NEW_TERMS_final_0780.csv |
+| 782 | متاعب الزواج - عادل صادق.pdf [Arabic] | 0 | NEW_TERMS_final_0782.csv |
+| 783 | محاط بالانتكاسات - (2).pdf [Arabic] | 0 | NEW_TERMS_final_0783.csv |
+| 784 | محاط بالرؤساء السيئين والموظفين الكسالى ، توماس إريكسون - (2).pdf [Arabic] | 2 | NEW_TERMS_final_0784.csv |
+| 785 | محاط بالنرجسيين ، توماس إريكسون.pdf [Arabic] | 1 | NEW_TERMS_final_0785.csv |
+| 787 | معنى الحب - عادل صادق.pdf [Arabic] | 0 | NEW_TERMS_final_0787.csv |
 | 788 | مكتبة نور المعاني مصطلحات في علم النفس (2).pdf [Arabic] | 67 | NEW_TERMS_final_0788.csv |
+| 789 | منهج مهارات التفكير 1.pdf [Arabic] | 0 | NEW_TERMS_final_0789.csv |
+| 790 | مواطن الضعف لديك - صفحات مفردة (2).pdf [Arabic] | 0 | NEW_TERMS_final_0790.csv |
+| 791 | نظريات الشخصية وقياسها.pdf [Arabic] | 0 |  |
+| 793 | ‎⁨التدريب على مهارات العلاج الجدلي السلوكي DBT الادلة واوراق العمل.pdf [Arabic] | 2 | NEW_TERMS_final_0793.csv |
 | 795 | 30-Second Brain_Anil Seth.pdf | 14 | NEW_TERMS_final_0795.csv |
 | 798 | 30-Second Psychology_Christian Jarrett.pdf | 32 | NEW_TERMS_final_0798.csv |
 | 800 | A CBT Practitioner's Guide to ACT_Joseph V. Ciarrochi_Ann Bailey.pdf | 10 | NEW_TERMS_final_0800.csv |
@@ -424,6 +789,8 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1108 | Uncommon Therapy Jay Haley - Haley, J.pdf | 0 |  |
 | 1110 | Women's Psychology : Essential Handbook of Women's Sexuality - Castaneda, Donna(Author).pdf | 7 | NEW_TERMS_final_1110.csv |
 | 1111 | Your emotional type - Jawer, M. A.pdf | 9 | NEW_TERMS_final_1111.csv |
+| 1112 | دراسة حالة علاج سلوكي معرفي لحالة اكتئاب نفسي.pdf [Arabic] | 0 |  |
+| 1113 | دليل لعلاج الصدمة النفسية واضطرابات كرب ما بعد الصدمة - محمد نجيب أحمد الصبوة.pdf [Arabic] | 0 |  |
 | 1114 | Existential psychology May, Rollo, ed - May, Rollo, ed.pdf | 3 | NEW_TERMS_final_1114.csv |
 | 1115 | Existential psychotherapy Rollo May - May, Rollo.pdf | 1 | NEW_TERMS_final_1115.csv |
 | 1116 | Man's search for himself Rollo May - May, Rollo.pdf | 0 |  |
@@ -438,32 +805,218 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1126 | The CBT Toolbox, Second Edition_Jeff Riggenbach.pdf | 1 | NEW_TERMS_final_1126.csv |
 | 1127 | The Therapist’s Ultimate Solution Book_Judith Belmont.pdf | 7 | NEW_TERMS_final_1127.csv |
 | 1128 | The Ultimate Cognitive Behavioral Therapy Workbook_Leslie Sokol_Marci G. Fox.pdf | 11 | NEW_TERMS_final_1128.csv |
+| 2003 | [cbt]للتشوهات المعرفية - [Vol 6].pdf [Arabic] | 2 | NEW_TERMS_final_2003.csv |
+| 2008 | ا,كتاب الاطفال المزعجون,دكتور مصطفي ابو سعد,.pdf [Arabic] | 0 |  |
+| 2010 | اضطراب الانتباه لدي الاطفال.pdf [Arabic] | 1 | NEW_TERMS_final_2010.csv |
+| 2013 | اعادة هيكلة البناء المعرفي - [Vol 6].pdf [Arabic] | 2 | NEW_TERMS_final_2013.csv |
+| 2016 | الارشاد السلوكى المعرفى لاضطرابات القلق لدى الاطفال.pdf [Arabic] | 0 |  |
+| 2018 | الاسره وصحتها النفسية.pdf [Arabic] | 1 | NEW_TERMS_final_2018.csv |
+| 2020 | الاضطرابات السلوكية للأطفال والمراهقين.pdf [Arabic] | 0 |  |
+| 2022 | الأخطار النفسية التي تواجه أبنائنا.pdf [Arabic] | 0 |  |
+| 2023 | الأطفال واللعب.pdf [Arabic] | 5 | NEW_TERMS_final_2023.csv |
+| 2028 | الإضطرابات النفسية للأطفال عبدالله عسكر.pdf [Arabic] | 0 |  |
+| 2030 | البناء النفسي للأطفال ذوى الجنوح الكامن.pdf [Arabic] | 3 | NEW_TERMS_final_2030.csv |
+| 2032 | التحليل النفسي وقضايا العصر.pdf [Arabic] | 8 | NEW_TERMS_final_2032.csv |
+| 2034 | التربية الجنسية للأطفال - عبلة مرجان#إليك كتابي.pdf [Arabic] | 0 | NEW_TERMS_final_2034.csv |
+| 2040 | الصمود لدى الأطفال.pdf [Arabic] | 3 | NEW_TERMS_final_2040.csv |
+| 2046 | العلاج المعرفي السلوكي المعاصر.pdf [Arabic] | 0 | NEW_TERMS_final_2046.csv |
+| 2048 | العلاج المعرفي السلوكي لصعوبات التعلم.pdf [Arabic] | 6 | NEW_TERMS_final_2048.csv |
+| 2050 | العلاج المعرفي جوديث بك.pdf [Arabic] | 0 | NEW_TERMS_final_2050.csv |
+| 2052 | العنف المدرسي.pdf [Arabic] | 0 | NEW_TERMS_final_2052.csv |
+| 2054 | الكذب في سلوك الأطفال.pdf [Arabic] | 7 | NEW_TERMS_final_2054.csv |
+| 2055 | المشكلات السلوكية لدى الاطفال _ الظاهرة- الوقاية- العلاج .pdf [Arabic] | 0 | NEW_TERMS_final_2055.csv |
+| 2057 | النشاط الزائد لدى الأطفال.pdf [Arabic] | 0 | NEW_TERMS_final_2057.csv |
 | 2059 | الوالدية ودعم السلوك الإيجابي دليل عملي لحل مشكلات طفلك السلوكي.pdf [Arabic] | 0 |  |
+| 2063 | أساليب التقييم نفسياً.pdf [Arabic] | 0 |  |
+| 2065 | تدعيم الثقة بالنفس.pdf [Arabic] | 1 | NEW_TERMS_final_2065.csv |
+| 2067 | تربية الأطفال والمراهقين المضطربين سلوكيا.pdf [Arabic] | 2 | NEW_TERMS_final_2067.csv |
+| 2069 | تعديل سلوك المراهقين.pdf [Arabic] | 6 | NEW_TERMS_final_2069.csv |
+| 2073 | جنوح الأحداث.pdf [Arabic] | 1 | NEW_TERMS_final_2073.csv |
 | 2075 | دليل الصحة النفسية المدرسية.pdf [Arabic] | 10 | NEW_TERMS_final_2075.csv |
+| 2079 | علم النفس اللعب.pdf [Arabic] | 13 | NEW_TERMS_final_2079.csv |
+| 2080 | علم نفس الذكاء - 2018 (2).pdf [Arabic] | 0 | NEW_TERMS_final_2080.csv |
+| 2082 | عين العقل د.عبدالستار ابراهيم .pdf [Arabic] | 0 | NEW_TERMS_final_2082.csv |
+| 2085 | مخاوف الأطفال التشخيص و العلاج.pdf [Arabic] | 4 | NEW_TERMS_final_2085.csv |
+| 2089 | مشاكل الطفل والمراهق النفسية - حمزة الجبالي.pdf [Arabic] | 1 | NEW_TERMS_final_2089.csv |
+| 2091 | مشكلات الأطفال والمراهقين وأساليب المساعدة فيها.PDF [Arabic] | 3 | NEW_TERMS_final_2091.csv |
+| 2093 | مشكلات الطفولة والمراهقة- اسسها الفسيولوجية والنفسية.pdf [Arabic] | 5 | NEW_TERMS_final_2093.csv |
+| 2095 | مشكلة الخجل الإجتماعي لدى الأطفال والمراهقين.pdf [Arabic] | 0 | NEW_TERMS_final_2095.csv |
+| 2099 | مواجهة التشوهات المعرفية.pdf [Arabic] | 0 |  |
+| 2100 | هيكلة المعتقدات الاساسية - [Vol 7].pdf [Arabic] | 4 | NEW_TERMS_final_2100.csv |
+| 2102 | الذكاءات المتععدة للاطفال1 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2102.csv |
+| 2103 | الذكاءات المتععدة للاطفال2 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2103.csv |
+| 2104 | الذكاءات المتععدة للاطفال3 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2104.csv |
+| 2105 | الذكاءات المتععدة للاطفال4 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2105.csv |
+| 2106 | الذكاءات المتععدة للاطفال5 - 2015.pdf [Arabic] | 1 | NEW_TERMS_final_2106.csv |
+| 2107 | الذكاءات المتععدة للاطفال6 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2107.csv |
+| 2108 | الذكاءات المتععدة للاطفال7 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2108.csv |
+| 2109 | الذكاءات المتععدة للاطفال8 - 2015.pdf [Arabic] | 0 | NEW_TERMS_final_2109.csv |
+| 2114 | سيكولوجية الفروق الفردية _ علم النفس الفارقي.pdf [Arabic] | 0 | NEW_TERMS_final_2114.csv |
+| 2118 | الذكاء الانفعالي و علم النفس التربوي.pdf [Arabic] | 6 | NEW_TERMS_final_2118.csv |
 | 2119 | عباس نوح سليمان محمد الموسوي (2015).علم النفس التربوي مفاهيم و مبادئ .عمان.دار الرضوان للنشر و التوزيع (2).pdf [Arabic] | 35 | NEW_TERMS_final_2119.csv |
 | 2124 | موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2).pdf [Arabic] | 28 | NEW_TERMS_final_2124.csv |
 | 2125 | المرجع في علم النفس الفسيولوجي (2).pdf [Arabic] | 22 | NEW_TERMS_final_2125.csv |
+| 2131 | ارشاد اسر الاطفال المعوقين.pdf [Arabic] | 1 | NEW_TERMS_final_2131.csv |
+| 2133 | ارشاد ذوي الاحتياجات الخاصة.pdf [Arabic] | 2 | NEW_TERMS_final_2133.csv |
+| 2135 | الارشاد الجامعى0 - 2016.pdf [Arabic] | 0 |  |
+| 2138 | الارشاد0 - 2015.pdf [Arabic] | 0 |  |
+| 2142 | الأساليب  الارشاد.pdf [Arabic] | 0 |  |
+| 2144 | الأساليب الحديثة فى الارشاد 2 - 2015.pdf [Arabic] | 6 | NEW_TERMS_final_2144.csv |
+| 2145 | الأساليب الحديثة فى الارشاد1 - 2015.pdf [Arabic] | 6 | NEW_TERMS_final_2145.csv |
+| 2148 | الإشراف في الإرشاد النفسي التربوي _ الأسس و النظريات - صالح الداهري.pdf [Arabic] | 1 | NEW_TERMS_final_2148.csv |
+| 2149 | التخطيط للعلاج النفسي0 - 2011.pdf [Arabic] | 4 | NEW_TERMS_final_2149.csv |
+| 2151 | التصميم الناجح لبرامج الإرشاد النفسي المدرسية الشاملة .pdf [Arabic] | 0 | NEW_TERMS_final_2151.csv |
+| 2153 | التعلم المعرفى0 (2).pdf [Arabic] | 5 | NEW_TERMS_final_2153.csv |
+| 2155 | التكيف _ مشكلات و حلول 3.1.2_[files].pdf [Arabic] | 0 | NEW_TERMS_final_2155.csv |
+| 2157 | التكيف و الصحة النفسية للطفل 3.1.2_[files].pdf [Arabic] | 1 | NEW_TERMS_final_2157.csv |
+| 2159 | التوجيه و الإرشاد النفسي و السلوكي للطلاب 3.1.2_[files].pdf [Arabic] | 0 | NEW_TERMS_final_2159.csv |
+| 2162 | التوجيه والأرشاد النفسي للأطفال الصغار.pdf [Arabic] | 11 | NEW_TERMS_final_2162.csv |
+| 2164 | التوجيه والإرشاد الطلابي.pdf [Arabic] | 5 | NEW_TERMS_final_2164.csv |
+| 2165 | الضغوط النفسية القاتل الخفى0 (2).pdf [Arabic] | 0 | NEW_TERMS_final_2165.csv |
+| 2167 | الطب النفسي من الحالة إلى العلاج0 - 2011.pdf [Arabic] | 0 | NEW_TERMS_final_2167.csv |
+| 2169 | العلاج النفسى0 - 2016.pdf [Arabic] | 1 | NEW_TERMS_final_2169.csv |
+| 2173 | العلاج النفسي بالموسيقى0 (2).pdf [Arabic] | 0 | NEW_TERMS_final_2173.csv |
+| 2175 | العلاج بالمعني _ النظرية- الفنيات- التطبيق 3.1.2_[files].pdf [Arabic] | 11 | NEW_TERMS_final_2175.csv |
+| 2177 | العملى لتدريب عالدليل0 (2).pdf [Arabic] | 0 | NEW_TERMS_final_2177.csv |
+| 2180 | المهارات الإرشادية.pdf [Arabic] | 1 | NEW_TERMS_final_2180.csv |
+| 2181 | النظرية البنائية0 - 2016.pdf [Arabic] | 2 | NEW_TERMS_final_2181.csv |
+| 2184 | إرشاد الكبار وذويهم.pdf [Arabic] | 7 | NEW_TERMS_final_2184.csv |
+| 2185 | تطبيقات العلاج النفسي0 - 2009.pdf [Arabic] | 0 | NEW_TERMS_final_2185.csv |
 | 2188 | دليل المرشد.pdf [Arabic] | 26 | NEW_TERMS_final_2188.csv |
 | 2190 | دليلك لبرامج الارشاد النفسي.pdf [Arabic] | 10 | NEW_TERMS_final_2190.csv |
+| 2193 | سيكولوجية الطفل الرافض للمدرسة 3.1.2_[files].pdf [Arabic] | 1 | NEW_TERMS_final_2193.csv |
+| 2195 | علم النفس العلاجى0 - 2010.pdf [Arabic] | 0 |  |
+| 2198 | فنيات الإرشاد النفسي لذوي الإحتياجات الخاصة و أسرهم.pdf [Arabic] | 3 | NEW_TERMS_final_2198.csv |
+| 2199 | كيف تنجو من الأفكار السلبية والضغوط النفسية - أحمد توفيق حجازي - 2010.pdf [Arabic] | 1 | NEW_TERMS_final_2199.csv |
+| 2202 | مبادئ الأرشاد النفسي في المجال العسكري.pdf [Arabic] | 0 |  |
+| 2203 | مبادئ العلاج النفسي0 - 2009.pdf [Arabic] | 0 |  |
+| 2206 | مقدمة في الإرشاد النفسي.pdf [Arabic] | 5 | NEW_TERMS_final_2206.csv |
+| 2209 | نظريات التعلم والتعلم0 (2).pdf [Arabic] | 0 |  |
+| 2211 | نظريات التعلم0 - 2006.pdf [Arabic] | 5 | NEW_TERMS_final_2211.csv |
+| 2213 | نظريات العلاج النفسي0 (2).pdf [Arabic] | 0 | NEW_TERMS_final_2213.csv |
+| 2215 | الاساليب الوالديه و اساليب الهويه و التكيف الاكاديمي كمتنبئات بالكفاءه الذاتيه الاكاديميه .pdf [Arabic] | 10 | NEW_TERMS_final_2215.csv |
+| 2216 | مقياس اساليب المعامله الوالديه.zip [Arabic] | 4 | NEW_TERMS_final_2216.csv |
+| 2219 | مقياس القوة والصعوبات للمشاكل النفسية للأطفال من 14 - 16 سنة.pdf [Arabic] | 0 |  |
+| 2226 | مقياس الضغوط النفسية.zip [Arabic] | 2 | NEW_TERMS_final_2226.csv |
+| 2227 | مقياس بك للاكتئاب ( الصورة الكويتية ).doc [Arabic] | 1 | NEW_TERMS_final_2227.csv |
+| 2230 | تحليل السلوك التطبيقى.pdf [Arabic] | 0 | NEW_TERMS_final_2230.csv |
+| 2234 | generic-7__ت - ٤٨٤٣٨٧٩ - scanned image, no text layer, needs OCR.pdf [Arabic] | 7 | NEW_TERMS_final_2234.csv |
+| 2235 | generic-7__مطبعة اليازجي - دمشق - ٢٣١١٢٧٩ - scanned image, no text layer, needs OCR.pdf [Arabic] | 0 | NEW_TERMS_final_2235.csv |
+| 2236 | generic-7__٨ شارعكشررة scan - scanned image, no text layer, needs OCR.pdf [Arabic] | 0 | NEW_TERMS_final_2236.csv |
 | 2252 | 2025__general__RT0295_C00.fm_DPIUser16.pdf | 42 | NEW_TERMS_final_2252.csv |
 | 2254 | 2025__marriage & family counselling and therapy__RT8193_S000.qxd_Andy Stone.pdf | 17 | NEW_TERMS_final_2254.csv |
 | 2255 | 2025__marriage & family counselling and therapy__ffirs.qxd 10-29-04 3-59 PM Page i_MR2.pdf | 17 | NEW_TERMS_final_2255.csv |
 | 2256 | generic__Generic 3__RT50155_C00.qxd_Jessica.pdf | 7 | NEW_TERMS_final_2256.csv |
 | 2258 | generic__Generic 9__brie_a01ffirs.qxd 3-6-07 11-51 AM Page iii_James M. Briesmeister.pdf | 51 | NEW_TERMS_final_2258.csv |
 | 2268 | 2025__Industry averages refernces __books 2__This page intentionally left blank_Robert A Baron.pdf | 42 | NEW_TERMS_final_2268.csv |
+| 2276 | generic__Generic 5__(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)ا (cid-8)(cid-9)(cid-10)(cid-6)او (cid-2)(cid-6)(cid-12)(cid-5)(cid-6)ا (cid-13)(cid-14)(cid-4)(cid-5)(cid-15)(cid-6)ا ةرازو_Zeina.pdf [Arabic] | 4 | NEW_TERMS_final_2276.csv |
+| 2277 | generic__Generic 5__ةة(cid-10)(cid-10)$$%%بب -- (cid-10)(cid-10)(cid-31)(cid-31)(cid-2)(cid-2) (cid-14)(cid-14)(cid-12)(cid-12)(cid-24)(cid-24)مم (cid-1)(cid-1)(cid-4)(cid-4)مم(cid-26)(cid-26)جج_E.pdf [Arabic] | 2 | NEW_TERMS_final_2277.csv |
+| 2294 | generic__Generic 7__شارع الجبلاية بالأوبرا - الجزيرة - القاهرة. ت- ٢٧٣٥٤٥٢٦ - ٢٧٣٥٤٥٢٤_a.pdf [Arabic] | 1 | NEW_TERMS_final_2294.csv |
+| 2303 | generic__Generic 9__(cid-6) (cid-6)(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-9)(cid-10)אو(cid-6)(cid-13)(cid-14)(cid-15)(cid-10)א(cid-6)ق(cid-3)(cid-17)(cid-18).pdf [Arabic] | 23 | NEW_TERMS_final_2303.csv |
+| 2304 | generic__Generic 9__(cid-9)(cid-20)!(cid-4)(cid-14)ر (cid-17)(cid-21)(cid-4)#أو $%(cid-20)(cid-21)ا ت(cid-4)(cid-7)&%' يوذ )(cid-9)(cid-3)(cid-4)(cid-19)(cid-7)أ ت(cid-4)(cid-4)+و.pdf [Arabic] | 4 | NEW_TERMS_final_2304.csv |
+| 2328 | generic__Generic 9__www.s0s0.com-vb_أنتوني روبينز.pdf [Arabic] | 2 | NEW_TERMS_final_2328.csv |
 | 2329 | 2023__2023-3__DOCUMENT RESUME_Archer, James, Jr.pdf | 0 | NEW_TERMS_final_2329.csv |
+| 2331 | 2024__2024-2__السعادة الواقعية - CamScanner.pdf [Arabic] | 1 | NEW_TERMS_final_2331.csv |
+| 2332 | 2024__2024-2__العادات العصبية - CamScanner.pdf [Arabic] | 1 | NEW_TERMS_final_2332.csv |
+| 2335 | 2025__Arabic__CamScanner ١٣-٠٣-٢٠٢٤ ١٦.٣٣_CamScanner.pdf [Arabic] | 3 | NEW_TERMS_final_2335.csv |
+| 2336 | 2025__Arabic__CamScanner ١٤-٠٣-٢٠٢٤ ٢٣.١٩_CamScanner.pdf [Arabic] | 0 | NEW_TERMS_final_2336.csv |
+| 2337 | 2025__Arabic__CamScanner ١٥-٠٤-٢٠٢٤ ٠٦.٣٩_CamScanner.pdf [Arabic] | 1 | NEW_TERMS_final_2337.csv |
+| 2338 | 2025__Arabic__CamScanner ١٥-٠٥-٢٠٢٤ ١٠.٥٠_CamScanner.pdf [Arabic] | 0 | NEW_TERMS_final_2338.csv |
+| 2340 | 2025__Arabic__CamScanner ١٦-٠٢-٢٠٢٤ ١٥.٣٦_CamScanner.pdf [Arabic] | 9 | NEW_TERMS_final_2340.csv |
+| 2343 | 2025__Arabic__توقف عن إرضاء الآخرين_CamScanner.pdf [Arabic] | 0 | NEW_TERMS_final_2343.csv |
+| 2345 | 2025__Arabic__كيف تكتشف ذاتك؟-ضَــاد_CamScanner.pdf [Arabic] | 1 | NEW_TERMS_final_2345.csv |
 | 2346 | 2025__English__DattilioBook.indb.pdf | 19 | NEW_TERMS_final_2346.csv |
 | 2347 | 2025__English__cover.pdf | 7 | NEW_TERMS_final_2347.csv |
+| 2353 | generic__Generic 7__الملزمة التدريبية لبرنامج تقدير الذات والثقة بالنفس_CamScanner.pdf [Arabic] | 0 | NEW_TERMS_final_2353.csv |
+| 2366 | generic__Generic 9__سيغموند فرويد في زمانه وفي زماننا ل اليزابيث رودينسكو_CamScanner.pdf [Arabic] | 0 | NEW_TERMS_final_2366.csv |
+| 2370 | generic__Generic 9__مستند جديد_CamScanner.pdf [Arabic] | 14 | NEW_TERMS_final_2370.csv |
 | 2381 | generic__Generic 5__Microsoft Word - Overcoming Relationship Fears- hedges edits 9-19.doc_Melonie Bell.pdf | 4 | NEW_TERMS_final_2381.csv |
 | 2385 | generic__Generic 6__Microsoft Word - Ohashi, Takashi accepted Dissertation 03-17-09 Wi' 09_Angie McCutcheon.pdf | 2 | NEW_TERMS_final_2385.csv |
+| 2390 | generic__Generic 7__Microsoft Word - 4إدمان الأطفال والمراهقين على الانترنت وعلاقته بالانحراف_Haider Ali.pdf [Arabic] | 4 | NEW_TERMS_final_2390.csv |
+| 2409 | generic__Generic 7__Microsoft Word - كتاب الجنس والموت معتز عرفان.docx.pdf [Arabic] | 0 |  |
+| 2410 | generic__Generic 7__Microsoft Word - مجمع.doc_الصلوي.pdf [Arabic] | 0 |  |
+| 2415 | generic__Generic 8__Microsoft Word - الغلاف.doc_Mohamed.pdf [Arabic] | 1 | NEW_TERMS_final_2415.csv |
+| 2419 | generic__Generic 9__Microsoft Word - 1_شريط محمد الحسن المأمون بن عكي محند آكلي.pdf [Arabic] | 2 | NEW_TERMS_final_2419.csv |
 | 2427 | generic__Generic 9__Microsoft Word - Text for translated non-validated FINAL DRAFT10.1.6.doc_he66396.pdf | 0 | NEW_TERMS_final_2427.csv |
+| 2435 | generic__Generic 9__Microsoft Word - الغلاف_Mahy.pdf [Arabic] | 0 |  |
+| 2436 | generic__Generic 9__Microsoft Word - دراسة الحالة في علم النفس فكري لطيف متولي_Ayoub.pdf [Arabic] | 0 |  |
+| 2437 | generic__Generic 9__Microsoft Word - كتاب تشريح الغريزة معتز عرفان.docx.pdf [Arabic] | 0 |  |
+| 2438 | generic__Generic 9__Microsoft Word - محمود جامعة الزقازيق_Your Net.pdf [Arabic] | 0 |  |
+| 2440 | untouched__مقاييس نفسيه- one drive__Microsoft Word - 5.doc.pdf [Arabic] | 9 | NEW_TERMS_final_2440.csv |
+| 2512 | فنيات العلاج المعرفي السلوكي.docx [Arabic] | 6 | NEW_TERMS_final_2512.csv |
+| 2523 | 2023__2023-1__10 Forms of Twisted Thinking – And How to Replace Them_Carrie M. Wrigley, LCSW_David D. Burns.jpg [Arabic] | 1 | NEW_TERMS_final_2523.csv |
+| 2535 | 2025__marriage & family counselling and therapy__H. Norman Wright Collection (9 Books) 101 Questions to Ask -- H. Norman Wright -- ( WeLib.org ).zip [Arabic] | 7 | NEW_TERMS_final_2535.csv |
+| 2536 | 2025__marriage & family counselling and therapy__Master of Science in Counselling and Family Therapy (MSCCFT) -- IGNOU -- ( WeLib.org ).zip [Arabic] | 31 | NEW_TERMS_final_2536.csv |
+| 2558 | untouched__Doubled__makayees - one drive.zip [Arabic] | 25 | NEW_TERMS_final_2558.csv |
+| 2559 | untouched__Doubled__مقاييس نفسيه.zip [Arabic] | 2 | NEW_TERMS_final_2559.csv |
+| 2561 | untouched__Doubled__نماذج لتقارير نفسيه.zip [Arabic] | 1 | NEW_TERMS_final_2561.csv |
+| 2564 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 2.jpg [Arabic] | 1 | NEW_TERMS_final_2564.csv |
+| 2572 | untouched__MASTERS RELATED__Captureffd.PNG [Arabic] | 2 | NEW_TERMS_final_2572.csv |
+| 2575 | untouched__anger manegment__الغضب.png [Arabic] | 1 | NEW_TERMS_final_2575.csv |
+| 2591 | drive-download-20220201T205902Z-001.zip [Arabic] | 7 | NEW_TERMS_final_2591.csv |
+| 2592 | drive-download-20220502T144615Z-001.zip [Arabic] | 1 | NEW_TERMS_final_2592.csv |
+| 2593 | drive-download-20220608T164327Z-001.zip [Arabic] | 0 |  |
+| 2594 | drive-download-20220608T194236Z-001.zip [Arabic] | 0 |  |
+| 2595 | drive-download-20220727T115935Z-001.zip [Arabic] | 4 | NEW_TERMS_final_2595.csv |
+| 2605 | كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip [Arabic] | 51 | NEW_TERMS_final_2605.csv |
+| 2716 | Dsm5 معدل.pdf [Arabic] | 0 |  |
+| 2743 | الإستراتيجيات الإرشادية لتخفيف الضغوط النفسية وتنمية الصحة النفسية - مصطفى حجازي.pdf [Arabic] | 0 | NEW_TERMS_final_2743.csv |
+| 2744 | اهمية العلاج بالفن التشكيلي - كمية التصاميم والفنون الت.pdf [Arabic] | 1 | NEW_TERMS_final_2744.csv |
+| 2746 | دراسة عربي عن العلاج الجدلي السلوكي - أبو زيد، أحمد محمد جاد الرب.pdf [Arabic] | 0 | NEW_TERMS_final_2746.csv |
 | 2747 | دليل مقاييس الطب النفسي - similar or dissimilar meth.pdf | 27 | NEW_TERMS_final_2747.csv |
+| 2749 | صحة العلاقات - مكتبة زاد.pdf [Arabic] | 0 | NEW_TERMS_final_2749.csv |
+| 2750 | علاج القلق.pdf [Arabic] | 2 | NEW_TERMS_final_2750.csv |
+| 2751 | كتاب الاختلالات الزواجيه صفاء اسماعيل.pdf [Arabic] | 4 | NEW_TERMS_final_2751.csv |
+| 2812 | 34 -09 ص ص 2020- ةنسلا 01-ددعلا 11-دلجملا [FATI].pdf [Arabic] | 2 | NEW_TERMS_final_2812.csv |
+| 2813 | [critical-illness-intensive-care-and-ptsd-ar] - مثل مشاهدة أحد أفراد أسرت (2020).pdf [Arabic] | 3 | NEW_TERMS_final_2813.csv |
+| 2816 | اختبار تفهم الموضوع C.pdf [Arabic] | 0 |  |
+| 2817 | اختبار كامل MBTI انماط الشخصيات واختبار مايزر بريجز.pdf [Arabic] | 4 | NEW_TERMS_final_2817.csv |
+| 2818 | اختبار مينسوتا المتعدد الأوجه MMPI.pdf [Arabic] | 2 | NEW_TERMS_final_2818.csv |
+| 2819 | اختبار-تكملة-الجمل-S.pdf [Arabic] | 0 |  |
+| 2820 | استمارة-الفحص-النفسي.pdf [Arabic] | 2 | NEW_TERMS_final_2820.csv |
+| 2824 | الامراض النفسية والعقلية [للقراءة فقط].pdf [Arabic] | 2 | NEW_TERMS_final_2824.csv |
+| 2827 | الإرشاد النفسيّ.pdf [Arabic] | 12 | NEW_TERMS_final_2827.csv |
+| 2829 | الحيل الدفاعيه.pdf [Arabic] | 3 | NEW_TERMS_final_2829 |
+| 2831 | الشخصيات.pdf [Arabic] | 1 | NEW_TERMS_final_2831 |
+| 2832 | الشخصية.pdf [Arabic] | 0 |  |
+| 2835 | الصحة النفسية والعلاج النفسي.pdf [Arabic] | 4 | NEW_TERMS_final_2835.csv |
+| 2836 | العلاج المعرفي الأسس والأبعاد - جوديث بيك.pdf [Arabic] | 0 | NEW_TERMS_final_2836.csv |
+| 2840 | المحاضرة الخامسة.pdf [Arabic] | 2 | NEW_TERMS_final_2840 |
+| 2846 | أخطاء التفكير ( التشوه المعرفي ).pdf [Arabic] | 2 | NEW_TERMS_final_2846 |
+| 2847 | أسس الصحة النفسية.pdf [Arabic] | 18 | NEW_TERMS_final_2847.csv |
+| 2848 | إدارة الضغوط ورعاية الذات.pdf [Arabic] | 2 | NEW_TERMS_final_2848 |
+| 2859 | دراسة حالة - التات.pdf [Arabic] | 2 | NEW_TERMS_final_2859.csv |
+| 2861 | رسم الاُسرة المتحركة.pdf [Arabic] | 1 | NEW_TERMS_final_2861.csv |
+| 2862 | رؤية عامة.pdf [Arabic] | 0 |  |
+| 2864 | سيكولوجية الصراع النفسي.pdf [Arabic] | 7 | NEW_TERMS_final_2864.csv |
+| 2869 | علم النفس الايجابي الوقاية الايجابية و العلاج النفسي الايجابي.pdf [Arabic] | 1 | NEW_TERMS_final_2869.csv |
+| 2870 | علم النفس الجنائي.pdf [Arabic] | 5 | NEW_TERMS_final_2870.csv |
+| 2872 | فلسفة النمو.pdf [Arabic] | 0 |  |
+| 2873 | فهم وإدارة الذات.pdf [Arabic] | 1 | NEW_TERMS_final_2873.csv |
+| 2875 | كيفية وضع خطة علاجية للأمراض النفسية والعقلية.pdf [Arabic] | 0 |  |
+| 2878 | محاضرة-الارشاد-الأسري (2)-converted.pdf [Arabic] | 4 | NEW_TERMS_final_2878.csv |
+| 2885 | مفهوم وأسس الصحه النفسية.pdf [Arabic] | 5 | NEW_TERMS_final_2885.csv |
+| 2893 | نموذج دراسة الحالة.pdf [Arabic] | 1 | NEW_TERMS_final_2893.csv |
+| 2894 | نيجوزلا نيب يظفللا ريغ لصاوتلا [AN].pdf [Arabic] | 0 |  |
+| 2895 | مقياس التفكير الانتحاري موري.pdf [Arabic] | 0 |  |
+| 2904 | Does Low GPA influence Job Performance Windows User.docx [Arabic] | 0 |  |
+| 2906 | Emotional Agility Smita Rao.docx [Arabic] | 2 | NEW_TERMS_final_2906.csv |
+| 2928 | Motivating_and_Job_Performance.pptx [Arabic] | 3 | NEW_TERMS_final_2928.csv |
 | 2929 | Existence (2).pdf | 2 | NEW_TERMS_final_2929.csv |
+| 2930 | Love & Will_Rollo May.epub [Arabic] | 1 | NEW_TERMS_final_2930.csv |
+| 2932 | The Courage to Create_Rollo May.epub [Arabic] | 0 |  |
+| 2934 | ) 2023 ويام ددع ( نوعبرلااو عبارلا ددعلا ةلوفطلا ةلجم free comp.pdf [Arabic] | 5 | NEW_TERMS_final_2934.csv |
 | 2937 | McCabe Update Sept 04.vp covuworie.pdf | 0 | NEW_TERMS_final_2937.csv |
 | 2938 | The Asperger Personal Guide (2).pdf | 0 | NEW_TERMS_final_2938.csv |
+| 2940 | التوحد و اضطرابات التواصل 3 (2).pdf [Arabic] | 12 | NEW_TERMS_final_2940.csv |
+| 2943 | قائمة تقدير السلوك لمتلازمة أسبرجر - بلال أحمد عودة (2005).pdf [Arabic] | 1 | NEW_TERMS_final_2943.csv |
+| 2944 | متلازمة أسبرجر الأعراض التشخيص والعلاج.pdf [Arabic] | 8 | NEW_TERMS_final_2944.csv |
+| 2946 | Examining Social Identities and Diversity Issues in Group Therapy; Knocking at the Boundaries; First Edition_Michele D. Ribeiro.epub [Arabic] | 16 | NEW_TERMS_final_2946.csv |
+| 2948 | Learning ACT for Group Treatment_Darrah Westrup_M. Joann Wright.epub [Arabic] | 25 | NEW_TERMS_final_2948.csv |
 | 2953 | 101 Ways Teach Children Social Skills - Frattarola, K.pdf | 0 | NEW_TERMS_final_2953.csv |
 | 2963 | A Biblical Guide to Counseling the Sexual Addict (Pure Life Ministries) - Gallagher, S. (2011).pdf | 2 | NEW_TERMS_final_2963.csv |
 | 2965 | A Couple State of Mind - Mary Morgan.pdf | 2 | NEW_TERMS_final_2965.csv |
+| 2968 | Adlerian Therapy from a Christian Perspective [student evaluation paper, date unknown] [original filename 'Christian Insights on Adlerian Therapy'].doc [Arabic] | 0 |  |
 | 2971 | Anger Management Skills for Men (2003).pdf | 0 | NEW_TERMS_final_2971.csv |
 | 2985 | Biblical Counseling - Teacher's Manual - Scheidler, Bill [date unknown].pdf | 0 | NEW_TERMS_final_2985.csv |
 | 2989 | C- Documents and Settings JKerry Desktop Lartey.vp JKerry.pdf | 10 | NEW_TERMS_final_2989.csv |
@@ -471,6 +1024,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2994 | Case Conceptualization in Family Therapy - Reiter, Michael D. (2014) (Pearson Education) (2014).pdf | 19 | NEW_TERMS_final_2994.csv |
 | 3004 | Conflict in Marriage - Implications for Working with Couples - Fincham, Frank D. & Beach, Steven R. H. (1999) (Annual Review of Psychology, Vol. 50) (1999).pdf | 2 | NEW_TERMS_final_3004.csv |
 | 3005 | Counseling Across Cultures (7th ed.) - Pedersen, Paul B., Lonner, Walter J., Draguns, Juris G., et al. (eds.) (2016) (SAGE Publications) (2016).pdf | 31 | NEW_TERMS_final_3005.csv |
+| 3007 | Counselling Goals and Stages - Jaiswal, Meghna [student paper, University of Delhi] [date unknown] [original filename 'Key Goals of Counseling Psychology - 2007'].docx [Arabic] | 1 | NEW_TERMS_final_3007.csv |
 | 3008 | Counselling Skills - McLeod, John;McLeod, Julia.pdf | 16 | NEW_TERMS_final_3008.csv |
 | 3012 | Couples Therapy (presentation) - Hazman, Gunce & Uyal, Seradil Eylul [date unknown] [original filename 'Overview of Couples Therapy Techniques'].pdf | 5 | NEW_TERMS_final_3012.csv |
 | 3015 | DeVries2013JRPBHI.pdf | 2 | NEW_TERMS_final_3015.csv |
@@ -478,13 +1032,22 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3025 | Emotionally Focused Therapy for Couples - Greenberg, Leslie S. & Johnson, Susan M. (1988) (The Guilford Press) [original filename 'Emotionally Focused Therapy Overview'] (1988).pdf | 14 | NEW_TERMS_final_3025.csv |
 | 3028 | Ethical Issues in Counselling and Psychotherapy Practice - Walking the Line - Bhola, Poornima & Raguram, Ahalya (eds.) (2016) (Springer) (2016).pdf | 9 | NEW_TERMS_final_3028.csv |
 | 3032 | Family Therapy - Concepts and Methods (11th ed.) - Nichols, Michael P. & Davis, Sean D. (2017) (Pearson) (2017).pdf | 65 | NEW_TERMS_final_3032.csv |
+| 3035 | Fundamentals of Counseling Explained - Raju, Dr. [date unknown].docx [Arabic] | 1 | NEW_TERMS_final_3035.csv |
+| 3042 | Guidance vs. Counseling vs. Psychotherapy [date unknown].docx [Arabic] | 0 |  |
 | 3044 | Handbook of Family Therapy (2nd ed.) - Sexton, Thomas L. & Lebow, Jay (eds.) (2016) (Routledge) (2016).pdf | 31 | NEW_TERMS_final_3044.csv |
 | 3045 | Handbook of Marital Therapy - A Positive Approach to Helping Troubled Relationships - Luber, Raymond F. (ed.) (1980) (Plenum Press) [facsimile reprint; title truncated in original filename] (1980).pdf | 8 | NEW_TERMS_final_3045.csv |
+| 3049 | Imago Relationship Therapy (Chapter) - Hendrix, Harville & Hannah, Mo Therese (2011) (in Carson, D.K. & Casado-Kehoe, M. (eds.), 'Case Studies in Couple Therapy', Routledge) [chapter excerpt, not the complete book].doc [Arabic] | 6 | NEW_TERMS_final_3049.csv |
+| 3056 | Interviewing Skills in Counselling Practice - Asif, Aasia [c. 2025, includes practice interview dated June 2025].docx [Arabic] | 1 | NEW_TERMS_final_3056.csv |
 | 3057 | Intimate Relationships (3rd ed.) - Erber, Ralph & Erber, Maureen Wang (2018) (Routledge) (2018).pdf | 53 | NEW_TERMS_final_3057.csv |
+| 3058 | Introduction to Christian Counseling - Ajiboye, Oluwasayo [date unknown].docx [Arabic] | 0 |  |
+| 3062 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [docx copy; author not stated; duplicates the PDF version in this folder].docx [Arabic] | 2 | NEW_TERMS_final_3062.csv |
+| 3064 | MAS-scoring.doc [Arabic] | 0 |  |
+| 3089 | PSJ Volume 28 Issue العدد الأول Pages 25-93.pdf [Arabic] | 0 |  |
 | 3092 | Persuasion and Healing - A Comparative Study of Psychotherapy (3rd ed.) - Frank, Jerome D. & Frank, Julia B. (1991) (Johns Hopkins University Press) [first published 1961] (1991).pdf | 5 | NEW_TERMS_final_3092.csv |
 | 3096 | Psychoanalytic Approaches to Couples Therapy - Dhar, Tamosha [M.Phil seminar presentation, chaired by Rudrani Chatterjee] [date unknown].pdf | 2 | NEW_TERMS_final_3096.csv |
 | 3116 | Settings, Processes, Methods and Tools in Counseling (Lesson 5) [teaching slides, date unknown] [original filename 'Counseling Settings and Methods Overview'].pdf | 3 | NEW_TERMS_final_3116.csv |
 | 3123 | Solution-Focused Brief Therapy with Families (Routledge) [ copy] - Nelson, T. S. (2019).pdf | 4 | NEW_TERMS_final_3123.csv |
+| 3124 | Something's Missing - A Review of Discipleship Counseling - Wright, Michael J. [date unknown] [review of Anderson, Neil T.].docx [Arabic] | 1 | NEW_TERMS_final_3124.csv |
 | 3126 | Substance Abuse Treatment and Family Therapy - A Treatment Improvement Protocol (TIP 39) (2004) (SAMHSA, Center for Substance Abuse Treatment) (2004).pdf | 0 | NEW_TERMS_final_3126.csv |
 | 3127 | Systemic Sex Therapy (3rd ed.) - Hertlein, Katherine M., Gambescia, Nancy & Weeks, Gerald R. (eds.) [date unknown].pdf | 14 | NEW_TERMS_final_3127.csv |
 | 3128 | Systems Theory in Action - Applications to Individual, Couples, and Family Therapy - Shelly Smith-Acuna (2007).pdf | 1 | NEW_TERMS_final_3128.csv |
@@ -493,6 +1056,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3136 | The Emotionally Focused Casebook - New Directions in Treating Couples - Furrow, James L., Johnson, Susan M. & Bradley, Brent A. (eds.) (2011) (Routledge) [ copy] (2011).pdf | 12 | NEW_TERMS_final_3136.csv |
 | 3137 | The Expanded Family Life Cycle - Individual, Family, and Social Perspectives (3rd ed.) - Carter, Betty & McGoldrick, Monica (eds.) [date unknown] (Allyn & Bacon) [Internet Archive scan, digitized 2012; OCR artifacts].pdf | 5 | NEW_TERMS_final_3137.csv |
 | 3139 | The Imperfect Therapist - Learning from Failure in Therapeutic Practice - Kottler, Jeffrey A. & Blau, Diane S. (2013) (International Psychotherapy Institute) [e-book of the work originally published 1989] (2013).pdf | 1 | NEW_TERMS_final_3139.csv |
+| 3141 | The Multidimensional Sexual Self-Concept Questionnaire (MSSCQ) - Snell, William E., Jr. (1995).docx [Arabic] | 1 | NEW_TERMS_final_3141.csv |
 | 3145 | The Science of Trust - Emotional Attunement for Couples - Gottman, John M. (2011) (W. W. Norton & Company) (2011).pdf | 27 | NEW_TERMS_final_3145.csv |
 | 3151 | The-Luscher-Color-Test.pdf | 2 | NEW_TERMS_final_3151.csv |
 | 3160 | beyond order - Peterson, J. B.pdf | 0 | NEW_TERMS_final_3160.csv |
@@ -500,7 +1064,23 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3190 | session by session TREATMENT MANUAL FOR COGNITIVE BEHAVIORAL THERAPY FOR DEPRESSION.pdf | 0 | NEW_TERMS_final_3190.csv |
 | 3197 | therapy manual gor cbt depression (first 4 sessions) - Munoz, R. F.pdf | 2 | NEW_TERMS_final_3197.csv |
 | 3199 | treatment plan for therapists guide to brief cbtmanual - South Central Mirecc Mental Illness Research, Education and Clinical Center.pdf | 0 | NEW_TERMS_final_3199.csv |
+| 3201 | اختبار التوتر النفسي مجدي حبيب.pdf [Arabic] | 3 | NEW_TERMS_final_3201.csv |
+| 3202 | اختبار الشخصية المتعدد اﻻوجه.pdf [Arabic] | 12 | NEW_TERMS_final_3202.csv |
+| 3203 | اختبار ايزنك مقنن ع السعودية.pdf [Arabic] | 0 |  |
+| 3204 | اختبارات و مفاتيح التصحيح.pdf [Arabic] | 0 |  |
+| 3208 | التفكير السريع والبطيء - دانيال كانمان.pdf [Arabic] | 2 | NEW_TERMS_final_3208.csv |
+| 3212 | العادات الذرية - James Clear.pdf [Arabic] | 0 |  |
+| 3213 | المادة العلمية - القلق المعمم.pdf [Arabic] | 4 | NEW_TERMS_final_3213.csv |
+| 3215 | تأثير تمرينات ألاسترخاء الذاتي والتخيلي في الاستثارة ألاستثارة ألانفعالية وبعض المتغيرات الكينماتية من البدء إلى اجتياز الحاجز.pdf [Arabic] | 1 | NEW_TERMS_final_3215.csv |
+| 3217 | حزمة-أوراق-عمل-العلاج-المعرفي-السلوكي-بول-كوكباني.pdf [Arabic] | 4 | NEW_TERMS_final_3217.csv |
 | 3218 | دليل علاجي معرفي سلوكي لعلاج القلق العام.pdf [Arabic] | 6 | NEW_TERMS_final_3218.csv |
+| 3222 | سيكولوجية الجماهير.pdf [Arabic] | 12 | NEW_TERMS_final_3222.csv |
+| 3224 | عياده القلق العام.pdf [Arabic] | 0 |  |
+| 3227 | محاور كتابة التقرير النفسي - win 7.pdf [Arabic] | 2 | NEW_TERMS_final_3227.csv |
+| 3228 | نمودج الثاني لتقرير النفسي.pdf [Arabic] | 0 |  |
+| 3241 | mqys_mnyswt_lmtdd_lwjh_llshkhsymmpi_1.pptx [Arabic] | 1 | NEW_TERMS_final_3241 |
+| 3244 | the_mood_meter_circles_-transformed.png [Arabic] | 1 | NEW_TERMS_final_3244 |
+| 3247 | قائمة وصف المشاعر - مقياس بيك للاكتئاب.pdf [Arabic] | 0 |  |
 | 3250 | (Current Clinical Psychiatry) Oliver Freudenreich - Psychotic Disorders - A Practical (2020) PDF  .pdf | 29 | NEW_TERMS_final_3250.csv |
 | 3252 | (Extended Version) Erikson, Erik Homburger - Erikson, Joan Mowat - The Life Cycle Completed (1997, W. W. Norton & Company)  .pdf | 3 | NEW_TERMS_final_3252.csv |
 | 3253 | (Leslie - S. - Greenberg, - Jeanne - C. - Watson) - Emotion-Focused Therapy PDF.pdf | 0 | NEW_TERMS_final_3253.csv |
@@ -517,6 +1097,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3268 | A Complete ABA Curriculum For Individuals On The Autism Spectrum With A Developmental Age of 1 4 Years Ebook.pdf | 12 | NEW_TERMS_final_3268.csv |
 | 3270 | A General Introduction to Psychoanalysis, by Sigmund Freud - PDFBooksWorld - Sigmund Freud.pdf | 4 | NEW_TERMS_final_3270.csv |
 | 3271 | A Guide To Rational Living (First Edition) - Albert Ellis & Robert Harper  .pdf | 3 | NEW_TERMS_final_3271.csv |
+| 3272 | A Guide To Rational Living in An Irrational World - (Original) Albert Ellis & Robert A. Harper  .docx [Arabic] | 0 |  |
 | 3273 | A History of Behavioral Psychology (1998, NYU Press) PDF - John Mills - Control.pdf | 40 | NEW_TERMS_final_3273.csv |
 | 3274 | A History of Psychology in Ten Questions; Lessons for Modern Life; Second Edition - Michael Hyland.pdf | 8 | NEW_TERMS_final_3274.csv |
 | 3275 | A History of the Behavioral Therapies - O'Donohue, William T.; Henderson, Deborah; Hayes, Steven (2018).pdf | 11 | NEW_TERMS_final_3275.csv |
@@ -677,6 +1258,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3515 | Laura Weiss, M.D. Roberts - The American Psychiatric Association Publishing Textbook of Psychiatry-American Psychiatric Publishing, Incorporated (2019)  .pdf | 5 | NEW_TERMS_final_3515.csv |
 | 3516 | Laurence J. Kirmayer, Robert Lemelson, Constance a. Cummings (Eds.) - Re-Visioning Psychiatry_ Cultural Phenomenology, Critical Neuroscience, And Global Mental Health-Cambridge University Press (2015) (1)  .pdf | 8 | NEW_TERMS_final_3516.csv |
 | 3520 | MORAL DISENGAGEMENT - How People Do Harm and Live With Themselves - Albert Bandura (2015).pdf | 10 | NEW_TERMS_final_3520.csv |
+| 3522 | Malignant Self-Love- Narcissism Revisited (10th Ed. 2015) - EXCERPTS ONLY  .doc [Arabic] | 17 | NEW_TERMS_final_3522 |
 | 3529 | Masters of social psychology - Freud, Mead, Lewin, and Skinner - Schellenberg, James A., 1932.pdf | 10 | NEW_TERMS_final_3529.csv |
 | 3530 | May, Rollo - Cry For Myth (Norton, 1991)  .pdf | 0 | NEW_TERMS_final_3530.csv |
 | 3531 | Medard Boss-Psychoanalysis and Daseinanalysis  .pdf | 6 | NEW_TERMS_final_3531.csv |
@@ -790,13 +1372,20 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3716 | Yaroshevsky - A History of Psychology  .pdf | 0 | NEW_TERMS_final_3716.csv |
 | 3719 | data8 - upload - 0252 - 184 - PTIFF - 00001414.tif.pdf | 31 | NEW_TERMS_final_3719.csv |
 | 3720 | the behavior of organisms - b. f. skinner.pdf | 4 | NEW_TERMS_final_3720.csv |
+| 3721 | استمارة التجربة السلوكية وسجل الأفكار — شريف (منسقة بدون تمرير أفقي).pdf [Arabic] | 1 | NEW_TERMS_final_3721.csv |
+| 3722 | ورقة عمل إدارة الغضب المتدرجة — نرمين.pdf [Arabic] | 7 | NEW_TERMS_final_3722.csv |
 | 3735 | Elaine Rabelo Neiva · Cláudio Vaz Torres (2).pdf | 4 | NEW_TERMS_final_3735.csv |
 | 3739 | Exploring Ethical Dilemmas That Industrial and Organisational Psychologists Are Experiencing in South Africa - Petri Swart - 2018.pdf | 0 | NEW_TERMS_final_3739.csv |
 | 3755 | Organizational Psychology in Cross Cultural Perspective Colin P. Silverthorne - Silverthorne, Colin P.pdf | 33 | NEW_TERMS_final_3755.csv |
 | 3791 | G- fpp tex books keyword 5033-Palmer 5033-Palmer-Index.dvi_Ganesh Rao (Cepha Imaging INDIA) 4866 2001 Oct 23 13-15-14.pdf | 4 | NEW_TERMS_final_3791.csv |
 | 3850 | CBT for Occupational Stress in Health Professionals: Introducing a schema-focused approach - Martin R. Bamber.pdf | 14 | NEW_TERMS_final_3850.csv |
+| 3854 | CGP الملف التعريفي للكوتشينج.pdf [Arabic] | 1 | NEW_TERMS_final_3854.csv |
 | 3994 | WHO HIS HSI Rev.2012.03 eng.pdf | 1 | NEW_TERMS_final_3994.csv |
+| 4044 | الصحة النفسية للأسرة واثرها على الطفل.pdf [Arabic] | 8 | NEW_TERMS_final_4044.csv |
+| 4045 | الصدمة النفسية الناتجة عن الكوارث الطبيعية تعريفها آثارها على الأطفال وأساليب علاعجها.pdf [Arabic] | 10 | NEW_TERMS_final_4045.csv |
+| 4047 | المشكلات السلوكية لدى الاطفال الظاهرة الوقاية العلاج 3.pdf [Arabic] | 4 | NEW_TERMS_final_4047.csv |
 | 4053 | تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع.pdf [Arabic] | 14 | NEW_TERMS_final_4053.csv |
+| 4058 | فنيات العلاج المعرفي - روبرت.pdf [Arabic] | 9 | NEW_TERMS_final_4058.csv |
 | 4060 | (APA Handbooks in Psychology) Gregory J. Madden - APA Handbook of Behavior Analysis. 1-American Psychological Association (2016).pdf | 6 | NEW_TERMS_final_4060.csv |
 | 4061 | (APA Handbooks in Psychology) Gregory J. Madden - APA Handbook of Behavior Analysis. 2-American Psychological Association (2016).pdf | 6 | NEW_TERMS_final_4061.csv |
 | 4062 | (Advances in Mental Health and Addiction) Edo Shonin, William Van Gordon, Mark D. Griffiths (Eds.)-Mindfulness and Buddhist-Derived Approaches in Mental Health and Addiction-Springer International Pub  .pdf | 18 | NEW_TERMS_final_4062.csv |
@@ -886,6 +1475,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4209 | Advances in REBT - Bernard & Dryden  .pdf | 24 | NEW_TERMS_final_4209.csv |
 | 4210 | Affect, Representation and Language; Between the Silence and the Cry - Howard B. Levine.pdf | 17 | NEW_TERMS_final_4210.csv |
 | 4211 | After Lacan - Clinical Practice and the Subject of the Unconscious - Apollon, Willy.; Bergeron, Danielle.; Cantin, Lucie.; Hughes, Robert.; Malone, Kareen Ror.pdf | 6 | NEW_TERMS_final_4211.csv |
+| 4214 | Alan F. Schatzberg & Charles B. Nemeroff 01  .docx [Arabic] | 15 | NEW_TERMS_final_4214 |
 | 4215 | Alchemical Psychology (Uniform Edition of the Writings of James Hillman) - Hillman, James.pdf | 4 | NEW_TERMS_final_4215.csv |
 | 4217 | American Handbook of Psychiatry - Volume 4 - Silvano Arieti.pdf | 15 | NEW_TERMS_final_4217.csv |
 | 4218 | American Psychiatric Publishing Textbook of Psychoanalysis - Person, Ethel Spector.; Cooper, Arnold M.; Gabbard, Glen O (2005).pdf | 24 | NEW_TERMS_final_4218.csv |
@@ -1712,6 +2302,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5594 | The Spectre of the Other in Jungian Psychoanalysis; Political, Psychological and Sociological Perspectives - Marybeth Carter.pdf | 2 | NEW_TERMS_final_5594.csv |
 | 5595 | The Stoicism Workbook - Scott Waltman.pdf | 1 | NEW_TERMS_final_5595.csv |
 | 5596 | The Strategies and Skills Learning and Development Approach ( ) - Learning To Change Lives.pdf | 4 | NEW_TERMS_final_5596.csv |
+| 5598 | The Struggle Against Mourning  .docx [Arabic] | 8 | NEW_TERMS_final_5598 |
 | 5600 | The Technique of Psychoanalytic Psychotherapy, Vol. 1 Initial Contact, Theoretical Framework, Understanding the Patient’s Communications, The Therapist’s Interventions-Jason Aronson.pdf - Robert Langs.pdf | 2 | NEW_TERMS_final_5600.csv |
 | 5601 | The Theory and Practice of Group Psychotherapy - Irvin D. Yalom  .pdf | 5 | NEW_TERMS_final_5601.csv |
 | 5602 | The Theory and Practice of Item Response Theory - de Ayala, R. J.pdf | 24 | NEW_TERMS_final_5602.csv |
@@ -1819,11 +2410,29 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5758 | Your Body Speaks Your Mind - Deb Shapiro.pdf | 1 | NEW_TERMS_final_5758.csv |
 | 5760 | [No data].pdf | 11 | NEW_TERMS_final_5760.csv |
 | 5761 | clinicalencounters.indb.pdf | 0 | NEW_TERMS_final_5761.csv |
+| 5768 | online_viewer_net.html [Arabic] | 5 | NEW_TERMS_final_5768 |
 | 5769 | someTitle.pdf | 2 | NEW_TERMS_final_5769.csv |
 | 5770 | the farther reaches of human nature.pdf | 9 | NEW_TERMS_final_5770.csv |
 | 5772 | vdoc.pub relational-transactional-analysis-principles-in-practice cropped k2opt.pdf.pdf | 11 | NEW_TERMS_final_5772.csv |
+| 6002 | (009) العلاج الأسري الإيجابي 2021  .pdf [Arabic] | 15 | NEW_TERMS_final_6002.csv |
+| 6004 | (طب نفسي وعلاجي 705) ٢٠٢٤  .docx [Arabic] | 32 | NEW_TERMS_final_6004.csv |
+| 6005 | (طب نفسي وعلاجي 705) ٢٠٢٤  .pdf [Arabic] | 0 |  |
+| 6007 | - - كتاب علم النفس الطفل والمراهق (1) -  .pdf [Arabic] | 3 | NEW_TERMS_final_6007.csv |
+| 6008 | - Ebook من اين ابدا رحلة التشافي 2  .pdf [Arabic] | 10 | NEW_TERMS_final_6008.csv |
+| 6009 | - الاستعداد الزواجي - دليل المدرب  .pdf [Arabic] | 7 | NEW_TERMS_final_6009.csv |
+| 6014 | - كتاب أفكار يومية  .pdf [Arabic] | 5 | NEW_TERMS_final_6014.csv |
+| 6015 | - ⁨مستقبل المشاعر⁩  .pdf [Arabic] | 3 | NEW_TERMS_final_6015.csv |
+| 6016 | -مطبوعة في مقياس علم النفس المرضي الاجتماعي  .pdf [Arabic] | 4 | NEW_TERMS_final_6016.csv |
+| 6017 | 013 علم نفس تعليمي 1  .pdf [Arabic] | 1 | NEW_TERMS_final_6017.csv |
+| 6018 | 1. مدخل إلى علم النفس  .pdf [Arabic] | 1 | NEW_TERMS_final_6018.csv |
+| 6019 | 10 عادات يومية تدمر الثقة بالنفس  .pdf [Arabic] | 2 | NEW_TERMS_final_6019.csv |
+| 6027 | 12 خطوة و 12 تقليد  .pdf [Arabic] | 0 |  |
+| 6035 | 25 طريقة لتحسين الذكاء العاطفي في مكان العمل  .pdf [Arabic] | 4 | NEW_TERMS_final_6035.csv |
 | 6038 | 29000.encyclopedia of The History of Psychological Theories PDF  .pdf | 0 | NEW_TERMS_final_6038.csv |
+| 6039 | 2علم النفس المعرفي.pdf [Arabic] | 0 |  |
 | 6041 | 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي.pdf [Arabic] | 188 | NEW_TERMS_final_6041.csv |
+| 6056 | 601- مقاييس الشخصية 2  .pdf [Arabic] | 3 | NEW_TERMS_final_6056.csv |
+| 6062 | 9الرعاية النفسية في الازمات والطوارئ  .pdf [Arabic] | 1 | NEW_TERMS_final_6062.csv |
 | 6080 | CRPO Case Study Workbook for Psychotherapists  .pdf | 0 | NEW_TERMS_final_6080.csv |
 | 6081 | Cartea The Psychology of Human Thought An Introduction  .pdf | 6 | NEW_TERMS_final_6081.csv |
 | 6082 | Case Conceptulization  .pdf | 0 | NEW_TERMS_final_6082.csv |
@@ -1835,8 +2444,15 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6106 | Encyclopedia of The Mind  .pdf | 10 | NEW_TERMS_final_6106.csv |
 | 6118 | Handbook of Personality Disorders PDF  .pdf | 0 | NEW_TERMS_final_6118.csv |
 | 6125 | ICD-11 Framework for Personality Disorders  .pdf | 0 | NEW_TERMS_final_6125.csv |
+| 6133 | Kotobati - كتاب الاساس في علم النفس  .pdf [Arabic] | 1 | NEW_TERMS_final_6133.csv |
+| 6134 | Kotobati - كتاب الاضطرابات النفسية والعصبية وفق DSM-5  .pdf [Arabic] | 1 | NEW_TERMS_final_6134.csv |
+| 6135 | Kotobati - كتاب المختصر في الاضطرابات النفسية  .pdf [Arabic] | 0 | NEW_TERMS_final_6135.csv |
+| 6136 | Kotobati - كتاب المختصر في ميادين علم النفس  .pdf [Arabic] | 0 | NEW_TERMS_final_6136.csv |
 | 6149 | Mastering the Art of Solution-Focused Counseling, Second Edition (Jeffrey T. Guterman) (z-lib.org).pdf | 9 | NEW_TERMS_final_6149.csv |
 | 6150 | Mental Health and Mental Disorders - An Encyclopedia of Conditions, Treatments, and Well-Being (PDFDrive)  .pdf | 3 | NEW_TERMS_final_6150.csv |
+| 6153 | Noor-Book.com الاكتئاب 2  .pdf [Arabic] | 1 | NEW_TERMS_final_6153.csv |
+| 6155 | Noor_Book_com_العلاج_المعرفي_السلوكي_لأضطراب_القلق_المعمم_دراسة.pdf [Arabic] | 0 |  |
+| 6156 | OceanofPDF.com لماذا ننام اكتشف قوة النوم والأحلام Arabic Edition - ماثيو بول ووكر  .pdf [Arabic] | 0 | NEW_TERMS_final_6156.csv |
 | 6167 | Psychological Issues in Medical Diagnosis  .pdf | 4 | NEW_TERMS_final_6167.csv |
 | 6169 | Psychopathology - Research, Assessment, and Treatment in Clinical Psychology - Third Edition (G. Davey 2021)  .pdf | 1 | NEW_TERMS_final_6169.csv |
 | 6170 | Psychopathology- Comprehensive Textbook  .pdf | 3 | NEW_TERMS_final_6170.csv |
@@ -1853,25 +2469,231 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6211 | The Science and Treatment of Psychological Disorders 16th Edition  .pdf | 14 | NEW_TERMS_final_6211.csv |
 | 6212 | The Solutions Focus The SIMPLE Way to Positive Change (People Skills for Professionals) (Paul Z Jackson, Mark McKergow) (z-lib.org) (1).pdf | 10 | NEW_TERMS_final_6212.csv |
 | 6216 | Treatment of Personality Disorders  .pdf | 12 | NEW_TERMS_final_6216.csv |
+| 6230 | sycologys01037_فاعلية_العلاج_المعرفي.pdf [Arabic] | 0 | NEW_TERMS_final_6230.csv |
+| 6234 | اجترار الأفكار والتسامح (مفاهيم ومعلومات ومقياس)  .pdf [Arabic] | 1 | NEW_TERMS_final_6234.csv |
+| 6236 | اختبار تفهم الموضوع للأطفال في عيادات العلاج النفسي. الجزء الأول0000  .pdf [Arabic] | 1 | NEW_TERMS_final_6236.csv |
+| 6237 | اختبار روشاخ  .pdf [Arabic] | 3 | NEW_TERMS_final_6237.csv |
+| 6239 | ادوية الفصام.pdf [Arabic] | 2 | NEW_TERMS_final_6239.csv |
+| 6240 | ارشاد نفسي 1  .pdf [Arabic] | 0 |  |
+| 6242 | ازالة القلق - جودسن بروير  .pdf [Arabic] | 2 | NEW_TERMS_final_6242.csv |
+| 6245 | استشعر الخوف وأقدم على ما تخاف تقنيات 1  .pdf [Arabic] | 0 |  |
+| 6246 | استمارة التجربة السلوكية — نرمين (The Worry Workbook).pdf [Arabic] | 0 |  |
+| 6248 | اضطراب الهلع و ثورة العلاج المعرفي السلوكي  .pdf [Arabic] | 6 | NEW_TERMS_final_6248.csv |
+| 6249 | اضطراب_فرط_الحركة_وتشتت_الانتباه_ADHD_من_الألف_إلى_الياء_لين_ماسكيل.pdf [Arabic] | 1 | NEW_TERMS_final_6249.csv |
+| 6251 | اضطرابات الشخصية أنماطها قياسها 2  .pdf [Arabic] | 0 |  |
+| 6252 | اضطرابات القلق.pdf [Arabic] | 0 |  |
+| 6254 | اضطرابات_القلق_النفسي_لدى_الأطفال.pdf [Arabic] | 0 |  |
+| 6255 | اضطرابات_القلق_لدى_الاطفال_في_مرحلة_الطفولة_المتأخرة.pdf [Arabic] | 0 |  |
+| 6256 | اضطرابات_النوم_التنويم_المغناطيسي_التوتر_القلق_أفضل_طرق_المذاكرة.pdf [Arabic] | 5 | NEW_TERMS_final_6256.csv |
+| 6266 | الاستحقاق_الاكاديمي_وعلاقته_بالسعادة_الدراسية_لدى_طلبة_الجام.pdf [Arabic] | 3 | NEW_TERMS_final_6266.csv |
+| 6271 | الاعراض السلبية لدى مرضى الفصام.pdf [Arabic] | 2 | NEW_TERMS_final_6271.csv |
+| 6272 | الاعيب يلعبها البشر  .pdf [Arabic] | 24 | NEW_TERMS_final_6272.csv |
+| 6277 | الامراض النفسية 167WEBSITE  .pdf [Arabic] | 3 | NEW_TERMS_final_6277.csv |
+| 6278 | الامراض النفسية الاجتماعية.pdf [Arabic] | 2 | NEW_TERMS_final_6278.csv |
+| 6279 | الانا والنحن .. راينر فونك.pdf [Arabic] | 5 | NEW_TERMS_final_6279.csv |
+| 6280 | الانا والهو  .pdf [Arabic] | 2 | NEW_TERMS_final_6280.csv |
+| 6282 | الانسان يبحث عن نفسه-كارل يونغ  .pdf [Arabic] | 2 | NEW_TERMS_final_6282.csv |
+| 6289 | الأساليب الإحصائية في العلوم النفسية والتربوية والإجتماعية  .pdf [Arabic] | 1 | NEW_TERMS_final_6289.csv |
+| 6291 | الأسرة المضطربة  .pdf [Arabic] | 0 |  |
+| 6295 | الأمراض_النفسية_وأثرها_على_السلوك.pdf [Arabic] | 1 | NEW_TERMS_final_6295.csv |
+| 6299 | الإدمان_على_المخدرات_قراءة_سيكولوجية.pdf [Arabic] | 12 | NEW_TERMS_final_6299.csv |
+| 6304 | الإرشاد_والعلاج_النفسي_الواقعي_وتطبيقاته_التربوية_في_الأسرة_والمدرسة.pdf [Arabic] | 0 |  |
+| 6305 | الإرشاد_والعلاج_النفسي_منظور_متکامل_.pdf [Arabic] | 5 | NEW_TERMS_final_6305.csv |
+| 6307 | الإسعافات الأوّلية النفسيّة  .pdf [Arabic] | 0 |  |
+| 6322 | التحكم_الخفي_بالإنسان_فيكتور_بافلوفيتش_شينوف.pdf [Arabic] | 0 | NEW_TERMS_final_6322.csv |
+| 6323 | التحليل - النفسي - الفوري - ديفيد - ليبرمان المكتبة نت  .pdf [Arabic] | 0 | NEW_TERMS_final_6323.csv |
+| 6324 | التحليل الذاتي ستيفن لا كنر  .pdf [Arabic] | 0 | NEW_TERMS_final_6324.csv |
+| 6325 | التحليل النفسي للهستيريا - حالة دورا PDF  .pdf [Arabic] | 0 | NEW_TERMS_final_6325.csv |
+| 6326 | التحويل و التحويل المضاد  .pdf [Arabic] | 0 |  |
+| 6327 | التخلف الإجتماعي مدخل إلى سيكولوجية  .pdf [Arabic] | 1 | NEW_TERMS_final_6327.csv |
+| 6328 | التدخلات العلاجية النفسية لعلاج الادمان  .pdf [Arabic] | 3 | NEW_TERMS_final_6328.csv |
+| 6329 | التدريب على مهارات العلاج الجدلي السلوكيdbt الادلة واوراق العمل  .pdf [Arabic] | 1 | NEW_TERMS_final_6329.csv |
+| 6332 | التشخيص النفسي الإكلينيكي الجزء 2  .pdf [Arabic] | 10 | NEW_TERMS_final_6332.csv |
+| 6335 | التعافي الوجداني من الإدمان الجنسي - 86015  .pdf [Arabic] | 0 |  |
+| 6336 | التعافي من الإدمان - إيهاب الخراط  .pdf [Arabic] | 1 | NEW_TERMS_final_6336.csv |
+| 6338 | التعافي من العلاقات السامة ستيفاني مولتون ساركيس  .pdf [Arabic] | 7 | NEW_TERMS_final_6338.csv |
+| 6340 | التغلب على اكتئاب المراهقين - كارول فيتزباتريك  .pdf [Arabic] | 0 | NEW_TERMS_final_6340.csv |
+| 6344 | التفرد_والنرجسية_سيكولوجيا_الذات_في_أعمال_يونج_وكوهت_ماريو_جاكوبي.pdf [Arabic] | 0 |  |
+| 6346 | التفكير السريع والبطي  .pdf [Arabic] | 6 | NEW_TERMS_final_6346.csv |
+| 6351 | التنشيط السلوكي  .pdf [Arabic] | 0 |  |
+| 6353 | التنقيب_في_أغوار_النفس_ل_كارل_يونغ.pdf [Arabic] | 0 |  |
+| 6355 | التوافق الزوجي  .pdf [Arabic] | 0 |  |
+| 6356 | التوحد_والعلاج_بالمساج_لويزا_سيلفا_#rff404_رف_404.epub [Arabic] | 3 | NEW_TERMS_final_6356.csv |
+| 6361 | الجنس و الصحة النفسية.pdf [Arabic] | 0 |  |
+| 6367 | الحرمان العاطفي والمشكلات.pdf [Arabic] | 0 |  |
+| 6368 | الحرمان من الأم - مكتبة علم النفس .pdf [Arabic] | 0 | NEW_TERMS_final_6368.csv |
+| 6369 | الحرمان_العاطفي_الابوي_وعلاقته_بالاكتئاب_و_قلق_المستقبل.pdf [Arabic] | 4 | NEW_TERMS_final_6369.csv |
+| 6370 | الحرمان_العاطفي_وعلاقته_بظهور_السلوك_العدواني.pdf [Arabic] | 0 | NEW_TERMS_final_6370.csv |
+| 6371 | الحقيبة التدريبية القبعات الست فى التفكير  .pdf [Arabic] | 6 | NEW_TERMS_final_6371.csv |
+| 6373 | الحقيبة كاملة دبلوم الإرشاد الأسري والزواجي  .pdf [Arabic] | 2 | NEW_TERMS_final_6373.csv |
+| 6375 | الخجل راي كروزير.pdf [Arabic] | 1 | NEW_TERMS_final_6375.csv |
+| 6376 | الخدمة الاجتماعية الإكلينيكية  .pdf [Arabic] | 2 | NEW_TERMS_final_6376.csv |
+| 6379 | الدخان_واللهب_عن_الإبداع_والاضطراب_النفسي_شاكر_عبد_الحميد.pdf [Arabic] | 0 | NEW_TERMS_final_6379.csv |
+| 6380 | الدراما و المسرح في العلاج النفسي PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6380.csv |
+| 6381 | الدعم النفسي الاجتماعي القائم على المجتمع المحلي  .pdf [Arabic] | 4 | NEW_TERMS_final_6381.csv |
 | 6382 | الدليل إلى فهم علاج القلق  .pdf [Arabic] | 5 | NEW_TERMS_final_6382.csv |
+| 6387 | الذكاء العاطفى  .pdf [Arabic] | 1 | NEW_TERMS_final_6387.csv |
+| 6389 | الذكاء العاطفي والذكاء الاجتماعي  .pdf [Arabic] | 3 | NEW_TERMS_final_6389.csv |
+| 6393 | الرهاب الاجتماعي عبدالله الحريري  .pdf [Arabic] | 2 | NEW_TERMS_final_6393.csv |
+| 6394 | الرواد النفسيون ، مايك جاي.pdf [Arabic] | 13 | NEW_TERMS_final_6394.csv |
 | 6403 | الشخصية الحدية دليل عملي  .pdf [Arabic] | 14 | NEW_TERMS_final_6403.csv |
+| 6415 | الصحة النفسية و الدعم الاجتماعي النفسي  .pdf [Arabic] | 4 | NEW_TERMS_final_6415.csv |
+| 6438 | العلاج الأسري و الارشاد النفسي .pdf [Arabic] | 0 |  |
+| 6440 | العلاج الجماعي  .doc [Arabic] | 12 | NEW_TERMS_final_6440.csv |
+| 6441 | العلاج الجمعي في الإدمان-إسراء سيد  .pdf [Arabic] | 1 | NEW_TERMS_final_6441.csv |
+| 6442 | العلاج السردي-1  .pdf [Arabic] | 1 | NEW_TERMS_final_6442.csv |
+| 6445 | العلاج السلوكي بالغمر Flooding  .pdf [Arabic] | 1 | NEW_TERMS_final_6445.csv |
+| 6453 | العلاج المعرفي السلوكي للاكتئاب (1).pdf [Arabic] | 6 | NEW_TERMS_final_6453.csv |
+| 6456 | العلاج المعرفي السلوكي للقلق.pdf [Arabic] | 2 | NEW_TERMS_final_6456.csv |
+| 6458 | العلاج المعرفي لمرض الفصام.pdf [Arabic] | 1 | NEW_TERMS_final_6458.csv |
+| 6466 | العلاج بالتنفيس الانفعالي  .pdf [Arabic] | 0 |  |
+| 6467 | العلاج بالسيكودراما  .pdf [Arabic] | 4 | NEW_TERMS_final_6467.csv |
+| 6471 | العلاج بخط الزمن  .pdf [Arabic] | 0 |  |
 | 6475 | العلاج_الجماعي_و_الدراما_النفسية_مع_الأطفال_2017.pdf | 1 | NEW_TERMS_final_6475.csv |
+| 6476 | العلاج_السلوكي_المعرفي_ببساطة_CBT_د_ماثيو_مكاي.epub [Arabic] | 6 | NEW_TERMS_final_6476.csv |
+| 6486 | العلاج_بالكلام_إرفين_يالوم_وأدبيات_العلاج_النفسي.pdf [Arabic] | 12 | NEW_TERMS_final_6486.csv |
+| 6487 | العلاج_بالنقر_تقنية_الحرية_النفسية_نيك_أورتنر.pdf [Arabic] | 0 | NEW_TERMS_final_6487.csv |
+| 6490 | الفصام (1).pdf [Arabic] | 0 | NEW_TERMS_final_6490.csv |
+| 6491 | الفصام مازن الفقي.pdf [Arabic] | 0 |  |
+| 6494 | الفقدان الغامض - خاصة للاستفادة الشخصية  .pdf [Arabic] | 4 | NEW_TERMS_final_6494.csv |
+| 6500 | القلق وأنواعه - أوسم وصفي  .pdf [Arabic] | 0 | NEW_TERMS_final_6500.csv |
+| 6503 | القياس والتقويم التربوى والنفسى  .pdf [Arabic] | 25 | NEW_TERMS_final_6503.csv |
+| 6505 | الكتاب الابيض-طبعة أولى  .pdf [Arabic] | 1 | NEW_TERMS_final_6505.csv |
+| 6506 | الكتاب الاحمر    ل كارل يونغ.pdf [Arabic] | 1 | NEW_TERMS_final_6506.csv |
+| 6507 | الكتاب الأزرق  .pdf [Arabic] | 0 | NEW_TERMS_final_6507.csv |
+| 6508 | الكتاب الكبير (تحديث 2 - 4 - 2025) - 250714 - 203002  .pdf [Arabic] | 1 | NEW_TERMS_final_6508.csv |
+| 6509 | الكتاب_الأزرق_زمالة_المدمنين_المجهولين.pdf [Arabic] | 0 | NEW_TERMS_final_6509.csv |
+| 6511 | الكلب اللاسود  .pdf [Arabic] | 0 | NEW_TERMS_final_6511.csv |
+| 6516 | الكيمياء العاطفية تارا بينيت جولمان  .pdf [Arabic] | 0 | NEW_TERMS_final_6516.csv |
+| 6519 | المبادئ السبعة لإنجاح الزواج - جون إم جوتمان ونان سيلفر  .pdf [Arabic] | 0 | NEW_TERMS_final_6519.csv |
+| 6520 | المحاضرة الثانية حول الانتباه  .pdf [Arabic] | 4 | NEW_TERMS_final_6520.csv |
+| 6521 | المخ الأبله  .pdf [Arabic] | 4 | NEW_TERMS_final_6521.csv |
+| 6524 | المدخل الي علم النفس التربوي.pdf [Arabic] | 0 | NEW_TERMS_final_6524.csv |
+| 6526 | المرأة_واضطراباتها_النفسية_والعقلية.pdf [Arabic] | 0 | NEW_TERMS_final_6526.csv |
 | 6528 | المرجع في الارشاد التربوي - هدى الحسيني بيبي PDF  .pdf [Arabic] | 17 | NEW_TERMS_final_6528.csv |
+| 6531 | المرشد العلاجي في الطب النفسي.pdf [Arabic] | 5 | NEW_TERMS_final_6531.csv |
+| 6532 | المرشد_في_العلاج_الاستعرافي_السلوكي.pdf [Arabic] | 2 | NEW_TERMS_final_6532.csv |
 | 6536 | المعجم_الموسوعي_للتحليل_النفسي_ج (1).pdf [Arabic] | 26 | NEW_TERMS_final_6536.csv |
 | 6537 | المعجم_الموسوعي_للتحليل_النفسي_ج.pdf [Arabic] | 18 | NEW_TERMS_final_6537.csv |
+| 6544 | المهارات الحياتية  .pdf [Arabic] | 0 |  |
 | 6554 | الوسواس القهري دليل عملي للمريض .pdf [Arabic] | 11 | NEW_TERMS_final_6554.csv |
+| 6561 | الوظائف المعرفية والسيرورات الذهنية-كاملا  .pdf [Arabic] | 7 | NEW_TERMS_final_6561.csv |
+| 6562 | الوعي بجروح الطفولة# PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6562.csv |
+| 6573 | أدوات العلاج المعرفي السلوكي.pdf [Arabic] | 2 | NEW_TERMS_final_6573.csv |
+| 6578 | أزمة_علم_النفس_المعاصر_جورج_بولتزير.epub [Arabic] | 3 | NEW_TERMS_final_6578.csv |
+| 6583 | أساسيات للدخول إلى عالم الكوتشينج  .pdf [Arabic] | 0 |  |
+| 6591 | أسرار التواصل الفعال بين العقلاني والعاطفي  .pdf [Arabic] | 0 | NEW_TERMS_final_6591.csv |
+| 6592 | أسس علم النفس  .pdf [Arabic] | 0 | NEW_TERMS_final_6592.csv |
+| 6593 | أسس علم النفس العام - منصور وآخرون  .pdf [Arabic] | 1 | NEW_TERMS_final_6593.csv |
+| 6598 | أطعم ذئب الخير برنامج أليكس للتعافي  .pdf [Arabic] | 0 | NEW_TERMS_final_6598.csv |
+| 6599 | أطلس علم النفس  .pdf [Arabic] | 4 | NEW_TERMS_final_6599.csv |
+| 6601 | أفكارك و مشاعرك  .pdf [Arabic] | 0 |  |
+| 6602 | أقوى من الإدمان كيف تهزم الإدمان وتعيد بناء نفسك الملف الثانى  .pdf [Arabic] | 0 |  |
+| 6604 | ألاعيب نفسية - رانيا سامي  .pdf [Arabic] | 1 | NEW_TERMS_final_6604.csv |
+| 6621 | أنماط_التعلق_وعلاقتها_بالتوافق_النفسي_المدرسي_لدى_الطلبة_في_منطقة.pdf [Arabic] | 0 | NEW_TERMS_final_6621.csv |
+| 6632 | إدمان الانترنت وعلاقته بالشعور بالوحدة النفسية  .pdf [Arabic] | 2 | NEW_TERMS_final_6632.csv |
+| 6646 | بحث شامل حول نموذج العلاج الجماعي  .pdf [Arabic] | 6 | NEW_TERMS_final_6646.csv |
+| 6647 | بحث عن العلاج المعرفي السلوكي.pdf [Arabic] | 3 | NEW_TERMS_final_6647.csv |
+| 6660 | تشافي الطفل الداخلي وجرح الاب والام  .pdf [Arabic] | 3 | NEW_TERMS_final_6660.csv |
+| 6672 | تقدير الذات، ديفيد بيرنيز  .pdf [Arabic] | 0 |  |
+| 6673 | تقديم كتاب 3 في 1 CBT DBT ACT  .pdf [Arabic] | 1 | NEW_TERMS_final_6673.csv |
+| 6675 | تمرين الامتنان ل 28 يوم  .docx [Arabic] | 1 | NEW_TERMS_final_6675.csv |
+| 6684 | جرح الرفض  .pdf [Arabic] | 2 | NEW_TERMS_final_6684.csv |
+| 6685 | جروب شجرة الادمان  .pdf [Arabic] | 3 | NEW_TERMS_final_6685.csv |
+| 6686 | جلسة ارشاد نفسي  .pdf [Arabic] | 6 | NEW_TERMS_final_6686.csv |
+| 6707 | دليل الإرشاد الأسري - تصميم البرامج الإرشادية  .pdf [Arabic] | 0 | NEW_TERMS_final_6707.csv |
+| 6708 | دليل الإرشاد الأسري مشكلة الخيانة الزوجية وكيف يتعامل معها المرشد الأسري  .pdf [Arabic] | 0 | NEW_TERMS_final_6708.csv |
+| 6709 | دليل الدعم النفسي الاجتماعي  .pdf [Arabic] | 0 | NEW_TERMS_final_6709.csv |
 | 6710 | دليل العلاج التعرضي السردي باللغة العربية PDF  .pdf [Arabic] | 11 | NEW_TERMS_final_6710.csv |
 | 6711 | دليل النجاة لاضطراب ثنائي القطب the bipolar disorder guide  .pdf [Arabic] | 9 | NEW_TERMS_final_6711.csv |
 | 6712 | دليل تأهيل المتعافين من الادمان  .pdf [Arabic] | 10 | NEW_TERMS_final_6712.csv |
+| 6713 | دليل جلسات الدعم النفسى  .pdf [Arabic] | 0 | NEW_TERMS_final_6713.csv |
+| 6714 | دليل جلسات الدعم النفسي عايشة  .pdf [Arabic] | 0 | NEW_TERMS_final_6714.csv |
+| 6715 | دليل علاجي للرهاب الاجتماعي من سلسلة treatments that work  .pdf [Arabic] | 0 | NEW_TERMS_final_6715.csv |
+| 6716 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب  .pdf [Arabic] | 0 | NEW_TERMS_final_6716.csv |
+| 6718 | دليل_الارشاد_الأسري_مشكلة_الطلاق_العاطفي.pdf [Arabic] | 0 | NEW_TERMS_final_6718.csv |
+| 6719 | دليل_الأرشاد_الأسري_الجزء_التاسع_عن_الارشاد_الالكتروني_للدكتور.pdf [Arabic] | 1 | NEW_TERMS_final_6719.csv |
 | 6721 | دليل_الإرشاد_النفسي_التربوي_رامي_الدولات_#rff404_رف_404.pdf [Arabic] | 19 | NEW_TERMS_final_6721.csv |
+| 6724 | دليلك الشخصي للسعادة والنجاح  .pdf [Arabic] | 0 | NEW_TERMS_final_6724.csv |
+| 6725 | دليلك لبرامج الإرشاد النفسي - كتاب - نبيل محمد الفحل - مكتبة كل الكتب  .pdf [Arabic] | 1 | NEW_TERMS_final_6725.csv |
+| 6726 | دماغك في أثناء العمل - ديفيد روك  .pdf [Arabic] | 8 | NEW_TERMS_final_6726.csv |
+| 6733 | ديناميكية_جلسات_العلاج_النفسي_الجماعي.pdf [Arabic] | 4 | NEW_TERMS_final_6733.csv |
+| 6740 | رؤية_معاصرة_في_الإرشاد_والعلاج_النفسي_النظرية_والتطبيق.pdf [Arabic] | 2 | NEW_TERMS_final_6740.csv |
+| 6747 | سيكولوجيا العلاقات الجنسية  .pdf [Arabic] | 1 | NEW_TERMS_final_6747.csv |
+| 6748 | سيكولوجيا_النمو_الإنساني_&_بين_الطفولة_والمراهقة1.pdf [Arabic] | 0 |  |
+| 6749 | سيكولوجية الاطفال ذوي الاحتياجات الخاصة مقدمة في التربية الخاصة مصطفى نور القمش PDF  .pdf [Arabic] | 0 |  |
+| 6750 | سيكولوجية التعلق.pdf [Arabic] | 0 |  |
+| 6751 | سيكولوجية المراهقة  .pdf [Arabic] | 1 | NEW_TERMS_final_6751.csv |
+| 6752 | سيكولوجية المرأة - زكريا ابراهيم  .pdf [Arabic] | 0 |  |
+| 6753 | سيكولوجية النمو- تطور النمو من الإخصاب حتى المراهقة  .pdf [Arabic] | 0 |  |
+| 6754 | سيكولوجية النوم  .pdf [Arabic] | 2 | NEW_TERMS_final_6754.csv |
+| 6755 | سيكولوجية الهدوء النفسي  .pdf [Arabic] | 0 |  |
+| 6758 | سيكولوجية عادات والسوكيات الذكيه (التعود العقلي) PDF  .pdf [Arabic] | 0 |  |
+| 6759 | سيكولوجية عسر القراءة كتاب PDF  .pdf [Arabic] | 0 |  |
+| 6761 | سيكولوجية_العدوان_مجموعة_مؤلفين.pdf [Arabic] | 0 |  |
+| 6769 | طرق_مساعدة_لاختيار_العلاج_النفسي_غير_الدوائي_في_حالات_الصدمات_النفسية.pdf [Arabic] | 1 | NEW_TERMS_final_6769.csv |
+| 6771 | طريقك الى التعافي  .doc [Arabic] | 11 | NEW_TERMS_final_6771.csv |
+| 6784 | علم الانضباط الذاتي بيتر هولينز  .pdf [Arabic] | 2 | NEW_TERMS_final_6784.csv |
+| 6785 | علم التحكم الآلي النفسي ماكسويل مالتز  .pdf [Arabic] | 3 | NEW_TERMS_final_6785.csv |
+| 6787 | علم النفس  .pdf [Arabic] | 28 | NEW_TERMS_final_6787.csv |
+| 6788 | علم النفس - كامل محمد محمد عويضة.pdf [Arabic] | 0 | NEW_TERMS_final_6788.csv |
+| 6789 | علم النفس الاجتماعي  .pdf [Arabic] | 0 | NEW_TERMS_final_6789.csv |
+| 6790 | علم النفس الاجتماعي PDF  .pdf [Arabic] | 0 | NEW_TERMS_final_6790.csv |
+| 6791 | علم النفس الاجتماعي.pdf [Arabic] | 0 | NEW_TERMS_final_6791.csv |
+| 6792 | علم النفس الإجتماعي  .pdf [Arabic] | 0 | NEW_TERMS_final_6792.csv |
+| 6793 | علم النفس الإجتماعي 2  .pdf [Arabic] | 4 | NEW_TERMS_final_6793.csv |
+| 6795 | علم النفس الإيجابي الكتاب المقرر  .pdf [Arabic] | 2 | NEW_TERMS_final_6795.csv |
+| 6796 | علم النفس التربوي  .pdf [Arabic] | 2 | NEW_TERMS_final_6796.csv |
+| 6805 | علم النفس العصبي  .pdf [Arabic] | 3 | NEW_TERMS_final_6805.csv |
+| 6810 | علم النفس المرضي للحياة اليومية سيغموند فرويد  .pdf [Arabic] | 3 | NEW_TERMS_final_6810.csv |
+| 6811 | علم النفس المعرفي  .pdf [Arabic] | 0 | NEW_TERMS_final_6811.csv |
+| 6812 | علم النفس المعرفي الجزء الثاني (مداخل ونماذج ونظريات) - فتحي مصطفى الزيات  .pdf [Arabic] | 5 | NEW_TERMS_final_6812.csv |
+| 6813 | علم النفس المعنى و التطبيق  .pdf [Arabic] | 0 | NEW_TERMS_final_6813.csv |
+| 6814 | علم النفس المهني  .pdf [Arabic] | 0 | NEW_TERMS_final_6814.csv |
+| 6815 | علم النفس النمو2 PDF  .pdf [Arabic] | 0 | NEW_TERMS_final_6815.csv |
+| 6816 | علم النفس دينا  .pdf [Arabic] | 5 | NEW_TERMS_final_6816.csv |
+| 6817 | علم النفس في مائة عام - ج ل فلوجل.pdf [Arabic] | 1 | NEW_TERMS_final_6817.csv |
+| 6818 | علم نفس الأزمات PDF  .pdf [Arabic] | 3 | NEW_TERMS_final_6818.csv |
+| 6819 | علم نفس الجماهير - سيجموند فرويد  .pdf [Arabic] | 1 | NEW_TERMS_final_6819.csv |
+| 6821 | علم نفس النمو أبو السعد والختاتنة  .pdf [Arabic] | 0 | NEW_TERMS_final_6821.csv |
+| 6822 | علم نفس النمو عادل الأشول  .pdf [Arabic] | 2 | NEW_TERMS_final_6822.csv |
+| 6841 | فعالية_ممارسه_العلاج_المعرفي_السلوكي_فـي_خفض_اضطرابات_القلق_الاجتماعي.pdf [Arabic] | 3 | NEW_TERMS_final_6841.csv |
+| 6851 | فنيات العلاج السلوكي المعرفي (1).pdf [Arabic] | 1 | NEW_TERMS_final_6851.csv |
 | 6852 | فنيات_العلاج_المعرفي_دليل_الممارسين.pdf [Arabic] | 98 | NEW_TERMS_final_6852.csv |
 | 6860 | قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران  .pdf [Arabic] | 180 | NEW_TERMS_final_6860.csv |
 | 6861 | قاموس مصطلحات علم النفس  .pdf [Arabic] | 54 | NEW_TERMS_final_6861.csv |
+| 6895 | كتاب الذكاء العاطفي  .pdf [Arabic] | 0 |  |
+| 6898 | كتاب الشخصية القوية - ياسر الحزيمي (كامل)  .pdf [Arabic] | 0 |  |
+| 6899 | كتاب الصورة الذاتية - أوسم وصفي PDF  .pdf [Arabic] | 0 |  |
+| 6900 | كتاب الطب النفسي المعاصر  .pdf [Arabic] | 1 | NEW_TERMS_final_6900.csv |
+| 6901 | كتاب الطفل الذي بداخلك يجب أن يجد منزلا PDF - شتيفاني شتال  .pdf [Arabic] | 3 | NEW_TERMS_final_6901.csv |
+| 6902 | كتاب العلاج السلوكي المعرفي ببساطة CBT - ماثيو مكاي  .pdf [Arabic] | 0 |  |
+| 6903 | كتاب العلاج النفسي الديناميكي قصير الأمد  .pdf [Arabic] | 3 | NEW_TERMS_final_6903.csv |
+| 6905 | كتاب المرشد في العلاج النفسي .pdf [Arabic] | 0 |  |
 | 6933 | كتاب نظريات النمو مفاهيم وتطبيقات  .pdf [Arabic] | 43 | NEW_TERMS_final_6933.csv |
+| 6960 | كيفيةعمل (التقرير الاجتماعي ومتابعة الحالة  .pdf [Arabic] | 1 | NEW_TERMS_final_6960.csv |
+| 6971 | لصوص الصحة النفسية - النبذة  .pdf [Arabic] | 1 | NEW_TERMS_final_6971.csv |
 | 6972 | لعب_الأدوار_في_العلاج_النفسي_دليل_المعالج.pdf | 6 | NEW_TERMS_final_6972.csv |
+| 6988 | ما تشعر به يمكنك علاجه جون جراي PDF  .pdf [Arabic] | 1 | NEW_TERMS_final_6988.csv |
+| 6989 | ما هو الفصام.pdf [Arabic] | 3 | NEW_TERMS_final_6989.csv |
+| 6990 | ما هو الفصام؟.docx [Arabic] | 12 | NEW_TERMS_final_6990.csv |
+| 7011 | مجموعات المساندة  .pdf [Arabic] | 6 | NEW_TERMS_final_7011.csv |
+| 7012 | محاضرات في علم النفس الصحة علم النفس العصبي  .pdf [Arabic] | 5 | NEW_TERMS_final_7012.csv |
+| 7039 | مظاهر_الحرمان_في_رسوم_فان_كوخ_وفق_نظرية_الحاجات_عند_ماسلو.pdf [Arabic] | 8 | NEW_TERMS_final_7039.csv |
+| 7044 | مقاربة المريض النفسي- الفصام .pdf [Arabic] | 5 | NEW_TERMS_final_7044.csv |
+| 7045 | مقدمة فى العلاج الجمعىl م)  .pdf [Arabic] | 3 | NEW_TERMS_final_7045.csv |
+| 7061 | ملف الكاتب.pdf [Arabic] | 7 | NEW_TERMS_final_7061.csv |
+| 7081 | نافذة جوهاري  .pdf [Arabic] | 5 | NEW_TERMS_final_7081.csv |
+| 7089 | نظرية إدلر في الشخصية  .pdf [Arabic] | 4 | NEW_TERMS_final_7089.csv |
+| 7091 | نظرية_الإرشاد_والعلاج_النفسي_الوجودي_بالمعنى_–_مقاربة_نفسية_إرشادية.pdf [Arabic] | 7 | NEW_TERMS_final_7091.csv |
+| 7097 | نماذج تقارير نفسية  .pdf [Arabic] | 13 | NEW_TERMS_final_7097.csv |
+| 7118 | ‎⁨علم-النفس-الاجتماعي⁩.pdf [Arabic] | 4 | NEW_TERMS_final_7118.csv |
+| 7125 | ⁨العلاج المخطط خطوة بخطوة⁩  .pdf [Arabic] | 3 | NEW_TERMS_final_7125.csv |
+| 7134 | ⁨فن إدارة الضغوط النفسية-النسخة النهائية⁩  .pdf [Arabic] | 2 | NEW_TERMS_final_7134.csv |
 | 7143 | ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس PDF  .pdf [Arabic] | 77 | NEW_TERMS_final_7143.csv |
 | 7148 | ♦المرجع في الفروق الفردية في السلوك الاجتماعي  .pdf [Arabic] | 29 | NEW_TERMS_final_7148.csv |
 | 7150 | ♦مفاهيم سيكولوجية في علم النفس وطرائق التدريس  .pdf [Arabic] | 25 | NEW_TERMS_final_7150.csv |
+| 7153 | ��ورشة الخرائط الذهنية�  .pdf [Arabic] | 2 | NEW_TERMS_final_7153.csv |
 | 8001 | (APA Reference Books) Sheldon, Ph.D. Zedeck, Sheldon, Ph.D. Zedeck-APA Dictionary of Statistics and Research Methods-American Psychological Association (APA) (2013)   .pdf | 90 | NEW_TERMS_final_8001.csv |
 | 8002 | (Jon Roeckelein) Dictionary of Theories, Laws, and  .pdf | 71 | NEW_TERMS_final_8002.csv |
 | 8004 | A Dictionary of Psycholgy - James Drever   .pdf | 188 | NEW_TERMS_final_8004.csv |
@@ -1901,7 +2723,7 @@ Single master record of the book-scanning project. Source of truth for status is
 
 ## Skipped: books not scanned, by reason
 
-### Not psychology / other (agent-judged) (2454)
+### Not psychology / other (agent-judged) (2080)
 
 | Order | Book | Note |
 |---|---|---|
@@ -1918,34 +2740,13 @@ Single master record of the book-scanning project. Source of truth for status is
 | 88 | Tuberculosis in the Workplace_Marilyn J. Field.pdf | Not psychology: Institute of Medicine report on occupational tuberculosis (infectious disease / occupational health policy) |
 | 90 | What is ACT?_Russ Harris.pdf | under 30 pages (leaflet/worksheet/article) |
 | 95 | Workplace management_Ōno, Taiichi, 1912-.pdf | Not psychology: Taiichi Ohno, Workplace Management (Toyota production / shop-floor management) |
-| 100 | اضطراب الوسواس القهري - 1994 (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 101 | اضطرابات الهلع (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 106 | الإدمان السلوكي_ندى الشمري.pdf | under 30 pages (leaflet/worksheet/article) |
-| 117 | العلاج بالتقبل والالتزام (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 122 | القلق الاجتماعي الرهاب_[R M].pdf | under 30 pages (leaflet/worksheet/article) |
-| 123 | القيادة والصحة العقلية للموظفين (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 125 | الهستيريا - تعريف الهستيريا (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 126 | الوسواس القهرى_[ILYES BELBALI].pdf | under 30 pages (leaflet/worksheet/article) |
 | 130 | ترجمة نتائج الدراسات الاجنبيه_ﻛﻣﺎ.pdf | under 30 pages (leaflet/worksheet/article) |
 | 144 | مشكلة الدراسة، الاهمية، الاهداف - 2020 (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 151 | مفتاح تصحيح المقاييس الاكلينيكية - اختبار منيسوتا المتعدد الأوجه للشخصية (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 164 | إستراتيجية المحيط الأزرق - كيف تخلق مساحة سوقية لا نزاع عليها وتجعل المنافسة عديمة الأهمية_دبليو. تشان كيم_رينيه موبورن.pdf | under 30 pages (leaflet/worksheet/article) |
-| 183 | دراسة الحالة_محمد عادل - [LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
-| 194 | دور العلاج النسقي البنيوي الأسري في تحسين التواصل داخل الأسرة_بندوبة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 212 | فعالية بعض فنيات العلاج المعرفي السلوكي - إعادة البناء المعرفي (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 227 | متلازمة الاحتراق المهني النفسي - ما هي؟ وهل تعني أنك محترق؟ (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 232 | مدى فعالية العلاج العقلاني الانفعالي في التخفيف من قلق الانزعاج (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 238 | مقاييس فى الموارد البشرية - 2022 (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 239 | مقياس استكشاف العاطفة_عبدالعزيز الجمعان.pdf | under 30 pages (leaflet/worksheet/article) |
-| 240 | مقياس الاتجاهات - تصميم مقياس اتجاهات المرأة نحو تعلم العلوم - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
-| 248 | مقياس الذكاء الوجداني لبار وجيمس باركر - 2015.pdf | under 30 pages (leaflet/worksheet/article) |
-| 249 | مقياس المرونة النفسية - كما هو الحال لدى البالغين_رياض العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 250 | مقياس إدراك الانفعالات - كراسة التعليمات_سولاس ماريام دادو.pdf | under 30 pages (leaflet/worksheet/article) |
 | 253 | مقياس كولومبيا لتقييم مخاطر الانتحار ([C-SSRS])_[Posner]_[Brent]_[Lucas].pdf | under 30 pages (leaflet/worksheet/article) |
-| 255 | ملزمة المراجعة النهائية - [my version]_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
-| 256 | ملزمة المراجعة النهائية_[LAZER].pdf | under 30 pages (leaflet/worksheet/article) |
 | 264 | نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى)_[Ayman Fathey].pdf | under 30 pages (leaflet/worksheet/article) |
-| 267 | [education03920] قياس الشخصية الحدية - [ahmed] (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 270 | Am I at risk for burnout_EN [AODA] - Workplace Strategies for Mental Health.pdf | under 30 pages (leaflet/worksheet/article) |
 | 271 | Anxiety Sensitivity Index 3 (ASI-3)with scoring - Taylor (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 272 | Anxiety Sensitivity Index Scoring Sheet - Taylor - 2007.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -1995,20 +2796,8 @@ Single master record of the book-scanning project. Source of truth for status is
 | 356 | The Survey Measure of Psychological Safety and Its - Natsu Sasaki - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 358 | the-hypomanic-personality-scale-a-measure-of-personality-and-or-bipolar-symptoms - items capturing hypomanic - 2013.pdf | under 30 pages (leaflet/worksheet/article) |
 | 363 | Young-Schema-Questionnaire-L3 - Jeffrey Young (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 368 | استراتيجية العلاج المعرفي السلوكي لمحاولي الانتحار عن طريق تصحيح - جامعة محمد لمين دباغين - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 369 | اسس العلاج الاسري-محول-1 - [Dr.Mansour] - 2019.pdf | under 30 pages (leaflet/worksheet/article) |
-| 371 | اضطرابات التعلق مقاربة نفسية عيادية - زروالي لطيفة - 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 375 | الاحتراق النفسي لدى الممرضين العاملين بمصالح مكافحة السرطان - روندا بايرن (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 383 | الاكتئاب1 - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
 | 387 | الانماط السلوكية - [niosh] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 408 | الصدمة النفسية في الدليل التشخيصي - ينظر إلى هذا الدليل (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 418 | العلاج السلوكي الجدلي لاضطراب الشخصية الحدية - [client] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 421 | العلاج المتمركز حول الحل (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 422 | العلاج المتمركز حول العميل عند المطلقات pdf - [Russell] - 1992 - [Vol 30].pdf | under 30 pages (leaflet/worksheet/article) |
-| 425 | العلاج المعرفي السلوكي الإيجابي الموجة الرابعة من العلاجات المعرفية - علم النفس الإيجابي - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
-| 434 | الفصام - [hala] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 442 | المراجعة النهائية - [LAZER] (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 454 | أثر برنامج مستند إلى العلاج المعرفي السلوكي على خفض مستوى القلق - [soulaf] - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 471 | 1001 Motivational Quotes for Success- Great Quotes from Great Minds_Thomas J. Vilord.pdf | quotes collection, not psychology |
 | 472 | 3 Positive Psychology exercises_PositivePsychology.com.pdf | under 30 pages (leaflet/worksheet/article) |
 | 473 | 4.48 Psychosis_Sarah Kane.pdf | Sarah Kane play script (non-psychology literary text) |
@@ -2071,14 +2860,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 616 | Transforming the Character of Public Organizations - A. Carol Rusaw.pdf | Skipped: public-sector organizations/management, not psychology |
 | 617 | Young Schema Questionnaire – short version (2005)_Graham.pdf | under 30 pages (leaflet/worksheet/article) |
 | 647 | ACT For Dummies, 6th Edition with Online Practice_Lisa Zimmer Hatch.pdf | ACT college admissions test prep (not Acceptance and Commitment Therapy); non-psychology |
-| 651 | برنامج القبول والالتزام للتعامل مع الأزمات_روس هاريس.pdf | under 30 pages (leaflet/worksheet/article) |
-| 659 | اضطرابات الاكل - (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 669 | الإسترخاء علاج نفسي - (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 674 | الجداول ونتائج الدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 678 | السيرة الذاتية للمتحدثين.pdf | under 30 pages (leaflet/worksheet/article) |
-| 680 | الصحة النفسية للحامل ٠٠٠٠.pdf | under 30 pages (leaflet/worksheet/article) |
-| 681 | الصراعات النفسية الاجتماعية وعلاقتها بظهور السلوك العدواني لدى المراهقدراسة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 683 | العلاج السلوكي الجدلي DBT - رياض نايل العاسمي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 688 | العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 689 | العلاج النفسي الإيجابي - عبد الستار إبراهيم (2011).pdf | under 30 pages (leaflet/worksheet/article) |
 | 715 | جدول رصد الأفكار الذاتية السلبية.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2179,21 +2960,15 @@ Single master record of the book-scanning project. Source of truth for status is
 | 1106 | Ultimate Aptitude Tests: Assess and Develop Your Potential with Numerical, Verbal and Abstract Tests - PDFDrive.com - Jim Barrett.pdf | gemini: non-psychology, test prep |
 | 1107 | Ultimate Psychometric Tests Mike Bryon - Bryon, M.pdf | gemini: non-psychology, test prep |
 | 1109 | welton metaphours.vp covuworie.pdf | gemini: non-psychology, children idiom guide |
-| 1112 | دراسة حالة علاج سلوكي معرفي لحالة اكتئاب نفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 1117 | Paulus- reminiscences of a friendship Rollo May - May, Rollo.pdf | gemini: non-psychology, theologian memoir |
 | 1129 | اختبار الذكاءات المتعددة - رمضان عبدالرحمن حسن - 2020.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2001 | SCID II (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2002 | SCID II.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2003 | [cbt]للتشوهات المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2004 | [cues-triggers] قائمة المحفزات (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2005 | cbtللتشوهات المعرفية.pdf | dup of final (same name) |
 | 2006 | cues-triggers قائمة المحفزات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2007 | ا,كتاب الاطفال المزعجون,دكتور مصطفي ابو سعد, (2).pdf | dup of final (same name) |
 | 2009 | اضطراب الانتباه لدي الاطفال (2).pdf | dup of final (same name) |
-| 2011 | اعادة الهيكلة المعرفية - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2012 | اعادة الهيكلة المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2013 | اعادة هيكلة البناء المعرفي - [Vol 6].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2014 | اعادة هيكلة البناء المعرفي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2015 | الارشاد السلوكى المعرفى لاضطرابات القلق لدى الاطفال (2).pdf | dup of final (same name) |
 | 2017 | الاسره وصحتها النفسية (2).pdf | dup of final (same name) |
 | 2019 | الاضطرابات السلوكية للأطفال والمراهقين (2).pdf | dup of final (same name) |
@@ -2214,7 +2989,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2044 | العلاج السلوكي للطفل.pdf | dup of final (same bytes size): العلاج السلوكى عبد الستار.pdf |
 | 2045 | العلاج المعرفي السلوكي المعاصر (2).pdf | dup of final (same name) |
 | 2047 | العلاج المعرفي السلوكي لصعوبات التعلم (2).pdf | dup of final (same name) |
-| 2048 | العلاج المعرفي السلوكي لصعوبات التعلم.pdf | non-English text |
 | 2049 | العلاج المعرفي جوديث بك (2).pdf | dup of final (same name) |
 | 2051 | العنف المدرسي (2).pdf | dup of final (same name) |
 | 2053 | الكذب في سلوك الأطفال (2).pdf | dup of final (same name) |
@@ -2222,9 +2996,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2058 | الوالدية ودعم السلوك الإيجابي دليل عملي لحل مشكلات طفلك السلوكي (2).pdf | dup of final (same name) |
 | 2060 | أخطاء شائعة في التعامل مع المراهقين (2).pdf | dup of final (same name) |
 | 2062 | أساليب التقييم نفسياً (2).pdf | dup of final (same name) |
-| 2063 | أساليب التقييم نفسياً.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2064 | تدعيم الثقة بالنفس (2).pdf | dup of final (same name) |
-| 2065 | تدعيم الثقة بالنفس.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2066 | تربية الأطفال والمراهقين المضطربين سلوكيا (2).pdf | dup of final (same name) |
 | 2068 | تعديل سلوك المراهقين (2).pdf | dup of final (same name) |
 | 2070 | تقر ير أحمد عبد المنصف SCID.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2234,8 +3006,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2076 | عقد مدرب متعاون (2).pdf | dup of final (same name) |
 | 2077 | عقد مدرب متعاون.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2078 | علم النفس اللعب (2).pdf | dup of final (same name) |
-| 2080 | علم نفس الذكاء - 2018 (2).pdf | non-English text |
-| 2081 | علم نفس الذكاء.pdf | non-English text |
 | 2083 | عين العقل د.عبدالستار ابراهيم.pdf | dup of load-20220608T194236Z-001/عين العقل د.عبدالستار ابراهيم .pdf |
 | 2084 | مخاوف الأطفال التشخيص و العلاج (2).pdf | dup of final (same name) |
 | 2086 | مراحل  (CBT).pdf | dup of final (same name) |
@@ -2247,9 +3017,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2096 | مقياس تايلور - مصطفى فهمي - الدكتور مصطفى فهمي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2097 | مقياس تايلور - مصطفى فهمي.pdf | dup of 4236Z-001/مقياس تايلور - مصطفى فهمي - الدكتور مصطفى فهمي.pdf |
 | 2098 | مواجهة التشوهات المعرفية (2).pdf | dup of final (same name) |
-| 2099 | مواجهة التشوهات المعرفية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2100 | هيكلة المعتقدات الاساسية - [Vol 7].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2101 | هيكلة المعتقدات الاساسية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2110 | الشخصية (2).pdf | dup of final (same name) |
 | 2111 | سيكولوجية الشخصية (2).pdf | dup of final (same name) |
 | 2112 | نظريات الشخصية (2).pdf | dup of final (same name) |
@@ -2288,19 +3055,11 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2197 | فنيات الإرشاد النفسي لذوي الإحتياجات الخاصة و أسرهم (2).pdf | dup of final (same name) |
 | 2201 | مبادئ الأرشاد النفسي في المجال العسكري (2).pdf | dup of final (same name) |
 | 2205 | مقدمة في الإرشاد النفسي (2).pdf | dup of final (same name) |
-| 2215 | الاساليب الوالديه و اساليب الهويه و التكيف الاكاديمي كمتنبئات بالكفاءه الذاتيه الاكاديميه .pdf | under 30 pages (leaflet/worksheet/article) |
-| 2216 | مقياس اساليب المعامله الوالديه.zip | not a PDF (epub/other); convert later |
 | 2217 | مقياس الدافع للانجاز مبرمج.zip | not a PDF (epub/other); convert later |
-| 2218 | مقياس السلوك العدواني مع مفتاح التصحيح.zip | not a PDF (epub/other); convert later |
-| 2219 | مقياس القوة والصعوبات للمشاكل النفسية للأطفال من 14 - 16 سنة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2220 | مقياس المزاج والمشاعر للأطفال.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2221 | مقياس كيف تحديد تخصصك الجامعي _.zip | not a PDF (epub/other); convert later |
-| 2222 | 5.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2223 | مقياس اساليب المعامله الوالديه.zip | dup of ted-archives/مقاييس نفسيه/مقياس اساليب المعامله الوالديه.zip |
 | 2224 | مقياس الدافع للانجاز مبرمج.zip | dup of tracted-archives/مقاييس نفسيه/مقياس الدافع للانجاز مبرمج.zip |
 | 2225 | مقياس السلوك العدواني مع مفتاح التصحيح.zip | dup of ives/مقاييس نفسيه/مقياس السلوك العدواني مع مفتاح التصحيح.zip |
-| 2226 | مقياس الضغوط النفسية.zip | not a PDF (epub/other); convert later |
-| 2227 | مقياس بك للاكتئاب ( الصورة الكويتية ).doc | not a PDF (epub/other); convert later |
 | 2228 | مقياس كيف تحديد تخصصك الجامعي _.zip | dup of ed-archives/مقاييس نفسيه/مقياس كيف تحديد تخصصك الجامعي _.zip |
 | 2229 | kort training .pps | not a PDF (epub/other); convert later |
 | 2232 | دروس الحب - آلان دو بوتون.mobi | not a PDF (epub/other); convert later |
@@ -2334,27 +3093,20 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2300 | generic__Generic 9__(cid-172)(cid-139)(cid-198)(cid-122)(cid-165)(cid-261) (cid-173)(cid-165)(cid-197)(cid-194)(cid-192)(cid-125)(cid-165)(cid-3)(cid-89)(cid-166)(cid-227).pdf | non-English text |
 | 2301 | generic__Generic 9__(cid-3)(cid-929)(cid-1020)(cid-955)(cid-1017)(cid-909)(cid-3)(cid-917)(cid-910)(cid-1012)(cid-991)(cid-909)(cid-1005)(cid-3)(cid-970)(cid-983)(cid-909)(cid-1006)(cid-991)(cid-909)_Sociological Research.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2302 | generic__Generic 9__(cid-359)(cid-186)(cid-368)(cid-356)(cid-387)(cid-3)(cid-348)(cid-339)(cid-186)(cid-353)(cid-387)(cid-338)(cid-3)(cid-343)(cid-186)(cid-374)(cid-390)(cid-339)(cid-350).pdf | non-English text |
-| 2304 | generic__Generic 9__(cid-9)(cid-20)!(cid-4)(cid-14)ر (cid-17)(cid-21)(cid-4)#أو $%(cid-20)(cid-21)ا ت(cid-4)(cid-7)&%' يوذ )(cid-9)(cid-3)(cid-4)(cid-19)(cid-7)أ ت(cid-4)(cid-4)+و.pdf | non-English text |
 | 2305 | generic__Generic 9__(cid-981)ن ينطب(cid-910)إذا ك (cid-910)م (cid-911)أج(cid-1005) ال(cid-901)اقرأ كل س (cid-916)(cid-992)من األسئ (cid-916)ع(cid-1005)ي مجم(cid-992)ي (cid-910)فيم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2306 | generic__Generic 9__All rights reserved. Written permission must be secured from the publisher to use or reproduce any part of this book_Robert J. Morgan Books.pdf | non-psychology / self-help (agent-judged) |
 | 2333 | 2025__2025__DOCUMENT RESUME.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2348 | 2025__general__FrontMatter1.qxd 10-5-04 2-21 PM Page i.pdf | non-psychology / self-help (agent-judged) |
 | 2349 | generic__Generic 7__Cover.pdf | dup of final (same bytes size): You Are Not So Smart_David McRaney.pdf |
 | 2362 | generic__Generic 9__Coverweb.pdf | non-English text |
-| 2371 | untouched__Gottman__Farida 24-7.txt | not a PDF (epub/other); convert later |
-| 2372 | untouched__Gottman__Farida 31-7.txt | not a PDF (epub/other); convert later |
-| 2373 | untouched__Gottman__Farida 9-2.txt | not a PDF (epub/other); convert later |
-| 2374 | untouched__anger manegment__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual [FileCR]__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual__Generic Hook__Changelog.txt | not a PDF (epub/other); convert later |
 | 2376 | 2024__2024-2__Microsoft Word - ASI.doc.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2377 | generic__Generic 3__Microsoft Word - Schizophrenia Research,Vinogradov,112807.doc_Tom Thomas.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2378 | generic__Generic 5__Microsoft Word - 05.doc_مركز دراسات الموصل.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2379 | generic__Generic 5__Microsoft Word - 1-CAPA-só de um lado.doc_Miguel Santos.pdf | non-English text |
 | 2380 | generic__Generic 5__Microsoft Word - Mind your elephant v13.doc_Tomi.pdf | dup of final (same bytes size): Mind Your Elephant_Tomi Astikainen.pdf |
 | 2382 | generic__Generic 6__Microsoft Word - $ASQ77092_supp_undefined_EC750E7E-0E0D-11E0-B5F1-4334F0E6BF1D.doc_svc-activepdf.pdf | non-English text |
 | 2386 | generic__Generic 6__Microsoft Word - halim these pub.doc.pdf | non-English text |
 | 2387 | generic__Generic 7__Microsoft Word - 'D9D', 'DE91AJ_client.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2388 | generic__Generic 7__Microsoft Word - 'D9D', ('DB(HD H 'D'D2'E D9D', 'D6-H7 'DFA3J)_client.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2390 | generic__Generic 7__Microsoft Word - 4إدمان الأطفال والمراهقين على الانترنت وعلاقته بالانحراف_Haider Ali.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2393 | generic__Generic 7__Microsoft Word - Arabic_Personality25208_Bretto.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2395 | generic__Generic 7__Microsoft Word - Document1.pdf | non-English text |
 | 2396 | generic__Generic 7__Microsoft Word - Document1_bcady.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2368,7 +3120,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2412 | generic__Generic 8__Microsoft Word - Anxiety & Depression Student Workbook.docx_Reduction Workbook.pdf | dup of final (same bytes size): Anxiety and Depression Reduction Workbook.pdf |
 | 2413 | generic__Generic 8__Microsoft Word - ÇÓÊÑÇÊÌíÇÊ ÇáÊÑÈíÉ ÇáÎÇÕÉ æÇáÎÏãÇÊ ÇáãÓÇäÏÉ ÇáãæÌå ááÃØÝÇá Ðæí ÇáÊæÍÏ.pdf | non-English text |
 | 2418 | generic__Generic 9__Microsoft Word - 1369-13_NSERIES.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2419 | generic__Generic 9__Microsoft Word - 1_شريط محمد الحسن المأمون بن عكي محند آكلي.pdf | non-English text |
 | 2420 | generic__Generic 9__Microsoft Word - 2_raja'a.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2422 | generic__Generic 9__Microsoft Word - 5_m.alkabeer.pdf | non-English text |
 | 2423 | generic__Generic 9__Microsoft Word - 6.doc_Ikhlas.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2377,12 +3128,9 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2426 | generic__Generic 9__Microsoft Word - Nouveau Document Microsoft Office Word_billa.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2428 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø¯Ø¬ ØªÙ‡Ø±Ù−Ø± -2_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2429 | generic__Generic 9__Microsoft Word - ÙƒÙ–Ù‹Ø°Ø¬ ØªÙ‡Ø±Ù−Ø± ÙƒÙ†Ø³ - 4_Psyco.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2434 | generic__Generic 9__Microsoft Word - البحث كامل1.doc_afreema.pdf | non-English text |
-| 2440 | untouched__مقاييس نفسيه- one drive__Microsoft Word - 5.doc.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2441 | 0f09281a54cb2a82ac85c2dad1cdb3a9 copy.mp4 | not a PDF (epub/other); convert later |
 | 2442 | 12-10-palm hills - 2020 - full.prproj | not a PDF (epub/other); convert later |
 | 2443 | 12a5b1c072deb5e76bf82536842969f5 copy.mp4 | not a PDF (epub/other); convert later |
-| 2444 | 1555965996969_Anchor Videos April Look and Feel.pptx | not a PDF (epub/other); convert later |
 | 2445 | 17417741_inspirational-venture_by_lndnsounds_preview (1).mp3 | not a PDF (epub/other); convert later |
 | 2446 | 17417741_inspirational-venture_by_lndnsounds_preview.mp3 | not a PDF (epub/other); convert later |
 | 2447 | 20180512_121643.vcf | not a PDF (epub/other); convert later |
@@ -2396,26 +3144,19 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2455 | 31-7-23 Elfar Super market (31 of 49).jpg | not a PDF (epub/other); convert later |
 | 2456 | 3c7982e9d94c1b86c0e54649d3ebd9fb (1) copy.mp4 | not a PDF (epub/other); convert later |
 | 2457 | 6-12 4 seasons_1_1.prproj | not a PDF (epub/other); convert later |
-| 2458 | 75091-Capture.png | not a PDF (epub/other); convert later |
 | 2459 | 972bf0a73965cb4e0b1c0404877f1a5f copy.mp4 | not a PDF (epub/other); convert later |
 | 2460 | Anchor Videos April Look and Feel.pptx | not a PDF (epub/other); convert later |
-| 2461 | Ancient-Grain-Bible-2.png | not a PDF (epub/other); convert later |
 | 2462 | Apis-YouTube-Channel-Art-Final2.png | not a PDF (epub/other); convert later |
 | 2463 | Banq Misr _ BM online banking.mp4 | not a PDF (epub/other); convert later |
-| 2464 | Capture.JPG | not a PDF (epub/other); convert later |
 | 2465 | Download Transparent clock weather Pro 6.8.1 Ap....apk | not a PDF (epub/other); convert later |
 | 2466 | Esm tasek feh black.png | not a PDF (epub/other); convert later |
 | 2467 | Esm tasek feh.png | not a PDF (epub/other); convert later |
 | 2468 | Harvest el bawady.MOV | not a PDF (epub/other); convert later |
 | 2469 | Melkana Final LQ.mp4 | not a PDF (epub/other); convert later |
 | 2470 | Purposeful by Kumanu Build a Better You_v3.6.0_apkpure.com.xapk | not a PDF (epub/other); convert later |
-| 2471 | Skittles Script .pptx | not a PDF (epub/other); convert later |
 | 2472 | Spring offer engagement .jpg | not a PDF (epub/other); convert later |
-| 2473 | Spring offer weddings.jpg | not a PDF (epub/other); convert later |
 | 2474 | Story 2.mp4 | not a PDF (epub/other); convert later |
-| 2475 | Subtitles- updated HATS.docx | not a PDF (epub/other); convert later |
 | 2476 | Telegram__4_5839138494248651814.mp4 | not a PDF (epub/other); convert later |
-| 2477 | Tender No. 33-2022 CO Drama movie Final.doc | not a PDF (epub/other); convert later |
 | 2478 | WHITE Logo Gila.png | not a PDF (epub/other); convert later |
 | 2479 | Youtube Vanced v18.23.35 [FileCR].zip | not a PDF (epub/other); convert later |
 | 2480 | com.google.android.apps.recorder_1.0.271580629-10020203_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk | not a PDF (epub/other); convert later |
@@ -2425,9 +3166,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2484 | contacts_16-1-2021(2).vcf | not a PDF (epub/other); convert later |
 | 2485 | ep 1 ( to family).mp4 | not a PDF (epub/other); convert later |
 | 2486 | facebook_1655375498837_6943148076276969628.jpg | not a PDF (epub/other); convert later |
-| 2487 | facebook_1673447578347_7018947871654966909.jpg | not a PDF (epub/other); convert later |
 | 2488 | facebook_1676623231576_7032267526695403216.jpg | not a PDF (epub/other); convert later |
-| 2489 | hager hesham CV.jpg | not a PDF (epub/other); convert later |
 | 2490 | hd logo-1.JPG | not a PDF (epub/other); convert later |
 | 2491 | hd logo.JPG | not a PDF (epub/other); convert later |
 | 2492 | https___vidstream.top__utm_source=player-logo | not a PDF (epub/other); convert later |
@@ -2435,8 +3174,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2494 | images.jpeg | not a PDF (epub/other); convert later |
 | 2495 | img_1_1661205205717.jpg | not a PDF (epub/other); convert later |
 | 2496 | logo.jpg | not a PDF (epub/other); convert later |
-| 2497 | loupedeckpage.tpz.zip | not a PDF (epub/other); convert later |
-| 2498 | main-qimg-0bb806ded051fd4a4f9598ca2c6b4b1f.png | not a PDF (epub/other); convert later |
 | 2499 | mbti test- scores.zip | not a PDF (epub/other); convert later |
 | 2500 | pl-rs-sip-softphone-68-59626644-078f37a9756e8e822ca6142fdbb57cbe.apk | not a PDF (epub/other); convert later |
 | 2501 | pod red.jpg | not a PDF (epub/other); convert later |
@@ -2444,13 +3181,11 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2503 | receipt (2).png | not a PDF (epub/other); convert later |
 | 2504 | receipt (3).png | not a PDF (epub/other); convert later |
 | 2505 | receipt.png | not a PDF (epub/other); convert later |
-| 2506 | resolve-connector-0.3.0.zip | not a PDF (epub/other); convert later |
 | 2507 | scas stop motion.drp | not a PDF (epub/other); convert later |
 | 2508 | shared_text.txt | not a PDF (epub/other); convert later |
 | 2509 | silent shutter logo HD.jpg | not a PDF (epub/other); convert later |
 | 2510 | silent_shutter_studios_01202351013_2018_05_29_18_18_03_-0-.mp3 | not a PDF (epub/other); convert later |
 | 2511 | عات فلوس.jpeg | not a PDF (epub/other); convert later |
-| 2512 | فنيات العلاج المعرفي السلوكي.docx | not a PDF (epub/other); convert later |
 | 2513 | كتاب (الانسان يبحث عن المعنى) للدكتور فكتور فرانكل..قراءة جديدة...الجزء الاول (128  kbps) (s.shabakngy.com).mp3 | not a PDF (epub/other); convert later |
 | 2514 | Report_PDF - lab result 1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2515 | Report_PDF - lab result 2.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2461,24 +3196,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2520 | comments-on-video (1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2521 | comments-on-video.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2522 | 2023__2023-1__._10 Forms of Twisted Thinking – And How to Replace Them_Carrie M. Wrigley, LCSW_David D. Burns.jpg | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
-| 2523 | 2023__2023-1__10 Forms of Twisted Thinking – And How to Replace Them_Carrie M. Wrigley, LCSW_David D. Burns.jpg | not a PDF (epub/other); convert later |
 | 2524 | 2023__2023-3__DBT workshop-gigapixel-art-scale-4_00x.jpg | not a PDF (epub/other); convert later |
-| 2525 | 2023__2023-3__business psychology certificate-gigapixel-art-scale-4_00x.jpg | not a PDF (epub/other); convert later |
-| 2526 | 2023__2023-3__business psychology certificate.jpg | not a PDF (epub/other); convert later |
-| 2527 | 2024__2024-1__جدول الرصد.jpg | not a PDF (epub/other); convert later |
 | 2528 | 2024__2024-2__WhatsApp Image 2023-07-25 at 16.06.58.jpg | not a PDF (epub/other); convert later |
 | 2529 | 2024__2024-2__the_mood_meter_circles_-transformed.jpg | not a PDF (epub/other); convert later |
 | 2530 | 2024__2024-2__القلق المعمم-20221116T092647Z-001.zip | not a PDF (epub/other); convert later |
 | 2531 | 2024__2024-3__150_0_تصميم_برنامج_ارشادي_وقياس_اثره_في_تخفيض_درجة_الاحتراق_النفسي.zip | not a PDF (epub/other); convert later |
 | 2532 | 2025__PhD research papers__Zotero-7.0.9.dmg | not a PDF (epub/other); convert later |
 | 2533 | 2025__PhD research papers__anxiety chart 3.png | not a PDF (epub/other); convert later |
-| 2534 | 2025__PhD research papers__anxiety chart 4.png | not a PDF (epub/other); convert later |
-| 2535 | 2025__marriage & family counselling and therapy__H. Norman Wright Collection (9 Books) 101 Questions to Ask -- H. Norman Wright -- ( WeLib.org ).zip | not a PDF (epub/other); convert later |
-| 2536 | 2025__marriage & family counselling and therapy__Master of Science in Counselling and Family Therapy (MSCCFT) -- IGNOU -- ( WeLib.org ).zip | not a PDF (epub/other); convert later |
-| 2537 | 2025__marriage & family counselling and therapy__What Does the Bible Say About Marriage- 100 Bible Verses of -- Garrison, Lilliet -- ( WeLib.org ).zip | not a PDF (epub/other); convert later |
 | 2538 | generic__#مُهْجَة___مقابلات_نفسية_تعليمية___الهوس_.mp4 | not a PDF (epub/other); convert later |
-| 2539 | generic__Generic 2__30 day mental health challange ( our free program on telegram).jpg | not a PDF (epub/other); convert later |
-| 2540 | generic__Generic 3__283282717_1355269361609279_4816034907235012778_n.jpg | not a PDF (epub/other); convert later |
 | 2541 | generic__Generic 7__اضطرابات التعاطي Substance use disorders.m4a | not a PDF (epub/other); convert later |
 | 2542 | generic__Generic 7__الاضطرابات الجنسية sexual disorders.m4a | not a PDF (epub/other); convert later |
 | 2543 | generic__Generic 7__الانحرافات الجنسية Paraphilias.m4a | not a PDF (epub/other); convert later |
@@ -2496,31 +3221,16 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2555 | untouched__Doubled__._مقاييس نفسيه.zip | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
 | 2556 | untouched__Doubled__._مقاييس و اختبارات.zip.crdownload | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
 | 2557 | untouched__Doubled__._نماذج لتقارير نفسيه.zip | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
-| 2558 | untouched__Doubled__makayees - one drive.zip | not a PDF (epub/other); convert later |
-| 2559 | untouched__Doubled__مقاييس نفسيه.zip | not a PDF (epub/other); convert later |
 | 2560 | untouched__Doubled__مقاييس و اختبارات.zip.crdownload | not a PDF (epub/other); convert later |
-| 2561 | untouched__Doubled__نماذج لتقارير نفسيه.zip | not a PDF (epub/other); convert later |
 | 2562 | untouched__EBOOKS__SumatraPDF-3.3.3-64-install.exe | not a PDF (epub/other); convert later |
 | 2563 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 1.jpg | not a PDF (epub/other); convert later |
-| 2564 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 2.jpg | not a PDF (epub/other); convert later |
-| 2565 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 3.jpg | not a PDF (epub/other); convert later |
-| 2566 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 4.jpg | not a PDF (epub/other); convert later |
-| 2567 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 5.jpg | not a PDF (epub/other); convert later |
-| 2568 | untouched__Gottman__zeinab tawafok zawagy scale 1.jpg | not a PDF (epub/other); convert later |
-| 2569 | untouched__Gottman__zeinab tawafok zawagy scale 2.jpg | not a PDF (epub/other); convert later |
-| 2570 | untouched__Gottman__zeinab tawafok zawagy scale 3.jpg | not a PDF (epub/other); convert later |
-| 2571 | untouched__Gottman__zeinab tawafok zawagy scale 4.jpg | not a PDF (epub/other); convert later |
-| 2572 | untouched__MASTERS RELATED__Captureffd.PNG | not a PDF (epub/other); convert later |
 | 2573 | untouched__anger manegment__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual [FileCR].zip | not a PDF (epub/other); convert later |
 | 2574 | untouched__anger manegment__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual [FileCR]__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual__auslogics-disk-defrag-ultimate-setup.exe | not a PDF (epub/other); convert later |
-| 2575 | untouched__anger manegment__الغضب.png | not a PDF (epub/other); convert later |
 | 2576 | untouched__anger manegment__الغضب.psd | not a PDF (epub/other); convert later |
 | 2577 | untouched__anger manegment__علاج الغضب ,د. طارق الحبيب.mp4 | not a PDF (epub/other); convert later |
 | 2578 | untouched__anger manegment__فن اداره الغضب .د. ابراهيم الفقي.crdownload | not a PDF (epub/other); convert later |
 | 2579 | untouched__anger manegment__فن إدارة الغضب أ فهد الحمدان.mp4 | not a PDF (epub/other); convert later |
-| 2580 | untouched__anmat__انماط الشخصيات.png | not a PDF (epub/other); convert later |
 | 2581 | untouched__anmat__انماط الشخصيات.psd | not a PDF (epub/other); convert later |
-| 2582 | untouched__sound files - zamala__drive-download-20220201T214204Z-001.zip | not a PDF (epub/other); convert later |
 | 2583 | untouched__مقاييس نفسيه- one drive__._مقياس الضغوط النفسية.zip | dup of final (same bytes size): ._A Handbook of Test Construction: Introduction to Psychomet |
 | 2584 | untouched__مقاييس نفسيه- one drive__مقياس الضغوط النفسية.zip | not a PDF (epub/other); convert later |
 | 2585 | untouched__مقاييس نفسيه__مقياس اساليب المعامله الوالديه.zip | not a PDF (epub/other); convert later |
@@ -2529,11 +3239,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2588 | untouched__مقاييس نفسيه__مقياس السلوك العدواني مع مفتاح التصحيح.zip | not a PDF (epub/other); convert later |
 | 2589 | untouched__مقاييس نفسيه__مقياس كيف تحديد تخصصك الجامعي _.zip | not a PDF (epub/other); convert later |
 | 2590 | ab7ath00920_العلاج_النفسي_الذاتي_بقوة_التخيل.7z | not a PDF (epub/other); convert later |
-| 2591 | drive-download-20220201T205902Z-001.zip | not a PDF (epub/other); convert later |
-| 2592 | drive-download-20220502T144615Z-001.zip | not a PDF (epub/other); convert later |
-| 2593 | drive-download-20220608T164327Z-001.zip | not a PDF (epub/other); convert later |
-| 2594 | drive-download-20220608T194236Z-001.zip | not a PDF (epub/other); convert later |
-| 2595 | drive-download-20220727T115935Z-001.zip | not a PDF (epub/other); convert later |
 | 2596 | education01004_الذكاء_الوجداني_وعلاقته_بفاعلية_الذات_لدى_الأيتام.7z | not a PDF (epub/other); convert later |
 | 2597 | education01657_الذكاء_الوجداني_وعلاقته_بالاندماج_الجامعي.7z | not a PDF (epub/other); convert later |
 | 2598 | education01658_الذكاء_الوجداني_وعلاقته_بالرضا_عن_الحياة.7z | not a PDF (epub/other); convert later |
@@ -2543,7 +3248,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2602 | makayees - one drive.zip | not a PDF (epub/other); convert later |
 | 2603 | علم_النفس_الإعلامي_رؤى_معاصرة_ودراسات_تطبيقية_طلعت_حكيم.rar | not a PDF (epub/other); convert later |
 | 2604 | قصور الانتباه وفرط الحركة.rar | not a PDF (epub/other); convert later |
-| 2605 | كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip | not a PDF (epub/other); convert later |
 | 2606 | مقابلة_حقيقة_مع_مريض_نفسي_مصاب_الفصام.mp4 | not a PDF (epub/other); convert later |
 | 2607 | مقاييس نفسيه.zip | not a PDF (epub/other); convert later |
 | 2608 | مقاييس و اختبارات.zip.crdownload | not a PDF (epub/other); convert later |
@@ -2552,64 +3256,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2614 | 2024__2024-2__report draft 1 - Mina Maher.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2618 | generic__Generic 5__silent shutter invoices ( updated 13-1-2021) invoice added with peter.xlsx.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2623 | 1._ | dup of final (same name) |
-| 2624 | 1127-005-002-010 - العزاوى، أنور قاسم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2625 | 2._ | dup of final (same name) |
 | 2626 | 7 - Savvas Learning Company LL.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2628 | MGS_NA_SR_Topic 1 ( cell system ) - evi.pdf | non-psychology / self-help (agent-judged) |
 | 2629 | Pearson School Starter Template CS6 - Kim Ortell.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2630 | Rogue wave vocabulary.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2631 | Rogue wave vocabulary.pptx | not a PDF (epub/other); convert later |
 | 2632 | Russell Peters TECH Rider - INTL.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2633 | Story and plot elements.pptx | not a PDF (epub/other); convert later |
-| 2634 | Tech Newsletter XL Purple variant by Slidesgo.pptx | not a PDF (epub/other); convert later |
-| 2635 | WhatsApp Image 2023-09-25 at 20.56.12.jpg | not a PDF (epub/other); convert later |
-| 2637 | hw history .jpg | not a PDF (epub/other); convert later |
-| 2638 | photo_2023-09-18_09-31-38.jpg | not a PDF (epub/other); convert later |
-| 2639 | photo_2023-09-20_21-18-45.jpg | not a PDF (epub/other); convert later |
-| 2640 | photo_2023-09-20_21-18-50.jpg | not a PDF (epub/other); convert later |
-| 2641 | photo_2023-09-21_14-56-25.jpg | not a PDF (epub/other); convert later |
-| 2642 | photo_2023-09-21_14-56-26.jpg | not a PDF (epub/other); convert later |
-| 2643 | photo_2023-09-25_14-18-02.jpg | not a PDF (epub/other); convert later |
-| 2644 | photo_2023-09-25_14-18-05.jpg | not a PDF (epub/other); convert later |
-| 2645 | photo_2023-09-25_14-18-06.jpg | not a PDF (epub/other); convert later |
-| 2646 | photo_2023-09-25_14-24-31.jpg | not a PDF (epub/other); convert later |
-| 2647 | photo_2023-09-25_14-24-33.jpg | not a PDF (epub/other); convert later |
-| 2648 | photo_2023-10-04_17-22-54.jpg | not a PDF (epub/other); convert later |
-| 2649 | photo_2023-10-04_17-23-32.jpg | not a PDF (epub/other); convert later |
-| 2650 | print.jpg | not a PDF (epub/other); convert later |
-| 2655 | Grade 7 Social Studies Revision q1.docx | not a PDF (epub/other); convert later |
-| 2656 | WhatsApp Image 2023-10-23 at 13.22.26_67be05ce.jpg | not a PDF (epub/other); convert later |
-| 2657 | WhatsApp Image 2023-10-23 at 13.22.26_ac31cb60.jpg | not a PDF (epub/other); convert later |
-| 2658 | WhatsApp Image 2023-10-23 at 13.22.26_c477aa29.jpg | not a PDF (epub/other); convert later |
-| 2659 | WhatsApp Image 2023-10-23 at 13.22.27_15b450ae.jpg | not a PDF (epub/other); convert later |
 | 2660 | WhatsApp Image 2023-10-23 at 13.22.27_4056c2fc.jpg | not a PDF (epub/other); convert later |
 | 2661 | WhatsApp Image 2023-10-23 at 13.22.27_7ebd0431.jpg | not a PDF (epub/other); convert later |
-| 2662 | WhatsApp Image 2023-10-23 at 13.22.27_893cff89.jpg | not a PDF (epub/other); convert later |
-| 2663 | WhatsApp Image 2023-10-23 at 13.22.45_fbc6289b.jpg | not a PDF (epub/other); convert later |
-| 2664 | WhatsApp Image 2023-10-23 at 13.27.22_83d98fce.jpg | not a PDF (epub/other); convert later |
-| 2665 | g7 q1 - ندى خالد سليمان عثمان مراد.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2670 | revision g7 q1 - hebakg.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2671 | science grade 7 - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2673 | WhatsApp Image 2023-11-15 at 15.19.23_d49a5c8e.jpg | not a PDF (epub/other); convert later |
-| 2674 | WhatsApp Image 2023-11-15 at 15.19.24_68bd2c32.jpg | not a PDF (epub/other); convert later |
-| 2675 | WhatsApp Image 2023-11-15 at 15.19.25_06fe85a7.jpg | not a PDF (epub/other); convert later |
-| 2676 | WhatsApp Image 2023-11-15 at 15.19.25_2e15e35c.jpg | not a PDF (epub/other); convert later |
-| 2677 | WhatsApp Image 2023-11-15 at 15.19.25_f09abf0f.jpg | not a PDF (epub/other); convert later |
-| 2678 | WhatsApp Image 2023-11-15 at 15.19.26_c9110220.jpg | not a PDF (epub/other); convert later |
-| 2679 | WhatsApp Image 2023-11-15 at 15.19.26_da6f8eca.jpg | not a PDF (epub/other); convert later |
 | 2689 | rogue wave questions - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2690 | WhatsApp Image 2023-11-18 at 11.22.24_9e1369ad.jpg | not a PDF (epub/other); convert later |
-| 2691 | WhatsApp Image 2023-11-18 at 11.22.25_44137abe.jpg | not a PDF (epub/other); convert later |
-| 2692 | WhatsApp Image 2023-11-18 at 11.22.25_5ba02327.jpg | not a PDF (epub/other); convert later |
-| 2693 | WhatsApp Image 2023-11-18 at 11.22.25_71f731a3.jpg | not a PDF (epub/other); convert later |
-| 2694 | WhatsApp Image 2023-11-18 at 11.22.25_8a3db614.jpg | not a PDF (epub/other); convert later |
-| 2695 | WhatsApp Image 2023-11-18 at 11.22.25_a24b8008.jpg | not a PDF (epub/other); convert later |
-| 2696 | WhatsApp Image 2023-11-18 at 11.22.25_df49eec6.jpg | not a PDF (epub/other); convert later |
-| 2697 | WhatsApp Image 2023-11-18 at 11.22.25_fb855240.jpg | not a PDF (epub/other); convert later |
-| 2698 | WhatsApp Image 2023-11-18 at 11.22.26_4cf2ecdd.jpg | not a PDF (epub/other); convert later |
-| 2699 | WhatsApp Image 2023-11-18 at 11.22.26_59550705.jpg | not a PDF (epub/other); convert later |
-| 2700 | WhatsApp Image 2023-11-18 at 11.22.26_b2191534.jpg | not a PDF (epub/other); convert later |
-| 2701 | WhatsApp Image 2023-11-18 at 11.22.26_d4c37e20.jpg | not a PDF (epub/other); convert later |
 | 2702 | german Sheet 1 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2703 | german sheet 3 - ElZahar.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2704 | german sheet 4 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2619,48 +3276,20 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2708 | sheet 2 - ismail - [2010].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2709 | 07le 03 pgp agreesubjectverb - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2710 | 07le 03 pgp interprepphrase - Sivagammy.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2711 | Bank Account Letter-silent shutter.docx | not a PDF (epub/other); convert later |
-| 2717 | Final- 21-01-2024.pptx | not a PDF (epub/other); convert later |
 | 2718 | G7 RS Q2 - FINAL EDITION.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2720 | WhatsApp Image 2024-01-02 at 20.11.05_ffdc3aa9.jpg | not a PDF (epub/other); convert later |
 | 2721 | WhatsApp Image 2024-02-01 at 18.03.17_06d854b4.jpg | not a PDF (epub/other); convert later |
 | 2722 | WhatsApp Image 2024-02-01 at 18.03.34_f944f984.jpg | not a PDF (epub/other); convert later |
-| 2723 | german 2nd term.docx | not a PDF (epub/other); convert later |
 | 2724 | grade 7 revision - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2725 | schedual exams.jpg | not a PDF (epub/other); convert later |
-| 2726 | WhatsApp Image 2023-12-26 at 16.07.13_778514a3.jpg | not a PDF (epub/other); convert later |
-| 2727 | WhatsApp Image 2023-12-26 at 16.07.13_9e19aabe.jpg | not a PDF (epub/other); convert later |
-| 2728 | WhatsApp Image 2023-12-26 at 16.07.15_91a6a485.jpg | not a PDF (epub/other); convert later |
-| 2729 | WhatsApp Image 2023-12-26 at 16.07.16_6ee90535.jpg | not a PDF (epub/other); convert later |
 | 2730 | WhatsApp Image 2023-12-26 at 16.07.16_7d4ae64b.jpg | not a PDF (epub/other); convert later |
 | 2731 | WhatsApp Image 2023-12-26 at 16.07.16_9734be9a.jpg | not a PDF (epub/other); convert later |
-| 2732 | WhatsApp Image 2023-12-26 at 16.07.16_cba70cc0.jpg | not a PDF (epub/other); convert later |
-| 2733 | WhatsApp Image 2023-12-26 at 16.07.16_f20f7143.jpg | not a PDF (epub/other); convert later |
-| 2734 | WhatsApp Image 2023-12-26 at 16.07.17_991d6c5e.jpg | not a PDF (epub/other); convert later |
-| 2735 | WhatsApp Image 2023-12-26 at 16.07.17_a035abcf.jpg | not a PDF (epub/other); convert later |
 | 2738 | Milkana Cheesium Video Script-FINAL - Microsoft Office User.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2739 | elite school invoice.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2744 | اهمية العلاج بالفن التشكيلي - كمية التصاميم والفنون الت.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2748 | سكيما ثيرابى - DELL-PC.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2752 | WhatsApp Image 2023-11-14 at 21.37.20_a2dc99d2.jpg | not a PDF (epub/other); convert later |
-| 2753 | WhatsApp Image 2023-11-14 at 21.37.20_e9b4aaad.jpg | not a PDF (epub/other); convert later |
-| 2754 | WhatsApp Image 2023-11-14 at 21.37.52_205b473b.jpg | not a PDF (epub/other); convert later |
-| 2755 | WhatsApp Image 2023-11-14 at 21.39.43_8f64febf.jpg | not a PDF (epub/other); convert later |
-| 2756 | 07le_03_pgp_compsimplesubject.docx | not a PDF (epub/other); convert later |
-| 2757 | 07le_03_pgp_nouns.docx | not a PDF (epub/other); convert later |
-| 2758 | 07le_03_pgp_predicate (1).docx | not a PDF (epub/other); convert later |
-| 2759 | 07le_03_pgp_pronouns.docx | not a PDF (epub/other); convert later |
-| 2760 | 07le_03_pgp_runonsentence.docx | not a PDF (epub/other); convert later |
-| 2761 | 07le_03_pgp_sentencesense.docx | not a PDF (epub/other); convert later |
-| 2762 | 07le_03_pgp_subject.docx | not a PDF (epub/other); convert later |
-| 2763 | New Microsoft Word 97 - 2003 Template.dot | not a PDF (epub/other); convert later |
 | 2765 | G7 sheet mainpoints.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2767 | 07le 03 pgp adverbs - adding.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2768 | 07le 03 pgp conjunctinterject - an exclamation point. exam.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2769 | 07le 03 pgp helpingverb - Winslow Homer..pdf | under 30 pages (leaflet/worksheet/article) |
 | 2770 | 07le 03 pgp linkingverb - each linking verb. ex..pdf | under 30 pages (leaflet/worksheet/article) |
 | 2771 | 07le 03 pgp verb - writing trans. for transit.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2772 | 07le_03_pgp_linkingverb.docx | not a PDF (epub/other); convert later |
 | 2773 | G7 Q3 RS - ROOM039.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2775 | g7 rs q3 answers - ROOM039.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2776 | Mina Moheb 's home.bak | not a PDF (epub/other); convert later |
@@ -2676,68 +3305,35 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2796 | MGES NR L02 Quiz AK - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2797 | MGES NR L03 Quiz - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2798 | MGES NR L03 Quiz AK - India Mariconda.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2800 | WhatsApp Image 2024-03-26 at 14.26.35_e3bdfa0c.jpg | not a PDF (epub/other); convert later |
 | 2801 | grade 7 revision - shaimaa elhalawany.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2808 | christian religion-second term- 1st prep - vip.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2809 | What Does the Bible Say About M.azw3 | not a PDF (epub/other); convert later |
 | 2810 | What Does the Bible Say About Marriage 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage - Lilliet Garrison - 2016.mobi | not a PDF (epub/other); convert later |
-| 2811 | What Does the Bible Say About Marriage?- 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage_Lilliet Garrison.epub | not a PDF (epub/other); convert later |
-| 2812 | 34 -09 ص ص 2020- ةنسلا 01-ددعلا 11-دلجملا [FATI].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2815 | اختبار MBTI.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2816 | اختبار تفهم الموضوع C.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2817 | اختبار كامل MBTI انماط الشخصيات واختبار مايزر بريجز.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2818 | اختبار مينسوتا المتعدد الأوجه MMPI.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2819 | اختبار-تكملة-الجمل-S.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2820 | استمارة-الفحص-النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2821 | اصلاح اخطاء التفكير.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2822 | اعداد القادة 13.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2824 | الامراض النفسية والعقلية [للقراءة فقط].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2825 | الانماط النفسية (1).pdf | dup of final (same name) |
-| 2827 | الإرشاد النفسيّ.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2829 | الحيل الدفاعيه.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2830 | الخطة العلاجية لحالة البرود الجنسى.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2832 | الشخصية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2833 | الشخصيه 1.pdf | dup of final (same name) |
 | 2834 | الشريحة 1.pdf | dup of final (same name) |
 | 2837 | العلاج المعرفي(2).pdf | dup of final (same name) |
 | 2839 | المحاضرة الثانية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2841 | المراجعة النهائية.pdf | dup of final (same bytes size): المراجعة النهائية - [LAZER] (2).pdf |
-| 2844 | اوت لاين منحه تدريب وتطوير الشباب 4Career.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2846 | أخطاء التفكير ( التشوه المعرفي ).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2848 | إدارة الضغوط ورعاية الذات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2849 | تحديث للبيانات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2850 | تنويه بتجديد التعاقد.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2851 | توكيد الذات - عبد الستار إبراهيم.pdf | dup of final (same bytes size): سلسلة الممارس النفسى ٢١) إنه عن حقك يا أخي أ دليل في العل |
 | 2855 | د.سعيد جمال.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2856 | دبلومة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2857 | دراسة الحالة الأسرية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2858 | دراسة الحالة.pdf | dup of final (same bytes size): دراسة الحالة_محمد عادل - [LAZER].pdf |
-| 2859 | دراسة حالة - التات.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2860 | ده ظهورك.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2861 | رسم الاُسرة المتحركة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2862 | رؤية عامة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2863 | سجل تجاري.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2864 | سيكولوجية الصراع النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2865 | شريف فكرى.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2867 | طحالب 360.pdf | dup of final (same name) |
-| 2868 | عقد تأسيس.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2869 | علم النفس الايجابي الوقاية الايجابية و العلاج النفسي الايجابي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2870 | علم النفس الجنائي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2871 | علم النفس.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2872 | فلسفة النمو.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2873 | فهم وإدارة الذات.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2874 | كشف الحضور دبلومة إعداد القادة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2875 | كيفية وضع خطة علاجية للأمراض النفسية والعقلية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2876 | م.ع مشروع البرنامج الزمني 1.3.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2877 | ماﺰﺘﻟﻻاو لﻮﺒﻘﻟﺎﺑ جﻼﻌﻟا ﻞﻤﻋ قاروأ (2).pdf | dup of final (same name) |
 | 2879 | محاضرة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2883 | مستندات-الختم-1 (2).pdf | dup of final (same name) |
-| 2885 | مفهوم وأسس الصحه النفسية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2886 | مكتبة نور العلاج السلوكى للطفل اساليبه ونماذج من حالاته 2.pdf | dup of final (same name) |
 | 2887 | ملزمة المراجعة النهائية.pdf | dup of final (same bytes size): ملزمة المراجعة النهائية_[LAZER].pdf |
 | 2891 | نتيجة برنامج العلاج المعرفي السلوكى.pdf | dup of final (same bytes size): نتيجة برنامج العلاج المعرفي السلوكي (الدورة المسددة الأولى) |
 | 2892 | نـيمابودــلا ةــمأ (2).pdf | dup of final (same name) |
-| 2893 | نموذج دراسة الحالة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2896 | مقياس المرونة النفسية 03.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2897 | مقياس الوسواس القهري.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2898 | مقياس تقدير الذات لروسن بيرج (2).docx | dup of final (same name) |
@@ -2746,9 +3342,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2901 | مقياس كرب ما بعدالصدمة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2902 | ARMSTRONG'S (2).pdf | non-psychology / self-help (agent-judged) |
 | 2903 | Aging, Job Satisfaction, and Job Performance - Olivia S. Mitchell - Phillip B. Levine - 1990.pdf | non-psychology / self-help (agent-judged) |
-| 2904 | Does Low GPA influence Job Performance Windows User.docx | not a PDF (epub/other); convert later |
 | 2905 | Effect of Innovation Agility and Strategic Management Agility on Organizational Agility in Hospitality Industry of Thailand_Ittipoom Promma_Yothin Sawangdee.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2906 | Emotional Agility Smita Rao.docx | not a PDF (epub/other); convert later |
 | 2908 | European Journal of Psychological Research Vol. 7 No. 2, 2020 Muhammad Asif - Asif, M.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2909 | Global Entrepreneurship_any information storage_retrieval system without explicit written permission from the World Economic Forum USA_the respective authors.pdf | non-psychology / self-help (agent-judged) |
 | 2910 | Gov. Pack Road, Baguio City 2600 (2).pdf | non-psychology / self-help (agent-judged) |
@@ -2768,23 +3362,14 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2925 | View metadata, citation and similar papers at core.ac.uk brought to you by CORE (2005).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2926 | World Bank Document World Bank Group - Group, W. B.pdf | non-psychology / self-help (agent-judged) |
 | 2927 | zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA (2).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2928 | Motivating_and_Job_Performance.pptx | not a PDF (epub/other); convert later |
-| 2930 | Love & Will_Rollo May.epub | not a PDF (epub/other); convert later |
 | 2931 | The Courage to Create - Rollo May - 1994.mobi | not a PDF (epub/other); convert later |
-| 2932 | The Courage to Create_Rollo May.epub | not a PDF (epub/other); convert later |
 | 2933 | The Cry for Myth.epub | not a PDF (epub/other); convert later |
-| 2934 | ) 2023 ويام ددع ( نوعبرلااو عبارلا ددعلا ةلوفطلا ةلجم free comp.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2935 | Job Success for Persons With Developmental Disabilities David B. Wiegan - Wiegan, David B.pdf | non-psychology / self-help (agent-judged) |
 | 2936 | Making Sense (2).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2939 | اختبار طيف التوحد للطفولة كاست - بلال أحمد عودة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2941 | اوتيزم دليل التعامل مع حالات التوحد (2).pdf | dup of final (same name) |
 | 2942 | ةيلوفطلا ةساكتنلااو ةددحملا ريغ تابارطضلااو رجربسا و تيرو دحوتلا نيب قرفلا [gigabyte].pdf | under 30 pages (leaflet/worksheet/article) |
-| 2943 | قائمة تقدير السلوك لمتلازمة أسبرجر - بلال أحمد عودة (2005).pdf | under 30 pages (leaflet/worksheet/article) |
-| 2944 | متلازمة أسبرجر الأعراض التشخيص والعلاج.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2945 | Cognitive-behavioral group therapy for social phobia - basic.djvu | not a PDF (epub/other); convert later |
-| 2946 | Examining Social Identities and Diversity Issues in Group Therapy; Knocking at the Boundaries; First Edition_Michele D. Ribeiro.epub | not a PDF (epub/other); convert later |
-| 2947 | Group Therapy_B. B. Easton.epub | not a PDF (epub/other); convert later |
-| 2948 | Learning ACT for Group Treatment_Darrah Westrup_M. Joann Wright.epub | not a PDF (epub/other); convert later |
 | 2949 | (Approximately) 100 'Go To' Texts for Biblical Counseling [date unknown] [original filename 'Key Bible Verses for Counseling'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 2950 | --.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2952 | 037PP-02PlantsSouthAfrica-CIE27thSessionVolume1P-2pp1-12.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2800,7 +3385,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2964 | A Comprehensive Meta-Analysis on the Efficacy of Emotionally Focused Couple Therapy - Spengler, Paul M., Lee, Nicholas A., Wiebe, Stephanie A., et al. (2024) (Couple and Family Psychology, Vol. 13, No. 2) (2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2966 | A Review of Intervention Approaches in Marital Conflicts - Salehi, Fariba, Pirani, Zabih & Heydari, Hasan (2025) (KMAN Counseling & Psychology Nexus, Vol. 3) (2025).pdf | under 30 pages (leaflet/worksheet/article) |
 | 2967 | ACBC Approved Reading List for Certification (rev. 2022) [reading list, not a book] - Walsh, Amber.pdf | under 30 pages (leaflet/worksheet/article) |
-| 2968 | Adlerian Therapy from a Christian Perspective [student evaluation paper, date unknown] [original filename 'Christian Insights on Adlerian Therapy'].doc | not a PDF (epub/other); convert later |
 | 2969 | Ahmed-S.-Foly.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2970 | Analyzing-My-Way-of-Grieving-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 2973 | Application form 2019-2020.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2829,7 +3413,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3002 | Comprehensive Christian Counseling Courses (St. Stephen Harding Theological College and Seminary) [course catalog, date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3003 | Confident to Counsel - Scripture's Sufficiency in Christian Counseling - Waymeyer, Matt [pastoral resident paper, Grace Community Church] [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3006 | Counseling Methods and Stages Overview [date unknown] - Ortiz, F.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3007 | Counselling Goals and Stages - Jaiswal, Meghna [student paper, University of Delhi] [date unknown] [original filename 'Key Goals of Counseling Psychology - 2007'].docx | not a PDF (epub/other); convert later |
 | 3009 | Couple Therapy from a Gestalt Perspective - Paskalieva, Rozeta (2022) (International Journal of Advanced Research, Vol. 10, No. 12) [original filename 'Gestalt Therapy in Couples Counseling'] (2022).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3011 | Couples Conflict Roadmap - Garanzini, Sam & Yee, Alapaki (2018).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3013 | Critical Incidents That Help and Hinder Learning Emotionally Focused Therapy for Couples - Duplassie, Danielle, Macknee, Chuck & Williams, Meris (2008) (Journal of Couple & Relationship Therapy, Vol. 7, No. 1) (2008).pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2849,32 +3432,24 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3031 | Fair Fighting Strategies for Couples (How to Fight Fair) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3033 | Family Therapy - History, Theory, and Practice (7th ed.) - Gladding, Samuel T. [date unknown] [promotional excerpt, not the complete book].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3034 | Four Adlerian Metaphors Applied to Couples Counseling - Eckstein, Daniel & Sarnoff, David (2007) (The Journal of Individual Psychology, Vol. 63, No. 3) (2007).pdf | under 30 pages (leaflet/worksheet/article) |
-| 3035 | Fundamentals of Counseling Explained - Raju, Dr. [date unknown].docx | not a PDF (epub/other); convert later |
 | 3036 | GAD-7 Anxiety - Teichroew, J.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3037 | GAD-7 Anxiety-assesment with scoring - Teichroew, J.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3038 | George-Tarabolsi.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3039 | Giorgina-CV-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3040 | Goals of Counseling Explained [based on Nystul 2003] - Reyes, S. D. (2003).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3041 | Gottman Game of Hearts - Instructions [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
-| 3042 | Guidance vs. Counseling vs. Psychotherapy [date unknown].docx | not a PDF (epub/other); convert later |
 | 3043 | Habiba-Ashraf-Hosny-CV.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3046 | Healthy Relationships: Overcome Anxiety, Couple Conflicts, Insecurity and Depression without therapy. Stop Jealousy and Negative Thinking. Learn how to have a Happy Relationship with anyone. - Rachael Chapman.pdf | Popular self-help (no index, generic headings, no clinical terms worth scanning) |
 | 3047 | His Needs, Her Needs - Making Romantic Love Last (rev. ed.) - Harley, Willard F., Jr. (2022) (Revell) (2022).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3048 | Imago Practical Exercise for the Health of the Couple's Relationship [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
-| 3049 | Imago Relationship Therapy (Chapter) - Hendrix, Harville & Hannah, Mo Therese (2011) (in Carson, D.K. & Casado-Kehoe, M. (eds.), 'Case Studies in Couple Therapy', Routledge) [chapter excerpt, not the complete book].doc | not a PDF (epub/other); convert later |
 | 3050 | Imago Therapy - Transforming Relationships (compiled overview of the Imago model, c. 1980s) [not a single published book].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3051 | Infidelity Workbook - Tools & Strategies (2024) (Choosing Therapy) [original filename 'Infidelity Recovery Workbook'] (2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3052 | InsightSC-UnderstandingKolbe - Strategic, I.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3053 | Integrating Addiction Treatment in Developmental Couples Therapy - Diamond Potts, Sue (2017) (The Good Life Therapy Centre) [original filename 'Couples Therapy for Addiction Recovery'] (2017).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3055 | Interview Guide for Identifying Couple Problems [date unknown] [original filename 'Couple Problems Interview Guide'].pdf | under 30 pages (leaflet/worksheet/article) |
-| 3056 | Interviewing Skills in Counselling Practice - Asif, Aasia [c. 2025, includes practice interview dated June 2025].docx | not a PDF (epub/other); convert later |
-| 3058 | Introduction to Christian Counseling - Ajiboye, Oluwasayo [date unknown].docx | not a PDF (epub/other); convert later |
 | 3059 | It's the Small Things That Matter - 31 Small Gestures for Lasting Love (Love Notes, 2024).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3061 | Kotobati - Peterson, J. B.pdf | non-psychology / self-help (agent-judged) |
-| 3062 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [docx copy; author not stated; duplicates the PDF version in this folder].docx | not a PDF (epub/other); convert later |
 | 3063 | Larry Crabb's Theory of Biblical Counseling (learntheology.com article, captured 2012-10-07) [web article, author not stated; DOCX duplicate also in this folder].pdf | under 30 pages (leaflet/worksheet/article) |
-| 3064 | MAS-scoring.doc | not a PDF (epub/other); convert later |
-| 3065 | MAS.doc | not a PDF (epub/other); convert later |
 | 3066 | MCMI-III Hand Scoring Worksheet Guide [date unknown] [low-quality scraped text, content unreliable].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3067 | MCMI-IV Item Content (Appendix A excerpt) (Millon Clinical Multiaxial Inventory, 4th ed.) [date unknown] [original filename 'MCMI-IV Questionnaire Insights'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3068 | MCMI-IV Test - Assessment and Questions (Millon Clinical Multiaxial Inventory, 4th ed.) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2893,9 +3468,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3087 | Overview of Emotion-Focused Therapy (presentation slides) [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3090 | Personality Assessment in Treatment Planning: Use of the MMPI-2 and BTPI (Oxford Textbooks in Clinical Psychology) - James Butcher, Julia Perry.pdf | dup of final (same name) |
 | 3093 | Photosynthetic Response of Cannabis Sativa L. to Variations in Photosynthetic Photon Flux Densities, Temperature and CO2 Conditions_Suman Chandra et al.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3094 | Premarital Counseling (Pastoral Care Inc.) (2015).docx | not a PDF (epub/other); convert later |
-| 3095 | Premarital Counseling Packet - Pierpont Presbyterian Church [date unknown] [original filename 'Christian Premarital Counseling Guide'].docx | not a PDF (epub/other); convert later |
-| 3097 | Psychological Integration and the Religious Outlook - Coomaraswamy, Rama P. (1996) [conference paper, American Orthopsychiatric Association].docx | not a PDF (epub/other); convert later |
 | 3098 | Psychology & Christianity - Five Views Overview (2010) [one-page comparison template; based on Johnson, Eric L. (ed.), 'Psychology & Christianity Five Views'] (2010).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3099 | Psychology of Religion - Historical Context, Underlying Assumptions, Perspectives on Religion (presentation) [date unknown] [original filename 'Psychology's Views on Religion'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3100 | Psychology's Role in Catholic Formation (Human Development, Vol. 32, No. 2) (2011).pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2919,7 +3491,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3120 | Social Adjustment Scale (SAS-M) Questionnaire [date unknown] [modified from Weissman & Bothwell's SAS-SR].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3121 | SocraticQ.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3122 | Solution-Focused Brief Therapy Handbook - Worfolk, Chris [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
-| 3124 | Something's Missing - A Review of Discipleship Counseling - Wright, Michael J. [date unknown] [review of Anderson, Neil T.].docx | not a PDF (epub/other); convert later |
 | 3125 | StrongHighSchoolInterpretive.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3129 | THINK CBT EXERCISE 1 - PROBLEM STATEMENTS V10.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3130 | THOMAS-KILMANN CONFLICT MODE INSTRUMENT - Kruiskerk.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2928,7 +3499,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3133 | The Boundaries Flip Chart - A Psychoeducational Tool - Tawwab, Nedra Glover [date unknown].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3138 | The Gale Encyclopedia of Mental Disorders, Vol. 1 - A-L - Ellen Thackery & Madeline Harris (eds.) (2003).pdf | non-English text |
 | 3140 | The Lifecycle Stages of a Marriage - Markey, Barbara (2005) [colloquium paper, 'Promoting and Sustaining Marriage as a Community of Life and Love'] (2005).pdf | under 30 pages (leaflet/worksheet/article) |
-| 3141 | The Multidimensional Sexual Self-Concept Questionnaire (MSSCQ) - Snell, William E., Jr. (1995).docx | not a PDF (epub/other); convert later |
 | 3142 | The Newly Revised Strong Interest Inventory.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3143 | The Purpose of Marriage - Mea, Elixssa Joy [student paper, BSED 3-B] [date unknown] [original filename 'Key Purposes of Marriage Explained'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3144 | The SAGE Encyclopedia of Theory in Counseling and Psychotherapy, Vol. 1 - Neukrug, Edward S. (ed.) (2015) (SAGE Publications) (2015).pdf | non-English text |
@@ -2937,7 +3507,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3148 | The Superpower of Validation.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3149 | The Therapeutic Alliance in Couple and Family Therapy - Friedlander, Myrna L., Escudero, Valentin & Heatherington, Laurie, et al. (2011).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3150 | The-Hive-005-Strengths-test - Tollefson, R.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3152 | Understanding Counseling Formats and Roles [date unknown].docx | not a PDF (epub/other); convert later |
 | 3153 | Understanding Emotions Biblically (Faith Biblical Counseling Ministries) [date unknown] [ACBC exam preparation material; original filename 'Biblical Insights on Emotions and Counseling'].pdf | under 30 pages (leaflet/worksheet/article) |
 | 3154 | WSMH EIA Report.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3155 | WSWB S5 I Don't Mean to Be Mean, But....pdf | under 30 pages (leaflet/worksheet/article) |
@@ -2975,40 +3544,18 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3195 | srgb.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3198 | tools.pdf | non-psychology / self-help (agent-judged) |
 | 3200 | zung self rated depression scale.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3203 | اختبار ايزنك مقنن ع السعودية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3205 | ازائيه الاناجيل الاربعه.pdf | non-English text |
 | 3206 | استبيان المعتقدات الاساسية للقلق العام.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3209 | الحالة من طرف الأخصائي المعالج النفسي شهد ابراهيم خليل سنوات الخبرة 7 سنين.pdf | dup of final (same name) |
 | 3210 | السيرة الذاتية للمتحدثين (1).pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
 | 3211 | السيرة الذاتية للمتحدثين.pdf | dup of final (same bytes size): السيرة الذاتية للمتحدثين.pdf |
-| 3213 | المادة العلمية - القلق المعمم.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3214 | آلاء-أشرف.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3215 | تأثير تمرينات ألاسترخاء الذاتي والتخيلي في الاستثارة ألاستثارة ألانفعالية وبعض المتغيرات الكينماتية من البدء إلى اجتياز الحاجز.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3216 | تفسير سفر أيوب للقديس يوحنا ذهبي الفم الشماس نشأت مرجان.pdf | non-English text |
-| 3219 | زراعة الأسطح مشروع ربحي ووجه جديد للمدن.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3224 | عياده القلق العام.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3226 | كزاسة الشروط.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3227 | محاور كتابة التقرير النفسي - win 7.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3228 | نمودج الثاني لتقرير النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3229 | نهائي للطباعة- فنيات العلاج المعرفي.pdf.pdf | dup of final (same name) |
 | 3230 | 1111.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3231 | After You Say "I Do" Devotional- Meditations for Every Couple_H. Norman Wright.epub | not a PDF (epub/other); convert later |
-| 3232 | All assesements -20230305T105009Z-001.zip | not a PDF (epub/other); convert later |
 | 3233 | Final- 21-01-2024.pptx | dup of first quarter sheets/second quarter 7/Final- 21-01-2024.pptx |
 | 3234 | How to Control Your Anger Before It Controls You - Albert Ellis - Raymond Chip Tafrate - 1997.mobi | not a PDF (epub/other); convert later |
-| 3235 | It's Okay to Be Angry_Gary J. PhD Oliver.epub | not a PDF (epub/other); convert later |
-| 3236 | Mindfulness- 365 Days of Mindfulness- Daily Mindfulness Tips and Quotes (Over 365 Pictures) (With BONUS Over 365 FREE Mindfulness Tips & Quotes) (Mindfulness - Meditation - Exercises - For Beginners)_White Lemon.epub | not a PDF (epub/other); convert later |
 | 3237 | Overcoming Destructive Beliefs, Feelings, and Behaviors- New.azw3 | not a PDF (epub/other); convert later |
-| 3238 | handbook-of-psychological-assessment-d187410938.html | not a PDF (epub/other); convert later |
-| 3239 | homo power point .pptx | not a PDF (epub/other); convert later |
-| 3240 | how to process emotions .jpeg | not a PDF (epub/other); convert later |
-| 3241 | mqys_mnyswt_lmtdd_lwjh_llshkhsymmpi_1.pptx | not a PDF (epub/other); convert later |
-| 3242 | rename-map-2026-09-26-v2.csv | not a PDF (epub/other); convert later |
-| 3243 | rename-map-2026-09-26.csv | not a PDF (epub/other); convert later |
-| 3244 | the_mood_meter_circles_-transformed.png | not a PDF (epub/other); convert later |
 | 3245 | the_mood_meter_circles_-transformed.psd | not a PDF (epub/other); convert later |
 | 3246 | the_mood_meter_circles_-transformed.webp | not a PDF (epub/other); convert later |
-| 3247 | قائمة وصف المشاعر - مقياس بيك للاكتئاب.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3248 | مقياس القلق العام فئة الراشدينpdf.pdf | dup of final (same name) |
 | 3251 | (Dave Mearns Brian Thorne Elke Lambers Margaret (B-Ok - Org) - 2.pdf | dup of final (same bytes size): Person-Centred Therapy Today (2).pdf |
 | 3259 | 101 Creative Problem Solving Techniques - James M. Higgins.pdf | non-psychology / self-help (agent-judged) |
@@ -3016,7 +3563,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3265 | @MBS MedicalBooksStore 2018 The PDF  .pdf | non-English text |
 | 3266 | A Brief Rhetoric PDF - An Insider's Guide To Academic Writing.pdf | non-psychology / self-help (agent-judged) |
 | 3269 | A Concise Guide to Writing a Thesis or Dissertation - Halyna M. Kornuta, Ron W. Germaine.pdf | Not psychology: academic thesis/dissertation writing guide |
-| 3272 | A Guide To Rational Living in An Irrational World - (Original) Albert Ellis & Robert A. Harper  .docx | not a PDF (epub/other); convert later |
 | 3276 | A Mind For Numbers - Barbara Oakley.pdf | Not psychology proper: study-skills / learning self-help for math and science (A Mind For Numbers) |
 | 3278 | A Rhetoric of Argument - Jeanne Fahnestock & Marie Secor.pdf | non-psychology / self-help (agent-judged) |
 | 3279 | A Rulebook for Arguments (4th ed.) - Anthony Weston.pdf | OCR English pass. Skipped: argumentation/critical thinking rulebook, not psychology |
@@ -3102,7 +3648,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3518 | Logic Made Easy - Deborah J. Bennett.pdf | non-psychology / self-help (agent-judged) |
 | 3519 | Logic Made Easy - How to Know When Language Deceives You - Deborah J. Bennett (2004).pdf | non-psychology / self-help (agent-judged) |
 | 3521 | Malcolm Gladwell PDF - Blink The Power of Thinking Without Thinking.pdf | OCR English pass: popular science/business book (Gladwell, Blink), not psychology reference; skipped |
-| 3522 | Malignant Self-Love- Narcissism Revisited (10th Ed. 2015) - EXCERPTS ONLY  .doc | not a PDF (epub/other); convert later |
 | 3523 | Managing Psychotropic Medication Side Effects  .pdf | non-English text |
 | 3524 | Master Cognitive Biases for Better Thinking.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3525 | Master Critical Thinking, Creative, Logic Problem Solving Skills (4 Books in 1) Develop Deep Thinking Skills To Make... (William Henderson) 2024 ( ).pdf | non-psychology / self-help (agent-judged) |
@@ -3187,8 +3732,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3715 | Writing the Talking Cure - Jeffrey Berman;.pdf | non-psychology / self-help (agent-judged) |
 | 3717 | Young Klosko Reinventing Your Life - Engleza  .pdf | OCR English pass: self-help book (Reinventing Your Life), skipped per rules |
 | 3718 | Zero to One - Notes on Startups, or How to Build the Future - Peter Thiel & Blake Masters.pdf | non-psychology / self-help (agent-judged) |
-| 3721 | استمارة التجربة السلوكية وسجل الأفكار — شريف (منسقة بدون تمرير أفقي).pdf | under 30 pages (leaflet/worksheet/article) |
-| 3722 | ورقة عمل إدارة الغضب المتدرجة — نرمين.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3723 | 20221107 Fostering Psychological Safety in Teams manuscript Maria Guadalupe - 2022.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3724 | Are Generational Psychological Traits Basic in the Practice Trifu A - A, T.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3725 | Bidirectional relationship between self-rated health and the big five personality traits among Chinese adolescents- a two-wave cross-lagged study_Xiaojie Cao.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3250,7 +3793,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3784 | Unveiling the Impact of Psychological Traits on Innovative Financial Decision-making in Small Tourism Businesses_Navjot Sandhu.pdf | non-psychology / self-help (agent-judged) |
 | 3785 | View metadata, citation and similar papers at core.ac.uk brought to you by CORE - 2015 - Vol 5.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3786 | o International Journal of Contemporary Hospitality Management (2019).pdf | non-psychology / self-help (agent-judged) |
-| 3787 | ءاضيبلا ةعماجل ثلاثلا يملعلا رمتؤملا ثاحبأب صاخ ددع 8900.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3788 | 50 Digital Team-Building Games - Fast, Fun Meeting Openers, Group Activities and Adventures Using Social Media, Smart Phones, GPS, Tablets, and More_John(Author) Chen.pdf | non-psychology / self-help (agent-judged) |
 | 3789 | FACILITATOR'S TEM.pdf | non-psychology / self-help (agent-judged) |
 | 3790 | FunGames mhnatusk.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3277,7 +3819,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3816 | 1084378 eDiploma - Company, M. S.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3818 | 20211218_205341_025.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3819 | 20211218_205347_199.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3822 | 2308106 نرمين رافت عوض الله.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3823 | 2b250a71-0dbb-4178-9758-31009f97a848 Model Exam for 4th primary 2.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3825 | 33225509-0349-4494-9e15-610835e66915 220723 164820.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3826 | 36c623-8ea-85f-5f7-f1ef44daed68 pdfresizer.com-pdf-resize (1).pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3300,7 +3841,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3851 | CFC Mall BacktoSchoolCampaign LCH 30Aug - fahmy, N.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3852 | CFC X Digitent - Summer Campaign concept Comments.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3853 | CFCMall Shoot NadaAlAshmoony 31Jan - fahmy, N.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3854 | CGP الملف التعريفي للكوتشينج.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3855 | CV (1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3856 | CV (3).pdf | under 30 pages (leaflet/worksheet/article) |
 | 3857 | CV update.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3356,7 +3896,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3927 | Nadeen Resume-1.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3929 | New offer of virtual 2020.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3930 | New1.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3931 | Nile view Towers script after amends.٢.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3932 | OGGEH Business Plan.pdf | non-psychology / self-help (agent-judged) |
 | 3933 | OGGEH Pitch Deck.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3934 | OSN Movie Night Proposal - Onci, M.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3389,7 +3928,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3972 | Silent Shutter transfer.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3974 | Snuggs Egypt DEC 14 B.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3976 | Sohila bahaa mustafa cv.pdf | under 30 pages (leaflet/worksheet/article) |
-| 3977 | Sotir - المخلص.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3978 | Sparkle Events - Portfolio - User, M. O.pdf | non-English text |
 | 3980 | TETRAPAK MD.pdf | under 30 pages (leaflet/worksheet/article) |
 | 3981 | TGC - Home Delivery Menu - El-Hambouly, O.pdf | under 30 pages (leaflet/worksheet/article) |
@@ -3431,14 +3969,8 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4038 | updated cv mai.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4040 | wieder........23.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4041 | yasmeen 2-1.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4042 | اقرار 2019.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4043 | اقرار مينا محب.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4044 | الصحة النفسية للأسرة واثرها على الطفل.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4045 | الصدمة النفسية الناتجة عن الكوارث الطبيعية تعريفها آثارها على الأطفال وأساليب علاعجها.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4046 | العادات الذرية - James Clear.pdf | dup of ../need renaming/new/العادات الذرية - James Clear.pdf |
 | 4052 | بيان البنك المركزي 16 يناير 2023.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4057 | عقد تسويق عقاري غير حصرى.pdf | under 30 pages (leaflet/worksheet/article) |
-| 4059 | كشف الحضور.pdf | under 30 pages (leaflet/worksheet/article) |
 | 4071 | (David L. Rennie) Person-Centred Counselling An E  .pdf | dup of final (same bytes size): Person-Centred Counselling_An Experiential Approach.pdf |
 | 4072 | (Durt, - Christoph - Fuchs, - Thomas - Tewes, - Christian) Embodiment, Enaction, and Culture PDF  .pdf | non-psychology / self-help (agent-judged) |
 | 4075 | (Mark Letteri) Heidegger and The Question of Psychology  .pdf | non-psychology / self-help (agent-judged) |
@@ -3503,7 +4035,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4204 | Advance Statistical Methods in Data Science Chen.pdf | non-psychology / self-help (agent-judged) |
 | 4205 | Advanced Generalist Social Work Practice - Derezotes, David S.pdf | non-psychology / self-help (agent-judged) |
 | 4213 | Agile Project Management Overview.pdf | non-psychology / self-help (agent-judged) |
-| 4214 | Alan F. Schatzberg & Charles B. Nemeroff 01  .docx | not a PDF (epub/other); convert later |
 | 4216 | Alfred Adler - What Life Should Mean To You  .pdf | dup of /october 2/Alfred Adler - What Life Should Mean To You  .pdf |
 | 4220 | American Psychiatric Publishing Textbook of Psychosomatic Medicine - Levenson, James L.pdf | non-English text |
 | 4225 | An Introduction To The Philosophy of Psychology DV Daniel Weiskopf.pdf | non-psychology / self-help (agent-judged) |
@@ -4056,7 +4587,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5590 | The Self-Esteem Regime - Clarissa Burt & Gary M. Krebs.pdf | non-psychology / self-help (agent-judged) |
 | 5591 | The Social Work Practicum, 8e - Cynthia L. Garthwait.pdf | non-psychology / self-help (agent-judged) |
 | 5597 | The Strengths Perspective in Social Work Practice (6th ed.) - Dennis Saleebey.pdf | non-psychology / self-help (agent-judged) |
-| 5598 | The Struggle Against Mourning  .docx | not a PDF (epub/other); convert later |
 | 5599 | The Systems Thinking Playbook - Exercises to Stretch and Build Learning and Systems Thinking Capabilities - Linda Booth Sweeney & Dennis Meadows.pdf | non-psychology / self-help (agent-judged) |
 | 5603 | The Theory of knowledge - classical and contemporary readings - Pojman, Louis P.pdf | non-psychology / self-help (agent-judged) |
 | 5611 | The Undiscovered Self.pdf | non-English text |
@@ -4114,22 +4644,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 5759 | Zizek The Indivisible Remainder On Schelling and Related Matters.pdf | non-psychology / self-help (agent-judged) |
 | 5762 | doi - 10.1016 - j.concog.2008.02.002.pdf | under 30 pages (leaflet/worksheet/article) |
 | 5763 | downmagaz.net - downmagaz.net.pdf | non-psychology / self-help (agent-judged) |
-| 5764 | hf_20261005_104151_ae142405-6acf-44eb-a8e3-29d7f2467e80.png | not a PDF (epub/other); convert later |
 | 5765 | hf_20261005_104210_6afe3f89-a51a-4f5f-8d91-0de52f7b9549.png | not a PDF (epub/other); convert later |
 | 5766 | hf_20261005_110439_108982ed-7d63-4685-9b68-03b4d847ae86.png | not a PDF (epub/other); convert later |
 | 5767 | hf_20261005_112311_533a5fc7-8c1d-4948-bbda-5d4a3ca893a5.png | not a PDF (epub/other); convert later |
-| 5768 | online_viewer_net.html | not a PDF (epub/other); convert later |
 | 5771 | the way of the dream (1987).pdf | dup of ../OCTOBER/The Way of The Dream (1987)  .pdf |
 | 5773 | استمارة التجربة السلوكية - دينا (The Worry Workbook).pdf | under 30 pages (leaflet/worksheet/article) |
 | 6001 | "Top 50 Questions To Ask Before You Get Engaged"- (Entrepreneur Version) Patrick Bet-David  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6004 | (طب نفسي وعلاجي 705) ٢٠٢٤  .docx | not a PDF (epub/other); convert later |
-| 6019 | 10 عادات يومية تدمر الثقة بالنفس  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6020 | 100 Questions To Ask Your Partner  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6021 | 1000 Questions To Ask Your Boyfriend  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6023 | 101 Essential Questions Before Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6024 | 101 Questions To Ask Before You Get Engaged PDF  .pdf | non-psychology / self-help (agent-judged) |
 | 6025 | 101 Questions To Ask Each Other Before Getting Married  .pdf | non-psychology / self-help (agent-judged) |
-| 6028 | 13- أطفالنا والثقافة الجنسية (Christianlib.com)  .pdf | non-English text |
 | 6029 | 135 Personal Reflection Prompts  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6031 | 20 (Surprisingly Simple) Rules and Tools For A Great Marriage PDF  .pdf | non-psychology / self-help (agent-judged) |
 | 6032 | 2026 Bible Study- Marriage & Lifestyle  .pdf | non-psychology / self-help (agent-judged) |
@@ -4141,7 +4666,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6043 | 36 Questions to Deepen Connections  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6044 | 36 Questions to Foster Love  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6045 | 36 Questions to Ignite Love  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6047 | 45 لعبة ادارية تستخدم في التدريب بهدف كسر الجليد  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6048 | 491852890-Ld-Rebook.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6051 | 5 Steps To A Happy Marriage  .pdf | non-psychology / self-help (agent-judged) |
 | 6054 | 57 Killer Conversation Starters So You Can Talk To Anyone  .pdf | non-psychology / self-help (agent-judged) |
@@ -4213,7 +4737,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6148 | Mastering the Art of Conversation  .pdf | non-psychology / self-help (agent-judged) |
 | 6151 | Modifying Intermediate and Core Beliefs  .pdf | non-psychology / self-help (agent-judged) |
 | 6152 | Navigating Divorce- A Guide for Couples  .pdf | non-psychology / self-help (agent-judged) |
-| 6155 | Noor_Book_com_العلاج_المعرفي_السلوكي_لأضطراب_القلق_المعمم_دراسة.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6157 | Open vs Closed Questions Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6158 | Personal Identity Audit Questionnaire  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6160 | Powerful Coaching Questions Toolkit  .pdf | under 30 pages (leaflet/worksheet/article) |
@@ -4240,7 +4763,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6189 | Socratic Questioning Techniques Guide  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6190 | Socratic Questioning Techniques for Therapists  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6191 | Socratic Questioning Techniques in Therapy  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6192 | Socratic Questioning in CBT Therapy  .docx | not a PDF (epub/other); convert later |
 | 6193 | Socratic Questioning-- Changing Minds or Guiding Discovery?  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6194 | Socratic Questions for Reflective Writing  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6199 | Stages of Growth in Marriage Explained  .pdf | Skipped: 39-page Christian marriage and family study booklet, not psychology |
@@ -4251,7 +4773,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6207 | The Art of Asking Questions  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6213 | The Stages of Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6214 | Things I Wish I'd Known Before We Got Married PDF  .pdf | Not psychology: Bookey summary of marriage self-help (Gary Chapman) |
-| 6217 | Types of Questioning Techniques Explained  .doc | not a PDF (epub/other); convert later |
 | 6218 | Types of Questioning Techniques Explained  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6219 | Understanding Conjugal Love in Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6220 | Understanding God’s Design for Marriage  .pdf | under 30 pages (leaflet/worksheet/article) |
@@ -4261,95 +4782,22 @@ Single master record of the book-scanning project. Source of truth for status is
 | 6227 | getHLP_Sleep_Wake_Visual_Report.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6228 | islamic Spouse Selection Workbook  .pdf | Not psychology: Islamic spouse selection workbook |
 | 6229 | segel 2026.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6233 | اتفاقية الجلسات  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6239 | ادوية الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6246 | استمارة التجربة السلوكية — نرمين (The Worry Workbook).pdf | under 30 pages (leaflet/worksheet/article) |
-| 6252 | اضطرابات القلق.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6254 | اضطرابات_القلق_النفسي_لدى_الأطفال.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6255 | اضطرابات_القلق_لدى_الاطفال_في_مرحلة_الطفولة_المتأخرة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6263 | الارشاد_الأسري_و_الخدمات_التي_يقدمها_للأسرة_و_فق_استراتيجيات_الارشاد.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6264 | الارشاد_في_خدمة_الجماعة_واكساب_الفتاة_الجامعية_مهارات_التعامل_الأسري.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6291 | الأسرة المضطربة  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6295 | الأمراض_النفسية_وأثرها_على_السلوك.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6304 | الإرشاد_والعلاج_النفسي_الواقعي_وتطبيقاته_التربوية_في_الأسرة_والمدرسة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6305 | الإرشاد_والعلاج_النفسي_منظور_متکامل_.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6307 | الإسعافات الأوّلية النفسيّة  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6351 | التنشيط السلوكي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6356 | التوحد_والعلاج_بالمساج_لويزا_سيلفا_#rff404_رف_404.epub | not a PDF (epub/other); convert later |
 | 6366 | الحرمان العاطفي داخل الاسرة.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6367 | الحرمان العاطفي والمشكلات.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6371 | الحقيبة التدريبية القبعات الست فى التفكير  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6375 | الخجل راي كروزير.pdf | non-English text |
-| 6390 | الرجال من المريخ والنساء من الزهرة  .pdf | non-English text |
 | 6400 | السيكوسوماتيك العلائقية  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6421 | الصدمات النفسية بين الأجيال  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6427 | الطريقة السهلة للإقلاع عن الإباحية - ملخّص عربي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6438 | العلاج الأسري و الارشاد النفسي .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6440 | العلاج الجماعي  .doc | not a PDF (epub/other); convert later |
-| 6442 | العلاج السردي-1  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6445 | العلاج السلوكي بالغمر Flooding  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6451 | العلاج المعرفي السلوكي المعاصر.pdf | dup of an earlier queue file (same name and size) |
-| 6453 | العلاج المعرفي السلوكي للاكتئاب (1).pdf | under 30 pages (leaflet/worksheet/article) |
 | 6454 | العلاج المعرفي السلوكي للاكتئاب.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6456 | العلاج المعرفي السلوكي للقلق.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6457 | العلاج المعرفي السلوكي م.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6458 | العلاج المعرفي لمرض الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6462 | العلاج النفسي بالقرآن0.pdf | dup of an earlier queue file (same name and size) |
 | 6463 | العلاج النفسي بالموسيقى0.pdf | dup of an earlier queue file (same name and size) |
-| 6466 | العلاج بالتنفيس الانفعالي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6467 | العلاج بالسيكودراما  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6471 | العلاج بخط الزمن  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6476 | العلاج_السلوكي_المعرفي_ببساطة_CBT_د_ماثيو_مكاي.epub | not a PDF (epub/other); convert later |
-| 6491 | الفصام مازن الفقي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6561 | الوظائف المعرفية والسيرورات الذهنية-كاملا  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6562 | الوعي بجروح الطفولة# PDF  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6573 | أدوات العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6578 | أزمة_علم_النفس_المعاصر_جورج_بولتزير.epub | not a PDF (epub/other); convert later |
-| 6601 | أفكارك و مشاعرك  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6624 | إبدأ بأيجاد المعنى.epub | not a PDF (epub/other); convert later |
 | 6631 | إدارة_القلق_والضغوط.pptx | not a PDF (epub/other); convert later |
 | 6642 | إنكار الموت.epub | not a PDF (epub/other); convert later |
-| 6645 | بحث حول الخدمة الاجتماعية عند المسنين  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6646 | بحث شامل حول نموذج العلاج الجماعي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6647 | بحث عن العلاج المعرفي السلوكي.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6649 | برنامج الأنشطة اليومية لمرضى الإدمان - نموذج ماتريكس  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6651 | بطارية 3  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6660 | تشافي الطفل الداخلي وجرح الاب والام  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6673 | تقديم كتاب 3 في 1 CBT DBT ACT  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6675 | تمرين الامتنان ل 28 يوم  .docx | not a PDF (epub/other); convert later |
-| 6686 | جلسة ارشاد نفسي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6693 | حقيبة مهارات التفكير الناق  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 6702 | دراسة عن الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6717 | دليل كتابة الكورس.pdf | under 30 pages (leaflet/worksheet/article) |
 | 6720 | دليل_الأشخاص_شديدي_الحساسية_جوديث_أورلوف.epub | not a PDF (epub/other); convert later |
-| 6733 | ديناميكية_جلسات_العلاج_النفسي_الجماعي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6738 | رسائل الامتنان  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6740 | رؤية_معاصرة_في_الإرشاد_والعلاج_النفسي_النظرية_والتطبيق.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6741 | سجل العلاج النفسي.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6769 | طرق_مساعدة_لاختيار_العلاج_النفسي_غير_الدوائي_في_حالات_الصدمات_النفسية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6771 | طريقك الى التعافي  .doc | not a PDF (epub/other); convert later |
-| 6805 | علم النفس العصبي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6851 | فنيات العلاج السلوكي المعرفي (1).pdf | under 30 pages (leaflet/worksheet/article) |
-| 6901 | كتاب الطفل الذي بداخلك يجب أن يجد منزلا PDF - شتيفاني شتال  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6941 | كتيب المشاعر الأساسية  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6960 | كيفيةعمل (التقرير الاجتماعي ومتابعة الحالة  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6971 | لصوص الصحة النفسية - النبذة  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 6976 | لماذا اخشى ان اقول لك من انا  .pdf | non-English text |
-| 6989 | ما هو الفصام.pdf | under 30 pages (leaflet/worksheet/article) |
-| 6990 | ما هو الفصام؟.docx | not a PDF (epub/other); convert later |
-| 7011 | مجموعات المساندة  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7012 | محاضرات في علم النفس الصحة علم النفس العصبي  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7045 | مقدمة فى العلاج الجمعىl م)  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7046 | مقدمة في علم الأدوية النفسية.pdf | non-English text |
 | 7053 | مقياس السلوك العدواني  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 7054 | مقياس الشخصية النرجسية.pdf | under 30 pages (leaflet/worksheet/article) |
-| 7061 | ملف الكاتب.pdf | under 30 pages (leaflet/worksheet/article) |
-| 7081 | نافذة جوهاري  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7089 | نظرية إدلر في الشخصية  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7091 | نظرية_الإرشاد_والعلاج_النفسي_الوجودي_بالمعنى_–_مقاربة_نفسية_إرشادية.pdf | under 30 pages (leaflet/worksheet/article) |
 | 7117 | ‎⁨الفصام_معلومات_للمرضى_و_عائلاتهم_pdf⁩.pdf | under 30 pages (leaflet/worksheet/article) |
-| 7125 | ⁨العلاج المخطط خطوة بخطوة⁩  .pdf | under 30 pages (leaflet/worksheet/article) |
-| 7153 | ��ورشة الخرائط الذهنية�  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 8003 | 425 Key Terms for AP Psychology Test   .pdf | under 30 pages (leaflet/worksheet/article) |
 | 8015 | Encyclopedia of Educational Theory and Philosophy 1452230897  .pdf | non-psychology / self-help (agent-judged) |
 | 8016 | Encyclopedia of Ethics PDF   .pdf | non-psychology / self-help (agent-judged) |
@@ -4360,381 +4808,485 @@ Single master record of the book-scanning project. Source of truth for status is
 | 8027 | Psychology and Neuroscience Dictionary  .pdf | under 30 pages (leaflet/worksheet/article) |
 | 8030 | Techniques of Psychotherapy  .pdf | dup of an earlier queue file (same name and size) |
 
-### Scanned, no text layer (900)
+### Arabic / non-English (455)
 
 | Order | Book | Note |
 |---|---|---|
-| 2 | 7 شخصيات تسمم حياتكم_أندرو فيولر.pdf | no text layer (scanned); needs OCR first |
-| 13 | اختيارات القياس النفسي_فيليب كازنر_كين راسل.pdf | no text layer (scanned); needs OCR first |
-| 14 | استمتع بقلبك_ياسمين مجاهد.pdf | no text layer (scanned); needs OCR first |
-| 15 | اضطراب السلوك الفوضوي_مجدي محمد الدسوقي.pdf | no text layer (scanned); needs OCR first |
-| 16 | الاستراتيجيات الإرشادية_حلمة موسى.pdf | no text layer (scanned); needs OCR first |
-| 17 | الإرشاد الأسري_عبدالعزيز عبدالله الربيش.pdf | no text layer (scanned); needs OCR first |
-| 18 | الإضرابات اللغوية عند الفصام_بوفلة بوخميس.pdf | no text layer (scanned); needs OCR first |
-| 19 | التخلف الاجتماعي_مصطفى حجازي.pdf | no text layer (scanned); needs OCR first |
-| 20 | التفكير الذي لا يُقهر_ريوهو أوكاوا.pdf | no text layer (scanned); needs OCR first |
-| 21 | التواصل غير اللفظي لغة حيـــاة_مارشال روزنبرج.pdf | no text layer (scanned); needs OCR first |
-| 23 | الذكاء العاطفي_ياسر العيتي.pdf | no text layer (scanned); needs OCR first |
-| 24 | الضغوط والازمات النفسية_فاطمة عبد الرحيم العواسين.pdf | no text layer (scanned); needs OCR first |
-| 25 | الطبيعة البشرية_ألفريد آدلر.pdf | no text layer (scanned); needs OCR first |
-| 26 | العقل الباطن_سيغموند فرويد.pdf | no text layer (scanned); needs OCR first |
-| 27 | العلاج المعرفي السلوكي المعاصر_ريموند أكيـل جـي.pdf | no text layer (scanned); needs OCR first |
-| 28 | العلاج المعرفي_جوديث بـــاك.pdf | no text layer (scanned); needs OCR first |
-| 29 | المشاعر اللافة_إيلى عنايت.pdf | no text layer (scanned); needs OCR first |
-| 30 | الهدوء_سوزان كين.pdf | no text layer (scanned); needs OCR first |
-| 31 | أنا بخير!_ريوهو أوكاوا.pdf | no text layer (scanned); needs OCR first |
-| 32 | أهم 50 كتابًا في علم النفس_توم باتلر-باودن.pdf | no text layer (scanned); needs OCR first |
-| 33 | إرادة المعنى_إميل فرانكل.pdf | no text layer (scanned); needs OCR first |
-| 34 | إستنطق وعيك (2).pdf | no text layer (scanned); needs OCR first |
-| 35 | بناء الاختبارات والمقاييس في علم النفس_سعدية شكرى علي عبد الفتاح.pdf | no text layer (scanned); needs OCR first |
-| 36 | ثقافة الاستهلاك_روبر روزنبلات.pdf | no text layer (scanned); needs OCR first |
-| 37 | دراسات فلسفية_سلامة موسى.pdf | no text layer (scanned); needs OCR first |
-| 39 | سيكولوجية البيئة الأسرية والحياة_سعد عبد الرحمن_سحر فاروق.pdf | no text layer (scanned); needs OCR first |
-| 40 | سيكولوجيتك في الحياة كيف تبنيها؟_ألفرد آدلر.pdf | no text layer (scanned); needs OCR first |
-| 41 | عبودية الكواكب_كارين كينيستون.pdf | no text layer (scanned); needs OCR first |
-| 42 | عقل منفتح على العالم_ستيفن جونسون.pdf | no text layer (scanned); needs OCR first |
-| 43 | علم النفس التطوري_دافيد باس.pdf | no text layer (scanned); needs OCR first |
-| 44 | علم النفس التطوري_ديان إيتشنر_أوسكار زاريت.pdf | no text layer (scanned); needs OCR first |
-| 45 | علم النفس التفاوضي فيه مواجهة الأزمة_رياض نايل العسمي_إيمان مخيمر.pdf | no text layer (scanned); needs OCR first |
-| 46 | فن الحياة البسيطة_شونميو ماسونو.pdf | no text layer (scanned); needs OCR first |
-| 47 | قراءات في علم النفس_عبد الله جاد محمود.pdf | no text layer (scanned); needs OCR first |
-| 48 | قلق اللبيب_آلان دو بوتون.pdf | no text layer (scanned); needs OCR first |
-| 49 | قوة التركيز وتنشيط الذاكرة_مدحت محمد ابو النصر.pdf | no text layer (scanned); needs OCR first |
-| 50 | كيف تستعيد زوجتك قبل فوات الأوان_جاري سمولي_جريج سمولي_دبيورا سمولي.pdf | no text layer (scanned); needs OCR first |
-| 51 | كيف تنجح مع الناس_بول ماكجي.pdf | no text layer (scanned); needs OCR first |
-| 52 | لماذا نحب؟_هيلين فيشر.pdf | no text layer (scanned); needs OCR first |
-| 53 | مبادئ العلاج النفسي واتجاهاته_عائشة عبدالعزيز نحوي.pdf | no text layer (scanned); needs OCR first |
-| 56 | مركز اللذة_مورتن ل. كريستيانسن.pdf | no text layer (scanned); needs OCR first |
-| 57 | مصــار الأســرة_عبد الكريم بكار.pdf | no text layer (scanned); needs OCR first |
-| 58 | معنى الحياة_ألفريد آدر.pdf | no text layer (scanned); needs OCR first |
-| 59 | مقاييس الدافعية_وليام ميبل_ستيفن رونيك.pdf | no text layer (scanned); needs OCR first |
-| 60 | مقياس اللامبالاة الانفعالية_مجدي محمد الدسوقي.pdf | no text layer (scanned); needs OCR first |
-| 61 | مناهج البحث في العلوم التربوية والنفسية والاجتماعية_زكريا أحمد الشربيني_يسيرة صادق_محمد سامي محمد الأخضر_السيد خليل محمد.pdf | no text layer (scanned); needs OCR first |
-| 97 | اخلع رداء التوتر لـ لويس ليفي_لويس ليفي.pdf | no text layer (scanned); needs OCR first |
-| 98 | اضطراب العناد المتحدي (2).pdf | no text layer (scanned); needs OCR first |
-| 99 | اضطراب الهلع و ثورة العلاج المعرفي (2).pdf | no text layer (scanned); needs OCR first |
-| 102 | اضطرابات الهوية الجنسية (2).pdf | no text layer (scanned); needs OCR first |
-| 104 | الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2).pdf | no text layer (scanned); needs OCR first |
-| 105 | الأيقونولوجيا الصورة والنص والأيديولوجيا ، و ج ت ميتشل (2).pdf | no text layer (scanned); needs OCR first |
-| 110 | الجسد لاينسي دور الدماغ والعقل والجسد في التعافي من الصدمات (2).pdf | no text layer (scanned); needs OCR first |
-| 111 | الحياة النفسية تحليل علمي لشخصية الفرد_ألفرد أدلر.pdf | no text layer (scanned); needs OCR first |
-| 113 | السعادة الحقيقية_مارتن سليجمان.pdf | no text layer (scanned); needs OCR first |
-| 114 | السلوك الاجتماعي الاتجاه السلوكي في نظرية علم الاجتماع (2).pdf | no text layer (scanned); needs OCR first |
-| 116 | العلاج المعرفى السلوكى 100 نقطة اساسية وتكنيك[Fatma] (2).pdf | no text layer (scanned); needs OCR first |
-| 118 | العلاج-النفسي-التدعيمي (2).pdf | no text layer (scanned); needs OCR first |
-| 119 | الغباء البشري_كارلو شيبولا.pdf | no text layer (scanned); needs OCR first |
-| 120 | الفحص+النفسي (2).pdf | no text layer (scanned); needs OCR first |
-| 121 | الفيزياء النفسية للتفاوض_د. محمد حامد.pdf | no text layer (scanned); needs OCR first |
-| 127 | أسباب وأشخاص لـ ديريك بارفيت_ديريك بارفيت.pdf | no text layer (scanned); needs OCR first |
-| 129 | إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf | no text layer (scanned); needs OCR first |
-| 131 | تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf | no text layer (scanned); needs OCR first |
-| 133 | دلبل المقاييس والاختبارات النفسية (2).pdf | no text layer (scanned); needs OCR first |
-| 135 | دليل-مقياس-التكيف-اﻻجتماعي (2).pdf | no text layer (scanned); needs OCR first |
-| 136 | سمات الشخصية (2).pdf | no text layer (scanned); needs OCR first |
-| 137 | عادات العقل و الفاعلية الذاتية (2).pdf | no text layer (scanned); needs OCR first |
-| 139 | علاج_الادمان_على_الاباحية_مجموعة_مؤلفين.pdf | no text layer (scanned); needs OCR first |
-| 140 | علم النفس الديني_سيرل برت.pdf | no text layer (scanned); needs OCR first |
-| 141 | فن الارشاد النفسي السريري_روندا بايرن.pdf | no text layer (scanned); needs OCR first |
-| 142 | لا أستطيع التوقف عن التفكير_نانسي كوليير.pdf | no text layer (scanned); needs OCR first |
-| 143 | للتخلص من الإكتئاب_جيسي رايت.pdf | no text layer (scanned); needs OCR first |
-| 152 | مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني.pdf | no text layer (scanned); needs OCR first |
-| 153 | مقياس الشخصية النرجسية (2).pdf | no text layer (scanned); needs OCR first |
-| 154 | مقياس العلاقة بين الأزواج.pdf (2).pdf | no text layer (scanned); needs OCR first |
-| 155 | ميادين علم النفس - ج ب جليفورد (المجلد 1)_ج ب جليفورد.pdf | no text layer (scanned); needs OCR first |
-| 156 | ميادين علم النفس - ج ب جليفورد (المجلد 2)_ج ب جليفورد.pdf | no text layer (scanned); needs OCR first |
-| 157 | نظريات الشخصية_لندزي.pdf | no text layer (scanned); needs OCR first |
-| 158 | 100 طريقة للسعادة - دليل للأشخاص المشغولين_تيموثي جيه. شارب.pdf | no text layer (scanned); needs OCR first |
-| 159 | 50 حالة نفسية_محمد بن عبدالله الصغير.pdf | no text layer (scanned); needs OCR first |
-| 161 | الحزن الخبيث - تشريح الاكتئاب_لويس وولبرت.pdf | no text layer (scanned); needs OCR first |
-| 165 | بطارية مودزلي لاضطراب الوسواس القهري ([MOCI])_راخمان_هودجسون.pdf | no text layer (scanned); needs OCR first |
-| 166 | تحسين التفكير بطريقة القبعات الست_إدوارد دوبونو.pdf | no text layer (scanned); needs OCR first |
-| 167 | تشريح التدميرية البشرية - الجزء الأول_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 168 | تطوير مقياس الثقة بالنفس_أحمد فوامه_عدنان الفرح.pdf | no text layer (scanned); needs OCR first |
-| 169 | تعديل السلوك البشري_هارولد ريجنالد بيتنش.pdf | no text layer (scanned); needs OCR first |
-| 170 | تقنيات العلاج والتحليل النفسي_شيراز محمد خضر.pdf | no text layer (scanned); needs OCR first |
-| 172 | ثورة الأمل_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 173 | جسمك يتذكر كل شيء_بيسيل فان دير كولك.pdf | no text layer (scanned); needs OCR first |
-| 174 | جسمك يتكلم، اسمعه!_ديب شابيرو.pdf | no text layer (scanned); needs OCR first |
-| 176 | جودة الحياة (2).pdf | no text layer (scanned); needs OCR first |
-| 177 | جودة الحياة بالتجمعات الحضرية (2).pdf | no text layer (scanned); needs OCR first |
-| 179 | حاول أن تروضني! - برنامج ثوري لتربية طفلك العنيد_راي ليفي_بيل أوهانلون_نوريس جود.pdf | no text layer (scanned); needs OCR first |
-| 180 | حب الحياة_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 181 | حوار مع رجل الكهف في اضطرابات الشخصية_دايفيد كيهفن.pdf | no text layer (scanned); needs OCR first |
-| 184 | دستور لتغيير حياتك يصنع معجزات!_د. ستيوارت.pdf | no text layer (scanned); needs OCR first |
-| 195 | رأسي يتصدع - سيكولوجية الملل_جيمس دانكبرت_جون د. إيبستود.pdf | no text layer (scanned); needs OCR first |
-| 198 | سيكولوجية الرحيل_ديمون زهاريادس.pdf | no text layer (scanned); needs OCR first |
-| 199 | صفحة العلاج المعرفي السلوكي (2).pdf | no text layer (scanned); needs OCR first |
-| 200 | عبادة المشاعر_ميشيل لكروا.pdf | no text layer (scanned); needs OCR first |
-| 203 | علم النفس التجريبي_علي عودة محمد.pdf | no text layer (scanned); needs OCR first |
-| 204 | علم النفس العيادي_محمود ياسين.pdf | no text layer (scanned); needs OCR first |
-| 205 | علم النفس اللوني - الرمزية اللونية_جمعه دراز.pdf | no text layer (scanned); needs OCR first |
-| 206 | علم النفس المرضي والعلاج النفسي (2).pdf | no text layer (scanned); needs OCR first |
-| 207 | عن العصيان_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 209 | غذاء الدماغ_ليزا موسكوني.pdf | no text layer (scanned); needs OCR first |
-| 213 | فكر كأنك طبيب نفسي_باتريك كينغ.pdf | no text layer (scanned); needs OCR first |
-| 215 | فن العيش الصحي المديد_بيتر أكست.pdf | no text layer (scanned); needs OCR first |
-| 217 | فنيات وأساليب العملية الإرشادية_عبد الرحمن محمصاني.pdf | no text layer (scanned); needs OCR first |
-| 218 | قائمة ميكانيزمات الدفاع_إبليفيتش_جليزر.pdf | no text layer (scanned); needs OCR first |
-| 219 | قياس الشخصية_محمد شحادة ربيع.pdf | no text layer (scanned); needs OCR first |
-| 221 | كينونة الإنسان_إيريش فروم.pdf | no text layer (scanned); needs OCR first |
-| 223 | لماذا الجنس للمتعة_جاريد دايموند.pdf | no text layer (scanned); needs OCR first |
-| 224 | ما وراء الأوهام_إيريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 225 | ماذا سيخسر العالم بموتك؟_سالم بن حليس اليافعي.pdf | no text layer (scanned); needs OCR first |
-| 226 | مباريات سيكولوجية_عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 228 | مجتمع الاحتراق النفسي_بيونغ-شول هان.pdf | no text layer (scanned); needs OCR first |
-| 229 | محاط بالحمقى - الأنماط الأربعة للسلوك البشري_توماس إريكسون.pdf | no text layer (scanned); needs OCR first |
-| 230 | محاط بالمرضى النفسيين_توماس إريكسون.pdf | no text layer (scanned); needs OCR first |
-| 233 | مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي_دينية ه. بارلو.pdf | no text layer (scanned); needs OCR first |
-| 234 | مفهوم الإنسان عند ماركس_إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 235 | مقاييس اضطرابات النوم_طارق أحمد السيد دويدار_ألفت حسين فهمي يكن.pdf | no text layer (scanned); needs OCR first |
-| 237 | مقاييس الشخصية - الجزء الثاني (2).pdf | no text layer (scanned); needs OCR first |
-| 241 | مقياس الاحتراق النفسي المهني - كراسة الإجابة_فريق عبد القادر محمد_السيد محمد راغب.pdf | no text layer (scanned); needs OCR first |
+| 14 | استمتع بقلبك_ياسمين مجاهد.pdf | Arabic pass: skipped, Islamic spiritual self-help (religion), not psychology |
+| 20 | التفكير الذي لا يُقهر_ريوهو أوكاوا.pdf | Arabic pass: skipped, Happy Science spiritual self-help (religion), not psychology |
+| 31 | أنا بخير!_ريوهو أوكاوا.pdf | Arabic pass: skipped, Ryuho Okawa spiritual self-help, not psychology |
+| 34 | إستنطق وعيك (2).pdf | Arabic pass: skipped, Dorothea Brande Wake Up and Live, popular success self-help, no psychology terms |
+| 36 | ثقافة الاستهلاك_روبر روزنبلات.pdf | Arabic pass: skipped, consumer culture / sociology essays, not psychology |
+| 37 | دراسات فلسفية_سلامة موسى.pdf | Arabic pass: skipped, general essays (Salama Moussa), no headword/glossary source; Freudian concepts already in log |
+| 41 | عبودية الكواكب_كارين كينيستون.pdf | Arabic pass: skipped, feng shui decluttering, not psychology |
+| 46 | فن الحياة البسيطة_شونميو ماسونو.pdf | Arabic pass: skipped, Zen simple-living habits, not psychology |
+| 48 | قلق اللبيب_آلان دو بوتون.pdf | Arabic pass: skipped, philosophy/sociology popular book (Status Anxiety); concept already in Atlas |
+| 51 | كيف تنجح مع الناس_بول ماكجي.pdf | Arabic pass: skipped, general self-help/business motivation, not psychology reference |
+| 57 | مصــار الأســرة_عبد الكريم بكار.pdf | Arabic pass: skipped, Islamic family guidance / parenting essay, not psychology reference |
+| 61 | مناهج البحث في العلوم التربوية والنفسية والاجتماعية_زكريا أحمد الشربيني_يسيرة صادق_محمد سامي محمد الأخضر_السيد خليل محمد.pdf | Arabic pass: research methods textbook (historical method, SWOT, publishing ethics), no psychology terms |
+| 97 | اخلع رداء التوتر لـ لويس ليفي_لويس ليفي.pdf | Arabic pass: popular stress/lifestyle self-help (sugar, caffeine), not psychology reference |
+| 105 | الأيقونولوجيا الصورة والنص والأيديولوجيا ، و ج ت ميتشل (2).pdf | Arabic pass: iconology / image theory (Mitchell), not psychology |
+| 114 | السلوك الاجتماعي الاتجاه السلوكي في نظرية علم الاجتماع (2).pdf | Arabic pass: skipped - sociology (Simmel/Homans), not psychology |
+| 119 | الغباء البشري_كارلو شيبولا.pdf | Arabic pass: skipped - Cipolla essay on human stupidity, not psychology |
+| 121 | الفيزياء النفسية للتفاوض_د. محمد حامد.pdf | Arabic pass: skipped - negotiation/management book |
+| 127 | أسباب وأشخاص لـ ديريك بارفيت_ديريك بارفيت.pdf | Arabic pass: skipped - philosophy (Parfit, Reasons and Persons) |
+| 129 | إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf | Arabic pass: skipped - popular marital advice, no named psychology terms |
+| 154 | مقياس العلاقة بين الأزواج.pdf (2).pdf | Arabic pass: item booklet of one scale, scale already in master (Partner Relationship / spouse relation scale) |
+| 164 | إستراتيجية المحيط الأزرق - كيف تخلق مساحة سوقية لا نزاع عليها وتجعل المنافسة عديمة الأهمية_دبليو. تشان كيم_رينيه موبورن.pdf | Arabic pass: not psychology (business strategy, Blue Ocean) |
+| 168 | تطوير مقياس الثقة بالنفس_أحمد فوامه_عدنان الفرح.pdf | Arabic pass: self-confidence scale development article; all named items already in master |
+| 172 | ثورة الأمل_إريك فروم.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 173 | جسمك يتذكر كل شيء_بيسيل فان دير كولك.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 174 | جسمك يتكلم، اسمعه!_ديب شابيرو.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 176 | جودة الحياة (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 177 | جودة الحياة بالتجمعات الحضرية (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 178 | جودة الحياة وعلاقتها بمركز الضبط النفسي - 2016.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 179 | حاول أن تروضني! - برنامج ثوري لتربية طفلك العنيد_راي ليفي_بيل أوهانلون_نوريس جود.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 181 | حوار مع رجل الكهف في اضطرابات الشخصية_دايفيد كيهفن.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 182 | حياة بدون قلق_ريوهو أوكاوا.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 184 | دستور لتغيير حياتك يصنع معجزات!_د. ستيوارت.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 185 | دليل الإرشاد الجنسي_موسى نجاتي موسى.pdf | Arabic pass: sexual-health leaflet for immigrants (contraception, anatomy, residency paperwork), not psychology |
+| 187 | دليل المربية في تصميم برامج علاجية_أحمد بن محمد دمّاح.pdf | Arabic pass: remedial teaching manual for weak primary pupils, not psychology |
+| 198 | سيكولوجية الرحيل_ديمون زهاريادس.pdf | Arabic pass: productivity self-help (Art of Letting Go), no clinical glossary |
+| 200 | عبادة المشاعر_ميشيل لكروا.pdf | Arabic pass: cultural essay on public emotion, no psychology glossary or named clinical terms |
+| 209 | غذاء الدماغ_ليزا موسكوني.pdf | Arabic pass: brain nutrition, not psychology |
+| 212 | فعالية بعض فنيات العلاج المعرفي السلوكي - إعادة البناء المعرفي (2).pdf | Arabic pass: social anxiety CBT study; all terms already in master |
+| 215 | فن العيش الصحي المديد_بيتر أكست.pdf | Arabic pass: longevity and public health, not psychology |
+| 225 | ماذا سيخسر العالم بموتك؟_سالم بن حليس اليافعي.pdf | Arabic pass; Motivational life-success and leadership manual; outside psychology/counselling scope |
+| 234 | مفهوم الإنسان عند ماركس_إريك فروم.pdf | Arabic pass; Marxist philosophy and political thought; outside psychology/counselling scope |
+| 238 | مقاييس فى الموارد البشرية - 2022 (2).pdf | Arabic pass: HR metrics, not psychology |
+| 255 | ملزمة المراجعة النهائية - [my version]_[LAZER].pdf | Arabic pass: exam true/false review sheet, no terms |
+| 260 | من أنت - اضبط سلوكك_محمد متولي.pdf | Arabic pass; Management and human-resource development booklet; outside requested psychology scope. Source: supplied OCR; PDF page numbering. |
+| 262 | مهارات إدارة السلوك الإنساني_محمد عبد الفتاح حسن هلال.pdf | Arabic pass; Management and human-resource performance training; outside requested psychology scope. Source: supplied OCR; PDF page numbering. |
+| 265 | نظريات اتخاذ القرارات - منهج كمي_مفيد عبد الحسين الفضل.pdf | Arabic pass; Quantitative managerial decision-making and operations research; outside requested psychology scope. Source: supplied OCR; PDF page numbering. |
+| 318 | mmpi mqdm l - Ahmad Alshayea (2).pdf | Arabic text; needs a separate Arabic pass (MMPI lecture notes, Ahmad Alshayea, 30 pp). |
+| 364 | اختفاء الذات عن نفسها ، دافيد لوبروتون - [AHMD] (2).pdf | Arabic pass: social anthropology of self-erasure, not a psychology term source |
+| 382 | الاكتئاب المرض والعلاج لطفي الشربيني (2).pdf | Arabic pass. Duplicate of order 381: same book, ISBN 977-03-0886-2, Lotfi El-Sherbiny. |
+| 383 | الاكتئاب1 - 2020.pdf | Arabic pass: skipped: 9-page front matter only (preface, no terms) |
+| 391 | التربية الجنسية للأبناء.[Fatma.Aimh]# (2).pdf | Arabic pass. Islamic sex-education parenting booklet, not a psychology term source. |
+| 396 | الحب والكراهية - أحمد فؤاد الأهواني (2).pdf | Arabic pass: philosophical essay on love; generic life-stage chapters, no glossary |
+| 402 | الذكاء العاطفي عند المراة [Ahmed.aimh] (2).pdf | Arabic pass: popular self-help on women's emotional intelligence; generic chapter titles |
+| 405 | الشائعات والحرب النفسية صلاح محمد عبد الحميد.[Fatma.Aimh]# - [HazemAbbas] (2).pdf | Arabic pass: rumors and psychological warfare; media/politics, not clinical psychology |
+| 436 | القاعدة الأولى لا تتقيد بالقواعد ماركوس باكينغهام كيرت كوفمان - ماركوس باكينغهام (2).pdf | Arabic pass; skipped management / employee performance book, outside psychology scope |
+| 445 | المناعة الفكرية ـ د عبد الكريم بكار (2).pdf | Arabic pass; skipped: religious/cultural reform essays from Islam Today, not a psychology or counseling book. |
+| 450 | الوقاية والعلاج المبكر من الاكتئاب - [the Publisher] (2).pdf | Arabic pass; skipped: English-only Prevention and Early Treatment of Depression Through the Life Course (Springer 2023); Arabic filename is misleading; route to English scan. |
+| 453 | أثار الصدمة النفسية لدى المرأة المعنفة المطلقة (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 456 | أربعة آلاف أسبوع ، بوركمان - [AHMD] (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 457 | أزمة التحليل النفسي _ اريك فروم.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 458 | أزمة الهويـات - كلود دوبار (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 459 | إدارة وقتنا المحدود في الحياة (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 461 | إريك فروم الانسان بين الجوهر والمظهر - [NCCAL-Kuwait] - 1989.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 462 | إريك فروم، فن الإصغاء (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 464 | برنامج معرفي سلوكي لتحسين المهارات الاجتماعية وخفض سلوكيات العزلة - 2018.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 465 | برنامج معرفي سلوكي لتخفيف الوسواس القهري رسالة ماجستير - [ALI SAHIUNY] - 2019.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 470 | تأثير تطبيق التيك توك علي الثقافة الجنسية لدي المراهقين - الطالب نورهان رأفت أحمد - 2022.pdf | Arabic pass: duplicate of order 469 (same TikTok thesis title) |
+| 644 | ١ٜششب ١ُٝٓتٚ بٜسذت ٟساشتطاٚ َٞلاطإ داصتقا راتطأ ١ٝبشعيا ٍاُعلأا ٠سادإ ١ٝعجم ٛضع_[Mohammed].pdf | Arabic pass: workplace job-satisfaction and stress manual, not clinical or educational psychology |
+| 653 | 100 طريقة لتحفيز نفسك (2).pdf | Arabic pass: popular motivation self-help, not a psychology term source |
+| 674 | الجداول ونتائج الدراسة.pdf | Arabic pass: skipped, statistical result tables of a field study, no psychology terms |
+| 678 | السيرة الذاتية للمتحدثين.pdf | Arabic pass: skipped, not psychology (speaker bios, economic center) |
+| 695 | الكل يكذب البيانات الضخمة ؛ والبيانات الحديثة وقدرة الإنترنت على اكتشاف الخفايا - سيث ستيفنز-ديفيدويتز.pdf | Arabic pass: big-data book, not psychology |
+| 698 | المهارات في أخذ القصة السريرية و الفحص السريري - روندا بايرن (2).pdf | Arabic pass: clinical medicine skills, not psychology |
+| 706 | أساليب العصف الذهني حسين محمد حسنين (2).pdf | Arabic pass: trainer manual on brainstorming for managers, not psychology |
+| 709 | تأثير تطبيق (التيك توك) على الثقافة الجنسية لدى المراهقين.pdf | Arabic pass: duplicate of order 710 (same TikTok thesis) |
+| 713 | تعلم القراءة السريعة خلال 10 أيام - روندا بايرن (2).pdf | Arabic pass: speed-reading skills book, not psychology |
+| 721 | دموع شركات اليوني كورن (الشركات الناشئة) - جيمي برايد.pdf | Arabic pass: startup-business book (Unicorn Tears), not psychology |
+| 723 | شوربة دجاج للروح قل وداعا للتوتر (2).pdf | Arabic pass: Chicken Soup health anthology, not a psychology reference |
+| 732 | فقط اسأل الأسئلة المناسبة (2).pdf | Arabic pass: skipped, career coaching on asking questions, not psychology |
+| 733 | فن السؤال - تيري فادم (2).pdf | Arabic pass: skipped, management book on questioning skills, not psychology |
+| 734 | قائد الـ 360 درجة - ماكسويل,جون سي..pdf | Arabic pass: skipped, leadership/management (360 Degree Leader), not psychology |
+| 735 | قواعد الحب (2).pdf | Arabic pass: skipped, popular love-aphorism book, no named psych constructs |
+| 736 | قواعد الحياة ـ - ريتشارد تمبلر (2).pdf | Arabic pass: skipped, general life-rules self-help, not psychology |
+| 737 | قواعد العمل ل ريتشارد (2).pdf | Arabic pass: skipped, workplace success rules (management), not psychology |
+| 738 | قوة إتخاذ القرار (2).pdf | Arabic pass: skipped, New Thought / spiritual success (Barker), not psychology |
+| 739 | كتاب اصنع وقتا أكثر من المتاح جايك ناب وجون زيراتسكي.pdf | Arabic pass: skipped, productivity (Make Time), not psychology |
+| 740 | كتاب الانضباط الذاتي عبد الكريم بكار.pdf | Arabic pass: skipped, Islamic ethics on self-discipline (religion), not psychology |
+| 741 | كتاب التوازن أساس الحياة الطيبة عبد الكريم بكار.pdf | Arabic pass: skipped, Islamic ethics on life balance (religion), not psychology |
+| 750 | كتاب العمل مع العدو مايك ليبلينج.pdf | Arabic pass; skipped: workplace management/business advice; title, index and back cover confirm scope |
+| 755 | كتاب امرأة عاجزة عن الحب (1).pdf | Arabic pass; Literary short-story collection; contents are story titles, not psychology reference entries; existing partial OCR only; no extra OCR; PDF page references |
+| 759 | كتاب إعادة ضبط شغفك بدر التميمي.pdf | Arabic pass; Career/travel memoir and general personal-development advice; outside psychology scope; existing partial OCR only; no extra OCR; PDF page references |
+| 767 | كتاب قلق الأسئلة عبد الله بن صلاح الشهري.pdf | Arabic pass. Islamic youth Q&A (religiosity, university, fame), not psychology. |
+| 776 | كيف تنقذ علاقتك الزوجية من الانهيار (2).pdf | Arabic pass. Marriage-rescue advice; author rejects psychological terms. |
+| 777 | كيف ينتشر السلوك ديمون سنتولا الصفاة.pdf | Arabic pass. How Behavior Spreads: network science, not psychology. |
+| 779 | مبادئ الفلسفة 101 بول كلينمان - (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 781 | مبدأ القيادة الاكتر فعالية في العالم (2).pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 786 | مصيدة التشتت - ahmad ramhi.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 2011 | اعادة الهيكلة المعرفية - [Vol 6].pdf | Arabic pass; duplicate of 2012/2013 content (identical to 2012; subset of 2013) |
+| 2012 | اعادة الهيكلة المعرفية.pdf | Arabic pass; duplicate of 2011 (identical file); subset of 2013 |
+| 2014 | اعادة هيكلة البناء المعرفي.pdf | Arabic pass; duplicate of 2013 (identical file) |
+| 2026 | الألعاب التدريبية - مجموعة جيدة من الألعاب.pdf | Arabic pass; not psychology: management training games |
+| 2038 | الصحة النفسية للطفل.pdf | Arabic pass. Not clinical psychology: Islamic creed and Ibn al-Jawzi on the soul. |
+| 2061 | أخطاء شائعة في التعامل مع المراهقين.pdf | Arabic pass. Religious parenting advice on adolescents, not a psychology source. |
+| 2081 | علم نفس الذكاء.pdf | Arabic pass; identical title and OCR text to order 2080; duplicate edition/copy skipped. |
+| 2101 | هيكلة المعتقدات الاساسية.pdf | Arabic pass: duplicate of 2100 (identical text) |
+| 2136 | الارشاد الجامعى0.pdf | Arabic pass: duplicate of 2135 (same title, 117 pages) |
+| 2139 | الارشاد0.pdf | Arabic pass: duplicate of 2138 (same title, 170 pages) |
+| 2140 | الاسلام فوبيا0 - 2010.pdf | Arabic pass: not psychology; Islamophobia and Western media (ابن سعيد) |
+| 2141 | الاسلام فوبيا0.pdf | Arabic pass: duplicate of 2140; not psychology |
+| 2150 | التخطيط للعلاج النفسي0.pdf | Arabic pass: duplicate of 2149 (same title, 440 pages) |
+| 2154 | التعلم المعرفى0.pdf | Arabic text; needs a separate Arabic pass |
+| 2166 | الضغوط النفسية القاتل الخفى0.pdf | Arabic text; needs a separate Arabic pass |
+| 2168 | الطب النفسي من الحالة إلى العلاج0.pdf | Arabic pass. Duplicate of order 2167 (same title and page count). |
+| 2170 | العلاج النفسى0.pdf | Arabic pass. Duplicate of order 2169 (same title and page count). |
+| 2171 | العلاج النفسي بالقرآن0 - 2000.pdf | Arabic pass: religious treatise (psychotherapy in the Quran), not a psychology reference |
+| 2172 | العلاج النفسي بالقرآن0.pdf | Arabic pass: duplicate of 2171 |
+| 2174 | العلاج النفسي بالموسيقى0.pdf | Arabic text; needs a separate Arabic pass |
+| 2178 | العملى لتدريب عالدليل0.pdf | Arabic text; needs a separate Arabic pass |
+| 2182 | النظرية البنائية0.pdf | Arabic pass: duplicate of 2181 |
+| 2186 | تطبيقات العلاج النفسي0.pdf | Arabic pass: duplicate of 2185 |
+| 2192 | دمج مهارات التفكير في تدريس العقيدة الإسلامية.pdf | Arabic pass: teaching Islamic creed, not psychology |
+| 2196 | علم النفس العلاجى0.pdf | Arabic pass: duplicate of order 2195 (same OCR) |
+| 2200 | كيف تنجو من الضغوط.pdf | Arabic pass: duplicate of order 2199 (same OCR) |
+| 2204 | مبادئ العلاج النفسي0.pdf | Arabic pass: duplicate of order 2203 (same OCR) |
+| 2207 | مهارات الاتصال0 (2).pdf | Arabic pass: workplace communication manual, not psychology |
+| 2208 | مهارات الاتصال0.pdf | Arabic text; needs a separate Arabic pass |
+| 2210 | نظريات التعلم والتعلم0.pdf | Arabic text; needs a separate Arabic pass |
+| 2212 | نظريات التعلم0.pdf | Arabic pass: Duplicate of order 2211: same title, author, page count and identical OCR text |
+| 2214 | نظريات العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
+| 2218 | مقياس السلوك العدواني مع مفتاح التصحيح.zip | Arabic pass: teacher rating form; scale already in master (dup) |
+| 2221 | مقياس كيف تحديد تخصصك الجامعي _.zip | Arabic pass: career-choice questionnaire, not psychology terms |
+| 2222 | 5.pdf | Arabic pass: duplicate of 2215 (identical text) |
+| 2231 | تصنيف المراحل العمرية.pdf | Arabic pass: Primarily Quran/Hadith exegesis and religious age classification; no psychology instrument or distinct eligible heading |
+| 2334 | 2025__Arabic__CamScanner ٠٦-١٦-٢٠٢٣ ٢٣.١٤(1)_CamScanner.pdf | Arabic pass; Thoughts Are Things: New Thought metaphysical spirituality, outside psychology scope |
+| 2339 | 2025__Arabic__CamScanner ١٥-١٢-٢٠٢٣ ٠٢.٠٧_CamScanner.pdf | Arabic pass; Love Your Life, Not Theirs: personal finance and budgeting, outside psychology scope |
+| 2341 | 2025__Arabic__CamScanner ١٧-٠٢-٢٠٢٤ ٠٩.٠١_CamScanner.pdf | Arabic pass: inspirational story anthology (Art of Letting Go); no glossary or named psych terms |
+| 2342 | 2025__Arabic__CamScanner ٢٩-٠٦-٢٠٢٤ ٠٧.٤٠_CamScanner.pdf | Arabic pass: philosophy (Lenoir, Philosophie du desir), not psychology |
+| 2344 | 2025__Arabic__كيف أنظم حياتي-ضَــاد_CamScanner.pdf | Arabic pass: life-organization manual (Griffey), not psychology |
+| 2350 | generic__Generic 7__Full page photo print_Administrator.pdf | Arabic text; needs a separate Arabic pass |
+| 2352 | generic__Generic 7__ابقى قويا 365 يوم في السنة -ديمي لوفاتو_CamScanner.pdf | Arabic pass: celebrity daily notes (Demi Lovato), not a psychology text |
+| 2355 | generic__Generic 7__مستند جديد ٢٠١٩-٠٢-٠٥ ١٧.٣٣.٢٣_CamScanner.pdf | Arabic pass: homeopathy/psychosomatic disease catalog (Sinelnikov), not a psychology reference |
+| 2357 | generic__Generic 9__1. Baskı- İstanbul.pdf | Arabic text; needs a separate Arabic pass |
+| 2358 | generic__Generic 9__2_b.pdf | Arabic text; needs a separate Arabic pass |
+| 2364 | generic__Generic 9__Full page fax print_GrafxLand.pdf | Arabic text; needs a separate Arabic pass |
+| 2365 | generic__Generic 9__انفعالات -اوشو_CamScanner.pdf | Arabic pass: Osho spiritual talks on emotion, not clinical psychology |
+| 2369 | generic__Generic 9__مستند جديد ٠٥-١٦-٢٠٢٠ ٠١.٠٩.٢٥_CamScanner.pdf | Arabic pass: numbered life-advice aphorisms (Physics of Happiness), no psych terms |
+| 2371 | untouched__Gottman__Farida 24-7.txt | Arabic pass: therapy session transcript, no term source |
+| 2372 | untouched__Gottman__Farida 31-7.txt | Arabic pass: therapy session transcript, no term source |
+| 2373 | untouched__Gottman__Farida 9-2.txt | Arabic pass: therapy session transcript, no term source |
+| 2374 | untouched__anger manegment__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual [FileCR]__Auslogics Disk Defrag Ultimate 4.12.0.2 Multilingual__Generic Hook__Changelog.txt | Arabic pass: software changelog, not psychology |
+| 2378 | generic__Generic 5__Microsoft Word - 05.doc_مركز دراسات الموصل.pdf | Arabic pass: sociology study on early marriage and social development, not psychology |
+| 2383 | generic__Generic 6__Microsoft Word - 4.doc_E3DFC920C7E1E3DFD1E3C9.pdf | Arabic text; needs a separate Arabic pass |
+| 2384 | generic__Generic 6__Microsoft Word - 6314.doc.pdf | Arabic text; needs a separate Arabic pass |
+| 2391 | generic__Generic 7__Microsoft Word - 8_rahmouni.pdf | Arabic text; needs a separate Arabic pass |
+| 2392 | generic__Generic 7__Microsoft Word - A_Anas.pdf | Arabic text; needs a separate Arabic pass |
+| 2394 | generic__Generic 7__Microsoft Word - ÇáäÓÎÉ ÇáßÇãáÉÇÇ.doc_ÝÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÇÑÓ.pdf | Arabic text; needs a separate Arabic pass |
+| 2402 | generic__Generic 7__Microsoft Word - Th.se_nassou.pdf | Arabic text; needs a separate Arabic pass |
+| 2404 | generic__Generic 7__Microsoft Word - ham_pc.pdf | Arabic text; needs a separate Arabic pass |
+| 2406 | generic__Generic 7__Microsoft Word - ƒU~1.DOC_حسان عربادي عبد الغني مغربي.pdf | Arabic pass: cultural-sociology MA thesis on family violence (Baraki); not a psychology source |
+| 2408 | generic__Generic 7__Microsoft Word - آمال جودة..doc_akallah.pdf | Arabic pass: loneliness and self-concept study; Arabic text lost in OCR, remaining English terms all duplicates |
+| 2411 | generic__Generic 7__Microsoft Word - مذكرة جاهزة_قيدوم فــــلة بوخنوفة عبد الوهــاب.pdf | Arabic pass: master's thesis in media and strategic communication, not psychology |
+| 2414 | generic__Generic 8__Microsoft Word - MD-Ershad.doc_ga.pdf | Arabic text; needs a separate Arabic pass |
+| 2416 | generic__Generic 9__Microsoft Word - '3'DJ( 'D9D', 'DFA3J_Badeea75.pdf | Arabic text; needs a separate Arabic pass |
+| 2417 | generic__Generic 9__Microsoft Word - ..... .....1_AYAD.pdf | Arabic text; needs a separate Arabic pass |
+| 2421 | generic__Generic 9__Microsoft Word - 3_80.doc_genius.pdf | Arabic text; needs a separate Arabic pass |
+| 2430 | generic__Generic 9__Microsoft Word - ãÍæ ÇáÃãíÉ ÇáÊÑÈæíÉ.doc_Abu Mennat Allah.pdf | Arabic text; needs a separate Arabic pass |
+| 2431 | generic__Generic 9__Microsoft Word - memoire naima_sybaspace.pdf | Arabic text; needs a separate Arabic pass |
+| 2433 | generic__Generic 9__Microsoft Word - البحث السادس_za.pdf | Arabic pass: early marriage and aspiration level, home economics/social study, not psychology |
+| 2434 | generic__Generic 9__Microsoft Word - البحث كامل1.doc_afreema.pdf | Arabic pass: human-resource and organizational-performance thesis, not psychology; OCR of the title pages is mostly unreadable |
+| 2439 | generic__Generic 9__Microsoft.pdf | Arabic text; needs a separate Arabic pass |
+| 2444 | 1555965996969_Anchor Videos April Look and Feel.pptx | Arabic pass: video production brief, not psychology |
+| 2458 | 75091-Capture.png | Arabic pass: education statistics table, not psychology |
+| 2461 | Ancient-Grain-Bible-2.png | Arabic pass: cooking guide image, not psychology |
+| 2464 | Capture.JPG | Arabic pass: skipped, course assignment screenshot, not psychology |
+| 2471 | Skittles Script .pptx | Arabic pass: skipped, marketing pptx, not psychology |
+| 2473 | Spring offer weddings.jpg | Arabic pass: skipped, wedding film price list |
+| 2475 | Subtitles- updated HATS.docx | Arabic pass: skipped, video subtitle edit notes |
+| 2477 | Tender No. 33-2022 CO Drama movie Final.doc | Arabic pass: skipped, FGM drama film tender (NGO procurement), not psychology |
+| 2487 | facebook_1673447578347_7018947871654966909.jpg | Arabic pass: skipped, beach sign photo |
+| 2489 | hager hesham CV.jpg | Arabic pass: skipped, personal CV |
+| 2497 | loupedeckpage.tpz.zip | Arabic pass: skipped, software icon pack zip |
+| 2498 | main-qimg-0bb806ded051fd4a4f9598ca2c6b4b1f.png | Arabic pass: skipped, Instagram survey infographic |
+| 2506 | resolve-connector-0.3.0.zip | Arabic pass: skipped, video plugin zip README |
+| 2525 | 2023__2023-3__business psychology certificate-gigapixel-art-scale-4_00x.jpg | Arabic pass: skipped, personal certificate image, no psychology terms |
+| 2526 | 2023__2023-3__business psychology certificate.jpg | Arabic pass: skipped, duplicate personal certificate image |
+| 2527 | 2024__2024-1__جدول الرصد.jpg | Arabic pass: skipped, blank CBT thought-record form (no named terms) |
+| 2534 | 2025__PhD research papers__anxiety chart 4.png | Arabic pass: skipped, anxiety symptom chart image, generic symptoms only |
+| 2537 | 2025__marriage & family counselling and therapy__What Does the Bible Say About Marriage- 100 Bible Verses of -- Garrison, Lilliet -- ( WeLib.org ).zip | Arabic pass: skipped, Bible verses on marriage (religion) |
+| 2539 | generic__Generic 2__30 day mental health challange ( our free program on telegram).jpg | Arabic pass: skipped, 30-day wellness challenge poster, generic activities |
+| 2540 | generic__Generic 3__283282717_1355269361609279_4816034907235012778_n.jpg | Arabic pass: skipped, Egyptian psychotherapy license requirements image (administrative) |
+| 2565 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 3.jpg | Arabic pass: skipped, continuation page of 2564 (same questionnaire) |
+| 2566 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 4.jpg | Arabic pass: skipped, continuation page of 2564 (same questionnaire) |
+| 2567 | untouched__Gottman__eman مقياس التوافق الزواجى. مجلة البحث العلمي 5.jpg | Arabic pass: skipped, continuation page of 2564 (same questionnaire) |
+| 2568 | untouched__Gottman__zeinab tawafok zawagy scale 1.jpg | Arabic pass: skipped, Shuqair psychological adjustment scale already in Atlas (Psychological Adjustment) |
+| 2569 | untouched__Gottman__zeinab tawafok zawagy scale 2.jpg | Arabic pass: skipped, continuation of 2568 scale items |
+| 2570 | untouched__Gottman__zeinab tawafok zawagy scale 3.jpg | Arabic pass: skipped, continuation of 2568 scale items |
+| 2571 | untouched__Gottman__zeinab tawafok zawagy scale 4.jpg | Arabic pass: skipped, continuation of 2568 scale items |
+| 2580 | untouched__anmat__انماط الشخصيات.png | Arabic pass: skipped, training course flyer, no named theories |
+| 2582 | untouched__sound files - zamala__drive-download-20220201T214204Z-001.zip | Arabic pass: skipped, zip of audio lecture links list, text garbled/no terms |
+| 2624 | 1127-005-002-010 - العزاوى، أنور قاسم.pdf | Arabic pass: burnout journal paper; all concepts already covered, no new terms |
+| 2631 | Rogue wave vocabulary.pptx | Arabic pass: school English vocabulary slides, not psychology |
+| 2633 | Story and plot elements.pptx | Arabic pass: school story elements slides, not psychology |
+| 2634 | Tech Newsletter XL Purple variant by Slidesgo.pptx | Arabic pass: tech newsletter template, not psychology |
+| 2635 | WhatsApp Image 2023-09-25 at 20.56.12.jpg | Arabic pass: biology homework image, not psychology |
+| 2637 | hw history .jpg | Arabic pass: history homework image, not psychology |
+| 2638 | photo_2023-09-18_09-31-38.jpg | Arabic pass: school timetable image, not psychology |
+| 2639 | photo_2023-09-20_21-18-45.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2640 | photo_2023-09-20_21-18-50.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2641 | photo_2023-09-21_14-56-25.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2642 | photo_2023-09-21_14-56-26.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2643 | photo_2023-09-25_14-18-02.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2644 | photo_2023-09-25_14-18-05.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2645 | photo_2023-09-25_14-18-06.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2646 | photo_2023-09-25_14-24-31.jpg | Arabic pass: skipped, not psychology - English grade 7 math textbook photo |
+| 2647 | photo_2023-09-25_14-24-33.jpg | Arabic pass: skipped, not psychology - English grade 7 math textbook photo |
+| 2648 | photo_2023-10-04_17-22-54.jpg | Arabic pass: skipped, not psychology - English grade 7 science (cell biology) textbook photo |
+| 2649 | photo_2023-10-04_17-23-32.jpg | Arabic pass: skipped, not psychology - English grade 7 science (cell biology) textbook photo |
+| 2650 | print.jpg | Arabic pass: skipped, not psychology - Arabic grade 7 social studies/history textbook photo |
+| 2652 | سجل تجاري الاهلي للتنمية العقارية 23 مارس 2023.pdf | Arabic pass: commercial registry extract, not psychology |
+| 2655 | Grade 7 Social Studies Revision q1.docx | Arabic pass: skipped, school file not psychology (geography revision) |
+| 2656 | WhatsApp Image 2023-10-23 at 13.22.26_67be05ce.jpg | Arabic pass: skipped, school file not psychology (English quiz (Rogue Wave)) |
+| 2657 | WhatsApp Image 2023-10-23 at 13.22.26_ac31cb60.jpg | Arabic pass: skipped, school file not psychology (English story text) |
+| 2658 | WhatsApp Image 2023-10-23 at 13.22.26_c477aa29.jpg | Arabic pass: skipped, school file not psychology (English worksheet) |
+| 2659 | WhatsApp Image 2023-10-23 at 13.22.27_15b450ae.jpg | Arabic pass: skipped, school file not psychology (English quiz) |
+| 2662 | WhatsApp Image 2023-10-23 at 13.22.27_893cff89.jpg | Arabic pass: skipped, school file not psychology (English vocabulary worksheet) |
+| 2663 | WhatsApp Image 2023-10-23 at 13.22.45_fbc6289b.jpg | Arabic pass: skipped, school file not psychology (English quiz) |
+| 2664 | WhatsApp Image 2023-10-23 at 13.27.22_83d98fce.jpg | Arabic pass: skipped, school file not psychology (class timetable) |
+| 2665 | g7 q1 - ندى خالد سليمان عثمان مراد.pdf | Arabic pass: English school literature worksheet, not psychology |
+| 2672 | دين مسيحي.pdf | Arabic pass: Christian religion school sheet, not psychology |
+| 2673 | WhatsApp Image 2023-11-15 at 15.19.23_d49a5c8e.jpg | Arabic pass: skipped, school file not psychology (German worksheet) |
+| 2674 | WhatsApp Image 2023-11-15 at 15.19.24_68bd2c32.jpg | Arabic pass: skipped, school file not psychology (German worksheet) |
+| 2675 | WhatsApp Image 2023-11-15 at 15.19.25_06fe85a7.jpg | Arabic pass: skipped, school file not psychology (German worksheet) |
+| 2676 | WhatsApp Image 2023-11-15 at 15.19.25_2e15e35c.jpg | Arabic pass: skipped, school file not psychology (German worksheet) |
+| 2677 | WhatsApp Image 2023-11-15 at 15.19.25_f09abf0f.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2678 | WhatsApp Image 2023-11-15 at 15.19.26_c9110220.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2679 | WhatsApp Image 2023-11-15 at 15.19.26_da6f8eca.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2690 | WhatsApp Image 2023-11-18 at 11.22.24_9e1369ad.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2691 | WhatsApp Image 2023-11-18 at 11.22.25_44137abe.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2692 | WhatsApp Image 2023-11-18 at 11.22.25_5ba02327.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2693 | WhatsApp Image 2023-11-18 at 11.22.25_71f731a3.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2694 | WhatsApp Image 2023-11-18 at 11.22.25_8a3db614.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2695 | WhatsApp Image 2023-11-18 at 11.22.25_a24b8008.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2696 | WhatsApp Image 2023-11-18 at 11.22.25_df49eec6.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2697 | WhatsApp Image 2023-11-18 at 11.22.25_fb855240.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2698 | WhatsApp Image 2023-11-18 at 11.22.26_4cf2ecdd.jpg | Arabic pass; school worksheet photo (not psychology); no terms |
+| 2699 | WhatsApp Image 2023-11-18 at 11.22.26_59550705.jpg | Arabic pass: skipped, English grammar worksheet photo |
+| 2700 | WhatsApp Image 2023-11-18 at 11.22.26_b2191534.jpg | Arabic pass: skipped, English reading worksheet photo |
+| 2701 | WhatsApp Image 2023-11-18 at 11.22.26_d4c37e20.jpg | Arabic pass: skipped, English grammar worksheet photo |
+| 2711 | Bank Account Letter-silent shutter.docx | Arabic pass: skipped, bank account letter |
+| 2717 | Final- 21-01-2024.pptx | Arabic pass: skipped, business pitch deck (Positive Growth Solutions), not psychology |
+| 2720 | WhatsApp Image 2024-01-02 at 20.11.05_ffdc3aa9.jpg | Arabic pass: skipped, school exam photo |
+| 2723 | german 2nd term.docx | Arabic pass: skipped, German school revision |
+| 2725 | schedual exams.jpg | Arabic pass: skipped, school exam schedule photo |
+| 2726 | WhatsApp Image 2023-12-26 at 16.07.13_778514a3.jpg | Arabic pass: skipped, math worksheet photo |
+| 2727 | WhatsApp Image 2023-12-26 at 16.07.13_9e19aabe.jpg | Arabic pass: skipped, math worksheet photo |
+| 2728 | WhatsApp Image 2023-12-26 at 16.07.15_91a6a485.jpg | Arabic pass: skipped, math worksheet photo |
+| 2729 | WhatsApp Image 2023-12-26 at 16.07.16_6ee90535.jpg | Arabic pass: skipped, math worksheet photo |
+| 2732 | WhatsApp Image 2023-12-26 at 16.07.16_cba70cc0.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2733 | WhatsApp Image 2023-12-26 at 16.07.16_f20f7143.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2734 | WhatsApp Image 2023-12-26 at 16.07.17_991d6c5e.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2735 | WhatsApp Image 2023-12-26 at 16.07.17_a035abcf.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2741 | CamScanner 11-08-2023 15.51 - CamScanner.pdf | Arabic pass: Christian religion school review, not psychology |
+| 2742 | الإحصاء النفسي.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 2745 | أثر ضغوط العمل على الأداء الوظيفي - من إعداد الطالبتين.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 2748 | سكيما ثيرابى - DELL-PC.pdf | Arabic pass: schema therapy paper; all schemas already in master |
+| 2752 | WhatsApp Image 2023-11-14 at 21.37.20_a2dc99d2.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2753 | WhatsApp Image 2023-11-14 at 21.37.20_e9b4aaad.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2754 | WhatsApp Image 2023-11-14 at 21.37.52_205b473b.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2755 | WhatsApp Image 2023-11-14 at 21.39.43_8f64febf.jpg | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2756 | 07le_03_pgp_compsimplesubject.docx | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2757 | 07le_03_pgp_nouns.docx | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2758 | 07le_03_pgp_predicate (1).docx | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2759 | 07le_03_pgp_pronouns.docx | Arabic pass: school file (grade 7 math/social studies/grammar), not psychology |
+| 2760 | 07le_03_pgp_runonsentence.docx | Arabic pass: school grammar worksheet, not psychology |
+| 2761 | 07le_03_pgp_sentencesense.docx | Arabic pass: school grammar worksheet, not psychology |
+| 2762 | 07le_03_pgp_subject.docx | Arabic pass: school grammar worksheet, not psychology |
+| 2763 | New Microsoft Word 97 - 2003 Template.dot | Arabic pass: school grammar exercise template, not psychology |
+| 2764 | مراجعة العربي quartet 3 - CamScanner.pdf | Arabic pass: Arabic language/history school review, not psychology |
+| 2772 | 07le_03_pgp_linkingverb.docx | Arabic pass: school English worksheet, not psychology |
+| 2800 | WhatsApp Image 2024-03-26 at 14.26.35_e3bdfa0c.jpg | Arabic pass: school science revision photo, not psychology |
+| 2804 | CamScanner 03-19-2024 15.13 - CamScanner.pdf | Arabic pass: social studies school review, not psychology |
+| 2805 | CamScanner 04-25-2024 14.30 - CamScanner.pdf | Arabic pass: history school questions, not psychology |
+| 2807 | CamScanner 03-16-2024 20.45 - CamScanner.pdf | Arabic pass: Christian religion school sheet, not psychology |
+| 2808 | christian religion-second term- 1st prep - vip.pdf | Arabic pass: skipped, Christian religion school booklet, not psychology |
+| 2811 | What Does the Bible Say About Marriage?- 100 Bible Verses of God's Counsel for a Thriving, God-Centered Marriage_Lilliet Garrison.epub | Arabic pass: Bible/religion marriage book, not psychology |
+| 2815 | اختبار MBTI.pdf | Arabic pass: skipped, duplicate of 2817 (MBTI slides) |
+| 2822 | اعداد القادة 13.pdf | Arabic pass: skipped, leadership/management diploma, not psychology |
+| 2826 | الأمعاء - جوليا أندرز.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 2830 | الخطة العلاجية لحالة البرود الجنسى.pdf | Arabic pass: skipped, single clinical case treatment plan (no term list); scale names already in Atlas |
+| 2838 | الكتب 2023-01-27 20.04.pdf | Arabic pass: skipped, group self-development exercises book (Speechmark translation), only chapter titles OCR'd, generic skills |
+| 2842 | المسيح فى جميع الكتب.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 2843 | المسيح فى سفر المزامير - الاكليريكي نادي شحاته.pdf | Arabic pass: skipped, religion (Christ in Psalms), not psychology |
+| 2844 | اوت لاين منحه تدريب وتطوير الشباب 4Career.pdf | Arabic pass: skipped, career training course outline, not psychology content |
+| 2852 | جمهورية مصر العربية.pdf | Arabic pass: housing-application booklet (Sakan Misr), not psychology |
+| 2857 | دراسة الحالة الأسرية.pdf | Arabic pass: skipped, blank family case-study intake form |
+| 2868 | عقد تأسيس.pdf | Arabic pass: skipped, company founding contract (not psychology) |
+| 2874 | كشف الحضور دبلومة إعداد القادة.pdf | Arabic pass: skipped, trainee attendance list (not psychology) |
+| 2880 | مراجعة جان.pdf | Arabic pass: skipped, French-language school exercise sheet, not psychology |
+| 2881 | مراكز الخدمة الموصى بها ١٢-٢٠١٩ copy 16.pdf | Arabic pass: skipped, Allianz car-repair centre list (not psychology) |
+| 2882 | مستندات-الختم-1 (1).pdf | Arabic pass: skipped, e-seal service document requirements (not psychology) |
+| 2884 | مشهر ارض جولدن بارك.pdf | Arabic pass: skipped, land registry/legal document (not psychology) |
+| 2888 | من 1 الي 5.pdf | Arabic pass: skipped, building licence form (not psychology) |
+| 2889 | من-بدائع-الأدب-الصيني-القديم-kutub-pdf.net 1.pdf | Arabic pass: classical Chinese literature anthology, not psychology |
+| 2947 | Group Therapy_B. B. Easton.epub | Arabic pass: novel (fiction), not psychology |
+| 3054 | Intercession.pdf | Arabic text; needs a separate Arabic pass |
+| 3065 | MAS.doc | Arabic pass: skipped, English MAS anxiety questionnaire; term already in master |
+| 3069 | MMPI-2 MMPI-2 RF.pdf | Arabic text; needs a separate Arabic pass |
+| 3088 | PFA.pdf | Arabic text; needs a separate Arabic pass |
+| 3094 | Premarital Counseling (Pastoral Care Inc.) (2015).docx | Arabic pass: skipped, pastoral premarital counseling handout; term dup |
+| 3095 | Premarital Counseling Packet - Pierpont Presbyterian Church [date unknown] [original filename 'Christian Premarital Counseling Guide'].docx | Arabic pass: skipped, church premarital packet (religion) |
+| 3097 | Psychological Integration and the Religious Outlook - Coomaraswamy, Rama P. (1996) [conference paper, American Orthopsychiatric Association].docx | Arabic pass: skipped, religious essay, no headword terms |
+| 3152 | Understanding Counseling Formats and Roles [date unknown].docx | Arabic pass: skipped, generic counseling formats notes |
+| 3176 | lkijoiolji.pdf | Arabic text; needs a separate Arabic pass |
+| 3205 | ازائيه الاناجيل الاربعه.pdf | Arabic pass: synoptic Gospels, religion, not psychology |
+| 3207 | الأناجيل الإزائية متى ومرقس ولوقا - الأب بولس الفغالي.pdf | Arabic pass: synoptic Gospels commentary, religion, not psychology |
+| 3216 | تفسير سفر أيوب للقديس يوحنا ذهبي الفم الشماس نشأت مرجان.pdf | Arabic pass; Bible commentary (religion) |
+| 3219 | زراعة الأسطح مشروع ربحي ووجه جديد للمدن.pdf | Arabic pass: skipped, rooftop agriculture, not psychology |
+| 3220 | ساعة بساعة مع اناجيل اسبوع الالام.pdf | Arabic pass; Holy Week gospels (religion) |
+| 3221 | سفر اخنوخ كاملا - Bassem Soliman.pdf | Arabic pass; Book of Enoch (religion) |
+| 3223 | شيكاغو علاء الأسواني - Alaa Al-Aswany.pdf | Arabic pass; novel (literature) |
+| 3225 | قاموس الكتاب المقدس.pdf | Arabic pass; Bible dictionary (religion) |
+| 3226 | كزاسة الشروط.pdf | Arabic pass: skipped, housing sale conditions, not psychology |
+| 3231 | After You Say "I Do" Devotional- Meditations for Every Couple_H. Norman Wright.epub | Arabic pass: skipped, Christian marriage devotional |
+| 3232 | All assesements -20230305T105009Z-001.zip | Arabic pass: skipped, six generic trait quizzes |
+| 3235 | It's Okay to Be Angry_Gary J. PhD Oliver.epub | Arabic pass: skipped, popular Christian anger book, no named terms |
+| 3236 | Mindfulness- 365 Days of Mindfulness- Daily Mindfulness Tips and Quotes (Over 365 Pictures) (With BONUS Over 365 FREE Mindfulness Tips & Quotes) (Mindfulness - Meditation - Exercises - For Beginners)_White Lemon.epub | Arabic pass: skipped, daily mindfulness tips |
+| 3238 | handbook-of-psychological-assessment-d187410938.html | Arabic pass: skipped, web page not a book |
+| 3239 | homo power point .pptx | Arabic pass: skipped, religious/ideological slides on homosexuality (not a reference book), no new terms |
+| 3240 | how to process emotions .jpeg | Arabic pass: skipped, single therapy infographic image, no terms |
+| 3242 | rename-map-2026-09-26-v2.csv | Arabic pass: skipped, file rename-map csv, not psychology |
+| 3243 | rename-map-2026-09-26.csv | Arabic pass: skipped, file rename-map csv, not psychology |
+| 3249 | مقياس كرب ما بعد الصدمة لديفيدسون.pdf | dup of ../need renaming/Arabic/others/مقياس كرب ما بعدالصدمة.pdf |
+| 3787 | ءاضيبلا ةعماجل ثلاثلا يملعلا رمتؤملا ثاحبأب صاخ ددع 8900.pdf | Arabic pass: skipped, HR management paper, not psychology |
+| 3822 | 2308106 نرمين رافت عوض الله.pdf | Arabic pass: skipped, medical lab report, not psychology |
+| 3931 | Nile view Towers script after amends.٢.pdf | Arabic pass: not psychology: real-estate ad script |
+| 3977 | Sotir - المخلص.pdf | Arabic pass: not psychology: religious charity foundation brochure |
+| 4007 | dsm-5-ldlyl-ltshkhysy-wlhsyy-lkhms-bllg-lrby.pdf | Arabic text; needs a separate Arabic pass |
+| 4042 | اقرار 2019.pdf | Arabic pass: not psychology: personal declaration form |
+| 4043 | اقرار مينا محب.pdf | Arabic pass: not psychology: personal declaration form |
+| 4049 | بسم الله الرحمن الرحيم.pdf | Arabic pass; education thesis on social media and cultural identity, not psychology |
+| 4055 | سلسلة كتابات الآباء - 4.pdf | Arabic pass; Church Fathers homilies (religion) |
+| 4056 | شكراً لمن صوّر الكتاب; قمنا فقط بتخفيض حجمه https t.me Passion_1 - شكراً لمن صوّر الكتاب.pdf | Arabic pass; philosophy of silence (Picard) |
+| 4057 | عقد تسويق عقاري غير حصرى.pdf | Arabic pass: not psychology: real-estate marketing contract |
+| 4059 | كشف الحضور.pdf | Arabic pass: not psychology: attendance sheet |
+| 5484 | The Courage to Be Disliked Overview.pdf | Arabic text; needs a separate Arabic pass |
+| 5764 | hf_20261005_104151_ae142405-6acf-44eb-a8e3-29d7f2467e80.png | Arabic pass: skipped, character design sheet image, not psychology |
+| 6003 | (Www.christianlib.com) كتاب هل يتحكم الله في كل شيء؟ - أر. سي. سبرول  .pdf | Arabic pass: not psychology (Christian theology on divine sovereignty) |
+| 6006 | (فكّر؛ لماذا عليك التشكيك في كل شيء) - غاي بي هاريسون - المشروع العراقي للترجمة PDF  .pdf | Arabic pass: not psychology (popular skepticism/critical thinking; relevant terms already present) |
+| 6010 | - المتدرب حقيبة الاستعداد الزواجي  .pdf | Arabic pass: duplicate of marital readiness kit (see 6009), trainee activities version |
+| 6011 | - حقيبة الاستعداد الزواجي - 0  .pdf | Arabic pass: duplicate of marital readiness kit (see 6009), trainee version |
+| 6012 | - حقيبة الاستعداد الزواجي - 0  11.pdf | Arabic pass: duplicate of 6009 (same trainer guide title) |
+| 6028 | 13- أطفالنا والثقافة الجنسية (Christianlib.com)  .pdf | Arabic pass: popular parenting guide on sex education, no glossary |
+| 6030 | 1الدليل الشامل في الاسعافات الاولية  .pdf | Arabic pass: first-aid manual, not psychology |
+| 6040 | 3 300 سؤال وجواب  .pdf | Arabic pass: popular Q&A on pornography, no term list |
+| 6046 | 365 خطوة للثقة بالنفس  .pdf | Arabic pass: popular self-help on self-confidence, no named techniques |
+| 6047 | 45 لعبة ادارية تستخدم في التدريب بهدف كسر الجليد  .pdf | Arabic pass: team-building/management games, not psychology |
+| 6052 | 50 Ideas To Practice Coaching Ebook DR Ahmed Magdy  .pdf | Arabic text; needs a separate Arabic pass |
+| 6053 | 5472387659135458352.pdf | Arabic text; needs a separate Arabic pass |
+| 6057 | 60249564.pdf | Arabic text; needs a separate Arabic pass |
+| 6065 | APA_7_التوثيق_العلمي_للمراجع_وفق_الإصدار_السابع_5_1.pdf | Arabic pass: APA citation manual, not a psychology term source |
+| 6093 | Critical Thinking Book  .pdf | Arabic text; needs a separate Arabic pass |
+| 6101 | Downloaded File  .pdf | Arabic text; needs a separate Arabic pass |
+| 6111 | Family System  .pdf | Arabic text; needs a separate Arabic pass |
+| 6120 | Health.pdf | Arabic text; needs a separate Arabic pass |
+| 6121 | Hidden Scars Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6124 | IASC MHPSS Minimum Service Package (Arabic)  .pdf | Arabic text; needs a separate Arabic pass |
+| 6137 | Kotobati - كتاب موت المعنى  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6138 | LEKHAL Mustapha.pdf | Arabic text; needs a separate Arabic pass |
+| 6154 | Noor-Book.com فقط للفتيات مخاطر الإباحية على الفتيات وكيفية التعافي من إدمانها 3  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6159 | Pfa Modul4 T2 Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6162 | Problem Solving حل المشكلات  .pdf | Arabic pass: management problem-solving lecture (fishbone, SWOT) |
+| 6163 | Pss Manual For Children and Adolescents - Arabic  .pdf | Arabic text; needs a separate Arabic pass |
+| 6164 | Psy3 الكتاب 1 - التمهيد - التشخيص السليم والطريق إلى الشعور  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6168 | Psychologically Fit  .pdf | Arabic text; needs a separate Arabic pass |
+| 6182 | Sociology Education Two2023 1  .pdf | Arabic text; needs a separate Arabic pass |
+| 6192 | Socratic Questioning in CBT Therapy  .docx | Arabic pass: skipped; 6-page CPT Socratic questioning excerpt, only duplicates |
+| 6215 | Trauma.pdf | Arabic text; needs a separate Arabic pass |
+| 6217 | Types of Questioning Techniques Explained  .doc | Arabic pass: skipped; business/customer-service questioning techniques, not psychology |
+| 6226 | f22fdd01-8f76-4770-b5af-7228491faacb  .pdf | Arabic text; needs a separate Arabic pass |
+| 6231 | ابدأ بالأهم ولو كان صعبا - 74255  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6232 | اتخاذ القرار وحل المشكلات ، جون آدير ، حصريات مجلة الابتسامة  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6233 | اتفاقية الجلسات  .pdf | Arabic pass: life coaching agreement, not psychology |
+| 6235 | احتراف التطوير التنظيمي  .pdf | Arabic pass: organizational development and HR management, not psychology |
+| 6238 | اختبارات القياس النفسي.pdf | Arabic pass: Jarir puzzle workbook of homemade IQ quizzes, not a psychometrics reference |
+| 6257 | اعترافات نفسية  .pdf | Arabic pass: novel, not psychology |
+| 6260 | الاحتراق النفسي واستراتيجيات مواجهته  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6261 | الارشاد النفسي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6262 | الارشاد بين النظرية والتطبيق  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6263 | الارشاد_الأسري_و_الخدمات_التي_يقدمها_للأسرة_و_فق_استراتيجيات_الارشاد.pdf | Arabic pass: family guidance article, generic counselling, no distinct terms |
+| 6264 | الارشاد_في_خدمة_الجماعة_واكساب_الفتاة_الجامعية_مهارات_التعامل_الأسري.pdf | Arabic pass: social group work program study, social work not psychology |
+| 6265 | الازرق زمالة المدمنين المجهولين  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6268 | الاسعاف النفسي الاولي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6269 | الاصول_الوثنية_للمسيحية_ل_كارل_يونغ.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6270 | الاضطرابات النفسية والعقلية محمد حسن غانم  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6273 | الاكتئاب وأساليب علاجه  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6275 | الالتفات إلى ألم الآخرين  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6276 | الامتنان - أسلوب حياة - لويز ل. هاي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6281 | الانثروبولوجيا الطبية  .pdf | Arabic pass; medical anthropology, not psychology; OCR garbled |
+| 6284 | الانضباط مصيرا قوة ضبط النفس راين هوليداي  .pdf | Arabic pass; Stoic virtue/self-help philosophy, not psychology |
+| 6286 | الاهداف براين تريسي  .pdf | Arabic pass; Brian Tracy goal-setting self-help/management |
+| 6287 | الأب الغني، الأب الفقير ـ  .pdf | Arabic pass; personal finance, not psychology |
+| 6296 | الإحصاء الوصفي في العلوم النفسية والتربوية نادية عبد السلام  .pdf | Arabic pass; descriptive statistics, pure statistics (same topic as 6289) |
+| 6334 | التطوير التنظيمي  .pdf | Arabic pass; organizational-development and HR manual, not psychology |
+| 6337 | التعافي من الإدمان - برامج الوقاية من الانتكاسة  .pdf | Arabic pass; duplicate title of 6336, recovery from addiction counseling manual |
+| 6343 | التفرد والنرجسية ، ماريو جاكوبي  .pdf | Arabic pass: duplicate of 6344 (same Jacoby, Individuation and Narcissism). |
+| 6345 | التفكير الرياضي في حل المشكلات  .pdf | Arabic pass: mathematics-education textbook, not psychology. |
+| 6347 | التفكير الناقد  .pdf | Arabic pass: critical-thinking textbook, not psychology. |
+| 6348 | التفكير الناقد،منطق للحياة اليومية  .pdf | Arabic pass: logic textbook for daily life, not psychology. |
+| 6349 | التفكير النقدي  .pdf | Arabic pass: critical-thinking/logic primer; glossary psych items already in Atlas. |
+| 6362 | الجنس ومعناه الإنساني - كوستى بندلي  .pdf | Arabic pass: theological essay on sexuality, not psychology. |
+| 6363 | الحاضر والمستقبل  ل كارل يونغ.pdf | Arabic pass: duplicate of 6353 (same Jung 1957 essay, other translation). |
+| 6364 | الحرب النفسية - نجيب أحمد المظفر.pdf | Arabic pass: military psychological-warfare manual (rumors and propaganda), not a psychology reference |
+| 6365 | الحرب على الكسل  .pdf | Arabic pass: religious self-help on laziness, not psychology |
+| 6372 | الحقيبة الوطنية لتدريب المقبلين والمقبالت على الزواج) المـادة العلميـة (  .pdf | Arabic pass: Islamic marriage-law training bag (fiqh), not a psychology reference |
+| 6378 | الخطوات السبعة للشفاء من إدمان الإباحية  .pdf | Arabic pass: popular religious recovery manual; pornography addiction already in Atlas; no glossary |
+| 6386 | الذكاء الأنفعالي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6388 | الذكاء العاطفي بالدارجة - أيوب الهرشال  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6390 | الرجال من المريخ والنساء من الزهرة  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6392 | الرغبة وتفسيرها .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6395 | الروح_في_الإنسان_والفن_والأدب_ل_كارل_يونغ.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6397 | السر في السكينة - راين هوليداي  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6398 | السرطان ليس النهاية cancer not the end  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6401 | الشامل في مهارات التفكير ثائر حسين  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6419 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية.pdf | Arabic text; needs a separate Arabic pass |
+| 6421 | الصدمات النفسية بين الأجيال  .pdf | Arabic pass; interview transcript, all terms already in Atlas |
+| 6427 | الطريقة السهلة للإقلاع عن الإباحية - ملخّص عربي  .pdf | Arabic pass; popular addiction self-help summary, all terms dup |
+| 6457 | العلاج المعرفي السلوكي م.pdf | Arabic pass; duplicate of 6453 |
+| 6489 | العيش الطيب-موقع كتابي  .pdf | Arabic pass: popular spirituality and energy self-help, not psychology |
+| 6492 | الفصام.pdf | Arabic text; needs a separate Arabic pass |
+| 6496 | الفلسفة المادية وتفكيك الإنسان  .pdf | Arabic pass: Elmessiri philosophy of materialism, not psychology |
+| 6513 | الكوتشنج التدريب بالمعايشة  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6523 | المدخل الى مناهج البحث العلمي - محمد محمد قاسم PDF  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic ref pass: skipped - research-methods textbook in running prose (24 chapters), no glossary, index or headword entries; not dictionary/encyclopedia style |
+| 6594 | أسس علم النفس العام .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6597 | أصول البحث العلمي ومناهجه  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6622 | أنواع معرفة النفس.pdf | Arabic pass: skipped: Islamic philosophy/gnosis (religion), not psychology |
+| 6623 | أهم - خمسة - أشياء - يندم - عليها - المرء - عند - الموت بروني وير - موقع المكتبة.نت  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6627 | إدارة الأولويات  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6628 | إدارة الذات  .pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6645 | بحث حول الخدمة الاجتماعية عند المسنين  .pdf | Arabic pass: social work for the elderly, not psychology |
+| 6693 | حقيبة مهارات التفكير الناق  .pdf | Arabic pass: critical thinking training program, education skills not psychology terms |
+| 6717 | دليل كتابة الكورس.pdf | Arabic pass: course-writing/legal guide for a product, not psychology |
+| 6738 | رسائل الامتنان  .pdf | Arabic pass; Law-of-attraction gratitude letters, not psychology |
+| 6741 | سجل العلاج النفسي.pdf | Arabic pass; Blank supervision logbook form, no terms |
+| 6786 | علم النفس   2.pdf | Arabic pass: no new terms or not psychology (agent run; row update lost, reconciled) |
+| 6893 | كتاب الحياة المنطقية نحول الهدف  .pdf | Arabic pass: Rick Warren Purpose Driven Life; Christian devotion, not psychology |
+| 6894 | كتاب الخروج من دائرة الراحة رؤية نعمة عمل PDF جورج فيروير  .pdf | Arabic pass: George Verwer comfort-zone missions book; religion, not psychology |
+| 6896 | كتاب الروحانية الناضجة وجدانيا - بيتر سكزيرو - ترجمة د. أوسم وصفي  .pdf | Arabic pass: Scazzero Emotionally Healthy Spirituality; Christian spirituality |
+| 6897 | كتاب الشجاعة على التغيير  .pdf | Arabic pass: Al-Anon Courage to Change daily reader; no glossary or technical headwords |
+| 6904 | كتاب الفشل البناء لـ جون سى ماكسويل  .pdf | Arabic pass: Maxwell Failing Forward; business success book, not psychology |
+| 6941 | كتيب المشاعر الأساسية  .pdf | Arabic pass; Popular emotions marketing booklet, no named techniques |
+| 7055 | مقياس هيرمان لأنماط التفكير  .pdf | Arabic text; needs a separate Arabic pass |
+| 7059 | ملخص كتاب اسرار النجاح بالعمل 50 طريقة للتفوق  .pdf | Arabic pass: skipped, not psychology (workplace success tips book summary, management/self-help) |
+| 7073 | مهارات_العلاج_المعرفي_السلوكي_والعلاج_الجدلي_لاضطراب_الشخصية_الحدية.pdf | Arabic text; needs a separate Arabic pass |
+| 7078 | موسوعة بلومزبري في فلسفة الطب النفسي-tercha 2023  .pdf | Arabic ref pass: skipped - Bloomsbury Companion (translated) is 26 narrative philosophy chapters, no index or glossary or headwords; only contributor list at end |
+
+### Scanned, no text layer (247)
+
+| Order | Book | Note |
+|---|---|---|
 | 243 | مقياس التفكك الأسري (2).pdf | no text layer (scanned); needs OCR first |
 | 244 | مقياس التقدير التشخيصي لصعوبات الانتباه_فتحي مصطفى الزيات.pdf | no text layer (scanned); needs OCR first |
 | 245 | مقياس التقدير التشخيصي لصعوبات الإدراك البصري_فتحي مصطفى الزيات.pdf | no text layer (scanned); needs OCR first |
 | 246 | مقياس التقدير التشخيصي لصعوبات الإدراك السمعي_فتحي مصطفى الزيات.pdf | no text layer (scanned); needs OCR first |
-| 247 | مقياس التقدير التشخيصي لصعوبات السلوك الاجتماعي والانفعالي_فتحي مصطفى الزيات.pdf | no text layer (scanned); needs OCR first |
-| 251 | مقياس تشخيص معيار جودة الحياة (للعاديين وغير العاديين) - كراسة التعليمات_زينب محمود شقير.pdf | no text layer (scanned); needs OCR first |
-| 252 | مقياس دافعية الإنجاز_كمال مصطفى حزين_عثمان.pdf | no text layer (scanned); needs OCR first |
-| 257 | ممارسة العلاج المعرفي السلوكي للتخفيف من حدة الرهاب الاجتماعي لدى طلاب الخدمة الاجتماعية_صفاء عادل مدبولي.pdf | no text layer (scanned); needs OCR first |
-| 258 | ممارسة العلاج بالوعي الكامل خطوة خطوة_كريستن ميبابل سارون.pdf | no text layer (scanned); needs OCR first |
-| 259 | من أسرار العقل - الإدراك خارج الجسد، الأشباح الضاجة، الإدراك_غدويس_غروست.pdf | no text layer (scanned); needs OCR first |
-| 260 | من أنت - اضبط سلوكك_محمد متولي.pdf | no text layer (scanned); needs OCR first |
-| 262 | مهارات إدارة السلوك الإنساني_محمد عبد الفتاح حسن هلال.pdf | no text layer (scanned); needs OCR first |
-| 263 | نادي الاحتراق النفسي_عمرو صالح.pdf | no text layer (scanned); needs OCR first |
-| 265 | نظريات اتخاذ القرارات - منهج كمي_مفيد عبد الحسين الفضل.pdf | no text layer (scanned); needs OCR first |
-| 266 | نعمة عدم الكمال_برينيه براون.pdf | no text layer (scanned); needs OCR first |
 | 281 | Butcher Treatment Planning Inventory (BTPI™) (2).pdf | no text layer (scanned); needs OCR first |
 | 285 | cheqmark.io (2).pdf | no text layer (scanned); needs OCR first |
 | 286 | clinical arabic - E3CDE3CF (2).pdf | no text layer (scanned); needs OCR first |
 | 296 | decision paralysis - Kathryn Orr (2).pdf | no text layer (scanned); needs OCR first |
-| 364 | اختفاء الذات عن نفسها ، دافيد لوبروتون - [AHMD] (2).pdf | no text layer (scanned); needs OCR first |
-| 365 | ادارة الغضب (2).pdf | no text layer (scanned); needs OCR first |
-| 367 | استراتيجيات العلاج النفسي المعرفي في علاج الذهان المبكر و الحاد (2).pdf | no text layer (scanned); needs OCR first |
-| 370 | اضطراب الشخصية الحدية (2).pdf | no text layer (scanned); needs OCR first |
-| 373 | اضطرابات النوم (2).pdf | no text layer (scanned); needs OCR first |
-| 376 | الاحلام اريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 377 | الارشاد الاسري (2).pdf | no text layer (scanned); needs OCR first |
-| 381 | الاكتئاب المرض والعلاج (2).pdf | no text layer (scanned); needs OCR first |
-| 382 | الاكتئاب المرض والعلاج لطفي الشربيني (2).pdf | no text layer (scanned); needs OCR first |
-| 384 | الالم النفسي والعضوي_د. - عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 386 | الانتباه والقبول.لعلاج الاكتئاب_[Twitter] - [NAPS2].pdf | no text layer (scanned); needs OCR first |
-| 389 | الإنسان من أجل ذاته - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 390 | التحرر من الأكل العاطفي بوب ماكينا (2).pdf | no text layer (scanned); needs OCR first |
-| 391 | التربية الجنسية للأبناء.[Fatma.Aimh]# (2).pdf | no text layer (scanned); needs OCR first |
-| 393 | التعامل مع الضغوط النفسية (2).pdf | no text layer (scanned); needs OCR first |
-| 395 | الجرأة بعظمة_برينيه براون.pdf | no text layer (scanned); needs OCR first |
-| 399 | الدماغ والعقل والجسم في عملية الشفاء من الصدمة النفسية (2).pdf | no text layer (scanned); needs OCR first |
-| 400 | الدين والتحليل النفسي - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 402 | الذكاء العاطفي عند المراة [Ahmed.aimh] (2).pdf | no text layer (scanned); needs OCR first |
-| 403 | الذكاء الوجداني و التوافق الزواجي لدي الزوجات في الأسر حديثة التكوين 2 (2).pdf | no text layer (scanned); needs OCR first |
-| 409 | الصلابة النفسية والتكيف الانفعالي (2).pdf | no text layer (scanned); needs OCR first |
-| 412 | العلاج الاسري المشترك (2).pdf | no text layer (scanned); needs OCR first |
-| 414 | العلاج الاسري وموجهة الخلافات الاسرية (2).pdf | no text layer (scanned); needs OCR first |
-| 415 | العلاج التخطيطي - [https] (2).pdf | no text layer (scanned); needs OCR first |
-| 416 | العلاج التكاملي للمصابين باضطراب فرط الحركة وت - [Ruaa] - سالم عبد هللا الزبيدي.pdf | no text layer (scanned); needs OCR first |
-| 419 | العلاج السلوكي في حالات خاصة - عبدالرحمن العيسوي (2).pdf | no text layer (scanned); needs OCR first |
-| 424 | العلاج المعرفى السلوكى (2).pdf | no text layer (scanned); needs OCR first |
-| 426 | العلاج المعرفي السلوكي كمدخل لمواجهة الطلاق بالضرر بحث - [KSA] - علي حسني عيذان احملميذ.pdf | no text layer (scanned); needs OCR first |
-| 428 | العلاج المعرفي والاضطرابات الانفعالية - آرون بيك (2).pdf | no text layer (scanned); needs OCR first |
-| 431 | العلاج النفسي الحديث قوة للإنسان - عبد الستار إبراهيم (2).pdf | no text layer (scanned); needs OCR first |
-| 432 | العملية الارشادية والعلاجية محمد (2).pdf | no text layer (scanned); needs OCR first |
-| 433 | الغباء العاطفي دين برنيت (2).pdf | no text layer (scanned); needs OCR first |
-| 435 | الفوبيا (2).pdf | no text layer (scanned); needs OCR first |
-| 441 | المجتمع السوي - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 444 | المشاورة حول الزواج (2).pdf | no text layer (scanned); needs OCR first |
-| 445 | المناعة الفكرية ـ د عبد الكريم بكار (2).pdf | no text layer (scanned); needs OCR first |
-| 446 | المؤمن الصادق - إريك فروم (2).pdf | no text layer (scanned); needs OCR first |
-| 447 | النوم_المشكلات, التشخيص, العلاج.pdf | no text layer (scanned); needs OCR first |
-| 448 | الهندسة النفسية_إدارة الجسد و تشكيل الشخصية.[AIMH].pdf | no text layer (scanned); needs OCR first |
-| 452 | انماط الشخصية وفق نظرية الانيكرام (2).pdf | no text layer (scanned); needs OCR first |
-| 456 | أربعة آلاف أسبوع ، بوركمان - [AHMD] (2).pdf | no text layer (scanned); needs OCR first |
-| 457 | أزمة التحليل النفسي _ اريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 458 | أزمة الهويـات - كلود دوبار (2).pdf | no text layer (scanned); needs OCR first |
-| 459 | إدارة وقتنا المحدود في الحياة (2).pdf | no text layer (scanned); needs OCR first |
-| 460 | إرادة المعنى فيكتور إيميل فرانكل - فيكتور إيميل فرانكل (2).pdf | no text layer (scanned); needs OCR first |
-| 462 | إريك فروم، فن الإصغاء (2).pdf | no text layer (scanned); needs OCR first |
-| 463 | إزالة الغموض عن اضطراب الشخصية الحدية - [https] (2).pdf | no text layer (scanned); needs OCR first |
-| 467 | بطاريه الاختلالات الزواجية (2).pdf | no text layer (scanned); needs OCR first |
 | 468 | بطاقة ضريبية شيرا - تضامن (2).pdf | no text layer (scanned); needs OCR first |
-| 479 | إزالة الغموض عن اضطراب الشخصية الحدّية_روبرت أو. فريدل_ليندا أ. كوكس_كارين فريدل.pdf | no text layer (scanned); needs OCR first |
 | 512 | Psychological Assessment in Industrial Organizational Settings (2).pdf | no text layer (scanned); needs OCR first |
 | 520 | The Thomas-Kilmann Conflict Mode Instrument_Anthony.pdf | no text layer (scanned); needs OCR first |
 | 523 | University of Bath_Andriana Rapti.pdf | PhD thesis from a School of Management on employee engagement/JD-R; HR/business-management, not scanned |
-| 618 | الارشاد النفسي من منظور فني وعلمي [INTRODUCTION TO CONUNSELING]_مراد علي سعد.pdf | no text layer (scanned); needs OCR first |
-| 619 | الإرشاد الجمعي التدخل والفنيات_سهام درويش أبو عيطة.pdf | no text layer (scanned); needs OCR first |
-| 620 | الباراسايكولجي - ظواهر وتفسيرات_سامي أحمد الموصّلي.pdf | no text layer (scanned); needs OCR first |
-| 621 | التجريب في علم النفس_فاتن صلاح عبد الصادق.pdf | no text layer (scanned); needs OCR first |
-| 622 | التكيف مشكلات وحلول_ثائر أحمد غباري.pdf | no text layer (scanned); needs OCR first |
-| 623 | أسس تشخيص الإضطرابات السلوكية_خالد إبراهيم الفخرانى.pdf | no text layer (scanned); needs OCR first |
-| 624 | تشظي الذات وتحلل الشخصية وعلاقتهما بالكرب النفسي_شيماء نجم صفر.pdf | no text layer (scanned); needs OCR first |
-| 625 | تعليم التفكير ومهاراته تدريبات وتطبيقات عملية_سعيد عبد العزيز.pdf | no text layer (scanned); needs OCR first |
-| 626 | دراسات الطفولة والصحة النفسية قلق الموت من السرطان_أحمد يحيى عبدالمنعم.pdf | no text layer (scanned); needs OCR first |
-| 627 | سلسلة المراجع فى التربية وعلم النفس الكتاب الثامن والعشرون التَاءِرزُ المتَعَدَّدَة وَالفَهَمى تنمية وتعميق_نمية وتعميقا الدكتور.pdf | no text layer (scanned); needs OCR first |
-| 629 | سلسلة علم نفس الفن 2 سيكولوجية الألوان_خالد محمد عبدالغني.pdf | no text layer (scanned); needs OCR first |
-| 630 | سيكولوجية إدارة الضغوط الفنيات- البرامج - التطبيقات_تيري لوكر اولجاجريجسون.pdf | no text layer (scanned); needs OCR first |
-| 631 | علم النفس الارشادى والعلاج النفسى_على السيد سليمان.pdf | no text layer (scanned); needs OCR first |
-| 632 | علم النفس الأسري_علاء الدين كفافي.pdf | no text layer (scanned); needs OCR first |
-| 633 | علم النفس والتاريخ_ريكان ابراهيم.pdf | no text layer (scanned); needs OCR first |
-| 634 | علم نفس الشواد_أسعد شريف الامارة.pdf | no text layer (scanned); needs OCR first |
-| 635 | مجمع الصاف التجاري - الطابق الأول_[Psychology of The Future] الدكتور.pdf | no text layer (scanned); needs OCR first |
-| 636 | مظرية الذكاءات المتعَدذه_محمَّد عر الهادى حيتين.pdf | no text layer (scanned); needs OCR first |
-| 637 | مقياس مطبق لدى أشهر المؤسسات ومنها [Intel], [CocaCola], [IBM], [Motorola], [Texas University], [General electric] أهم تطبيقاته التخطيط الاستراتيجي والتشغيلي، شغل_مصطفى قسيم الهيلات.pdf | no text layer (scanned); needs OCR first |
-| 638 | من هو العبقري؟ (2).pdf | no text layer (scanned); needs OCR first |
-| 639 | نظريات الإرشاد والعلاج النفسي_كمال يوسف بلان.pdf | no text layer (scanned); needs OCR first |
-| 640 | نظريات الإرشاد_سهام درويش أبو عيطة.pdf | no text layer (scanned); needs OCR first |
-| 641 | نظريات الشخصية_أيوب لطفي مخدوم.pdf | no text layer (scanned); needs OCR first |
-| 642 | نظرية تريز (TRIZ) وتطبيقاتها في مهارات [التفكير_عبد الامير عبود الشمسي.pdf | no text layer (scanned); needs OCR first |
-| 643 | نظرية نماذج تطبيقية الذكاءات المتعددة تم تأليف هذا الكتاب_خير سليمان شواهين.pdf | no text layer (scanned); needs OCR first |
-| 654 | 611 طريقة لتقدير الذات - مكتبة مخطوطات وكتب (2).pdf | no text layer (scanned); needs OCR first |
-| 655 | االعقل واستخدام طاقته القصوى (2).pdf | no text layer (scanned); needs OCR first |
-| 657 | اضطراب الشخصية الحدية الشبح القاتل 50392 (2).pdf | no text layer (scanned); needs OCR first |
 | 658 | اضطراب ثنائي القطب-الوجداني (2).pdf | no text layer (scanned); needs OCR first |
-| 660 | اضطرابات الشخصية أنماطها قياسها (2).pdf | no text layer (scanned); needs OCR first |
-| 662 | الارشاد والعلاج النفسي الاسري (2).pdf | no text layer (scanned); needs OCR first |
-| 663 | الاضرابات النفسية و العقلية و السلوكية (الوبائيات -التعريف-محاكات التشخيص-الاسباب-العلاج-المال و المسار).pdf | no text layer (scanned); needs OCR first |
-| 665 | الاضطرابات السلوكية للاطفال عادل عبدالله (2).pdf | no text layer (scanned); needs OCR first |
-| 666 | الاكتئاب مرض العصر اسبابه و انواعه و علاجه (2).pdf | no text layer (scanned); needs OCR first |
-| 668 | الإرشاد التعاطفي المعنى والسياق والأخلاقيات والمهارات (2).pdf | no text layer (scanned); needs OCR first |
-| 672 | التفكير الإيجابي - (2).pdf | no text layer (scanned); needs OCR first |
-| 675 | الخصائص السيكومترية لمقياس تقدير أعراض اضطراب السلوك الفوضوي لدي فئات عمرية مختلفة - الدسوقي، مجدي محمد محمد.pdf | no text layer (scanned); needs OCR first |
-| 676 | الدراسة التطورية للقلق (2).pdf | no text layer (scanned); needs OCR first |
-| 677 | الرضا النفسى (2).pdf | no text layer (scanned); needs OCR first |
-| 679 | الشخصية مقوماتها سلوكها علاقتها بالتعلم (2).pdf | no text layer (scanned); needs OCR first |
 | 684 | العلاج المعرفى السلوكى.pdf | no text layer (scanned); needs OCR first |
-| 685 | العلاج المعرفي السلوكي لاضطراب الوسواس القهري (2).pdf | no text layer (scanned); needs OCR first |
-| 686 | العلاج المعرفي السلوكي لأضطرابات الشخصية.pdf | no text layer (scanned); needs OCR first |
-| 690 | العلاج النفسي السلوكي المعرفي الحديث-عبد الستار ابراهيم - عبد الستار إبراهيم (2).pdf | no text layer (scanned); needs OCR first |
-| 691 | العلاج النفسي وتعديل السلوك الانساني بطريقة الاضداد - يوسف مدن (2).pdf | no text layer (scanned); needs OCR first |
-| 692 | العلاج+النفسى+السلوكى(1).pdf | no text layer (scanned); needs OCR first |
-| 693 | الغضب لــ ويليام جراي ديفور (2).pdf | no text layer (scanned); needs OCR first |
-| 694 | الغيرة والخيانة - عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 698 | المهارات في أخذ القصة السريرية و الفحص السريري - روندا بايرن (2).pdf | no text layer (scanned); needs OCR first |
-| 699 | الوسواس القهري علاجه السلوكي والدوائي - لي باير.pdf | no text layer (scanned); needs OCR first |
-| 700 | الوسواس القهري مرض نفسي أم أحاديث شيطانية - د. طارق بن علي الحبيب.pdf | no text layer (scanned); needs OCR first |
-| 701 | اليقظة+الذ+هنية.pdf | no text layer (scanned); needs OCR first |
-| 702 | اليقظة+الذهنية (2).pdf | no text layer (scanned); needs OCR first |
-| 706 | أساليب العصف الذهني حسين محمد حسنين (2).pdf | no text layer (scanned); needs OCR first |
-| 711 | تشخيص الأمراض النفسية للراشدين.pdf | no text layer (scanned); needs OCR first |
-| 712 | تعديل وبناء سلوك الاطفال.pdf | no text layer (scanned); needs OCR first |
-| 713 | تعلم القراءة السريعة خلال 10 أيام - روندا بايرن (2).pdf | no text layer (scanned); needs OCR first |
-| 714 | تمسك بأطفالك جوردون نيوفيلد وجابور ماتيه.pdf | no text layer (scanned); needs OCR first |
-| 723 | شوربة دجاج للروح قل وداعا للتوتر (2).pdf | no text layer (scanned); needs OCR first |
-| 724 | ضد-الإكتئاب.pdf | no text layer (scanned); needs OCR first |
-| 725 | عالج نفسك من القلق والتوتر (2).pdf | no text layer (scanned); needs OCR first |
-| 726 | عقول مشتتة جابور ماتيه.pdf | no text layer (scanned); needs OCR first |
-| 728 | عندما يقول الجسد لا جابور ماتيه.pdf | no text layer (scanned); needs OCR first |
-| 729 | فاعلية التدريب على اليقظة العقلية كمدخل سلوكي جدلي في خفض صعوبات التنظيم الإنفعالي لدى الطالبات ذوات اضطراب الشخصية الحدية وأثره على أعراض هذا الاضطراب - أبو زيد، أحمد محمد جاد الرب. قسم التربية الخاصة، كلية الشرق العربي للدراسات العليا.pdf | no text layer (scanned); needs OCR first |
-| 730 | فخ التعلق - الشيماء عبد العال.pdf | no text layer (scanned); needs OCR first |
-| 731 | فقدان الشهية العصبي-1 (2).pdf | no text layer (scanned); needs OCR first |
-| 732 | فقط اسأل الأسئلة المناسبة (2).pdf | no text layer (scanned); needs OCR first |
-| 733 | فن السؤال - تيري فادم (2).pdf | no text layer (scanned); needs OCR first |
-| 735 | قواعد الحب (2).pdf | no text layer (scanned); needs OCR first |
-| 736 | قواعد الحياة ـ - ريتشارد تمبلر (2).pdf | no text layer (scanned); needs OCR first |
-| 737 | قواعد العمل ل ريتشارد (2).pdf | no text layer (scanned); needs OCR first |
-| 738 | قوة إتخاذ القرار (2).pdf | no text layer (scanned); needs OCR first |
-| 739 | كتاب اصنع وقتا أكثر من المتاح جايك ناب وجون زيراتسكي.pdf | no text layer (scanned); needs OCR first |
-| 740 | كتاب الانضباط الذاتي عبد الكريم بكار.pdf | no text layer (scanned); needs OCR first |
-| 741 | كتاب التوازن أساس الحياة الطيبة عبد الكريم بكار.pdf | no text layer (scanned); needs OCR first |
-| 742 | كتاب الحب احسن دواء.pdf | no text layer (scanned); needs OCR first |
-| 743 | كتاب الذكاء المرح أنتوني دي بيندت.pdf | no text layer (scanned); needs OCR first |
-| 744 | كتاب الرجل الذي ظن أن العمل حياته ناومي شراغاي.pdf | no text layer (scanned); needs OCR first |
-| 745 | كتاب الزوج أول من يشكو.pdf | no text layer (scanned); needs OCR first |
-| 746 | كتاب الشعور الجيد ديفيد دي. بيرنز.pdf | no text layer (scanned); needs OCR first |
-| 747 | كتاب الطلاق ليس حلًا.pdf | no text layer (scanned); needs OCR first |
-| 748 | كتاب العلاج التخطيطي لاضطراب الشخصية الحدية أرنود أرنتز وهاني فان جندرين.pdf | no text layer (scanned); needs OCR first |
-| 749 | كتاب العلاج السلوكي المعرفي ببساطة [CBT] ماثيو مكاي.pdf | no text layer (scanned); needs OCR first |
-| 750 | كتاب العمل مع العدو مايك ليبلينج.pdf | no text layer (scanned); needs OCR first |
-| 751 | كتاب الغباء العاطفي دين برنيت.pdf | no text layer (scanned); needs OCR first |
-| 752 | كتاب القلق هو العدو نك ترينتون.pdf | no text layer (scanned); needs OCR first |
-| 753 | كتاب المرونة النفسية بندر آل جلالة.pdf | no text layer (scanned); needs OCR first |
-| 754 | كتاب المنهج الذي لا يدرس خولة فؤاد علي.pdf | no text layer (scanned); needs OCR first |
-| 755 | كتاب امرأة عاجزة عن الحب (1).pdf | no text layer (scanned); needs OCR first |
-| 756 | كتاب امرأة في محنة.pdf | no text layer (scanned); needs OCR first |
-| 757 | كتاب أبي الذي أكره عماد رشاد عثمان.pdf | no text layer (scanned); needs OCR first |
-| 758 | كتاب أحببت وغداً PDF عماد رشاد عثمان.pdf | no text layer (scanned); needs OCR first |
-| 759 | كتاب إعادة ضبط شغفك بدر التميمي.pdf | no text layer (scanned); needs OCR first |
-| 760 | كتاب حب بلا زواج وزواج بلا حب.pdf | no text layer (scanned); needs OCR first |
-| 761 | كتاب روعة الزواج د. عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 762 | كتاب سطوة العواطف دافيد ساندر.pdf | no text layer (scanned); needs OCR first |
-| 763 | كتاب صعوبة التخلص من العادات راسل أ. بولدراك.pdf | no text layer (scanned); needs OCR first |
-| 764 | كتاب ضعي حدا للتوتر قبل أن يضع حدا لك كيفن ليمان.pdf | no text layer (scanned); needs OCR first |
-| 765 | كتاب ظلام في رأسي رانيا سامي.pdf | no text layer (scanned); needs OCR first |
-| 766 | كتاب فن احتواء الذات هال ستون وسيدرا ستون.pdf | no text layer (scanned); needs OCR first |
-| 767 | كتاب قلق الأسئلة عبد الله بن صلاح الشهري.pdf | no text layer (scanned); needs OCR first |
-| 768 | كتاب قوانين التحرر من الصراع النفسي PDF يوسف الحسني.pdf | no text layer (scanned); needs OCR first |
-| 769 | كتاب متعة عدم الكمال ديمون زهاريادس.pdf | no text layer (scanned); needs OCR first |
-| 770 | كتاب متعلق أمير ليفين وراشيل إس إف هيلر.pdf | no text layer (scanned); needs OCR first |
-| 771 | كتاب مساحة نفسية مصطفى النحاس.pdf | no text layer (scanned); needs OCR first |
-| 772 | كتاب ممتلئ بالفراغ عماد رشاد عثمان.pdf | no text layer (scanned); needs OCR first |
-| 773 | كتاب هبة العلاج النفسي إرفين يالوم.pdf | no text layer (scanned); needs OCR first |
-| 774 | كتاب وهم المعرفة ستيفن سلومان وفيليب فيرنباخ.pdf | no text layer (scanned); needs OCR first |
-| 775 | كيف تقوم بالدراسة الاكلينكية الجزء الاول سامية القطان - [mohamed] (2).pdf | no text layer (scanned); needs OCR first |
-| 776 | كيف تنقذ علاقتك الزوجية من الانهيار (2).pdf | no text layer (scanned); needs OCR first |
-| 779 | مبادئ الفلسفة 101 بول كلينمان - (2).pdf | no text layer (scanned); needs OCR first |
-| 780 | مبادئ علم النفس 101 بول كلينمان (2).pdf | no text layer (scanned); needs OCR first |
-| 781 | مبدأ القيادة الاكتر فعالية في العالم (2).pdf | no text layer (scanned); needs OCR first |
-| 782 | متاعب الزواج - عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 783 | محاط بالانتكاسات - (2).pdf | no text layer (scanned); needs OCR first |
-| 784 | محاط بالرؤساء السيئين والموظفين الكسالى ، توماس إريكسون - (2).pdf | no text layer (scanned); needs OCR first |
-| 785 | محاط بالنرجسيين ، توماس إريكسون.pdf | no text layer (scanned); needs OCR first |
-| 786 | مصيدة التشتت - ahmad ramhi.pdf | no text layer (scanned); needs OCR first |
-| 787 | معنى الحب - عادل صادق.pdf | no text layer (scanned); needs OCR first |
-| 789 | منهج مهارات التفكير 1.pdf | no text layer (scanned); needs OCR first |
-| 790 | مواطن الضعف لديك - صفحات مفردة (2).pdf | no text layer (scanned); needs OCR first |
 | 1075 | mood chart edited.pdf | no text layer (scanned); needs OCR first |
-| 1113 | دليل لعلاج الصدمة النفسية واضطرابات كرب ما بعد الصدمة - محمد نجيب أحمد الصبوة.pdf | no text layer (scanned); needs OCR first |
-| 2008 | ا,كتاب الاطفال المزعجون,دكتور مصطفي ابو سعد,.pdf | no text layer (scanned); needs OCR first |
-| 2016 | الارشاد السلوكى المعرفى لاضطرابات القلق لدى الاطفال.pdf | no text layer (scanned); needs OCR first |
-| 2018 | الاسره وصحتها النفسية.pdf | no text layer (scanned); needs OCR first |
-| 2020 | الاضطرابات السلوكية للأطفال والمراهقين.pdf | no text layer (scanned); needs OCR first |
-| 2022 | الأخطار النفسية التي تواجه أبنائنا.pdf | no text layer (scanned); needs OCR first |
-| 2023 | الأطفال واللعب.pdf | no text layer (scanned); needs OCR first |
-| 2026 | الألعاب التدريبية - مجموعة جيدة من الألعاب.pdf | no text layer (scanned); needs OCR first |
-| 2028 | الإضطرابات النفسية للأطفال عبدالله عسكر.pdf | no text layer (scanned); needs OCR first |
-| 2030 | البناء النفسي للأطفال ذوى الجنوح الكامن.pdf | no text layer (scanned); needs OCR first |
-| 2038 | الصحة النفسية للطفل.pdf | no text layer (scanned); needs OCR first |
-| 2040 | الصمود لدى الأطفال.pdf | no text layer (scanned); needs OCR first |
-| 2046 | العلاج المعرفي السلوكي المعاصر.pdf | no text layer (scanned); needs OCR first |
-| 2050 | العلاج المعرفي جوديث بك.pdf | no text layer (scanned); needs OCR first |
-| 2052 | العنف المدرسي.pdf | no text layer (scanned); needs OCR first |
-| 2054 | الكذب في سلوك الأطفال.pdf | no text layer (scanned); needs OCR first |
-| 2055 | المشكلات السلوكية لدى الاطفال _ الظاهرة- الوقاية- العلاج .pdf | no text layer (scanned); needs OCR first |
-| 2057 | النشاط الزائد لدى الأطفال.pdf | no text layer (scanned); needs OCR first |
-| 2061 | أخطاء شائعة في التعامل مع المراهقين.pdf | no text layer (scanned); needs OCR first |
-| 2067 | تربية الأطفال والمراهقين المضطربين سلوكيا.pdf | no text layer (scanned); needs OCR first |
-| 2069 | تعديل سلوك المراهقين.pdf | no text layer (scanned); needs OCR first |
-| 2073 | جنوح الأحداث.pdf | no text layer (scanned); needs OCR first |
-| 2079 | علم النفس اللعب.pdf | no text layer (scanned); needs OCR first |
-| 2082 | عين العقل د.عبدالستار ابراهيم .pdf | no text layer (scanned); needs OCR first |
-| 2085 | مخاوف الأطفال التشخيص و العلاج.pdf | no text layer (scanned); needs OCR first |
-| 2089 | مشاكل الطفل والمراهق النفسية - حمزة الجبالي.pdf | no text layer (scanned); needs OCR first |
-| 2091 | مشكلات الأطفال والمراهقين وأساليب المساعدة فيها.PDF | no text layer (scanned); needs OCR first |
-| 2093 | مشكلات الطفولة والمراهقة- اسسها الفسيولوجية والنفسية.pdf | no text layer (scanned); needs OCR first |
-| 2114 | سيكولوجية الفروق الفردية _ علم النفس الفارقي.pdf | no text layer (scanned); needs OCR first |
-| 2118 | الذكاء الانفعالي و علم النفس التربوي.pdf | no text layer (scanned); needs OCR first |
-| 2131 | ارشاد اسر الاطفال المعوقين.pdf | no text layer (scanned); needs OCR first |
-| 2148 | الإشراف في الإرشاد النفسي التربوي _ الأسس و النظريات - صالح الداهري.pdf | no text layer (scanned); needs OCR first |
-| 2151 | التصميم الناجح لبرامج الإرشاد النفسي المدرسية الشاملة .pdf | no text layer (scanned); needs OCR first |
-| 2155 | التكيف _ مشكلات و حلول 3.1.2_[files].pdf | no text layer (scanned); needs OCR first |
-| 2157 | التكيف و الصحة النفسية للطفل 3.1.2_[files].pdf | no text layer (scanned); needs OCR first |
-| 2159 | التوجيه و الإرشاد النفسي و السلوكي للطلاب 3.1.2_[files].pdf | no text layer (scanned); needs OCR first |
-| 2162 | التوجيه والأرشاد النفسي للأطفال الصغار.pdf | no text layer (scanned); needs OCR first |
-| 2164 | التوجيه والإرشاد الطلابي.pdf | no text layer (scanned); needs OCR first |
-| 2175 | العلاج بالمعني _ النظرية- الفنيات- التطبيق 3.1.2_[files].pdf | no text layer (scanned); needs OCR first |
-| 2180 | المهارات الإرشادية.pdf | no text layer (scanned); needs OCR first |
-| 2184 | إرشاد الكبار وذويهم.pdf | no text layer (scanned); needs OCR first |
-| 2193 | سيكولوجية الطفل الرافض للمدرسة 3.1.2_[files].pdf | no text layer (scanned); needs OCR first |
-| 2198 | فنيات الإرشاد النفسي لذوي الإحتياجات الخاصة و أسرهم.pdf | no text layer (scanned); needs OCR first |
-| 2202 | مبادئ الأرشاد النفسي في المجال العسكري.pdf | no text layer (scanned); needs OCR first |
-| 2206 | مقدمة في الإرشاد النفسي.pdf | no text layer (scanned); needs OCR first |
-| 2211 | نظريات التعلم0 - 2006.pdf | no text layer (scanned); needs OCR first |
-| 2212 | نظريات التعلم0.pdf | no text layer (scanned); needs OCR first |
-| 2230 | تحليل السلوك التطبيقى.pdf | no text layer (scanned); needs OCR first |
-| 2231 | تصنيف المراحل العمرية.pdf | no text layer (scanned); needs OCR first |
-| 2234 | generic-7__ت - ٤٨٤٣٨٧٩ - scanned image, no text layer, needs OCR.pdf | no text layer (scanned); needs OCR first |
-| 2235 | generic-7__مطبعة اليازجي - دمشق - ٢٣١١٢٧٩ - scanned image, no text layer, needs OCR.pdf | no text layer (scanned); needs OCR first |
-| 2236 | generic-7__٨ شارعكشررة scan - scanned image, no text layer, needs OCR.pdf | no text layer (scanned); needs OCR first |
 | 2260 | 2023__2023-3__www.ibtesama.com_me3refaty.pdf | no text layer (scanned); needs OCR first |
 | 2261 | 2023__2023-3__www.ibtesama.com_www.ibtesama.com.pdf | no text layer (scanned); needs OCR first |
 | 2262 | 2025__Arabic__https---maktbah.net-.pdf | no text layer (scanned); needs OCR first |
@@ -4762,8 +5314,7 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2290 | generic__Generic 7__www.ibtesamh.com-vb.pdf | no text layer (scanned); needs OCR first |
 | 2291 | generic__Generic 7__www.ibtesamh.com-vb_www.ibtesamh.com-vb.pdf | no text layer (scanned); needs OCR first |
 | 2292 | generic__Generic 7__www.s0s0.com-vb_www.s0s0.com-vb.pdf | no text layer (scanned); needs OCR first |
-| 2293 | generic__Generic 7__ت - ٤٦٤١١٤٤_كمال سالم سيسالم.pdf | no text layer (scanned); needs OCR first |
-| 2294 | generic__Generic 7__شارع الجبلاية بالأوبرا - الجزيرة - القاهرة. ت- ٢٧٣٥٤٥٢٦ - ٢٧٣٥٤٥٢٤_a.pdf | no text layer (scanned); needs OCR first |
+| 2293 | generic__Generic 7__ت - ٤٦٤١١٤٤_كمال سالم سيسالم.pdf | Arabic pass: Body unreadable: available end pages blank; extra OCR of PDF pages 80-112 returned no text and missing XObject/ExtGState resource errors; readable title/front matter only |
 | 2307 | generic__Generic 9__http---arabicbooks.org_a.pdf | no text layer (scanned); needs OCR first |
 | 2308 | generic__Generic 9__http---nj180degree.com.pdf | no text layer (scanned); needs OCR first |
 | 2309 | generic__Generic 9__http---www.ibtesama.com-vb.pdf | no text layer (scanned); needs OCR first |
@@ -4785,40 +5336,19 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2325 | generic__Generic 9__www.ibtesamh.com-vb.pdf | no text layer (scanned); needs OCR first |
 | 2326 | generic__Generic 9__www.ibtesamh.com-vb_www.ibtesamh.com-vb.pdf | no text layer (scanned); needs OCR first |
 | 2327 | generic__Generic 9__www.s0s0.com-vb_www.s0s0.com-vb.pdf | no text layer (scanned); needs OCR first |
-| 2328 | generic__Generic 9__www.s0s0.com-vb_أنتوني روبينز.pdf | no text layer (scanned); needs OCR first |
 | 2330 | 2024__2024-2__marian id 2 - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2331 | 2024__2024-2__السعادة الواقعية - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2332 | 2024__2024-2__العادات العصبية - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2334 | 2025__Arabic__CamScanner ٠٦-١٦-٢٠٢٣ ٢٣.١٤(1)_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2335 | 2025__Arabic__CamScanner ١٣-٠٣-٢٠٢٤ ١٦.٣٣_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2336 | 2025__Arabic__CamScanner ١٤-٠٣-٢٠٢٤ ٢٣.١٩_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2337 | 2025__Arabic__CamScanner ١٥-٠٤-٢٠٢٤ ٠٦.٣٩_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2338 | 2025__Arabic__CamScanner ١٥-٠٥-٢٠٢٤ ١٠.٥٠_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2339 | 2025__Arabic__CamScanner ١٥-١٢-٢٠٢٣ ٠٢.٠٧_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2340 | 2025__Arabic__CamScanner ١٦-٠٢-٢٠٢٤ ١٥.٣٦_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2341 | 2025__Arabic__CamScanner ١٧-٠٢-٢٠٢٤ ٠٩.٠١_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2342 | 2025__Arabic__CamScanner ٢٩-٠٦-٢٠٢٤ ٠٧.٤٠_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2343 | 2025__Arabic__توقف عن إرضاء الآخرين_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2344 | 2025__Arabic__كيف أنظم حياتي-ضَــاد_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2345 | 2025__Arabic__كيف تكتشف ذاتك؟-ضَــاد_CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2351 | generic__Generic 7__Nouveau document 1_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2352 | generic__Generic 7__ابقى قويا 365 يوم في السنة -ديمي لوفاتو_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2353 | generic__Generic 7__الملزمة التدريبية لبرنامج تقدير الذات والثقة بالنفس_CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2354 | generic__Generic 7__النمو الحركي للطفل_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2355 | generic__Generic 7__مستند جديد ٢٠١٩-٠٢-٠٥ ١٧.٣٣.٢٣_CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2356 | generic__Generic 7__مستند جديد_CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2359 | generic__Generic 9__ACDSee PDF Image.pdf | no text layer (scanned); needs OCR first |
 | 2360 | generic__Generic 9__ACDSee ProPrint Job_cc.pdf | no text layer (scanned); needs OCR first |
 | 2361 | generic__Generic 9__ACDSeePrint Job_hp.pdf | no text layer (scanned); needs OCR first |
 | 2363 | generic__Generic 9__Flash_E3CDE3CF.pdf | no text layer (scanned); needs OCR first |
-| 2365 | generic__Generic 9__انفعالات -اوشو_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2366 | generic__Generic 9__سيغموند فرويد في زمانه وفي زماننا ل اليزابيث رودينسكو_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2367 | generic__Generic 9__محمود عرفه .تمييز بصري مستوي متقدم_CamScanner.pdf | no text layer (scanned); needs OCR first |
+| 2367 | generic__Generic 9__محمود عرفه .تمييز بصري مستوي متقدم_CamScanner.pdf | Arabic pass: CamScanner images, OCR yields no text; unreadable |
 | 2368 | generic__Generic 9__محمود عرفه خطة علاج فرديه لصعوبات التعلم_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2369 | generic__Generic 9__مستند جديد ٠٥-١٦-٢٠٢٠ ٠١.٠٩.٢٥_CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2370 | generic__Generic 9__مستند جديد_CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2375 | untouched__indicators__4.pdf | no text layer (scanned); needs OCR first |
 | 2389 | generic__Generic 7__Microsoft Word - 0 PG.doc_mb.pdf | no text layer (scanned); needs OCR first |
+| 2407 | generic__Generic 7__Microsoft Word - الرسالة.doc_seclibxp.pdf | Arabic pass: scanned thesis on traffic workers' stress; OCR of the contents and the back matter is blank or garbled, so no terms could be read |
 | 2432 | generic__Generic 9__Microsoft Word - ßÊÇÈ ÞæÇÚÏ ÇáËÑÇÁ.doc_Maison XP@MAISONXP.pdf | no text layer (scanned); needs OCR first |
 | 2610 | 2023__2023-3__Silent Shutter event proposal_Mina Maher.pdf | no text layer (scanned); needs OCR first |
 | 2611 | 2023__2023-3__nov__Silent Shutter CR 2023.pdf | no text layer (scanned); needs OCR first |
@@ -4833,14 +5363,12 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2627 | DOC-20231115-WA0045. - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2636 | gadwal - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2651 | بطاقة.pdf | no text layer (scanned); needs OCR first |
-| 2652 | سجل تجاري الاهلي للتنمية العقارية 23 مارس 2023.pdf | no text layer (scanned); needs OCR first |
 | 2653 | CamScanner 10-17-2023 14.05 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2654 | DOC-20231023-WA0083. - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2666 | operation - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2667 | Computer Questions g7 - ismail - [2010].pdf | no text layer (scanned); needs OCR first |
 | 2668 | Computer sheet without answers - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2669 | computer revision - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2672 | دين مسيحي.pdf | no text layer (scanned); needs OCR first |
 | 2680 | CamScanner 11-10-2023 13.21 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2681 | CamScanner 11-10-2023 13.22 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2682 | CamScanner 11-10-2023 13.23 - CamScanner.pdf | no text layer (scanned); needs OCR first |
@@ -4858,14 +5386,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2736 | Grade 7 National Subjects - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2737 | CamScanner 12-04-2023 17.35 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2740 | quater 2 german - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2741 | CamScanner 11-08-2023 15.51 - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2742 | الإحصاء النفسي.pdf | no text layer (scanned); needs OCR first |
-| 2743 | الإستراتيجيات الإرشادية لتخفيف الضغوط النفسية وتنمية الصحة النفسية - مصطفى حجازي.pdf | no text layer (scanned); needs OCR first |
-| 2746 | دراسة عربي عن العلاج الجدلي السلوكي - أبو زيد، أحمد محمد جاد الرب.pdf | no text layer (scanned); needs OCR first |
-| 2749 | صحة العلاقات - مكتبة زاد.pdf | no text layer (scanned); needs OCR first |
-| 2750 | علاج القلق.pdf | no text layer (scanned); needs OCR first |
-| 2751 | كتاب الاختلالات الزواجيه صفاء اسماعيل.pdf | no text layer (scanned); needs OCR first |
-| 2764 | مراجعة العربي quartet 3 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2766 | G7 sheet mainpoints.pdf re. - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2774 | Grammer Quiz - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2778 | grammer only - CamScanner.pdf | no text layer (scanned); needs OCR first |
@@ -4881,34 +5401,17 @@ Single master record of the book-scanning project. Source of truth for status is
 | 2799 | CamScanner 03-26-2024 14.06 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2802 | CamScanner 03-25-2024 14.04 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2803 | CamScanner 03-26-2024 12.24 - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2804 | CamScanner 03-19-2024 15.13 - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2805 | CamScanner 04-25-2024 14.30 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2806 | CS Sign 03-16-2024 20.55 - CamScanner.pdf | no text layer (scanned); needs OCR first |
-| 2807 | CamScanner 03-16-2024 20.45 - CamScanner.pdf | no text layer (scanned); needs OCR first |
 | 2814 | t.me-qurssan (2).pdf | no text layer (scanned); needs OCR first |
 | 2823 | اعرف نفسك.pdf | no text layer (scanned); needs OCR first |
 | 2828 | البطاقة الضريبيه [Mohamed HAMED].pdf | no text layer (scanned); needs OCR first |
-| 2831 | الشخصيات.pdf | no text layer (scanned); needs OCR first |
-| 2835 | الصحة النفسية والعلاج النفسي.pdf | no text layer (scanned); needs OCR first |
-| 2836 | العلاج المعرفي الأسس والأبعاد - جوديث بيك.pdf | no text layer (scanned); needs OCR first |
-| 2838 | الكتب 2023-01-27 20.04.pdf | no text layer (scanned); needs OCR first |
-| 2842 | المسيح فى جميع الكتب.pdf | no text layer (scanned); needs OCR first |
-| 2845 | ايات في رموز.pdf | no text layer (scanned); needs OCR first |
-| 2847 | أسس الصحة النفسية.pdf | no text layer (scanned); needs OCR first |
+| 2845 | ايات في رموز.pdf | Arabic pass: skipped, images of Bible verse riddles, no text |
 | 2853 | خطاب الصرف لاصحي.pdf | no text layer (scanned); needs OCR first |
 | 2854 | خطاب الموافقة علي مشروع الكهرباء بالمشروع.pdf | no text layer (scanned); needs OCR first |
 | 2866 | طحالب 18.pdf | no text layer (scanned); needs OCR first |
-| 2880 | مراجعة جان.pdf | no text layer (scanned); needs OCR first |
-| 2881 | مراكز الخدمة الموصى بها ١٢-٢٠١٩ copy 16.pdf | no text layer (scanned); needs OCR first |
-| 2882 | مستندات-الختم-1 (1).pdf | no text layer (scanned); needs OCR first |
-| 2884 | مشهر ارض جولدن بارك.pdf | no text layer (scanned); needs OCR first |
-| 2888 | من 1 الي 5.pdf | no text layer (scanned); needs OCR first |
-| 2889 | من-بدائع-الأدب-الصيني-القديم-kutub-pdf.net 1.pdf | no text layer (scanned); needs OCR first |
 | 2890 | مينا محب ماهر ميخائيل.pdf | no text layer (scanned); needs OCR first |
-| 2895 | مقياس التفكير الانتحاري موري.pdf | no text layer (scanned); needs OCR first |
 | 2907 | Emotional Stability and Conscientiousnes (2).pdf | no text layer (scanned); needs OCR first |
 | 2923 | Strategic Agility (2).pdf | no text layer (scanned); needs OCR first |
-| 2940 | التوحد و اضطرابات التواصل 3 (2).pdf | no text layer (scanned); needs OCR first |
 | 2951 | 0016-01-011_1.pdf | no text layer (scanned); needs OCR first |
 | 2972 | Apologia.pdf | no text layer (scanned); needs OCR first |
 | 2978 | Attachment Theory in Practice - Emotionally Focused Therapy (EFT) with Individuals, Couples, and Families - Johnson, Susan M. (2019) (The Guilford Press) [download-site copy, may be excerpt] (2019).pdf | no text layer (scanned); needs OCR first |
@@ -4927,13 +5430,6 @@ Single master record of the book-scanning project. Source of truth for status is
 | 3181 | new segel togary.pdf | no text layer (scanned); needs OCR first |
 | 3183 | p-51-f-356.pdf | no text layer (scanned); needs OCR first |
 | 3196 | tasgeel kema modafa.pdf | no text layer (scanned); needs OCR first |
-| 3201 | اختبار التوتر النفسي مجدي حبيب.pdf | no text layer (scanned); needs OCR first |
-| 3202 | اختبار الشخصية المتعدد اﻻوجه.pdf | no text layer (scanned); needs OCR first |
-| 3207 | الأناجيل الإزائية متى ومرقس ولوقا - الأب بولس الفغالي.pdf | no text layer (scanned); needs OCR first |
-| 3208 | التفكير السريع والبطيء - دانيال كانمان.pdf | no text layer (scanned); needs OCR first |
-| 3220 | ساعة بساعة مع اناجيل اسبوع الالام.pdf | no text layer (scanned); needs OCR first |
-| 3222 | سيكولوجية الجماهير.pdf | no text layer (scanned); needs OCR first |
-| 3223 | شيكاغو علاء الأسواني - Alaa Al-Aswany.pdf | no text layer (scanned); needs OCR first |
 | 3325 | Behavior Analysis- Foundations & Applications  .pdf | Duplicate of order 3323 (identical text); scanned once under 3323 |
 | 3386 | Critical Thinking  23.pdf | Duplicate copy of queue order 3385 (identical extracted text); not scanned. |
 | 3593 | Red Gray Bold Emotional Control Presentation (11.69 x 8.27 in) - Mina Moheb Maher.pdf | no text layer (scanned); needs OCR first |
@@ -5007,882 +5503,22 @@ Single master record of the book-scanning project. Source of truth for status is
 | 4031 | rwa-pre 230603 200040.pdf | no text layer (scanned); needs OCR first |
 | 4032 | segel togary 2023.pdf | no text layer (scanned); needs OCR first |
 | 4039 | wieder........23-1.pdf | no text layer (scanned); needs OCR first |
-| 4047 | المشكلات السلوكية لدى الاطفال الظاهرة الوقاية العلاج 3.pdf | no text layer (scanned); needs OCR first |
 | 4048 | ايمان جميل نجيب يوسف.pdf | no text layer (scanned); needs OCR first |
 | 4050 | بطاقه ضريبية توكل.pdf | no text layer (scanned); needs OCR first |
 | 4051 | بطاقه ضريبيه.pdf | no text layer (scanned); needs OCR first |
 | 4054 | دينا أحمد طه اسماعيل.pdf | no text layer (scanned); needs OCR first |
-| 4056 | شكراً لمن صوّر الكتاب; قمنا فقط بتخفيض حجمه https t.me Passion_1 - شكراً لمن صوّر الكتاب.pdf | no text layer (scanned); needs OCR first |
-| 4058 | فنيات العلاج المعرفي - روبرت.pdf | no text layer (scanned); needs OCR first |
 | 4212 | Aggression Scale Manual.pdf | no text layer (scanned); needs OCR first |
 | 4301 | BDI II Manual PDF.pdf | no text layer (scanned); needs OCR first |
 | 4633 | Erratum of the Four Fundamentals ... - - Jacques Lacan - Parasitic Ventures Press.pdf | no text layer (scanned); needs OCR first |
 | 4831 | Intentional Relationship in OT Practice  .pdf | no text layer (scanned); needs OCR first |
 | 4861 | Janina Fisher Trauma Chart.pdf | no text layer (scanned); needs OCR first |
 | 5717 | Untitled-2 - Bellwood Max.pdf | no text layer (scanned); needs OCR first |
-| 6015 | - ⁨مستقبل المشاعر⁩  .pdf | no text layer (scanned); needs OCR first |
 | 6026 | 1141.pdf | no text layer (scanned); needs OCR first |
-| 6039 | 2علم النفس المعرفي.pdf | no text layer (scanned); needs OCR first |
 | 6049 | 4_5810136366805158357.pdf | no text layer (scanned); needs OCR first |
-| 6056 | 601- مقاييس الشخصية 2  .pdf | no text layer (scanned); needs OCR first |
-| 6065 | APA_7_التوثيق_العلمي_للمراجع_وفق_الإصدار_السابع_5_1.pdf | no text layer (scanned); needs OCR first |
-| 6231 | ابدأ بالأهم ولو كان صعبا - 74255  .pdf | no text layer (scanned); needs OCR first |
-| 6232 | اتخاذ القرار وحل المشكلات ، جون آدير ، حصريات مجلة الابتسامة  .pdf | no text layer (scanned); needs OCR first |
-| 6238 | اختبارات القياس النفسي.pdf | no text layer (scanned); needs OCR first |
-| 6242 | ازالة القلق - جودسن بروير  .pdf | no text layer (scanned); needs OCR first |
-| 6248 | اضطراب الهلع و ثورة العلاج المعرفي السلوكي  .pdf | no text layer (scanned); needs OCR first |
-| 6251 | اضطرابات الشخصية أنماطها قياسها 2  .pdf | no text layer (scanned); needs OCR first |
-| 6269 | الاصول_الوثنية_للمسيحية_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6270 | الاضطرابات النفسية والعقلية محمد حسن غانم  .pdf | no text layer (scanned); needs OCR first |
-| 6272 | الاعيب يلعبها البشر  .pdf | no text layer (scanned); needs OCR first |
-| 6275 | الالتفات إلى ألم الآخرين  .pdf | no text layer (scanned); needs OCR first |
-| 6278 | الامراض النفسية الاجتماعية.pdf | no text layer (scanned); needs OCR first |
-| 6279 | الانا والنحن .. راينر فونك.pdf | no text layer (scanned); needs OCR first |
-| 6282 | الانسان يبحث عن نفسه-كارل يونغ  .pdf | no text layer (scanned); needs OCR first |
-| 6286 | الاهداف براين تريسي  .pdf | no text layer (scanned); needs OCR first |
-| 6287 | الأب الغني، الأب الفقير ـ  .pdf | no text layer (scanned); needs OCR first |
-| 6289 | الأساليب الإحصائية في العلوم النفسية والتربوية والإجتماعية  .pdf | no text layer (scanned); needs OCR first |
-| 6296 | الإحصاء الوصفي في العلوم النفسية والتربوية نادية عبد السلام  .pdf | no text layer (scanned); needs OCR first |
-| 6310 | الإنسان يبحث عن نفسه   ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6311 | الإنسان_ورموزه_سيكولوجيا_العقل_الباطن_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6313 | البحث - العلمي - مفهومه - وأدواته - وأساليبه ذوقان عبيدات  .pdf | no text layer (scanned); needs OCR first |
-| 6317 | البنية_النفسية_عند_الانسان_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6320 | التأثير - فن الاقناع PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6322 | التحكم_الخفي_بالإنسان_فيكتور_بافلوفيتش_شينوف.pdf | no text layer (scanned); needs OCR first |
-| 6323 | التحليل - النفسي - الفوري - ديفيد - ليبرمان المكتبة نت  .pdf | no text layer (scanned); needs OCR first |
-| 6324 | التحليل الذاتي ستيفن لا كنر  .pdf | no text layer (scanned); needs OCR first |
-| 6325 | التحليل النفسي للهستيريا - حالة دورا PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6327 | التخلف الإجتماعي مدخل إلى سيكولوجية  .pdf | no text layer (scanned); needs OCR first |
-| 6329 | التدريب على مهارات العلاج الجدلي السلوكيdbt الادلة واوراق العمل  .pdf | no text layer (scanned); needs OCR first |
-| 6340 | التغلب على اكتئاب المراهقين - كارول فيتزباتريك  .pdf | no text layer (scanned); needs OCR first |
-| 6343 | التفرد والنرجسية ، ماريو جاكوبي  .pdf | no text layer (scanned); needs OCR first |
-| 6345 | التفكير الرياضي في حل المشكلات  .pdf | no text layer (scanned); needs OCR first |
-| 6353 | التنقيب_في_أغوار_النفس_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6361 | الجنس و الصحة النفسية.pdf | no text layer (scanned); needs OCR first |
-| 6362 | الجنس ومعناه الإنساني - كوستى بندلي  .pdf | no text layer (scanned); needs OCR first |
-| 6363 | الحاضر والمستقبل  ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6368 | الحرمان من الأم - مكتبة علم النفس .pdf | no text layer (scanned); needs OCR first |
-| 6380 | الدراما و المسرح في العلاج النفسي PDF  .pdf | no text layer (scanned); needs OCR first |
 | 6385 | الذكاء الانفعالي و علم النفس التربوي  .pdf | no text layer (scanned); needs OCR first |
-| 6392 | الرغبة وتفسيرها .pdf | no text layer (scanned); needs OCR first |
-| 6394 | الرواد النفسيون ، مايك جاي.pdf | no text layer (scanned); needs OCR first |
-| 6395 | الروح_في_الإنسان_والفن_والأدب_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6401 | الشامل في مهارات التفكير ثائر حسين  .pdf | no text layer (scanned); needs OCR first |
-| 6402 | الشخصية الإنسانية و اضطراباتها النفسية رؤية في اطار علم النفس الإيجابي  .pdf | no text layer (scanned); needs OCR first |
-| 6405 | الشخصية النرجسية.pdf | no text layer (scanned); needs OCR first |
-| 6406 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل (1).pdf | no text layer (scanned); needs OCR first |
 | 6407 | الشخصية_النرجسية_دراسة_في_ضوء_التحليل.pdf | no text layer (scanned); needs OCR first |
-| 6409 | الصحة النفسية  .pdf | no text layer (scanned); needs OCR first |
-| 6410 | الصحة النفسية - كتاب - حسن منسي - مكتبة كل الكتب  .pdf | no text layer (scanned); needs OCR first |
-| 6411 | الصحة النفسية ، سناء زهران.pdf | no text layer (scanned); needs OCR first |
-| 6412 | الصحة النفسية خلال مراحل العمر المختلفة  .pdf | no text layer (scanned); needs OCR first |
-| 6413 | الصحة النفسية ـ التكيف ـ فهمي.pdf | no text layer (scanned); needs OCR first |
 | 6417 | الصحة_النفسية_خلال_مراحل_العمر_المختلفة.pdf | no text layer (scanned); needs OCR first |
-| 6425 | الطب النفسي المعاصر 17 Ed 2017  .pdf | no text layer (scanned); needs OCR first |
-| 6436 | العلاج  المعرفي السلوكي المختصر.pdf | no text layer (scanned); needs OCR first |
-| 6444 | العلاج السلوكي المعرفي ببساطة CBT.pdf | no text layer (scanned); needs OCR first |
-| 6448 | العلاج المعرفي الاسس والابعاد.pdf | no text layer (scanned); needs OCR first |
-| 6450 | العلاج المعرفي السلوكي الإكتئاب.pdf | no text layer (scanned); needs OCR first |
-| 6452 | العلاج المعرفي السلوكي أُسُس وتطبيقات الأستاذ الدكتور عادل عبدالله محمد  .pdf | no text layer (scanned); needs OCR first |
-| 6461 | العلاج النفسي الذاتي بقوة التخيل.pdf | no text layer (scanned); needs OCR first |
-| 6465 | العلاج الوظيفى الدليل الشامل  .pdf | no text layer (scanned); needs OCR first |
-| 6468 | العلاج بالفن كمدخل للصحة النفسية.pdf | no text layer (scanned); needs OCR first |
-| 6469 | العلاج بالكلام ، جيفري بيرمان.pdf | no text layer (scanned); needs OCR first |
-| 6473 | العلاج-النفسى-السلوكى-.pdf | no text layer (scanned); needs OCR first |
-| 6479 | العلاج_المعرفي_والاضطرابات_الانفعالية.pdf | no text layer (scanned); needs OCR first |
-| 6481 | العلاج_النفسي_السلوكي_المعرفي_الحديث.pdf | no text layer (scanned); needs OCR first |
-| 6482 | العلاج_النفسي_السلوكي_المعرفي_الحديث_2.pdf | no text layer (scanned); needs OCR first |
-| 6486 | العلاج_بالكلام_إرفين_يالوم_وأدبيات_العلاج_النفسي.pdf | no text layer (scanned); needs OCR first |
-| 6487 | العلاج_بالنقر_تقنية_الحرية_النفسية_نيك_أورتنر.pdf | no text layer (scanned); needs OCR first |
-| 6496 | الفلسفة المادية وتفكيك الإنسان  .pdf | no text layer (scanned); needs OCR first |
-| 6503 | القياس والتقويم التربوى والنفسى  .pdf | no text layer (scanned); needs OCR first |
-| 6506 | الكتاب الاحمر    ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6523 | المدخل الى مناهج البحث العلمي - محمد محمد قاسم PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6524 | المدخل الي علم النفس التربوي.pdf | no text layer (scanned); needs OCR first |
-| 6526 | المرأة_واضطراباتها_النفسية_والعقلية.pdf | no text layer (scanned); needs OCR first |
-| 6532 | المرشد_في_العلاج_الاستعرافي_السلوكي.pdf | no text layer (scanned); needs OCR first |
-| 6538 | المقابلة الدافعية للتغيير  .pdf | no text layer (scanned); needs OCR first |
-| 6539 | المقابلة_في_الارشاد_و_العلاج_النفسي.pdf | no text layer (scanned); needs OCR first |
-| 6540 | المناهج التربوية-محمد حسن حمادات PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6545 | النازية_في_ضوء_علم_النفس_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6546 | النرجسية.pdf | no text layer (scanned); needs OCR first |
-| 6548 | النظريات الحديثة في تفسير السلوك الإجرامي  .pdf | no text layer (scanned); needs OCR first |
-| 6549 | النفس الخافية    ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6555 | الوسواس القهري علاجه السلوكي.pdf | no text layer (scanned); needs OCR first |
-| 6556 | الوسواس القهري و علاجه السلوكي .pdf | no text layer (scanned); needs OCR first |
-| 6559 | الوسواس_القهري_من_منظور_عربي_إسلامي_.pdf | no text layer (scanned); needs OCR first |
-| 6560 | الوصول الي نعم. فن التفاوض  .pdf | no text layer (scanned); needs OCR first |
-| 6566 | انتصار الدين .pdf | no text layer (scanned); needs OCR first |
-| 6567 | انفعالات - جاك دريدا PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6568 | انفعالات النفس PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6569 | آرون_تي_بيك_العلاج_المعرفي_والاضطرابات_الانفعالية.pdf | no text layer (scanned); needs OCR first |
-| 6575 | أرض جديدة ، ايكهارت تول ، نسخة معالجة ومحفضة ، مجلة الابتسامة - 2 PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6579 | أساسيات التوافق النفسي والاضطربات السلوكية والانفعالية  .pdf | no text layer (scanned); needs OCR first |
-| 6581 | أساسيات القياس النفسي وتصميم أدواته ـ معمرية MOD  .pdf | no text layer (scanned); needs OCR first |
-| 6582 | أساسيات علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 6586 | أساليب الإقناع  .pdf | no text layer (scanned); needs OCR first |
-| 6589 | أسباب للبقاء حياً PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6592 | أسس علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 6593 | أسس علم النفس العام - منصور وآخرون  .pdf | no text layer (scanned); needs OCR first |
-| 6594 | أسس علم النفس العام .pdf | no text layer (scanned); needs OCR first |
-| 6597 | أصول البحث العلمي ومناهجه  .pdf | no text layer (scanned); needs OCR first |
-| 6599 | أطلس علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 6629 | إدارة الغضب - جيل لندنفيلد PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6635 | إشكالية المنهج في هيرمينوطيقا بول ريكور ، نحو تأسيس هيرمينوطيقا للحوار  .pdf | no text layer (scanned); needs OCR first |
-| 6641 | إنفعالات النفس  .pdf | no text layer (scanned); needs OCR first |
-| 6650 | برنامج قراءة العقل الاصلي  .pdf | no text layer (scanned); needs OCR first |
-| 6656 | تحميل كتاب "الخروج عن النص"  .pdf | no text layer (scanned); needs OCR first |
-| 6664 | تطور_المتع_البشرية_رغبات_وقيود_لـ_.pdf | no text layer (scanned); needs OCR first |
-| 6665 | تعديل السلوك  .pdf | no text layer (scanned); needs OCR first |
-| 6669 | تفسير الأحلام - فرويد كاملة  .pdf | no text layer (scanned); needs OCR first |
-| 6670 | تقبل الذات  .pdf | no text layer (scanned); needs OCR first |
-| 6674 | تقنيات العلاج والتحليل النفسي.pdf | no text layer (scanned); needs OCR first |
-| 6683 | جدلية الأنا واللاوعي  ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6684 | جرح الرفض  .pdf | no text layer (scanned); needs OCR first |
-| 6685 | جروب شجرة الادمان  .pdf | no text layer (scanned); needs OCR first |
-| 6687 | حالة الآلة الإنسان  .pdf | no text layer (scanned); needs OCR first |
-| 6696 | خطة العلاج النفسي  .pdf | no text layer (scanned); needs OCR first |
-| 6698 | د حامد عبدالسلام زهران - التوجيه والارشاد النفسي  .pdf | no text layer (scanned); needs OCR first |
-| 6700 | دراسات في النفس الانسانية.pdf | no text layer (scanned); needs OCR first |
-| 6704 | دكتاتورية المستنيرين، روح الإنسانوية العابرة وأهدافها - أولغا تشيتفيريكوفا  .pdf | no text layer (scanned); needs OCR first |
-| 6728 | دور_اللاشعور_ومعنى_علم_النفس_للإنسان_الحديث_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6739 | رسائل_يونغ_وفرويد_ل_سيغموند_فرويد.pdf | no text layer (scanned); needs OCR first |
-| 6742 | سر_الزهرة_الذهبية_القوى_الروحية_وعلم_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6747 | سيكولوجيا العلاقات الجنسية  .pdf | no text layer (scanned); needs OCR first |
-| 6748 | سيكولوجيا_النمو_الإنساني_&_بين_الطفولة_والمراهقة1.pdf | no text layer (scanned); needs OCR first |
-| 6749 | سيكولوجية الاطفال ذوي الاحتياجات الخاصة مقدمة في التربية الخاصة مصطفى نور القمش PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6752 | سيكولوجية المرأة - زكريا ابراهيم  .pdf | no text layer (scanned); needs OCR first |
-| 6753 | سيكولوجية النمو- تطور النمو من الإخصاب حتى المراهقة  .pdf | no text layer (scanned); needs OCR first |
-| 6755 | سيكولوجية الهدوء النفسي  .pdf | no text layer (scanned); needs OCR first |
-| 6759 | سيكولوجية عسر القراءة كتاب PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6761 | سيكولوجية_العدوان_مجموعة_مؤلفين.pdf | no text layer (scanned); needs OCR first |
-| 6768 | طبائع الشخصيات - ثيوفراسطوس - مكتبة أبوالعيس  .pdf | no text layer (scanned); needs OCR first |
-| 6772 | ظواهيرية الإدراك موريس  .pdf | no text layer (scanned); needs OCR first |
-| 6773 | عادة الغضب في تربية الأولاد د. كارل سيميلروث  .pdf | no text layer (scanned); needs OCR first |
-| 6777 | عصر الفراغ الفردانية المعاصرة وتحولات ما بعد الحداثة جيل ليبوفتسكي 2  .pdf | no text layer (scanned); needs OCR first |
-| 6781 | علم  النفس  التحليلي   ل كارل يونغ.pdf | no text layer (scanned); needs OCR first |
-| 6782 | علم الاجتماع النشأة و التطور - عبد الله محمد عبد الرحمن - مكتبة شغف  .pdf | no text layer (scanned); needs OCR first |
-| 6783 | علم الامراض النفسية و العقلية الاسباب الاعراض التشخيص العلاج  .pdf | no text layer (scanned); needs OCR first |
-| 6786 | علم النفس   2.pdf | no text layer (scanned); needs OCR first |
-| 6787 | علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 6788 | علم النفس - كامل محمد محمد عويضة.pdf | no text layer (scanned); needs OCR first |
-| 6791 | علم النفس الاجتماعي.pdf | no text layer (scanned); needs OCR first |
-| 6793 | علم النفس الإجتماعي 2  .pdf | no text layer (scanned); needs OCR first |
-| 6796 | علم النفس التربوي  .pdf | no text layer (scanned); needs OCR first |
-| 6798 | علم النفس الجشطلت 3  .pdf | no text layer (scanned); needs OCR first |
-| 6799 | علم النفس الديني  .pdf | no text layer (scanned); needs OCR first |
-| 6800 | علم النفس الرياضي لمحمد حسن علاوي  .pdf | no text layer (scanned); needs OCR first |
-| 6801 | علم النفس الصحي هناء احمد محمد شويخ  .pdf | no text layer (scanned); needs OCR first |
-| 6802 | علم النفس الصناعي والتنظيمي  .pdf | no text layer (scanned); needs OCR first |
-| 6803 | علم النفس العام   3.pdf | no text layer (scanned); needs OCR first |
-| 6807 | علم النفس الفسيولوجى (الكتاب الازرق) ♦  .pdf | no text layer (scanned); needs OCR first |
-| 6812 | علم النفس المعرفي الجزء الثاني (مداخل ونماذج ونظريات) - فتحي مصطفى الزيات  .pdf | no text layer (scanned); needs OCR first |
-| 6814 | علم النفس المهني  .pdf | no text layer (scanned); needs OCR first |
-| 6816 | علم النفس دينا  .pdf | no text layer (scanned); needs OCR first |
-| 6817 | علم النفس في مائة عام - ج ل فلوجل.pdf | no text layer (scanned); needs OCR first |
-| 6819 | علم نفس الجماهير - سيجموند فرويد  .pdf | no text layer (scanned); needs OCR first |
-| 6824 | علم_ابنك_كيف_يكره_أخاه_عبد_الله_عبد_المعطي.pdf | no text layer (scanned); needs OCR first |
-| 6827 | علم_النفس_الارشادي_احمد_عبد_اللطيف.pdf | no text layer (scanned); needs OCR first |
-| 6829 | علم_النفس_التربوي_عبد_المجيد_نشواتي.pdf | no text layer (scanned); needs OCR first |
-| 6830 | علم_النفس_الحديث_ونتائجه_الاجتماعية.pdf | no text layer (scanned); needs OCR first |
-| 6832 | علمـ النفس التربوي (النظرية ♦ التطبيق)  .pdf | no text layer (scanned); needs OCR first |
-| 6833 | علمنف النمو مريم سليم  .pdf | no text layer (scanned); needs OCR first |
-| 6834 | عن العصيان - إريك فروم.pdf | no text layer (scanned); needs OCR first |
-| 6838 | فاعلية_العلاج_المعرفي_السلوكي_في_معالجة_بعض_اضطرابات_القلق.pdf | no text layer (scanned); needs OCR first |
-| 6842 | فـن_العلاج_النفسي_بواسطة_أنطوني_ستور_ترجمة_د_لطفي_فطيم.pdf | no text layer (scanned); needs OCR first |
-| 6843 | فقط أنصت  .pdf | no text layer (scanned); needs OCR first |
-| 6848 | فن الذكاء الاجتماعي  .pdf | no text layer (scanned); needs OCR first |
-| 6849 | فن اللامبالاة  .pdf | no text layer (scanned); needs OCR first |
-| 6853 | فهم الأمراض النفسية منطقيا ، دين برنيت  .pdf | no text layer (scanned); needs OCR first |
-| 6856 | في دايرة الرحلة محمد طه  .pdf | no text layer (scanned); needs OCR first |
-| 6862 | قانون لا يقبل الجدل في القيادة 21  .pdf | no text layer (scanned); needs OCR first |
-| 6864 | قدرات الدماغ الفائقه PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6868 | قلق السعي الى المكانة  .pdf | no text layer (scanned); needs OCR first |
-| 6870 | قواعد الحياة  .pdf | no text layer (scanned); needs OCR first |
-| 6872 | قوة الآن إيكارت تول  .pdf | no text layer (scanned); needs OCR first |
-| 6873 | قوة التفكير الايجابي في الاعمال - سكوت دبليو فنترلا  .pdf | no text layer (scanned); needs OCR first |
-| 6876 | قوة العادات  .pdf | no text layer (scanned); needs OCR first |
-| 6877 | قوة الغضب - أوسم وصفي  .pdf | no text layer (scanned); needs OCR first |
-| 6878 | قوة الفشل PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6879 | قياس الشخصية لأحمد عبدالخالق PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6882 | كتاب 100 طريقة للسعادة دليل الاشخاص المشغولين د.تيموثي جيه شارب  .pdf | no text layer (scanned); needs OCR first |
-| 6888 | كتاب التركيز الفائق - كريس بيلي  .pdf | no text layer (scanned); needs OCR first |
-| 6889 | كتاب التعثر في السعادة – دانييل جيلبرت  .pdf | no text layer (scanned); needs OCR first |
-| 6892 | كتاب التكيف النفسي مصطفي فهمي  .pdf | no text layer (scanned); needs OCR first |
-| 6898 | كتاب الشخصية القوية - ياسر الحزيمي (كامل)  .pdf | no text layer (scanned); needs OCR first |
-| 6900 | كتاب الطب النفسي المعاصر  .pdf | no text layer (scanned); needs OCR first |
-| 6902 | كتاب العلاج السلوكي المعرفي ببساطة CBT - ماثيو مكاي  .pdf | no text layer (scanned); needs OCR first |
-| 6904 | كتاب الفشل البناء لـ جون سى ماكسويل  .pdf | no text layer (scanned); needs OCR first |
-| 6905 | كتاب المرشد في العلاج النفسي .pdf | no text layer (scanned); needs OCR first |
-| 6907 | كتاب المعنى المسيحي للجنس - د. عادل حليم  .pdf | no text layer (scanned); needs OCR first |
-| 6914 | كتاب حكمة اليوم نحو النجاح  .pdf | no text layer (scanned); needs OCR first |
-| 6916 | كتاب ذاتي-التحليل الوظيفي للسلوك-لوفاس 2  .pdf | no text layer (scanned); needs OCR first |
-| 6917 | كتاب سيكولوجية المال PDF - مورجان هاوسل PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6918 | كتاب علاقات خطره (د محمد طه)  .pdf | no text layer (scanned); needs OCR first |
-| 6921 | كتاب علم النفس الفسيولوجي  .pdf | no text layer (scanned); needs OCR first |
-| 6928 | كتاب مدخل إلى العلاج النفسي الوجودي  .pdf | no text layer (scanned); needs OCR first |
-| 6930 | كتاب مشوار الحب والنضج - أوسم وصفي (www.christianlib.com)  .pdf | no text layer (scanned); needs OCR first |
-| 6937 | كتاب_استراتيجيات_العلاج_النفسي_المعرفي_في_علاج_الذهان_المبكر_و_الحاد.pdf | no text layer (scanned); needs OCR first |
-| 6962 | لا اريد المزيد من الجبن - ريتشارد تمبلر - عصير الكتب PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6964 | لا تكن لطيفا أكثر من اللازم  .pdf | no text layer (scanned); needs OCR first |
-| 6969 | لأ بطعم الفلامنكو  .pdf | no text layer (scanned); needs OCR first |
-| 6980 | لماذا يتصادم المريخ والزهرة  .pdf | no text layer (scanned); needs OCR first |
-| 6983 | لماذا_نكتئب_وكيف_نتعافى_،_همام_يحيى_1.pdf | no text layer (scanned); needs OCR first |
-| 6988 | ما تشعر به يمكنك علاجه جون جراي PDF  .pdf | no text layer (scanned); needs OCR first |
-| 6995 | مبادئ التوجيه والارشاد النفسي  .pdf | no text layer (scanned); needs OCR first |
-| 6998 | مبادئ علم النفس - وليم جيمس .  .pdf | no text layer (scanned); needs OCR first |
 | 6999 | مبادئ علم النفس 101 بول كلينمان  .pdf | no text layer (scanned); needs OCR first |
-| 7000 | مبادئ علم النفس التربوي.pdf | no text layer (scanned); needs OCR first |
-| 7005 | مت فارغا  .pdf | no text layer (scanned); needs OCR first |
-| 7006 | متاهات_النفس_و_ضوابط_علاجها_محاولة_في_العلاج_النفسي_النسقي_مع_مرشد.pdf | no text layer (scanned); needs OCR first |
-| 7010 | مجتمع الاحتراق النفسي لـ بيونغ ـ شول هان  .pdf | no text layer (scanned); needs OCR first |
-| 7017 | محاط بالمرضى النفسيين - توماس اريكسون - - Anna's Archive  .pdf | no text layer (scanned); needs OCR first |
-| 7021 | مختصر التحليل النفسي.pdf | no text layer (scanned); needs OCR first |
-| 7026 | مدخل الى علم النفس - عماد عبد الرحيم الزغول وعلي فالح الهنداوي  .pdf | no text layer (scanned); needs OCR first |
-| 7031 | مذكرات طبيب نفسي . إرفين يالوم.pdf | no text layer (scanned); needs OCR first |
-| 7047 | مقدمة في علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 7048 | مقدمه في علم النفس  .pdf | no text layer (scanned); needs OCR first |
-| 7051 | مقياس السلوك التكيفى  .pdf | no text layer (scanned); needs OCR first |
-| 7052 | مقياس السلوك التكيفى - Compressed  .pdf | no text layer (scanned); needs OCR first |
-| 7058 | ملاحظات_في_سايكولوجيا_الحرب_جاسم_كريم_حبيب_بغداد_1982م.pdf | no text layer (scanned); needs OCR first |
-| 7065 | من يشد خيوطك  .pdf | no text layer (scanned); needs OCR first |
-| 7068 | منهجية البحث العلمي في العوم الإنسانية تدريبات عملية - موريس أنجرس  .pdf | no text layer (scanned); needs OCR first |
-| 7069 | مهارات - التفكير - وسرعة - البديهة - وحقائب تدريبية محمد هاشم ريان  .pdf | no text layer (scanned); needs OCR first |
-| 7070 | مهارات احتواء المراهقين  .pdf | no text layer (scanned); needs OCR first |
-| 7074 | مهارات_في_الإرشاد_الوجودي_والعلاج_النفسي_،_آدمز_ديورزنو.pdf | no text layer (scanned); needs OCR first |
-| 7083 | نظريات الارشاد و العلاج النفسي.pdf | no text layer (scanned); needs OCR first |
-| 7085 | نظريات الشخصية - ك. هول و ج. لندزي  .pdf | no text layer (scanned); needs OCR first |
-| 7086 | نظريات في اساليب الاقناع الدكتور  .pdf | no text layer (scanned); needs OCR first |
-| 7095 | نقد العقل الكلبي 1 بيتر سلوتردايك  .pdf | no text layer (scanned); needs OCR first |
-| 7104 | نيتشه_زرادشت_أسفار_الخير_والشر_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 7105 | نيتشه_زرادشت_مخلص_العصر_ل_كارل_يونغ.pdf | no text layer (scanned); needs OCR first |
-| 7107 | هذه حياتك لاوقت للتجارب  .pdf | no text layer (scanned); needs OCR first |
-| 7116 | ‎⁨التاثير علم النفس الاقناع⁩.pdf | no text layer (scanned); needs OCR first |
-| 7136 | ⁨كتاب محاط بالحمقى PDF توماس اريكسون⁩  .pdf | no text layer (scanned); needs OCR first |
-| 7138 | ⁨معنى الحياة في العالم الحديث ـ عبد الله الوهيبي⁩  .pdf | no text layer (scanned); needs OCR first |
-| 7146 | ♣الأمراض النفسية  .pdf | no text layer (scanned); needs OCR first |
-| 7147 | ♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم  .pdf | no text layer (scanned); needs OCR first |
-| 7151 | ❐ مناهج البحث في التربية وعلم النفس لـ فان دالين  .pdf | no text layer (scanned); needs OCR first |
-| 7152 | ��أن تصير انسانا - كارل روجرز�  .pdf | no text layer (scanned); needs OCR first |
-
-### Arabic / non-English (614)
-
-| Order | Book | Note |
-|---|---|---|
-| 22 | الحب السميك_محمد الشامي.pdf | Arabic text; needs a separate Arabic pass |
-| 38 | دماغك على الإباحية_غاري ويلسون.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 54 | مجموعة مقالات في علم النفس التطوري_ساتوش كانازاوا_جاد سعد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 55 | مرض القلق_أفـيـد فـيـهـان.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 62 | [Cognitive Behavioural Therapy]_بدني.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 103 | الانتباه لاضطراب الشخصية الحدية - خفف من معاناتك باستخدام المهارة الأساسية في العلاج السلوكي الجدلي_بليز أجيري_جيليان جالين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 107 | التدريب على مهارات العلاج الجدلي السلوكي [DBT] الادلة واوراق العمل.[pdf per] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 108 | التشخيص - محمد سالم القرني - مجدة السيد الكشي - 2017.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 109 | التوافق الزواجي وعلاقته ببعض السمات الشخصية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 128 | إدمان المخدرات الرقمية (حقيقة أم خيال)_نزار الصالح.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 132 | تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 138 | علاج التقبل والالتزام_عمرو محمد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 160 | التحصيل الدراسي في ضوء قلق الاختبار - الدافعية للإنجاز والنوع لدى طلاب المرحلة الثانوية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 162 | الخصائص السيكومترية لبطارية التقييم السلوكي لمتلازمة الخلل في الوظائف التنفيذية عند عينة من مرضى الإصابة الدماغية في الأردن_هاني سليمان داود.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 163 | الوسواس القهري وعلاقته بالعوامل الخمسة الكبرى للشخصية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 171 | تقنين مقياس الذكاء الانفعالي المصور للأطفال - رجاء أبوعلام - 2017.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 175 | جغرافية الفكر_ريتشارد إي نيسبت.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 178 | جودة الحياة وعلاقتها بمركز الضبط النفسي - 2016.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 182 | حياة بدون قلق_ريوهو أوكاوا.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 185 | دليل الإرشاد الجنسي_موسى نجاتي موسى.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 187 | دليل المربية في تصميم برامج علاجية_أحمد بن محمد دمّاح.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 192 | دليل مهارات توكيد الذات (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 193 | دماغك يخدعك - كيف يشكل الدماغ الآراء والتصورات_ألبرت مخنير.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 196 | سيكولوجيا الأمراض النفسية الجسمية_ناصر محيي الدين الملوحي.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 197 | سيكولوجية التعلق_حامد عادل عبد الخالق_علي عبد الرحيم صالح.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 201 | علاقات خطرة_محمد حلمي محمد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 202 | علم النفس الإكلينيكي_سوزان لويلين_كيتي آفيس فان دورن.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 210 | فاعلية العلاج المعرفي السلوكي في التخفيف من العوامل الشخصية المؤدية لإدمان المخدرات (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 211 | فعالية برنامج التدخل المهني بالنموذج العلاج المعرفي السلوكي (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 214 | فلسفة النفس والشذوذ_عبد الله حسين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 216 | فنيات الإرشاد الزواجي - أساليب عملية وأخرى_صفاء إسماعيل.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 220 | كيف أكون سعيداً_هارييت جريفي.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 222 | للذين تعتصرهم الحياة_هارولد فينك.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 231 | مدخل إلى العلاج النفسي الوجودي_رولو ماي_إرفين يالوم.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 236 | مقاييس الشخصية - الجزء الأول (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 242 | مقياس التشوهات المعرفية للشباب الجامعي_صلاح الدين_لمياء عبدالرازق.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 254 | مقياس هيرمان لأنماط التفكير (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 261 | مهارات العلاج المعرفي السلوكي والعلاج الجدلي لاضطراب الشخصية الحدية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 268 | [Share] مقترح نموذج مختصر لبرنامج ماتريكس لعلاج الإدمان - الجلعاث الٙشدًت واالإؽتر - 2022.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 318 | mmpi mqdm l - Ahmad Alshayea (2).pdf | Arabic text; needs a separate Arabic pass (MMPI lecture notes, Ahmad Alshayea, 30 pp). |
-| 366 | ازمة منتصف العمر والطلاق العاطفي رسالة ماستر - [TCPDF] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 372 | اضطرابات التواصل المفهوم التشخيص العلاج - عصام النمر جامعة طيبو (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 374 | الاحتراق النفسي لدى الشخصية التجنبية - [Master] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 378 | الاضطرابات الناتجة عن الصدمة النفسية (2).PDF | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 379 | الافكار اللاعقلانية والوسواس القهري رسالة ماستر - 2015.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 380 | الاكتئاب - الريا م ش - 2013.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 385 | الانتباه الارادي - [fitoo] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 388 | الأمراض السيكوسوماتية النفسجسمية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 392 | التشوهات المعرفية وعلاقتها بالاكتئاب [Ahmed Aimh] - [Zeina] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 394 | التوافق الزواجى - مفهومالتوافق (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 396 | الحب والكراهية - أحمد فؤاد الأهواني (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 397 | الحد من الضغط النفسي - ليندا ليرهوبت (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 401 | الذكاء الانفعالي و الاجتماعي وعلاقتهما بالشعور بالسعاده - [ITEC] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 404 | الرؤى السلوكية - مايكل هالزوورث وإلزبِث كيركمان (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 405 | الشائعات والحرب النفسية صلاح محمد عبد الحميد.[Fatma.Aimh]# - [HazemAbbas] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 406 | الشعور بالذنب كوسيط للعلاقة بين الاحتراق النفسي والاضطرابات السيكوسوماتية - [lenovo] - د مساح صاحل حمنىد حمند - 2023.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 407 | الصحة النفسية في السجون - مصطفى حجازي - ه كل من (شارون كريتوف وأوليفيا روب) - 2018.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 410 | الطب النفسي - توم بيرنز - توم بيرنز ؛ ترجمة حسين العبري ؛ مراجعة ش - 2021.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 411 | العلاج الاسري الايجابي - [Nossrat Peseschkian] - 2000.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 413 | العلاج الاسري النسقي - الى اي مدى يساىم البرنامج (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 417 | العلاج الزواجي السلوكي - الخلافــات الزوجيــة - الدكتورة إكرام بنت محمد الصالح - 2017.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 420 | العلاج العقلاني لخفض اضطراب الوسواس القهري (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 423 | العلاج المتمركز حول العميل في تنمية التعاطف - [safaa sadek] - ([Thomas Jefferson], 2001).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 427 | العلاج المعرفي الصدمة - [Nick Grey] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 429 | العلاج المنضومي - [Adel Nada] - 2019.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 430 | العلاج النفسي الجماعي للاكتئلب - لأغــراض البيــع أو التوز - 2016.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 436 | القاعدة الأولى لا تتقيد بالقواعد ماركوس باكينغهام كيرت كوفمان - ماركوس باكينغهام (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 437 | القلق وأنواعه - أوسم وصفي - 2012.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 438 | الكتاب الأزرق - [Bahrain Gas] - 2000.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 439 | الكلب الأسود؛ رحلة التعافي من الاكتئاب - محمد الشامي - 2002.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 440 | الكيمياء العاطفية - تارابينيت جولمان (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 449 | الوسواس القهري - المادة العلمية (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 450 | الوقاية والعلاج المبكر من الاكتئاب - [the Publisher] (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 451 | اليقظه الذهنيه - ستيفن ماكنززي د (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 453 | أثار الصدمة النفسية لدى المرأة المعنفة المطلقة (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 455 | أدوات هاريس للعلاج بالتقبل والالتزام - [https] - [Vol 2].pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 461 | إريك فروم الانسان بين الجوهر والمظهر - [NCCAL-Kuwait] - 1989.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 464 | برنامج معرفي سلوكي لتحسين المهارات الاجتماعية وخفض سلوكيات العزلة - 2018.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 465 | برنامج معرفي سلوكي لتخفيف الوسواس القهري رسالة ماجستير - [ALI SAHIUNY] - 2019.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 466 | برنامج معرفي سلوكي لتعديل المخططات المعرفية اللاتكيفية وتخفيف بعض - [tiba] - 2016.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 469 | تأثير تطبيق (التيك توك) على الثقافة الجنسية لدى المراهقين - 2022.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 470 | تأثير تطبيق التيك توك علي الثقافة الجنسية لدي المراهقين - الطالب نورهان رأفت أحمد - 2022.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 478 | العلاج بالتفكير_حمود العبري.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 480 | مختصر كتاب ١٠٠ فكرة لإدارة سلوك الطلاب والطالبات_سليمان بن أحمد السويد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 644 | ١ٜششب ١ُٝٓتٚ بٜسذت ٟساشتطاٚ َٞلاطإ داصتقا راتطأ ١ٝبشعيا ٍاُعلأا ٠سادإ ١ٝعجم ٛضع_[Mohammed].pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 650 | أدوات هاريس للعلاج بالتقبل والالتزام_روس هاريس.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 652 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج [ACT] أصبح بسيطًا_روس هاريس.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 653 | 100 طريقة لتحفيز نفسك (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 656 | استرح - كيم بانج.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 661 | الارشاد الاسري دراسة الحالة - عز وجل - نخبة من املختصني واملختصات (2017).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 664 | الاضطرابات الانفعالية والسلوكية لدى الأطفال - عماد عبد الرحيم الزغول (2006).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 667 | الأفكار والمشاعر : السيطرة على حالاتك المزاجية وعلى حياتك - Matthew McKay & Patrick Fanning.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 670 | التشخيص.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 673 | التفكير السريع والبطيء - دانيال كانمان.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 682 | العلاج السلوكى عبد الستار.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 687 | العلاج المعرفي السلوكي للاجهاد المهني في العمل.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 695 | الكل يكذب البيانات الضخمة ؛ والبيانات الحديثة وقدرة الإنترنت على اكتشاف الخفايا - سيث ستيفنز-ديفيدويتز.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 696 | الكلمات و تأثيرها على العقل - أندرو نيوبيرغ و مارك روبرت والدمان.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 697 | المرونة العصبية - محب كوستاندي.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 703 | اٌفٌظو قرتحت لا كوجرأ [abdelrhman].pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 704 | أدوات هاريس.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 705 | أزمة تعلق - د. ماهر عبد الحميد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 707 | أعراض الكرب التالية للصدمة وعلاقته بالذاكرة لدى مرض السرطان - روندا بايرن (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 708 | ةلئاعلا بيبط بتك رعذلا تابونو قلقلا (2013).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 709 | تأثير تطبيق (التيك توك) على الثقافة الجنسية لدى المراهقين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 710 | تأثير تطبيق التيك توك علي الثقافة الجنسية لدي المراهقين.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 716 | دليل الارشاد الاسري الالكتروني - مَُمَّــد بــن إبراهيــم (2).pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 718 | دليل العلاج المعرفي السلوكي الموجز.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 720 | دليل معززى الصحة النفسية.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 721 | دموع شركات اليوني كورن (الشركات الناشئة) - جيمي برايد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 722 | سيكولوجية الغضب والأفكار اللاعقلانية - مروة مندي عبد اللطيف أحمد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 727 | علم النفس المرضي - أمثال هادي الحويلة - فاطمة سلامة عياد.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 734 | قائد الـ 360 درجة - ماكسويل,جون سي..pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 777 | كيف ينتشر السلوك ديمون سنتولا الصفاة.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 778 | ماتريكسPDF.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 791 | نظريات الشخصية وقياسها.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 793 | ‎⁨التدريب على مهارات العلاج الجدلي السلوكي DBT الادلة واوراق العمل.pdf | Arabic title; needs a separate Arabic pass (pre-marked by main session) |
-| 2010 | اضطراب الانتباه لدي الاطفال.pdf | Arabic text; needs a separate Arabic pass |
-| 2032 | التحليل النفسي وقضايا العصر.pdf | Arabic text; needs a separate Arabic pass |
-| 2034 | التربية الجنسية للأطفال - عبلة مرجان#إليك كتابي.pdf | Arabic text; needs a separate Arabic pass |
-| 2095 | مشكلة الخجل الإجتماعي لدى الأطفال والمراهقين.pdf | Arabic text; needs a separate Arabic pass |
-| 2102 | الذكاءات المتععدة للاطفال1 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2103 | الذكاءات المتععدة للاطفال2 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2104 | الذكاءات المتععدة للاطفال3 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2105 | الذكاءات المتععدة للاطفال4 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2106 | الذكاءات المتععدة للاطفال5 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2107 | الذكاءات المتععدة للاطفال6 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2108 | الذكاءات المتععدة للاطفال7 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2109 | الذكاءات المتععدة للاطفال8 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2133 | ارشاد ذوي الاحتياجات الخاصة.pdf | Arabic text; needs a separate Arabic pass |
-| 2135 | الارشاد الجامعى0 - 2016.pdf | Arabic text; needs a separate Arabic pass |
-| 2136 | الارشاد الجامعى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2138 | الارشاد0 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2139 | الارشاد0.pdf | Arabic text; needs a separate Arabic pass |
-| 2140 | الاسلام فوبيا0 - 2010.pdf | Arabic text; needs a separate Arabic pass |
-| 2141 | الاسلام فوبيا0.pdf | Arabic text; needs a separate Arabic pass |
-| 2142 | الأساليب  الارشاد.pdf | Arabic text; needs a separate Arabic pass |
-| 2144 | الأساليب الحديثة فى الارشاد 2 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2145 | الأساليب الحديثة فى الارشاد1 - 2015.pdf | Arabic text; needs a separate Arabic pass |
-| 2149 | التخطيط للعلاج النفسي0 - 2011.pdf | Arabic text; needs a separate Arabic pass |
-| 2150 | التخطيط للعلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2153 | التعلم المعرفى0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2154 | التعلم المعرفى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2165 | الضغوط النفسية القاتل الخفى0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2166 | الضغوط النفسية القاتل الخفى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2167 | الطب النفسي من الحالة إلى العلاج0 - 2011.pdf | Arabic text; needs a separate Arabic pass |
-| 2168 | الطب النفسي من الحالة إلى العلاج0.pdf | Arabic text; needs a separate Arabic pass |
-| 2169 | العلاج النفسى0 - 2016.pdf | Arabic text; needs a separate Arabic pass |
-| 2170 | العلاج النفسى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2171 | العلاج النفسي بالقرآن0 - 2000.pdf | Arabic text; needs a separate Arabic pass |
-| 2172 | العلاج النفسي بالقرآن0.pdf | Arabic text; needs a separate Arabic pass |
-| 2173 | العلاج النفسي بالموسيقى0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2174 | العلاج النفسي بالموسيقى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2177 | العملى لتدريب عالدليل0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2178 | العملى لتدريب عالدليل0.pdf | Arabic text; needs a separate Arabic pass |
-| 2181 | النظرية البنائية0 - 2016.pdf | Arabic text; needs a separate Arabic pass |
-| 2182 | النظرية البنائية0.pdf | Arabic text; needs a separate Arabic pass |
-| 2185 | تطبيقات العلاج النفسي0 - 2009.pdf | Arabic text; needs a separate Arabic pass |
-| 2186 | تطبيقات العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2192 | دمج مهارات التفكير في تدريس العقيدة الإسلامية.pdf | Arabic text; needs a separate Arabic pass |
-| 2195 | علم النفس العلاجى0 - 2010.pdf | Arabic text; needs a separate Arabic pass |
-| 2196 | علم النفس العلاجى0.pdf | Arabic text; needs a separate Arabic pass |
-| 2199 | كيف تنجو من الأفكار السلبية والضغوط النفسية - أحمد توفيق حجازي - 2010.pdf | Arabic text; needs a separate Arabic pass |
-| 2200 | كيف تنجو من الضغوط.pdf | Arabic text; needs a separate Arabic pass |
-| 2203 | مبادئ العلاج النفسي0 - 2009.pdf | Arabic text; needs a separate Arabic pass |
-| 2204 | مبادئ العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2207 | مهارات الاتصال0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2208 | مهارات الاتصال0.pdf | Arabic text; needs a separate Arabic pass |
-| 2209 | نظريات التعلم والتعلم0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2210 | نظريات التعلم والتعلم0.pdf | Arabic text; needs a separate Arabic pass |
-| 2213 | نظريات العلاج النفسي0 (2).pdf | Arabic text; needs a separate Arabic pass |
-| 2214 | نظريات العلاج النفسي0.pdf | Arabic text; needs a separate Arabic pass |
-| 2276 | generic__Generic 5__(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)ا (cid-8)(cid-9)(cid-10)(cid-6)او (cid-2)(cid-6)(cid-12)(cid-5)(cid-6)ا (cid-13)(cid-14)(cid-4)(cid-5)(cid-15)(cid-6)ا ةرازو_Zeina.pdf | Arabic text; needs a separate Arabic pass |
-| 2277 | generic__Generic 5__ةة(cid-10)(cid-10)$$%%بب -- (cid-10)(cid-10)(cid-31)(cid-31)(cid-2)(cid-2) (cid-14)(cid-14)(cid-12)(cid-12)(cid-24)(cid-24)مم (cid-1)(cid-1)(cid-4)(cid-4)مم(cid-26)(cid-26)جج_E.pdf | Arabic text; needs a separate Arabic pass |
-| 2303 | generic__Generic 9__(cid-6) (cid-6)(cid-1)(cid-2)(cid-3)(cid-4)(cid-5)(cid-6)(cid-7)(cid-8)(cid-9)(cid-10)אو(cid-6)(cid-13)(cid-14)(cid-15)(cid-10)א(cid-6)ق(cid-3)(cid-17)(cid-18).pdf | Arabic text; needs a separate Arabic pass |
-| 2350 | generic__Generic 7__Full page photo print_Administrator.pdf | Arabic text; needs a separate Arabic pass |
-| 2357 | generic__Generic 9__1. Baskı- İstanbul.pdf | Arabic text; needs a separate Arabic pass |
-| 2358 | generic__Generic 9__2_b.pdf | Arabic text; needs a separate Arabic pass |
-| 2364 | generic__Generic 9__Full page fax print_GrafxLand.pdf | Arabic text; needs a separate Arabic pass |
-| 2383 | generic__Generic 6__Microsoft Word - 4.doc_E3DFC920C7E1E3DFD1E3C9.pdf | Arabic text; needs a separate Arabic pass |
-| 2384 | generic__Generic 6__Microsoft Word - 6314.doc.pdf | Arabic text; needs a separate Arabic pass |
-| 2391 | generic__Generic 7__Microsoft Word - 8_rahmouni.pdf | Arabic text; needs a separate Arabic pass |
-| 2392 | generic__Generic 7__Microsoft Word - A_Anas.pdf | Arabic text; needs a separate Arabic pass |
-| 2394 | generic__Generic 7__Microsoft Word - ÇáäÓÎÉ ÇáßÇãáÉÇÇ.doc_ÝÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÇÑÓ.pdf | Arabic text; needs a separate Arabic pass |
-| 2402 | generic__Generic 7__Microsoft Word - Th.se_nassou.pdf | Arabic text; needs a separate Arabic pass |
-| 2404 | generic__Generic 7__Microsoft Word - ham_pc.pdf | Arabic text; needs a separate Arabic pass |
-| 2406 | generic__Generic 7__Microsoft Word - ƒU~1.DOC_حسان عربادي عبد الغني مغربي.pdf | Arabic text; needs a separate Arabic pass |
-| 2407 | generic__Generic 7__Microsoft Word - الرسالة.doc_seclibxp.pdf | Arabic text; needs a separate Arabic pass |
-| 2408 | generic__Generic 7__Microsoft Word - آمال جودة..doc_akallah.pdf | Arabic text; needs a separate Arabic pass |
-| 2409 | generic__Generic 7__Microsoft Word - كتاب الجنس والموت معتز عرفان.docx.pdf | Arabic text; needs a separate Arabic pass |
-| 2410 | generic__Generic 7__Microsoft Word - مجمع.doc_الصلوي.pdf | Arabic text; needs a separate Arabic pass |
-| 2411 | generic__Generic 7__Microsoft Word - مذكرة جاهزة_قيدوم فــــلة بوخنوفة عبد الوهــاب.pdf | Arabic text; needs a separate Arabic pass |
-| 2414 | generic__Generic 8__Microsoft Word - MD-Ershad.doc_ga.pdf | Arabic text; needs a separate Arabic pass |
-| 2415 | generic__Generic 8__Microsoft Word - الغلاف.doc_Mohamed.pdf | Arabic text; needs a separate Arabic pass |
-| 2416 | generic__Generic 9__Microsoft Word - '3'DJ( 'D9D', 'DFA3J_Badeea75.pdf | Arabic text; needs a separate Arabic pass |
-| 2417 | generic__Generic 9__Microsoft Word - ..... .....1_AYAD.pdf | Arabic text; needs a separate Arabic pass |
-| 2421 | generic__Generic 9__Microsoft Word - 3_80.doc_genius.pdf | Arabic text; needs a separate Arabic pass |
-| 2430 | generic__Generic 9__Microsoft Word - ãÍæ ÇáÃãíÉ ÇáÊÑÈæíÉ.doc_Abu Mennat Allah.pdf | Arabic text; needs a separate Arabic pass |
-| 2431 | generic__Generic 9__Microsoft Word - memoire naima_sybaspace.pdf | Arabic text; needs a separate Arabic pass |
-| 2433 | generic__Generic 9__Microsoft Word - البحث السادس_za.pdf | Arabic text; needs a separate Arabic pass |
-| 2435 | generic__Generic 9__Microsoft Word - الغلاف_Mahy.pdf | Arabic text; needs a separate Arabic pass |
-| 2436 | generic__Generic 9__Microsoft Word - دراسة الحالة في علم النفس فكري لطيف متولي_Ayoub.pdf | Arabic text; needs a separate Arabic pass |
-| 2437 | generic__Generic 9__Microsoft Word - كتاب تشريح الغريزة معتز عرفان.docx.pdf | Arabic text; needs a separate Arabic pass |
-| 2438 | generic__Generic 9__Microsoft Word - محمود جامعة الزقازيق_Your Net.pdf | Arabic text; needs a separate Arabic pass |
-| 2439 | generic__Generic 9__Microsoft.pdf | Arabic text; needs a separate Arabic pass |
-| 2716 | Dsm5 معدل.pdf | Arabic text; needs a separate Arabic pass |
-| 2745 | أثر ضغوط العمل على الأداء الوظيفي - من إعداد الطالبتين.pdf | Arabic text; needs a separate Arabic pass |
-| 2813 | [critical-illness-intensive-care-and-ptsd-ar] - مثل مشاهدة أحد أفراد أسرت (2020).pdf | Arabic text; needs a separate Arabic pass |
-| 2826 | الأمعاء - جوليا أندرز.pdf | Arabic text; needs a separate Arabic pass |
-| 2840 | المحاضرة الخامسة.pdf | Arabic text; needs a separate Arabic pass |
-| 2843 | المسيح فى سفر المزامير - الاكليريكي نادي شحاته.pdf | Arabic text; needs a separate Arabic pass |
-| 2852 | جمهورية مصر العربية.pdf | Arabic text; needs a separate Arabic pass |
-| 2878 | محاضرة-الارشاد-الأسري (2)-converted.pdf | Arabic text; needs a separate Arabic pass |
-| 2894 | نيجوزلا نيب يظفللا ريغ لصاوتلا [AN].pdf | Arabic text; needs a separate Arabic pass |
-| 3054 | Intercession.pdf | Arabic text; needs a separate Arabic pass |
-| 3069 | MMPI-2 MMPI-2 RF.pdf | Arabic text; needs a separate Arabic pass |
-| 3088 | PFA.pdf | Arabic text; needs a separate Arabic pass |
-| 3089 | PSJ Volume 28 Issue العدد الأول Pages 25-93.pdf | Arabic text; needs a separate Arabic pass |
-| 3176 | lkijoiolji.pdf | Arabic text; needs a separate Arabic pass |
-| 3204 | اختبارات و مفاتيح التصحيح.pdf | Arabic text; needs a separate Arabic pass |
-| 3212 | العادات الذرية - James Clear.pdf | Arabic text; needs a separate Arabic pass |
-| 3217 | حزمة-أوراق-عمل-العلاج-المعرفي-السلوكي-بول-كوكباني.pdf | Arabic text; needs a separate Arabic pass |
-| 3221 | سفر اخنوخ كاملا - Bassem Soliman.pdf | Arabic text; needs a separate Arabic pass |
-| 3225 | قاموس الكتاب المقدس.pdf | Arabic text; needs a separate Arabic pass |
-| 3249 | مقياس كرب ما بعد الصدمة لديفيدسون.pdf | dup of ../need renaming/Arabic/others/مقياس كرب ما بعدالصدمة.pdf |
-| 4007 | dsm-5-ldlyl-ltshkhysy-wlhsyy-lkhms-bllg-lrby.pdf | Arabic text; needs a separate Arabic pass |
-| 4049 | بسم الله الرحمن الرحيم.pdf | Arabic text; needs a separate Arabic pass |
-| 4055 | سلسلة كتابات الآباء - 4.pdf | Arabic text; needs a separate Arabic pass |
-| 5484 | The Courage to Be Disliked Overview.pdf | Arabic text; needs a separate Arabic pass |
-| 6002 | (009) العلاج الأسري الإيجابي 2021  .pdf | Arabic text; needs a separate Arabic pass |
-| 6003 | (Www.christianlib.com) كتاب هل يتحكم الله في كل شيء؟ - أر. سي. سبرول  .pdf | Arabic text; needs a separate Arabic pass |
-| 6005 | (طب نفسي وعلاجي 705) ٢٠٢٤  .pdf | Arabic text; needs a separate Arabic pass |
-| 6006 | (فكّر؛ لماذا عليك التشكيك في كل شيء) - غاي بي هاريسون - المشروع العراقي للترجمة PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6007 | - - كتاب علم النفس الطفل والمراهق (1) -  .pdf | Arabic text; needs a separate Arabic pass |
-| 6008 | - Ebook من اين ابدا رحلة التشافي 2  .pdf | Arabic text; needs a separate Arabic pass |
-| 6009 | - الاستعداد الزواجي - دليل المدرب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6010 | - المتدرب حقيبة الاستعداد الزواجي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6011 | - حقيبة الاستعداد الزواجي - 0  .pdf | Arabic text; needs a separate Arabic pass |
-| 6012 | - حقيبة الاستعداد الزواجي - 0  11.pdf | Arabic text; needs a separate Arabic pass |
-| 6014 | - كتاب أفكار يومية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6016 | -مطبوعة في مقياس علم النفس المرضي الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6017 | 013 علم نفس تعليمي 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 6018 | 1. مدخل إلى علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6027 | 12 خطوة و 12 تقليد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6030 | 1الدليل الشامل في الاسعافات الاولية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6035 | 25 طريقة لتحسين الذكاء العاطفي في مكان العمل  .pdf | Arabic text; needs a separate Arabic pass |
-| 6040 | 3 300 سؤال وجواب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6046 | 365 خطوة للثقة بالنفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6052 | 50 Ideas To Practice Coaching Ebook DR Ahmed Magdy  .pdf | Arabic text; needs a separate Arabic pass |
-| 6053 | 5472387659135458352.pdf | Arabic text; needs a separate Arabic pass |
-| 6057 | 60249564.pdf | Arabic text; needs a separate Arabic pass |
-| 6062 | 9الرعاية النفسية في الازمات والطوارئ  .pdf | Arabic text; needs a separate Arabic pass |
-| 6093 | Critical Thinking Book  .pdf | Arabic text; needs a separate Arabic pass |
-| 6101 | Downloaded File  .pdf | Arabic text; needs a separate Arabic pass |
-| 6111 | Family System  .pdf | Arabic text; needs a separate Arabic pass |
-| 6120 | Health.pdf | Arabic text; needs a separate Arabic pass |
-| 6121 | Hidden Scars Arabic  .pdf | Arabic text; needs a separate Arabic pass |
-| 6124 | IASC MHPSS Minimum Service Package (Arabic)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6133 | Kotobati - كتاب الاساس في علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6134 | Kotobati - كتاب الاضطرابات النفسية والعصبية وفق DSM-5  .pdf | Arabic text; needs a separate Arabic pass |
-| 6135 | Kotobati - كتاب المختصر في الاضطرابات النفسية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6136 | Kotobati - كتاب المختصر في ميادين علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6137 | Kotobati - كتاب موت المعنى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6138 | LEKHAL Mustapha.pdf | Arabic text; needs a separate Arabic pass |
-| 6153 | Noor-Book.com الاكتئاب 2  .pdf | Arabic text; needs a separate Arabic pass |
-| 6154 | Noor-Book.com فقط للفتيات مخاطر الإباحية على الفتيات وكيفية التعافي من إدمانها 3  .pdf | Arabic text; needs a separate Arabic pass |
-| 6156 | OceanofPDF.com لماذا ننام اكتشف قوة النوم والأحلام Arabic Edition - ماثيو بول ووكر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6159 | Pfa Modul4 T2 Arabic  .pdf | Arabic text; needs a separate Arabic pass |
-| 6162 | Problem Solving حل المشكلات  .pdf | Arabic text; needs a separate Arabic pass |
-| 6163 | Pss Manual For Children and Adolescents - Arabic  .pdf | Arabic text; needs a separate Arabic pass |
-| 6164 | Psy3 الكتاب 1 - التمهيد - التشخيص السليم والطريق إلى الشعور  .pdf | Arabic text; needs a separate Arabic pass |
-| 6168 | Psychologically Fit  .pdf | Arabic text; needs a separate Arabic pass |
-| 6182 | Sociology Education Two2023 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 6215 | Trauma.pdf | Arabic text; needs a separate Arabic pass |
-| 6226 | f22fdd01-8f76-4770-b5af-7228491faacb  .pdf | Arabic text; needs a separate Arabic pass |
-| 6230 | sycologys01037_فاعلية_العلاج_المعرفي.pdf | Arabic text; needs a separate Arabic pass |
-| 6234 | اجترار الأفكار والتسامح (مفاهيم ومعلومات ومقياس)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6235 | احتراف التطوير التنظيمي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6236 | اختبار تفهم الموضوع للأطفال في عيادات العلاج النفسي. الجزء الأول0000  .pdf | Arabic text; needs a separate Arabic pass |
-| 6237 | اختبار روشاخ  .pdf | Arabic text; needs a separate Arabic pass |
-| 6240 | ارشاد نفسي 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 6245 | استشعر الخوف وأقدم على ما تخاف تقنيات 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 6249 | اضطراب_فرط_الحركة_وتشتت_الانتباه_ADHD_من_الألف_إلى_الياء_لين_ماسكيل.pdf | Arabic text; needs a separate Arabic pass |
-| 6256 | اضطرابات_النوم_التنويم_المغناطيسي_التوتر_القلق_أفضل_طرق_المذاكرة.pdf | Arabic text; needs a separate Arabic pass |
-| 6257 | اعترافات نفسية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6260 | الاحتراق النفسي واستراتيجيات مواجهته  .pdf | Arabic text; needs a separate Arabic pass |
-| 6261 | الارشاد النفسي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6262 | الارشاد بين النظرية والتطبيق  .pdf | Arabic text; needs a separate Arabic pass |
-| 6265 | الازرق زمالة المدمنين المجهولين  .pdf | Arabic text; needs a separate Arabic pass |
-| 6266 | الاستحقاق_الاكاديمي_وعلاقته_بالسعادة_الدراسية_لدى_طلبة_الجام.pdf | Arabic text; needs a separate Arabic pass |
-| 6268 | الاسعاف النفسي الاولي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6271 | الاعراض السلبية لدى مرضى الفصام.pdf | Arabic text; needs a separate Arabic pass |
-| 6273 | الاكتئاب وأساليب علاجه  .pdf | Arabic text; needs a separate Arabic pass |
-| 6276 | الامتنان - أسلوب حياة - لويز ل. هاي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6277 | الامراض النفسية 167WEBSITE  .pdf | Arabic text; needs a separate Arabic pass |
-| 6280 | الانا والهو  .pdf | Arabic text; needs a separate Arabic pass |
-| 6281 | الانثروبولوجيا الطبية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6284 | الانضباط مصيرا قوة ضبط النفس راين هوليداي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6299 | الإدمان_على_المخدرات_قراءة_سيكولوجية.pdf | Arabic text; needs a separate Arabic pass |
-| 6300 | الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6301 | الإرشاد الزواجي دليل المتدرب- الاصدار السابع  .pdf | Arabic text; needs a separate Arabic pass |
-| 6302 | الإرشاد النفسي والتربوي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6306 | الإسعافات الأولية ... دليل العاملين في الميدان PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6315 | البرنامج التدريبي لتعزيز مهارات العاملين في الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6316 | البشر موجز تاريخ الفشل وكيف أفسدنا كل شيء  .pdf | Arabic text; needs a separate Arabic pass |
-| 6321 | التأملات.pdf | Arabic text; needs a separate Arabic pass |
-| 6326 | التحويل و التحويل المضاد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6328 | التدخلات العلاجية النفسية لعلاج الادمان  .pdf | Arabic text; needs a separate Arabic pass |
-| 6332 | التشخيص النفسي الإكلينيكي الجزء 2  .pdf | Arabic text; needs a separate Arabic pass |
-| 6334 | التطوير التنظيمي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6335 | التعافي الوجداني من الإدمان الجنسي - 86015  .pdf | Arabic text; needs a separate Arabic pass |
-| 6336 | التعافي من الإدمان - إيهاب الخراط  .pdf | Arabic text; needs a separate Arabic pass |
-| 6337 | التعافي من الإدمان - برامج الوقاية من الانتكاسة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6338 | التعافي من العلاقات السامة ستيفاني مولتون ساركيس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6344 | التفرد_والنرجسية_سيكولوجيا_الذات_في_أعمال_يونج_وكوهت_ماريو_جاكوبي.pdf | Arabic text; needs a separate Arabic pass |
-| 6346 | التفكير السريع والبطي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6347 | التفكير الناقد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6348 | التفكير الناقد،منطق للحياة اليومية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6349 | التفكير النقدي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6355 | التوافق الزوجي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6364 | الحرب النفسية - نجيب أحمد المظفر.pdf | Arabic text; needs a separate Arabic pass |
-| 6365 | الحرب على الكسل  .pdf | Arabic text; needs a separate Arabic pass |
-| 6369 | الحرمان_العاطفي_الابوي_وعلاقته_بالاكتئاب_و_قلق_المستقبل.pdf | Arabic text; needs a separate Arabic pass |
-| 6370 | الحرمان_العاطفي_وعلاقته_بظهور_السلوك_العدواني.pdf | Arabic text; needs a separate Arabic pass |
-| 6372 | الحقيبة الوطنية لتدريب المقبلين والمقبالت على الزواج) المـادة العلميـة (  .pdf | Arabic text; needs a separate Arabic pass |
-| 6373 | الحقيبة كاملة دبلوم الإرشاد الأسري والزواجي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6376 | الخدمة الاجتماعية الإكلينيكية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6378 | الخطوات السبعة للشفاء من إدمان الإباحية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6379 | الدخان_واللهب_عن_الإبداع_والاضطراب_النفسي_شاكر_عبد_الحميد.pdf | Arabic text; needs a separate Arabic pass |
-| 6381 | الدعم النفسي الاجتماعي القائم على المجتمع المحلي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6386 | الذكاء الأنفعالي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6387 | الذكاء العاطفى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6388 | الذكاء العاطفي بالدارجة - أيوب الهرشال  .pdf | Arabic text; needs a separate Arabic pass |
-| 6389 | الذكاء العاطفي والذكاء الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6393 | الرهاب الاجتماعي عبدالله الحريري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6397 | السر في السكينة - راين هوليداي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6398 | السرطان ليس النهاية cancer not the end  .pdf | Arabic text; needs a separate Arabic pass |
-| 6404 | الشخصية المبرمجة - 66462 - Foulabook.com -  .pdf | Arabic text; needs a separate Arabic pass |
-| 6415 | الصحة النفسية و الدعم الاجتماعي النفسي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6416 | الصحة ن ف  .pdf | Arabic text; needs a separate Arabic pass |
-| 6418 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية (1).pdf | Arabic text; needs a separate Arabic pass |
-| 6419 | الصحة_النفسية_في_العصر_الرقمي_من_الاضطرابات_إلى_الاستراتيجيات_العلاجية.pdf | Arabic text; needs a separate Arabic pass |
-| 6422 | الضغط_النفسي_لدى_الشخصية_النرجسية.pdf | Arabic text; needs a separate Arabic pass |
-| 6423 | الضغوط النفسية القاتل الخفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6426 | الطريق إلى قلب الرجل ketabpedia.com -  .pdf | Arabic text; needs a separate Arabic pass |
-| 6428 | الطفل الداخلي - أكرم العمري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6429 | الطمأنينة الفلسفية - كتاب - سعيد ناشيد - مكتبة كل الكتب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6431 | العادات السبع للناس الأكثر فاعلية (كوفي, ستيفن آر) (Z-Library)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6432 | العدد 239 - الاكتئاب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6434 | العقل قبل المزاج  .pdf | Arabic text; needs a separate Arabic pass |
-| 6437 | العلاج الأسري الإيجابي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6439 | العلاج التكاملي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6441 | العلاج الجمعي في الإدمان-إسراء سيد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6443 | العلاج السلوكي المعرفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6446 | العلاج السيكودينامي- ادلر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6447 | العلاج القائم علي التقبل لاضطرابات الاكل  .pdf | Arabic text; needs a separate Arabic pass |
-| 6449 | العلاج المعرفي السلوكي  .pdf | Non-English (Arabic) CBT book; text layer garbled |
-| 6455 | العلاج المعرفي السلوكي للذهان.pdf | Arabic-language book (Arabic CBT/psychosis text, garbled presentation-form text); non-English |
-| 6459 | العلاج النفسي الجماعي للاكتئلب.pdf | Arabic text; needs a separate Arabic pass |
-| 6460 | العلاج النفسي الجمعي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6464 | العلاج النفسي للاطفال.pdf | Arabic text; needs a separate Arabic pass |
-| 6470 | العلاج بالواقع  .pdf | Arabic text; needs a separate Arabic pass |
-| 6472 | العلاج-النفسى-الدينامى.pdf | Arabic text; needs a separate Arabic pass |
-| 6474 | العلاج_الجدلي_السلوكي_مدخل_علاجي_واعد.pdf | Arabic text; needs a separate Arabic pass |
-| 6480 | العلاج_النفسي_الديناميكي_قصير_الأمد.pdf | Arabic text; needs a separate Arabic pass |
-| 6483 | العلاج_النفسي_الصحة_النفسية_أساس_نجاح_الفرد_والمجتمع.pdf | Arabic text; needs a separate Arabic pass |
-| 6489 | العيش الطيب-موقع كتابي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6490 | الفصام (1).pdf | Arabic text; needs a separate Arabic pass |
-| 6492 | الفصام.pdf | Arabic text; needs a separate Arabic pass |
-| 6494 | الفقدان الغامض - خاصة للاستفادة الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6500 | القلق وأنواعه - أوسم وصفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6505 | الكتاب الابيض-طبعة أولى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6507 | الكتاب الأزرق  .pdf | Arabic text; needs a separate Arabic pass |
-| 6508 | الكتاب الكبير (تحديث 2 - 4 - 2025) - 250714 - 203002  .pdf | Arabic text; needs a separate Arabic pass |
-| 6509 | الكتاب_الأزرق_زمالة_المدمنين_المجهولين.pdf | Arabic text; needs a separate Arabic pass |
-| 6511 | الكلب اللاسود  .pdf | Arabic text; needs a separate Arabic pass |
-| 6513 | الكوتشنج التدريب بالمعايشة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6516 | الكيمياء العاطفية تارا بينيت جولمان  .pdf | Arabic text; needs a separate Arabic pass |
-| 6519 | المبادئ السبعة لإنجاح الزواج - جون إم جوتمان ونان سيلفر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6520 | المحاضرة الثانية حول الانتباه  .pdf | Arabic text; needs a separate Arabic pass |
-| 6521 | المخ الأبله  .pdf | Arabic text; needs a separate Arabic pass |
-| 6529 | المرجع في مناهج البحث العلمي النفسي  .pdf | Arabic ref pass: skipped - research-methods textbook in running prose (24 chapters), no glossary, index or headword entries; not dictionary/encyclopedia style |
-| 6531 | المرشد العلاجي في الطب النفسي.pdf | Arabic text; needs a separate Arabic pass |
-| 6533 | المرونة النفسية لدى المرأة المطلقة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6534 | المستشار في التوجيه والإرشاد النفسي والأسري الأول PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6542 | المهارات الاجتماعية - المفهوم و الوحدات و المحددات  .pdf | Arabic text; needs a separate Arabic pass |
-| 6543 | المهارات الاجتماعية - تدريب و تمارين و مناهج تقييم  .pdf | Arabic text; needs a separate Arabic pass |
-| 6544 | المهارات الحياتية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6547 | النسخة كاملة الطبعة الجديدة نقدي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6553 | الوحدة النفسية لدى المسنين المقيمين بدار العجزة 2023  .pdf | Arabic text; needs a separate Arabic pass |
-| 6557 | الوسواس_القهري_دليل_تثقيفي_للمصابين.pdf | Arabic text; needs a separate Arabic pass |
-| 6563 | الوعي.pdf | Arabic text; needs a separate Arabic pass |
-| 6565 | الى المنكسرة قلوبهم أدهم الشرقاوي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6571 | أتقن مشاعرك - تيبو موريس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6572 | أخطاء التفكير المعيقة للنهوض  .pdf | Arabic text; needs a separate Arabic pass |
-| 6576 | أريد أن أنام - هارييت جريفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6580 | أساسيات العلاقة الخاصة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6583 | أساسيات للدخول إلى عالم الكوتشينج  .pdf | Arabic text; needs a separate Arabic pass |
-| 6585 | أساطير العلاقات العاطفية..مايكل طارق شكرالله  .pdf | Arabic text; needs a separate Arabic pass |
-| 6590 | أسباب_وجيهة_للمشاعر_السيئة_راندولف_إم_نيس.pdf | Arabic text; needs a separate Arabic pass |
-| 6591 | أسرار التواصل الفعال بين العقلاني والعاطفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6598 | أطعم ذئب الخير برنامج أليكس للتعافي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6602 | أقوى من الإدمان كيف تهزم الإدمان وتعيد بناء نفسك الملف الثانى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6604 | ألاعيب نفسية - رانيا سامي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6621 | أنماط_التعلق_وعلاقتها_بالتوافق_النفسي_المدرسي_لدى_الطلبة_في_منطقة.pdf | Arabic text; needs a separate Arabic pass |
-| 6622 | أنواع معرفة النفس.pdf | Arabic text; needs a separate Arabic pass |
-| 6623 | أهم - خمسة - أشياء - يندم - عليها - المرء - عند - الموت بروني وير - موقع المكتبة.نت  .pdf | Arabic text; needs a separate Arabic pass |
-| 6627 | إدارة الأولويات  .pdf | Arabic text; needs a separate Arabic pass |
-| 6628 | إدارة الذات  .pdf | Arabic text; needs a separate Arabic pass |
-| 6632 | إدمان الانترنت وعلاقته بالشعور بالوحدة النفسية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6638 | إعترافات من على كرسى الطبيب النفسي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6648 | بحث في علم النفس - العوامل الخمسة الكبرى للشخصية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6652 | بناء_مقياس_للكشف_عن_مرض_الفصام_في_الاردن_وفق_ن.pdf | Arabic text; needs a separate Arabic pass |
-| 6654 | تأثيرات الإباحية على الدماغ  .pdf | Arabic text; needs a separate Arabic pass |
-| 6657 | تحميل كتاب ذكريات مدمن لسعد المحمود PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6662 | تصميم برامج الارشاد الاسري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6663 | تطور_المتع_البشرية_رغبات_وقيود_شارل_كورنريخ_#rff404_رف_404.pdf | Arabic text; needs a separate Arabic pass |
-| 6668 | تغلب على الاكتئاب بسرعـة أليكساندرا ماسي Maktbah.Net -  .pdf | Arabic text; needs a separate Arabic pass |
-| 6672 | تقدير الذات، ديفيد بيرنيز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6681 | ثلاثون يوماً للتغلب على الخجل  .pdf | Arabic text; needs a separate Arabic pass |
-| 6688 | حتى لا تصبح مريضا نفسيا هبة شلبي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6689 | حرر نفسك واخرج مما في رأسك حتى تعيش حياتك  .pdf | Arabic text; needs a separate Arabic pass |
-| 6690 | حزمة أوراق عمل العلاج المعرفي السلوكي بول كوكباني PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6692 | حقيبة المقبلين و المقبلات على الزواج  .pdf | Arabic text; needs a separate Arabic pass |
-| 6695 | خذها بقوة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6697 | خطوة نحو العمل (النصف الأول)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6699 | دائرة الإباحية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6701 | دراسة الحالة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6703 | دروس - في - علم - النفس الفيزيولوجي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6705 | دليل الاسعافات النفسية الاولية- لجمعيات الهلال الاحمر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6706 | دليل الإرشاد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6707 | دليل الإرشاد الأسري - تصميم البرامج الإرشادية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6708 | دليل الإرشاد الأسري مشكلة الخيانة الزوجية وكيف يتعامل معها المرشد الأسري  .pdf | Arabic text; needs a separate Arabic pass |
-| 6709 | دليل الدعم النفسي الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6713 | دليل جلسات الدعم النفسى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6714 | دليل جلسات الدعم النفسي عايشة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6715 | دليل علاجي للرهاب الاجتماعي من سلسلة treatments that work  .pdf | Arabic text; needs a separate Arabic pass |
-| 6716 | دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6718 | دليل_الارشاد_الأسري_مشكلة_الطلاق_العاطفي.pdf | Arabic text; needs a separate Arabic pass |
-| 6719 | دليل_الأرشاد_الأسري_الجزء_التاسع_عن_الارشاد_الالكتروني_للدكتور.pdf | Arabic text; needs a separate Arabic pass |
-| 6724 | دليلك الشخصي للسعادة والنجاح  .pdf | Arabic text; needs a separate Arabic pass |
-| 6725 | دليلك لبرامج الإرشاد النفسي - كتاب - نبيل محمد الفحل - مكتبة كل الكتب  .pdf | Arabic text; needs a separate Arabic pass |
-| 6726 | دماغك في أثناء العمل - ديفيد روك  .pdf | Arabic text; needs a separate Arabic pass |
-| 6727 | دوائر اللذة - كريم الشاذلي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6729 | دورة الاسعافات الاولية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6730 | دورة المساعدة الذاتية المصغرة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6731 | دوره ادمان الاباحيه  .pdf | Arabic text; needs a separate Arabic pass |
-| 6732 | ديناميكية الجماعات في ضوء المنظور التربوي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6734 | ذكر شرقي منقرض - د. محمد طه  .pdf | Arabic text; needs a separate Arabic pass |
-| 6736 | رحلة لأعماق الوعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6737 | رحماني_جهيدة_بوزيني_سمية_علاقة_الحرمان_العاطفي_بدافعية_التعلم_لدى.pdf | Arabic text; needs a separate Arabic pass |
-| 6744 | سلطة التفاؤل السعادة نصائح علمية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6750 | سيكولوجية التعلق.pdf | Arabic text; needs a separate Arabic pass |
-| 6751 | سيكولوجية المراهقة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6754 | سيكولوجية النوم  .pdf | Arabic text; needs a separate Arabic pass |
-| 6758 | سيكولوجية عادات والسوكيات الذكيه (التعود العقلي) PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6770 | طريقة التفكير سيكيولوجية النجاح الجديدة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6774 | عبد_العزيز_عبد_الله_البريثن_2011_الارشاد_الأسري_عمان_دار_الشروق.pdf | Arabic text; needs a separate Arabic pass |
-| 6775 | عرض مادة التفكير المنهجي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6778 | علاج القبول والالتزام تعلم النمو من خلال اليقظة ونهج ACT أصبح بسيطًا  .pdf | Arabic text; needs a separate Arabic pass |
-| 6779 | علاقات خطرة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6784 | علم الانضباط الذاتي بيتر هولينز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6785 | علم التحكم الآلي النفسي ماكسويل مالتز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6789 | علم النفس الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6790 | علم النفس الاجتماعي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6792 | علم النفس الإجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6795 | علم النفس الإيجابي الكتاب المقرر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6797 | علم النفس التربوي علم النفس والأهداف PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6804 | علم النفس العام  .pdf | Arabic text; needs a separate Arabic pass |
-| 6806 | علم النفس العلاجى  .pdf | Arabic text; needs a separate Arabic pass |
-| 6808 | علم النفس الفسيولوجي-السنة الثانية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6809 | علم النفس المرضي بن دربال مليكة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6810 | علم النفس المرضي للحياة اليومية سيغموند فرويد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6811 | علم النفس المعرفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6813 | علم النفس المعنى و التطبيق  .pdf | Arabic text; needs a separate Arabic pass |
-| 6815 | علم النفس النمو2 PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6818 | علم نفس الأزمات PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6821 | علم نفس النمو أبو السعد والختاتنة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6822 | علم نفس النمو عادل الأشول  .pdf | Arabic text; needs a separate Arabic pass |
-| 6823 | علم نفس النمو من الطفولة إلى المراهقة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6831 | علم_النفس_والعلوم_التربوية_القضايا_الراهنة_والمسارات_المستقبلية.pdf | Arabic text; needs a separate Arabic pass |
-| 6839 | فاي_رحلة_من_الدماغ_إلى_الروح_نظرية_عصبية_في_تفسير_الوعي_جوليو_تونوني.pdf | Arabic text; needs a separate Arabic pass |
-| 6841 | فعالية_ممارسه_العلاج_المعرفي_السلوكي_فـي_خفض_اضطرابات_القلق_الاجتماعي.pdf | Arabic text; needs a separate Arabic pass |
-| 6846 | فن الامتنان طريقك الى السعادة الداخلية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6847 | فن التفكير الواضح  .pdf | Arabic text; needs a separate Arabic pass |
-| 6854 | فوبيا قراءة في سيكولوجية الخوف  .pdf | Arabic text; needs a separate Arabic pass |
-| 6865 | قصتي_المؤلمة_مع_الوسواس_المؤلف عبدالله.pdf | Arabic text; needs a separate Arabic pass |
-| 6866 | قصص المتعافين  .pdf | Arabic text; needs a separate Arabic pass |
-| 6867 | قلق الانفصال  .pdf | Arabic text; needs a separate Arabic pass |
-| 6869 | قلق المستقبل وسمات الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6871 | قوانين المؤسسات الصحية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6874 | قوة التفكيــر الايجــابي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6875 | قوة الرفض الإيجابي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6881 | كاثرين جيمس لرفع طاقة الأنوثة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6883 | كتاب اعترافات نفسية 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 6884 | كتاب الارشاد النفسي د. صفاء  .pdf | Arabic text; needs a separate Arabic pass |
-| 6885 | كتاب الاكتئاب هناك مخرج - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6887 | كتاب الإساءة إلى الأطفال - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6890 | كتاب التفكير الخارق - جابرييل واينبرج ولورين ماكان  .pdf | Arabic text; needs a separate Arabic pass |
-| 6891 | كتاب التفكير الواضح - شين باريش  .pdf | Arabic text; needs a separate Arabic pass |
-| 6893 | كتاب الحياة المنطقية نحول الهدف  .pdf | Arabic text; needs a separate Arabic pass |
-| 6894 | كتاب الخروج من دائرة الراحة رؤية نعمة عمل PDF جورج فيروير  .pdf | Arabic text; needs a separate Arabic pass |
-| 6895 | كتاب الذكاء العاطفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6896 | كتاب الروحانية الناضجة وجدانيا - بيتر سكزيرو - ترجمة د. أوسم وصفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6897 | كتاب الشجاعة على التغيير  .pdf | Arabic text; needs a separate Arabic pass |
-| 6899 | كتاب الصورة الذاتية - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6903 | كتاب العلاج النفسي الديناميكي قصير الأمد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6906 | كتاب المشورة الفعالة نحو النضج المسيحي - لورانس ج. كراب الإبن (Www.christianlib.com)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6908 | كتاب أتقن تفكيرك - تيبو موريس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6909 | كتاب أحتاج إلى المساعدة إدمان العلاقات والجنس والمخدرات - أوسم وصفي PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6910 | كتاب أفكار القلب كنز من الحكمة الداخلية PDF - لويز هاي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6911 | كتاب تجاوز مستويات الوعي PDF - ديفيد هاوكينز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6912 | كتاب تحليل الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6913 | كتاب تطوير الذات ومهارات الحياة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6915 | كتاب حياة الله في نفس الإنسان - هنري سكوجال  .pdf | Arabic text; needs a separate Arabic pass |
-| 6919 | كتاب علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6920 | كتاب علم النفس الرياضي د عامر الخيكاني واخرون  .pdf | Arabic text; needs a separate Arabic pass |
-| 6922 | كتاب قبل أن تبدأ النوفاب - ترجمة نوفاب بالدارجة  .pdf | Arabic text; needs a separate Arabic pass |
-| 6923 | كتاب قطعت قيودي - مفاهيم روحية للتحرر من قيود الإباحية - الراهب متى المقاري (Www.christianlib.com)  .pdf | Arabic text; needs a separate Arabic pass |
-| 6924 | كتاب قواعد الدماغ جون مدينه  .pdf | Arabic text; needs a separate Arabic pass |
-| 6925 | كتاب قوة الانضباط الذاتي - بيتر هولينز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6927 | كتاب لماذا نفعل الأشياء التي نفعلها - علم النفس بإيجاز - جويل ليفي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6929 | كتاب مساري مهارات حياتية للعيش كما ينبغي محمد الأديمي  .pdf | Arabic text; needs a separate Arabic pass |
-| 6931 | كتاب معرفة الله والنفس - أوسم وصفي وماهر صموئيل PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 6932 | كتاب مهارات المشورة للدكتور أوسم وصفى  .pdf | Arabic counselling-skills book (coptic-books scan); text layer is garbled OCR junk; non-English |
-| 6934 | كتاب نموذج الحرية للتحرر من الإدمان للأبد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6935 | كتاب هدوء في عاصفة الهلع  .pdf | Arabic text; needs a separate Arabic pass |
-| 6936 | كتاب-العلاج-المعرفي-السلوكي.pdf | Arabic CBT book with garbled text layer; non-English |
-| 6938 | كتاب_العلاج_النفسي_بين_الفلسفات_الشرقية_والعلوم_الغربية.pdf | Arabic text; needs a separate Arabic pass |
-| 6946 | كن انت  .pdf | Arabic text; needs a separate Arabic pass |
-| 6947 | كن سويا الكتاب كامل - 251024 - 200305  .pdf | Arabic text; needs a separate Arabic pass |
-| 6948 | كيف تترك شخصًا نرجسيا د سارة ديفيز  .pdf | Arabic text; needs a separate Arabic pass |
-| 6950 | كيف تقطع علاقتك بهاتفك - مكتبة زاد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6951 | كيف تقلع عن الإباحية للإبد  .pdf | Arabic text; needs a separate Arabic pass |
-| 6952 | كيف توقف العادة السرية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6954 | كيف يستطيع تفكيرك ان يشفي جسدك  .pdf | Arabic text; needs a separate Arabic pass |
-| 6963 | لا تستطيع افساد يومي ! الن كلاين  .pdf | Arabic text; needs a separate Arabic pass |
-| 6965 | لا تهتم بصغائر الأمور فكل الأمور صغائر  .pdf | Arabic text; needs a separate Arabic pass |
-| 6966 | لا مزيد من الإنغماس فى هموم الآخرين  .pdf | Arabic text; needs a separate Arabic pass |
-| 6968 | لاتصدق كل ما تفكر فيه 6 أخطاء أساسية  .pdf | Arabic text; needs a separate Arabic pass |
-| 6970 | لحظات حضور  .pdf | Arabic text; needs a separate Arabic pass |
-| 6974 | لغات الحب الخمس  .pdf | Arabic text; needs a separate Arabic pass |
-| 6975 | لليوم فقط  .pdf | Arabic text; needs a separate Arabic pass |
-| 6978 | لماذا لا ينصت الرجال ولا تجيد المراة قراءة الخرائط  .pdf | Arabic text; needs a separate Arabic pass |
-| 6994 | مبادئ التواصل مع الذات  .pdf | Arabic text; needs a separate Arabic pass |
-| 6997 | مبادئ العلاج النفسي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7007 | متاهة التواصل الإجتماعي في الفضاء العام نظرية في فلسفة الاتصال في عالم متغير  .pdf | Arabic text; needs a separate Arabic pass |
-| 7008 | متعاف قصص واقعية وحلول عملية لمشكلة ضعف الانتصاب الناتجة عن إدمان الإباحية PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 7013 | محاضرات في علم النفس المرضي للطفل و المراهق (  .pdf | Arabic text; needs a separate Arabic pass |
-| 7014 | محاضرات في علوم التربية  .pdf | Arabic text; needs a separate Arabic pass |
-| 7020 | محبة من يعاني من اضطراب ثنائي القطب  .pdf | Arabic text; needs a separate Arabic pass |
-| 7022 | مختصر أساليب العلاج النفسي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7023 | مدارس علم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 7024 | مدارس علم النفس PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 7027 | مدخل إلى التفكير الناقد الطبعة الثانية أليك فيشر المكتبة نت  .pdf | Arabic text; needs a separate Arabic pass |
-| 7030 | مدى_فعالية_تقنيات_الفحص_العيادي_الاسقاطية_والموضوعية_في_تشخيص_الفصام.pdf | Arabic text; needs a separate Arabic pass |
-| 7033 | مراحل جلسة الكوتشينج  .pdf | Arabic text; needs a separate Arabic pass |
-| 7035 | مساري مهارات حياتية للعيش كما ينبغي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7036 | مشكل الخجل الاجتماعي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7037 | مصير الإنسان بين الفلسفة وعلم النفس  .pdf | Arabic text; needs a separate Arabic pass |
-| 7038 | مطبوعة وحدة اختبارات الشخصية علي تودرت نسيمة 2023  .pdf | Arabic text; needs a separate Arabic pass |
-| 7039 | مظاهر_الحرمان_في_رسوم_فان_كوخ_وفق_نظرية_الحاجات_عند_ماسلو.pdf | Arabic text; needs a separate Arabic pass |
-| 7040 | معالجة دماغ المدمن  .pdf | Arabic text; needs a separate Arabic pass |
-| 7044 | مقاربة المريض النفسي- الفصام .pdf | Arabic text; needs a separate Arabic pass |
-| 7049 | مقرر علم النفس السيبراني  .pdf | Arabic text; needs a separate Arabic pass |
-| 7050 | مقياس الاكتئاب النفسي للمسنين  .pdf | Arabic text; needs a separate Arabic pass |
-| 7055 | مقياس هيرمان لأنماط التفكير  .pdf | Arabic text; needs a separate Arabic pass |
-| 7056 | مكتبة كتوباتي الذكاء العاطفي 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 7057 | مكتبة نور هكذا تكلم زرداشت PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 7059 | ملخص كتاب اسرار النجاح بالعمل 50 طريقة للتفوق  .pdf | Arabic text; needs a separate Arabic pass |
-| 7060 | ملخصات 50 كتاب في مجال تطوير الذات PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 7063 | ممارسة العلاج النفسي .pdf | Arabic text; needs a separate Arabic pass |
-| 7064 | من منظور بيل  .pdf | Arabic text; needs a separate Arabic pass |
-| 7071 | مهارات التفكير وحل المشكلات  .pdf | Arabic text; needs a separate Arabic pass |
-| 7072 | مهارات تعزيز النجاح في الحياة تعديل  .pdf | Arabic text; needs a separate Arabic pass |
-| 7073 | مهارات_العلاج_المعرفي_السلوكي_والعلاج_الجدلي_لاضطراب_الشخصية_الحدية.pdf | Arabic text; needs a separate Arabic pass |
-| 7077 | موسوعة الجنس المقدس جديد نهائي 1  .pdf | Arabic text; needs a separate Arabic pass |
-| 7078 | موسوعة بلومزبري في فلسفة الطب النفسي-tercha 2023  .pdf | Arabic ref pass: skipped - Bloomsbury Companion (translated) is 26 narrative philosophy chapters, no index or glossary or headwords; only contributor list at end |
-| 7080 | نادي الخامسة صباحا PDF  .pdf | Arabic text; needs a separate Arabic pass |
-| 7082 | نصائح لعلاج الوسواس القهري.pdf | Arabic text; needs a separate Arabic pass |
-| 7087 | نظريات_الشخصية_زياد_أمين_بركات_مكتبة_رف_404.pdf | Arabic text; needs a separate Arabic pass |
-| 7088 | نظرية الفستق 2 (فهد عامر الأحمدي (الأحمدي, فهد عامر) )  .pdf | Arabic text; needs a separate Arabic pass |
-| 7092 | نفس104-علم النفس البيولوجي-اسماعيل صادق  .pdf | Arabic text; needs a separate Arabic pass |
-| 7094 | نفق الأنا علم العقل وأسطورة الذات  .pdf | Arabic text; needs a separate Arabic pass |
-| 7097 | نماذج تقارير نفسية  .pdf | Arabic text; needs a separate Arabic pass |
-| 7099 | نمذجة_العلاقات_بين_المعتقدات_حول_عمليتي_الإرشاد_والعلاج_النفسي_والاتجاهات.pdf | Arabic text; needs a separate Arabic pass |
-| 7100 | نموذج الحرية؛ الهروب من فخ الإدمان والتعافي-1  .pdf | Arabic text; needs a separate Arabic pass |
-| 7101 | نموذج ماتريكس  .pdf | Arabic text; needs a separate Arabic pass |
-| 7102 | نهاية الاجهاد النفسي دون جوزيف جيووي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7108 | هل أنت غبي عاطفياً؛ رحلة التغيير لفهم نفسك وتحسين علاقتك بالآخرين  .pdf | Arabic text; needs a separate Arabic pass |
-| 7109 | هل يمكنني الحصول على الفرح في حياتي؟ - أر. سي. سبرول  .pdf | Arabic text; needs a separate Arabic pass |
-| 7110 | وحدة الوظائف المعرفية - Copie  .pdf | Arabic text; needs a separate Arabic pass |
-| 7111 | وخز المشاعر  .pdf | Arabic text; needs a separate Arabic pass |
-| 7114 | يمكنك شفاء حياتك - لويزا هاي  .pdf | Arabic text; needs a separate Arabic pass |
-| 7115 | يوميات و بشريات  .pdf | Arabic text; needs a separate Arabic pass |
-| 7118 | ‎⁨علم-النفس-الاجتماعي⁩.pdf | Arabic text; needs a separate Arabic pass |
-| 7119 | ⁨13 أمرا لا يفعله الأشخاص الأقوياء ذهنيا⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7120 | ⁨673829687 الإرشاد الزواجي دليل المتدرب الاصدار السابع⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7121 | ⁨الاحتراق النفسي⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7122 | ⁨الاكتئاب للمبتدئين لورا ال سميث⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7123 | ⁨الدعم النفسي⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7124 | ⁨الدماغ وكيف يطور بنيته و أداءه نورمان دويدج⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7126 | ⁨القوة الخفية للمشاعر - ميلاني دين⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7127 | ⁨الكتاب الصغير في علم النفس⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7128 | ⁨المحاضرة 7 ادارة الوقت وتحديد الأولويات⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7129 | ⁨أختصر - أصنع تأثيراً أكبر بكلام أقل⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7130 | ⁨تستطيع شفاء قلبك لويز هاي و ديفيد كيسلر ⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7131 | ⁨ربما عليك أن تكلم أحد - لوري غوتليب - (WeLib⁩.org)   .pdf | Arabic text; needs a separate Arabic pass |
-| 7132 | ⁨صياغة الحالة د⁩. نجيب الصبوة  .pdf | Arabic text; needs a separate Arabic pass |
-| 7133 | ⁨فن التركيز⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7134 | ⁨فن إدارة الضغوط النفسية-النسخة النهائية⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7135 | ⁨كتاب التغيير للأفضل PDF - فريق أخضر⁩  .pdf | Arabic text; needs a separate Arabic pass |
-| 7137 | ⁨مشاركة 'مداواة - جراحك - العاطفية - والنفسية - بيفرلي - إينجل⁩.pdf'  .pdf | Arabic text; needs a separate Arabic pass |
-| 7149 | ♦حقيبة أنماط-الشخصية  .pdf | Arabic text; needs a separate Arabic pass |
 
 ### Empty file (0 KB), needs a fresh copy (240)
 

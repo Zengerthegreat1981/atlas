@@ -1,0 +1,19 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Asceticism,مجاهدة النفس,con-asceticism,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,528,Arabic pass glossary; book prints both
+2,Compound Emotion,الانفعال المركب,con-compound-emotion,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,529,Arabic pass; printed انفعال ثانوي (مركب)
+3,Concomitant Learning,التعلم المصاحب,con-concomitant-learning,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,529,Arabic pass glossary
+4,Derived Emotion,الانفعال المشتق,con-derived-emotion,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,530,Arabic pass glossary
+5,Dream Dramatization,التمثيل في الأحلام,con-dream-dramatization,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,529,Arabic pass; Arabic cleaned from التمثيل (التقنع)
+6,Dream Elaboration,التعديل في الأحلام,con-dream-elaboration,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,529,Arabic pass glossary
+7,Educational Age,العمر التحصيلي,ins-educational-age,عربي + إنجليزي,instrument,psychology,أسس الصحة النفسية,529,Arabic pass glossary
+8,Hero Worship,عبادة البطولة,con-hero-worship,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,530,Arabic pass glossary
+9,Homosexual Complex,عقدة الجنسية المثلية,con-homosexual-complex,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,528,Arabic pass glossary
+10,Intelligence Quotient,نسبة الذكاء,con-intelligence-quotient,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,531,Arabic pass; distinct from IQ tests
+11,Loyalty Lie,الكذب الوفائي,con-loyalty-lie,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,532,Arabic pass glossary
+12,Need for Adventure,الحاجة للمخاطرة,con-need-for-adventure,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,532,Arabic pass glossary
+13,Need for Growth,الحاجة للنمو,con-need-for-growth,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,533,Arabic pass glossary
+14,Non-Epileptic Fits,النوبات اللاصرعية,dis-non-epileptic-fits,عربي + إنجليزي,disorder,psychiatry,أسس الصحة النفسية,533,Arabic pass glossary
+15,Selfish Lying,الكذب الأناني,con-selfish-lying,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,532,Arabic pass glossary
+16,Sentiment of Self-Respect,عاطفة احترام الذات,con-sentiment-of-self-respect,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,535,Arabic pass glossary
+17,Sexual Aberration,الحيود الجنسي,dis-sexual-aberration,عربي + إنجليزي,disorder,psychiatry,أسس الصحة النفسية,535,Arabic pass glossary
+18,Sympathetic Induction of Emotion,الانفعال بالتأثير,con-sympathetic-induction,عربي + إنجليزي,concept,psychology,أسس الصحة النفسية,535,Arabic pass glossary

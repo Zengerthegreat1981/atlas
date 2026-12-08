@@ -1,0 +1,23 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Academic Aptitude,استعداد أكاديمي,con-academic-aptitude,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,780,English printed in the glossary
+2,Adaptive Testing,اختبارات موائمة للفرد,tec-adaptive-testing,عربي + إنجليزي,technique,psychology,القياس والتقويم التربوى والنفسى  ,780,English printed as Adaptive Tests
+3,Clerical Aptitude,الاستعداد الكتابى,con-clerical-aptitude,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,782,English printed in the glossary
+4,Domain-Referenced Test,اختبار مرجعي النطاق,ins-domain-referenced-test,عربي + إنجليزي,instrument,psychology,القياس والتقويم التربوى والنفسى  ,784,English printed in the glossary
+5,Domain-Selected Validity,صدق انتقاء النطاق السلوكى,con-domain-selected-validity,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,784,English printed in the glossary
+6,Expressed Interests,ميول معبر عنها,con-expressed-interests,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,785,English printed in the glossary
+7,Functional Validity,الصدق الوظيفى,con-functional-validity,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,786,English printed in the glossary
+8,Grade Norms,معايير الصفوف الدراسية,con-grade-norms,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,786,English printed; OCR had read the headword as Cirade Norms
+9,Interval Scale,ميزان فئوي,con-interval-scale,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,787,English printed; Arabic OCR ميزان فترى cleaned
+10,Inventoried Interests,ميول مقاسة بالاستبيان,con-inventoried-interests,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,788,English printed as Inventorized Interests
+11,Ipsative Measurement,قياس مرجعى الفرد,con-ipsative-measurement,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,788,English printed in the glossary
+12,Item Bank,بنك أسئلة,con-item-bank,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,788,English printed in the glossary
+13,Local Norms,معايير محلية,con-local-norms,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,789,English printed in the glossary
+14,Multiple-Level Test,اختبار متعدد المستويات,ins-multiple-level-test,عربي + إنجليزي,instrument,psychology,القياس والتقويم التربوى والنفسى  ,790,English printed in the glossary
+15,Nominal Scale,ميزان قياس اسمى (تصنيفى),con-nominal-scale,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,791,English printed in the glossary
+16,Nonverbal Test,اختبار غير لفظى,ins-nonverbal-test,عربي + إنجليزي,instrument,psychology,القياس والتقويم التربوى والنفسى  ,791,English printed in the glossary
+17,Odd-Even Reliability,التجزئة النصفية (ثبات),con-odd-even-reliability,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,791,English printed in the glossary
+18,Ordinal Scale,ميزان قياس رنبى,con-ordinal-scale,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,791,English printed in the glossary
+19,Point Scale,ميزان قياس يعتمد على النقط,ins-point-scale,عربي + إنجليزي,instrument,psychology,القياس والتقويم التربوى والنفسى  ,792,English printed in the glossary
+20,Ratio Scale,ميزان قياس نسبى,con-ratio-scale,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,793,English printed in the glossary
+21,Spiral Omnibus Test,اختبار حلزوني شامل,ins-spiral-omnibus-test,عربي + إنجليزي,instrument,psychology,القياس والتقويم التربوى والنفسى  ,795,English printed in the glossary
+22,T Score,الدرجات التائية,con-t-score,عربي + إنجليزي,concept,psychology,القياس والتقويم التربوى والنفسى  ,796,English printed as T Scores

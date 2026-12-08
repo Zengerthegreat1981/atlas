@@ -1,0 +1,29 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acquired Perception,الإدراكات المكتسبة,con-acquired-perception,عربي فقط,concept,psychology,علم النفس  ,789,French gloss perceptions acquises; English translated
+2,Adventitious Idea,الفكرة الطارئة,con-adventitious-idea,عربي فقط,concept,psychology,علم النفس  ,802,French gloss idée adventice; English translated
+3,Animal Spirits,الأرواح الحيوانية,con-animal-spirits,عربي فقط,concept,psychology,علم النفس  ,790,French gloss esprits animaux; English translated
+4,Association of Ideas,تداعي الأفكار,con-association-of-ideas,عربي فقط,concept,psychology,علم النفس  ,791,French gloss association des idées; English translated
+5,Coming to Awareness,احتياز الشعور,con-coming-to-awareness,عربي فقط,concept,psychology,علم النفس  ,789,French gloss prise de conscience; English translated
+6,Composite Image,الصورة المركبة,con-composite-image,عربي فقط,concept,psychology,علم النفس  ,802,French gloss image composite; English translated
+7,Conformism,المشاكلة,con-conformism,عربي فقط,concept,psychology,علم النفس  ,803,French gloss conformisme; English translated
+8,Conserving Activity,الفاعلية المحافظة,con-conserving-activity,عربي فقط,concept,psychology,علم النفس  ,803,French gloss activité conservatrice; English translated
+9,Creative Imagination,التخيل المبدع,con-creative-imagination,عربي فقط,concept,psychology,علم النفس  ,791,French gloss imagination créatrice; English translated; distinct from active imagination
+10,Experimental Introspection,الاستبطان التجريبي,proc-experimental-introspection,عربي فقط,procedure,psychology,علم النفس  ,791,French gloss introspection expérimentale; English translated
+11,Factitious Idea,الفكرة المصطنعة,con-factitious-idea,عربي فقط,concept,psychology,علم النفس  ,802,French gloss idée factice; English translated
+12,Fixation of Memories,تثبيت الذكريات,con-fixation-of-memories,عربي فقط,concept,psychology,علم النفس  ,791,French gloss fixation des souvenirs; English translated
+13,Gregarious Instinct,غريزة الاجتماع,con-gregarious-instinct,عربي فقط,concept,psychology,علم النفس  ,790,French gloss grégaire; English translated
+14,Instinct of Domination,غريزة السيطرة,con-instinct-of-domination,عربي فقط,concept,psychology,علم النفس  ,802,French gloss instinct de domination; English translated
+15,Instinct of Submission,غريزة الانقياد,con-instinct-of-submission,عربي فقط,concept,psychology,علم النفس  ,791,French gloss instinct de soumission; English translated
+16,Judgment of Reality,حكم الواقع,con-judgment-of-reality,عربي فقط,concept,psychology,علم النفس  ,801,French gloss jugement de réalité; English translated
+17,Judgment of Value,حكم القيمة,con-judgment-of-value,عربي فقط,concept,psychology,علم النفس  ,801,French gloss jugement de valeur; English translated
+18,Law of Convergence,قانون التقارب,trm-law-of-convergence,عربي فقط,term,psychology,علم النفس  ,792,French gloss loi de convergence; English translated
+19,Liberty of Indifference,حرية اللامبالاة,con-liberty-of-indifference,عربي فقط,concept,psychology,علم النفس  ,803,French gloss liberté d'indifférence; English translated
+20,Maternal Sentiment,عاطفة الأمومة,con-maternal-sentiment,عربي فقط,concept,psychology,علم النفس  ,790,French gloss sentiment maternel; English translated
+21,Mental Elaboration,الإنضاج الذهني,con-mental-elaboration,عربي فقط,concept,psychology,علم النفس  ,791,French gloss élaboration; English translated
+22,Mental Tension,التوتر النفسي,con-mental-tension,عربي فقط,concept,psychology,علم النفس  ,790,French gloss tension psychologique; English translated
+23,Non-Self,اللاأنا,con-non-self,عربي فقط,concept,psychology,علم النفس  ,804,French gloss non-moi; English translated
+24,Religious Sentiment,العاطفة الدينية,con-religious-sentiment,عربي فقط,concept,psychology,علم النفس  ,801,French gloss sentiment religieux; English translated
+25,Reproductive Imagination,التخيل التمثيلي,con-reproductive-imagination,عربي فقط,concept,psychology,علم النفس  ,791,French gloss imagination reproductrice; English translated
+26,Sensualism,المذهب الحسي,sch-sensualism,عربي فقط,school,psychology,علم النفس  ,800,French gloss sensualisme; English translated
+27,Spontaneous Recall,التذكر التلقائي,proc-spontaneous-recall,عربي فقط,procedure,psychology,علم النفس  ,801,French gloss rappel spontané; English translated
+28,Voluntary Recall,التذكر الإرادي,proc-voluntary-recall,عربي فقط,procedure,psychology,علم النفس  ,791,French gloss rappel volontaire; English translated

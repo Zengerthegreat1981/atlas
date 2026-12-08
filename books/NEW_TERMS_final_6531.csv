@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Behavioral and Psychological Symptoms of Dementia,الأعراض السلوكية والنفسية للخرف,syn-dementia-behavioral-psychological-symptoms,عربي + إنجليزي,syndrome,psychiatry,المرشد العلاجي في الطب النفسي,663,English acronym BPSD printed
+2,Clozapine-Induced Gastrointestinal Hypomotility,نقص حركية الجهاز الهضمي الناجم عن كلوزابين,syn-clozapine-gastrointestinal-hypomotility,عربي + إنجليزي,syndrome,psychiatry,المرشد العلاجي في الطب النفسي,250,English acronym CIGH printed with the Arabic heading
+3,Gabapentinoids,جابابنتينويدات,tec-gabapentinoids,عربي + إنجليزي,technique,psychiatry,المرشد العلاجي في الطب النفسي,448,English class name printed; Arabic name supplied
+4,Penfluridol,بنفلوريدول,tec-penfluridol,عربي + إنجليزي,technique,psychiatry,المرشد العلاجي في الطب النفسي,95,English printed in the contents; Arabic name supplied
+5,Stimulant-Induced Psychosis,الذهان المرتبط بالمنشطات,dis-stimulant-induced-psychosis,عربي فقط,disorder,psychiatry,المرشد العلاجي في الطب النفسي,530,English translated from the Arabic section heading

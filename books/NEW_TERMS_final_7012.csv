@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Clinical Neuropsychology,علم النفس العصبي السريري,sch-clinical-neuropsychology,عربي فقط,school,psychology,محاضرات في علم النفس الصحة علم النفس العصبي  ,8,English translated
+2,Cognitive Psychiatry,الطب النفسي الإدراكي,sch-cognitive-psychiatry,عربي فقط,school,psychiatry,محاضرات في علم النفس الصحة علم النفس العصبي  ,11,English translated
+3,Experimental Neuropsychology,علم النفس العصبي التجريبي,sch-experimental-neuropsychology,عربي فقط,school,psychology,محاضرات في علم النفس الصحة علم النفس العصبي  ,9,English translated
+4,Functional Localization,التموضع الوظيفي,con-functional-localization,عربي فقط,concept,psychology,محاضرات في علم النفس الصحة علم النفس العصبي  ,10,English translated
+5,Functional Neuroimaging,التصوير العصبي الوظيفي,tec-functional-neuroimaging,عربي + إنجليزي,technique,psychology,محاضرات في علم النفس الصحة علم النفس العصبي  ,18,printed Arabic with English
