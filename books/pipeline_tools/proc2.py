@@ -1,5 +1,5 @@
 import json,os,re,csv,sys
-S='/private/tmp/claude-501/-Volumes-internal-50-AI-projects-Atlas/7dc00f32-6c09-43c0-90c9-c14c2fd12284/scratchpad/'
+import sys; S=sys.argv[1].rstrip('/')+'/'
 p=json.load(open(S+'common/plan.json'))
 rows=list(csv.reader(open('FINAL_BOOKS_QUEUE.csv',encoding='utf-8-sig')));idx={r[0]:r for r in rows[1:]}
 bad=0;done=sk=pend=0;terms=0
@@ -12,7 +12,7 @@ for g,l in p.items():
         if os.path.exists(f) and os.path.exists(f[:-3]+'md'):
             d=list(csv.reader(open(f,encoding='utf-8-sig')))
             for t in d[1:]:
-                if len(t)!=10 or t[2] or t[4]!='إنجليزي فقط': bad+=1;print('FMT',f,t[:2])
+                if len(t)!=10 or (t[4]=='إنجليزي فقط' and t[2]) or (t[4]!='إنجليزي فقط' and not t[2]) or t[4] not in ('إنجليزي فقط','عربي فقط','عربي + إنجليزي'): bad+=1;print('FMT',f,t[:2])
             r[6]='done';r[7]=str(len(d)-1);r[8]=f;r[9]='2026-12-03';r[10]='multi-agent batch; QC ok';done+=1;terms+=len(d)-1
         elif any(str(o) in ln and re.search('kip',ln) for ln in rep):
             r[6]='skipped';r[7]='0';r[9]='2026-12-03';r[10]='non-psychology / self-help (agent-judged)';sk+=1

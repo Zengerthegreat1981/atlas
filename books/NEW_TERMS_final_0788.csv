@@ -1,0 +1,58 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Abnormal Behavior,سلوك شاذ,con-abnormal-behavior,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),8,English printed in book
+2,Anorexia,فقدان الشهية,dis-anorexia,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),15,English printed in book
+3,Auditory Perception,الإدراك السمعي,con-auditory-perception,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),18,English printed in book
+4,Childhood Depression,إكتئاب فترة الطفولة,dis-childhood-depression,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),25,English printed in book
+5,Compensation,التعويض,con-compensation,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),28,English printed in book
+6,Creative Thinking,التفكير الإبداعي,con-creative-thinking,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),30,English printed in book
+7,Creativity,الإبداع,con-creativity,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),30,English printed in book
+8,Dependence,إتكالية,con-dependence,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),32,English printed in book
+9,Distraction,تشتت الانتباه,con-distraction,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),35,English printed in book
+10,Dysorthography,صعوبة التهجئة,dis-dysorthography,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),37,English printed in book
+11,Emotional Disorder,الإضطراب الإنفعالي,dis-emotional-disorder,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),39,English printed in book
+12,Endogenous,باطني النمو,con-endogenous,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),40,English printed in book
+13,Exogenous,خارجي النشأة,con-exogenous,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),42,English printed in book
+14,Eye-Hand Coordination,ملائمة العين - يد,con-eye-hand-coordination,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),43,English printed in book
+15,Fantasy,خيال جامح,con-fantasy,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),44,English printed in book
+16,Fine Motor Skills,الحركات الدقيقة,con-fine-motor-skills,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),135,English printed in book
+17,Frustration,الإحباط,con-frustration,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),46,English printed in book
+18,Frustration Threshold,عتبة الإحباط,con-frustration-threshold,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),46,English printed in book
+19,Generalization,تعميم,con-generalization,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),47,English printed in book
+20,Genius,عبقري,con-genius,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),47,English printed in book
+21,Gifted,الموهوب,con-gifted,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),48,English printed in book
+22,Gross Motor Skills,الحركات الغليظة,con-gross-motor-skills,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),137,English printed in book
+23,Heterosexual,ميل للجنس المقابل,con-heterosexual,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),52,English printed in book
+24,Imbecile,أبله,con-imbecile,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),56,English printed in book
+25,Imitation,تقليد,con-imitation,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),56,English printed in book
+26,Impulse,دفعة، نبضة,con-impulse,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),56,English printed in book
+27,Instrumental Learning,تعلم نفعي,con-instrumental-learning,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),58,English printed in book
+28,Intellect,عقل,con-intellect,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),59,English printed in book
+29,Internalization,استبطان,con-internalization,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),59,English printed in book
+30,Introvert,انطوائي,con-introvert,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),60,English printed in book
+31,Kleptolagnia,شهوة السرقة,con-kleptolagnia,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),62,English printed in book
+32,Language Delay,التأخر في الكلام,dis-language-delay,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),140,English printed in book
+33,Mental Health,الصحة النفسية,con-mental-health,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),70,English printed in book
+34,Microcephaly,صغر حجم الجمجمة,dis-microcephaly,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),70,English printed in book
+35,Mongolism,المنغولية,syn-mongolism,عربي + إنجليزي,syndrome,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),71,English printed in book
+36,Nostalgia,شوق,con-nostalgia,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),76,English printed in book
+37,Panic,ذعر,con-panic,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),143,English printed in book
+38,Pedophilia,ولع بالأطفال,dis-pedophilia,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),80,English printed in book
+39,Physiological Motive,دافع فسيولوجي,con-physiological-motive,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),83,English printed in book
+40,Psychiatric Disorder,المرض النفسي,dis-psychiatric-disorder,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),86,English printed in book
+41,Rehabilitation,تأهيل,con-rehabilitation,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),90,English printed in book
+42,Reinforcement Program,برنامج التعزيز,con-reinforcement-program,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),91,English printed in book
+43,Rejection,رفض,con-rejection,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),92,English printed in book
+44,Rhinolalia,الخنة في الكلام,dis-rhinolalia,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),92,English printed in book
+45,Scribbling,خربشة,con-scribbling,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),95,English printed in book
+46,Sensory Thinking,التفكير الحسي,con-sensory-thinking,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),98,English printed in book
+47,Sucking Reflex,إنعكاس الإمتصاص,con-sucking-reflex,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),101,English printed in book
+48,Swimming Reflex,إنعكاس السباحة,con-swimming-reflex,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),101,English printed in book
+49,Theory Of Expectation,نظرية التوقع,con-theory-of-expectation,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),104,English printed in book
+50,Typology,تصنيف,con-typology,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),149,English printed in book
+51,Unconscious Mind,عقل باطن,con-unconscious-mind,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),108,English printed in book
+52,Underachievement,تخلف التحصيل,con-underachievement,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),108,English printed in book
+53,Urinary Incontinence,سلس البول,dis-urinary-incontinence,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),111,English printed in book
+54,Vaccinophobia,رهاب التطعيم,dis-vaccinophobia,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),112,English printed in book
+55,Verbal Intelligence,ذكاء لفظي,con-verbal-intelligence,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),113,English printed in book
+56,Violent Behavior,سلوك عنيف,con-violent-behavior,عربي + إنجليزي,concept,psychology,مكتبة نور المعاني مصطلحات في علم النفس (2),113,English printed in book
+57,Writing Disability,عجز الكتابة,dis-writing-disability,عربي + إنجليزي,disorder,psychiatry,مكتبة نور المعاني مصطلحات في علم النفس (2),121,English printed in book

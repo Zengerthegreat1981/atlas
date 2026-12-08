@@ -21,14 +21,27 @@ for x in rows:
     k=nz(x['english'])
     if k in seen or k in log: dups.append((x['bk'],x['english'],seen.get(k,'LOG')))
     else: seen[k]=x['bk']
+def az(t):
+    t=re.sub(r'[\u064B-\u0652\u0640]','',t or '');t=re.sub('[إأآ]','ا',t).replace('ة','ه').replace('ى','ي')
+    t=re.sub(r'[^\u0621-\u064A ]',' ',t);t=' '.join(w[2:] if w.startswith('ال') and len(w)>4 else w for w in t.split());return t
+logar={az(r['arabic']) for r in csv.DictReader(open('PSYCHOLOGY_ALPHABETICAL_LOG.csv',encoding='utf-8-sig')) if r['arabic']}
+sa={};adups=[]
+for x in rows:
+    a=az(x.get('arabic',''))
+    if len(a)<4: continue
+    if a in logar or a in sa: adups.append((x['bk'],x['arabic'],sa.get(a,'LOG')))
+    else: sa[a]=x['bk']
+if adups:
+    print('arabic duplicates:',len(adups))
+    for d in adups[:15]: print('  adup:',d)
 sl=collections.Counter(x['slug'] for x in rows)
 print('files',len(files),'terms',len(rows),'| duplicate names:',len(dups),'| duplicate slugs:',sum(1 for v in sl.values() if v>1))
 for d in dups[:15]: print('  dup:',d)
 rows.sort(key=lambda x:(nz(x['english']),x['bk']))
 with open('MASTER_NEW_TERMS.csv','w',encoding='utf-8-sig',newline='') as o:
     w=csv.writer(o); w.writerow(['number','english','arabic','slug','language','type','part','book_key','source_book','source_page','note'])
-    for i,x in enumerate(rows,1): w.writerow([i,x['english'],'',x['slug'],x['language'],x['type'],x['part'],x['bk'],x['label'],x['source_page'],x['note']])
+    for i,x in enumerate(rows,1): w.writerow([i,x['english'],x.get('arabic',''),x['slug'],x['language'],x['type'],x['part'],x['bk'],x['label'],x['source_page'],x['note']])
 tc=collections.Counter(x['type'] for x in rows); pc=collections.Counter(x['part'] for x in rows)
-L=['# MASTER_NEW_TERMS: new terms not yet in the Atlas log','',f'Merged from {len(files)} per-book files. Total: **{len(rows)}** terms, alphabetical. Arabic is empty on purpose (not yet translated or verified). Slugs follow Atlas prefixes.','','Types: '+', '.join(f'{k} {v}' for k,v in tc.most_common()),'','Parts: '+', '.join(f'{k} {v}' for k,v in pc.most_common()),'','| # | English | Slug | Type | Part | Book | Page |','|---|---|---|---|---|---|---|']
-for i,x in enumerate(rows,1): L.append(f"| {i} | {x['english']} | {x['slug']} | {x['type']} | {x['part']} | {x['bk']} | {x['source_page']} |")
+L=['# MASTER_NEW_TERMS: new terms not yet in the Atlas log','',f'Merged from {len(files)} per-book files. Total: **{len(rows)}** terms, alphabetical. Arabic is empty for terms from English books (not yet translated or verified) and filled for terms from Arabic books. Slugs follow Atlas prefixes.','','Types: '+', '.join(f'{k} {v}' for k,v in tc.most_common()),'','Parts: '+', '.join(f'{k} {v}' for k,v in pc.most_common()),'','| # | English | Arabic | Slug | Type | Part | Book | Page |','|---|---|---|---|---|---|---|---|']
+for i,x in enumerate(rows,1): L.append(f"| {i} | {x['english']} | {x.get('arabic','')} | {x['slug']} | {x['type']} | {x['part']} | {x['bk']} | {x['source_page']} |")
 open('MASTER_NEW_TERMS.md','w',encoding='utf-8').write('\n'.join(L)+'\n')

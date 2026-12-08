@@ -30,3 +30,12 @@ Only ONE agent works at a time. Set the row to `in_progress` before starting, th
 ## Recovery (added 2026-12-02)
 - If a session starts and any row in `FINAL_BOOKS_QUEUE.csv` is `in_progress`, a previous run hit the usage limit mid-book: set that row back to `pending`, delete its partial `NEW_TERMS_final_<order>.csv/.md` if present, and redo it.
 - Terms from I-O psychology / statistics-heavy textbooks (orders 92, 93) are KEPT as findings and tagged in `note`; the user decided not to drop them.
+
+## Arabic books pass (added 2026-12-08)
+Applies to Arabic books of the dictionary / encyclopedia / glossary / reference style (title words معجم، موسوعة، قاموس، مصطلحات، مفاهيم، مرجع…). Same queue file; Arabic rows are re-queued as `pending` with a note.
+- Term source: the headwords (entry titles) or the glossary / index. Text comes from the PDF text layer; for scanned books use `books/ocr_text/<ORDER>.txt` (made with `pipeline_tools/ocr_book.py ORDER`, Apple Vision, Arabic + English, page markers `=== p N ===`). OCR text can have small errors: fix obvious ones, drop a term if the reading is doubtful.
+- Same quality rules as above (real psychology / psychiatry / psychotherapy / psychometrics items; no generic words, no one-mention minor figures, people need full names as printed).
+- Columns are the same, but the `arabic` column is FILLED: `english` = the standard English term in Atlas Title Case (use the English printed in the book if it prints one, otherwise the standard English equivalent); `arabic` = the Arabic term as printed (no tashkeel unless the book prints it, no leading «ال» needed to match).
+- `language`: `عربي + إنجليزي` when the book prints both the Arabic term and its English equivalent; `عربي فقط` when only Arabic is printed (the English is then your translation, so say so in `note`).
+- Dedupe against the log's `english` AND `arabic` columns, the master and all new files: `python3 pipeline_tools/atlas_check_ar.py cands.tsv` (lines: `english<TAB>arabic`). Keep only NEW; decide FUZZY by hand. Write files with `python3 pipeline_tools/atlas_write_ar.py ORDER terms.tsv` (tsv: english, arabic, slug, type, part, source_page, note, language).
+- `merge_master.py` reports duplicate English names, slugs and (new) duplicate Arabic names; remove duplicates with `pipeline_tools/rmterms.py`.
