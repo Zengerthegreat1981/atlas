@@ -1,0 +1,12 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acting-Out Behavior,سلوك التفعيل,con-acting-out-behavior,عربي + إنجليزي,concept,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,65,Parenting and child behavior
+2,ADHD Symptom Checklist-4,قائمة أعراض اضطراب نقص الانتباه المصحوب بالنشاط الزائد,ins-adhd-symptom-checklist-4,عربي + إنجليزي,instrument,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,74,Rating scale
+3,Adolescence Limited Path,مسار مقتصر على المراهقة,con-adolescence-limited-path,عربي + إنجليزي,concept,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,101,Moffitt developmental taxonomy of antisocial behavior
+4,"Attention Deficit Hyperactivity Disorder, Combined Type",اضطراب نقص الانتباه المصحوب بالنشاط الزائد النمط المختلط,dis-adhd-combined-type,عربي + إنجليزي,disorder,psychiatry,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,31,DSM subtype
+5,"Attention Deficit Hyperactivity Disorder, Predominantly Inattentive Type",اضطراب نقص الانتباه المصحوب بالنشاط الزائد النمط غير المنتبه,dis-adhd-predominantly-inattentive-type,عربي + إنجليزي,disorder,psychiatry,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,31,DSM subtype
+6,Differential Reinforcement,التعزيز التفاضلي,tec-differential-reinforcement,عربي فقط,technique,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,546,English translated; Behavioral technique
+7,Disruptive Behavior Diagnostic Observation Schedule,قائمة الملاحظة التشخيصية للسلوك الفوضوي,ins-disruptive-behavior-diagnostic-observation-schedule,عربي + إنجليزي,instrument,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,550,Observational coding system
+8,Disruptive Behavior Disorder Not Otherwise Specified,اضطراب السلوك الفوضوي غير المعين,dis-disruptive-behavior-disorder-not-otherwise-specified,عربي + إنجليزي,disorder,psychiatry,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,18,DSM-IV category
+9,Inconsistent Discipline,التأديب غير المتسق,con-inconsistent-discipline,عربي + إنجليزي,concept,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,65,Parenting risk factor
+10,Life Course Persistent Path,مسار استمرار مدى الحياة,con-life-course-persistent-path,عربي + إنجليزي,concept,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,100,Moffitt developmental taxonomy of antisocial behavior; Arabic as printed approximately
+11,Pelham Disruptive Behavior Rating Scale,مقياس بلهام لتقدير السلوك الفوضوي,ins-pelham-disruptive-behavior-rating-scale,عربي + إنجليزي,instrument,psychology,اضطراب السلوك الفوضوي_مجدي محمد الدسوقي,546,Rating scale

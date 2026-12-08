@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Lewis Wolpert,لويس وولبرت,thk-lewis-wolpert,عربي + إنجليزي,thinker,psychiatry,الحب السميك_محمد الشامي,22,"Author of Malignant Sadness; Arabic spelling transliterated, English printed"
+2,Malignant Sadness,الحزن الخبيث,wrk-malignant-sadness,عربي فقط,work,psychiatry,الحب السميك_محمد الشامي,22,"Book on depression by Lewis Wolpert (The Anatomy of Depression); Arabic title not printed, English translated"
+3,Melancholic Depression,الاكتئاب المالخولي,dis-melancholic-depression,عربي + إنجليزي,disorder,psychiatry,الحب السميك_محمد الشامي,13,Depression subtype
+4,Prozac Nation,بلد البروزاك,wrk-prozac-nation,عربي + إنجليزي,work,psychiatry,الحب السميك_محمد الشامي,72,Memoir by Elizabeth Wurtzel on depression
+5,Uncomplicated Grief,حزن الفقد غير المتأزم,con-uncomplicated-grief,عربي + إنجليزي,concept,psychiatry,الحب السميك_محمد الشامي,14,Contrast with complicated grief

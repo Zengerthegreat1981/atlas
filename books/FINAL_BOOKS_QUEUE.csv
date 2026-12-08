@@ -1,6 +1,6 @@
 ﻿order,path_in_final,pages,text_layer,size_kb,term_source,status,new_terms_found,output_file,date_checked,notes
 1,1/168 Hours- You Have More Time Than You Think_Laura Vanderkam.pdf,281,yes,2301,,skipped,,,2026-12-02,Not psychology: time management / productivity self-help (168 Hours)
-2,1/7 شخصيات تسمم حياتكم_أندرو فيولر.pdf,291,NO - needs OCR,4248,,skipped,,,,no text layer (scanned); needs OCR first
+2,1/7 شخصيات تسمم حياتكم_أندرو فيولر.pdf,291,NO - needs OCR,4248,contents + last 20 percent (partial OCR),done,1,NEW_TERMS_final_0002.csv,2026-12-08,Arabic pass: popular self-help on difficult people; few named concepts
 3,1/A Practitioner's Guide to Rational Emotive Behavior Therapy_Raymond A. DiGiuseppe_Kristene A. Doyle_Windy Dryden_Wouter Backx.pdf,411,yes,2832,index,done,91,NEW_TERMS_final_0003.csv,2026-12-02,Index scanned; source_page = printed page
 4,1/ACT for Depression_Robert D. Zettle.pdf,330,yes,2779,index,done,88,NEW_TERMS_final_0004.csv,2026-12-02,Index scanned; source_page = printed page
 5,1/ACT on Life Not on Anger_Georg H. Eifert_Matthew McKay_John P. Forsyth.pdf,198,yes,1269,headings,done,23,NEW_TERMS_final_0005.csv,2026-12-02,Self-help ACT workbook with clinical content (kept); headings and named exercises scanned; no index; source_page = printed page
@@ -11,56 +11,56 @@
 10,1/Berkshire Beyond Buffett_ The Enduring Value of Values_Lawrence A. Cunningham.pdf,330,yes,2378,,skipped,,,2026-12-02,Not psychology: corporate culture / investing (Berkshire Hathaway)
 11,1/Fun Activities Catalogue_Centre for Clinical Interventions.pdf,4,yes,221,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 12,1/Principles of Psychopharmacology for Mental Health Professionals_Jeffrey E. Kelsey_D. Jeffrey Newport_Charles B. Nemeroff.pdf,399,yes,3541,index,done,70,NEW_TERMS_final_0012.csv,2026-12-02,"Index scanned; drug-heavy, most drugs/disorders already in Atlas; new drugs given as Generic (Brand); source_page = printed page"
-13,1/اختيارات القياس النفسي_فيليب كازنر_كين راسل.pdf,330,NO - needs OCR,8142,,skipped,,,,no text layer (scanned); needs OCR first
-14,1/استمتع بقلبك_ياسمين مجاهد.pdf,161,NO - needs OCR,2258,,skipped,,,,no text layer (scanned); needs OCR first
-15,1/اضطراب السلوك الفوضوي_مجدي محمد الدسوقي.pdf,677,NO - needs OCR,15980,,skipped,,,,no text layer (scanned); needs OCR first
-16,1/الاستراتيجيات الإرشادية_حلمة موسى.pdf,249,NO - needs OCR,8176,,skipped,,,,no text layer (scanned); needs OCR first
-17,1/الإرشاد الأسري_عبدالعزيز عبدالله الربيش.pdf,229,NO - needs OCR,6457,,skipped,,,,no text layer (scanned); needs OCR first
-18,1/الإضرابات اللغوية عند الفصام_بوفلة بوخميس.pdf,341,NO - needs OCR,9139,,skipped,,,,no text layer (scanned); needs OCR first
-19,1/التخلف الاجتماعي_مصطفى حجازي.pdf,257,NO - needs OCR,9225,,skipped,,,,no text layer (scanned); needs OCR first
-20,1/التفكير الذي لا يُقهر_ريوهو أوكاوا.pdf,148,NO - needs OCR,4829,,skipped,,,,no text layer (scanned); needs OCR first
-21,1/التواصل غير اللفظي لغة حيـــاة_مارشال روزنبرج.pdf,223,NO - needs OCR,5187,,skipped,,,,no text layer (scanned); needs OCR first
-22,1/الحب السميك_محمد الشامي.pdf,108,yes,1327,,skipped,,,2026-12-02,Arabic text; needs a separate Arabic pass
-23,1/الذكاء العاطفي_ياسر العيتي.pdf,98,NO - needs OCR,1422,,skipped,,,,no text layer (scanned); needs OCR first
-24,1/الضغوط والازمات النفسية_فاطمة عبد الرحيم العواسين.pdf,264,NO - needs OCR,8316,,skipped,,,,no text layer (scanned); needs OCR first
-25,1/الطبيعة البشرية_ألفريد آدلر.pdf,287,NO - needs OCR,4996,,skipped,,,,no text layer (scanned); needs OCR first
-26,1/العقل الباطن_سيغموند فرويد.pdf,185,NO - needs OCR,2617,,skipped,,,,no text layer (scanned); needs OCR first
-27,1/العلاج المعرفي السلوكي المعاصر_ريموند أكيـل جـي.pdf,250,NO - needs OCR,5842,,skipped,,,,no text layer (scanned); needs OCR first
-28,1/العلاج المعرفي_جوديث بـــاك.pdf,507,NO - needs OCR,9228,,skipped,,,,no text layer (scanned); needs OCR first
-29,1/المشاعر اللافة_إيلى عنايت.pdf,274,NO - needs OCR,4072,,skipped,,,,no text layer (scanned); needs OCR first
-30,1/الهدوء_سوزان كين.pdf,401,NO - needs OCR,9416,,skipped,,,,no text layer (scanned); needs OCR first
-31,1/أنا بخير!_ريوهو أوكاوا.pdf,104,NO - needs OCR,1279,,skipped,,,,no text layer (scanned); needs OCR first
-32,1/أهم 50 كتابًا في علم النفس_توم باتلر-باودن.pdf,334,NO - needs OCR,6983,,skipped,,,,no text layer (scanned); needs OCR first
-33,1/إرادة المعنى_إميل فرانكل.pdf,214,NO - needs OCR,2637,,skipped,,,,no text layer (scanned); needs OCR first
-34,1/إستنطق وعيك (2).pdf,132,NO - needs OCR,1729,,skipped,,,,no text layer (scanned); needs OCR first
-35,1/بناء الاختبارات والمقاييس في علم النفس_سعدية شكرى علي عبد الفتاح.pdf,343,NO - needs OCR,8332,,skipped,,,,no text layer (scanned); needs OCR first
-36,1/ثقافة الاستهلاك_روبر روزنبلات.pdf,250,NO - needs OCR,7751,,skipped,,,,no text layer (scanned); needs OCR first
-37,1/دراسات فلسفية_سلامة موسى.pdf,165,NO - needs OCR,2580,,skipped,,,,no text layer (scanned); needs OCR first
-38,1/دماغك على الإباحية_غاري ويلسون.pdf,201,yes,2342,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-39,1/سيكولوجية البيئة الأسرية والحياة_سعد عبد الرحمن_سحر فاروق.pdf,241,NO - needs OCR,4990,,skipped,,,,no text layer (scanned); needs OCR first
-40,1/سيكولوجيتك في الحياة كيف تبنيها؟_ألفرد آدلر.pdf,174,NO - needs OCR,2901,,skipped,,,,no text layer (scanned); needs OCR first
-41,1/عبودية الكواكب_كارين كينيستون.pdf,227,NO - needs OCR,4829,,skipped,,,,no text layer (scanned); needs OCR first
-42,1/عقل منفتح على العالم_ستيفن جونسون.pdf,215,NO - needs OCR,16096,,skipped,,,,no text layer (scanned); needs OCR first
-43,1/علم النفس التطوري_دافيد باس.pdf,904,NO - needs OCR,42646,,skipped,,,,no text layer (scanned); needs OCR first
-44,1/علم النفس التطوري_ديان إيتشنر_أوسكار زاريت.pdf,219,NO - needs OCR,16092,,skipped,,,,no text layer (scanned); needs OCR first
-45,1/علم النفس التفاوضي فيه مواجهة الأزمة_رياض نايل العسمي_إيمان مخيمر.pdf,433,NO - needs OCR,11852,,skipped,,,,no text layer (scanned); needs OCR first
-46,1/فن الحياة البسيطة_شونميو ماسونو.pdf,231,NO - needs OCR,1584,,skipped,,,,no text layer (scanned); needs OCR first
-47,1/قراءات في علم النفس_عبد الله جاد محمود.pdf,241,NO - needs OCR,6422,,skipped,,,,no text layer (scanned); needs OCR first
-48,1/قلق اللبيب_آلان دو بوتون.pdf,313,NO - needs OCR,20032,,skipped,,,,no text layer (scanned); needs OCR first
-49,1/قوة التركيز وتنشيط الذاكرة_مدحت محمد ابو النصر.pdf,182,NO - needs OCR,2010,,skipped,,,,no text layer (scanned); needs OCR first
-50,1/كيف تستعيد زوجتك قبل فوات الأوان_جاري سمولي_جريج سمولي_دبيورا سمولي.pdf,184,NO - needs OCR,3424,,skipped,,,,no text layer (scanned); needs OCR first
-51,1/كيف تنجح مع الناس_بول ماكجي.pdf,229,NO - needs OCR,7255,,skipped,,,,no text layer (scanned); needs OCR first
-52,1/لماذا نحب؟_هيلين فيشر.pdf,338,NO - needs OCR,6693,,skipped,,,,no text layer (scanned); needs OCR first
-53,1/مبادئ العلاج النفسي واتجاهاته_عائشة عبدالعزيز نحوي.pdf,165,NO - needs OCR,4801,,skipped,,,,no text layer (scanned); needs OCR first
-54,1/مجموعة مقالات في علم النفس التطوري_ساتوش كانازاوا_جاد سعد.pdf,89,yes,1464,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-55,1/مرض القلق_أفـيـد فـيـهـان.pdf,236,yes,879,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-56,1/مركز اللذة_مورتن ل. كريستيانسن.pdf,406,NO - needs OCR,9083,,skipped,,,,no text layer (scanned); needs OCR first
-57,1/مصــار الأســرة_عبد الكريم بكار.pdf,113,NO - needs OCR,2844,,skipped,,,,no text layer (scanned); needs OCR first
-58,1/معنى الحياة_ألفريد آدر.pdf,351,NO - needs OCR,8635,,skipped,,,,no text layer (scanned); needs OCR first
-59,1/مقاييس الدافعية_وليام ميبل_ستيفن رونيك.pdf,698,NO - needs OCR,13163,,skipped,,,,no text layer (scanned); needs OCR first
-60,1/مقياس اللامبالاة الانفعالية_مجدي محمد الدسوقي.pdf,89,NO - needs OCR,3190,,skipped,,,,no text layer (scanned); needs OCR first
-61,1/مناهج البحث في العلوم التربوية والنفسية والاجتماعية_زكريا أحمد الشربيني_يسيرة صادق_محمد سامي محمد الأخضر_السيد خليل محمد.pdf,549,NO - needs OCR,14443,,skipped,,,,no text layer (scanned); needs OCR first
-62,2/[Cognitive Behavioural Therapy]_بدني.pdf,54,yes,2182,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
+13,1/اختيارات القياس النفسي_فيليب كازنر_كين راسل.pdf,330,NO - needs OCR,8142,contents + tail (partial OCR),done,2,NEW_TERMS_final_0013.csv,2026-12-08,"Arabic pass: puzzle/quiz book, mostly generic ability tests"
+14,1/استمتع بقلبك_ياسمين مجاهد.pdf,161,NO - needs OCR,2258,,skipped,0,,2026-12-08,"Arabic pass: skipped, Islamic spiritual self-help (religion), not psychology"
+15,1/اضطراب السلوك الفوضوي_مجدي محمد الدسوقي.pdf,677,NO - needs OCR,15980,"contents, ch.1-2 (OCR extra pages 13-112) + last 20 percent",done,11,NEW_TERMS_final_0015.csv,2026-12-08,Arabic pass: most terms already in master
+16,1/الاستراتيجيات الإرشادية_حلمة موسى.pdf,249,NO - needs OCR,8176,contents + references (partial OCR),done,5,NEW_TERMS_final_0016.csv,2026-12-08,Arabic pass: stress and CBT counselling; most already in master
+17,1/الإرشاد الأسري_عبدالعزيز عبدالله الربيش.pdf,229,NO - needs OCR,6457,contents + ch.8 scales (partial OCR),done,10,NEW_TERMS_final_0017.csv,2026-12-08,Arabic pass: family counselling scales
+18,1/الإضرابات اللغوية عند الفصام_بوفلة بوخميس.pdf,341,NO - needs OCR,9139,contents + annexes (partial OCR),done,15,NEW_TERMS_final_0018.csv,2026-12-08,"Arabic pass: schizophrenia language disorders; French printed, English translated"
+19,1/التخلف الاجتماعي_مصطفى حجازي.pdf,257,NO - needs OCR,9225,glossary (معجم المصطلحات) + contents,done,25,NEW_TERMS_final_0019.csv,2026-12-08,Arabic pass: glossary prints Arabic with French; English translated
+20,1/التفكير الذي لا يُقهر_ريوهو أوكاوا.pdf,148,NO - needs OCR,4829,,skipped,0,,2026-12-08,"Arabic pass: skipped, Happy Science spiritual self-help (religion), not psychology"
+21,1/التواصل غير اللفظي لغة حيـــاة_مارشال روزنبرج.pdf,223,NO - needs OCR,5187,chapter headings (partial OCR),done,3,NEW_TERMS_final_0021.csv,2026-12-08,Arabic pass: Rosenberg Nonviolent Communication (file title says nonverbal); mostly already in master
+22,1/الحب السميك_محمد الشامي.pdf,108,yes,1327,full OCR text headings,done,5,NEW_TERMS_final_0022.csv,2026-12-08,"Arabic pass: PDF content is The Black Dog (depression), not Thick Love as titled; mostly already in master"
+23,1/الذكاء العاطفي_ياسر العيتي.pdf,98,NO - needs OCR,1422,contents + chapter headings,done,2,NEW_TERMS_final_0023.csv,2026-12-08,Arabic pass: popular emotional intelligence book; mostly already in master
+24,1/الضغوط والازمات النفسية_فاطمة عبد الرحيم العواسين.pdf,264,NO - needs OCR,8316,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+25,1/الطبيعة البشرية_ألفريد آدلر.pdf,287,NO - needs OCR,4996,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+26,1/العقل الباطن_سيغموند فرويد.pdf,185,NO - needs OCR,2617,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+27,1/العلاج المعرفي السلوكي المعاصر_ريموند أكيـل جـي.pdf,250,NO - needs OCR,5842,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+28,1/العلاج المعرفي_جوديث بـــاك.pdf,507,NO - needs OCR,9228,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+29,1/المشاعر اللافة_إيلى عنايت.pdf,274,NO - needs OCR,4072,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+30,1/الهدوء_سوزان كين.pdf,401,NO - needs OCR,9416,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+31,1/أنا بخير!_ريوهو أوكاوا.pdf,104,NO - needs OCR,1279,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+32,1/أهم 50 كتابًا في علم النفس_توم باتلر-باودن.pdf,334,NO - needs OCR,6983,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+33,1/إرادة المعنى_إميل فرانكل.pdf,214,NO - needs OCR,2637,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+34,1/إستنطق وعيك (2).pdf,132,NO - needs OCR,1729,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+35,1/بناء الاختبارات والمقاييس في علم النفس_سعدية شكرى علي عبد الفتاح.pdf,343,NO - needs OCR,8332,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+36,1/ثقافة الاستهلاك_روبر روزنبلات.pdf,250,NO - needs OCR,7751,,skipped,0,,2026-12-08,"Arabic pass: skipped, consumer culture / sociology essays, not psychology"
+37,1/دراسات فلسفية_سلامة موسى.pdf,165,NO - needs OCR,2580,,skipped,0,,2026-12-08,"Arabic pass: skipped, general essays (Salama Moussa), no headword/glossary source; Freudian concepts already in log"
+38,1/دماغك على الإباحية_غاري ويلسون.pdf,201,yes,2342,glossary (Mufradat mukhtara),done,14,NEW_TERMS_final_0038,2026-12-08,"Arabic pass: addiction/porn glossary, most already in master"
+39,1/سيكولوجية البيئة الأسرية والحياة_سعد عبد الرحمن_سحر فاروق.pdf,241,NO - needs OCR,4990,contents + chapter headings,done,0,,2026-12-08,"Arabic pass: family psychology textbook, only generic counselling headings, all dup/fuzzy"
+40,1/سيكولوجيتك في الحياة كيف تبنيها؟_ألفرد آدلر.pdf,174,NO - needs OCR,2901,contents + intro,done,0,,2026-12-08,"Arabic pass: Adler, all concepts already in log"
+41,1/عبودية الكواكب_كارين كينيستون.pdf,227,NO - needs OCR,4829,,skipped,0,,2026-12-08,"Arabic pass: skipped, feng shui decluttering, not psychology"
+42,1/عقل منفتح على العالم_ستيفن جونسون.pdf,215,NO - needs OCR,16096,English-Arabic glossary,done,5,NEW_TERMS_final_0042,2026-12-08,"Arabic pass: popular neuroscience (Mind Wide Open), mostly neuroanatomy/dup"
+43,1/علم النفس التطوري_دافيد باس.pdf,904,NO - needs OCR,42646,printed glossary + index,done,41,NEW_TERMS_final_0043,2026-12-08,"Arabic pass: Buss evolutionary psychology; 19 glossary terms, 22 index terms (English translated)"
+44,1/علم النفس التطوري_ديان إيتشنر_أوسكار زاريت.pdf,219,NO - needs OCR,16092,contents headings,done,16,NEW_TERMS_final_0044,2026-12-08,Arabic pass: Evans graphic guide evolutionary psychology; English translated
+45,1/علم النفس التفاوضي فيه مواجهة الأزمة_رياض نايل العسمي_إيمان مخيمر.pdf,433,NO - needs OCR,11852,appendix scales + body text,done,10,NEW_TERMS_final_0045,2026-12-08,Arabic pass: negotiation psychology in crises
+46,1/فن الحياة البسيطة_شونميو ماسونو.pdf,231,NO - needs OCR,1584,,skipped,0,,2026-12-08,"Arabic pass: skipped, Zen simple-living habits, not psychology"
+47,1/قراءات في علم النفس_عبد الله جاد محمود.pdf,241,NO - needs OCR,6422,contents,done,1,NEW_TERMS_final_0047,2026-12-08,Arabic pass: collection of research studies; other terms dup
+48,1/قلق اللبيب_آلان دو بوتون.pdf,313,NO - needs OCR,20032,,skipped,0,,2026-12-08,"Arabic pass: skipped, philosophy/sociology popular book (Status Anxiety); concept already in Atlas"
+49,1/قوة التركيز وتنشيط الذاكرة_مدحت محمد ابو النصر.pdf,182,NO - needs OCR,2010,contents + OCR headings,done,2,NEW_TERMS_final_0049.csv,2026-12-08,"Arabic pass: popular memory/concentration book, most concepts already in Atlas"
+50,1/كيف تستعيد زوجتك قبل فوات الأوان_جاري سمولي_جريج سمولي_دبيورا سمولي.pdf,184,NO - needs OCR,3424,contents + OCR exercises,done,1,NEW_TERMS_final_0050.csv,2026-12-08,Arabic pass: Christian marriage self-help; 1 term
+51,1/كيف تنجح مع الناس_بول ماكجي.pdf,229,NO - needs OCR,7255,,skipped,0,,2026-12-08,"Arabic pass: skipped, general self-help/business motivation, not psychology reference"
+52,1/لماذا نحب؟_هيلين فيشر.pdf,338,NO - needs OCR,6693,contents + appendix,done,2,NEW_TERMS_final_0052.csv,2026-12-08,Arabic pass: popular science of romantic love; most terms already in Atlas
+53,1/مبادئ العلاج النفسي واتجاهاته_عائشة عبدالعزيز نحوي.pdf,165,NO - needs OCR,4801,contents,done,1,NEW_TERMS_final_0053.csv,2026-12-08,Arabic pass: therapy textbook; pages 13-132 not OCR'd; nearly all already in Atlas
+54,1/مجموعة مقالات في علم النفس التطوري_ساتوش كانازاوا_جاد سعد.pdf,89,yes,1464,OCR essays (pp 1-29 only) + hypothesis names,done,4,NEW_TERMS_final_0054.csv,2026-12-08,"Arabic pass: evolutionary psychology essays; text layer garbled, rest of pages not OCR'd"
+55,1/مرض القلق_أفـيـد فـيـهـان.pdf,236,yes,879,contents + OCR pp 190-236,done,8,NEW_TERMS_final_0055.csv,2026-12-08,Arabic pass: Sheehan Anxiety Disease
+56,1/مركز اللذة_مورتن ل. كريستيانسن.pdf,406,NO - needs OCR,9083,glossary + names list,done,7,NEW_TERMS_final_0056.csv,2026-12-08,Arabic pass: Kringelbach Pleasure Center; most glossary items already in Atlas
+57,1/مصــار الأســرة_عبد الكريم بكار.pdf,113,NO - needs OCR,2844,,skipped,0,,2026-12-08,"Arabic pass: skipped, Islamic family guidance / parenting essay, not psychology reference"
+58,1/معنى الحياة_ألفريد آدر.pdf,351,NO - needs OCR,8635,contents,done,4,NEW_TERMS_final_0058.csv,2026-12-08,Arabic pass: Adler; most concepts already in Atlas
+59,1/مقاييس الدافعية_وليام ميبل_ستيفن رونيك.pdf,698,NO - needs OCR,13163,contents + references,done,2,NEW_TERMS_final_0059.csv,2026-12-08,Arabic pass: Motivational Interviewing (title differs from queue name); nearly all already in Atlas
+60,1/مقياس اللامبالاة الانفعالية_مجدي محمد الدسوقي.pdf,89,NO - needs OCR,3190,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+61,1/مناهج البحث في العلوم التربوية والنفسية والاجتماعية_زكريا أحمد الشربيني_يسيرة صادق_محمد سامي محمد الأخضر_السيد خليل محمد.pdf,549,NO - needs OCR,14443,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+62,2/[Cognitive Behavioural Therapy]_بدني.pdf,54,yes,2182,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 63,2/Management Guidelines for Anxiety Disorders in Children and Adolescents_Prabhat Sitholey_Anil Nischal.pdf,260,yes,2889,headings,done,21,NEW_TERMS_final_0063.csv,2026-12-02,"Compilation of several anxiety guideline papers (child/adolescent India guideline, Canadian CPG, Magellan GAD, reviews); source_page is PDF page; mostly instruments and treatments, most drugs already in Atlas"
 64,"2/Position Paper on New Schema Mode Inventory 1_Arntz, Arnoud.pdf",66,yes,901,headings,done,34,NEW_TERMS_final_0064.csv,2026-12-02,66-page position paper; new schema mode list from appendix tables; source_page is manuscript page = PDF page; several modes dropped as already in Atlas (Mode-suffixed names)
 65,2/The Angry Therapist- A No BS Guide to Finding and Living Your Own Truth_John Kim.pdf,162,yes,8054,headings,done,4,NEW_TERMS_final_0065.csv,2026-12-02,"Popular self-help by a therapist; thin psychology content kept as relevant (cognitive distortions, Bowen solid/pseudo self); source_page is PDF page"
@@ -95,53 +95,53 @@
 94,"2/Work, personality and psychological distress- direct and moderating effects of the Big Five personality traits_Claudia Di Sanza.pdf",137,yes,464,headings,done,9,NEW_TERMS_final_0094.csv,2026-12-02,Master's thesis (no index); contents headings and instruments scanned; source_page = printed page
 95,"2/Workplace management_Ōno, Taiichi, 1912-.pdf",182,yes,16278,,skipped,,,2026-12-02,"Not psychology: Taiichi Ohno, Workplace Management (Toyota production / shop-floor management)"
 96,2/Write Yourself- Creative Writing and Personal Development_Celia Hunt.pdf,290,yes,1041,index+headings,done,15,NEW_TERMS_final_0096.csv,2026-12-02,"Real title: Write Yourself (Gillie Bolton), file name wrongly says Celia Hunt; therapeutic/expressive writing; source_page printed (PDF = printed + 2)"
-97,2/اخلع رداء التوتر لـ لويس ليفي_لويس ليفي.pdf,130,NO - needs OCR,1454,,skipped,,,,no text layer (scanned); needs OCR first
-98,2/اضطراب العناد المتحدي (2).pdf,317,NO - needs OCR,10204,,skipped,,,,no text layer (scanned); needs OCR first
-99,2/اضطراب الهلع و ثورة العلاج المعرفي (2).pdf,141,NO - needs OCR,5040,,skipped,,,,no text layer (scanned); needs OCR first
+97,2/اخلع رداء التوتر لـ لويس ليفي_لويس ليفي.pdf,130,NO - needs OCR,1454,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+98,2/اضطراب العناد المتحدي (2).pdf,317,NO - needs OCR,10204,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+99,2/اضطراب الهلع و ثورة العلاج المعرفي (2).pdf,141,NO - needs OCR,5040,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 100,2/اضطراب الوسواس القهري - 1994 (2).pdf,7,yes,284,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 101,2/اضطرابات الهلع (2).pdf,7,yes,323,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 102,2/اضطرابات الهوية الجنسية (2).pdf,37,NO - needs OCR,3819,,skipped,,,,no text layer (scanned); needs OCR first
-103,2/الانتباه لاضطراب الشخصية الحدية - خفف من معاناتك باستخدام المهارة الأساسية في العلاج السلوكي الجدلي_بليز أجيري_جيليان جالين.pdf,468,yes,2740,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-104,2/الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2).pdf,754,NO - needs OCR,13780,,skipped,,,,no text layer (scanned); needs OCR first
-105,2/الأيقونولوجيا الصورة والنص والأيديولوجيا ، و ج ت ميتشل (2).pdf,384,NO - needs OCR,4574,,skipped,,,,no text layer (scanned); needs OCR first
+103,2/الانتباه لاضطراب الشخصية الحدية - خفف من معاناتك باستخدام المهارة الأساسية في العلاج السلوكي الجدلي_بليز أجيري_جيليان جالين.pdf,468,yes,2740,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+104,2/الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2).pdf,754,NO - needs OCR,13780,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+105,2/الأيقونولوجيا الصورة والنص والأيديولوجيا ، و ج ت ميتشل (2).pdf,384,NO - needs OCR,4574,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 106,2/الإدمان السلوكي_ندى الشمري.pdf,4,yes,222,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-107,2/التدريب على مهارات العلاج الجدلي السلوكي [DBT] الادلة واوراق العمل.[pdf per] (2).pdf,508,yes,46421,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-108,2/التشخيص - محمد سالم القرني - مجدة السيد الكشي - 2017.pdf,147,yes,39636,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-109,2/التوافق الزواجي وعلاقته ببعض السمات الشخصية (2).pdf,153,yes,1813,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-110,2/الجسد لاينسي دور الدماغ والعقل والجسد في التعافي من الصدمات (2).pdf,649,NO - needs OCR,32990,,skipped,,,,no text layer (scanned); needs OCR first
-111,2/الحياة النفسية تحليل علمي لشخصية الفرد_ألفرد أدلر.pdf,176,NO - needs OCR,5538,,skipped,,,,no text layer (scanned); needs OCR first
+107,2/التدريب على مهارات العلاج الجدلي السلوكي [DBT] الادلة واوراق العمل.[pdf per] (2).pdf,508,yes,46421,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+108,2/التشخيص - محمد سالم القرني - مجدة السيد الكشي - 2017.pdf,147,yes,39636,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+109,2/التوافق الزواجي وعلاقته ببعض السمات الشخصية (2).pdf,153,yes,1813,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+110,2/الجسد لاينسي دور الدماغ والعقل والجسد في التعافي من الصدمات (2).pdf,649,NO - needs OCR,32990,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+111,2/الحياة النفسية تحليل علمي لشخصية الفرد_ألفرد أدلر.pdf,176,NO - needs OCR,5538,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 112,2/الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا.pdf,269,yes,16965,OCR headings and Latin-printed terms,done,15,NEW_TERMS_final_0112.csv,2026-12-08,"Arabic pass; Arabic practice manual, most content already in Atlas"
-113,2/السعادة الحقيقية_مارتن سليجمان.pdf,349,NO - needs OCR,5220,,skipped,,,,no text layer (scanned); needs OCR first
-114,2/السلوك الاجتماعي الاتجاه السلوكي في نظرية علم الاجتماع (2).pdf,351,NO - needs OCR,8276,,skipped,,,,no text layer (scanned); needs OCR first
+113,2/السعادة الحقيقية_مارتن سليجمان.pdf,349,NO - needs OCR,5220,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+114,2/السلوك الاجتماعي الاتجاه السلوكي في نظرية علم الاجتماع (2).pdf,351,NO - needs OCR,8276,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 115,2/الشخص مفرط الحساسية (2).pdf,0,ERROR: crash rc=-11,5431,,skipped,,,,file unreadable/crashes PDF reader
-116,2/العلاج المعرفى السلوكى 100 نقطة اساسية وتكنيك[Fatma] (2).pdf,256,NO - needs OCR,49094,,skipped,,,,no text layer (scanned); needs OCR first
+116,2/العلاج المعرفى السلوكى 100 نقطة اساسية وتكنيك[Fatma] (2).pdf,256,NO - needs OCR,49094,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 117,2/العلاج بالتقبل والالتزام (2).pdf,21,yes,6593,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-118,2/العلاج-النفسي-التدعيمي (2).pdf,392,NO - needs OCR,15629,,skipped,,,,no text layer (scanned); needs OCR first
-119,2/الغباء البشري_كارلو شيبولا.pdf,89,NO - needs OCR,6230,,skipped,,,,no text layer (scanned); needs OCR first
-120,2/الفحص+النفسي (2).pdf,189,NO - needs OCR,11053,,skipped,,,,no text layer (scanned); needs OCR first
-121,2/الفيزياء النفسية للتفاوض_د. محمد حامد.pdf,143,NO - needs OCR,1983,,skipped,,,,no text layer (scanned); needs OCR first
+118,2/العلاج-النفسي-التدعيمي (2).pdf,392,NO - needs OCR,15629,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+119,2/الغباء البشري_كارلو شيبولا.pdf,89,NO - needs OCR,6230,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+120,2/الفحص+النفسي (2).pdf,189,NO - needs OCR,11053,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+121,2/الفيزياء النفسية للتفاوض_د. محمد حامد.pdf,143,NO - needs OCR,1983,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 122,2/القلق الاجتماعي الرهاب_[R M].pdf,24,yes,4204,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 123,2/القيادة والصحة العقلية للموظفين (2).pdf,13,yes,431,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 124,2/المرجع الأساسي للذاكرة (2).pdf,304,NO - needs OCR,6412,glossary (appendix 4) + appendix 3 treatments + technique headings,done,29,NEW_TERMS_final_0124.csv,2026-12-08,Arabic edition of The Memory Bible (popular book); little Latin; most drugs/concepts already in Atlas
 125,2/الهستيريا - تعريف الهستيريا (2).pdf,7,yes,281,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 126,2/الوسواس القهرى_[ILYES BELBALI].pdf,16,yes,368,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-127,2/أسباب وأشخاص لـ ديريك بارفيت_ديريك بارفيت.pdf,730,NO - needs OCR,12947,,skipped,,,,no text layer (scanned); needs OCR first
+127,2/أسباب وأشخاص لـ ديريك بارفيت_ديريك بارفيت.pdf,730,NO - needs OCR,12947,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 128,2/إدمان المخدرات الرقمية (حقيقة أم خيال)_نزار الصالح.pdf,32,yes,696,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-129,2/إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf,112,NO - needs OCR,2616,,skipped,,,,no text layer (scanned); needs OCR first
+129,2/إمرأة يكرها الرجال ، إمرأة يحبها الرجال (2).pdf,112,NO - needs OCR,2616,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 130,2/ترجمة نتائج الدراسات الاجنبيه_ﻛﻣﺎ.pdf,4,yes,144,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-131,2/تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf,221,NO - needs OCR,4299,,skipped,,,,no text layer (scanned); needs OCR first
-132,2/تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني.pdf,56,yes,2127,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-133,2/دلبل المقاييس والاختبارات النفسية (2).pdf,262,NO - needs OCR,3166,,skipped,,,,no text layer (scanned); needs OCR first
+131,2/تعرية النرجسي ، التعايش والديمومة مع المستغرق بذاته (2).pdf,221,NO - needs OCR,4299,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+132,2/تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني.pdf,56,yes,2127,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+133,2/دلبل المقاييس والاختبارات النفسية (2).pdf,262,NO - needs OCR,3166,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 134,2/دليل المقاييس والاختبارات (2).pdf,258,NO - needs OCR,3238,"scales and tests table of contents, named tests and works",done,22,NEW_TERMS_final_0134.csv,2026-12-08,"Arabic pass: tests/scales manual, 22 terms"
-135,2/دليل-مقياس-التكيف-اﻻجتماعي (2).pdf,218,NO - needs OCR,17541,,skipped,,,,no text layer (scanned); needs OCR first
+135,2/دليل-مقياس-التكيف-اﻻجتماعي (2).pdf,218,NO - needs OCR,17541,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 136,2/سمات الشخصية (2).pdf,19,NO - needs OCR,472,,skipped,,,,no text layer (scanned); needs OCR first
-137,2/عادات العقل و الفاعلية الذاتية (2).pdf,169,NO - needs OCR,5031,,skipped,,,,no text layer (scanned); needs OCR first
-138,2/علاج التقبل والالتزام_عمرو محمد.pdf,170,yes,1642,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-139,2/علاج_الادمان_على_الاباحية_مجموعة_مؤلفين.pdf,187,NO - needs OCR,3331,,skipped,,,,no text layer (scanned); needs OCR first
-140,2/علم النفس الديني_سيرل برت.pdf,121,NO - needs OCR,2152,,skipped,,,,no text layer (scanned); needs OCR first
-141,2/فن الارشاد النفسي السريري_روندا بايرن.pdf,230,NO - needs OCR,2998,,skipped,,,,no text layer (scanned); needs OCR first
-142,2/لا أستطيع التوقف عن التفكير_نانسي كوليير.pdf,158,NO - needs OCR,3424,,skipped,,,,no text layer (scanned); needs OCR first
-143,2/للتخلص من الإكتئاب_جيسي رايت.pdf,510,NO - needs OCR,12761,,skipped,,,,no text layer (scanned); needs OCR first
+137,2/عادات العقل و الفاعلية الذاتية (2).pdf,169,NO - needs OCR,5031,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+138,2/علاج التقبل والالتزام_عمرو محمد.pdf,170,yes,1642,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+139,2/علاج_الادمان_على_الاباحية_مجموعة_مؤلفين.pdf,187,NO - needs OCR,3331,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+140,2/علم النفس الديني_سيرل برت.pdf,121,NO - needs OCR,2152,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+141,2/فن الارشاد النفسي السريري_روندا بايرن.pdf,230,NO - needs OCR,2998,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+142,2/لا أستطيع التوقف عن التفكير_نانسي كوليير.pdf,158,NO - needs OCR,3424,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+143,2/للتخلص من الإكتئاب_جيسي رايت.pdf,510,NO - needs OCR,12761,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 144,2/مشكلة الدراسة، الاهمية، الاهداف - 2020 (2).pdf,3,yes,82,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 145,2/معجم علم النفس ١ (2).pdf,482,NO - needs OCR,7734,headwords,done,8,NEW_TERMS_final_0145.csv,2026-12-08,Sillamy Arabic dictionary vol 1 (alef-baa); ~180 headwords with printed English; most already in Atlas
 146,2/معجم علم النفس ٢ (2).pdf,522,NO - needs OCR,7968,headwords,done,14,NEW_TERMS_final_0146.csv,2026-12-08,Sillamy Arabic dictionary vol 2 (taa-haa); ~210 headwords with printed English; most already in Atlas
@@ -153,36 +153,36 @@
 152,2/مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني.pdf,35,NO - needs OCR,2734,,skipped,,,,no text layer (scanned); needs OCR first
 153,2/مقياس الشخصية النرجسية (2).pdf,15,NO - needs OCR,25716,,skipped,,,,no text layer (scanned); needs OCR first
 154,2/مقياس العلاقة بين الأزواج.pdf (2).pdf,9,NO - needs OCR,812,,skipped,,,,no text layer (scanned); needs OCR first
-155,2/ميادين علم النفس - ج ب جليفورد (المجلد 1)_ج ب جليفورد.pdf,519,NO - needs OCR,115495,,skipped,,,,no text layer (scanned); needs OCR first
-156,2/ميادين علم النفس - ج ب جليفورد (المجلد 2)_ج ب جليفورد.pdf,537,NO - needs OCR,98557,,skipped,,,,no text layer (scanned); needs OCR first
-157,2/نظريات الشخصية_لندزي.pdf,727,NO - needs OCR,11435,,skipped,,,,no text layer (scanned); needs OCR first
-158,2024-1/100 طريقة للسعادة - دليل للأشخاص المشغولين_تيموثي جيه. شارب.pdf,195,NO - needs OCR,5878,,skipped,,,,no text layer (scanned); needs OCR first
-159,2024-1/50 حالة نفسية_محمد بن عبدالله الصغير.pdf,170,NO - needs OCR,3318,,skipped,,,,no text layer (scanned); needs OCR first
-160,2024-1/التحصيل الدراسي في ضوء قلق الاختبار - الدافعية للإنجاز والنوع لدى طلاب المرحلة الثانوية (2).pdf,89,yes,5204,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-161,2024-1/الحزن الخبيث - تشريح الاكتئاب_لويس وولبرت.pdf,332,NO - needs OCR,4450,,skipped,,,,no text layer (scanned); needs OCR first
-162,2024-1/الخصائص السيكومترية لبطارية التقييم السلوكي لمتلازمة الخلل في الوظائف التنفيذية عند عينة من مرضى الإصابة الدماغية في الأردن_هاني سليمان داود.pdf,132,yes,1680,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-163,2024-1/الوسواس القهري وعلاقته بالعوامل الخمسة الكبرى للشخصية (2).pdf,150,yes,1010,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
+155,2/ميادين علم النفس - ج ب جليفورد (المجلد 1)_ج ب جليفورد.pdf,519,NO - needs OCR,115495,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+156,2/ميادين علم النفس - ج ب جليفورد (المجلد 2)_ج ب جليفورد.pdf,537,NO - needs OCR,98557,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+157,2/نظريات الشخصية_لندزي.pdf,727,NO - needs OCR,11435,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+158,2024-1/100 طريقة للسعادة - دليل للأشخاص المشغولين_تيموثي جيه. شارب.pdf,195,NO - needs OCR,5878,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+159,2024-1/50 حالة نفسية_محمد بن عبدالله الصغير.pdf,170,NO - needs OCR,3318,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+160,2024-1/التحصيل الدراسي في ضوء قلق الاختبار - الدافعية للإنجاز والنوع لدى طلاب المرحلة الثانوية (2).pdf,89,yes,5204,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+161,2024-1/الحزن الخبيث - تشريح الاكتئاب_لويس وولبرت.pdf,332,NO - needs OCR,4450,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+162,2024-1/الخصائص السيكومترية لبطارية التقييم السلوكي لمتلازمة الخلل في الوظائف التنفيذية عند عينة من مرضى الإصابة الدماغية في الأردن_هاني سليمان داود.pdf,132,yes,1680,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+163,2024-1/الوسواس القهري وعلاقته بالعوامل الخمسة الكبرى للشخصية (2).pdf,150,yes,1010,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 164,2024-1/إستراتيجية المحيط الأزرق - كيف تخلق مساحة سوقية لا نزاع عليها وتجعل المنافسة عديمة الأهمية_دبليو. تشان كيم_رينيه موبورن.pdf,27,yes,1131,,skipped,,,,under 30 pages (leaflet/worksheet/article)
 165,2024-1/بطارية مودزلي لاضطراب الوسواس القهري ([MOCI])_راخمان_هودجسون.pdf,14,NO - needs OCR,4977,,skipped,,,,no text layer (scanned); needs OCR first
-166,2024-1/تحسين التفكير بطريقة القبعات الست_إدوارد دوبونو.pdf,60,NO - needs OCR,5587,,skipped,,,,no text layer (scanned); needs OCR first
-167,2024-1/تشريح التدميرية البشرية - الجزء الأول_إريك فروم.pdf,418,NO - needs OCR,8579,,skipped,,,,no text layer (scanned); needs OCR first
+166,2024-1/تحسين التفكير بطريقة القبعات الست_إدوارد دوبونو.pdf,60,NO - needs OCR,5587,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+167,2024-1/تشريح التدميرية البشرية - الجزء الأول_إريك فروم.pdf,418,NO - needs OCR,8579,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 168,2024-1/تطوير مقياس الثقة بالنفس_أحمد فوامه_عدنان الفرح.pdf,18,NO - needs OCR,226,,skipped,,,,no text layer (scanned); needs OCR first
-169,2024-1/تعديل السلوك البشري_هارولد ريجنالد بيتنش.pdf,393,NO - needs OCR,11089,,skipped,,,,no text layer (scanned); needs OCR first
-170,2024-1/تقنيات العلاج والتحليل النفسي_شيراز محمد خضر.pdf,61,NO - needs OCR,5322,,skipped,,,,no text layer (scanned); needs OCR first
-171,2024-1/تقنين مقياس الذكاء الانفعالي المصور للأطفال - رجاء أبوعلام - 2017.pdf,64,yes,7408,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-172,2024-1/ثورة الأمل_إريك فروم.pdf,266,NO - needs OCR,5006,,skipped,,,,no text layer (scanned); needs OCR first
-173,2024-1/جسمك يتذكر كل شيء_بيسيل فان دير كولك.pdf,633,NO - needs OCR,12409,,skipped,,,,no text layer (scanned); needs OCR first
-174,2024-1/جسمك يتكلم، اسمعه!_ديب شابيرو.pdf,450,NO - needs OCR,7586,,skipped,,,,no text layer (scanned); needs OCR first
-175,2024-1/جغرافية الفكر_ريتشارد إي نيسبت.pdf,230,yes,10568,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-176,2024-1/جودة الحياة (2).pdf,269,NO - needs OCR,10210,,skipped,,,,no text layer (scanned); needs OCR first
-177,2024-1/جودة الحياة بالتجمعات الحضرية (2).pdf,201,NO - needs OCR,11689,,skipped,,,,no text layer (scanned); needs OCR first
-178,2024-1/جودة الحياة وعلاقتها بمركز الضبط النفسي - 2016.pdf,117,yes,847,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
-179,2024-1/حاول أن تروضني! - برنامج ثوري لتربية طفلك العنيد_راي ليفي_بيل أوهانلون_نوريس جود.pdf,258,NO - needs OCR,4755,,skipped,,,,no text layer (scanned); needs OCR first
-180,2024-1/حب الحياة_إريك فروم.pdf,176,NO - needs OCR,3862,,skipped,,,,no text layer (scanned); needs OCR first
-181,2024-1/حوار مع رجل الكهف في اضطرابات الشخصية_دايفيد كيهفن.pdf,264,NO - needs OCR,21793,,skipped,,,,no text layer (scanned); needs OCR first
-182,2024-1/حياة بدون قلق_ريوهو أوكاوا.pdf,114,yes,2348,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
+169,2024-1/تعديل السلوك البشري_هارولد ريجنالد بيتنش.pdf,393,NO - needs OCR,11089,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+170,2024-1/تقنيات العلاج والتحليل النفسي_شيراز محمد خضر.pdf,61,NO - needs OCR,5322,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+171,2024-1/تقنين مقياس الذكاء الانفعالي المصور للأطفال - رجاء أبوعلام - 2017.pdf,64,yes,7408,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+172,2024-1/ثورة الأمل_إريك فروم.pdf,266,NO - needs OCR,5006,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+173,2024-1/جسمك يتذكر كل شيء_بيسيل فان دير كولك.pdf,633,NO - needs OCR,12409,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+174,2024-1/جسمك يتكلم، اسمعه!_ديب شابيرو.pdf,450,NO - needs OCR,7586,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+175,2024-1/جغرافية الفكر_ريتشارد إي نيسبت.pdf,230,yes,10568,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+176,2024-1/جودة الحياة (2).pdf,269,NO - needs OCR,10210,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+177,2024-1/جودة الحياة بالتجمعات الحضرية (2).pdf,201,NO - needs OCR,11689,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+178,2024-1/جودة الحياة وعلاقتها بمركز الضبط النفسي - 2016.pdf,117,yes,847,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+179,2024-1/حاول أن تروضني! - برنامج ثوري لتربية طفلك العنيد_راي ليفي_بيل أوهانلون_نوريس جود.pdf,258,NO - needs OCR,4755,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+180,2024-1/حب الحياة_إريك فروم.pdf,176,NO - needs OCR,3862,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+181,2024-1/حوار مع رجل الكهف في اضطرابات الشخصية_دايفيد كيهفن.pdf,264,NO - needs OCR,21793,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
+182,2024-1/حياة بدون قلق_ريوهو أوكاوا.pdf,114,yes,2348,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 183,2024-1/دراسة الحالة_محمد عادل - [LAZER].pdf,17,yes,971,,skipped,,,,under 30 pages (leaflet/worksheet/article)
-184,2024-1/دستور لتغيير حياتك يصنع معجزات!_د. ستيوارت.pdf,394,NO - needs OCR,4452,,skipped,,,,no text layer (scanned); needs OCR first
+184,2024-1/دستور لتغيير حياتك يصنع معجزات!_د. ستيوارت.pdf,394,NO - needs OCR,4452,,pending,,,,Arabic pass (partial OCR); re-queued 2026-12-08
 185,2024-1/دليل الإرشاد الجنسي_موسى نجاتي موسى.pdf,73,yes,1888,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
 186,2024-1/دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا - 2017.pdf,135,yes,9165,"chapter headings, terms in text, references",done,14,NEW_TERMS_final_0186.csv,2026-12-08,Arabic pass: manual/headings scan of OCR text; most concepts already in Atlas
 187,2024-1/دليل المربية في تصميم برامج علاجية_أحمد بن محمد دمّاح.pdf,45,yes,1062,,skipped,,,,Arabic title; needs a separate Arabic pass (pre-marked by main session)
