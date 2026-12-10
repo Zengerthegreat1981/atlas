@@ -15,12 +15,13 @@ related:
 - id: "con-enabler-role-group-therapist", title: "Enabler Role", type: "مفهوم"
 - id: "con-curative-factors-in-group-therapy", title: "Curative Factors in Group Therapy", type: "مفهوم"
 gaps:
-- "Origin of the label in the source book was not confirmed."
+- "Origin of the label in the source book was not confirmed; searches found no standard group-leader role of this name in Yalom or Corey."
+- "Social therapy, developed in the United States in the late 1970s by Lois Holzman and Fred Newman, is a separate group-centred approach and should not be confused with this role."
 ---
 
 # Social Therapist
 
-A social therapist, in the group therapy literature, is a role in which the leader acts as a facilitator of relationships among members, helping the group become a place for social learning and mutual support. The term is used in a group therapy text in contrast with other leader roles that emphasize interpretation or instruction. It reflects the idea that the group itself is a source of change.
+The phrase social therapist is not a standard role name in the main group therapy texts, and its origin is unconfirmed. In the source book it denotes a role in which the leader acts as a facilitator of relationships among members, helping the group become a place for social learning and mutual support. The term is used in a group therapy text in contrast with other leader roles that emphasize interpretation or instruction. It reflects the idea that the group itself is a source of change.
 
 ## Origins
 

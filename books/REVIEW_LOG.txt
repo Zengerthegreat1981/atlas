@@ -138,3 +138,13 @@ con-psychopathic-constitution: corrected
 con-psychopedics: kept-unverified
 con-psychosis-triangle: kept-unverified
 con-psychostatics: corrected
+con-pursuer-distancer-pattern: corrected
+con-radicalism: corrected
+con-response-integration: kept-unverified
+dis-senile-paranoia: corrected
+dis-senile-psychoses: corrected
+con-sensory-intelligence: kept-unverified
+dis-sexual-relationship-disorder: corrected
+con-shut-in-personality: corrected
+con-small-t-trauma: corrected
+con-social-therapist: kept-unverified

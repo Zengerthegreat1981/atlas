@@ -16,12 +16,13 @@ related:
 - id: "dis-organic-psychosis", title: "Organic Psychosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The term covered different conditions for different authors; the grouping here is generic."
+- "The dictionary description was seen only in a search result summary; no dictionary page was opened."
 - "Epidemiological data were omitted."
 ---
 
 # Senile Psychoses
 
-Senile psychoses is an older collective term for psychotic conditions arising in old age, including delusions, hallucinations, confusion and severe behavioral change. Dictionaries of the twentieth century used it for mental illnesses of late life linked to brain aging. The adjective senile is now regarded as outdated, and current practice classifies such states by their underlying cause rather than by age alone.
+Senile psychoses is an older collective term for psychotic conditions arising in old age, including delusions, hallucinations, confusion and severe behavioral change. General medical dictionaries describe it as psychosis associated with dementia in older people and note that it is an older term, often used interchangeably with senile dementia and now commonly avoided because it implies that dementia is a normal part of aging. The adjective senile is now regarded as outdated, and current practice classifies such states by their underlying cause rather than by age alone.
 
 ## Historical Use
 

@@ -23,11 +23,11 @@ Small t trauma is an informal term for distressing experiences that do not invol
 
 ## Origins
 
-The small t and big T wording is used in popular and clinical writing, often in connection with eye movement desensitization and reprocessing and other trauma-focused approaches. It is not a diagnostic category in the DSM or ICD, and its exact originator was not confirmed here. The Arabic support guide cited for this entry uses it in an educational way.
+The small t and big T wording is used in popular and clinical writing, often in connection with eye movement desensitization and reprocessing and other trauma-focused approaches. It is not a diagnostic category in the DSM or ICD, and its exact originator was not confirmed here, although EMDR literature uses the contrast between big T and other adverse life experiences. The Arabic support guide cited for this entry uses it in an educational way.
 
 ## Core Idea
 
-The idea is that distress depends not only on the event but also on the person's age, support, earlier history and sense of safety. Experiences that other people might find minor can overwhelm someone with few resources. Repeated smaller stressors can accumulate and shape beliefs about the self, such as feeling unworthy or unsafe, and may produce anxiety, low mood, avoidance or sleep problems.
+Public clinical articles describe small t events as ones that do not threaten life or bodily integrity but exceed a person's ability to cope, such as divorce, infidelity, relocation, legal trouble or financial strain, with effects that can build up over time. The idea is that distress depends not only on the event but also on the person's age, support, earlier history and sense of safety. Experiences that other people might find minor can overwhelm someone with few resources. Repeated smaller stressors can accumulate and shape beliefs about the self, such as feeling unworthy or unsafe, and may produce anxiety, low mood, avoidance or sleep problems.
 
 ## Relation to Diagnosis
 

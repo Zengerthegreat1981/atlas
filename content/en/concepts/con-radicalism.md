@@ -13,8 +13,8 @@ related:
 - id: "con-public-opinion", title: "Public Opinion", type: "مفهوم"
 - id: "con-attitude-formation", title: "Attitude Formation", type: "مفهوم"
 gaps:
-- "The specific scale or definition in the source text was not confirmed."
-- "No source page was opened for this entry."
+- "The conservative-radical scale described in the Arabic psychometrics text was not confirmed."
+- "The APA Dictionary entry was not found online; the definition rests on a university research-centre overview and the McCauley and Moskalenko papers."
 ---
 
 # Radicalism
@@ -23,11 +23,11 @@ Radicalism is a set of attitudes favouring thorough, often rapid, change in a so
 
 ## Origins
 
-The word comes from the Latin for root, and in political history it referred to reformers who wanted change at the roots of institutions. Today the term can be neutral, describing demands for deep reform, or negative, describing extremism. In psychological measurement, radicalism has been treated as an attitude dimension, for instance in scales that place people along a conservative to radical continuum. The entry here comes from an Arabic psychometrics text.
+The word comes from the Latin radix, root. It first referred to forces that change the basic nature of something, then by the eighteenth century to sweeping political change, and in the late nineteenth century to supporters of extreme factions within political parties. Since about 2005 it has mostly meant adopting extreme beliefs and, in some uses, violent behavior. No universally accepted definition exists, and the term can be neutral or pejorative. In psychological measurement, radicalism has been treated as an attitude dimension, for instance in scales that place people along a conservative to radical continuum. The entry here comes from an Arabic psychometrics text.
 
 ## Core Idea
 
-Research distinguishes radical beliefs from radical actions. Many people hold radical opinions without turning to violence. Psychological accounts point to factors such as a sense of grievance or injustice, search for meaning and belonging, identification with a group, exposure to persuasive narratives, and personal crises. No single profile fits those who become violent.
+Scholars distinguish cognitive radicalization (a shift in beliefs) from behavioral radicalization (taking part in extremist activity), and McCauley and Moskalenko's two-pyramids model separates radicalization of opinion from radicalization of action. Many people hold radical opinions without turning to violence. Psychological accounts point to factors such as a sense of grievance or injustice, search for meaning and belonging, identification with a group, exposure to persuasive narratives, and personal crises. No single profile fits those who become violent.
 
 ## Applications
 
@@ -40,5 +40,6 @@ The term is contested because who counts as radical depends on the political con
 ## Sources
 
 - McCauley, C., & Moskalenko, S. (2008). Mechanisms of political radicalization: Pathways toward terrorism. Terrorism and Political Violence, 20(3), 415-433.
+- Centre for Research on Extremism (C-REX), University of Oslo. What is radicalization? (public overview).
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 825.

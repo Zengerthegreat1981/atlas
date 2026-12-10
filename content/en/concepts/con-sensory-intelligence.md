@@ -14,7 +14,7 @@ related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "A web search found no academic definition; the term appears in wellness and popular writing, for example as a trainable capacity with awareness, processing, integration and regulation components, and in trademarked uses."
 - "The source is a popular Arabic self-help book for sensitive people; sensory intelligence is not an established construct, and the page describes it as a popular term."
 ---
 

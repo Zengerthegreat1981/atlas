@@ -13,8 +13,8 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "thk-bowlby", title: "John Bowlby", type: "مفكر"
 gaps:
-- "Origin of the exact label and the source chapter's wording were not confirmed."
-- "No source page was opened for this entry."
+- "The originator of the exact label was not found; popular and clinical sources describe the cycle without naming one, and the Barlow chapter was not opened."
+- "The general description was checked against public pages (Psychotherapy Networker, Gottman Institute); no peer-reviewed source was opened beyond the citation details."
 ---
 
 # Pursuer-Distancer Pattern
@@ -40,5 +40,6 @@ The labels can be applied in a gendered or fixed way, though either partner can 
 ## Sources
 
 - Christensen, A., & Heavey, C. L. (1990). Gender and social structure in the demand/withdraw pattern of marital conflict. Journal of Personality and Social Psychology, 59(1), 73-81.
+- Psychotherapy Networker. Behind the Pursuer-Distancer Dynamic (public article, read online).
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders. Guilford Press.
 - Term source in the Atlas book collection: مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي دينية ه. بارلو, p. PDF 1252.

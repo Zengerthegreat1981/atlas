@@ -16,7 +16,7 @@ related:
 - id: "dis-disorders-of-sexual-preference", title: "Disorders of Sexual Preference", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-lack-or-loss-of-sexual-desire", title: "Lack or Loss of Sexual Desire", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The precise ICD-10 definition and its code were not confirmed from a source page."
+- "The WHO text itself was not opened; the code F66.2 and the definition were confirmed from a public reference page, not the ICD-10 manual."
 ---
 
 # Sexual Relationship Disorder
@@ -25,7 +25,7 @@ Sexual relationship disorder is an ICD-10 category for cases in which an individ
 
 ## Definition
 
-The category appears with sexual maturation disorder and egodystonic sexual orientation in the ICD-10 block on psychological and behavioural disorders associated with sexual development and orientation. In this one, the central problem is the difficulty in the relationship, which the guidelines relate to the person's gender identity or orientation. It is therefore a relational category rather than a statement about identity.
+The category carries the code F66.2 and was introduced with ICD-10 in 1990, replacing the ICD-9 diagnosis of homosexuality. It appears with sexual maturation disorder and egodystonic sexual orientation in the ICD-10 block on psychological and behavioural disorders associated with sexual development and orientation. In this one, the central problem is the difficulty in the relationship, which the guidelines relate to the person's gender identity or orientation. It is therefore a relational category rather than a statement about identity.
 
 ## Context
 
@@ -33,7 +33,7 @@ Clinical writing describes relationship difficulties that arise from mismatched 
 
 ## Status in Current Systems
 
-ICD-11 no longer lists this category in its mental disorders chapter, and DSM-5-TR has no counterpart. Contemporary guidance from professional bodies treats diversity of orientation and gender identity as normal variation and focuses on distress and relationship functioning where help is sought. Couple and sexual therapy literature handles the issues under relationship problems and sexual health.
+ICD-11 no longer lists this category in its mental disorders chapter; a WHO working group concluded in 2014 that there was no justification for a mental disorder category based on relationship problems co-occurring with orientation or gender identity issues, and DSM-5-TR has no counterpart. Contemporary guidance from professional bodies treats diversity of orientation and gender identity as normal variation and focuses on distress and relationship functioning where help is sought. Couple and sexual therapy literature handles the issues under relationship problems and sexual health.
 
 ## Assessment
 

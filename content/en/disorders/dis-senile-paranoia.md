@@ -15,7 +15,7 @@ related:
 - id: "dis-paranoid-dementia", title: "Paranoid Dementia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-persistent-delusional-disorder", title: "Persistent Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The historical term has no single agreed definition; the description here is generic."
+- "The historical term has no single agreed definition; the description here is generic, and the exact phrase senile paranoia was not found as a fixed diagnostic term online."
 - "Estimates of prevalence in late life were not included."
 ---
 
@@ -35,6 +35,10 @@ Late-onset paranoid states are linked in the literature to sensory impairment, s
 
 Clinicians first look for delirium, medication or substance effects, dementia and other medical or neurological conditions, and examine hearing, vision and living conditions. Cognitive testing is important, since delusions of theft or intrusion are common in Alzheimer's disease. A thorough assessment also considers whether any complaints reflect real events, including elder abuse.
 
+## Historical Lineage
+
+The underlying idea goes back to Kahlbaum, who in 1863 described paraphrenia senilis, the insanity of old age. Kraepelin redefined paraphrenia in 1912-1913 as a schizophrenia-like illness without marked deterioration of intellect. British authors later used late paraphrenia for such states in older people, and Roth and Morrissey (1952) described delusions with relatively well-preserved intellect and personality.
+
 ## Current Terminology
 
 The older label has been replaced by very-late-onset schizophrenia-like psychosis in research, and by delusional disorder, persecutory type, in DSM-5-TR. The phrase late paraphrenia was used in European writing for similar presentations.
@@ -49,4 +53,5 @@ Descriptions include treating medical and sensory causes, social support, carefu
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Howard, R., Rabins, P. V., Seeman, M. V., & Jeste, D. V. (2000). Late-onset schizophrenia and very-late-onset schizophrenia-like psychosis: An international consensus. American Journal of Psychiatry, 157(2), 172-178.
+- Paraphrenia. Wikipedia (public article on its history, read online).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 356.

@@ -11,7 +11,7 @@ crumb: "Psychology ← Concepts ← Shut-In Personality"
 edges: []
 related: []
 gaps:
-- "Original author and date of the term not confirmed; described generically."
+- "The term is attributed to the psychiatrist Hoch (1910) in a public secondary article; the original publication and the author's full name were not confirmed."
 ---
 
 # Shut-In Personality
@@ -20,7 +20,7 @@ The shut-in personality is an older descriptive label for a person who is withdr
 
 ## Origins
 
-The label is commonly traced to early American psychiatry, where it was used to describe a temperament marked by seclusiveness, sensitivity and difficulty in sharing feelings. It appears in dictionaries of psychology as a historical term, and the dictionary cited for this entry lists it among older personality descriptions. The exact first use and author could not be confirmed here, so the origin is described only in general terms.
+The label is attributed to the psychiatrist Hoch, who described the shut-in personality in 1910 as a withdrawn, passive, shy pattern with hidden inner conflict and a tendency toward fantasy, usually seen as preceding dementia praecox, later called schizophrenia. Wording from this tradition carried into the schizoid personality descriptions of DSM-I and DSM-II, and the pattern is seen as a precursor of schizoid and avoidant personality disorders. The original publication was not checked here, so this account rests on a secondary article.
 
 ## Core Idea
 
