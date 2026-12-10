@@ -129,3 +129,5 @@
 - م3 (2/12 الضهر، commit 2d723ca على main وreview/en-stage5): m3_24..m3_33 اتكتبت بـ GPT (بعد رجوعه 11:43 لحد 12:39) واتراجعت بـ Sonnet والـ gate CLEAN 0. m3_34 (17 من 20) اتراجع الجزء المكتوب بس، وm3_35 (4 من 20) ما اتراجعتش. فاضل m3_35..m3_50 (حوالي 300 صفحة). خلافات جديدة متسابة: Davanloo وفاة 2023 من غير مصدر (sch-istdp)، Angel 1933/1939، Spinelli طبعة 2014/2015، Asch 32/37، Teasdale 66-40/37. من غير commit بعد 2d723ca.
 
 - T0001 (50 concept pages, priority 1): written to content/en, all quality unverified, 4 anger pages thin (~150 words). Build and release check clean.
+
+- T0002 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
