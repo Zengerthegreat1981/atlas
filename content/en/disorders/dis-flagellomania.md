@@ -15,8 +15,8 @@ related:
 - id: "dis-compulsive-sexual-behaviour", title: "Compulsive Sexual Behaviour", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-aphrodisiomania", title: "Aphrodisiomania", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "No reliable modern reference using this exact term was identified."
-- "No source page was opened."
+- "No reliable modern reference using this exact term was identified; searches and the algolagnia article did not mention it."
+- "The Arabic dictionary entry was not checked."
 ---
 
 # Flagellomania

@@ -14,7 +14,8 @@ related:
 - id: "con-baseline-operant-level", title: "Baseline", type: "مفهوم"
 - id: "con-edible-reinforcer", title: "Edible Reinforcer", type: "مفهوم"
 - id: "con-emitted-response", title: "Emitted Response", type: "مفهوم"
-gaps: []
+gaps:
+- "The fixed-ratio pattern (pause after reinforcement, then high steady rate, pause growing with ratio size) and the 1957 Ferster and Skinner book were confirmed from a public review; 'ratio strain' and the comparison with variable ratio were not confirmed from a source seen. The Arabic source was not checked."
 ---
 
 # Fixed Ratio Reinforcement

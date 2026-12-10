@@ -15,6 +15,7 @@ related:
 - id: "con-assimilation", title: "Assimilation: Becoming Part of the Mainstream", type: "مفهوم"
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
 gaps:
+- "The second sensorimotor substage and its approximate age range (about 1 to 4 months) and primary circular reactions were confirmed from public course texts; the exact wording 'first acquired adaptations' in Piaget's English translation, and the Arabic source, were not checked."
 - "Ages for the sensorimotor substages are approximate and vary across sources."
 ---
 

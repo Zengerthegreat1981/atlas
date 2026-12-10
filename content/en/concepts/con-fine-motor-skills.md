@@ -15,6 +15,7 @@ related:
 - id: "tec-play-therapy", title: "Play Therapy", type: "تقنية/تدخل علاجي"
 gaps:
 - "Age norms are given as broad ranges and were not checked against a specific standardized scale."
+- "The two textbook references have no years or editions given and were not opened; the Arabic source was not checked."
 ---
 
 # Fine Motor Skills

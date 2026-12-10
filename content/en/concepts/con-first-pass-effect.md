@@ -14,7 +14,8 @@ related:
 - id: "con-drug-clearance", title: "Drug Clearance", type: "مفهوم"
 - id: "con-active-metabolite", title: "Active Metabolite", type: "مفهوم"
 gaps:
-- "Specific drug examples were left out, because exact extraction ratios were not checked."
+- "The general mechanism (portal vein, liver, gut wall, bioavailability, routes that avoid it) was confirmed from public search summaries; the NCBI StatPearls page could not be fetched."
+- "Specific drug examples were left out, because exact extraction ratios were not checked. The Arabic source was not checked."
 ---
 
 # First Pass Effect

@@ -15,8 +15,8 @@ related:
 - id: "dis-dyslexic-dysgraphia", title: "Dyslexic Dysgraphia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-expressive-language-disability", title: "Expressive Language Disability", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source book's precise definition was not checked."
-- "No source page was opened."
+- "The DSM-5 criteria summary for developmental coordination disorder was confirmed from a public paediatric position statement; the Arabic source book's precise definition was not checked."
+- "The mapping of 'fine motor skills disability' onto DCD is general, and the ICD-11 comparison was not opened."
 ---
 
 # Fine Motor Skills Disability

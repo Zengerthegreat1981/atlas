@@ -15,7 +15,7 @@ related:
 - id: "con-will-to-power", title: "Will to Power (Wille zur Macht)", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
 gaps:
-- "The source guide's treatment of the term was not compared; the page follows the account of Adler's theory in standard personality textbooks."
+- "Adler's debt to Vaihinger's philosophy of fictions, the 1911 German original and the 1924 English edition were confirmed from public pages; the Adler 1929 and Ansbacher 1956 citations and the Arabic source were not checked."
 ---
 
 # Finalism

@@ -15,7 +15,8 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-bottom-up-attention", title: "Bottom-Up Attention", type: "مفهوم"
 gaps:
-- "Whether the source uses the term with exactly this theoretical meaning was not checked; the page covers the classical filter idea in schizophrenia research."
+- "The McGhie and Chapman (1961) citation, volume and pages were confirmed via a public bibliographic record; the Braff, Geyer and Swerdlow citation and the Arabic source book were not checked."
+- "Whether the Arabic source uses the term with exactly this theoretical meaning was not checked."
 - "Findings on sensory gating are mixed and are not summarized with numbers."
 ---
 

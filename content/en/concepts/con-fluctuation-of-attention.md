@@ -15,7 +15,8 @@ related:
 - id: "con-bottom-up-attention", title: "Bottom-Up Attention", type: "مفهوم"
 - id: "con-cognitive-slowness", title: "Cognitive Slowness", type: "مفهوم"
 gaps:
-- "The nineteenth-century origin of the observation was not checked."
+- "Mackworth's 1948 paper citation and the roughly 30-minute vigilance decline were confirmed from public pages; the nineteenth-century observation about faint stimuli, the clinical statements and the Parasuraman and Davies citation were not opened."
+- "The Arabic source was not checked."
 ---
 
 # Fluctuation of Attention

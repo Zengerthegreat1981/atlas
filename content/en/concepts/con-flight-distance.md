@@ -14,7 +14,8 @@ related:
 - id: "con-defensive-aggression", title: "Defensive Aggression", type: "مفهوم"
 - id: "con-communication-between-regions", title: "Communication Between Regions", type: "مفهوم"
 gaps:
-- "The page describes the ethological concept; the source dictionary may use the term for people, and the human application is discussed only in general terms."
+- "Flight distance and critical distance as Hediger's concepts were confirmed from a public page; the 1950 English edition details were not seen directly, and Hall (1966) was not opened."
+- "The source dictionary may use the term for people, and the human application is discussed only in general terms; the Arabic source was not checked."
 ---
 
 # Flight Distance
