@@ -14,7 +14,7 @@ related:
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "The source book uses a label that may be a translation or a local grouping; the exact original English term and author are not confirmed."
+- "A web search and the APA and VA cognitive processing therapy pages did not use the phrase; the closest documented concept is \"stuck points\" (unhelpful thoughts about the trauma). The source book uses a label that may be a translation or a local grouping; the exact original English term and author are not confirmed."
 ---
 
 # Invalidating Thoughts

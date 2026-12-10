@@ -14,7 +14,7 @@ related:
 gaps:
 - "The term appears specific to the Arabic book and could not be matched to an established English term; the page is generic."
 - "The sense of reciprocal or mutual diagnosis implied by the Arabic is not confirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "A web search found no standard term; the nearest match is \"interrelationship diagnosis\" in a general-practice abstract, whose full text could not be opened, so the link to short-term dynamic therapy is unconfirmed. The references below are cited from general knowledge and need checking."
 ---
 
 # Interrelation Diagnosis
