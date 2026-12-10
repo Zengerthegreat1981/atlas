@@ -21,9 +21,8 @@ related:
 - id: "ins-bdi-ii", title: "Beck Depression Inventory-II (BDI-II)", type: "أداة قياس"
 - id: "con-adolescent-depression", title: "Adolescent Depression", type: "مفهوم"
 gaps:
-- "The item count and cut-off score were stated from general knowledge and not confirmed."
-- "Published psychometric studies of the short form were not opened."
-- "The Arabic version in the source book was not identified."
+- "Public pages confirmed the CDI-S has 10 items selected from Kovacs's 27-item CDI (1992 manual) and that the CDI is modelled on the Beck inventory; the cut-off score, the two-week reference period and the item content of the short form were not confirmed."
+- "The Arabic version in the source book was not identified and the Arabic source-book citation was not checked."
 ---
 
 # Children's Depression Inventory Short Form

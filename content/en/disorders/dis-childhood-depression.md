@@ -15,7 +15,8 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-depression-subtypes", title: "Depression Subtypes & SAD", type: "مفهوم"
 gaps:
-- "The history of acceptance of childhood depression was not verified in a source page."
+- "The Thapar et al. (2012) citation was confirmed from public pages, as was irritable mood in children and the two-week criterion; the history of acceptance of childhood depression was not verified in a source page."
+- "The DSM-5-TR and APA Dictionary entries and the Arabic source-book citation were not checked."
 ---
 
 # Childhood Depression

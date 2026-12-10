@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Choleric"
 edges: []
 related:
 - id: "con-choleric-temperament", title: "Choleric Temperament", type: "مفهوم"
-gaps: []
+gaps:
+- "The yellow bile, hot and dry attribution and the Stelmack and Stalikas (1991) citation were confirmed from public pages; the Eysenck correspondence is only partly supported."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Choleric

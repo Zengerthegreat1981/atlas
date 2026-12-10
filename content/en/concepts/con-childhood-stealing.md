@@ -15,7 +15,9 @@ related:
 - id: "con-family", title: "Family", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "Public pages confirmed the Gluecks' 1950 study but not the claim about early theft in it; the Frick and Viding and Piaget entries were not opened."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Childhood Stealing

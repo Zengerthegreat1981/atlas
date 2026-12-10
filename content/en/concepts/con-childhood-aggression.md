@@ -16,7 +16,9 @@ related:
 - id: "con-family", title: "Family", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
-gaps: []
+gaps:
+- "Bandura, Ross and Ross (1961) and Tremblay (2000) citations were confirmed from public pages; Dollard et al. (1939) and the Freud and clinical-treatment statements were not individually checked."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Childhood Aggression

@@ -15,7 +15,9 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
-gaps: []
+gaps:
+- "The Scheibehenne et al. (2010) meta-analysis and the Iyengar and Lepper jam study were confirmed from public pages; the Kierkegaard, Janis and Mann claims were not checked."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Choice Anxiety

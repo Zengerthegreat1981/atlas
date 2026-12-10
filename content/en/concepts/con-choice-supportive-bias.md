@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-cognitive-dissonance", title: "Cognitive Dissonance", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
-gaps: []
+gaps:
+- "The Mather, Shafir and Johnson (2000) citation and the description of the bias were confirmed from public pages; the Festinger entry and the mechanism and effect-size statements were not checked."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Choice-Supportive Bias

@@ -15,7 +15,9 @@ related:
 - id: "con-family", title: "Family", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "The Talwar and Lee (2008) citation and the finding that most three-year-olds in Evans and Lee's work lied were confirmed from public pages; the Piaget book was not opened."
+- "The parenting advice and the Arabic source-book citation were not checked."
 ---
 
 # Childhood Lying

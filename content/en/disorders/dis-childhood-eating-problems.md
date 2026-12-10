@@ -14,8 +14,8 @@ related:
 - id: "dis-anorexia", title: "Anorexia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-health-behaviour", title: "Health Behaviour", type: "مفهوم"
 gaps:
-- "The source gives a general heading; which specific conditions it includes was not examined."
-- "Prevalence was not checked."
+- "The DSM-5 grouping of avoidant/restrictive food intake disorder, pica and rumination disorder was confirmed from a public review (Nicholls et al., 2014); which specific conditions the Arabic source includes was not examined."
+- "Prevalence was not checked; the Kaplan and Sadock and Bryant-Waugh and Lask entries and the Arabic source-book citation were not checked."
 ---
 
 # Childhood Eating Problems

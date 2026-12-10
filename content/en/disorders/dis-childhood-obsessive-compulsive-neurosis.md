@@ -15,7 +15,8 @@ related:
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 - id: "con-compulsive-cleanliness", title: "Compulsive Cleanliness", type: "مفهوم"
 gaps:
-- "The history of the term neurosis in classification was not verified in a source page."
+- "The March and Mulle book title was corrected from a publisher page; the history of the term neurosis in classification was not verified in a source page."
+- "DSM-5-TR criteria and the Arabic source-book citation were not checked."
 ---
 
 # Childhood Obsessive-Compulsive Neurosis
@@ -42,5 +43,5 @@ Cognitive-behavioral therapy with exposure and response prevention is the best-s
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- March, J. S., & Mulle, K. Obsessive-Compulsive Disorder in Children and Adolescents. Guilford Press.
+- March, J. S., & Mulle, K. (1998). OCD in Children and Adolescents: A Cognitive-Behavioral Treatment Manual. Guilford Press.
 - Term source in the Atlas book collection: ♣الأمراض النفسية, p. 47.
