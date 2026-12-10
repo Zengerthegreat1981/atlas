@@ -19,8 +19,8 @@ related:
 - id: "con-observation", title: "Observation", type: "مفهوم"
 - id: "con-emotionally-disturbed", title: "Emotionally Disturbed", type: "مفهوم"
 gaps:
-- "The author and date were recalled from general knowledge as the work of D. H. Stott and were not verified."
-- "Details of scoring and syndromes were not opened."
+- "The manual by D. H. Stott, The social adjustment of children (University of London Press, 1963; 2nd edition per the Wellcome Collection catalogue) was confirmed; the Marston co-authorship and the underlining procedure were not."
+- "Syndrome names such as unforthcomingness, withdrawal and depression were seen in UCL Centre for Longitudinal Studies documentation; full scoring details were not opened."
 - "Current availability was not checked."
 ---
 
@@ -42,6 +42,7 @@ Observation guides of this kind were popular in schools in the mid-twentieth cen
 
 ## Sources
 
+- Stott, D. H. (1963). *The social adjustment of children: Manual to the Bristol Social Adjustment Guides* (2nd ed.). London: University of London Press.
 - Stott, D. H., & Marston, N. C. *Bristol Social Adjustment Guides*. London: University of London Press (details of editions not verified).
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

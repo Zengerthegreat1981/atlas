@@ -20,8 +20,8 @@ related:
 - id: "con-dsm5-criteria", title: "DSM-5 Diagnostic Criteria", type: "مفهوم"
 - id: "ins-scid-5", title: "Structured Clinical Interview for DSM-5 (SCID-5)", type: "أداة قياس"
 gaps:
-- "Whether the Bremer scales form a published instrument was not confirmed."
-- "No manual or validation study was opened."
+- "A web search found no published instrument called the Bremer Symptom Validity Scales; the name is not confirmed and may be a source-book rendering of another name."
+- "The general symptom-validity literature was found in searches, but no manual or validation study for the named scales exists in the sources seen; the Rogers and Cohen and Swerdlik references were not opened."
 - "The source book is a textbook with an unidentified title in the manifest, so context is limited."
 ---
 

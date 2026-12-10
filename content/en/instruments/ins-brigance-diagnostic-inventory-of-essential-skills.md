@@ -21,8 +21,8 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 - id: "ins-baby-tests", title: "Baby Tests", type: "أداة قياس"
 gaps:
-- "Authorship details and the age range were not confirmed from the manual."
-- "Norming and reliability information were not opened."
+- "A Buros listing confirmed the author Albert Brigance, the publisher Curriculum Associates, a 1981 date and its purpose (skills seen as necessary for functioning as an adult); the exact age range was not confirmed."
+- "Norming and reliability information were not opened; the skill areas and item count were not listed on the pages seen."
 - "Which skill areas are covered in the current edition was not checked."
 ---
 
@@ -44,6 +44,7 @@ Criterion-referenced tools offer information that links directly to teaching goa
 
 ## Sources
 
+- Brigance, A. H. (1981). *BRIGANCE Diagnostic Inventory of Essential Skills*. Curriculum Associates.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

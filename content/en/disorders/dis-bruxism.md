@@ -15,7 +15,7 @@ related:
 - id: "dis-acute-insomnia", title: "Acute Insomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The consensus definition was recalled from general knowledge and not verified in a source page."
+- "Lobbezoo et al. (2018), J Oral Rehabil 45(11), 837-844, was confirmed by search: bruxism is defined as repetitive masticatory muscle activity and, in healthy people, is a behaviour rather than a disorder; the PDF text was unreadable and the ICD-11 classification and risk-factor list were not opened; the Arabic source book was not checked."
 ---
 
 # Bruxism

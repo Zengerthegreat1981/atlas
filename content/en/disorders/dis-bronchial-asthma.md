@@ -15,7 +15,7 @@ related:
 - id: "con-health-behaviour", title: "Health Behaviour", type: "مفهوم"
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The historical psychosomatic view was recalled from general knowledge and was not verified in a source page."
+- "The definition, symptoms, spirometry-based diagnosis and the historical psychosomatic view (one of the so-called holy seven psychosomatic illnesses in the 1930s to 1950s, since replaced by the inflammatory model) were confirmed on the Wikipedia asthma article, and the GINA definition via search; GINA itself, Taylor and the Arabic source book page were not opened."
 ---
 
 # Bronchial Asthma

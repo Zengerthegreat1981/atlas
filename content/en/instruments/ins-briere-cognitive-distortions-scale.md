@@ -8,7 +8,7 @@ title: "Briere Cognitive Distortions Scale"
 en: "Briere Cognitive Distortions Scale"
 crumb: "Psychology ← Instruments ← Briere Cognitive Distortions Scale"
 part: "psychology"
-items_count: "Reported as 40 items in the published form (not independently confirmed here)"
+items_count: "40 items (per the publisher, PAR)"
 target_population: "Adults, including those assessed for trauma-related and abuse-related difficulties"
 reliability: "The test manual reports internal consistency and test-retest figures; not reviewed here"
 validity_note: "Developed to assess distorted thinking linked to interpersonal and trauma experiences; evidence not reviewed"
@@ -21,7 +21,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "No Arabic title appears in the manifest; the Arabic usage in the source thesis on university youth was not examined."
-- "The item count and subscale names were taken from general knowledge and not confirmed."
+- "The 40-item count, adult population and five scales (Self-Criticism, Self-Blame, Helplessness, Hopelessness, Preoccupation With Danger) were confirmed on the publisher page; the 2000 manual date follows the publisher copyright."
 - "Validation evidence was not reviewed."
 ---
 
@@ -35,7 +35,7 @@ Cognitive distortions are habitual patterns of interpreting events in an inaccur
 
 ## Structure
 
-The scale presents statements about the person's own thinking and asks them to rate how often they agree with it. Scores are grouped into subscales for domains such as self-criticism, self-blame, preoccupation with danger and hopelessness, together with a total. The names and numbers of subscales should be checked in the manual, since they are given here only in general terms.
+The scale presents statements about the person's own thinking and asks them to rate how often they agree with it. Scores are grouped into subscales for domains such as self-criticism, self-blame, helplessness, hopelessness and preoccupation with danger, together with a total, over 40 items in all (the publisher lists these five scales).
 
 ## Use and Caution
 

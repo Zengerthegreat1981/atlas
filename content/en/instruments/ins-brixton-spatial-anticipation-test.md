@@ -20,7 +20,7 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-working-memory-capacity", title: "Working Memory Capacity", type: "مفهوم"
 gaps:
-- "The number of stimuli, the number of rule changes and the norms were not confirmed."
+- "Authors (Burgess and Shallice), the 1997 manual, publisher and adult age range (18 to 80) were confirmed; the 56-page stimulus count, the number of rule changes and the norms were not."
 - "The source book is a set of psychological report templates, so context is limited."
 - "Published validity studies were not reviewed."
 ---

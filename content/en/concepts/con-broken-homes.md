@@ -13,7 +13,10 @@ related:
 - id: "con-divorce", title: "Divorce", type: "مفهوم"
 - id: "con-family", title: "Family", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
-gaps: []
+gaps:
+- "Bibliographic details of Amato (2000; J Marriage Fam 62(4), 1269-1287), Glueck and Glueck (1950, Commonwealth Fund) and Bowlby (1951, WHO) were confirmed by catalogue searches."
+- "The claims about Chicago criminologists and about what the Gluecks reported on parental absence were not confirmed."
+- "The Arabic dictionary source was not checked."
 ---
 
 # Broken Homes

@@ -15,8 +15,8 @@ related:
 - id: "con-psychic-contagion", title: "Psychic Contagion", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 gaps:
-- "The number of deaths and the period covered were not verified from official reports."
-- "Bibliographic details of the cited articles, including volume and page numbers, were not confirmed."
+- "Jones et al. (2013) abstract confirms a possible cluster of 10 deaths among 15-34 year olds from 27 December 2007 to 19 February 2008, smaller and later than media reports suggested; no single settled total for all reported deaths was found."
+- "Jones et al. (PLoS ONE 8(8): e71713), Haw et al. (43(1): 97-108) and the WHO 2017 media booklet were confirmed via bibliographic records; the Kaplan and Sadock edition and the Arabic source-book page were not checked."
 ---
 
 # Bridgend Suicide Incidents
@@ -33,7 +33,7 @@ Local authorities, health services, police and schools set up responses that inc
 
 ## Research and Interpretation
 
-Public health researchers use the term suicide cluster for deaths that occur closer together in time and space than expected by chance. Reviews describe contributing mechanisms such as imitation, shared risk factors, social connection among those affected and media effects. An analysis of national mortality data was later used to identify probable clusters in Wales, and it is cited in the literature on the topic. Interpretations differ, and conclusions about this particular event should be drawn from the primary reports.
+Public health researchers use the term suicide cluster for deaths that occur closer together in time and space than expected by chance. Reviews describe contributing mechanisms such as imitation, shared risk factors, social connection among those affected and media effects. An analysis of Office for National Statistics mortality data for Wales, 2000 to 2009, found no cluster among probable suicides but, when possible suicides were included, identified a cluster of 10 deaths among 15 to 34 year olds centred on Bridgend between 27 December 2007 and 19 February 2008. The authors concluded that it was smaller, shorter and later than media reports suggested. Interpretations differ, and conclusions about this particular event should be drawn from the primary reports.
 
 ## Media Reporting Guidance
 
@@ -45,7 +45,7 @@ The event illustrates how clusters among young people can raise urgent questions
 
 ## Sources
 
-- Jones, P., Gunnell, D., Platt, S., et al. (2013). Identifying probable suicide clusters in Wales using national mortality data. PLoS ONE, 8.
+- Jones, P., Gunnell, D., Platt, S., et al. (2013). Identifying probable suicide clusters in Wales using national mortality data. PLoS ONE, 8(8), e71713.
 - Haw, C., Hawton, K., Niedzwiedz, C., & Platt, S. (2013). Suicide clusters: A review of risk factors and mechanisms. Suicide and Life-Threatening Behavior, 43(1), 97-108.
 - World Health Organization. (2017). Preventing Suicide: A Resource for Media Professionals (Update 2017). World Health Organization.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.

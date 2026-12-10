@@ -14,7 +14,10 @@ edges: []
 related:
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "The book Integrative Multitheoretical Psychotherapy by Jeff E. Brooks-Harris was confirmed by catalogue records (Boston: Lahaska Press, 2008, ISBN 9780618253227); some sources give Houghton Mifflin and a 2007 date, so the exact publisher imprint and year remain uncertain."
+- "Wikipedia describes the model as developed by Brooks-Harris and colleagues at the University of Hawaii at Manoa, built on multimodal therapy, the transtheoretical model and systematic treatment selection; the active_start year was not independently checked."
+- "Norcross and Goldfried, Corey and the Arabic source book were not checked."
 ---
 
 # Brooks-Harris Multitheoretical Model
@@ -23,7 +26,7 @@ The Brooks-Harris multitheoretical model, usually called multitheoretical psycho
 
 ## Origins
 
-By the late twentieth century there were hundreds of named psychotherapies, and surveys of practitioners showed that many described themselves as eclectic or integrative. Scholars such as John Norcross and Marvin Goldfried advanced the psychotherapy integration movement, which looked for common factors and ways of combining approaches. Brooks-Harris presented his model in Integrative Multitheoretical Psychotherapy (2008) as a practical framework for doing this systematically.
+By the late twentieth century there were hundreds of named psychotherapies, and surveys of practitioners showed that many described themselves as eclectic or integrative. Scholars such as John Norcross and Marvin Goldfried advanced the psychotherapy integration movement, which looked for common factors and ways of combining approaches. Brooks-Harris presented his model in Integrative Multitheoretical Psychotherapy (2008) as a practical framework for doing this systematically. The model was developed with colleagues at the University of Hawaii at Manoa and is described as a second-generation integrative approach that draws on multimodal therapy, the transtheoretical model and systematic treatment selection.
 
 ## Core Idea
 
