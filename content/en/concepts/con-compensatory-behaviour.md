@@ -14,7 +14,8 @@ related:
 - id: "thk-adler", title: "Alfred Adler", type: "مفكر"
 gaps:
 - "The exact sense intended by the source dictionary (balancing or equilibrating behaviour) could not be checked against the original entry."
-- "The English term is used in several fields; this page describes the general idea and does not attribute it to a single theorist."
+- "The eating-disorder sense was confirmed from the American Psychiatric Association public page; the other senses and the dictionary entries listed in Sources were not opened."
+- "The English term is used in several fields; this page does not attribute it to a single theorist."
 ---
 
 # Compensatory Behaviour

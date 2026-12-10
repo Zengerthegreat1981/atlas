@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-bias", title: "Bias", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
-gaps: []
+gaps:
+- "Shannon and Weaver (1949) was confirmed; the Watzlawick and DeVito entries and the Arabic source-book citation were not checked."
 ---
 
 # Communication Noise

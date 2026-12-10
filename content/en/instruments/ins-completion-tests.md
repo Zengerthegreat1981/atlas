@@ -22,7 +22,7 @@ related:
 - id: "con-sentence-stage", title: "Sentence Stage", type: "مفهوم"
 gaps:
 - "No single named test is meant; this entry covers a category."
-- "The early history of the format was recalled from general knowledge and not confirmed."
+- "The Ebbinghaus 1897 origin and the general uses were confirmed from Wikipedia; Anastasi and Urbina, Cohen and Swerdlik, and the Arabic source-book citation were not checked."
 - "Individual test manuals were not reviewed."
 ---
 
@@ -36,7 +36,7 @@ In verbal versions, the person finishes a sentence stem or supplies a missing wo
 
 ## Uses
 
-In ability testing, completion items are used as a free-response alternative to multiple choice, requiring the examinee to produce an answer, which reduces guessing. Early experimental work on reasoning and memory used word completion tasks, and a well-known experimental completion task is associated with Ebbinghaus in the nineteenth century. In personality assessment, sentence completion forms invite people to finish stems such as one about their feelings toward family, and the responses are examined for themes. The sentence-stage entry in this edition discusses a related concept.
+In ability testing, completion items are used as a free-response alternative to multiple choice, requiring the examinee to produce an answer, which reduces guessing. Hermann Ebbinghaus is generally credited with an early completion test, published in 1897 as part of a study of schoolchildren's mental ability. In personality assessment, sentence completion forms invite people to finish stems such as one about their feelings toward family, and the responses are examined for themes. The sentence-stage entry in this edition discusses a related concept.
 
 ## Scoring and Limits
 

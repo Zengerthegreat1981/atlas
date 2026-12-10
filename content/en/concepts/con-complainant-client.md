@@ -14,8 +14,8 @@ related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 - id: "tec-motivational-interviewing", title: "Motivational Interviewing", type: "تقنية/تدخل علاجي"
 gaps:
-- "The classification of clients as visitors, complainants and customers is associated with solution-focused practice, but the exact authorship of this typology was not confirmed here."
-- "The page does not verify the original wording used in the source book."
+- "The visitor, complainant and customer typology is widely taught in solution-focused practice; secondary sources describe it, but its exact authorship was not confirmed."
+- "De Shazer (1988) Clues was confirmed as a Norton book; Berg and Szabo (2005) and the Franklin et al. handbook were not found, and the Arabic source-book citation was not checked."
 ---
 
 # Complainant Client

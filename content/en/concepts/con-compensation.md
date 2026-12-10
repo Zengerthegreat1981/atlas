@@ -13,7 +13,9 @@ related:
 - id: "thk-adler", title: "Alfred Adler", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
-gaps: []
+gaps:
+- "Adler 1917 and the Freud 1937 edition details were confirmed; the Ansbacher 1956 entry was only seen in secondary bibliographies."
+- "The Jung usage, the defense-mechanism listing and the Arabic source-book citation were not checked."
 ---
 
 # Compensation
@@ -38,7 +40,7 @@ Adler's claims rest on clinical observation and have limited experimental testin
 
 ## Sources
 
-- Adler, A. (1917). Study of Organ Inferiority and Its Psychical Compensation. Nervous and Mental Disease Publishing.
+- Adler, A. (1917). Study of Organ Inferiority and Its Psychical Compensation. (S. E. Jelliffe, Trans.). Nervous and Mental Disease Publishing Company.
 - Ansbacher, H. L., & Ansbacher, R. R. (Eds.). (1956). The Individual Psychology of Alfred Adler. Basic Books.
-- Freud, A. (1936). The Ego and the Mechanisms of Defence. Hogarth Press.
+- Freud, A. (1937). The Ego and the Mechanisms of Defence (C. Baines, Trans.). Hogarth Press. (German original 1936.)
 - Term source in the Atlas book collection: مكتبة نور المعاني مصطلحات في علم النفس (2), p. 28.

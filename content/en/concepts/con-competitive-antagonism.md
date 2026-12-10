@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "No related page for receptors or pharmacodynamics exists in the English edition, so cross-links are minimal."
-- "Numerical examples are omitted because none were verified."
+- "The core definition (same site, surmountable, rightward shift, unchanged maximum) was confirmed from Wikipedia; the Stahl, Rang and Dale and Arabic source-book entries were not opened."
+- "Psychiatric drug examples were not individually sourced; numerical examples are omitted."
 ---
 
 # Competitive Antagonism

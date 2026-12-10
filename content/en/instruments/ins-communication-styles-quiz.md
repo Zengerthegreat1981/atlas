@@ -22,8 +22,8 @@ related:
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 gaps:
 - "The quiz is described in a skills book and may not be a standardized measure."
-- "Its items and scoring were not opened."
-- "No validation studies were identified."
+- "The Linehan 2015 second-edition entry was confirmed in catalog records, but nothing tying a passive/aggressive/assertive quiz to it was found."
+- "The quiz items and scoring, validation studies and the Arabic source-book citation were not checked."
 ---
 
 # Communication Styles Quiz

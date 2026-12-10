@@ -15,8 +15,9 @@ related:
 - id: "con-language-productivity", title: "Language Productivity", type: "مفهوم"
 - id: "con-language-regularity", title: "Language Regularity", type: "مفهوم"
 gaps:
-- "The earliest use of the term was not established."
-- "How widely it is used in current neurolinguistics was not checked."
+- "No dedicated definition of the term was found in public sources; it appears to be a dictionary label for the competence view of aphasia."
+- "The competence and performance distinction (Chomsky 1965) was confirmed; Benson and Ardila 1996 was confirmed as an Oxford University Press book, but its use of the term was not checked."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Competence Aphasia

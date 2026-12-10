@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
 - id: "con-cognitive-structure", title: "Cognitive Structure", type: "مفهوم"
-gaps: []
+gaps:
+- "Ausubel (1960, 1968) and Luiten et al. (1980) were confirmed; the effect-size wording and the Arabic source-book citation were not checked."
 ---
 
 # Comparative Organizer

@@ -13,7 +13,9 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "The IASC pyramid layers and the Arabic source-book citation were not checked against the original documents."
+- "The Tol 2011 and WHO 2013 references were confirmed from public records; the claims about community components were not individually sourced."
 ---
 
 # Community-Based Psychosocial Support
@@ -30,7 +32,7 @@ Community-based work includes restoring social networks, supporting families and
 
 ## Evidence
 
-Research on psychosocial programs in emergencies shows promising results for several interventions, such as problem-solving and group interpersonal approaches delivered by trained lay workers, although the evidence is uneven and many programs have not been well evaluated. Debates concern the risk of medicalizing normal distress and the need to match interventions to local meanings of suffering.
+A 2011 review in The Lancet by Tol and colleagues found that research has concentrated on interventions that are rarely implemented, while the most commonly used activities have received little rigorous evaluation. Its meta-analysis found benefits of psychological interventions for adults with post-traumatic stress symptoms, so the evidence is uneven. Debates concern the risk of medicalizing normal distress and the need to match interventions to local meanings of suffering.
 
 ## Challenges
 
