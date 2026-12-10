@@ -13,6 +13,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
+- "Berlyne's work on curiosity and novelty was confirmed on Wikipedia, and White (1959), Psychological Review 66(5), 297-333, in PubMed-based search results; the Harlow, open-field and attachment statements and the Arabic source were not checked."
 - "The source is an English-Arabic dictionary of psychology; its exact definition was not checked, so the description follows the standard meaning in motivation research."
 ---
 

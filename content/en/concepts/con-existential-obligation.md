@@ -13,6 +13,7 @@ related:
 - id: "con-anxiety-existential", title: "Existential Anxiety", type: "مفهوم"
 gaps:
 - "The source is an introductory psychiatry text; the passage in which the term appears was not checked, so the exact meaning intended there is unconfirmed."
+- "Yalom (1980, Basic Books) and his four givens, the Frankl Beacon Press editions (1959 first English edition under another title, retitled in the revised edition) and the role of Kierkegaard, Heidegger, Sartre, Binswanger and Frankl in existential therapy were confirmed from catalogue records and Wikipedia; the Arabic source page was not checked."
 - "No originator of the exact phrase was confirmed; the description is general and drawn from existential thought on responsibility."
 ---
 
@@ -39,5 +40,5 @@ Critics argue that existential concepts are vague and hard to test, and that evi
 ## Sources
 
 - Yalom, I. D. (1980). Existential Psychotherapy. Basic Books.
-- Frankl, V. E. (1959). Man's Search for Meaning. Beacon Press.
+- Frankl, V. E. (1959). From Death-Camp to Existentialism (Beacon Press); retitled Man's Search for Meaning in the revised Beacon Press edition (1962).
 - Term source in the Atlas book collection: الطب النفسي (توم بيرنز, ترجمة حسين العبري, 2021), p. 109.

@@ -13,6 +13,7 @@ related:
 - id: "con-classical-conditioning", title: "Classical Conditioning", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning", type: "مفهوم"
 gaps:
+- "Pavlov and spontaneous recovery, Skinner, the extinction burst, the new-learning account and exposure therapy were confirmed on a Wikipedia page, and Bouton (2004), Learning & Memory 11(5), 485-494, was confirmed in search results; the Pavlov 1927 publisher entry and the Arabic source were not checked."
 - "The source is a dictionary; its exact wording was not checked, so the description follows the standard learning-theory meaning of extinction as produced in an experiment."
 ---
 

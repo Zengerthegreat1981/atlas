@@ -20,8 +20,8 @@ related:
 - id: "con-counseling-psychotherapy-continuum", title: "Counseling-Psychotherapy Continuum", type: "مفهوم"
 - id: "ins-attitudes-towards-psychological-therapy-and-counselling-services-scale", title: "Attitudes Towards Psychological Therapy and Counselling Services Scale", type: "أداة قياس"
 gaps:
-- "The authorship and year were given from general knowledge and not verified."
-- "Item count and factor names were not confirmed."
+- "Tinsley as author of the EAC-B was confirmed (iresearchnet entry fetched); the 1980 Tinsley, Workman and Kass paper and a 1982 Tinsley manuscript were seen in search results only, and the brief-form year is not confirmed."
+- "The 66 items, 17 expectations and three factors come from one secondary web entry; other versions use different item counts."
 - "Reliability and validity data were not reviewed."
 ---
 
@@ -35,7 +35,7 @@ Clients arrive with ideas about what counselling is and what their role should b
 
 ## Content
 
-The brief form is generally described as a list of statements grouped into areas such as client responsibility, counsellor facilitative conditions, counsellor expertise and the expected outcome. The person rates each as true or not true for them or on a rating scale. The count of items and the names of the factors were not confirmed here and vary between versions.
+The brief form, developed by Howard Tinsley, is described as a 66-item instrument measuring 17 specific expectations, grouped into five clusters (client attitudes and behaviours, counsellor attitudes and behaviours, counsellor characteristics, characteristics of the therapy process, and quality of outcome). Three broader factors are reported: personal commitment, facilitative conditions and counsellor expertise. Shorter or adapted versions with different item counts exist, and its factor structure has been questioned in some studies.
 
 ## Use
 
@@ -47,6 +47,7 @@ Expectations can change after the first sessions. Translated forms require check
 
 ## Sources
 
+- Tinsley, H. E. A., Workman, K. R., & Kass, R. A. (1980). Factor analysis of the domain of client expectancies about counseling. Journal of Counseling Psychology, 27, 561-570.
 - Groth-Marnat, G. (2009). *Handbook of Psychological Assessment* (5th ed.). Hoboken, NJ: Wiley.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

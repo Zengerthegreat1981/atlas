@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a text on counselling and psychotherapy theories; which theory uses the term was not checked and no originator is named."
 - "The description follows the general information-processing meaning of an executive control component."
+- "Baddeley's central executive (model proposed 1974 with Hitch), the 1986 book Working Memory (Oxford Psychology Series 11) and Miyake et al. (2000), Cognitive Psychology 41(1), 49-100, were confirmed; a search found no counselling-theory source using the phrase executive processor, so the term itself remains unconfirmed."
 ---
 
 # Executive Processor

@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a dictionary; its exact definition was not checked, so the description follows the standard psychometric meaning."
 - "No originator of the technique was confirmed."
+- "The definition (a table giving, for score bands, the percentage reaching a criterion level, with small samples giving unstable percentages) was checked against search results describing expectancy tables; the Anastasi-Urbina and Cronbach entries were not opened and the Arabic dictionary was not checked."
 ---
 
 # Expectancy Table

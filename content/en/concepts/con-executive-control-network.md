@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source is a depression treatment workbook; which network scheme it follows was not checked, and the Arabic label (executive supervision network) may match a different English name."
 - "The network is described here in general terms; the exact brain regions assigned to it differ between research groups."
+- "Petersen and Posner (2012) and Cole and Schneider (2007) were confirmed as real publications through PubMed-derived records and an abstract page; the alerting/orienting/executive scheme and the cognitive control network of Cole and Schneider were confirmed. The Arabic source page was not checked."
 ---
 
 # Executive Control Network

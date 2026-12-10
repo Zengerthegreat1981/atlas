@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source label (externally originating) is a gloss; the source book was not opened to see which field's usage it describes."
 - "No originator was confirmed; it is a general scientific word."
+- "The core meaning (arising from outside, opposite of endogenous) was confirmed in the APA Dictionary online entry, and the exogenous/endogenous attention contrast and Posner (1980), Quarterly Journal of Experimental Psychology 32(1), 3-25, through search results and a Wikipedia fetch; the historical remark on older reactive versus endogenous classifications was not confirmed, and the print APA Dictionary edition and Arabic source were not checked."
 ---
 
 # Exogenous

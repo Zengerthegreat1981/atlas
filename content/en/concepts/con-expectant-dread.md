@@ -14,7 +14,7 @@ related:
 - id: "con-panic-agoraphobia", title: "Panic and Agoraphobia", type: "مفهوم"
 gaps:
 - "The source is an encyclopaedic dictionary of psychoanalysis; the Arabic label (anticipatory anxiety) was matched to the English expectant dread, but the source's wording was not checked."
-- "The attribution of the idea of anxious expectation to Freud is not stated on this page because it was not confirmed."
+- "Freud's term anxious expectation (expectant anxiety) as the early concept, and anticipatory anxiety as a feature of panic disorder, were seen in a Springer reference entry listing, the Carlat Report and Wikipedia; this page still does not credit the phrase to one originator. DSM-5 and Barlow were not opened and the Arabic source was not checked."
 ---
 
 # Expectant Dread
