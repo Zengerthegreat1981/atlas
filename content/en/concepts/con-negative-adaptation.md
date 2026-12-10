@@ -14,12 +14,12 @@ related:
 - id: "con-maladjustment", title: "Maladjustment", type: "مفهوم"
 - id: "con-maladaptive-behavior", title: "Maladaptive Behavior", type: "مفهوم"
 gaps:
-- "The dictionary's own definition was not compared with other sources; the standard English term (for example maladjustment) is a likely equivalent but this was not confirmed."
+- "The exact definition in Al-Isawi's Arabic dictionary (p. 169) was not checked against the source book."
 ---
 
 # Negative Adaptation
 
-Negative adaptation is a label found in an Arabic dictionary of psychological terms (التوافق السلبي) for adjustment that works against the person or the situation. It describes ways of coping with demands that reduce tension in the short term but do not solve the problem or that cause new difficulties. The established English term is unclear, and related ideas appear under maladjustment, maladaptive coping and defensive adjustment.
+Negative adaptation here translates an Arabic dictionary heading (التوافق السلبي) for adjustment that works against the person or the situation. It describes ways of coping with demands that reduce tension in the short term but do not solve the problem or that cause new difficulties. In English psychology, the phrase "negative adaptation" standardly denotes a gradual loss of sensitivity or weakening of response due to prolonged stimulation (similar to habituation), whereas the sense described here corresponds more closely to maladjustment, maladaptive coping and defensive adjustment.
 
 ## Meaning
 
@@ -39,6 +39,7 @@ The adjective "negative" can sound judgmental, and the same behavior can be adap
 
 ## Sources
 
+- American Psychological Association. APA Dictionary of Psychology (entries: negative adaptation; maladjustment).
 - Lazarus, R. S., & Folkman, S. (1984). Stress, Appraisal, and Coping. Springer.
 - Vaillant, G. E. (1977). Adaptation to Life. Little, Brown.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 169.

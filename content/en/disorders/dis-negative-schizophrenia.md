@@ -15,8 +15,8 @@ related:
 - id: "dis-hebephrenic-schizophrenia", title: "Hebephrenic Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-catatonic-stupor", title: "Catatonic Stupor", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "No formal diagnostic category called negative schizophrenia was found; the usage is descriptive."
-- "Attribution of a negative versus positive symptom typology to a particular author was not confirmed."
+- "No formal diagnostic category called negative schizophrenia exists in DSM-5-TR or ICD-11; the usage is descriptive."
+- "The Arabic source-book citation was not checked, so its specific attribution for the negative versus positive typology is unconfirmed."
 ---
 
 # Negative Schizophrenia
