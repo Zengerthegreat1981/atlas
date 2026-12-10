@@ -39,6 +39,6 @@ Jung's archetypes are hard to test empirically, and the Self is a metaphysically
 
 ## Sources
 
-- Jung, C. G. (1951). Aion: Researches into the Phenomenology of the Self. Collected Works, Vol. 9, Part 2. Princeton University Press.
-- Jung, C. G. (1968). The Archetypes and the Collective Unconscious. Collected Works, Vol. 9, Part 1. Princeton University Press.
+- Jung, C. G. (1969). Aion: Researches into the Phenomenology of the Self (German original 1951). Collected Works, Vol. 9, Part 2. Princeton University Press.
+- Jung, C. G. (1969). The Archetypes and the Collective Unconscious. Collected Works, Vol. 9, Part 1. Princeton University Press.
 - Term source in the Atlas book collection: علم النفس التحليلي ل كارل يونغ, p. 243.

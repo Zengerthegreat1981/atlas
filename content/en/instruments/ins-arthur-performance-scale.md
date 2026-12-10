@@ -21,6 +21,7 @@ related:
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
+- "The published title found in catalogues is A Point Scale of Performance Tests (Commonwealth Fund, vol. 1 1930, vol. 2 1934); the label Arthur Performance Scale was not found as a title in public sources."
 - "Revisions, dates and the list of component tests were not confirmed from the manual."
 - "Norms and validity evidence were not opened."
 - "The Arabic title names Arthur Grace, which may be a rendering of the author's name; this was not resolved."
