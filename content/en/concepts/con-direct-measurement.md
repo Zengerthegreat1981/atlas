@@ -13,8 +13,9 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "The source is an educational psychology text on objectives; its exact definition was not checked."
-- "The contrast between direct and indirect measurement is given in general terms, not credited to an author."
+- "The direct versus indirect distinction was confirmed in search summaries of Cooper, Heron and Heward (indirect measurement records a behavior other than the one of interest, direct and frequent measurement is foundational to applied behavior analysis); the textbook itself and its edition were not opened, and the Psych Central page fetched did not define the terms."
+- "The page's examples (self-report scales and checklists as indirect) were not tied to a single source."
+- "The Arabic educational psychology source citation could not be checked."
 ---
 
 # Direct Measurement

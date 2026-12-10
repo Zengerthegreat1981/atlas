@@ -578,3 +578,13 @@ con-difference-scores: kept-unverified
 con-differential-conditioning: kept-unverified
 con-differential-reproductive-success: kept-unverified
 con-differential-threshold: kept-unverified
+con-differential-treatment-parenting-style: corrected (Brody 1992 and Kowal 2002 confirmed via search; Kowal press summary eurekalert fetched, PDF unreadable, zhenzhi 403; finding sentence aligned; Arabic citation uncheckable so kept-unverified)
+con-difficulty-index: kept-unverified (CTT definition confirmed via SAGE/Questionmark search results; questionmark 403 and BYU fetch empty; Arabic dictionary citation uncheckable)
+con-diffuse-avoidant-identity-style: kept-unverified (Berzonsky 1989 JAR 4(3) confirmed via search/Scilit; Scilit and PDF fetches unreadable; conscientiousness and parenting links not confirmed; Arabic citation uncheckable)
+con-digital-biomarkers: corrected (Torous 2016 fetched on PMC and Insel 2017 confirmed; mapping study PMC11015196 fetched, added definitional-heterogeneity note and Coravos 2019; Arabic citation uncheckable)
+con-digital-drug-addiction: corrected (Garcia-Argibay 2019 confirmed via search, reported effect size fixed; RMIT survey page fetched; PubMed fetch blocked by cookie wall; Arabic citation uncheckable)
+con-digital-drugs: corrected (effect-size wording fixed against Garcia-Argibay 2019 search record; RMIT survey page and Wikipedia binaural beats fetched, Oster 1973 confirmed; Arabic citation uncheckable)
+con-direct-measurement: kept-unverified (indirect-measurement definition confirmed via search summaries of Cooper/Heron/Heward; Psych Central page fetched but gave no definition; textbook unopened; Arabic citation uncheckable)
+con-directed-empathy: corrected (Elliott 2018 confirmed via strathprints fetch, r=.28 added; term itself unsourced; Arabic citation uncheckable)
+con-disability-or-dysfunction: corrected (DSM-IV/DSM-5 wording and Wakefield 1992 confirmed via PMC8761503 fetch; Wakefield reference added; Arabic citation uncheckable)
+ins-disc-assessment: corrected (Marston 1928, original type names and Clarke's first instrument confirmed via Wikipedia fetch and search; Arabic source book unchecked)

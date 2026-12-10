@@ -13,8 +13,9 @@ related:
 - id: "con-cruelty-parenting-style", title: "Cruelty Parenting Style", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "The source is an Arabic text on behavioural and emotional disorders; its classification was not checked."
-- "The page treats the phrase as a general label and credits it to no author."
+- "The Brody et al. (1992) and Kowal et al. (2002) references were confirmed through search records and press summaries of the Kowal study; the full texts were not read."
+- "The sibling-conflict link and the mechanisms section rest on general literature and were not checked against a specific source."
+- "The Arabic source book citation could not be checked, and the page credits the phrase to no author."
 ---
 
 # Differential Treatment Parenting Style
@@ -27,7 +28,7 @@ Favouritism can be shown through affection, praise, privileges, responsibilities
 
 ## Research Findings
 
-Studies of siblings find that children who perceive less favourable treatment than their brothers or sisters tend to report more depressive symptoms, more behaviour problems and more conflict with siblings. The effects appear stronger when the treatment is seen as unjustified. Differences explained by children's ages or needs, such as extra care for a sick child, are usually accepted as fair.
+Studies of siblings find that children who see parental preferential treatment as unfair tend to report lower self-worth and more depression, anxiety and behaviour problems, and the literature also links differential treatment with sibling conflict. In one study of 135 children, most instances of preferential treatment were judged fair, and perceived fairness went with better well-being, although fairness did not guarantee it (Kowal et al., 2002). Differences explained by children's ages or needs, such as extra care for a sick child, are usually accepted as fair.
 
 ## Mechanisms
 

@@ -13,8 +13,9 @@ related:
 - id: "con-diagnostic-criteria-evolution", title: "Evolution of Diagnostic Criteria", type: "مفهوم"
 - id: "con-diagnostic-reliability", title: "Diagnostic Reliability and Validity", type: "مفهوم"
 gaps:
-- "The source is a clinical psychology textbook; how it frames the pair (as alternative criteria or as a combined one) was not checked."
-- "The harmful-dysfunction analysis is not discussed in detail and no author is credited."
+- "The DSM-IV wording (distress or disability, plus dysfunction) and the DSM-5 wording (dysfunction in psychological, biological or developmental processes, usually with significant distress or disability) were confirmed by fetching a PubMed Central article (PMC8761503), which also attributes the harmful dysfunction view to Wakefield (1992)."
+- "The Wakefield citation details come from standard bibliographic knowledge and the PMC article's reference to him; the original was not opened."
+- "The Arabic clinical psychology source citation could not be checked."
 ---
 
 # Disability or Dysfunction
@@ -27,7 +28,7 @@ Attempts to define mental disorder have long faced the problem of separating ill
 
 ## Core Idea
 
-Disability is observable and relative to a person's roles, so it can be rated by interview or checklist. Dysfunction is inferential, since it refers to what a process should be doing, and that requires a theory about normal function. Some scholars argue that a condition counts as a disorder only when both are present, with dysfunction as the part that rests on biology or evolution and harm as the part that rests on values. Others argue that dysfunction cannot be established independently of values.
+Disability is observable and relative to a person's roles, so it can be rated by interview or checklist. Dysfunction is inferential, since it refers to what a process should be doing, and that requires a theory about normal function. Some scholars argue that a condition counts as a disorder only when both are present, with dysfunction as the part that rests on biology or evolution and harm as the part that rests on values. Others argue that dysfunction cannot be established independently of values. The harmful dysfunction analysis is associated with Jerome Wakefield (1992).
 
 ## Applications
 
@@ -40,5 +41,6 @@ Critics point out that impairment depends on social expectations, so the same tr
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Wakefield, J. C. (1992). The concept of mental disorder: On the boundary between biological facts and social values. American Psychologist, 47(3), 373-388.
 - American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). American Psychiatric Publishing.
 - Term source in the Atlas book collection: علم النفس الاكلينيكي د. تيموثي, p. 236.

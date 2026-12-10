@@ -13,8 +13,9 @@ related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 - id: "con-normal-distribution", title: "Normal Distribution", type: "مفهوم"
 gaps:
-- "The source is an Arabic dictionary of psychology and education; its definition was not checked."
-- "The page gives the standard classical test theory definition and does not attribute it to an individual."
+- "The classical test theory definition (proportion answering correctly, range 0 to 1, higher means easier, sample dependent) was confirmed in search results from the SAGE Encyclopedia and testing-practice pages; the publisher pages could not be fetched in full."
+- "The textbook references (Anastasi and Urbina; Crocker and Algina) were not opened."
+- "The Arabic dictionary citation could not be checked."
 ---
 
 # Difficulty Index

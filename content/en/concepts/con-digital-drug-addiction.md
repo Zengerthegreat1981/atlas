@@ -14,8 +14,9 @@ related:
 - id: "con-digital-ethics", title: "Digital Ethics", type: "مفهوم"
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 gaps:
-- "The source is an Arabic book asking whether digital drug addiction is real or imaginary; its argument was not checked."
-- "The scientific status of the underlying phenomenon (binaural beats as a drug-like stimulus) is unsettled, and the page reports this without endorsing any claim."
+- "The Garcia-Argibay et al. (2019) meta-analysis details (Psychological Research 83:357-372; 22 studies, g = 0.45) were confirmed through search records; the PubMed fetch was blocked by a cookie notice."
+- "A 2021 Global Drug Survey analysis of over 30,000 people reported by RMIT found most binaural-beat users listened to relax or sleep and found no evidence of a gateway to drugs; no addiction data were found."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Digital Drug Addiction
@@ -28,7 +29,7 @@ Proponents say that listening to certain sounds, usually binaural beats played t
 
 ## Scientific Position
 
-Binaural beats are produced when each ear hears a slightly different tone, creating a perceived beat. Laboratory studies of their effects on mood, attention and anxiety give mixed and mostly small effects, with weak methods in many studies. There is no good evidence that they cause intoxication, physical dependence or withdrawal comparable to drugs. Claims of addiction therefore rest on anecdote and on analogy.
+Binaural beats are produced when each ear hears a slightly different tone, creating a perceived beat. Laboratory studies of their effects on mood, attention and anxiety give mixed results, with weak methods in many studies; a 2019 meta-analysis of 22 studies reported a medium overall effect on memory, attention and anxiety, but that effect depends on frequency, exposure time and timing, and it does not show drug-like intoxication. There is no good evidence that they cause intoxication, physical dependence or withdrawal comparable to drugs. Claims of addiction therefore rest on anecdote and on analogy.
 
 ## Addiction Framework
 

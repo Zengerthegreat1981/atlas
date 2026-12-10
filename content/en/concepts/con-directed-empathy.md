@@ -12,8 +12,9 @@ edges: []
 related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 gaps:
-- "The source is a psychiatry textbook; whether it defines directed empathy as a formal technique or as a descriptive phrase was not checked."
-- "No originator of the term is named because none was confirmed."
+- "Elliott et al. (2018, Psychotherapy 55(4):399-410) was confirmed by fetching its repository record; the summary figures are from that abstract."
+- "No standard definition of directed empathy as a technique was found, and no originator is named."
+- "The Arabic translation of the psychiatry textbook could not be checked."
 ---
 
 # Directed Empathy
@@ -30,7 +31,7 @@ Psychiatric interviewing texts commonly advise short, specific empathic statemen
 
 ## Why It Matters
 
-Studies of the therapeutic alliance suggest that perceived empathy is linked with patient satisfaction, adherence and, to a modest degree, outcome. Directed empathy also helps a clinician avoid two common errors: reassuring too early, and collecting data without acknowledging the person who supplies it.
+Studies of the therapeutic alliance suggest that therapist empathy is a moderately strong predictor of therapy outcome (mean weighted r of .28 across 82 samples and 6,138 clients in Elliott et al., 2018), with effects varying considerably between studies. Directed empathy also helps a clinician avoid two common errors: reassuring too early, and collecting data without acknowledging the person who supplies it.
 
 ## Cautions
 

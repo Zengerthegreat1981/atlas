@@ -19,9 +19,9 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 gaps:
-- "The details of the specific edition used in the source book were not confirmed."
+- "Marston's 1928 book, his original type names, Clarke's first instrument and the criticism that DISC lacks demonstrated validity were confirmed by fetching Wikipedia's DISC assessment article and by search results; the book itself was not opened."
+- "The details of the specific edition used in the Arabic source book could not be checked."
 - "Published validation studies of commercial DISC tools were not reviewed."
-- "The relation between Marston's theory and current instruments was not examined in detail."
 ---
 
 # DISC Assessment
@@ -30,7 +30,7 @@ The DISC assessment is a behavioural style questionnaire that sorts people into 
 
 ## Origins
 
-The four-factor idea is generally credited to Marston's 1928 book on the emotions of normal people, which described how people respond to their environment according to whether they see it as favourable or unfavourable and themselves as stronger or weaker than it. Marston himself did not create the questionnaires now sold under the DISC name. Commercial tools appeared later, and the scoring of each differs. The Arabic source for this entry is a popular book on human behaviour types that uses the system.
+The four-factor idea is generally credited to Marston's 1928 book on the emotions of normal people, which described how people respond to their environment according to whether they see it as favourable or unfavourable and themselves as stronger or weaker than it. Marston himself did not create the questionnaires now sold under the DISC name; Marston's original four types were Dominance, Inducement, Submission and Compliance, and the first self-assessment based on the theory is credited to the industrial psychologist Walter Clarke (Activity Vector Analysis). Commercial tools appeared later, and the scoring of each differs. The Arabic source for this entry is a popular book on human behaviour types that uses the system.
 
 ## The Four Styles
 

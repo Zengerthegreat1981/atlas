@@ -13,8 +13,9 @@ related:
 - id: "thk-erikson", title: "Erik Erikson", type: "مفكر"
 - id: "con-identity-construction", title: "Identity Construction", type: "مفهوم"
 gaps:
-- "The source is an Arabic research report on parenting, identity style and academic self-efficacy; its measures were not checked."
-- "The identity style model is credited to Michael Berzonsky, but dates and measures were not confirmed beyond the references listed."
+- "Berzonsky's 1989 article introducing the identity style model and the Identity Style Inventory was confirmed in search records (page range 268-282 in most listings, 267-281 in a few); the full text was not read."
+- "Links with procrastination, avoidant coping and lower self-esteem were seen in search summaries; the links with conscientiousness and parenting styles were not confirmed."
+- "The Arabic source report citation could not be checked."
 ---
 
 # Diffuse-Avoidant Identity Style
