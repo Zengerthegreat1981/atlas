@@ -18,3 +18,13 @@ dis-chemophobia: corrected
 con-clark-and-petersons-theory-of-reflective-thinking: kept-unverified
 con-claustral-complexes: corrected
 con-cognitive-defenses: kept-unverified
+con-cognitive-flooding: kept-unverified
+ins-cognitive-stress-test: kept-unverified
+con-completion-tendency: verified
+con-constricted-versus-flexible-control: corrected
+con-convergers: corrected
+con-counter-will-and-dominant-will: rewritten
+con-critical-type: kept-unverified
+con-criticize-defend-pattern: kept-unverified
+con-customer-client: verified
+dis-cyanophobia: kept-unverified

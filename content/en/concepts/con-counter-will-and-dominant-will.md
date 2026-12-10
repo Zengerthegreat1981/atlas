@@ -13,33 +13,38 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 gaps:
-- "The source is a psychosocial support guide for Syria; the origin of the two terms in that guide could not be established, and the page does not attribute them to a theorist."
-- "The phrase is read here in a general sense and the guide's exact intended meaning was not verified."
+- "Counter-will is Otto Rank's term and was confirmed through secondary sources on Rank and Taft; Rank's original texts were not opened."
+- "The phrase 'dominant will' was not found as a defined term in the sources seen; its use in the Syrian psychosocial support guide could not be confirmed."
 ---
 
 # Counter-Will and Dominant Will
 
-Counter-will and dominant will are terms for two opposed forces in a person's decision making and relationships: a will that is asserted and imposes itself, and a will that arises in opposition to it, resisting pressure. In a psychosocial support context the pair is used to understand how resistance, refusal and defiance can emerge when a person feels controlled, and how facilitators can avoid provoking them.
+Counter-will is a concept from Otto Rank, the Austrian psychoanalyst who broke with Freud and developed what he called will psychology and will therapy after 1926. In Rank's account the will is a positive, organizing force of the person, and counter-will is the resistance that arises when the person feels pushed or controlled. The phrase "dominant will" was not found as a defined term in the sources seen for this page; it is read here simply as the will that seeks to direct or prevail, and its exact use in the source guide is unconfirmed.
 
-## Meaning
+## Rank's Concept
 
-The dominant will is the will that seeks to direct, control or prevail, whether in a parent, a leader, a helper or the person's own wish. The counter-will is the opposing impulse, the refusal to be directed. The pair describes a dynamic more than a trait: a stronger push from one side tends to generate a stronger push back from the other. The origin of these exact terms is unclear, and similar ideas appear under other names, such as resistance, negativism and reactance.
+Rank held that the will first appears in childhood in a negative form, as counter-will: the child's refusal of the wishes of a parent. Later the will grows into a more positive, self-directing force. Counter-will is therefore not pathology but part of how a person asserts a separate self. Rank's will therapy was developed in English largely through Jessie Taft, who translated his work as Will Therapy (1936).
 
-## Core Idea
+## Resistance Reframed
 
-When people feel that their choices are being overridden, they may resist even actions that would benefit them, as a way of protecting their sense of autonomy. This accounts for the observation that insistence, commands and moralising often produce opposition, while offering choices and acknowledging the person's perspective reduces it.
+In classical psychoanalysis resistance was an obstacle to be overcome. Rank instead treated the client's resistance as a healthy expression of counter-will and worked in the present relationship, with a fixed end date for therapy. Taft and her Philadelphia colleagues carried these ideas into relationship-centred social work in the 1930s, and they have been described as an influence on Carl Rogers's person-centred approach.
 
-## Applications
+## Related Ideas
 
-In psychosocial support and group work, facilitators are advised to avoid a dominating style, to invite participation, to offer options and to explain reasons for suggestions. In work with families, teachers and parents may use the same understanding to reduce power struggles with children and young people, especially in settings of stress and displacement, where people may have little control over their circumstances.
+Similar observations appear under other names. Psychological reactance, described by Jack Brehm, is the motivation to restore a freedom that seems threatened, and negativism refers to a tendency to do the opposite of what is asked. Motivational interviewing builds on the same practical lesson that pressing people to change tends to provoke defence of the status quo, while exploring their own reasons and offering choices reduces it. These are related but distinct constructs and are not the same as Rank's concept.
+
+## Use in Psychosocial Support
+
+In group work and psychosocial support, facilitators are advised to avoid a dominating style, to invite participation, to give options and to explain their suggestions. The same understanding helps parents and teachers reduce power struggles with children, especially in settings of stress and displacement, where people may have little control over their circumstances. A guide for psychosocial support in Syria is the source of the pairing in the Atlas collection; how it defines the terms was not verified.
 
 ## Limits
 
-The concept is a descriptive aid and has no standard definition or measurement. Opposition may reflect other causes, including fear, disagreement, trauma or cultural expectations, and the label should not replace careful assessment of what is happening for the person.
+Counter-will is a theoretical concept from one school and has no standard measurement. Opposition can also reflect fear, disagreement, trauma or cultural expectations, so the label should not replace careful attention to what is happening for the person.
 
 ## Sources
 
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Rank, O. (1936). Will Therapy and Truth and Reality (J. Taft, Trans.). New York: Knopf. (seen as listed in a library catalogue)
 - Brehm, J. W. (1966). A Theory of Psychological Reactance. Academic Press.
 - Miller, W. R., & Rollnick, S. (2013). Motivational Interviewing: Helping People Change (3rd ed.). Guilford Press.
+- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا (2017), p. 96.

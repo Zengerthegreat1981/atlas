@@ -13,7 +13,7 @@ related:
 - id: "con-complexity-versus-simplicity", title: "Complexity Versus Simplicity", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "The source is a cognitive psychology textbook; the dimension is described here in general terms and not credited to a named author because the origin was not confirmed."
+- "The attribution to Gardner and colleagues (1959) was confirmed only through a secondary chapter that cites it; the original monograph was not opened."
 - "Some accounts of cognitive control styles use different labels for the same contrast."
 ---
 
@@ -23,7 +23,7 @@ Constricted versus flexible control is a contrast used to describe individual di
 
 ## Origins
 
-The contrast belongs to the tradition of research on cognitive styles and cognitive controls that developed in the mid twentieth century, which looked for stable ways in which people differ in handling perceptual and intellectual tasks. Different researchers described several pairs of contrasting styles, and constricted versus flexible control is listed among them in the source textbook.
+The contrast belongs to the tradition of research on cognitive styles and cognitive controls that developed in the mid twentieth century, which looked for stable ways in which people differ in handling perceptual and intellectual tasks. Constricted versus flexible control is one of the cognitive controls described by Gardner, Holzman, Klein, Linton and Spence (1959), building on earlier work by Klein (1954). It refers to the ability to ignore distraction and focus on relevant stimuli, and to inhibit incorrect responses in conflict tasks such as the Stroop task. It is also sometimes called rigidity versus flexibility of control.
 
 ## Core Idea
 
@@ -39,6 +39,7 @@ Research on cognitive styles has been criticised for weak measurement, overlap b
 
 ## Sources
 
+- Gardner, R. W., Holzman, P. S., Klein, G. S., Linton, H. B., & Spence, D. P. (1959). Cognitive control: A study of individual consistencies in cognitive behavior. Psychological Issues, 1(4). (seen as cited in a Taylor & Francis chapter on cognitive control)
 - Sternberg, R. J., & Zhang, L.-F. (Eds.). (2001). Perspectives on Thinking, Learning, and Cognitive Styles. Lawrence Erlbaum.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Reber, A. S., & Reber, E. (2001). The Penguin Dictionary of Psychology (3rd ed.). Penguin.

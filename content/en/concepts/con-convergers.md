@@ -27,7 +27,7 @@ Convergent thinking applies logic and knowledge to reach a single solution to a 
 
 ## Background
 
-The converger and diverger contrast was developed in several traditions. Research on creativity separated convergent from divergent production as different mental operations, while a well-known learning-style model used the label converger for one of four types in a cycle of learning. The source textbook uses the term in its discussion of styles. This page does not assign it to one proposal.
+The converger and diverger contrast was developed in several traditions. Research on creativity separated convergent from divergent production as different mental operations (Guilford). Liam Hudson, in Contrary Imaginations, used converger and diverger for two kinds of able schoolboys: convergers excelled at conventional intelligence tests, favoured the physical sciences, and held conventional attitudes, while divergers did better on open-ended tasks. Kolb's experiential learning model separately uses converger for a style combining abstract conceptualization and active experimentation; Kolb presents the four styles as phases of a cycle, not fixed learner types. The source textbook uses the term in its discussion of styles. This page does not assign it to one proposal.
 
 ## Applications
 
@@ -40,6 +40,7 @@ Reviews of the research on learning styles have found little evidence that teach
 ## Sources
 
 - Kolb, D. A. (1984). Experiential Learning: Experience as the Source of Learning and Development. Prentice Hall.
+- Hudson, L. (1966). Contrary Imaginations. London: Methuen.
 - Guilford, J. P. (1967). The Nature of Human Intelligence. McGraw-Hill.
 - Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105-119.
 - Term source in the Atlas book collection: علم النفس المعرفي - عدنان يوسف العتوم, p. 325.

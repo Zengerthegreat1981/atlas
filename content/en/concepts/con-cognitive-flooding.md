@@ -18,7 +18,7 @@ gaps:
 
 # Cognitive Flooding
 
-Cognitive flooding is a state in which a person is overwhelmed by a rush of thoughts, images or associations that crowd out ordinary thinking and make it hard to focus or decide. In the psychosis literature it is described as one of the experiences that accompany early or acute episodes, and it should be distinguished from flooding as a behavioral therapy technique.
+Cognitive flooding is a state in which a person is overwhelmed by a rush of thoughts, images or associations that crowd out ordinary thinking and make it hard to focus or decide. The phrase is not a standard term in psychiatric or psychological dictionaries; no professional definition was found, and popular sources use it loosely for an overwhelming rush of thoughts. It should be distinguished from flooding as a behavioral therapy technique, which is an established term.
 
 ## Description
 
