@@ -4,7 +4,6 @@ id: "CON-21566"
 type: "مفهوم"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "Associative Play"
 en: "Associative Play"
 crumb: "Psychology ← Concepts ← Associative Play"
@@ -38,5 +37,5 @@ Later research found that the stages are not a strict developmental sequence, si
 ## Sources
 
 - Parten, M. B. (1932). Social participation among pre-school children. Journal of Abnormal and Social Psychology, 27(3), 243-269.
-- Smith, P. K., and Pellegrini, A. Play. In Encyclopedia on Early Childhood Development.
+- Smith, P. K., and Pellegrini, A. Learning through play. In Encyclopedia on Early Childhood Development.
 - Term source in the Atlas book collection: علم نفس اللعب, p. 359.

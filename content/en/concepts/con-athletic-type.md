@@ -4,7 +4,6 @@ id: "CON-21569"
 type: "مفهوم"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "Athletic Type"
 en: "Athletic Type"
 crumb: "Psychology ← Concepts ← Athletic Type"
@@ -35,6 +34,6 @@ Subsequent research did not support robust, general connections between physique
 
 ## Sources
 
-- Kretschmer, E. Physique and Character. Kegan Paul, Trench, Trubner.
-- Sheldon, W. H. The Varieties of Human Physique. Harper.
+- Kretschmer, E. (1925). Physique and Character (English translation of Körperbau und Charakter, 1921). Kegan Paul, Trench, Trubner.
+- Sheldon, W. H. (1940). The Varieties of Human Physique. Harper.
 - Term source in the Atlas book collection: موسوعة علم النفس التأهيلي (المنطلقات النظرية), p. 109.

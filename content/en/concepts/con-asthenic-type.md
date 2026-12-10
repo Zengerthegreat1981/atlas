@@ -4,7 +4,6 @@ id: "CON-21567"
 type: "مفهوم"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "Asthenic Type"
 en: "Asthenic Type"
 crumb: "Psychology ← Concepts ← Asthenic Type"
@@ -35,6 +34,6 @@ Later studies did not confirm the claimed links between body build and temperame
 
 ## Sources
 
-- Kretschmer, E. Physique and Character. Kegan Paul, Trench, Trubner.
+- Kretschmer, E. (1925). Physique and Character (English translation of Körperbau und Charakter, 1921). Kegan Paul, Trench, Trubner.
 - Pervin, L. A., and John, O. P. Personality: Theory and Research. Wiley.
 - Term source in the Atlas book collection: موسوعة علم النفس التأهيلي (المنطلقات النظرية), p. 109.

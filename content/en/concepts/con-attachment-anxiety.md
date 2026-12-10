@@ -4,7 +4,6 @@ id: "CON-21570"
 type: "مفهوم"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "Attachment Anxiety"
 en: "Attachment Anxiety"
 crumb: "Psychology ← Concepts ← Attachment Anxiety"
@@ -39,5 +38,5 @@ Most evidence is correlational and based on self-report, which can be influenced
 ## Sources
 
 - Bowlby, J. Attachment and Loss, Vol. 1: Attachment. Hogarth Press.
-- Brennan, K. A., Clark, C. L., and Shaver, P. R. (1998). Self-report measurement of adult attachment: An integrative overview. In J. A. Simpson and W. S. Rholes (Eds.), Attachment Theory and Close Relationships. Guilford Press.
+- Brennan, K. A., Clark, C. L., and Shaver, P. R. (1998). Self-report measurement of adult romantic attachment: An integrative overview. In J. A. Simpson and W. S. Rholes (Eds.), Attachment Theory and Close Relationships (pp. 46-76). Guilford Press.
 - Term source in the Atlas book collection: سيكولوجية التعلق، حامد عادل عبد الخالق وعلي عبد الرحيم صالح (ملف الكاتب), p. 12.
