@@ -15,7 +15,7 @@ related:
 - id: "dis-emotional-disorder", title: "Emotional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-degenerative-disease", title: "Degenerative Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin and exact usage of the term were not confirmed."
+- "A web search found no source defining the exact term; only general neuropsychiatry history turned up, so usage was not confirmed."
 - "The term is archaic and no current equivalent was verified."
 ---
 

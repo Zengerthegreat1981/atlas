@@ -14,7 +14,7 @@ related:
 - id: "con-maladaptive-behavior", title: "Maladaptive Behavior", type: "مفهوم"
 - id: "thk-adler", title: "Alfred Adler", type: "مفكر"
 gaps:
-- "The term's origin and the dictionary's own definition were not confirmed; the entry is described generically as a rebellious reaction rooted in neurotic conflict."
+- "A web search found no source using the exact phrase with Adler or Horney; the term's origin and the dictionary's own definition were not confirmed; the entry is described generically as a rebellious reaction rooted in neurotic conflict."
 ---
 
 # Neurotic Rebelliousness

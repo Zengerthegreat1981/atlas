@@ -17,7 +17,7 @@ related:
 gaps:
 - "The use of the label in clinical literature was not verified."
 - "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "Only general phobia-list and health-information pages mention the term (for example DoveMed and Wikipedia's oikophobia article, which lists it as fear of returning home); no clinical research source was found."
 ---
 
 # Nostophobia

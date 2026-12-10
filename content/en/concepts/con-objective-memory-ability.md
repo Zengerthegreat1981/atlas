@@ -13,7 +13,7 @@ related:
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "con-memory-retrieval", title: "Memory Retrieval", type: "مفهوم"
 gaps:
-- "No recognised standard construct with this exact name was confirmed"
+- "No recognised standard construct with this exact name was confirmed; the objective versus subjective memory distinction itself is documented (for example Park et al., 2019, BMC Geriatrics)"
 - "the term is described generically"
 - "its origin and exact definition in the source book are unclear"
 ---

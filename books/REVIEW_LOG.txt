@@ -88,3 +88,17 @@ con-need-for-being-loved: kept-unverified
 con-need-for-freedom: kept-unverified
 con-need-for-growth: kept-unverified
 con-need-for-security: kept-unverified
+dis-obsessional-impulse: corrected
+con-obsessional-type: kept-unverified
+dis-old-maids-insanity: kept-unverified
+con-omega-sign: corrected
+con-negative-abnormalities: kept-unverified
+con-net-compulsions: corrected
+dis-neuropsychopathy: kept-unverified
+con-neurotic-rebelliousness: kept-unverified
+dis-nihilistic-paranoia: kept-unverified
+dis-nostophobia: kept-unverified
+con-objective-memory-ability: kept-unverified
+con-interrelation-diagnosis: kept-unverified
+con-invalidating-thoughts: kept-unverified
+con-hypnonarcosis: corrected

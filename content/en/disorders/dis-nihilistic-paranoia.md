@@ -15,7 +15,7 @@ related:
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-delusion-of-passivity", title: "Delusion Of Passivity", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The link with nihilistic delusions and Cotard's syndrome was not verified and the origin of this exact label was not confirmed."
+- "The exact label \"nihilistic paranoia\" was not found in a web search; only the related Cotard's delusion (Jules Cotard, 1880, delusion of negation) is documented, so the link is inferred."
 - "No current diagnostic category uses this name."
 ---
 

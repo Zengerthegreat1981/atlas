@@ -14,7 +14,7 @@ related:
 - id: "con-maladaptive-behavior", title: "Maladaptive Behavior", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 gaps:
-- "The origin and standard English wording of this term are unclear; it is described generically from the introductory text it came from."
+- "The origin and standard English wording of this term are unclear; a web search found no established term, only general criteria of abnormality in which abnormal does not necessarily mean negative."
 - "The sense in which the source uses the term (deviation below the norm) was inferred, not confirmed."
 ---
 
