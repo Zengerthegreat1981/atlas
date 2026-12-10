@@ -21,7 +21,7 @@ related:
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 - id: "ins-neo-pi-r", title: "The Revised NEO Personality Inventory", type: "أداة قياس"
 gaps:
-- "The item count, subscale list and publisher were stated from general knowledge and not confirmed."
+- "The 1997 Multi-Health Systems manual, the 133 items, 5-point scale, five composites and 15 subscales, and the 2006 Psicothema article (18 suppl., 13-25) were confirmed from public sources."
 - "Reliability and validity figures were not reviewed."
 - "The Egyptian study of marital adjustment cited in the source book was not read."
 ---

@@ -288,3 +288,13 @@ con-authoritarian-leadership: kept-unverified
 con-autogynephilia: kept-unverified
 ins-attitude-toward-learning-mathematics-scale: kept-unverified
 ins-attitudes-toward-self-others-questionnaire: corrected
+ins-automatic-self-judgments-questionnaire: kept-unverified
+con-avoidance-oriented-coping: corrected
+con-awase-style: kept-unverified
+con-away-state: kept-unverified
+ins-baby-tests: kept-unverified
+ins-backward-digit-span: kept-unverified
+ins-ball-and-field-test: corrected
+ins-bar-on-emotional-quotient-inventory: kept-unverified
+dis-barophobia: kept-unverified
+con-bartholomew-and-horowitz-four-category-model-of-adult-attachment: kept-unverified

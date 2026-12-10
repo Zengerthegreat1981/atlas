@@ -20,6 +20,7 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
+- "A public search found no published scale under this exact name; the closest verified instrument is the Automatic Thoughts Questionnaire (Hollon & Kendall, 1980, Cognitive Therapy and Research 4(4), 383-395), whose citation was confirmed."
 - "Whether the questionnaire is a named published scale or a form given in a treatment manual was not resolved."
 - "Item content and any scoring method were not confirmed."
 - "Psychometric evidence was not reviewed."

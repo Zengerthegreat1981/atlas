@@ -20,14 +20,14 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
-- "The edition and age level at which the item appears were not confirmed."
+- "Terman's authorship of the item as a test of practical judgment, and that systematic searches were not found before about age eight, were confirmed from Buhler (1938) and Terman's guide; the exact edition, scoring criteria and the lost-ball drawing procedure were not confirmed."
 - "Scoring criteria were not opened."
 - "Whether the task is still used was not checked."
 ---
 
 # Ball-And-Field Test
 
-The ball-and-field test is a task from the Binet tradition of intelligence testing, in which the child is told that a ball has been lost in a field and is asked to show how they would search for it. It tests planning and the ability to organize a systematic search, not memory for facts. The English-Arabic dictionary of the source book lists it as a test.
+The ball-and-field test is a task from the Binet tradition of intelligence testing, attributed in the literature to Lewis Terman's Stanford revision of the Binet-Simon scale, in which the child is told that a ball has been lost in a field and is asked to show how they would search for it. It tests planning and the ability to organize a systematic search, not memory for facts. The English-Arabic dictionary of the source book lists it as a test.
 
 ## Task Description
 

@@ -11,7 +11,8 @@ crumb: "Psychology ← Concepts ← Awase Style"
 edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Public sources confirm Nisbett's East-West contrast and a Japanese awase (harmonious, fitting-in) style, but the exact wording and the negotiation emphasis here could not be checked against the book text; the Arabic translation citation was not checked."
 ---
 
 # Awase Style

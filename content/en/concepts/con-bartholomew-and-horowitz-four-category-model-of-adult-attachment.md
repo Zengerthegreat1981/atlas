@@ -14,7 +14,8 @@ related:
 - id: "con-attachment-anxiety", title: "Attachment Anxiety", type: "مفهوم"
 - id: "con-attachment-avoidance", title: "Attachment Avoidance", type: "مفهوم"
 - id: "con-secure-attachment", title: "Secure Attachment", type: "مفهوم"
-gaps: []
+gaps:
+- "The 1991 JPSP citation (61(2), 226-244) and the self-image by other-image four-pattern definition were confirmed from PubMed; the Bowlby reference lacks a year and the Arabic journal citation was not checked."
 ---
 
 # Bartholomew and Horowitz Four-Category Model of Adult Attachment

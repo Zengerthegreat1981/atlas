@@ -22,7 +22,7 @@ related:
 - id: "con-observation", title: "Observation", type: "مفهوم"
 gaps:
 - "No single test is meant; this entry covers a category."
-- "Individual test manuals were not opened."
+- "Individual test manuals were not opened; public literature confirmed that Bayley scores have modest, age-dependent prediction of later IQ, but Gesell and Binet-related claims were not separately sourced."
 - "Current best-practice recommendations were not reviewed."
 ---
 

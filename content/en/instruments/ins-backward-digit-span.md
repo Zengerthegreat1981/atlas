@@ -22,6 +22,7 @@ related:
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
+- "The general procedure (start at two digits, two trials per length, about one digit per second, stop after failing both trials) was confirmed from public protocols; versions differ by edition."
 - "Norms and published reliability figures were not reviewed."
 - "The version used in the cognitive function unit text of the source book was not identified."
 - "Debate on how much it measures working memory versus attention was not summarized."

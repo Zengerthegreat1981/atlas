@@ -15,6 +15,7 @@ related:
 - id: "con-fear", title: "Fear", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
+- "Public sources (for example Cleveland Clinic) confirm the label as fear of gravity, from Greek baros (weight, pressure); the DSM-5-TR and other textbook entries were not opened."
 - "Definitions vary between lists, and the meaning given here follows only the Atlas source gloss."
 - "The origin of the term was not traced to a specific author."
 ---

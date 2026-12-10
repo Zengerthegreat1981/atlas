@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Public sources confirm Rock's away (threat) and toward (reward) framing and the five SCARF domains; the exact term 'away state' and the page citation in the Arabic translation were not checked against the book."
 ---
 
 # Away State

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
-gaps: []
+gaps:
+- "The Endler and Parker (1990) citation, the three styles and the distraction and social diversion subtypes were confirmed from public sources; the Lazarus and Folkman reference lacks year and the Arabic source-book citation was not checked."
 ---
 
 # Avoidance-Oriented Coping
@@ -21,7 +22,7 @@ Avoidance-oriented coping is a way of dealing with stress in which a person turn
 
 ## Origins
 
-Research on stress and coping, notably by Richard Lazarus and Susan Folkman, distinguished problem-focused from emotion-focused coping. Later researchers, among them Endler and Parker, proposed three styles in the Coping Inventory for Stressful Situations: task-oriented, emotion-oriented and avoidance-oriented. The Arabic study of life stress and psychological adjustment cited for this entry refers to this style.
+Research on stress and coping, notably by Richard Lazarus and Susan Folkman, distinguished problem-focused from emotion-focused coping. Later researchers, among them Endler and Parker, proposed three coping styles, assessed in the Multidimensional Coping Inventory (Endler and Parker, 1990) and later the Coping Inventory for Stressful Situations: task-oriented, emotion-oriented and avoidance-oriented. The Arabic study of life stress and psychological adjustment cited for this entry refers to this style.
 
 ## Core Idea
 
