@@ -14,8 +14,8 @@ related:
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-risk-assessment-dangerousness", title: "Risk Assessment of Dangerousness", type: "مفهوم"
 gaps:
-- "The typology is summarised from the widely cited clinical work of A. Nicholas Groth; later research has questioned how well offender types hold up, and this entry does not review that literature in detail."
-- "The Arabic source is a child and adolescent psychology text; its wording was not compared with the English original."
+- "The Arabic source book (سيكولوجية الطفولة والمراهقة _ الاسرة و دورها فى حل مشكلات الطفل, p. 243) and the full texts of Groth (1979) and Knight and Prentky (1990) were not directly examined."
+- "Later research has questioned how well offender types hold up, and this entry does not review that literature in detail."
 ---
 
 # Power Rape

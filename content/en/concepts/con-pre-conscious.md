@@ -15,6 +15,7 @@ related:
 - id: "con-unconscious", title: "Unconscious", type: "مفهوم"
 - id: "con-repression", title: "Repression", type: "مفهوم"
 gaps:
+- "The Arabic source book (قاموس مصطلحات علم النفس, p. 125) and the full texts of Freud (1900, 1915) and Laplanche and Pontalis (1973) were not directly examined."
 - "Cognitive psychology uses other terms, such as long-term memory and implicit processing, for related phenomena; the comparison is made in general terms only."
 ---
 

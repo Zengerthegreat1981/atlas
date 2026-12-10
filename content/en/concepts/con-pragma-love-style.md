@@ -15,7 +15,7 @@ related:
 - id: "con-attachment-love", title: "Attachment Love", type: "مفهوم"
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 gaps:
-- "The Arabic source is an untitled scanned document; its wording and context were not compared with the English literature."
+- "The Arabic source (an untitled scanned document, p. 7) and the full texts of Lee (1973, 1977) and Hendrick and Hendrick (1986) were not directly examined."
 ---
 
 # Pragma Love Style
@@ -40,7 +40,7 @@ Some writers argue that the word pragmatic is partly a value judgment, and that 
 
 ## Sources
 
-- Lee, J. A. (1973). The Colors of Love: An Exploration of the Ways of Loving. New Press.
+- Lee, J. A. (1973). Colours of Love: An Exploration of the Ways of Loving. New Press.
 - Lee, J. A. (1977). A typology of styles of loving. Personality and Social Psychology Bulletin, 3(2), 173-182.
 - Hendrick, C., & Hendrick, S. (1986). A theory and method of love. Journal of Personality and Social Psychology, 50(2), 392-402.
 - Term source in the Atlas book collection: 2025__Arabic__CamScanner scanned document (dated 16-02-2024), p. 7.

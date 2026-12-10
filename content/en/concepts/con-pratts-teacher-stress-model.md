@@ -15,17 +15,17 @@ related:
 - id: "con-occupational-adjustment", title: "Occupational Adjustment", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 gaps:
-- "The model could not be matched to a specific publication by an author named Pratt. The entry describes the general transactional approach to teacher stress and says so."
-- "The source is an Arabic document whose title could not be recovered from the file name, so its exact presentation of the model is not reproduced."
+- "The Arabic source document (a Generic 5 Arabic document on teachers, p. 9) was not examined, so it is unconfirmed whether its presentation comes directly from John Pratt (1978) or a secondary summary."
+- "The full texts of Pratt (1978), Kyriacou and Sutcliffe (1978, 1979), Kyriacou (2001), and Lazarus and Folkman (1984) were not directly examined."
 ---
 
 # Pratt's Teacher Stress Model
 
-The Arabic source lists a model of teacher stress attributed to a person named Pratt, in a chapter on the pressures of the teaching profession. Because the original work could not be identified with confidence, this entry explains the kind of model it refers to: an account in which stress arises from the relationship between the demands of teaching and the teacher's resources for coping with them, and in which the outcome depends on how the teacher appraises the situation.
+The Arabic source lists a model of teacher stress attributed to Pratt in a chapter on the pressures of the teaching profession. In the English-language literature, John Pratt (1978) published an early empirical study of perceived stress among primary school teachers using a 43-item Teacher-Event Stress Inventory and Goldberg's General Health Questionnaire, linking work stressors and student socioeconomic background to ill-health, alongside broader transactional models developed by Kyriacou and Sutcliffe (1978) and Richard Lazarus. Because the Arabic source text was not examined directly, this entry outlines both Pratt's (1978) findings and the transactional teacher-stress framework in which stress arises from the relationship between teaching demands, teacher appraisal, and coping resources.
 
 ## Background
 
-Research on teacher stress expanded in the 1970s, as writers noted high levels of tension, absence and leaving among teachers. Early studies by Kyriacou and Sutcliffe defined teacher stress as a response of negative affect, such as anger or depression, accompanied by physiological change, resulting from aspects of the teacher's work and mediated by the perception that these demands threaten the teacher's well-being. Models of this type draw on the broader transactional approach to stress associated with Richard Lazarus.
+Research on teacher stress expanded in the 1970s, as writers noted high levels of tension, absence and leaving among teachers. John Pratt's 1978 study of English primary school teachers investigated perceived stress across five problem areas—general inability to cope with teaching problems, non-cooperative children, aggressive children, concern for children's learning, and staff relationships—and reported links with economic deprivation in pupils' home backgrounds and with ill-health. In the same period, Chris Kyriacou and John Sutcliffe (1978, 1979) formulated a model of teacher stress as a negative emotional response, such as anger or depression, mediated by the perception that work demands threaten the teacher's well-being, drawing on the transactional stress approach associated with Richard Lazarus.
 
 ## Typical Components
 
@@ -41,7 +41,9 @@ Models of this type are broad and difficult to test as a whole, and research ten
 
 ## Sources
 
-- Kyriacou, C., & Sutcliffe, J. (1978). Teacher stress and satisfaction. Educational Research, 21(2), 89-96.
+- Pratt, J. (1978). Perceived stress among teachers: The effects of age and background of children taught. Educational Review, 30(1), 3-14.
+- Kyriacou, C., & Sutcliffe, J. (1978). A model of teacher stress. Educational Studies, 4(1), 1-6.
+- Kyriacou, C., & Sutcliffe, J. (1979). Teacher stress and satisfaction. Educational Research, 21(2), 89-96.
 - Kyriacou, C. (2001). Teacher stress: Directions for future research. Educational Review, 53(1), 27-35.
 - Lazarus, R. S., & Folkman, S. (1984). Stress, Appraisal, and Coping. Springer.
 - Term source in the Atlas book collection: a Generic 5 Arabic document on teachers, p. 9.

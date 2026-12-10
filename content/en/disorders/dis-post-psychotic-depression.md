@@ -15,13 +15,13 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-prolonged-grief", title: "Prolonged Grief Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The criteria set in which this label appeared (DSM-IV research appendix versus ICD-10 post-schizophrenic depression) were not confirmed in a source page."
-- "Estimates of how often it occurs were omitted."
+- "The Arabic source book (ما هو الفصام؟, p. 1) and the full texts of DSM-5-TR and Kaplan and Sadock were not directly examined."
+- "Estimates of how often the condition occurs were omitted."
 ---
 
 # Post-Psychotic Depression
 
-Post-psychotic depression is a term for a depressive episode that develops in the aftermath of an acute psychotic episode, most often in schizophrenia, once the psychotic symptoms have largely settled. A closely related label, post-schizophrenic depression, appears in ICD-10, and an equivalent research category was proposed in DSM-IV. The topic is clinically important because low mood after psychosis is common, is linked in the literature with a higher risk of relapse and of suicide, and can be mistaken for the negative symptoms of schizophrenia.
+Post-psychotic depression is a term for a depressive episode that develops in the aftermath of an acute psychotic episode, most often in schizophrenia, once the psychotic symptoms have largely settled. A closely related label, post-schizophrenic depression (F20.4), appears in ICD-10, and a corresponding research category, postpsychotic depressive disorder of schizophrenia, was proposed in DSM-IV. The topic is clinically important because low mood after psychosis is common, is linked in the literature with a higher risk of relapse and of suicide, and can be mistaken for the negative symptoms of schizophrenia.
 
 ## Definition
 

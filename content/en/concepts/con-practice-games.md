@@ -15,6 +15,7 @@ related:
 - id: "tec-play-therapy", title: "Play Therapy", type: "تقنية/تدخل علاجي"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 gaps:
+- "The Arabic source book (علم النفس اللعب, p. 366) and the full texts of Piaget (1951) and Piaget and Inhelder (1969) were not directly examined."
 - "The term is used here in Piaget's sense; other authors use practice play or exercise play with slightly different boundaries."
 ---
 

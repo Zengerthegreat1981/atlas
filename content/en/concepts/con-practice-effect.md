@@ -15,6 +15,7 @@ related:
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 gaps:
+- "The Arabic dictionary entry (قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 385) and the full texts of Calamia et al. (2012) and Anastasi and Urbina (1997) were not directly examined."
 - "The size of practice effects depends on the test, the retest interval and the sample, so no typical value is given."
 ---
 

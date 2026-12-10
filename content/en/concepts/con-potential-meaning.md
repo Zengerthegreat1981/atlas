@@ -15,8 +15,8 @@ related:
 - id: "con-meaning", title: "Meaning", type: "مفهوم"
 - id: "tec-meaning-centered-psychotherapy", title: "Meaning-Centered Psychotherapy", type: "تقنية/تدخل علاجي"
 gaps:
-- "The Arabic source is a counselling text on existential, meaning-based therapy; its exact wording was not compared with the English originals."
-- "The relation between potential meaning and the 'meaning of the moment' is summarised from general accounts of logotherapy."
+- "The Arabic source book (نظرية الإرشاد والعلاج النفسي الوجودي بالمعنى - مقاربة نفسية إرشادية, p. 7) and the full texts of Frankl's books were not directly examined."
+- "The relation between potential meaning and the 'meaning of the moment' is summarised from open accounts of logotherapy."
 ---
 
 # Potential Meaning
@@ -41,6 +41,6 @@ Critics argue that the idea is hard to test, that it assumes an objective realm 
 
 ## Sources
 
-- Frankl, V. E. (1959). Man's Search for Meaning. Beacon Press.
+- Frankl, V. E. (1959). Man's Search for Meaning. Beacon Press. (Original German work published 1946; first English edition published 1959 as From Death-Camp to Existentialism.)
 - Frankl, V. E. (1969). The Will to Meaning: Foundations and Applications of Logotherapy. World Publishing.
 - Term source in the Atlas book collection: نظرية الإرشاد والعلاج النفسي الوجودي بالمعنى - مقاربة نفسية إرشادية, p. 7.

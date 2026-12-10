@@ -14,13 +14,13 @@ related:
 - id: "con-risk-assessment-dangerousness", title: "Risk Assessment of Dangerousness", type: "مفهوم"
 - id: "con-brain-damage-behavior", title: "Brain Damage and Behavior", type: "مفهوم"
 gaps:
-- "The Arabic source page appears in a treatment manual for social anxiety, and the context in which the term was used there was not established."
-- "The entry therefore describes the general medical and psychiatric meaning and does not rely on the source's wording."
+- "The Arabic source page (دليل الممارسة لعلاج القلق الاجتماعي, p. 20) was not examined, and the context in which the term was used there was not established."
+- "The full text of Shneidman (1981) was not directly examined."
 ---
 
 # Post-Mortem Examination
 
-A post-mortem examination, also called an autopsy or necropsy, is the medical examination of a body after death. Its main purposes are to establish the cause and manner of death, to study disease, and to add to medical knowledge. In psychiatry and the behavioural sciences the term appears in several settings, from brain studies of people who had psychiatric illness to the reconstruction of a person's state of mind before a suicide.
+A post-mortem examination, also called an autopsy (or, generally for non-human animals, a necropsy), is the medical examination of a body after death. Its main purposes are to establish the cause and manner of death, to study disease, and to add to medical knowledge. In psychiatry and the behavioural sciences the term appears in several settings, from brain studies of people who had psychiatric illness to the reconstruction of a person's state of mind before a suicide.
 
 ## Meaning and Types
 
@@ -30,7 +30,7 @@ Pathologists distinguish forensic autopsies, carried out when a death is sudden,
 
 Psychiatric research has used post-mortem brain tissue to study conditions such as dementia, schizophrenia and mood disorders, comparing tissue from affected people with that from people without the condition. Such studies are limited by factors that are hard to control, including the length of illness, medication taken before death, cause of death and the time between death and preservation of tissue. In dementia, post-mortem findings have long been the way a clinical diagnosis was finally confirmed or revised.
 
-A related procedure is the psychological autopsy, which is not a physical examination. It is a structured review of the life of a person who died, usually by suspected suicide, using records and interviews with family, friends and clinicians. Edwin Shneidman is widely credited with developing it in the mid twentieth century, and it is used to clarify the manner of death and to identify risk factors that could guide prevention.
+A related procedure is the psychological autopsy, which is not a physical examination. It is a structured review of the life of a person who died, usually by suspected suicide, using records and interviews with family, friends and clinicians. Edwin Shneidman and Norman Farberow are credited with developing it in the 1950s at the Los Angeles Suicide Prevention Center, and it is used to clarify the manner of death and to identify risk factors that could guide prevention.
 
 ## Ethical and Practical Issues
 
@@ -43,5 +43,5 @@ An autopsy cannot show every mental state or illness, since many psychiatric dis
 ## Sources
 
 - Shneidman, E. S. (1981). The psychological autopsy. Suicide and Life-Threatening Behavior, 11(4), 325-340.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: دليل الممارسة لعلاج القلق الاجتماعي (Jean Goh, Louis Chaloult, Thanh-Lan Ngo), p. 20.

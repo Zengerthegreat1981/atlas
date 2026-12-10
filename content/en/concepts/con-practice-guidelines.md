@@ -15,6 +15,7 @@ related:
 - id: "con-clinical-psychologist", title: "Clinical Psychologist", type: "مفهوم"
 - id: "classification-dsm-5-tr", title: "DSM-5-TR", type: "نظام تصنيف تشخيصي"
 gaps:
+- "The Arabic source book (علم النفس الاكلينيكي د. تيموثي, p. 527) and the full texts of Institute of Medicine (2011) and Sackett et al. (1996) were not directly examined."
 - "Guidelines differ by country and professional body, and no single set is described here."
 ---
 
