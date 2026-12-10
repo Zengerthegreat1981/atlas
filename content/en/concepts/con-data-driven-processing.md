@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source is an Arabic cognitive psychology volume; its exact wording and examples were not checked."
 - "The term is used here in its general cognitive-science sense and is not attributed to a single author."
+- "Checked in 2026: the equivalence of data-driven and bottom-up processing was confirmed from the InMind glossary (fetched), and the Roediger (1990) citation (Am Psychol 45, 1043-1056) from a search listing. The Eysenck and Keane edition, the APA and Penguin entries and the Arabic source were not opened."
 ---
 
 # Data-Driven Processing

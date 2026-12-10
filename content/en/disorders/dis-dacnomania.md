@@ -16,7 +16,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The sense of the term varies between dictionaries."
-- "No source page was opened."
+- "Checked in 2026: Wiktionary (Italian entry) gives the Greek root dáknō, to bite, and the sense of a compulsive urge to bite people; a word list (Phrontistery) gives obsession with killing. The kill sense is therefore a lexicographic gloss that the Greek root does not support. The Arabic source, Berrios and Kaplan citations were not opened."
 ---
 
 # Dacnomania
@@ -25,7 +25,7 @@ Dacnomania is an old term for an obsessive impulse to kill, or in some usages a 
 
 ## Meaning of the Term
 
-The word is made from a Greek root associated with biting, plus mania. Different dictionaries have given the sense as a mania to kill or as an impulse to bite, and the Atlas source gives the former. The first use of the word was not traced, and it should be read as a relic of older naming habits for mental symptoms.
+The word is made from the Greek verb dáknō, to bite, plus mania. Different dictionaries have given the sense as a mania to kill or as an impulse to bite, and the Atlas source gives the former. The first use of the word was not traced, and it should be read as a relic of older naming habits for mental symptoms.
 
 ## Modern Perspective
 

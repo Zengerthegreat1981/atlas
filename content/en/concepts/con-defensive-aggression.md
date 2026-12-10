@@ -14,7 +14,7 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
 - "The source is an Arabic translation of Erich Fromm's work on human destructiveness; the page follows its general distinction and was not checked against the text."
-- "Fromm's classification is one of several in the literature, and the details of how he divides forms of aggression were not verified."
+- "Checked in 2026: the benign (defensive) versus malignant distinction and the 1973 Holt, Rinehart and Winston publication were confirmed from a Time review (fetched) and library records in search results; the page's further details of Fromm's scheme, the Anderson and Bushman citation and the Arabic source page were not checked."
 ---
 
 # Defensive Aggression

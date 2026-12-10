@@ -20,14 +20,14 @@ related:
 - id: "con-bipolar-spectrum", title: "Bipolar Spectrum Disorders", type: "مفهوم"
 - id: "con-mood-stabilizers", title: "Mood Stabilizers & Lithium", type: "مفهوم"
 gaps:
-- "The author, items and year of the scale were not confirmed."
+- "The author, items and year of the scale were not confirmed. A web search (2026) found no standalone published instrument with this name; it may be a label from the Arabic source. The related TEMPS-A cyclothymic subscale exists but was not shown to be the same thing."
 - "Psychometric properties were not reviewed."
 - "Its relation to other cyclothymia questionnaires was not checked."
 ---
 
 # Cycloid Disposition Scale
 
-The Cycloid Disposition Scale, in the Arabic title a scale of readiness for mood swings, is a questionnaire intended to measure a tendency toward alternating moods between elevation and low spirits. The term is listed in a physiological psychology reference, and its details were not confirmed. This page describes the underlying idea in general terms.
+The Cycloid Disposition Scale, in the Arabic title a scale of readiness for mood swings, is a questionnaire intended to measure a tendency toward alternating moods between elevation and low spirits. The term is listed in a physiological psychology reference, and its details were not confirmed. A public search found no standalone instrument under this exact name; the closest published measures are built on the same Kretschmer idea, notably the cyclothymic scale of the TEMPS-A affective temperament questionnaire (Akiskal and colleagues). This page describes the underlying idea in general terms.
 
 ## Concept
 

@@ -15,7 +15,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
 - "The source listing is an MMPI-2 document; the exact link between the term and any MMPI scale was not checked."
-- "The idea is traditionally associated with Ernst Kretschmer's work on temperament and body build, but this attribution and its details were not confirmed here."
+- "The attribution to Ernst Kretschmer (Körperbau und Charakter, 1921; English translation Physique and Character, 1925) was confirmed from public sources; the Akiskal 2007 citation was confirmed only from a search listing, and the Arabic/MMPI-2 source page was not checked."
 ---
 
 # Cycloid Temperament
@@ -24,7 +24,7 @@ Cycloid temperament is a traditional psychiatric term for a personality disposit
 
 ## Origins
 
-Early twentieth century European psychiatry described personality types that seemed to lie on a continuum with major mental illnesses. Cycloid or cyclothymic temperament was placed on the side of mood disorders, and its counterpart on the side of schizophrenia was called schizoid. Writers such as Ernst Kretschmer are commonly credited with developing this typology, which also tied temperament to physique; later research did not support the body-build claims.
+Early twentieth century European psychiatry described personality types that seemed to lie on a continuum with major mental illnesses. Cycloid or cyclothymic temperament was placed on the side of mood disorders, and its counterpart on the side of schizophrenia was called schizoid. Ernst Kretschmer is credited with developing this typology in his book Körperbau und Charakter (1921; English translation Physique and Character, 1925), which also tied temperament to physique; later research did not support the body-build claims.
 
 ## Features
 

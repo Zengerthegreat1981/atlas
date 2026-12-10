@@ -20,14 +20,14 @@ related:
 - id: "con-bipolar-spectrum", title: "Bipolar Spectrum Disorders", type: "مفهوم"
 - id: "ins-cycloid-disposition-scale", title: "Cycloid Disposition Scale", type: "أداة قياس"
 gaps:
-- "The scale's author, items, norms and date were not verified."
+- "The scale's author, items, norms and date were not verified. A web search (2026) found no standalone published instrument with this name; it may be a label from the Arabic source. The related TEMPS-A cyclothymic subscale exists but was not shown to be the same thing."
 - "Whether it forms part of an MMPI-2 scoring set was not determined."
 - "Reliability and validity evidence was not reviewed."
 ---
 
 # Cycloid Temperament Scale
 
-The Cycloid Temperament Scale, named in the Arabic text as a mood-fluctuation test, belongs to the family of personality scales that describe a tendency toward alternating cheerful and downcast states. It is listed in a text covering the MMPI-2 and MMPI-2-RF, but the exact scale and its authorship were not confirmed.
+The Cycloid Temperament Scale, named in the Arabic text as a mood-fluctuation test, belongs to the family of personality scales that describe a tendency toward alternating cheerful and downcast states. It is listed in a text covering the MMPI-2 and MMPI-2-RF, but the exact scale and its authorship were not confirmed. A public search found no standalone instrument under this exact name; the closest published measures are built on the same Kretschmer idea, notably the cyclothymic scale of the TEMPS-A affective temperament questionnaire (Akiskal and colleagues).
 
 ## Idea
 

@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is an Arabic psychometrics text; the entry may refer to a scale label in a test, which was not checked."
 - "No originator is named; the term is described in general psychological language."
+- "Checked in 2026: the Millon Clinical Multiaxial Inventory has a modifying index called Debasement (Scale Z) that reflects an unfavourable self-presentation (Wikipedia MCMI page fetched); this is probably the test sense of the term. The Beck 1979, Anastasi and Urbina, and Arabic source citations were not opened."
 ---
 
 # Debasement
@@ -27,7 +28,7 @@ The self-directed sense covers feelings of worthlessness, self-criticism and the
 
 ## In Assessment
 
-In personality and self-report inventories, some scales and indices measure self-depreciation or self-degradation as a feature of depression, low self-concept or exaggerated symptom reporting. Interpretation depends on the particular instrument and on comparison with norms, and an elevated indicator does not by itself establish a disorder.
+In the Millon Clinical Multiaxial Inventory, Debasement is one of three modifying indices (with Disclosure and Desirability) and reflects a tendency to present oneself unfavourably. More generally, in personality and self-report inventories, some scales and indices measure self-depreciation or self-degradation as a feature of depression, low self-concept or exaggerated symptom reporting. Interpretation depends on the particular instrument and on comparison with norms, and an elevated indicator does not by itself establish a disorder.
 
 ## Clinical Relevance
 

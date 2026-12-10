@@ -14,6 +14,7 @@ related:
 gaps:
 - "The source is an Arabic translation of a general psychiatry text; its exact wording was not checked."
 - "The term has been used differently across eras; this page gives the general usage and does not trace its first appearance."
+- "Checked in 2026: the history section (Kraepelin expecting deterioration, later acknowledging a residual defect and partial recovery; Bleuler in 1908 describing remission with residual defect) matches the Wikipedia Dementia praecox page (fetched); the Harrow, Jobe and Faull 2012 citation was confirmed from a search listing. Textbook and Arabic sources were not opened."
 ---
 
 # Defect State

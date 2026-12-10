@@ -16,9 +16,9 @@ related:
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact date and work in which the term first appears were not confirmed here."
+- "The 1894 and 1896 Freud papers were confirmed from the Project Gutenberg Collected Papers vol. I (fetched; the 1894 paper opens by treating acquired hysteria, many phobias and obsessions); whether 1894 is the very first use was not checked."
 - "Its use by authors other than Freud was not checked."
-- "No source page was opened."
+- "The Laplanche and Pontalis, APA, Kaplan and Arabic source citations were not opened."
 ---
 
 # Defence Neuropsychosis
@@ -27,7 +27,7 @@ Defence neuropsychosis is an early psychoanalytic term for a group of mental dis
 
 ## Origins
 
-Freud used the expression in the mid-1890s in his early papers on the neuroses, where defence meant the effort to keep a distressing representation out of consciousness. The same idea later developed into the broader theory of repression and the defence mechanisms. Laplanche and Pontalis discuss the term in their psychoanalytic dictionary; the exact publication details used by the source book were not checked here.
+Freud used the expression in his paper "The Neuro-Psychoses of Defence" (1894) and in "Further Remarks on the Neuro-Psychoses of Defence" (1896), early papers on the neuroses, where defence meant the effort to keep a distressing representation out of consciousness. The same idea later developed into the broader theory of repression and the defence mechanisms. Laplanche and Pontalis discuss the term in their psychoanalytic dictionary; the exact publication details used by the source book were not checked here.
 
 ## Core Idea
 
