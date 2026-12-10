@@ -23,7 +23,7 @@ The law of recency is a principle of association and learning that states that t
 
 ## Origins
 
-Recency is included in extended lists of the laws of association, alongside frequency, contiguity and similarity, which grew out of the associationist tradition. Early behaviourist writers, among them John B. Watson, and some learning theorists treated frequency and recency as the two main factors that determine which response a person gives in a situation, so that the response made last, or most often, is the one likely to recur. Accounts differ about who first named it as a law, so the principle is not attributed here to one person.
+Recency is included in extended lists of the laws of association, alongside frequency, contiguity and similarity, which grew out of the associationist tradition. Thomas Brown listed recency, together with frequency, among his secondary laws of association, and some later learning theorists treated frequency and recency as main factors that determine which response is given in a situation, so that the response made last, or most often, is the one likely to recur. Accounts differ about who first named it as a law, so the principle is not attributed here to one person.
 
 ## Core Idea
 

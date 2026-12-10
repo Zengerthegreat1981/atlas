@@ -14,6 +14,8 @@ related:
 - id: "con-burnout-stagnation-stage", title: "Burnout Stagnation Stage", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
+- "The 1981 Maslach and Jackson citation, the three dimensions and the reversed scoring were confirmed from secondary pages; the 2001 Annual Review entry, the later rename to professional efficacy and the criticism section were not opened."
+- "The Arabic source book citation could not be checked."
 - "Cut-off scores for the burnout scales are not given."
 ---
 

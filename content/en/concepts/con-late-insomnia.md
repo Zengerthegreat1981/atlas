@@ -14,6 +14,7 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
+- "The DSM insomnia criteria (three nights a week, three months) and the association of early waking with depression were confirmed in search results only; Morin 1993 and the Arabic source book citation were not opened."
 - "Exact figures on frequency are not given."
 ---
 

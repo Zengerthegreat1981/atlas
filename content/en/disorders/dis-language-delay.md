@@ -15,8 +15,9 @@ related:
 - id: "dis-expressive-language-disability", title: "Expressive Language Disability", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
+- "The CATALISE-2 citation, its remarks on late talkers and its stance on the term language delay were confirmed from the open full text."
+- "DSM-5-TR and Kaplan and Sadock details were not opened, and the Arabic source book citation could not be checked."
 - "Prevalence and outcome figures were deliberately not stated."
-- "No source page was opened."
 ---
 
 # Language Delay
@@ -26,6 +27,8 @@ Language delay is a slower than expected development of language in a child who 
 ## Definition
 
 A child is said to have a language delay when vocabulary, sentence formation or comprehension fall well below what is expected for age. A common clinical marker is the late talker, a toddler with a small expressive vocabulary at about two years but with otherwise normal development. Because many late talkers catch up, clinicians weigh risk factors to decide who needs further assessment.
+
+The CATALISE consensus study (Bishop and colleagues, 2017) reports that its panel widely rejected the term language delay as confusing and recommends developmental language disorder instead.
 
 ## Possible Causes and Associations
 

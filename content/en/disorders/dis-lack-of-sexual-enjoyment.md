@@ -15,8 +15,8 @@ related:
 - id: "dis-ejaculatio-praecox", title: "Ejaculatio Praecox", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-compulsive-sexual-behaviour", title: "Compulsive Sexual Behaviour", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact ICD-10 wording and coding were stated from memory."
-- "No source page was opened."
+- "ICD-10 code F52.1 (sexual aversion and lack of sexual enjoyment) and its plain-language description were confirmed on a German federal health portal; the WHO manual, DSM-5-TR, ICD-11 and Kaplan and Sadock texts were not opened."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Lack of Sexual Enjoyment

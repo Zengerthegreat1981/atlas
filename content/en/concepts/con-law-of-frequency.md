@@ -23,7 +23,7 @@ The law of frequency is a principle in associationist and learning theory statin
 
 ## Origins
 
-Frequency appears in the classical list of laws of association, which grew out of Aristotle's remarks on memory and was elaborated by British associationist philosophers such as David Hartley and Alexander Bain, who said that repeated experiences strengthen connections. Early twentieth century learning theorists restated it. Edward Thorndike's law of exercise, which proposed that connections strengthen with use and weaken with disuse, is closely related, though he later gave it less weight than the law of effect. Some behaviourist writers, among them John B. Watson, stressed frequency together with recency as the main determinants of habit, a reading that varies among accounts.
+Frequency appears in the classical list of laws of association, which grew out of Aristotle's remarks on memory and was elaborated by British associationist philosophers such as David Hartley and Alexander Bain, who said that repeated experiences strengthen connections. Early twentieth century learning theorists restated it. Edward Thorndike's law of exercise, which proposed that connections strengthen with use and weaken with disuse, is closely related, though he later gave it less weight than the law of effect. Thomas Brown listed frequency and recency among his secondary laws of association, and James Mill gave frequency a central place in learning.
 
 ## Core Idea
 

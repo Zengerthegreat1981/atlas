@@ -15,8 +15,8 @@ related:
 - id: "dis-clonic-stuttering", title: "Clonic Stuttering", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cluttering", title: "Cluttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The coinage of the term was not confirmed."
-- "No source page was opened."
+- "The Greek root lalein and the meaning fear of speaking were confirmed on encyclopedia pages; no formal diagnostic manual listing was found."
+- "The links to stuttering, the dictionary attributions, the Craig and Tran citation and the Arabic source book citation were not confirmed."
 ---
 
 # Lalophobia

@@ -23,7 +23,7 @@ Learned alarm is a concept in the cognitive and behavioural account of panic dis
 
 ## Origins
 
-Barlow described three kinds of alarm in his writing on anxiety and its disorders in the late 1980s. A true alarm is fear in response to real danger. A false alarm is the same fear response occurring when there is no danger, often during stress. A learned alarm is a false alarm that has been associated by conditioning with specific cues, and these can be internal sensations as much as outside situations. The concept builds on research in classical conditioning and on work on interoceptive conditioning.
+Barlow described three kinds of alarm in his writing on anxiety and its disorders; the exact first edition that introduced the terms was not confirmed. A true alarm is fear in response to real danger. A false alarm is the same fear response occurring when there is no danger, often during stress. A learned alarm is a false alarm that has been associated by conditioning with specific cues, and these can be internal sensations as much as outside situations. The concept builds on research in classical conditioning and on work on interoceptive conditioning.
 
 ## Core Idea
 

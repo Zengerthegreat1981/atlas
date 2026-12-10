@@ -14,7 +14,8 @@ related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 gaps:
-- "Debates described here are summarised in general terms; ages for milestones vary among children."
+- "The Chomsky 1959 review citation was confirmed in search results; Skinner 1957, Tomasello 2003 and the Arabic source book citation were not opened."
+- "Developmental milestones follow general textbook sources, and ages vary among children."
 ---
 
 # Language Acquisition

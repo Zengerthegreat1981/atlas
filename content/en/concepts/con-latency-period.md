@@ -14,7 +14,8 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
-- "Ages follow common textbook summaries and vary among sources."
+- "Freud's placement of latency between the phallic and genital stages and Erikson's industry versus inferiority stage were confirmed on an encyclopedia page; the 1905 and 1950 books were not opened."
+- "Ages differ among sources (about 5 to 7 years until puberty), and the Arabic source book citation could not be checked."
 ---
 
 # Latency Period

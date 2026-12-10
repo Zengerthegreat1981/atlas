@@ -13,7 +13,8 @@ related:
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 - id: "con-language-bioprogram-hypothesis", title: "Language Bioprogram Hypothesis", type: "مفهوم"
 gaps:
-- "The list of language properties follows common textbook usage; the source book's exact list is not reproduced."
+- "Hockett's design features including productivity were confirmed from encyclopedia and search pages; the page range of the 1960 article differs between records (88-96 or 88-97)."
+- "Chomsky 1957, the APA Dictionary entry and the Arabic source book citation were not confirmed."
 ---
 
 # Language Productivity

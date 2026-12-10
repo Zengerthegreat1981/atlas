@@ -994,3 +994,32 @@ con-isfp-personality-type: kept-unverified: letters, traits, careers, MBTI criti
 con-istp-personality-type: kept-unverified: general MBTI description confirmed via search; fetch-blocked (MasterClass 403), Arabic source-book citation uncheckable
 con-item-bank: kept-unverified: definition, stored fields, CAT use confirmed (Wikipedia); textbooks and Arabic source-book citation unchecked; gaps updated
 dis-jacksonian-epilepsy: kept-unverified: Jacksonian march, naming after Jackson, ILAE aware/impaired split confirmed (Wikipedia); causes, Todd paralysis, refs and Arabic source-book citation unchecked (medlink/NCBI fetch-blocked); gaps updated
+con-law-of-contrast: kept-unverified: Arabic source citation uncheckable; Aristotle/Hume/Warren confirmed
+con-law-of-developmental-direction: kept-unverified: Arabic source citation uncheckable; Gesell/Berk entries exist, principle wording not in primary text
+con-law-of-frequency: corrected: unsupported Watson claim replaced with Brown/Mill (IEP); Arabic source uncheckable so badge stays
+con-law-of-recency: corrected: unsupported Watson claim replaced with Brown (IEP); Murdock 1962 confirmed; Arabic source uncheckable so badge stays
+con-laws-of-association: kept-unverified: Arabic source citation uncheckable; origins confirmed via IEP/Wikipedia
+con-limerence: corrected: confirmed Tennov attribution and core features; Arabic source-book citation uncheckable
+con-liquid-love: kept-unverified: publisher page fetch-blocked; Arabic source-book citation uncheckable
+con-loaded-items: corrected: confirmed definition and neutral-wording guidance; Arabic source-book citation uncheckable
+con-loading-dose: kept-unverified: pharmacology fetch-blocked; Arabic source-book citation uncheckable
+con-local-norms: kept-unverified: testing source fetch-blocked; Arabic source-book citation uncheckable
+con-location-constancy: kept-unverified: visual-stability source fetch-blocked; Arabic source-book citation uncheckable
+con-lack-of-personal-accomplishment: corrected: gaps updated, Arabic source uncheckable, badge kept
+dis-lack-of-sexual-enjoyment: kept-unverified: F52.1 confirmed via gesund.bund.de, rest unopened, gaps updated
+dis-lack-or-loss-of-sexual-desire: kept-unverified: F52.0 confirmed via gesund.bund.de, rest unopened, gaps updated
+dis-lalophobia: kept-unverified: lalein/fear of speech confirmed, stuttering link and dictionaries unconfirmed
+con-language-acquisition: kept-unverified: Chomsky 1959 confirmed, Arabic source uncheckable
+dis-language-delay: corrected: added CATALISE rejection of term language delay (PMC full text), Arabic source uncheckable
+con-language-productivity: kept-unverified: Hockett productivity confirmed, Arabic source uncheckable; fetch partly blocked
+con-language-regularity: kept-unverified: Pinker 1999 and Saffran 1996 confirmed, Arabic source uncheckable
+con-late-insomnia: kept-unverified: DSM criteria via search only (PMC fetch-blocked), Arabic source uncheckable
+con-latency-period: kept-unverified: latency/Erikson confirmed via Wikipedia, primary books unopened, Arabic source uncheckable
+con-logical-memory: corrected: confirmed Logical Memory assessment format; Arabic source-book citation uncheckable
+con-leadership-climate: kept-unverified: Lewin/Lippitt/White 1939 citation confirmed (pages 269-299 per publisher record); findings wording and Yukl unconfirmed; Arabic source uncheckable
+con-leading-items: kept-unverified: Loftus-Palmer and leading-question law confirmed via Wikipedia; Converse/Presser and Arabic source uncheckable
+con-learned-alarm: corrected: removed unconfirmed late-1980s date for three-alarm model; learned-alarm concept confirmed via secondary sources; Arabic source uncheckable
+con-learned-helplessness-model-of-depression: kept-unverified: 1978 reformulation, Seligman 1975, Maier-Seligman default view confirmed; Arabic source uncheckable
+con-learning-by-contiguity: kept-unverified: Guthrie 1935 contiguity/one-trial confirmed; Hergenhahn and Arabic source uncheckable
+con-logical-thinking: corrected: confirmed Piaget formal-operations account; Arabic source-book citation uncheckable
+con-logical-validity: corrected: confirmed modern content-based validity framework; Arabic source-book citation uncheckable

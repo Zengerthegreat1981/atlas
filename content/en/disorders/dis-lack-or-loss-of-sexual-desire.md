@@ -15,8 +15,8 @@ related:
 - id: "dis-failure-of-genital-response", title: "Failure of Genital Response", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The classification details were stated from memory."
-- "No source page was opened."
+- "ICD-10 code F52.0 (lack or loss of sexual desire) and its plain-language description were confirmed on a German federal health portal; DSM-5-TR and ICD-11 details and the Kaplan and Sadock text were not opened."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Lack or Loss of Sexual Desire

@@ -13,7 +13,8 @@ related:
 - id: "con-language-productivity", title: "Language Productivity", type: "مفهوم"
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 gaps:
-- "The Arabic source's term is rendered here as regularity; the equivalent label in other texts may be rule-governedness or structure."
+- "Pinker 1999 (Basic Books) and its rule versus memory account, and Saffran, Aslin and Newport 1996 (Science 274, 1926-1928), were confirmed from search and encyclopedia pages."
+- "The Arabic source book citation and the APA Dictionary entry could not be checked, and the rendering of the Arabic term is uncertain."
 ---
 
 # Language Regularity
