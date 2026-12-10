@@ -16,6 +16,7 @@ related:
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 gaps:
 - "The Arabic textbook's own definition was not verified."
+- "The Olds and Milner (1954) and Berridge and Robinson (1998) citations were confirmed from web records; the Schultz (1998) citation was not opened."
 - "Brain regions are listed generally and not tied to specific studies."
 ---
 

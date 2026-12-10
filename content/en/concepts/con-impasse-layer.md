@@ -16,6 +16,7 @@ related:
 gaps:
 - "The Arabic source's wording was not read in detail."
 - "Evidence for the layer model is described qualitatively."
+- "Sources name and order the layers differently (some add a cliché layer), so the layer names were not fully confirmed."
 ---
 
 # Impasse Layer

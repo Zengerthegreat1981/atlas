@@ -867,3 +867,26 @@ dis-hypersomnia: kept-unverified: DSM-5 criteria confirmed via psychdb summary; 
 dis-hypertension: kept-unverified: general facts confirmed via Wikipedia; Whelton 2017 guideline exists (EuropePMC, Circulation 138; Hypertension 71(6) page range not directly seen); psych claims and Arabic book unchecked
 con-hyperventilation: kept-unverified: definition, alkalosis, symptoms, causes, panic link confirmed via Wikipedia; Clark 1986 via search; DKA, paper bag, Barlow, Arabic book unchecked
 con-hypnocatharsis: kept-unverified: Studies on Hysteria 1895 confirmed (Wikipedia; APA Dictionary fetch returned no definition); coiner, wartime use, Ellenberger, Arabic dictionary unchecked, badge kept
+con-ideographic-approach: kept-unverified: Windelband, Allport 1937/1962, and Molenaar 2004 confirmed via Wikipedia and Crossref; original Windelband text and Arabic source unchecked, gaps updated
+con-ideomotor-action: kept-unverified: Carpenter 1852 (Wellcome), James 1890 Ch 26 (Yorku), Shin et al 2010 (Crossref), and Chevreul/Carpenter history (Wikipedia) confirmed; Arabic source unchecked, gaps updated
+con-imagery: kept-unverified: Pearson 2015 citation confirmed via PMC; Arabic source-book citation uncheckable, other claims (Galton, Paivio, aphantasia date) not opened
+con-imbecile: kept-unverified: Goddard 1910 moron and Rosa's Law (signed 5 Oct 2010) confirmed via Wikipedia/search; gap updated; Arabic source uncheckable; DSM/ICD/Trent not opened
+con-imitation: kept-unverified: Meltzoff & Moore 1977 Science 198(4312):74-78 confirmed via PubMed search record (PubMed and PDF fetch-blocked); Arabic source uncheckable
+con-immediate-memory: kept-unverified: Miller 1956 Psych Rev 63(2):81-97 and chunking confirmed via Wikipedia (PMC fetch-blocked); Arabic source uncheckable
+con-immediate-reinforcement: kept-unverified: Green & Myerson 2004 Psych Bull 130(5):769-792 and delay discounting confirmed via PMC; Arabic source uncheckable
+dis-idiocy: kept-unverified: mental age <=2y, Rosa's Law 2010, DSM-5 2013, ICD-11 confirmed via opened Wikipedia; AAIDD 2021 and Wolters Kluwer fetch-blocked (search only); Arabic source unchecked, gaps updated
+con-impulsiveness: kept-unverified: BIS-11 cite confirmed; Arabic source book uncheckable (fetch-blocked on PubMed, used Wikipedia)
+con-in-group-feeling: corrected: Robbers Cave dating (run 1954, book 1961); Arabic source uncheckable
+con-in-service-training: kept-unverified: Guskey cite confirmed; Arabic dictionary uncheckable
+con-incentive: kept-unverified: Berridge/Robinson cite confirmed; Arabic dictionary uncheckable
+con-incentive-function: kept-unverified: Olds/Milner confirmed; Arabic textbook uncheckable
+con-incentive-sensitization-theory-of-addiction: kept-unverified: 1993 origin confirmed; Arabic book uncheckable
+con-incidence: kept-unverified: definitions confirmed; Arabic source uncheckable
+con-incompleteness-dimension-ocd: kept-unverified: Summerfeldt model confirmed; Arabic source uncheckable
+con-incongruity-of-affect: kept-unverified: definition confirmed; textbook refs not opened, Arabic source uncheckable
+con-inconsistent-discipline: kept-unverified: Kazdin record confirmed; Patterson cite not opened, Arabic source uncheckable
+con-impaired-limits-schema-domain: corrected: gap updated (Psychology Tools confirms two schemas in 2003 model, 18 schemas, five domains; newer version adds approval-seeking); Arabic source uncheckable, Bamelis not opened
+con-impaired-reality-testing: kept-unverified: Kernberg 1975 Jason Aronson and borderline-organization levels partly confirmed (Psychiatric Times, search); Freud 1911 and DSM-5 not opened; Arabic source uncheckable
+con-impasse-layer: kept-unverified: layer names vary across sources (gap added); Gestalt Therapy Wikipedia and other fetches did not show layers (some fetch-blocked); Arabic source uncheckable
+con-imperative-idea: kept-unverified: French 19th-century origin and idee fixe/obsession link confirmed via Wikipedia; APA Dictionary entry not found; Arabic source uncheckable
+con-impulse: kept-unverified: DSM-5 category list (IED, kleptomania, pyromania) confirmed on psychiatry.org; Moeller 2001 AJP 158(11):1783-1793 confirmed via search (AJP fetch-blocked); Arabic source uncheckable

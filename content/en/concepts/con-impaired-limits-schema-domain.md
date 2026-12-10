@@ -15,7 +15,7 @@ related:
 - id: "con-narcissistic-personality", title: "Narcissistic Personality Disorder", type: "مفهوم"
 gaps:
 - "The Arabic source article could not be identified from its garbled title."
-- "Only the two schemas usually placed in this domain are described, from memory."
+- "Only the two schemas placed in this domain in the 2003 model are described. Later revisions of the model also place approval-seeking in this domain and group the schemas into four domains, and this was not worked into the text."
 ---
 
 # Impaired Limits Schema Domain

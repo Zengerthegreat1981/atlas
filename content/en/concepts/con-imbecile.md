@@ -15,7 +15,7 @@ related:
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 gaps:
 - "Historical IQ cut-offs were not checked and are omitted."
-- "The date of Rosa's Law is stated from general knowledge."
+- "The Arabic source-book entry could not be checked, and the DSM-5, ICD-11 and Trent (1994) statements were not opened."
 ---
 
 # Imbecile

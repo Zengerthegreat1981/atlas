@@ -16,6 +16,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
 - "The Arabic paper's treatment was not read in detail."
+- "The BIS-11 citation and its three subscales were confirmed from open web pages; the NEO PI-R manual and the UPPS paper were not opened."
 - "Effect sizes for treatments are not given."
 ---
 

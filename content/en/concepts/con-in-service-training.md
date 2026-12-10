@@ -15,6 +15,7 @@ related:
 - id: "con-feedback-in-learning", title: "Feedback in Learning", type: "مفهوم"
 gaps:
 - "The dictionary entry was not read in detail."
+- "The Guskey (2002) citation was confirmed from a web record; the APA Dictionary and Kirkpatrick references were not opened."
 - "The summary of effective features is drawn from general literature and not tied to specific effect sizes."
 ---
 

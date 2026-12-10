@@ -17,6 +17,7 @@ related:
 - id: "con-prejudice", title: "Prejudice: Attitudes, Stereotypes, and Discrimination", type: "مفهوم"
 gaps:
 - "The military psychology book's definition was not read in detail."
+- "The Robbers Cave study (run in 1954, reported in the 1961 book) was confirmed from a web page; the Sumner and Tajfel and Turner texts themselves were not opened."
 - "Claims about cohesion and performance are summarised from general literature."
 ---
 
@@ -26,7 +27,7 @@ gaps:
 
 ## Origins
 
-William Graham Sumner, in *Folkways* (1906), introduced the terms in-group and out-group in sociology, describing the "we-group" and "others-group" and their different attitudes. Social psychology later studied the processes in experiments. Muzafer Sherif's Robbers Cave study (1954 and 1961) showed that competition for scarce resources between boys' groups produced hostility, which was reduced by shared goals. Henri Tajfel's minimal group studies, and Tajfel and Turner's social identity theory (1979), showed that even arbitrary categorisation can produce favouring of the in-group.
+William Graham Sumner, in *Folkways* (1906), introduced the terms in-group and out-group in sociology, describing the "we-group" and "others-group" and their different attitudes. Social psychology later studied the processes in experiments. Muzafer Sherif's Robbers Cave study (run in 1954 and reported in a 1961 book) showed that competition for scarce resources between boys' groups produced hostility, which was reduced by shared goals. Henri Tajfel's minimal group studies, and Tajfel and Turner's social identity theory (1979), showed that even arbitrary categorisation can produce favouring of the in-group.
 
 ## Core Ideas
 

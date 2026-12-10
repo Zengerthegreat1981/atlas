@@ -15,6 +15,7 @@ related:
 - id: "con-statistical-significance", title: "Statistical Significance", type: "مفهوم"
 gaps:
 - "The authorship of the Arabic source was inferred from the manifest title and not confirmed."
+- "The definitions of incidence proportion, incidence rate and the link with prevalence were confirmed from open web pages; the textbook references were not opened."
 - "No incidence figures for any disorder are given."
 ---
 

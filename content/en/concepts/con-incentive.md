@@ -16,7 +16,7 @@ related:
 - id: "con-cravings", title: "Cravings", type: "مفهوم"
 gaps:
 - "The Arabic gloss was taken from the manifest and not checked in the source."
-- "The chronology of incentive theory is outlined, not documented."
+- "The Berridge and Robinson (1998) citation was confirmed from web records; the Bolles and Deci references and the chronology of incentive theory were not opened."
 ---
 
 # Incentive

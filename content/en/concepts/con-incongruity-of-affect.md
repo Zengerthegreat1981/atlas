@@ -13,7 +13,7 @@ related:
 - id: "con-affective-flattening", title: "Affective Flattening", type: "مفهوم"
 - id: "con-borderline-personality", title: "Borderline Personality Disorder", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The definition and the link with schizophrenia were checked against open web pages; the textbook references were not opened and the claims about hebephrenic schizophrenia and inter-rater agreement are unconfirmed."
 ---
 
 # Incongruity of Affect

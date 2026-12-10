@@ -13,7 +13,7 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Inconsistent discipline as a risk factor in parent management training was checked on an open web page and the Kazdin (2005) book record was confirmed; the Patterson (1982) book and the claims about intermittent reinforcement and effect sizes were not opened."
 ---
 
 # Inconsistent Discipline

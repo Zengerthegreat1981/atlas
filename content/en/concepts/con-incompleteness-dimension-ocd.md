@@ -16,6 +16,7 @@ related:
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 gaps:
 - "The Arabic source's wording was not read in detail."
+- "The Summerfeldt (2004) paper and the two-dimension model were confirmed from search records; the Coles (2003) paper and the DSM-5 were not opened."
 - "Claims about outcomes for this subgroup are given in general terms only."
 ---
 
