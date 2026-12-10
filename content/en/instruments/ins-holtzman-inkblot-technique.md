@@ -20,7 +20,7 @@ related:
 - id: "ins-behn-rorschach-test", title: "Behn-Rorschach Test", type: "أداة قياس"
 - id: "ins-fuchs-rorschach-test", title: "Fuchs-Rorschach Test", type: "أداة قياس"
 gaps:
-- "Author, year and structural details were given from general knowledge and not verified."
+- "Authorship (Holtzman and colleagues, 1961 manual), the two 45-blot forms and the one-response rule were confirmed in public sources; the Arabic dictionary entry was not checked."
 - "Variable lists and norms were not reviewed."
 - "Current use was not checked."
 ---
@@ -31,7 +31,7 @@ The Holtzman Inkblot Technique (HIT) is a projective method devised by Wayne H. 
 
 ## Origin
 
-Holtzman, working at the University of Texas, designed the technique to be scored on defined variables and to yield results that could be tested statistically. The Arabic psychology dictionary lists it among Rorschach-like methods. Details here come from general knowledge and were not confirmed.
+Holtzman, working at the University of Texas, designed the technique to be scored on defined variables and to yield results that could be tested statistically. The Arabic psychology dictionary lists it among Rorschach-like methods. The authorship and format details were checked against public sources (the 1961 manual by Holtzman, Thorpe, Swartz and Herron).
 
 ## Format
 

@@ -15,7 +15,7 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
 - "The first author to use the exact phrase was not identified."
-- "Dates for the ICD change were not checked and are left unstated."
+- "The 1973 APA board and membership votes were confirmed (EBSCO); sources differ on the ICD change (1990 endorsement, 1992 effect), so it is left unstated."
 ---
 
 # Homosexual Complex

@@ -15,6 +15,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
 - "The Arabic source's page content was not checked in detail."
+- "The point about diabetic ketoacidosis, the paper-bag advice and the Barlow and DSM-5 references were not confirmed from opened sources."
 - "The strength of evidence for breathing retraining varies across trials and is not quantified."
 ---
 

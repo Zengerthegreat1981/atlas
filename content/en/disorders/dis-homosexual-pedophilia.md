@@ -15,8 +15,8 @@ related:
 - id: "dis-egodystonic-sexual-orientation", title: "Egodystonic Sexual Orientation", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-heterosexual-pedophilia", title: "Heterosexual Pedophilia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The year of the APA decision on homosexuality is given from general knowledge and was not checked."
-- "No source page was opened."
+- "The 1973 APA decision and the DSM-5-TR criteria were confirmed in secondary sources (EBSCO, MSD Manual), not in the manuals themselves."
+- "The Arabic encyclopedia entry was not checked."
 ---
 
 # Homosexual Pedophilia

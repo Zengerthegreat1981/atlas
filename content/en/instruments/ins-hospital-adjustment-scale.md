@@ -20,14 +20,14 @@ related:
 - id: "tec-outcome-measurement", title: "Outcome Measurement and Evaluation", type: "تقنية/تدخل علاجي"
 - id: "ins-clinician-s-severity-rating", title: "Clinician's Severity Rating", type: "أداة قياس"
 gaps:
-- "The authors, year and item count were not confirmed."
+- "Authors and year (Ferguson, McReynolds and Ballachey, 1953) were seen in a reference list; the item count was not confirmed."
 - "Reliability and validity data were not reviewed."
 - "Current use was not checked."
 ---
 
 # Hospital Adjustment Scale
 
-The Hospital Adjustment Scale is a rating scale on which a nurse or attendant describes the everyday behaviour of a patient in a psychiatric hospital, such as how well the person cares for themselves, interacts with others and takes part in ward activities. It was designed in the middle of the twentieth century to give a standard way of describing how patients are managing in the institution. Its authors were not confirmed here.
+The Hospital Adjustment Scale is a rating scale on which a nurse or attendant describes the everyday behaviour of a patient in a psychiatric hospital, such as how well the person cares for themselves, interacts with others and takes part in ward activities. It was designed in the middle of the twentieth century to give a standard way of describing how patients are managing in the institution. Its authors are given in the literature as Ferguson, McReynolds and Ballachey (Consulting Psychologists Press, 1953).
 
 ## Purpose
 
@@ -47,6 +47,7 @@ Ratings depend on the observer and on the ward culture. Behaviour in hospital ma
 
 ## Sources
 
+- Ferguson, J. T., McReynolds, P., & Ballachey, E. L. (1953). *Hospital Adjustment Scale*. Palo Alto, CA: Consulting Psychologists Press.
 - Groth-Marnat, G. (2009). *Handbook of Psychological Assessment* (5th ed.). Hoboken, NJ: Wiley.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

@@ -15,7 +15,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
 - "The exact definition of the term in the Arabic source on hysteria was not checked page by page."
-- "The 1980 DSM-III date should be confirmed against the manual itself."
+- "The 1980 DSM-III change from hysterical to histrionic personality was confirmed in a secondary source (EBSCO Research Starters), not in the manual itself."
 ---
 
 # Histrionism

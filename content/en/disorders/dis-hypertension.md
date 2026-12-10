@@ -16,7 +16,7 @@ related:
 - id: "dis-bronchial-asthma", title: "Bronchial Asthma", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Specific blood pressure thresholds were deliberately left out because they differ between guidelines."
-- "No source page was opened."
+- "The general description, essential versus secondary types and main complications were checked against an encyclopedia article; the psychological-factor claims, textbook references and Arabic book entry were not confirmed from opened sources."
 ---
 
 # Hypertension

@@ -15,8 +15,8 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Specific durations and criteria are given from memory of DSM-5-TR and were not verified."
-- "No source page was opened."
+- "The hypersomnolence disorder criteria (7 and 9 hour thresholds, three times a week for three months) were checked against a secondary summary of DSM-5, not the manual itself."
+- "The ICD-11 grouping, the textbook and ICSD-3 references and the Arabic book entry were not checked."
 ---
 
 # Hypersomnia

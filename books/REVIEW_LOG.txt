@@ -847,3 +847,23 @@ con-heterosuggestion: kept-unverified: Coue pharmacist and Nancy study confirmed
 dis-hexakosioihexekontahexaphobia: kept-unverified: term meaning and 616 variant (P115) confirmed via fetched Wikipedia Number of the beast; coinage and Arabic source unchecked
 con-hierarchy-of-prepotency: kept-unverified: Maslow 1943 citation, prepotency wording, five needs and non-rigid order confirmed via fetched yorku text; Tay&Diener and Arabic source unchecked
 con-high-ergic-tension: kept-unverified: Cattell erg/sentiment/ergic tension framing consistent with fetched Rummel text; Cattell books and Arabic source unchecked
+con-human-mating-strategies: corrected: BBS 1989 page range fixed to 1-14 per Cambridge; other refs confirmed via search (PubMed fetch-blocked); Arabic book pages unchecked, badge kept
+con-human-service-psychology: kept-unverified: APA health service psychology (clinical/counseling/school) confirmed at accreditation.apa.org; Arabic source phrase mapping unconfirmed, badge kept
+con-histrionism: kept-unverified: DSM-III 1980 and features confirmed (EBSCO); Arabic source citation uncheckable
+con-hoarding-behavior: kept-unverified: DSM-5 reclassification, CBT, SI-R confirmed via search/Psychiatric Times (final DSM-5 text and Arabic source not opened); NCBI fetch-blocked
+con-hodology: kept-unverified: hodos/Lewin hodological space confirmed (Wikipedia); 1936 book exists; Arabic source uncheckable
+ins-holtzman-inkblot-technique: corrected: authorship/format confirmed (Frontiers); Arabic source uncheckable; Britannica fetch-blocked
+ins-hospital-adjustment-scale: corrected: added authors Ferguson, McReynolds, Ballachey 1953 (Cambridge ref list); item count unconfirmed
+evt-houston-conference: kept-unverified: 1997 Houston conference and Hannay 1998 proceedings confirmed (uh.edu); Arabic source meaning unconfirmed
+con-human-verbal-learning: kept-unverified: Underwood 1957 (Wikipedia refs, search) confirmed; Ebbinghaus citation from knowledge; Arabic dictionary entry unchecked, badge kept
+dis-hyperkinetic-conduct-disorder: kept-unverified: F90.1 confirmed via NHS ICD-10 browser, Taylor 1996 ref confirmed via EuropePMC; DSM-5-TR/ICD-11 and Arabic book unchecked, gaps updated
+con-homesickness: kept-unverified: Thurber & Walton definition/features confirmed (PsyPost); Fisher 1989 only via citations; PubMed fetch-blocked; Arabic source uncheckable
+con-homosexual-complex: kept-unverified: 1973 APA board/membership votes confirmed (EBSCO); psychnews fetch-blocked; Arabic source uncheckable
+dis-homosexual-pedophilia: kept-unverified: DSM-5-TR criteria and 1973 APA confirmed (Merck Manual, EBSCO); Arabic encyclopedia uncheckable
+con-horizontal-communication: kept-unverified: definition/barriers confirmed (Wikipedia Lateral communication); Katz & Kahn claim unconfirmed; okstate fetch-blocked; Arabic source uncheckable
+con-hypersensitivity: kept-unverified: Ben-Sasson 2009 confirmed via EuropePMC, Baranek 2002 via search; DSM-5 criterion wording and Arabic book unchecked, badge kept
+dis-hypersexual-disorder: corrected: removed unsupported claim Kafka chaired work group; Kafka 2010 ref, CSBD impulse-control class confirmed; gaps updated, badge kept
+dis-hypersomnia: kept-unverified: DSM-5 criteria confirmed via psychdb summary; ICD-11 grouping, ICSD-3, Arabic book unchecked, gaps updated
+dis-hypertension: kept-unverified: general facts confirmed via Wikipedia; Whelton 2017 guideline exists (EuropePMC, Circulation 138; Hypertension 71(6) page range not directly seen); psych claims and Arabic book unchecked
+con-hyperventilation: kept-unverified: definition, alkalosis, symptoms, causes, panic link confirmed via Wikipedia; Clark 1986 via search; DKA, paper bag, Barlow, Arabic book unchecked
+con-hypnocatharsis: kept-unverified: Studies on Hysteria 1895 confirmed (Wikipedia; APA Dictionary fetch returned no definition); coiner, wartime use, Ellenberger, Arabic dictionary unchecked, badge kept

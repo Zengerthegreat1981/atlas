@@ -15,6 +15,7 @@ related:
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
 gaps:
 - "The Arabic source's own wording was not checked."
+- "The general definition and barriers were confirmed in a public source; the Katz and Kahn attribution was not confirmed from the book."
 - "Specific effectiveness claims are not made because they were not verified."
 ---
 

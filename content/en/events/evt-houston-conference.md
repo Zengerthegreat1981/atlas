@@ -15,7 +15,7 @@ related:
 - id: "con-rehabilitation-psychologist", title: "Rehabilitation Psychologist", type: "مفهوم"
 gaps:
 - "Whether the source book means the 1997 neuropsychology conference was not confirmed."
-- "Specific recommendations of the guidelines were not verified from the document."
+- "The 1997 date (3 to 7 September, Houston), the sponsoring organizations and the three-level training model were confirmed on the University of Houston page; other recommendations were not checked in the document."
 ---
 
 # Houston Conference

@@ -15,8 +15,8 @@ related:
 - id: "dis-cybersex-addiction", title: "Cybersex Addiction", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-disorders-of-sexual-preference", title: "Disorders of Sexual Preference", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The role of the work group chair and the reasons for non-inclusion were given from general knowledge."
-- "No source page was opened."
+- "Kafka's exact role in the DSM-5 work group and the specific reasons for non-inclusion (including the forensic concern) were not confirmed; sources opened show only that the diagnosis was not included and that evidence was limited."
+- "The Kafka 2010 reference, the six-month duration and the ICD-11 impulse control classification were checked online; the Arabic book entry was not."
 ---
 
 # Hypersexual Disorder
@@ -25,7 +25,7 @@ Hypersexual disorder is a proposed diagnosis describing recurrent and intense se
 
 ## Proposal and Outcome
 
-The proposed criteria were published in 2010 by Martin Kafka, who chaired the relevant DSM-5 work group. They described a period of at least six months of recurrent sexual fantasies, urges or behaviors, often in response to stress or dysphoric mood, with repeated unsuccessful efforts to reduce them and disregard for risk of harm. The American Psychiatric Association decided against including it, citing insufficient research and concerns about its use in forensic settings.
+The proposed criteria were published in 2010 by Martin Kafka in connection with the DSM-5 work group process. They described a period of at least six months of recurrent sexual fantasies, urges or behaviors, often in response to stress or dysphoric mood, with repeated unsuccessful efforts to reduce them and disregard for risk of harm. The American Psychiatric Association decided against including it, citing insufficient research and concerns about its use in forensic settings.
 
 ## ICD-11 Alternative
 

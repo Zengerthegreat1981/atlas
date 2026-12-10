@@ -40,7 +40,7 @@ Critics argue that self-reports may reflect social roles instead of evolved mech
 
 ## Sources
 
-- Buss, D. M. (1989). Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures. Behavioral and Brain Sciences, 12(1), 1-49.
+- Buss, D. M. (1989). Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures. Behavioral and Brain Sciences, 12(1), 1-14.
 - Buss, D. M., & Schmitt, D. P. (1993). Sexual strategies theory: An evolutionary perspective on human mating. Psychological Review, 100(2), 204-232.
 - Trivers, R. L. (1972). Parental investment and sexual selection. In B. Campbell (Ed.), Sexual Selection and the Descent of Man. Aldine.
 - Term source in the Atlas book collection: علم النفس التطوري - دافيد باس, p. 869-881.

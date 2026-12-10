@@ -15,8 +15,8 @@ related:
 - id: "dis-depressive-conduct-disorder", title: "Depressive Conduct Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-conduct-disorder-confined-to-the-family-context", title: "Conduct Disorder Confined to the Family Context", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The status of the ICD-10 code was stated from memory and not checked."
-- "No source page was opened."
+- "The ICD-10 code F90.1 and its inclusion term were confirmed in an online ICD-10 class browser; the DSM-5-TR and ICD-11 statements and the Arabic book entry were not checked."
+- "The 1996 Taylor et al. reference was confirmed in a bibliographic index; the article itself was not read."
 ---
 
 # Hyperkinetic Conduct Disorder
