@@ -14,7 +14,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Attribution to de Clerambault and the date were not confirmed."
+- "Treatment details and the wording of the Arabic dictionary entry were not confirmed."
 - "Treatment outcome data were not checked."
 ---
 
@@ -24,7 +24,7 @@ Amorous paranoia is an older name for erotomania, a delusional belief that anoth
 
 ## Origins
 
-French psychiatrist Gaetan Gatian de Clerambault described the pattern in the early twentieth century, and the condition is often called by his name, de Clerambault syndrome. The details and dates of his work are not confirmed in this entry. Earlier writers described love-related delusions under other terms.
+French psychiatrist Gaetan Gatian de Clerambault (1872-1934) described the pattern in his treatise on passionate psychoses, Les psychoses passionnelles, dated 1921 in several accounts (some sources give other dates), and the condition is often called by his name, de Clerambault syndrome. Emil Kraepelin had earlier treated erotomania as a subtype of paranoia. Earlier writers described love-related delusions under other terms.
 
 ## Clinical Features
 

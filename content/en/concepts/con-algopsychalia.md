@@ -11,12 +11,13 @@ crumb: "Psychology ← Concepts ← Algopsychalia"
 edges: []
 related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
-gaps: []
+gaps:
+- "No standard dictionary entry for algopsychalia itself was found; the meaning is inferred from the related term psychalgia."
 ---
 
 # Algopsychalia
 
-Algopsychalia is an older term for psychic or psychogenic pain: pain felt in the mind or body that has a psychological origin rather than a clear physical cause. It appears in historical dictionaries of psychology.
+Algopsychalia is an older term for psychic or psychogenic pain: pain felt in the mind or body that has a psychological origin rather than a clear physical cause. Online word lists treat it as a synonym of psychalgia, a term that can mean either mental or psychological pain or physical pain of psychological origin; the term was not confirmed in a standard dictionary.
 
 ## Meaning
 
@@ -37,5 +38,6 @@ Calling pain psychological can wrongly imply that it is not real. Modern pain sc
 ## Sources
 
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Merriam-Webster Medical Dictionary. Psychalgia (entry: mental distress); Wikipedia, Psychalgia (disambiguation: psychogenic pain, psychological pain).
 - American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). Washington, DC: APA.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 40.

@@ -19,14 +19,13 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 gaps:
-- "The author and date were not confirmed beyond the name in the source book."
-- "Task details, norms and psychometric data were not opened."
+- "Task details of the Passalong test, norms and psychometric data were not opened."
 - "Current availability of the test was not checked."
 ---
 
 # Alexander Passalong Test
 
-The Alexander Passalong Test is a non-verbal performance test of intelligence in which the examinee moves blocks in a frame according to a pattern, working around obstacles. It is associated with the British psychologist W. P. Alexander and is mentioned in English-Arabic psychology dictionaries. It belongs to the family of performance tests that were developed to assess ability without depending on spoken language.
+The Alexander Passalong Test is a non-verbal performance test of intelligence in which the examinee moves blocks in a frame according to a pattern, working around obstacles. It is associated with the psychologist William Picken Alexander (1905-93), who published the Alexander Performance Scale in 1935; the Passalong test is one of its three component tests, alongside Kohs' Block Design and a Cube Construction test. It is mentioned in English-Arabic psychology dictionaries. It belongs to the family of performance tests that were developed to assess ability without depending on spoken language.
 
 ## Description
 
@@ -44,5 +43,6 @@ The test has been described as a measure of concrete or practical intelligence, 
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Alexander, W. P. (1935). Intelligence, concrete and abstract. *British Journal of Psychology Monograph Supplements*, 6(19).
+- Science Museum Group. Alexander Performance Scale test materials and scoring forms (collection record).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 40.

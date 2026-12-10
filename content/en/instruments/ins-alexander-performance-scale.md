@@ -19,14 +19,13 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 gaps:
-- "Which tests make up the scale was not confirmed."
-- "Norms and psychometric properties were not opened."
-- "The relationship between this scale and the Passalong test entry is assumed from naming."
+- "The scoring method and the exact content of each task were not confirmed."
+- "Norms for the scale and its current availability were not checked."
 ---
 
 # Alexander Performance Scale
 
-The Alexander Performance Scale is a battery of non-verbal performance tasks associated with W. P. Alexander, designed to estimate practical intelligence without relying on language. The Arabic dictionary of the source book lists it as a scale, and related entries cover its component tests. Its details are only generally known and are not confirmed here.
+The Alexander Performance Scale is a battery of non-verbal performance tasks associated with W. P. Alexander, designed to estimate practical intelligence without relying on language. The Arabic dictionary of the source book lists it as a scale, and related entries cover its component tests. According to the Science Museum Group catalogue, Alexander (1905-93) developed it in 1935 to help decide which type of secondary school a child should attend, and its three tests are the Passalong Test, Kohs' Block Design Test and a Cube Construction Test. Other details are not confirmed here.
 
 ## Background
 
@@ -44,5 +43,6 @@ These early performance scales served children with hearing or language difficul
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Alexander, W. P. (1935). Intelligence, concrete and abstract. *British Journal of Psychology Monograph Supplements*, 6(19).
+- Science Museum Group. Alexander Performance Scale test materials and scoring forms (collection record).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): معجم علم النفس ٣ (2), p. 342.

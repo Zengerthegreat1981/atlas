@@ -40,4 +40,5 @@ The extent to which general thinking skills can be taught and transferred across
 
 - Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.
 - Sternberg, R. J. (1986). Intelligence Applied. Harcourt Brace Jovanovich.
+- Nisbett, R. E., Peng, K., Choi, I., & Norenzayan, A. (2001). Culture and systems of thought: holistic versus analytic cognition. Psychological Review, 108(2), 291-310.
 - Term source in the Atlas book collection: مهارات التفكير وحل المشكلات, p. 11.

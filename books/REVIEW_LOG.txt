@@ -220,3 +220,11 @@ con-agnotology: corrected
 dis-agraphobia: kept-unverified
 con-aim-inhibited-instinct: kept-unverified
 dis-akinetic-epilepsy: corrected
+con-algopsychalia: corrected
+con-ambiguity-of-absence-and-presence: kept-unverified
+con-american-law-institute-standard: kept-unverified
+dis-amorous-paranoia: corrected
+con-anal-complexes: kept-unverified
+con-analogical-transfer: kept-unverified
+con-analytical-thinking: kept-unverified
+con-anger-control-in: kept-unverified
