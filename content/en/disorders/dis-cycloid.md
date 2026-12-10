@@ -15,13 +15,13 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Leonhard attribution was not verified."
+- "Confirmed from public sources: the term cycloid psychosis was coined by Kleist (1926) and Leonhard made it an independent group with three subtypes (anxiety-happiness, confusion, motility); the category is absent from DSM and ICD (ICD-10 acute polymorphic psychosis partly absorbed Perris and Brockington criteria). The Leonhard book edition and the Atlas dictionary entry were not checked."
 - "The Atlas source is a short dictionary entry."
 ---
 
 # Cycloid
 
-Cycloid psychosis is a term in European psychiatry for an acute, recurrent psychosis with rapidly shifting symptoms and a good return to health between episodes. It was described in the German tradition by Karl Leonhard and is related to concepts such as bouffée délirante in France. It is not a category in DSM-5-TR but has some overlap with brief psychotic disorder.
+Cycloid psychosis is a term in European psychiatry for an acute, recurrent psychosis with rapidly shifting symptoms and a good return to health between episodes. The term was coined by Karl Kleist in 1926 and developed in the German tradition by Karl Leonhard, and it is related to concepts such as bouffée délirante in France. It is not a category in DSM-5-TR but has some overlap with brief psychotic disorder.
 
 ## History
 

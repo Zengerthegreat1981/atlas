@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is an Arabic psychometrics text; its exact definition was not checked."
 - "The term is treated as largely synonymous with cutoff score, which is its common usage; fine distinctions made by some authors were not examined."
+- "Confirmed from public pages: cut scores must be empirically justified; Angoff, Bookmark and contrasting-groups methods exist; Cizek & Bunch (2007, Sage) is a real standard-setting guide. The licensure error-cost example and adverse-impact statements were not tied to a specific source."
 ---
 
 # Cutting Score

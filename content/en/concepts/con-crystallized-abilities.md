@@ -16,7 +16,7 @@ related:
 - id: "ins-cattell-16pf", title: "Cattell's Sixteen Personality Factor Questionnaire", type: "أداة قياس"
 gaps:
 - "The source is an Arabic psychometrics text; its exact wording and the factor lists it gives were not checked."
-- "The distinction between fluid and crystallized abilities is widely credited to Raymond Cattell and John Horn, but exact dates and papers beyond the references listed were not checked against the originals."
+- "Confirmed from public pages: Horn & Cattell (1966), J. Educational Psychology 57(5), 253-270 (DOI 10.1037/h0023816), and Horn as Cattell's student who developed the theory; ageing pattern (crystallized stable or rising, fluid declining earlier) confirmed on Wikipedia only. Cattell (1971), the dictionaries and the Wechsler subtest claims were not opened."
 ---
 
 # Crystallized Abilities

@@ -14,6 +14,7 @@ related:
 gaps:
 - "The source is an Arabic clinical psychology text; the particular examples it gives were not checked."
 - "Specific cutoffs for named tests are not given, because they vary by test version, population and purpose."
+- "Confirmed from public glossaries: a cutoff turns a continuous score into a classification or decision, is set through standard-setting or criterion comparison (sensitivity, specificity), and needs allowance for measurement error and misclassification. The ROC-curve and predictive-value statements, the AERA/APA/NCME Standards and the textbooks were not opened."
 ---
 
 # Cutoff Points

@@ -20,7 +20,7 @@ related:
 - id: "ins-arthur-performance-scale", title: "Arthur Performance Scale", type: "أداة قياس"
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 gaps:
-- "The identity, designer and publication date of the test were not confirmed."
+- "The identity, designer and publication date of the test were not confirmed. Public pages show that cube-based performance tests exist (Kohs Block Design Test, 1920, building on Maxfield's Color Cube Test), but nothing linked the Atlas entry to any of them, and Alexander Passalong and Arthur scale links were not confirmed."
 - "Scoring rules and norms were not reviewed."
 - "Whether it is a performance subtest or an independent test was not determined."
 ---

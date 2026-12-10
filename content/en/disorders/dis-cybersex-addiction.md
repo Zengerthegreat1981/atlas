@@ -15,7 +15,7 @@ related:
 - id: "dis-compulsive-gambling", title: "Compulsive Gambling", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attributions to Young and Cooper were not verified in a source page."
+- "Confirmed: Cooper, Delmonico & Burg (2000), Sexual Addiction & Compulsivity 7, 5-29 (9,265 respondents), and Young began internet addiction research in 1996. Young's writing specifically on online sexual compulsivity was not confirmed, and the ICD-11 and DSM-5-TR statements were not opened in primary sources."
 - "Prevalence was not checked."
 ---
 
@@ -25,7 +25,7 @@ Cybersex addiction is a popular term for compulsive involvement in online sexual
 
 ## Origins of the Idea
 
-Concern about problematic sexual activity online grew with the spread of the internet in the 1990s, and psychologists such as Kimberly Young and Al Cooper wrote on online sexual compulsivity, according to general accounts not verified here. The term addiction is contested, and some researchers prefer problematic use or compulsive behaviour.
+Concern about problematic sexual activity online grew with the spread of the internet in the 1990s, and Al Cooper and colleagues published surveys of online sexual compulsivity around 2000, and Kimberly Young began research on internet addiction in 1996. The term addiction is contested, and some researchers prefer problematic use or compulsive behaviour.
 
 ## Clinical Features
 

@@ -13,7 +13,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The term is used in the source by Susan Cain in a popular book; the book was not opened, and the account here is from general knowledge of its argument."
+- "Confirmed from public pages: Cain's Quiet (Crown, 2012) draws the culture of character versus culture of personality contrast from historian Warren Susman; the book itself was not opened."
 - "The historical claims in that argument were not independently checked and are contested by some scholars."
 ---
 

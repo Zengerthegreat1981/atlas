@@ -15,16 +15,16 @@ related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 gaps:
 - "The source is an Arabic clinical psychology text; its list and wording of the factors were not checked."
-- "The set of eleven factors is usually credited to Irvin Yalom, with later revisions and renamings by others; the details of editions were not verified."
+- "Confirmed from public pages: Yalom's Theory and Practice of Group Psychotherapy first appeared in 1970, and the factors were renamed therapeutic factors in the 5th edition (2005, with Leszcz). Sources differ on the count (eleven in most lists, twelve on Wikipedia, which adds self-understanding); the book itself was not opened."
 ---
 
 # Curative Factors in Group Therapy
 
-Curative factors in group therapy are the mechanisms through which a therapy group helps its members get better. The best known list, set out by Irvin Yalom, contains about eleven factors, among them instillation of hope, universality, imparting information, altruism, interpersonal learning and group cohesiveness. The concept guides how group leaders think about what to encourage.
+Curative factors in group therapy are the mechanisms through which a therapy group helps its members get better. The best known list, set out by Irvin Yalom, usually contains eleven factors (some sources list twelve), among them instillation of hope, universality, imparting information, altruism, interpersonal learning and group cohesiveness. The concept guides how group leaders think about what to encourage.
 
 ## Origins
 
-Yalom developed his list from clinical experience and from studies in which group members ranked the experiences they found most useful. The list appears in his textbook on group psychotherapy, which has gone through several editions, and later writers have renamed or regrouped the factors, sometimes calling them therapeutic factors.
+Yalom developed his list from clinical experience and from studies in which group members ranked the experiences they found most useful. The list appears in his textbook on group psychotherapy, which first appeared in 1970 and has gone through several editions; the factors were renamed therapeutic factors in the fifth edition (2005, with Molyn Leszcz), and other writers have regrouped them.
 
 ## The Factors
 

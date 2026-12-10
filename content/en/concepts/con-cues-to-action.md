@@ -13,7 +13,7 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
 - "The source is an Arabic health psychology text; its exact presentation of the model was not checked."
-- "The Health Belief Model is usually credited to public health researchers in the United States in the 1950s; the specific names and dates were not confirmed here."
+- "Confirmed from public pages: the Health Belief Model arose in the 1950s at the US Public Health Service (Rosenstock, Hochbaum, Kegeles, Leventhal) and Janz & Becker (1984) is Health Education Quarterly 11(1), 1-47; one source says cues to action entered the model in the 1970s and self-efficacy in 1988. Reminder-effectiveness claims and the other textbooks were not checked."
 ---
 
 # Cues to Action
