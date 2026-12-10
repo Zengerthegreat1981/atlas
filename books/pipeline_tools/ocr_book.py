@@ -4,7 +4,7 @@ OCRs a scanned queue book with Apple Vision (Arabic + English) -> books/ocr_text
 Resumable: re-running skips pages already in the file. macOS only (needs pyobjc Vision)."""
 import sys,os,csv,fitz,Vision,time
 from Foundation import NSData
-B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/final/"
+B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/"
 o=sys.argv[1]
 q=[r for r in csv.DictReader(open(B+'FINAL_BOOKS_QUEUE.csv',encoding='utf-8-sig')) if r['order']==o][0]
 d=fitz.open(os.path.normpath(F+q['path_in_final']))

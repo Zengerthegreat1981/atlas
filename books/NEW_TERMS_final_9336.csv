@@ -1,0 +1,9 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Aberrant Experiences Scale,,ins-aberrant-experiences-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",102,MMPI-2 RC8
+2,Aggressiveness Scale,,ins-aggressiveness-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",282,MMPI-2 AGGR
+3,Alex Caldwell,,thk-alex-caldwell,إنجليزي فقط,thinker,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",10,"Caldwell Reports, MMPI interpretation"
+4,Anger Scale,,ins-anger-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",102,MMPI-2 ANG content scale
+5,Correction Scale,,ins-correction-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",37,MMPI-2 validity scale K
+6,Gender Feminine Scale,,ins-gender-feminine-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",278,MMPI-2 GF
+7,Gender Masculine Scale,,ins-gender-masculine-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",278,MMPI-2 GM
+8,Obsessiveness Scale,,ins-obsessiveness-scale,إنجليزي فقط,instrument,psychology,"Therapeutic Feedback With The MMPI-2 A Positive Psychology Approach by Richard W. Levak, Liza Siegel, David S. Nichols",203,MMPI-2 OBS content scale

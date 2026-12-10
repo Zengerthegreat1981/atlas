@@ -1,0 +1,28 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acoustic Code,الترميز الصوتي,con-acoustic-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,19,
+2,Adjunct Questions,الأسئلة التعليمية,tec-adjunct-questions,عربي + إنجليزي,technique,psychology,التعلم المعرفى,35,
+3,Articulatory Code,الترميز النطقي,con-articulatory-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,,
+4,Ausubel's Meaningful Learning Theory,نظرية أوزبل في التعلم ذي المعنى,sch-ausubels-meaningful-learning-theory,عربي فقط,school,psychology,التعلم المعرفى,,English translated
+5,Bruner's Discovery Learning,نظرية برونر في التعلم بالاكتشاف,sch-bruners-discovery-learning,عربي فقط,school,psychology,التعلم المعرفى,,English translated
+6,Cognitive Realization Strategies,استراتيجيات الإدراك المعرفية,tec-cognitive-realization-strategies,عربي + إنجليزي,technique,psychology,التعلم المعرفى,24,
+7,Cognitive Strategies,الاستراتيجيات المعرفية,con-cognitive-strategies,عربي + إنجليزي,concept,psychology,التعلم المعرفى,20,
+8,Concept Mapping Strategy,استراتيجية تصميم خرائط المفاهيم,tec-concept-mapping-strategy,عربي فقط,technique,psychology,التعلم المعرفى,6,English translated
+9,Cooperative Learning Strategy,استراتيجية التعلم التعاوني,tec-cooperative-learning-strategy,عربي فقط,technique,psychology,التعلم المعرفى,7,English translated
+10,Feature Comparison Models,نماذج مقارنة الملامح,con-feature-comparison-models,عربي + إنجليزي,concept,psychology,التعلم المعرفى,16,
+11,Information Processing Theory,نظرية معالجة المعلومات,sch-information-processing-theory,عربي + إنجليزي,school,psychology,التعلم المعرفى,2,
+12,Memory Aids,مساعدات الاستذكار,tec-memory-aids,عربي فقط,technique,psychology,التعلم المعرفى,8,English translated
+13,Metacognitive Abilities,القدرات ما وراء المعرفية,con-metacognitive-abilities,عربي + إنجليزي,concept,psychology,التعلم المعرفى,20,
+14,Metacognitive Strategies,استراتيجيات الإدراك ما فوق المعرفية,tec-metacognitive-strategies,عربي + إنجليزي,technique,psychology,التعلم المعرفى,283,
+15,Modeling Strategy,استراتيجية النمذجة,tec-modeling-strategy,عربي فقط,technique,psychology,التعلم المعرفى,6,English translated
+16,Motor Code,الترميز الحركي,con-motor-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,19,
+17,Propositional Models,النماذج الخبرية,con-propositional-models,عربي + إنجليزي,concept,psychology,التعلم المعرفى,16,
+18,Reciprocal Teaching Strategy,استراتيجية التدريس التبادلي,tec-reciprocal-teaching-strategy,عربي فقط,technique,psychology,التعلم المعرفى,6,English translated
+19,Rehearsal,التكرار,con-rehearsal,عربي + إنجليزي,concept,psychology,التعلم المعرفى,23,
+20,Schema Models,نماذج المخططات العقلية,con-schema-models,عربي + إنجليزي,concept,psychology,التعلم المعرفى,,
+21,Schema Strategy,استراتيجية السكيما,tec-schema-strategy,عربي فقط,technique,psychology,التعلم المعرفى,,English translated
+22,Scientific Thinking,التفكير العلمي,con-scientific-thinking,عربي فقط,concept,psychology,التعلم المعرفى,8,English translated
+23,Semantic Code,ترميز المعنى,con-semantic-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,19,
+24,Think-Aloud Strategy,استراتيجية التفكير بصوت عال,tec-think-aloud-strategy,عربي فقط,technique,psychology,التعلم المعرفى,7,English translated
+25,Vee Heuristic Strategy,استراتيجية خرائط الشكل V,tec-vee-heuristic-strategy,عربي فقط,technique,psychology,التعلم المعرفى,6,English translated
+26,Verbal Code,الترميز اللفظي,con-verbal-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,19,
+27,Visual Code,الترميز البصري,con-visual-code,عربي + إنجليزي,concept,psychology,التعلم المعرفى,19,

@@ -1,0 +1,14 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Children's Psychological Adjustment Scale,مقياس التوافق النفسي للأطفال,ins-childrens-psychological-adjustment-scale,عربي فقط,instrument,psychology,العلاج النفسي بالموسيقى,,English translated
+2,Holistic Approach to Music Therapy,العلاج الروحي بالموسيقى,tec-holistic-approach-to-music-therapy,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,,
+3,Music Aptitude Test,اختبار الاستعداد الموسيقي,ins-music-aptitude-test,عربي فقط,instrument,psychology,العلاج النفسي بالموسيقى,,English translated
+4,Music Therapy Assisted Childbirth,المعالجة الموسيقية المعينة على الولادة,tec-music-therapy-assisted-childbirth,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,29,
+5,Music Therapy for Alzheimer's Disease,العلاج الموسيقي للزهايمر,tec-music-therapy-for-alzheimers-disease,عربي فقط,technique,psychology,العلاج النفسي بالموسيقى,,English translated
+6,Music Therapy for Withdrawn Children,الموسيقى في معالجة العزلة الاجتماعية لدى الأطفال المنسحبين,tec-music-therapy-for-withdrawn-children,عربي فقط,technique,psychology,العلاج النفسي بالموسيقى,,English translated
+7,Music Therapy Programs,برامج العلاج بالموسيقى,tec-music-therapy-programs,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,10,
+8,Orff Approach,منهج أورف,tec-orff-approach,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,,
+9,Pictorial Intelligence Test,اختبار الذكاء المصور,ins-pictorial-intelligence-test,عربي فقط,instrument,psychology,العلاج النفسي بالموسيقى,94,English translated
+10,Religious Music,الموسيقى الدينية,con-religious-music,عربي + إنجليزي,concept,psychology,العلاج النفسي بالموسيقى,26,
+11,Rhythm Buddies,مرافقة الإيقاع,tec-rhythm-buddies,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,46,
+12,Spiritual Music,الموسيقى الروحية,con-spiritual-music,عربي + إنجليزي,concept,psychology,العلاج النفسي بالموسيقى,26,
+13,Stepping Out Music Group,الخروج من العزلة,tec-stepping-out-music-group,عربي + إنجليزي,technique,psychology,العلاج النفسي بالموسيقى,45,

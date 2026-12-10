@@ -1,0 +1,17 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acromegaly,تضخم الأطراف,dis-acromegaly,عربي فقط,disorder,psychiatry,generic__Generic 9__Flash_E3CDE3CF,4,chapter 8 contents; English translated
+2,Biological Basis of Sexual Behavior,الأساس البيولوجي للسلوك الجنسي,con-biological-basis-of-sexual-behavior,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,5,chapter 9 title; English translated
+3,Biology and Physiology of Personality Disorders,بيولوجية وفسيولوجية اضطرابات الشخصية,con-biology-and-physiology-of-personality-disorders,عربي فقط,concept,psychiatry,generic__Generic 9__Flash_E3CDE3CF,7,chapter 17 title; English translated
+4,Chemical Basis of Emotions,الأساس الكيميائي للعواطف,con-chemical-basis-of-emotions,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,6,chapter 10 contents; English translated
+5,Chemical Basis of Learning and Memory,الأساس الكيميائي للتعلم والتذكر,con-chemical-basis-of-learning-and-memory,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,6,chapter 12 contents; English translated
+6,Drug Dependency Insomnia,أرق الاعتماد على العقاقير,dis-drug-dependency-insomnia,عربي فقط,disorder,psychiatry,generic__Generic 9__Flash_E3CDE3CF,7,chapter 14 contents; English translated
+7,Dwarfism,القزم,dis-dwarfism,عربي فقط,disorder,psychiatry,generic__Generic 9__Flash_E3CDE3CF,5,chapter 8 contents; English translated
+8,Gigantism,العملقة,dis-gigantism,عربي فقط,disorder,psychiatry,generic__Generic 9__Flash_E3CDE3CF,4,chapter 8 contents; English translated
+9,Harmful Use,التعاطي الضار,con-harmful-use,عربي + إنجليزي,concept,psychiatry,generic__Generic 9__Flash_E3CDE3CF,355,ICD-10 substance-use course specifier; Arabic is standard translation; English printed
+10,Madrid Declaration,ميثاق مدريد,trm-madrid-declaration,عربي فقط,term,psychiatry,generic__Generic 9__Flash_E3CDE3CF,403,author bio: 1996 ethics charter of the World Psychiatric Association
+11,Organic Amnesic Syndrome,متلازمة فقدان الذاكرة العضوية,syn-organic-amnesic-syndrome,عربي + إنجليزي,syndrome,psychiatry,generic__Generic 9__Flash_E3CDE3CF,352,ICD-10 list printed in English; Arabic is standard translation (book Arabic OCR garbled); English printed
+12,Persistent Delusional Disorder,اضطراب الضلالات المستمر,dis-persistent-delusional-disorder,عربي + إنجليزي,disorder,psychiatry,generic__Generic 9__Flash_E3CDE3CF,358,ICD-10 list printed in English; Arabic is standard translation (book Arabic OCR garbled); English printed
+13,Physiology of Emotions,فسيولوجية العواطف,con-physiology-of-emotions,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,5,chapter 10 title; English translated
+14,Physiology of Learning and Memory,فسيولوجية التعلم والتذكر,con-physiology-of-learning-and-memory,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,6,chapter 12 title; English translated
+15,Physiology of Sleep and Dreams,فسيولوجيا النوم والأحلام والتنويم,con-physiology-of-sleep-and-dreams,عربي فقط,concept,psychology,generic__Generic 9__Flash_E3CDE3CF,6,chapter 14 title; English translated
+16,Quantitative EEG Brain Mapping,المسح التوبوجرافي للمخ بالكمبيوتر,proc-quantitative-eeg-brain-mapping,عربي فقط,procedure,psychiatry,generic__Generic 9__Flash_E3CDE3CF,6,chapter 13 contents; English translated

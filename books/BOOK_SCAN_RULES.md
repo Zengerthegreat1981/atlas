@@ -2,7 +2,7 @@
 
 ## Queues (take the lowest `order` whose status is `pending`; never re-scan `done` / `skipped`)
 1. `BOOKS_CHECKED_LOG.csv` — the 20 books in `books/psych/`. Finish this first (book 14 = scanned Study Guide, needs OCR copy).
-2. `FINAL_BOOKS_QUEUE.csv` — the PDFs under `/Volumes/internal 50/psych books ( build on it )/final/` (path in column `path_in_final`, relative to that folder). Start it only when queue 1 has no `pending` rows.
+2. `FINAL_BOOKS_QUEUE.csv` — the PDFs under `/Volumes/internal 50/psych books ( build on it )/` (path in column `path_in_final`, relative to that folder). Start it only when queue 1 has no `pending` rows.
 
 Only ONE agent works at a time. Set the row to `in_progress` before starting, then `done` or `skipped` (with the reason in `notes`) when finished. Edit the log with Python's `csv` module (read, change only your row, write back) so quoting stays valid: every row must keep the same number of fields as the header, one row per line, UTF-8 BOM kept.
 

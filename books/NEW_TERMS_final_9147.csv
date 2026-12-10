@@ -1,0 +1,21 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Acute Confusional State,حالة حادة من تشوش وعي,syn-acute-confusional-state,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,149,Glossary entry
+2,Anomic Aphasia,حبسة التسمية,syn-anomic-aphasia,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,150,Glossary entry
+3,Arousal Function,الوظيفة التنشيطية,con-arousal-function,عربي + إنجليزي,concept,psychology,أساسيات علم النفس الفسيولوجي,52,Motivation function; English printed
+4,Biological Model,الأنموذج البيولوجي,con-biological-model,عربي + إنجليزي,concept,psychiatry,أساسيات علم النفس الفسيولوجي,47,Model explaining mental disorder via brain pathology; English printed
+5,Cathinone (Khat),الكاثينون,tec-cathinone-khat,عربي + إنجليزي,technique,psychiatry,أساسيات علم النفس الفسيولوجي,145,Khat stimulant alkaloid; English printed
+6,Color Anomia,صعوبة تسمية الألوان,syn-color-anomia,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,153,Glossary entry
+7,Disciplinary Function,الوظيفة التأديبية,con-disciplinary-function,عربي + إنجليزي,concept,psychology,أساسيات علم النفس الفسيولوجي,52,Motivation function; English printed
+8,Expectancy Function,الوظيفة التوقعية,con-expectancy-function,عربي + إنجليزي,concept,psychology,أساسيات علم النفس الفسيولوجي,52,Motivation function; English printed
+9,Facial Agnosia,عدم التعرف على الوجوه,syn-facial-agnosia,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,156,Glossary entry
+10,Falsification of Memory,تحريف الذاكرة,con-falsification-of-memory,عربي + إنجليزي,concept,psychology,أساسيات علم النفس الفسيولوجي,156,Glossary entry
+11,Galen's Four Temperaments,الأمزجة الأربعة لجالينوس,con-galens-four-temperaments,عربي فقط,concept,psychology,أساسيات علم النفس الفسيولوجي,24,"Sanguine, choleric, melancholic, phlegmatic; English translated"
+12,Global Amnesia,فقدان ذاكرة كلي,syn-global-amnesia,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,157,Glossary entry
+13,Incentive Function,الوظيفة الحافزية,con-incentive-function,عربي + إنجليزي,concept,psychology,أساسيات علم النفس الفسيولوجي,52,Motivation function; English printed
+14,Khat Chewing Stages,المراحل التي يمر بها متعاطي القات,con-khat-chewing-stages,عربي فقط,concept,psychiatry,أساسيات علم النفس الفسيولوجي,146,"Activity, euphoria-calm, lethargy phases; English translated"
+15,Khat Use,تناول القات,con-khat-use,عربي + إنجليزي,concept,psychiatry,أساسيات علم النفس الفسيولوجي,143,Khat chewing habit; English printed
+16,Kretschmer's Body Type Theory,نظرية كرتشمر,con-kretschmers-body-type-theory,عربي فقط,concept,psychology,أساسيات علم النفس الفسيولوجي,24,Body-type theory linking physique and mental disorder; English translated
+17,Levels of Unconsciousness,مستويات اللاوعي,con-levels-of-unconsciousness,عربي فقط,concept,psychology,أساسيات علم النفس الفسيولوجي,15,Chapter 7 contents; English translated
+18,Sheldon's Somatotype Theory,نظرية شلدن,con-sheldons-somatotype-theory,عربي فقط,concept,psychology,أساسيات علم النفس الفسيولوجي,24,Body-type theory of personality; English translated
+19,Unconditioned Inhibition,الكف غير الشرطي,con-unconditioned-inhibition,عربي فقط,concept,psychology,أساسيات علم النفس الفسيولوجي,57,Pavlovian inhibition; English translated
+20,Verbal Aphasia,حبسة لفظية,syn-verbal-aphasia,عربي + إنجليزي,syndrome,psychiatry,أساسيات علم النفس الفسيولوجي,162,Glossary entry

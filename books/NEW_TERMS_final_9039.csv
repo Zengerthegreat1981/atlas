@@ -1,0 +1,12 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Choice Weight Scoring,الدرجة الوزنية للاختيار,proc-choice-weight-scoring,عربي + إنجليزي,procedure,psychology,الطرق الوزنية,,Davis 1959; printed in English
+2,Confidence Scoring,درجات الثقة,proc-confidence-scoring,عربي + إنجليزي,procedure,psychology,الطرق الوزنية,,Printed as Confidence Scores; Rippey 1968
+3,Empirical Scoring Method,طريقة الدرجات التجريبية,proc-empirical-scoring-method,عربي فقط,procedure,psychology,الطرق الوزنية,,Coombs and Woomer 1956; English translated
+4,Euclidean Scoring Method,الطريقة الإقليدية في تقدير الدرجات,proc-euclidean-scoring-method,عربي + إنجليزي,procedure,psychology,الطرق الوزنية,,Printed as Euclidean Method
+5,Guttman Weighting Method,طريقة الوزن لجتمان,proc-guttman-weighting-method,عربي + إنجليزي,procedure,psychology,الطرق الوزنية,,Printed in English; Guttman 1941
+6,Inferential Choice Scoring,طريقة الاختيار الاستنتاجي,proc-inferential-choice-scoring,عربي فقط,procedure,psychology,الطرق الوزنية,,English translated
+7,Mastery Tests,اختبارات التمكن,ins-mastery-tests,عربي + إنجليزي,instrument,psychology,الطرق الوزنية,,Printed in English
+8,Multiple Rank Order Scoring,طريقة التصحيح المتعدد الرتب,proc-multiple-rank-order-scoring,عربي فقط,procedure,psychology,الطرق الوزنية,,Printed as Multiple...; English translated
+9,Objective-Referenced Tests,الاختبارات مرجعية الهدف,ins-objective-referenced-tests,عربي + إنجليزي,instrument,psychology,الطرق الوزنية,,Printed as Objective Referenced Tests
+10,Quadratic Scoring Method,الطريقة التربيعية,proc-quadratic-scoring-method,عربي فقط,procedure,psychology,الطرق الوزنية,,English translated
+11,Subjective Probability Scoring,طريقة الاحتمال المقترح للإجابة,proc-subjective-probability-scoring,عربي فقط,procedure,psychology,الطرق الوزنية,,English translated

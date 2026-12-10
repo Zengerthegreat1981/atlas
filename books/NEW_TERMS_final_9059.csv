@@ -1,0 +1,7 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Beta-Binomial Model,نموذج بيتا ذي الحدين,con-beta-binomial-model,عربي فقط,concept,psychology,درجة القطع,4,English translated
+2,Binomial Model,نموذج ذي الحدين,con-binomial-model,عربي + إنجليزي,concept,psychology,درجة القطع,4,Cut-score model; English printed as Binomial
+3,Ebel Method,طريقة إيبل,proc-ebel-method,عربي فقط,procedure,psychology,درجة القطع,13,English translated
+4,Hofstee Method,طريقة هوفستي,proc-hofstee-method,عربي فقط,procedure,psychology,درجة القطع,6,English translated
+5,Mastery Learning,التعلم للإتقان,con-mastery-learning,عربي فقط,concept,psychology,درجة القطع,2,English translated; Arabic as phrased in text (التمكن والإتقان في التعليم)
+6,Nedelsky Method,طريقة نيدلسكي,proc-nedelsky-method,عربي فقط,procedure,psychology,درجة القطع,8,English translated

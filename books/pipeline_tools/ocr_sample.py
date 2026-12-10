@@ -2,7 +2,7 @@
 """usage: ocr_sample.py ORDER -> prints JSON {order, ar, la, en, words}: OCRs 2 middle pages to detect language of a scanned book."""
 import sys,os,csv,fitz,Vision,json,re
 from Foundation import NSData
-B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/final/"
+B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/"
 o=sys.argv[1]
 q=[r for r in csv.DictReader(open(B+'FINAL_BOOKS_QUEUE.csv',encoding='utf-8-sig')) if r['order']==o][0]
 try:

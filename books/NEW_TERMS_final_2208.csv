@@ -1,0 +1,19 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Communication Barriers,معوقات الاتصال,con-communication-barriers,عربي فقط,concept,psychology,مهارات الاتصال,7,English translated
+2,Communication Noise,التشويش,con-communication-noise,عربي + إنجليزي,concept,psychology,مهارات الاتصال,24,
+3,Communication Skills Self-Assessment Inventory,استقصاء تقدير مهاراتك في الاتصال بالآخرين,ins-communication-skills-self-assessment-inventory,عربي فقط,instrument,psychology,مهارات الاتصال,,English translated
+4,Conversation Skill,مهارة الحديث,tec-conversation-skill,عربي فقط,technique,psychology,مهارات الاتصال,9,English translated
+5,Dialogue Skill,مهارة الحوار,tec-dialogue-skill,عربي فقط,technique,psychology,مهارات الاتصال,9,English translated
+6,Face Language,لغة الوجه,con-face-language,عربي فقط,concept,psychology,مهارات الاتصال,8,English translated
+7,Face-to-Face Communication,الاتصال المباشر,con-face-to-face-communication,عربي + إنجليزي,concept,psychology,مهارات الاتصال,28,
+8,Formal Communication,الاتصال الرسمي,con-formal-communication,عربي + إنجليزي,concept,psychology,مهارات الاتصال,30,
+9,Hand Language,لغة اليدين,con-hand-language,عربي فقط,concept,psychology,مهارات الاتصال,9,English translated
+10,Horizontal Communication,الاتصال الأفقي,con-horizontal-communication,عربي + إنجليزي,concept,psychology,مهارات الاتصال,32,
+11,Informal Communication,الاتصال غير الرسمي,con-informal-communication,عربي + إنجليزي,concept,psychology,مهارات الاتصال,31,
+12,Introduction to Kinesics,مقدمة في علم الحركة الجسدية,wrk-introduction-to-kinesics,عربي + إنجليزي,work,psychology,مهارات الاتصال,87,
+13,Persuasion Skill,مهارة الإقناع,tec-persuasion-skill,عربي فقط,technique,psychology,مهارات الاتصال,9,English translated
+14,Sensory Communication,الاتصال الحسي,con-sensory-communication,عربي + إنجليزي,concept,psychology,مهارات الاتصال,19,
+15,Silent Language,اللغة الصامتة,con-silent-language,عربي + إنجليزي,concept,psychology,مهارات الاتصال,84,
+16,The Hidden Dimension,البعد الخفي,wrk-the-hidden-dimension,عربي + إنجليزي,work,psychology,مهارات الاتصال,88,
+17,Touch Language,لغة اللمس,con-touch-language,عربي فقط,concept,psychology,مهارات الاتصال,9,English translated
+18,Voice Language,لغة الصوت,con-voice-language,عربي فقط,concept,psychology,مهارات الاتصال,9,English translated

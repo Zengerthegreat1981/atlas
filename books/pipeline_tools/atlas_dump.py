@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """usage: atlas_dump.py ORDER [out.txt]  -> writes index/glossary/contents candidate pages text of that queue book (printed to stdout if no out)."""
 import csv,sys,re,fitz
-B="/Volumes/internal 50/AI projects/Atlas/books/"; F="/Volumes/internal 50/psych books ( build on it )/final/"
+B="/Volumes/internal 50/AI projects/Atlas/books/"; F="/Volumes/internal 50/psych books ( build on it )/"
 o=sys.argv[1]
 row=[r for r in csv.DictReader(open(B+'FINAL_BOOKS_QUEUE.csv',encoding='utf-8-sig')) if r['order']==o][0]
 d=fitz.open(F+row['path_in_final']);n=len(d)

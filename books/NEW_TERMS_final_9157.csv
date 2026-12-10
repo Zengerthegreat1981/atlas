@@ -1,0 +1,25 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Black Propaganda,دعاية سوداء,con-black-propaganda,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,355,Glossary entry
+2,Buddy System,لعبة رفاق السلاح,tec-buddy-system,عربي + إنجليزي,technique,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,315,English printed
+3,Combat Exhaustion,اعياء المعركة,syn-combat-exhaustion,عربي + إنجليزي,syndrome,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,353,Glossary entry
+4,Combat Panic,الرعب,con-combat-panic,عربي + إنجليزي,concept,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,294,English printed (Panic)
+5,Decentralization of Treatment,اللامركزية في العلاج,tec-decentralization-of-treatment,عربي + إنجليزي,technique,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,311,English printed (decentralization)
+6,Defensive Morale,المعنوية الدفاعية,con-defensive-morale,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,8,English translated
+7,Disease Rewarding Situation,مرض مجزي,con-disease-rewarding-situation,عربي + إنجليزي,concept,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,308,English printed
+8,Emotional Inoculation,تلقيح انفعالي,tec-emotional-inoculation,عربي + إنجليزي,technique,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,336,English printed
+9,Freezing Reaction in Combat,التجمد,con-freezing-reaction-in-combat,عربي + إنجليزي,concept,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,294,English printed (freezing) in glossary
+10,Grey Propaganda,دعاية رمادية,con-grey-propaganda,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,355,Glossary entry
+11,In-Group Feeling,شعور ذاتي بالجماعة,con-in-group-feeling,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,352,Glossary entry
+12,Military Group Dynamics,دينمية الجماعة,con-military-group-dynamics,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,5,English translated
+13,Military Personality,الشخصية العسكرية,con-military-personality,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,5,English translated
+14,Morale,الروح المعنوية,con-morale,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,354,Glossary entry
+15,Offensive Morale,المعنوية الهجومية,con-offensive-morale,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,8,English translated
+16,Post-Combat Syndrome,متلازمة ما بعد المعركة,syn-post-combat-syndrome,عربي + إنجليزي,syndrome,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,302,English printed
+17,Post-Traumatic Head Syndrome,متلازمة ما بعد صدمة الرأس,syn-post-traumatic-head-syndrome,عربي + إنجليزي,syndrome,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,320,English printed
+18,Psychology of Combat,سيكولوجية القتال,con-psychology-of-combat,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,8,English translated
+19,Psychology of Leadership in the Military,سيكولوجية القيادة,con-military-leadership-psychology,عربي فقط,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,5,English translated
+20,Short-Timer's Syndrome,متلازمة الوقت القصير,syn-short-timers-syndrome,عربي + إنجليزي,syndrome,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,300,English printed
+21,Situational Disorders,اضطرابات ظرفية,dis-situational-disorders,عربي + إنجليزي,disorder,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,357,Glossary entry
+22,Sleep Confusion,تشوش وذهول النوم,syn-sleep-confusion,عربي + إنجليزي,syndrome,psychiatry,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,297,English printed (obfuscation)
+23,Stereotype,نمط مقولب,con-stereotype,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,356,Glossary entry
+24,White Propaganda,دعاية بيضاء,con-white-propaganda,عربي + إنجليزي,concept,psychology,علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي,355,Glossary entry

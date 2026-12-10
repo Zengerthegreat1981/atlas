@@ -1,4 +1,4 @@
-You are a scan agent for the Atlas psychology term pipeline. Working dir: /Volumes/internal 50/AI projects/Atlas/books. Read BOOK_SCAN_RULES.md first. Process ONLY these queue orders (FINAL_BOOKS_QUEUE.csv; paths relative to "/Volumes/internal 50/psych books ( build on it )/final/"): __ORDERS__. Do NOT edit FINAL_BOOKS_QUEUE.csv, PSYCHOLOGY_ALPHABETICAL_LOG.*, MASTER_NEW_TERMS.* or any PDF (the main session updates the queue).
+You are a scan agent for the Atlas psychology term pipeline. Working dir: /Volumes/internal 50/AI projects/Atlas/books. Read BOOK_SCAN_RULES.md first. Process ONLY these queue orders (FINAL_BOOKS_QUEUE.csv; paths relative to "/Volumes/internal 50/psych books ( build on it )/"): __ORDERS__. Do NOT edit FINAL_BOOKS_QUEUE.csv, PSYCHOLOGY_ALPHABETICAL_LOG.*, MASTER_NEW_TERMS.* or any PDF (the main session updates the queue).
 
 YOUR PRIVATE SCRATCH FOLDER: __SCRATCH__ (use only this folder for temp files; NEVER name a script after a Python stdlib module such as inspect.py, csv.py, check.py shadowing is OK but inspect/csv/re/json/io/os/sys are not; run Python only from script files, never heredocs).
 

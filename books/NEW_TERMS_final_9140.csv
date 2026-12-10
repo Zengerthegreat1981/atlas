@@ -1,0 +1,19 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Action Method,طريقة الفعل,tec-action-method,عربي + إنجليزي,technique,psychology,السيكودراما,9,Psychodrama action method
+2,Adaline Starr,أدلين ستار,thk-adaline-starr,عربي + إنجليزي,thinker,psychology,السيكودراما,11,"Psychodrama author (Psychodrama: Rehearsal for Living, 1977); Arabic spelling English translated"
+3,Bifocal Psychodrama,السيكودراما ثنائية المركز,tec-bifocal-psychodrama,عربي + إنجليزي,technique,psychology,السيكودراما,33,Psychodrama variant
+4,Chain of Association Warm-Up,سلسلة التهيئة المترابطة,tec-chain-of-association-warm-up,عربي + إنجليزي,technique,psychology,السيكودراما,16,Psychodrama warm-up type
+5,Choredrama,الكوريودراما,tec-choredrama,عربي + إنجليزي,technique,psychology,السيكودراما,46,Dance-based psychodrama variant; Arabic transliteration is English translated
+6,Cluster Warm-Up,التهيئة التجميعية,tec-cluster-warm-up,عربي + إنجليزي,technique,psychology,السيكودراما,16,Psychodrama warm-up type
+7,Confidant Technique,الصديق الحميم,tec-confidant-technique,عربي + إنجليزي,technique,psychology,السيكودراما,37,Psychodrama technique (The Confidant)
+8,Counterspontaneity,التلقائية المضادة,con-counterspontaneity,عربي + إنجليزي,concept,psychology,السيكودراما,27,Psychodrama concept
+9,Directed Warm-Up,التهيئة الموجهة,tec-directed-warm-up,عربي + إنجليزي,technique,psychology,السيكودراما,17,Psychodrama warm-up type
+10,Future Projection Technique,إسقاط المستقبل,tec-future-projection-technique,عربي + إنجليزي,technique,psychology,السيكودراما,54,Psychodrama technique
+11,High Chair Technique,الكرسي العالي,tec-high-chair-technique,عربي + إنجليزي,technique,psychology,السيكودراما,27,Psychodrama chair technique
+12,Ira A. Greenberg,آيرا جرينبرج,thk-ira-a-greenberg,عربي + إنجليزي,thinker,psychology,السيكودراما,11,Psychodrama author (Greenberg 1974); full first name not printed
+13,Lewis Yablonsky,لويس يابلونسكي,thk-lewis-yablonsky,عربي + إنجليزي,thinker,psychology,السيكودراما,50,Psychodrama author; found in references only; Arabic spelling English translated
+14,Psychodramatic Club,نادي السيكودراما,org-psychodramatic-club,عربي + إنجليزي,organization,psychology,السيكودراما,46,Moreno-inspired psychodrama club
+15,Rehearsal Technique,فنية الإلقاء,tec-rehearsal-technique,عربي + إنجليزي,technique,psychology,السيكودراما,33,Psychodrama technique
+16,Silent Auxiliary Ego,الأنا المساعد الصامت,tec-silent-auxiliary-ego,عربي + إنجليزي,technique,psychology,السيكودراما,33,Psychodrama technique
+17,Staged Sociodrama,السوسيودراما ذات المراحل,tec-staged-sociodrama,عربي + إنجليزي,technique,psychology,السيكودراما,6,Sociodrama variant
+18,Training Psychodrama,السيكودراما التدريبية,tec-training-psychodrama,عربي + إنجليزي,technique,psychology,السيكودراما,18,Psychodrama variant

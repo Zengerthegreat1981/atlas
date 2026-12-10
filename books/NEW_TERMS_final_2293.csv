@@ -1,0 +1,16 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Area of Modulation,منطقة التنظيم,con-area-of-modulation,عربي + إنجليزي,concept,psychology,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,69,
+2,Area of Vigilance,منطقة التيقظ,con-area-of-vigilance,عربي + إنجليزي,concept,psychology,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,68,
+3,Color Agnosia,عمه الألوان,syn-color-agnosia,عربي + إنجليزي,syndrome,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,58,
+4,Expressive Language Disability,قصور التعبير اللغوي,dis-expressive-language-disability,عربي + إنجليزي,disorder,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,66,
+5,Fine Motor Skills Disability,القصور في المهارات الحركية الصغرى,dis-fine-motor-skills-disability,عربي + إنجليزي,disorder,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,67,
+6,Gross Motor Skills Disability,القصور في المهارات الحركية الكبرى,dis-gross-motor-skills-disability,عربي + إنجليزي,disorder,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,67,
+7,Maturational Spurt,نشاط النضج,con-maturational-spurt,عربي + إنجليزي,concept,psychology,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,65,
+8,Movement Agnosia,العجز عن التعرف على حركة الأشياء,syn-movement-agnosia,عربي + إنجليزي,syndrome,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,58,
+9,Neural Basis of ADHD,الأساس العصبي لقصور الانتباه والحركة المفرطة,con-neural-basis-of-adhd,عربي فقط,concept,psychology,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,8,English translated
+10,Ocular Apraxia,العمه الحركي البصري,syn-ocular-apraxia,عربي + إنجليزي,syndrome,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,55,
+11,Orbital Frontal Syndrome,الجزء المحجري الأمامي,syn-orbital-frontal-syndrome,عربي + إنجليزي,syndrome,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,52,
+12,Perseverative Speech,المداومة في الحديث,syn-perseverative-speech,عربي + إنجليزي,syndrome,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,59,
+13,Receptive Language Disability,قصور استقبال اللغة,dis-receptive-language-disability,عربي + إنجليزي,disorder,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,66,
+14,Spinal Cord Injury,إصابة النخاع الشوكي,dis-spinal-cord-injury,عربي + إنجليزي,disorder,psychiatry,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,28,
+15,Wechsler Memory Scale-Revised,مقياس ويكسلر المعدل للتذكر,ins-wechsler-memory-scale-revised,عربي + إنجليزي,instrument,psychology,ت - ٤٦٤١١٤٤ كمال سالم سيسالم,59,

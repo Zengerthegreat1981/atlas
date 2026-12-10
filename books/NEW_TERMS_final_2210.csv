@@ -1,0 +1,18 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Concept Acquisition,اكتساب المفاهيم,con-concept-acquisition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,7,English translated
+2,Conjunctive Concepts,مفاهيم الربط,con-conjunctive-concepts,عربي فقط,concept,psychology,نظريات التعلم والتعلم,88,English translated
+3,Creative Intuition,الحدس الإبداعي,con-creative-intuition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,74,English translated
+4,Discovery Intuition,الحدس الكشفي,con-discovery-intuition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,74,English translated
+5,Emotional Bias,التحيز الانفعالي,con-emotional-bias,عربي فقط,concept,psychology,نظريات التعلم والتعلم,33,English translated
+6,Evaluative Intuition,الحدس التقويمي,con-evaluative-intuition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,,English translated
+7,Flexibility Skill,مهارة المرونة,con-flexibility-skill,عربي فقط,concept,psychology,نظريات التعلم والتعلم,45,English translated
+8,Fluency Skill,مهارة الطلاقة,con-fluency-skill,عربي فقط,concept,psychology,نظريات التعلم والتعلم,45,English translated
+9,Goal Theory,نظرية الهدف,sch-goal-theory,عربي فقط,school,psychology,نظريات التعلم والتعلم,44,English translated
+10,Islamic Thinking,التفكير الإسلامي,con-islamic-thinking,عربي فقط,concept,psychology,نظريات التعلم والتعلم,6,English translated
+11,Mental Intuition,الحدس العقلي,con-mental-intuition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,74,English translated
+12,Metacognitive Planning Skill,مهارة التخطيط ما وراء المعرفية,tec-metacognitive-planning-skill,عربي فقط,technique,psychology,نظريات التعلم والتعلم,,English translated
+13,Originality Skill,مهارة الأصالة,con-originality-skill,عربي فقط,concept,psychology,نظريات التعلم والتعلم,45,English translated
+14,Philosophical Thinking,التفكير الفلسفي,con-philosophical-thinking,عربي فقط,concept,psychology,نظريات التعلم والتعلم,,English translated
+15,Practical Thinking,التفكير العملي,con-practical-thinking,عربي فقط,concept,psychology,نظريات التعلم والتعلم,138,English translated
+16,Predictive Intuition,الحدس التنبؤي,con-predictive-intuition,عربي فقط,concept,psychology,نظريات التعلم والتعلم,74,English translated
+17,Synthetic Thinking,التفكير التركيبي,con-synthetic-thinking,عربي فقط,concept,psychology,نظريات التعلم والتعلم,,English translated

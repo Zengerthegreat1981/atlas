@@ -1,0 +1,15 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Adlerian Personality Theory,نظرية الشخصية عند آدلر,sch-adlerian-personality-theory,عربي فقط,school,psychology,buf58352,308,English translated
+2,Experience Type,نمط الخبرة,con-experience-type,عربي فقط,concept,psychology,buf58352,312,English translated
+3,Jungian Personality Theory,نظرية الشخصية عند يونغ,sch-jungian-personality-theory,عربي فقط,school,psychology,buf58352,308,English translated
+4,Karen Horney's Neurotic Personality,الشخصية العصابية عند هورني,con-karen-horneys-neurotic-personality,عربي فقط,concept,psychology,buf58352,309,English translated
+5,Large Detail Response,الاستجابة الجزئية الكبيرة,con-rorschach-large-detail-response,عربي فقط,concept,psychology,buf58352,311,English translated
+6,Lawrence Frank's Projective Hypothesis,الإسقاط عند فرانك,con-lawrence-franks-projective-hypothesis,عربي فقط,concept,psychology,buf58352,309,English translated
+7,Murray's Method of Story Analysis,طريقة موراي في تحليل القصص,tec-murrays-method-of-story-analysis,عربي فقط,technique,psychology,buf58352,311,English translated
+8,Popular and Original Responses,الاستجابات المألوفة والمبتكرة,con-rorschach-popular-and-original-responses,عربي فقط,concept,psychology,buf58352,312,English translated
+9,Prepsychotic States,حالات ما قبل الفصام,syn-prepsychotic-states,عربي فقط,syndrome,psychiatry,buf58352,310,English translated
+10,Projective Tests,الاختبارات الإسقاطية,ins-projective-tests,عربي فقط,instrument,psychology,buf58352,309,English translated
+11,Small Detail Response,الاستجابة الجزئية الصغيرة,con-rorschach-small-detail-response,عربي فقط,concept,psychology,buf58352,311,English translated
+12,Space Response,استجابة الفراغ,con-rorschach-space-response,عربي فقط,concept,psychology,buf58352,311,English translated
+13,Tomkins Method of TAT Analysis,طريقة تومكنز,tec-tomkins-method-of-tat-analysis,عربي فقط,technique,psychology,buf58352,311,English translated
+14,Whole Response,الاستجابة الكلية,con-rorschach-whole-response,عربي فقط,concept,psychology,buf58352,311,English translated

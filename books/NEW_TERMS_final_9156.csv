@@ -1,0 +1,33 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Achieving Self,الذات الإنجازية,con-achieving-self,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,18,English translated
+2,Breast Self-Examination,الفحص الذاتي للثدي,tec-breast-self-examination,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,11,English translated
+3,Broad-Spectrum Cognitive Behavior Therapy,العلاج المعرفي السلوكي الواسع المدى,tec-broad-spectrum-cognitive-behavior-therapy,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,10,English translated
+4,Chronic Pain Management Programs,برامج إدارة الألم المزمن,tec-chronic-pain-management-programs,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,17,English translated
+5,Chronic Stress,الضغط المزمن,con-chronic-stress,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,14,English translated
+6,Cognitive Representations of Illness,التمثيلات المعرفية للمرض,con-cognitive-representations-of-illness,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,15,English translated
+7,Combining Occupational and Family Roles,الجمع بين الأدوار المهنية والأسرية,con-combining-occupational-and-family-roles,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,14,English translated
+8,Coping with Cancer,التعامل مع السرطان,tec-coping-with-cancer,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,21,English translated
+9,Coronary Heart Disease,أمراض القلب التاجية,dis-coronary-heart-disease,عربي + إنجليزي,disorder,psychology,علم النفس الصحي لشيلي تايلور,20,English printed in chapter title
+10,Diabetes Self-Management,مشكلات الإدارة الذاتية للسكري,tec-diabetes-self-management,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,20,English translated
+11,Family Therapy for Terminally Ill Patients,العلاج الأسري مع المرضى في مراحلهم النهائية,tec-family-therapy-terminally-ill-patients,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,19,English translated
+12,Health-Compromising Behaviors,السلوكيات الضارة بالصحة,con-health-compromising-behaviors,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,12,English translated
+13,HIV and AIDS Coping,التعامل مع فيروس نقص المناعة البشرية والإيدز,con-hiv-and-aids-coping,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,21,English translated
+14,Hospice Care,الرعاية في النزل,tec-hospice-care,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,19,English translated
+15,Hypertension,فرط ضغط الدم,dis-hypertension,عربي + إنجليزي,disorder,psychology,علم النفس الصحي لشيلي تايلور,20,English printed in chapter title
+16,Immunocompetence,الكفاءة المناعية,con-immunocompetence,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,21,English translated
+17,Kubler-Ross Five-Stage Theory,نظرية المراحل الخمس لكوبلر روس,sch-kubler-ross-five-stage-theory,عربي فقط,school,psychology,علم النفس الصحي لشيلي تايلور,19,English translated
+18,Mind-Body Relationship,العلاقة بين العقل والجسم,con-mind-body-relationship,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,8,English translated
+19,Moderators of Stress Experience,مهدئات الضغط,con-moderators-of-stress-experience,عربي + إنجليزي,concept,psychology,علم النفس الصحي لشيلي تايلور,14,English translated
+20,Negative Affect and Immune Function,الوجدان السلبي والأداء المناعي,con-negative-affect-and-immune-function,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,21,English translated
+21,Pain Management,إدارة الألم,tec-pain-management,عربي + إنجليزي,technique,psychology,علم النفس الصحي لشيلي تايلور,17,English printed in chapter title
+22,Patient Education,تعليم المرضى,tec-patient-education,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,19,English translated
+23,Patient-Provider Relationship,العلاقة بين المريض والقائم بالرعاية الصحية,con-patient-provider-relationship,عربي + إنجليزي,concept,psychology,علم النفس الصحي لشيلي تايلور,16,English printed in chapter title
+24,Physical Self,الذات الجسمية,con-physical-self,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,18,English translated
+25,Psychophysiology of Stress,فسيولوجية الضغط,con-psychophysiology-of-stress,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,13,English translated
+26,Psychosocial Factors in Cancer,العوامل النفسية الاجتماعية والسرطان,con-psychosocial-factors-in-cancer,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,21,English translated
+27,Rehabilitation in Chronic Illness,التأهيل والمرض المزمن,tec-rehabilitation-in-chronic-illness,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,18,English translated
+28,Smoking Cessation Interventions,إجراءات التدخل الموجهة لتقليل التدخين,tec-smoking-cessation-interventions,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,13,English translated
+29,Social Engineering of Health Behavior,الهندسة الاجتماعية,tec-social-engineering-of-health-behavior,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,11,English translated
+30,Stress and Eating,الضغط والأكل,con-stress-and-eating,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,12,English translated
+31,Symptom Perception,تمييز الأعراض,con-symptom-perception,عربي فقط,concept,psychology,علم النفس الصحي لشيلي تايلور,15,English translated
+32,Testicular Self-Examination,الفحص الذاتي للخصية,tec-testicular-self-examination,عربي فقط,technique,psychology,علم النفس الصحي لشيلي تايلور,12,English translated

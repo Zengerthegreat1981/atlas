@@ -1,0 +1,6 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,Dora Case,حالة دورا,stu-dora-case,عربي فقط,study,psychiatry,خمس حالات من التحليل النفسي,10,Freud case history of an 18-year-old hysteria patient; English translated
+2,Hysterical Phantasies,الخيالات الهستيرية,wrk-hysterical-phantasies,عربي + إنجليزي,work,psychiatry,خمس حالات من التحليل النفسي,419,Freud paper on hysterical phantasies and bisexuality; English printed in footnote
+3,Predisposition to Obsessional Neurosis,الاستعداد للعصاب القهري,wrk-predisposition-to-obsessional-neurosis,عربي + إنجليزي,work,psychiatry,خمس حالات من التحليل النفسي,469,Freud paper cited in Rat Man case; English printed in footnote
+4,Rat Man Case,حالة رجل الفئران,stu-rat-man-case,عربي فقط,study,psychiatry,خمس حالات من التحليل النفسي,480,Freud obsessional neurosis case; English translated
+5,Verbal Bridge,القنطرة اللفظية,con-verbal-bridge,عربي فقط,concept,psychiatry,خمس حالات من التحليل النفسي,440,Word-link between ideas in Rat Man analysis; English translated

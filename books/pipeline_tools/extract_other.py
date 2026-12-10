@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """usage: extract_other.py ORDER -> writes books/ocr_text/ORDER.txt from non-PDF files (docx doc dot rtf txt html epub pptx zip images). Prints chars written."""
 import sys,os,csv,re,zipfile,subprocess,tempfile,shutil,html
-B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/final/"
+B="/Volumes/internal 50/AI projects/Atlas/books/";F="/Volumes/internal 50/psych books ( build on it )/"
 o=sys.argv[1]
 q=[r for r in csv.DictReader(open(B+'FINAL_BOOKS_QUEUE.csv',encoding='utf-8-sig')) if r['order']==o][0]
 path=os.path.normpath(F+q['path_in_final'])
