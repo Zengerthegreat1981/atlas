@@ -38,3 +38,13 @@ con-dyadic-units: kept-unverified
 con-emotional-age: kept-unverified
 dis-emotional-disorder: kept-unverified
 con-empirical-reliability: kept-unverified
+con-erabi-style: kept-unverified
+con-escape-tendency: kept-unverified
+con-ethnic-unconscious: corrected
+con-expectancy-function: kept-unverified
+con-fantasized-loss: kept-unverified
+con-fearful-inhibitions: kept-unverified
+con-four-faces-of-insight: kept-unverified
+ins-general-activity-scale: corrected
+dis-grand-mal-epilepsy: verified
+dis-group-paranoia: kept-unverified

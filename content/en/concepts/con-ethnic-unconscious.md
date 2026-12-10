@@ -14,7 +14,8 @@ related:
 - id: "con-unconscious", title: "Unconscious", type: "مفهوم"
 gaps:
 - "The source is a psychology dictionary; its wording was not checked."
-- "The term is generally linked with ethnopsychiatry and cultural psychoanalysis, but its originator was not confirmed and none is named here."
+- "Attribution to Georges Devereux (ethnopsychiatry) rests on secondary snippets found in search results; his original definition was not read, so the account below is stated in general terms."
+- "Whether other authors use the term in a different sense was not checked."
 ---
 
 # Ethnic Unconscious
@@ -23,7 +24,7 @@ Ethnic unconscious is a term from cultural psychoanalysis and ethnopsychiatry fo
 
 ## Origins
 
-Psychoanalysis began as a theory of the individual, but from early on analysts and anthropologists asked how culture enters the unconscious. Work on culture and personality in the twentieth century, and later ethnopsychiatry, tried to describe how societies form typical conflicts and defences. The expression ethnic unconscious is used in that tradition. Which author introduced it and in exactly what sense could not be confirmed for this entry.
+The expression is associated with the French-American ethnopsychoanalyst and anthropologist Georges Devereux, who worked in the mid twentieth century to combine psychoanalysis and anthropology. Secondary accounts of his work say he used the concept of an ethnic unconscious to describe how a culture decides which defence mechanisms and impulses stay available to awareness and which must be repressed. His relevant books include Essais d'ethnopsychiatrie generale (1970) and Basic Problems of Ethnopsychiatry (English edition 1980). Devereux's original wording was not read for this entry, so the points below are a general summary and not a close account of his text. Tobie Nathan, a later ethnopsychiatrist, is reported to treat the unconscious as particular to each culture, in contrast to Devereux's stress on the unity of human psychological functioning.
 
 ## Core Idea
 
@@ -40,5 +41,7 @@ Critics argue that the concept is hard to test and risks treating cultures as un
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Devereux, G. (1980). Basic Problems of Ethnopsychiatry. Chicago: University of Chicago Press.
+- Devereux, G. (1970). Essais d'ethnopsychiatrie generale. Paris: Gallimard.
 - Kirmayer, L. J. (2001). Cultural variations in the clinical presentation of depression and anxiety: Implications for diagnosis and treatment. Journal of Clinical Psychiatry, 62(Suppl. 13), 22-30.
 - Term source in the Atlas book collection: معجم علم النفس, p. 227.

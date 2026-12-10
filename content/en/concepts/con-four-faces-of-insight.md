@@ -13,8 +13,8 @@ related:
 - id: "con-cognitive-strategies", title: "Cognitive Strategies", type: "مفهوم"
 - id: "con-embodied-cognition", title: "Embodied Cognition: The Mind Extends into the Body", type: "مفهوم"
 gaps:
-- "The four faces named in the source book were not located and are not listed; the origin of the phrase as a framework was not confirmed."
-- "The page therefore describes the research on insight in general and does not reproduce the book's four-part scheme."
+- "The four faces named in the source book were not located; the phrase itself was not found in other sources."
+- "Rock's book presents a four-stage model called ARIA (Awareness, Reflection, Insight, Action) according to secondary summaries, and the Arabic phrase may refer to it or to another four-part list; this was not confirmed against the book."
 ---
 
 # Four Faces of Insight
@@ -31,7 +31,7 @@ In the 2000s, Mark Beeman, John Kounios, and colleagues studied insight using wo
 
 ## The Book's Use
 
-David Rock's book on the neuroscience of work, the source named here, draws on such findings to advise on how to create conditions for insight, for example by quieting mental noise and allowing time to reflect. The book frames insight in terms of its steps and characteristics. Because the exact framework was not checked, the page does not present the four elements.
+David Rock's book on the neuroscience of work, the source named here, draws on such findings to advise on how to create conditions for insight, for example by quieting mental noise and allowing time to reflect. Secondary summaries describe a four-stage model in the book called ARIA, standing for Awareness, Reflection, Insight and Action, though one organisation's article words the third stage as illumination. Whether the Arabic phrase four faces of insight refers to this model was not confirmed, and the page does not equate them.
 
 ## Cautions
 
@@ -40,5 +40,6 @@ Popular accounts often simplify the research. Insight remains difficult to induc
 ## Sources
 
 - Kounios, J., & Beeman, M. (2009). The Aha! moment: The cognitive neuroscience of insight. Current Directions in Psychological Science, 18(4), 210-216.
+- NeuroLeadership Group. ARIA: Your Insight-Generation Power Tool (web article, neuroleadership.com).
 - Rock, D. (2009). Your Brain at Work: Strategies for Overcoming Distraction, Regaining Focus, and Working Smarter All Day Long. New York: HarperBusiness.
 - Term source in the Atlas book collection: دماغك في أثناء العمل - ديفيد روك, p. 222.

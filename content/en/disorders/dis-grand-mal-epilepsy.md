@@ -15,8 +15,9 @@ related:
 - id: "dis-akinetic-epilepsy", title: "Akinetic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cryptogenic-epilepsy", title: "Cryptogenic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 gaps:
+- "The mapping of grand mal to generalized tonic-clonic seizure, and of petit mal to absence seizure, was checked against summaries of the 2017 ILAE classification; the full papers were not read."
 - "Exact historical origin of the grand mal and petit mal pair was not confirmed."
-- "No source page was opened; mapping to current ILAE terms is stated in general terms."
+- "Clinical details were not checked against a source page."
 ---
 
 # Grand Mal Epilepsy

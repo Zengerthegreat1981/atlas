@@ -15,13 +15,13 @@ related:
 - id: "dis-delusional-jealousy", title: "Delusional Jealousy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-amorous-paranoia", title: "Amorous Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin of the term group paranoia was not confirmed."
+- "No standard psychology or psychiatry dictionary entry for group paranoia was found online; the term appears to be an older or non-standard label, and its origin is unconfirmed."
 - "Its relationship to induced delusional disorder is described generally, not from a source page."
 ---
 
 # Group Paranoia
 
-Group paranoia is an older psychiatric label for a delusional system of persecution that is shared, or seems to be shared, by several people rather than held by one individual. Dictionaries of psychology list it beside individual forms such as acute, latent and jealousy paranoia. It is not a diagnosis in current classifications, which handle shared beliefs under induced delusional disorder and treat collective suspicion as a social phenomenon.
+Group paranoia is an older psychiatric label for a delusional system of persecution that is shared, or seems to be shared, by several people rather than held by one individual. Dictionaries of psychology list it beside individual forms such as acute, latent and jealousy paranoia. No standard dictionary entry for the exact phrase was found, so it should be treated as a non-standard, older label. It is not a diagnosis in current classifications, which handle shared beliefs under induced delusional disorder and treat collective suspicion as a social phenomenon.
 
 ## Terminology
 

@@ -19,8 +19,8 @@ related:
 - id: "ins-body-activity-scale", title: "Body Activity Scale", type: "أداة قياس"
 - id: "con-bipolar-spectrum", title: "Bipolar Spectrum Disorders", type: "مفهوم"
 gaps:
-- "The origin, items and norms were not confirmed."
-- "Whether the scale is part of the MMPI-2 or MMPI-2-RF scoring was not checked."
+- "The Arabic source (an MMPI-2 and MMPI-2-RF text) was not opened, so it is unconfirmed whether it names this scale in the MMPI context."
+- "The only established instrument found with a scale of this exact name is the General Activity (G) scale of the Guilford-Zimmerman Temperament Survey (1948); items and norms were not seen."
 - "Psychometric properties were not reviewed."
 ---
 
@@ -34,7 +34,7 @@ Activity level appears in several theories of temperament. In children it refers
 
 ## Likely Content
 
-A scale of this type contains statements about speed of work, restlessness, enthusiasm for activity, need for rest and preference for a busy or a quiet life. Respondents agree or disagree, and the total is compared with norms. Scales named general activity also exist as part of other temperament inventories, such as those of the Guilford tradition.
+The scale most clearly documented under this name is the General Activity (G) scale, the first of ten scales of the Guilford-Zimmerman Temperament Survey (Guilford and Zimmerman, 1948), alongside Restraint, Ascendance, Sociability, Emotional Stability, Objectivity, Friendliness, Thoughtfulness, Personal Relations and Masculinity. Informal descriptions say it concerns overall energy, speed of action and a tendency to be busy, but the official manual was not seen. Items and norms are therefore not given here. Whether the MMPI-2 source refers to this scale or to another activity measure was not confirmed.
 
 ## Meaning of Scores
 
@@ -46,6 +46,7 @@ Since the name and structure of the scale were not verified, this page makes no 
 
 ## Sources
 
+- Guilford, J. P., & Zimmerman, W. S. (1948). Guilford-Zimmerman Temperament Survey (test manual and inventory).
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Butcher, J. N. (Ed.). *Oxford Handbook of Personality Assessment*. New York: Oxford University Press.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
