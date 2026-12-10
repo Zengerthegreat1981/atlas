@@ -15,8 +15,8 @@ related:
 - id: "dis-epileptic-fit", title: "Epileptic Fit", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Dates and role of Charcot were stated from general knowledge."
-- "No source page was opened."
+- "A public historical source confirmed Charcot's association with hysteroepilepsy and the later use of non-epileptic seizure terminology."
+- "The Arabic source-book citation and several listed bibliography entries were not publicly checked."
 ---
 
 # Hysterical Epilepsy

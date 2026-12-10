@@ -15,13 +15,13 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "The Arabic source's classification of fluency factors was not checked."
-- "Correlation sizes are not stated."
+- "The Arabic source-book citation was not independently checked."
+- "The correlational claims in this page were not independently checked."
 ---
 
 # Ideational Fluency
 
-**Ideational fluency** is the ability to produce many ideas quickly in response to a task or topic, regardless of their quality. It is one of the classic fluency factors identified in research on intelligence and creativity, and it is usually measured by counting how many ideas a person generates in a fixed time. It matters because the number of ideas produced is a component of divergent thinking and of tests of creative potential.
+**Ideational fluency** is the ability to produce a variety of semantic ideas rapidly in response to a task. In Guilford's framework, it is divergent production of semantic units. It is commonly measured by the number of valid ideas generated under a time limit and is distinct from originality, which concerns unusual responses.
 
 ## Origins
 
@@ -41,7 +41,6 @@ Critics argue that divergent-thinking tests capture only a narrow part of creati
 
 ## Sources
 
-- Guilford, J. P. (1967). The Nature of Human Intelligence. McGraw-Hill.
-- Torrance, E. P. (1974). Torrance Tests of Creative Thinking. Scholastic Testing Service.
-- Runco, M. A. (2014). Creativity: Theories and Themes (2nd ed.). Academic Press.
+- Guilford, J. P. (1967). *The Nature of Human Intelligence*. McGraw-Hill.
+- Cavat, A. (1967). *Relationships of Selected Measures of Creativity and Intelligence in Disadvantaged Youth*. Marquette University.
 - Term source in the Atlas book collection: الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2), p. 743.

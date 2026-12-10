@@ -15,8 +15,8 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The historical examples were stated generally and not checked."
-- "No source page was opened."
+- "Functional limb weakness and the limits of Hoover's sign were confirmed from an opened clinical source."
+- "The historical examples, the Arabic source-book citation, and several listed bibliography entries were not publicly checked."
 ---
 
 # Hysterical Paraplegia

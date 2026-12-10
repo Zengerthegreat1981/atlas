@@ -14,8 +14,8 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-autism-spectrum", title: "Autism Spectrum Disorder", type: "مفهوم"
 gaps:
-- "The Arabic source's exact wording was not checked."
-- "Intervention outcomes are not quantified."
+- "Reduced sensory responsiveness and its inclusion in autism diagnostic criteria were confirmed."
+- "The Arabic source-book citation and intervention outcomes were not independently checked."
 ---
 
 # Hyposensitivity

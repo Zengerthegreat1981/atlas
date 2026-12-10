@@ -15,7 +15,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
 - "The first user of the exact phrase was not identified."
-- "Mass-illness examples are not detailed."
+- "Public literature confirmed that mass psychogenic illness can spread through suggestion or imitation; the Arabic source-book citation was not publicly checkable."
 ---
 
 # Hysterical Imitation

@@ -15,8 +15,8 @@ related:
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The reference to the case of Little Hans was made from general knowledge and not confirmed."
-- "No source page was opened."
+- "A public primary-text source confirmed Freud's use of anxiety hysteria in the Little Hans case."
+- "The Arabic source-book citation and several listed bibliography entries were not publicly checked."
 ---
 
 # Hysterical Phobia

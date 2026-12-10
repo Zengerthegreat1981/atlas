@@ -14,8 +14,8 @@ related:
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 - id: "con-secure-attachment", title: "Secure Attachment", type: "مفهوم"
 gaps:
-- "The framework's empirical validation was not checked."
-- "The 1995 publication details come from bibliographic memory and should be confirmed."
+- "The Arabic source-book citation was not independently checked."
+- "This page does not establish the framework's independent empirical validation."
 ---
 
 # I Have I Am I Can Resilience Framework
@@ -24,7 +24,7 @@ The **I Have, I Am, I Can resilience framework** is a way of describing the inne
 
 ## Origins
 
-The framework is associated with Edith Grotberg, who presented it in a 1995 guide for the Bernard van Leer Foundation on promoting resilience in children, and in later writing from the International Resilience Project. The Arabic book on child maltreatment used as the Atlas source cites the model when discussing how abused children can be supported. The Arabic title in the manifest is an approximate rendering of the English phrase.
+The framework is associated with Edith Grotberg's International Resilience Project. A 1995 project report describes research with children and caregivers in several countries and identifies a vocabulary of external, internal, and social resilience resources: I Have, I Am, and I Can. Grotberg's 1995 guide is titled *A Guide to Promoting Resilience in Children: Strengthening the Human Spirit*.
 
 ## The Three Components
 
@@ -40,7 +40,6 @@ The model is descriptive and has had limited independent testing, and its lists 
 
 ## Sources
 
-- Grotberg, E. H. (1995). A Guide to Promoting Resilience in Children: Strengthening the Human Spirit. Bernard van Leer Foundation.
-- Masten, A. S. (2014). Ordinary Magic: Resilience in Development. Guilford Press.
-- Ungar, M. (2011). The social ecology of resilience: Addressing contextual and cultural ambiguity of a nascent construct. American Journal of Orthopsychiatry, 81(1), 1-17.
+- Grotberg, E. H. (1995). The International Resilience Project: Research and Application. ERIC ED423955.
+- Grotberg, E. H. (1995). *A Guide to Promoting Resilience in Children: Strengthening the Human Spirit*. Bernard van Leer Foundation.
 - Term source in the Atlas book collection: كتاب الإساءة إلى الأطفال - أوسم وصفي, p. 48.

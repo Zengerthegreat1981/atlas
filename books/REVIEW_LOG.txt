@@ -890,3 +890,46 @@ con-impaired-reality-testing: kept-unverified: Kernberg 1975 Jason Aronson and b
 con-impasse-layer: kept-unverified: layer names vary across sources (gap added); Gestalt Therapy Wikipedia and other fetches did not show layers (some fetch-blocked); Arabic source uncheckable
 con-imperative-idea: kept-unverified: French 19th-century origin and idee fixe/obsession link confirmed via Wikipedia; APA Dictionary entry not found; Arabic source uncheckable
 con-impulse: kept-unverified: DSM-5 category list (IED, kleptomania, pyromania) confirmed on psychiatry.org; Moeller 2001 AJP 158(11):1783-1793 confirmed via search (AJP fetch-blocked); Arabic source uncheckable
+con-idiographic-functional-analysis: kept-unverified: Haynes et al 1997 and Haynes & OBrien 2000 confirmed via Crossref, Nezu et al 2004 via OpenAlex, functional analysis via Wikipedia; Arabic source and trial figures unchecked, gaps updated
+dis-hypnoid-hysteria: kept-unverified: historical source opened; Arabic source-book and some bibliography remain uncheckable
+con-hypoarousal-symptoms: kept-unverified: public clinical source opened; Arabic source-book and cited books not checked in full
+con-hyposensitivity: kept-unverified: public autism and sensory-processing sources opened; Arabic source-book and intervention evidence not fully checked
+dis-hysterical-chorea: kept-unverified: functional movement-disorder source opened; exact historical label and Arabic source-book uncheckable
+dis-hysterical-epilepsy: kept-unverified: historical and modern terminology source opened; Arabic source-book and bibliography not fully checked
+dis-hysterical-fit: kept-unverified: historical source opened; Arabic source-book, later critiques, and bibliography not fully checked
+con-hysterical-imitation: kept-unverified: public social-contagion source opened; exact label provenance and Arabic source-book uncheckable
+dis-hysterical-paraplegia: kept-unverified: clinical source opened; historical examples, Arabic source-book, and bibliography not fully checked
+dis-hysterical-phobia: kept-unverified: Freud primary text opened; Arabic source-book and bibliography not fully checked
+dis-hysterical-reaction: kept-unverified: DSM-I source opened; Adolf Meyer attribution, Arabic source-book, and bibliography not fully checked
+dis-hysterical-tic: corrected: replaced obsolete terminology with current functional tic-like behavior evidence; Arabic source unverified
+dis-hysterical-trance: corrected: aligned classification with ICD-11; Arabic source unverified
+con-i-have-i-am-i-can-resilience-framework: corrected: confirmed Grotberg framework and 1995 project; Arabic source unverified
+con-i-thou-relationship: kept-unverified: core claims confirmed; Arabic source and dialogue detail unverified
+con-id: kept-unverified: Freud and Groddeck attribution confirmed; Arabic source unverified
+con-idealistic-criterion-of-normality: kept-unverified: source book confirmed; Arabic source and framework detail unverified
+con-ideation: kept-unverified: clinical suicidal-ideation definition confirmed; Arabic source unverified
+con-ideational-fluency: corrected: definition aligned with Guilford framework; Arabic source and correlates unverified
+con-identification-with-the-collective-psyche: corrected: Jung formulation aligned with Volume 7; Arabic source unverified
+ins-identity-style-inventory: corrected: aligned ISI-5 structure and validation claims; Arabic source unverified
+dis-idiopathic-epilepsy: corrected: clarified 2017 ILAE retention of IGE for 4 core syndromes; Fisher 2014, Scheffer 2017, and 1989 classification confirmed via Crossref/Wikipedia; Arabic source unchecked, gaps updated
+con-idiosyncrasy: kept-unverified: definitions and Greek etymology confirmed via APA Dictionary and Wikipedia, Edwards & Aronson 2000 via Crossref; Arabic source p. 105 unchecked, gaps updated
+con-infantile-complex: kept-unverified: Laplanche 1973 confirmed via Wellcome record; rest and Arabic source unconfirmed
+con-inferential-thinking: kept-unverified: Graesser citation and inference types confirmed; fetch-blocked on PubMed; Arabic source unchecked
+con-inferiority-complex: corrected: Understanding Human Nature edition fixed (Allen and Unwin 1927), 1917 entry noted as translation of 1907; Arabic source unchecked
+con-inferiority-feeling: corrected: Understanding Human Nature edition fixed; Festinger confirmed via search; Arabic source unchecked
+con-disc-influence-style: corrected: Marston's original types/dimensions and Clarke 1956 added from Wikipedia; APA and Arabic source unchecked
+con-informal-communication: kept-unverified: grapevine term confirmed via Wikipedia, Davis 1953 only via bibliographies; fetch-blocked on others
+con-information-variance: kept-unverified: citations confirmed via search; fetch-blocked on Cambridge; term sense unconfirmed
+con-informational-identity-style: corrected: Berzonsky 1989 pages fixed to 267-281 per search; fetch-blocked on Sage and PMC
+con-informational-stress: kept-unverified: Eppler and Mengis confirmed via search, overload via Wikipedia; Arabic term unconfirmed
+con-infp-personality-type: corrected: Big Five correlation claim fixed per Wikipedia (McCrae and Costa); Pittenger journal details disputed
+con-inconsistent-parenting-style: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+evt-independent-living-movement: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-index-of-commonality: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-index-scores: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-indirect-communication: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-indirect-measurement: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-individual-differences: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+dis-induced-delusional-disorder: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-inductive-ability: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-inductive-thinking-teaching-model: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays

@@ -15,8 +15,8 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The associations with Adolf Meyer and the DSM of 1952 were stated from general knowledge."
-- "No source page was opened."
+- "An opened copy of DSM-I confirmed its conversion reaction and dissociative reaction categories."
+- "The association with Adolf Meyer, the Arabic source-book citation, and several listed bibliography entries were not publicly checked."
 ---
 
 # Hysterical Reaction

@@ -14,8 +14,7 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "The Arabic dictionary entry was not checked word by word."
-- "No risk statistics are given."
+- "The Arabic source-book citation was not independently checked."
 ---
 
 # Ideation
@@ -40,7 +39,5 @@ The word is used loosely across fields, so the intended meaning should be checke
 
 ## Sources
 
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Posner, K., et al. (2011). The Columbia-Suicide Severity Rating Scale. American Journal of Psychiatry, 168(12), 1266-1277.
-- Guilford, J. P. (1967). The Nature of Human Intelligence. McGraw-Hill.
+- American Psychological Association. (2018). Suicidal ideation. *APA Dictionary of Psychology*.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 103.

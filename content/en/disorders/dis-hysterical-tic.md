@@ -15,29 +15,28 @@ related:
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Observations about recent trends are summarized from general knowledge and were not checked."
-- "No source page was opened."
+- "The Arabic source-book citation was not independently checked."
 ---
 
 # Hysterical Tic
 
-Hysterical tic is an older term for sudden, repeated movements or sounds believed to be of psychological origin rather than the result of a neurological tic disorder. In modern usage such presentations are described as functional tic-like behaviors, which can arise abruptly, often in adolescents, and are distinguished from tics in Tourette syndrome and related disorders.
+Hysterical tic is an obsolete label. It has been used for movements or vocalizations attributed to psychological causes rather than to a primary tic disorder. Contemporary clinical literature instead discusses *functional tic-like behaviors* within functional neurological disorder; the historical term does not identify a current diagnostic category.
 
 ## Meaning
 
-Tics are brief, sudden, recurrent movements or vocalizations. In neurological tic disorders they begin in childhood, wax and wane, are preceded by a premonitory urge and can be briefly suppressed. Older writers used the word hysterical for tics that seemed to lack a neurological explanation or that appeared in connection with emotional events.
+Tics are sudden movements or vocalizations. Tourette syndrome requires both motor and vocal tics, onset before age 18, and persistence for at least a year. A clinical assessment distinguishes a tic disorder from other causes of tic-like symptoms; no single observed feature establishes that distinction.
 
 ## Recent Observations
 
-Clinicians in several countries reported increases in functional tic-like behaviors during and after the COVID-19 pandemic, especially among teenage girls, with a sudden onset, complex movements or vocalizations and an association with social media exposure. Researchers have proposed contributions from stress, anxiety and social influences, while noting that this area is still under study and that explanations remain debated.
+Reports during the COVID-19 period described some young people with rapid-onset, complex tic-like behaviors. Expert guidance describes later onset and rapid evolution as features that may contribute to a functional diagnosis when considered with the full history and examination. Such features are not diagnostic in isolation.
 
 ## Differences From Tourette Syndrome
 
-Functional tic-like behaviors tend to begin later, to start suddenly with severe symptoms, to include more complex or unusual movements, and to respond poorly to the treatments used for primary tics. They may coexist with true tics. Distinguishing them requires an expert assessment of the history and observation of the movements.
+Functional tic-like behaviors can coexist with tic disorders. Assessment therefore considers onset, course, phenomenology, medical history, and co-occurring conditions rather than applying a checklist mechanically.
 
 ## Classification
 
-DSM-5-TR categorizes them under functional neurological symptom disorder when criteria are met, with tics as a presenting symptom, and primary tic disorders are listed under neurodevelopmental disorders. The label hysterical is not used in modern manuals.
+The label *hysterical* is not used in current diagnostic terminology. Current descriptions commonly use functional tic-like behaviors or functional neurological disorder, while primary tic disorders are assessed separately.
 
 ## Care
 
@@ -45,7 +44,6 @@ Care is directed by neurology, psychiatry and psychology specialists on an indiv
 
 ## Sources
 
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- Müller-Vahl, K. R., Pisarenko, A., Jakubovski, E., et al. (2022). Stop that! It's not Tourette's but a new type of mass sociogenic illness. Brain, 145(2), 476-480.
-- Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Malaty, I. A., et al. (2022). Diagnosis and Management of Functional Tic-Like Phenomena. *Journal of Clinical Medicine*, 11(21), 6470.
+- Centers for Disease Control and Prevention. (2025). Diagnosing Tic Disorders.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 536.

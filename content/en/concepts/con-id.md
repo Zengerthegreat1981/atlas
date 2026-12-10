@@ -16,8 +16,7 @@ related:
 - id: "con-repression", title: "Repression and the Primary Defense Mechanisms", type: "مفهوم"
 - id: "con-pleasure", title: "Pleasure", type: "مفهوم"
 gaps:
-- "The Arabic dictionary's exact definition was not checked."
-- "The Groddeck origin of the word is stated from general knowledge and should be confirmed."
+- "The Arabic source-book citation was not independently checked."
 ---
 
 # Id
@@ -42,7 +41,5 @@ Critics argue that the id and the structural model are not testable, that Freud'
 
 ## Sources
 
-- Freud, S. (1923). The Ego and the Id. Standard Edition, Vol. 19.
-- Freud, S. (1933). New Introductory Lectures on Psycho-Analysis. Standard Edition, Vol. 22.
-- Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
+- Freud, S. (1923). *The Ego and the Id*.
 - Term source in the Atlas book collection: المعجم الموسوعي للتحليل النفسي ج, p. 194.

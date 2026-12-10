@@ -15,8 +15,8 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Specific historical case descriptions were not reviewed."
-- "No source page was opened."
+- "The modern principle that functional movement disorders require positive clinical features was confirmed."
+- "Specific historical use of this exact label and the Arabic source-book citation were not publicly checked."
 ---
 
 # Hysterical Chorea

@@ -15,8 +15,8 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The division of credit between Breuer and Freud for specific concepts was not confirmed."
-- "No source page was opened."
+- "The historical use of hypnoid states in Studies on Hysteria was confirmed; the division of authorship for every concept was not independently established."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Hypnoid Hysteria

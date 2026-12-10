@@ -15,13 +15,12 @@ related:
 - id: "con-archetype", title: "The Archetype", type: "مفهوم"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "The match between the Arabic title and Jung's original terms was not verified."
-- "The source page number was not checked."
+- "The Arabic source-book citation was not independently checked."
 ---
 
 # Identification with the Collective Psyche
 
-**Identification with the collective psyche** is a term from Carl Jung's analytical psychology for a state in which the individual takes on the contents of the collective unconscious, for instance an archetypal image, as if they were personal qualities, and so loses distinction between the self and these universal contents. Jung treats this as a danger to individuation. The idea matters as part of his account of psychological inflation and of the relation between persona and the deeper psyche.
+**Identification with the collective psyche** is a term in Carl Jung's analytical psychology. In *Two Essays on Analytical Psychology*, Jung describes it as an attempted escape after a collapse of the conscious persona: the person accepts collective-psychic contents so completely that they are no longer experienced as separate. Jung connects this state with inflation and treats individuation as an alternative.
 
 ## Origins
 
@@ -41,7 +40,6 @@ The concept relies on the existence of a collective unconscious, which is not ac
 
 ## Sources
 
-- Jung, C. G. (1966). Two Essays on Analytical Psychology. Collected Works, Vol. 7. Princeton University Press.
-- Jung, C. G. (1969). The Archetypes and the Collective Unconscious. Collected Works, Vol. 9, Part 1. Princeton University Press.
-- Samuels, A., Shorter, B., & Plaut, F. (1986). A Critical Dictionary of Jungian Analysis. Routledge.
+- Jung, C. G. (1966). *Two Essays on Analytical Psychology*. Collected Works, Vol. 7. Princeton University Press.
+- International Association of Analytical Psychology. Volume 7: Two Essays on Analytical Psychology.
 - Term source in the Atlas book collection: البنية النفسية عند الانسان ل كارل يونغ, p. 144.

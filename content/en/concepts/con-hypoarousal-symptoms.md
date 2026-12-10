@@ -15,8 +15,8 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "thk-dsiegel", title: "Daniel J. Siegel", type: "مفكر"
 gaps:
-- "The disputed physiological status of the polyvagal account is noted but not resolved here."
-- "No symptom prevalence figures are claimed."
+- "The window-of-tolerance account of hypoarousal as numbness and despair was confirmed; its physiological mechanisms are not resolved here."
+- "The Arabic source-book citation and the cited books were not publicly checked in full."
 ---
 
 # Hypoarousal Symptoms

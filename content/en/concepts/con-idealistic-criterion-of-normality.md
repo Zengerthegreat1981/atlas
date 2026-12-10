@@ -15,8 +15,8 @@ related:
 - id: "con-norm", title: "Norm", type: "مفهوم"
 - id: "con-save-normal", title: "Frances' Critique: Saving Normal", type: "مفهوم"
 gaps:
-- "Details of the Arabic source's list were not checked."
-- "The 1966 and 1958 dates and titles are from bibliographic memory."
+- "The Arabic source-book citation was not independently checked."
+- "The page confirms the existence and subject matter of Offer and Sabshin's book, not every historical detail of its framework."
 ---
 
 # Idealistic Criterion of Normality
@@ -41,7 +41,5 @@ Critics note that the ideal depends on the culture and the theorist, that almost
 
 ## Sources
 
-- Offer, D., & Sabshin, M. (1966). Normality: Theoretical and Clinical Concepts of Mental Health. Basic Books.
-- Jahoda, M. (1958). Current Concepts of Positive Mental Health. Basic Books.
-- Maslow, A. H. (1954). Motivation and Personality. Harper.
+- Offer, D., & Sabshin, M. (1966). *Normality: Theoretical and Clinical Concepts of Mental Health*. Basic Books.
 - Term source in the Atlas book collection: كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip, p. file 23.

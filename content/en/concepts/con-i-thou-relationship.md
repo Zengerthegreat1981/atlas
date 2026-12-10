@@ -15,8 +15,8 @@ related:
 - id: "tec-existential-dialogue", title: "Existential Dialogue", type: "تقنية/تدخل علاجي"
 - id: "con-existential-crises", title: "Existential Crises", type: "مفهوم"
 gaps:
-- "The details of the 1957 Buber and Rogers dialogue were not checked."
-- "The Arabic source's treatment of the idea was not read in full."
+- "The Arabic source-book citation was not independently checked."
+- "This page does not independently verify the details of the 1957 Buber-Rogers dialogue."
 ---
 
 # I-Thou Relationship
@@ -41,7 +41,6 @@ Critics say the idea is poetic and hard to define or test, and that it can clash
 
 ## Sources
 
-- Buber, M. (1923). Ich und Du. Insel Verlag. (English: I and Thou, trans. R. G. Smith, 1937; trans. W. Kaufmann, 1970.)
-- Kirschenbaum, H., & Henderson, V. L. (Eds.). (1989). The Carl Rogers Reader. Houghton Mifflin.
-- Yalom, I. D. (1980). Existential Psychotherapy. Basic Books.
+- Buber, M. (1923). *Ich und Du* [*I and Thou*].
+- Zank, M. (2026). Martin Buber. *Stanford Encyclopedia of Philosophy*.
 - Term source in the Atlas book collection: نظرية الإرشاد والعلاج النفسي الوجودي بالمعنى - مقاربة نفسية إرشادية, p. 15.

@@ -15,8 +15,8 @@ related:
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-epileptic-fit", title: "Epileptic Fit", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The description of Charcot's stages and later critiques were stated from general knowledge."
-- "No source page was opened."
+- "A historical source confirmed the Salpetriere model of the great hysterical attack and its four stages."
+- "The Arabic source-book citation, later critiques, and several listed bibliography entries were not publicly checked."
 ---
 
 # Hysterical Fit
