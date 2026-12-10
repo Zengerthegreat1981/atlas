@@ -28,7 +28,7 @@ gaps:
 
 # Attitudes Toward the Self and Others Questionnaire
 
-The attitudes toward the self and others questionnaire is a self-report measure that asks respondents how they regard themselves and how they regard other people. It appears in an Arabic book on self-acceptance and is closely related in purpose to the acceptance-of-self-and-others scales found in the literature on adjustment. Whether it is a separate instrument is not settled in this entry.
+The attitudes toward the self and others questionnaire is a self-report measure that asks respondents how they regard themselves and how they regard other people. It appears in an Arabic book on self-acceptance and is closely related in purpose to the acceptance-of-self-and-others scales found in the literature on adjustment. Whether it is a separate instrument is not settled in this entry; a similarly titled brief questionnaire by E. L. Phillips (1951) exists in the literature, and it is not confirmed that this is the version meant here.
 
 ## Concept
 
@@ -45,6 +45,7 @@ The instrument is used for research with students and for exploring attitudes in
 ## Sources
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
+- Phillips, E. L. (1951). Attitudes toward self and others: A brief questionnaire report. Journal of Consulting Psychology, 15, 79-81.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): تقبل الذات, p. 34.

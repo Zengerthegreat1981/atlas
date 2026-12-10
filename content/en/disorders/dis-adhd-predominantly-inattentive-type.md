@@ -27,7 +27,7 @@ People with this presentation have trouble sustaining attention in tasks and con
 
 ## Diagnosis
 
-Criteria require a defined number of inattention symptoms, with fewer than the threshold for hyperactivity-impulsivity, over the previous six months. As in other presentations, symptoms must begin in childhood, occur in more than one setting and cause impairment, and they must not be explained better by another disorder. Clinicians check for anxiety, depression, sleep problems, learning disorders, hearing or vision difficulties and other medical causes. Rating scales and information from several sources support the evaluation.
+Criteria require a defined number of inattention symptoms (six of nine for children, five for those aged 17 and over), with fewer than the threshold for hyperactivity-impulsivity, over the previous six months. As in other presentations, symptoms must begin in childhood, occur in more than one setting and cause impairment, and they must not be explained better by another disorder. Clinicians check for anxiety, depression, sleep problems, learning disorders, hearing or vision difficulties and other medical causes. Rating scales and information from several sources support the evaluation.
 
 ## Course
 
@@ -39,7 +39,7 @@ Management usually includes education, organizational supports, classroom or wor
 
 ## Debate
 
-Researchers discuss whether the inattentive presentation is a separate condition from the combined presentation, partly because of reports of differences in cognitive tempo. This remains an open question in the literature.
+Researchers discuss whether the inattentive presentation is a separate condition from the combined presentation. Sluggish cognitive tempo, now often called cognitive disengagement syndrome, is described as a distinct construct that overlaps with inattentive ADHD but is not a diagnostic criterion for it. The relationship remains an open question in the literature.
 
 ## Sources
 

@@ -25,7 +25,7 @@ Attention deficit disorder without hyperactivity is the DSM-III (1980) label for
 
 ## History of the Term
 
-DSM-III divided attention deficit disorder into forms with and without hyperactivity. Later editions dropped this wording and treated inattentive and hyperactive-impulsive symptoms as two dimensions of one disorder, with presentation types in DSM-5-TR. Some researchers have since argued that a separate group with slow, daydreamy attention may differ from the other presentations, but this is debated.
+DSM-III divided attention deficit disorder into forms with and without hyperactivity. Later editions (from DSM-III-R in 1987 and DSM-IV in 1994) changed this wording and treated inattentive and hyperactive-impulsive symptoms as two dimensions of one disorder, with presentation types in DSM-5-TR. Some researchers have since argued that a separate group with slow, daydreamy attention may differ from the other presentations, but this is debated.
 
 ## Clinical Features
 

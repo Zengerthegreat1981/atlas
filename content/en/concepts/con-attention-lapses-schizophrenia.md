@@ -38,5 +38,5 @@ Attention difficulties are not specific to schizophrenia, since they occur in de
 ## Sources
 
 - Nuechterlein, K. H., and Dawson, M. E. (1984). Information processing and attentional functioning in the developmental course of schizophrenic disorders. Schizophrenia Bulletin, 10(2), 160-203.
-- Kingdon, D. G., and Turkington, D. Cognitive Therapy of Schizophrenia. Guilford Press.
+- Kingdon, D. G., and Turkington, D. (2005). Cognitive Therapy of Schizophrenia. Guilford Press.
 - Term source in the Atlas book collection: كتاب استراتيجيات العلاج النفسي المعرفي في علاج الذهان المبكر والحاد, p. 71.

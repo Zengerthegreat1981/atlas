@@ -21,7 +21,7 @@ Attention problems-immaturity is a descriptive label for a pattern in child beha
 
 ## Origins
 
-Researchers who analyzed ratings of child behavior problems found that items cluster into broad groups, among them conduct problems, anxiety-withdrawal, and a group combining inattention with immaturity. The label comes from this line of work and was reproduced in the Arabic counselling collection cited for this entry, which treats childhood problem behavior in a guidance setting.
+Researchers who analyzed ratings of child behavior problems found that items cluster into broad groups. Quay's Revised Behavior Problem Checklist, for example, reports six dimensions: conduct disorder, socialized aggression, attention problems-immaturity, anxiety-withdrawal, psychotic behavior and motor excess. The label comes from this line of work and was reproduced in the Arabic counselling collection cited for this entry, which treats childhood problem behavior in a guidance setting.
 
 ## Core Idea
 
@@ -38,5 +38,6 @@ Labels based on behavior ratings depend on who completes the form and on what is
 ## Sources
 
 - Quay, H. C. Classification. In H. C. Quay and J. S. Werry (Eds.), Psychopathological Disorders of Childhood. Wiley.
+- Quay, H. C. (1983). A dimensional approach to behavior disorder: The Revised Behavior Problem Checklist. School Psychology Review.
 - Achenbach, T. M. Manual for the Child Behavior Checklist and Revised Child Behavior Profile. University of Vermont.
 - Term source in the Atlas book collection: كتب الإرشاد (للعاديين ولذوي الاحتياجات الخاصة), file 09.

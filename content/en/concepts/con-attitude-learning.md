@@ -38,6 +38,6 @@ Attitudes are difficult to measure, and what students say in class may differ fr
 
 ## Sources
 
-- Bloom, B. S., Krathwohl, D. R., and Masia, B. B. Taxonomy of Educational Objectives, Handbook II: Affective Domain. David McKay.
+- Krathwohl, D. R., Bloom, B. S., and Masia, B. B. (1964). Taxonomy of Educational Objectives, Handbook II: Affective Domain. David McKay.
 - Gagne, R. M. The Conditions of Learning. Holt, Rinehart and Winston.
 - Term source in the Atlas book collection: مبادئ علم النفس التربوي, p. 316.

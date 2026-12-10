@@ -286,3 +286,5 @@ con-auditory-perception: kept-unverified
 con-authentic-being: corrected
 con-authoritarian-leadership: kept-unverified
 con-autogynephilia: kept-unverified
+ins-attitude-toward-learning-mathematics-scale: kept-unverified
+ins-attitudes-toward-self-others-questionnaire: corrected

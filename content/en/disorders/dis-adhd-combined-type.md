@@ -15,7 +15,7 @@ related:
 - id: "con-neurodevelopmental-adhd", title: "Neurodevelopmental Disorders & ADHD", type: "مفهوم"
 gaps:
 - "The source book's use of the older subtype wording was not examined."
-- "Details of the DSM-IV to DSM-5 change were stated from general knowledge and not verified."
+- "The symptom thresholds and the DSM-IV to DSM-5 change in wording were checked against secondary summaries, not the DSM text itself."
 ---
 
 # Attention Deficit Hyperactivity Disorder, Combined Type
@@ -24,7 +24,7 @@ Attention deficit hyperactivity disorder, combined type is the presentation of A
 
 ## Clinical Features
 
-Inattentive features include difficulty sustaining attention, careless mistakes, losing things, forgetfulness and trouble organizing tasks. Hyperactive and impulsive features include fidgeting, leaving a seat, talking excessively, difficulty waiting and interrupting others. For the combined presentation, a person meets the required number of symptoms in both groups during the past six months.
+Inattentive features include difficulty sustaining attention, careless mistakes, losing things, forgetfulness and trouble organizing tasks. Hyperactive and impulsive features include fidgeting, leaving a seat, talking excessively, difficulty waiting and interrupting others. For the combined presentation, a person meets the required number of symptoms in both groups during the past six months (six of nine in each group for children, five for those aged 17 and over).
 
 ## Diagnosis
 
