@@ -15,6 +15,7 @@ related:
 - id: "con-creativity-as-a-process", title: "Creativity as a Process", type: "مفهوم"
 gaps:
 - "The source treats this within a cognitive account of mental formation; its model was not compared and no author is credited here."
+- "Amabile (1982), Journal of Personality and Social Psychology 43(5), 997-1013, was confirmed through citing literature; the Arabic source was not checked."
 - "The use of expert judges is described in general terms only."
 ---
 

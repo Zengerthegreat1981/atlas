@@ -14,6 +14,7 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
 - "The source is a clinical handbook; the exact definition used there (probably in couple or family work) was not checked."
+- "Public sources describe mutual blame between partners (for example the blame and defend cycles of emotionally focused therapy) but no formal definition of the exact term cross-blaming was found; the dictionary entries listed in Sources were not opened."
 - "The term is treated as a general interaction pattern and is not credited to a specific author."
 ---
 

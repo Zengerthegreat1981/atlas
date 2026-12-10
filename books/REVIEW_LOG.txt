@@ -513,3 +513,8 @@ con-covert-representations: kept-unverified (Cautela 1967 Psychological Reports 
 con-cox-mackay-model-of-stress: kept-unverified (fetched changingminds.org: Cox & Mackay model and components confirmed, dated 1978; 1981 chapter only seen as citation; Cardiff fetch 403; Arabic source unchecked)
 con-cravings: kept-unverified (Tiffany & Wray 2012 confirmed via PMC fetch; Marlatt & Donovan 2005 via search; fetched Wikipedia Cue reactivity for cue/relapse/CBT points; dopamine and Arabic source unchecked)
 con-creative-process: kept-unverified (fetched Wikipedia Graham Wallas: four stages, Wallas 1926 Art of Thought, Helmholtz/Poincare confirmed; Cape publisher, Sawyer 2012 and Arabic source unchecked)
+con-cross-blaming: kept-unverified (searched; fetched Psychotherapy Networker on blame cycles; no formal definition of the term found; Arabic source unchecked)
+con-cross-gender-identification: kept-unverified (DSM-IV criterion via search, DSM-5/ICD-11 changes confirmed via Wikipedia Gender dysphoria fetch; PMC fetch blocked; Arabic source unchecked)
+ins-cross-out-test: kept-unverified (search + fetched PAR VSAT page confirming cross-out cancellation task; Springer fetch blocked; Lezak section and Arabic source unchecked)
+con-cruelty-parenting-style: kept-unverified (Baumrind 1966 citation via search, Wikipedia Parenting styles fetch; PubMed fetch blocked; Bowlby and Arabic source unchecked)
+con-cryptaesthesia: corrected (Richet credited with cryptesthesia, confirmed via Encyclopedia.com fetch and search; coiner sentence added; Arabic source unchecked)

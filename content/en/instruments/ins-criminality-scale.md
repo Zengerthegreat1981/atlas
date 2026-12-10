@@ -22,6 +22,7 @@ related:
 - id: "con-ethics-forensic-assessment", title: "Ethics in Forensic Assessment", type: "مفهوم"
 gaps:
 - "The English name, author and development of the scale were not confirmed."
+- "Searches of public MMPI literature found no scale named Criminality in the MMPI-2 or MMPI-2-RF; offender research there centres on scale 4 (Pd) and, in the MMPI-2-RF, the RC4 scale."
 - "Item content, scoring and norms were not reviewed."
 - "Whether the scale belongs to a current MMPI-2 or MMPI-2-RF scoring set was not checked."
 ---

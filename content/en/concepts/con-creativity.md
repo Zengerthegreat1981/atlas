@@ -16,6 +16,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "Definitions of creativity differ and the page uses the common two-part definition without crediting one author."
+- "The Guilford 1950 address to the American Psychological Association, the novel-and-useful definition and the four Ps were confirmed from public pages; the Arabic source page was not checked."
 - "Studies of the link between creativity and mental illness are not reviewed because none were verified."
 ---
 

@@ -11,7 +11,7 @@ crumb: "Psychology ← Concepts ← Cryptaesthesia"
 edges: []
 related: []
 gaps:
-- "The origin of the term and the spelling variants (cryptesthesia, cryptaesthesia) were not confirmed, so no coiner is named."
+- "Public reference pages (Encyclopedia.com and the Psi Encyclopedia) credit Charles Richet with the term in its spelling cryptesthesia; the exact date of coinage and the history of the variant spelling cryptaesthesia were not confirmed."
 - "The Arabic gloss in the source dictionary suggests a spiritual or spiritist sense; the dictionary's full entry was not checked."
 - "Scientific support for the phenomenon is absent, and this page describes the concept without endorsing it."
 ---
@@ -26,7 +26,7 @@ The word combines a Greek root for hidden with one for perception, and so means 
 
 ## History
 
-Late nineteenth and early twentieth century societies for psychical research collected reports and ran experiments on telepathy, clairvoyance and related phenomena, and several competing technical terms were proposed for them. Cryptaesthesia belongs to that vocabulary and has largely dropped out of modern use, replaced by the phrase extrasensory perception and by the umbrella term parapsychology.
+Late nineteenth and early twentieth century societies for psychical research collected reports and ran experiments on telepathy, clairvoyance and related phenomena, and several competing technical terms were proposed for them. The physiologist Charles Richet is credited with the term, in the spelling cryptesthesia, for a hidden sensibility perceiving things by unknown mechanisms. Cryptaesthesia belongs to that vocabulary and has largely dropped out of modern use, replaced by the phrase extrasensory perception and by the umbrella term parapsychology.
 
 ## Scientific Status
 

@@ -21,6 +21,7 @@ related:
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
 - "The exact published version and author were not identified."
+- "Public pages confirm that crossing-out (cancellation) tasks measure visual scanning and sustained or selective attention; the Lezak 5th edition citation was confirmed to exist but its section was not read."
 - "Norms and reliability figures were not reviewed."
 - "The relation to named cancellation tests in the neuropsychological literature was not checked."
 ---

@@ -12,6 +12,7 @@ edges: []
 related: []
 gaps:
 - "The source is an Arabic text on gender identity disorders; the diagnostic criteria then in use may differ from current classifications, and this was not checked."
+- "The DSM-IV wording of a strong and persistent cross-gender identification as criterion A, and the replacement by gender dysphoria in DSM-5 (2013) and the ICD-11 treatment of gender incongruence as not a mental disorder, were confirmed from public pages."
 - "Terminology in this area has changed; the page uses neutral descriptive language and does not claim to reproduce any single edition of a diagnostic manual."
 ---
 

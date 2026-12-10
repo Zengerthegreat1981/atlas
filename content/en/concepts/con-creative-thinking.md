@@ -16,6 +16,7 @@ related:
 gaps:
 - "The page uses the standard distinction between divergent and convergent production and does not give test details."
 - "The source is a short glossary of psychology terms and its definition was not compared."
+- "The Guilford (1950) citation and the fluency, flexibility, originality and elaboration components were confirmed from public pages; the other references were not opened."
 ---
 
 # Creative Thinking

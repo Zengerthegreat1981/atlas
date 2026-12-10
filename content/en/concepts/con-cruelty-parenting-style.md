@@ -13,6 +13,7 @@ related:
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
 - "The source is an Arabic text on behavioural and emotional disorders; its exact classification of parenting styles was not checked."
+- "Baumrind (1966), Child Development 37(4), 887-907, and the authoritarian, authoritative and permissive typology were confirmed through secondary pages; the Arabic source was not checked."
 - "This is treated as a general descriptive term and not attributed to a particular author or typology."
 ---
 

@@ -14,6 +14,7 @@ related:
 - id: "con-creative-process", title: "Creative Process", type: "مفهوم"
 gaps:
 - "The source treats this within a cognitive account of mental formation; its model was not compared and no author is credited here."
+- "The Ward, Smith and Finke chapter (Handbook of Creativity, ed. Sternberg, pp. 189-212) was confirmed on the publisher page; the Arabic source was not checked."
 - "Details of any individual stage model are left to the page on the creative process."
 ---
 
@@ -40,6 +41,6 @@ Critics note that the processes of creative thinking are hard to observe, that p
 ## Sources
 
 - Sawyer, R. K. (2012). Explaining Creativity: The Science of Human Innovation (2nd ed.). Oxford University Press.
-- Ward, T. B., Smith, S. M., & Finke, R. A. (1999). Creative cognition. In R. J. Sternberg (Ed.), Handbook of Creativity. Cambridge University Press.
+- Ward, T. B., Smith, S. M., & Finke, R. A. (1999). Creative cognition. In R. J. Sternberg (Ed.), Handbook of Creativity (pp. 189-212). Cambridge University Press.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2), p. 740.
