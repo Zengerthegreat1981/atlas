@@ -21,11 +21,11 @@ gaps:
 
 # Minor Hysteria
 
-Minor hysteria is an older label that appears in dictionaries of psychology for the milder or less dramatic forms of what was once called hysteria, in contrast with major hysteria. The origin of the pairing is not clear from the sources consulted, and it is described generically here. Current classifications no longer use hysteria as a diagnosis, but the symptoms it covered are now placed under conversion disorder (functional neurological symptom disorder), dissociative disorders and somatic symptom disorders.
+Minor hysteria is an older label that appears in dictionaries of psychology for the milder or less dramatic forms of what was once called hysteria, in contrast with major hysteria. The pairing is commonly traced to Charcot's late nineteenth century work at the Salpetriere, where he described a full "grande hysteria" attack and, in practice, more often partial, incomplete or masked forms; no source seen here defines minor hysteria precisely, so it is described generically. Current classifications no longer use hysteria as a diagnosis, but the symptoms it covered are now placed under conversion disorder (functional neurological symptom disorder), dissociative disorders and somatic symptom disorders.
 
 ## Historical Background
 
-Hysteria has been discussed since antiquity and was a central topic of nineteenth century neurology and early psychoanalysis. Clinicians of that period described a spectrum from dramatic presentations, such as convulsive attacks, to subtler symptoms, including localized pain, minor sensory changes, mood lability and fatigue. Dictionaries of the period or later glossaries sometimes arranged these into major and minor forms. Who introduced the minor label is not established here.
+Hysteria has been discussed since antiquity and was a central topic of nineteenth century neurology and early psychoanalysis. Clinicians of that period described a spectrum from dramatic presentations, such as convulsive attacks, to subtler symptoms, including localized pain, minor sensory changes, mood lability and fatigue. Dictionaries of the period or later glossaries sometimes arranged these into major and minor forms. Charcot and Richer set out the grande hysteria model in 1879 and 1885, and milder forms were seen as variants of it.
 
 ## Described Features
 
@@ -43,5 +43,6 @@ Because the term is outdated and was often applied in gendered and stigmatizing 
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Allilaire, J.-F. (2007). Babinski et l'hysterie. Bulletin de l'Academie nationale de medecine, 191(7), 1329-1341.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 232.

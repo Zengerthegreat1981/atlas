@@ -68,3 +68,13 @@ con-law-of-cohesion: kept-unverified
 con-law-of-combination: kept-unverified
 con-law-of-facilitation: kept-unverified
 con-learning-dilemma: kept-unverified
+con-learning-quotient: corrected
+con-lightning-diagnosis: kept-unverified
+con-loyalty-lie: corrected
+dis-manic-depressive-personality: corrected
+con-map-of-consciousness: verified
+con-mass-masochism: kept-unverified
+con-melancholic-temperament: corrected
+dis-menstrual-associated-sleep-disorder: corrected
+dis-minor-hysteria: corrected
+con-monadic-units: kept-unverified

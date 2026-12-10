@@ -21,11 +21,11 @@ gaps:
 
 # Manic-Depressive Personality
 
-Manic-depressive personality is an older descriptive label for a person whose temperament is marked by marked swings or alternation between elevated and low mood and energy, without necessarily meeting criteria for a full mood episode. The term does not appear as a diagnosis in DSM-5-TR or ICD-11. Its origin is not clear from the sources consulted, and its use here is generic. It is included because related ideas still appear in discussions of cyclothymia and affective temperament.
+Manic-depressive personality is an older descriptive label for a person whose temperament is marked by marked swings or alternation between elevated and low mood and energy, without necessarily meeting criteria for a full mood episode. The term does not appear as a diagnosis in DSM-5-TR or ICD-11. Its exact origin is not clear from the sources consulted, and its use here is generic. It is included because related ideas still appear in discussions of cyclothymia and affective temperament.
 
 ## Background
 
-Early twentieth century psychiatry developed the concept of manic-depressive illness, a broad grouping of recurrent mood disorders. Alongside it, clinicians described personality or temperamental patterns thought to resemble the illness in a mild or trait form. Several overlapping labels were used for these ideas, including cyclothymic and cycloid personality. How the term manic-depressive personality was used, and by whom, varied, and the source here is a dictionary-style listing.
+Early twentieth century psychiatry developed the concept of manic-depressive illness, a broad grouping of recurrent mood disorders. Alongside it, clinicians described personality or temperamental patterns thought to resemble the illness in a mild or trait form. Kraepelin described depressive, manic, cyclothymic and irritable temperaments as milder forms related to the illness, and Kretschmer developed the idea of a continuum between illness and temperament. Cyclothymia was named by Kahlbaum in 1892, and DSM-I (1952) and DSM-II (1968) listed a cyclothymic personality type before DSM-III (1980) reclassified it as cyclothymic disorder. Several overlapping labels were used for these ideas, including cycloid personality. How the term manic-depressive personality was used, and by whom, varied, and the source here is a dictionary-style listing.
 
 ## Described Features
 
@@ -43,5 +43,6 @@ Because of its outdated status and imprecision, the label is best read as histor
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Yost, H. (2023). Cyclothymia, the quintessential mood temperament: Ignored or forgotten? Part I: An overview. Psychiatric Times.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 93.

@@ -13,12 +13,12 @@ related:
 - id: "con-interview", title: "Interview: The Conversation as a Method of Knowing", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
 gaps:
-- "The term could not be traced to a specific originator and is described generically; the source is a book on brief dynamic psychotherapy."
+- "The term could not be traced to a specific originator and no English-language use of the exact phrase was found; it is described generically; the source is a book on brief dynamic psychotherapy."
 ---
 
 # Lightning Diagnosis
 
-Lightning diagnosis is a term used in the literature of brief dynamic psychotherapy for a very quick formation of a diagnostic and dynamic understanding of a patient, made in the first minutes of an assessment interview. The Arabic source lists it among the characteristics of short-term work. Its origin is not clear from the available information, so the page describes the idea generically.
+Lightning diagnosis is a label for a very quick formation of a diagnostic and dynamic understanding of a patient, made in the first minutes of an assessment interview. The Arabic source lists it among the characteristics of short-term work. A web search of the English literature on brief dynamic psychotherapy found no standard use of the phrase, so it is non-standard or unconfirmed, and the page describes the idea generically.
 
 ## Context
 

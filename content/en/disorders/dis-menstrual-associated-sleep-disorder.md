@@ -21,7 +21,7 @@ gaps:
 
 # Menstrual-Associated Sleep Disorder
 
-Menstrual-associated sleep disorder is a descriptive label for sleep disturbance, either insomnia or excessive sleepiness, that recurs in a regular relationship with a woman's menstrual cycle. A similarly named entry appeared in the older International Classification of Sleep Disorders, and the term persists in some sleep-medicine texts, but it is not a distinct diagnosis in DSM-5-TR. It matters because cyclical sleep problems can be missed unless symptoms are tracked across several cycles.
+Menstrual-associated sleep disorder is a descriptive label for sleep disturbance, either insomnia or excessive sleepiness, that recurs in a regular relationship with a woman's menstrual cycle. The phrase appears in case literature, notably Bamford (1993), who described an unusual hypersomnia variant associated with both menstruation and amenorrhea and possibly linked to prolactin and metoclopramide. It is not a distinct diagnosis in DSM-5-TR, and no formal definition was found in current manuals. It matters because cyclical sleep problems can be missed unless symptoms are tracked across several cycles.
 
 ## Core Idea
 
@@ -42,6 +42,7 @@ General sleep health measures, such as regular schedules and attention to the sl
 ## Sources
 
 - American Academy of Sleep Medicine. (2014). International Classification of Sleep Disorders (3rd ed.). American Academy of Sleep Medicine.
+- Bamford, C. R. (1993). Menstrual-associated sleep disorder: an unusual hypersomniac variant associated with both menstruation and amenorrhea with a possible link to prolactin and metoclopramide. Journal of Sleep Research and Sleep Medicine.
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: سيكولوجية النوم, p. 154.

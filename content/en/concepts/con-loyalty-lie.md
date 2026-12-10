@@ -18,7 +18,7 @@ gaps:
 
 # Loyalty Lie
 
-A loyalty lie is a falsehood told to protect a family member, a friend or a group, or to keep the trust of a relationship, rather than for personal gain. The Arabic source lists it among kinds of lying in a textbook on the foundations of mental health. The origin of the label is unclear, so this page describes the phenomenon in general terms.
+A loyalty lie is a falsehood told to protect a family member, a friend or a group, or to keep the trust of a relationship, rather than for personal gain. The Arabic source lists it among kinds of lying in a textbook on the foundations of mental health. The origin of the label is unclear, so this page describes the phenomenon in general terms. The closest research is on loyalty-driven deceit, studied by Hildreth and Anderson (2018), who found that people who lie for the sake of their group often see the lie as ethical, while outside observers usually judge it as less ethical than honesty.
 
 ## Meaning
 
@@ -40,5 +40,6 @@ Because the label is not standardised, it should be used with care. Judgements a
 
 - Lee, K. (2013). Little liars: Development of verbal deception in children. Child Development Perspectives, 7(2), 91-96.
 - Fu, G., Xu, F., Cameron, C. A., Heyman, G., and Lee, K. (2007). Cross-cultural differences in children's choices, categorizations, and evaluations of truths and lies. Developmental Psychology, 43(2), 278-293.
+- Hildreth, J. A. D., and Anderson, C. (2018). Does loyalty trump honesty? Moral judgments of loyalty-driven deceit. Journal of Experimental Social Psychology, 79.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Term source in the Atlas book collection: أسس الصحة النفسية, p. 532.

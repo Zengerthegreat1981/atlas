@@ -15,7 +15,7 @@ related:
 - id: "con-temperament-risk", title: "Temperament & Risk Factors", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-  - "The exact historical attribution of the four-temperament scheme to named authors was not checked for this entry; it is described generically."
+  - "Attribution of the scheme to Hippocrates and Galen follows a general reference source; the primary texts were not examined."
 ---
 
 # Melancholic Temperament
@@ -24,7 +24,7 @@ The melancholic temperament is one of the four classical temperament types of th
 
 ## Origins
 
-The idea comes from ancient and medieval medicine, in which health and character were linked to the balance of four bodily fluids. An excess of the fluid called black bile was thought to produce the melancholic type, alongside sanguine, choleric and phlegmatic types. The word melancholia itself comes from Greek words for black bile. The scheme was later used in philosophy and early psychology as a way to sort people by lasting emotional style, and several later authors reworked it. Which writers first fixed the four-part system is not settled here, and this page does not attribute it to a single author.
+The idea comes from ancient and medieval medicine, in which health and character were linked to the balance of four bodily fluids. An excess of the fluid called black bile was thought to produce the melancholic type, alongside sanguine, choleric and phlegmatic types. The word melancholia itself comes from Greek words for black bile. The scheme was later used in philosophy and early psychology as a way to sort people by lasting emotional style, and several later authors reworked it. The humoral idea is attributed to Hippocrates, and Galen developed it into a typology of four temperaments in his work on temperaments; later thinkers such as Kant reworked it, and Eysenck noted that his dimensions of extraversion and neuroticism produce results similar to the ancient types.
 
 ## Core Idea
 

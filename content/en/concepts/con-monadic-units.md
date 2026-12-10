@@ -41,5 +41,6 @@ Because the term has no clear standard definition, its use may vary and confuse 
 ## Sources
 
 - Hall, C. S., and Lindzey, G. Theories of Personality. Wiley.
+- Leibniz, G. W., Monadology; see the entry Gottfried Leibniz: Philosophy of Mind, Internet Encyclopedia of Philosophy.
 - Kenny, D. A., Kashy, D. A., and Cook, W. L. (2006). Dyadic Data Analysis. Guilford Press.
 - Term source in the Atlas book collection: نظريات الشخصية (ك. هول و ج. لندزي), p. 720.

@@ -14,12 +14,12 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 - id: "con-achievement-quotient", title: "Achievement Quotient", type: "مفهوم"
 gaps:
-- "The formula presented in the source is not verified; the term is treated generically and its origin could not be traced."
+- "The formula presented in the source is not verified; no standardized learning quotient test was found, and only the 2005 chapter by Taylor and Furnham discusses the idea; the term is treated generically and its origin could not be traced."
 ---
 
 # Learning Quotient
 
-A learning quotient is a ratio index meant to express how efficiently a person learns, often by comparing the amount learned or the gain made with the time or the practice required, or with an expected level. The term appears in a textbook on psychological measurement. It is not as standard as the intelligence quotient, and its definition varies between authors, so this page describes it in general terms.
+A learning quotient is a ratio index meant to express how efficiently a person learns, often by comparing the amount learned or the gain made with the time or the practice required, or with an expected level. The term appears in a textbook on psychological measurement, and a chapter titled "Learning Quotient" in Taylor and Furnham's Learning at Work (2005) asks whether a person's "learnability" can be quantified in this way, which it presents as a question and not as an established test. The term is not as standard as the intelligence quotient, and its definition varies between authors, so this page describes it in general terms.
 
 ## Meaning
 
@@ -41,5 +41,6 @@ Ratio and gain scores have well known statistical problems, including low reliab
 
 - Anastasi, A., and Urbina, S. (1997). Psychological Testing (7th ed.). Prentice Hall.
 - Cronbach, L. J., and Furby, L. (1970). How we should measure change, or should we? Psychological Bulletin, 74(1), 68-80.
+- Taylor, J., and Furnham, A. (2005). Learning Quotient. In Learning at Work (ch. 3, pp. 48-63). Palgrave Macmillan.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 830.
