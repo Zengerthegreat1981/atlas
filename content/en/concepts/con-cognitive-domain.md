@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
-gaps: []
+gaps:
+- "Bloom taxonomy volumes, publishers, levels and the 2001 revision were confirmed from a public encyclopedia page; the knowledge-dimension detail and the Arabic source-book citation were not confirmed."
 ---
 
 # Cognitive Domain

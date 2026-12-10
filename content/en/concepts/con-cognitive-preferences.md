@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
-gaps: []
+gaps:
+- "Heath's cognitive preference work (PSSC physics, 1963-64) and the Pashler et al. (2008) review were confirmed in public sources; the four-mode description and the Arabic source-book citation were not directly checked."
 ---
 
 # Cognitive Preferences

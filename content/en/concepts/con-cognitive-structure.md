@@ -13,7 +13,8 @@ related:
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
-gaps: []
+gaps:
+- "Ausubel (1968) and its publisher were confirmed; the Piaget (1970) and Novak and Gowin entries and the Arabic source-book citation were not directly checked."
 ---
 
 # Cognitive Structure

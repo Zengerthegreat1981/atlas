@@ -14,7 +14,8 @@ related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
-gaps: []
+gaps:
+- "Bartlett, Piaget, Beck and Young attributions were confirmed from a public encyclopedia page; the publisher of Piaget (1952) and the Arabic source-book citation were not confirmed."
 ---
 
 # Cognitive Schemata

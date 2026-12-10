@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-academic-aptitude", title: "Academic Aptitude", type: "مفهوم"
-gaps: []
+gaps:
+- "Checked against public sources: Harter (1982) perceived competence domains and the competence-performance distinction; the Arabic source-book citation could not be checked and the Anastasi and Chomsky entries were not opened directly."
 ---
 
 # Cognitive Competence

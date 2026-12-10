@@ -13,7 +13,8 @@ related:
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
-gaps: []
+gaps:
+- "The Kendall and Ingram taxonomy of structures, propositions, operations and products could not be confirmed in a public source; the Arabic source-book citation was not checked."
 ---
 
 # Cognitive Products
@@ -40,5 +41,5 @@ Critics argue that people's reports about their thoughts may be incomplete or ra
 
 - Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive Therapy of Depression. Guilford Press.
 - Ingram, R. E., & Kendall, P. C. (1986). Cognitive clinical psychology: Implications of an information processing perspective. In R. E. Ingram (Ed.), Information Processing Approaches to Clinical Psychology. Academic Press.
-- Kendall, P. C., & Ingram, R. E. (1987). The future for cognitive assessment of anxiety. In L. Michelson & L. M. Ritt (Eds.), Assessment and Management of Anxiety. Guilford Press.
+- Kendall, P. C., & Ingram, R. E. (1987). The future for cognitive assessment of anxiety: Let's get specific. In L. Michelson & L. M. Ascher (Eds.), Anxiety and Stress Disorders: Cognitive-Behavioral Assessment and Treatment. Guilford Press.
 - Term source in the Atlas book collection: كتاب استراتيجيات العلاج النفسي المعرفي في علاج الذهان المبكر و الحاد, p. 98.

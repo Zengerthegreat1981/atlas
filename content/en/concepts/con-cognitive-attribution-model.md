@@ -14,7 +14,7 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 gaps:
-- "The specific attribution model named in the source book was not confirmed; the page describes the general family of cognitive attribution models."
+- "The specific attribution model named in the source book was not confirmed (Heider, Kelley, Weiner and Abramson et al. were confirmed in public sources; the Arabic source-book citation was not checked); the page describes the general family of cognitive attribution models."
 ---
 
 # Cognitive Attribution Model

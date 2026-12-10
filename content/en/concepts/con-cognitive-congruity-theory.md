@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-cognitive-dissonance", title: "Cognitive Dissonance", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
-gaps: []
+gaps:
+- "Osgood and Tannenbaum (1955) and the direction of attitude change were checked in secondary sources; the original article text and the Arabic source-book citation were not opened."
 ---
 
 # Cognitive Congruity Theory
@@ -21,7 +22,7 @@ Cognitive congruity theory is a social-psychological account of attitude change 
 
 ## Background
 
-Consistency theories rest on the idea that inconsistent beliefs or attitudes create tension and that people are motivated to reduce it. Heider's balance theory, Festinger's dissonance theory and the congruity principle were developed in the 1950s, and they differ in their formal detail and the settings they address.
+Consistency theories rest on the idea that inconsistent beliefs or attitudes create tension and that people are motivated to reduce it. Heider's balance theory (1940s), Festinger's dissonance theory (1957) and the congruity principle (1955) were developed in mid-century, and they differ in their formal detail and the settings they address.
 
 ## Core Idea
 

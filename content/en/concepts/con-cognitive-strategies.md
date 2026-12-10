@@ -13,7 +13,8 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
-gaps: []
+gaps:
+- "Gagne's category of cognitive strategies was confirmed; the 1985 fourth edition, the other references and the Arabic source-book citation were not directly checked."
 ---
 
 # Cognitive Strategies

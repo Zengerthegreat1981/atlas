@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "Dickinson, Ramsey and Gold (2007) was confirmed; the general statements about slowing and the other references, and the Arabic source-book citation, were not directly checked."
 ---
 
 # Cognitive Slowness
