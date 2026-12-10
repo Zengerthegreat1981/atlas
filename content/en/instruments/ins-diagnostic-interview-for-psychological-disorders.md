@@ -20,9 +20,8 @@ related:
 - id: "con-diagnostic-reliability", title: "Diagnostic Reliability and Validity", type: "مفهوم"
 - id: "ins-diagnostic-expert-system", title: "Diagnostic Expert System", type: "أداة قياس"
 gaps:
-- "The specific published interview and its authors were not identified."
-- "Number of modules and administration time were not verified."
-- "Reliability data were not reviewed."
+- "The specific published interview and its authors were not identified, and the Arabic source citation was not checked, so the page keeps its unverified badge."
+- "Confirmed from a public review (PMC): structured and semi-structured diagnostic interviews such as SCID, DIS, CIDI and MINI exist and are compared in the literature, with fully structured ones designed for lay interviewers and semi-structured ones relying on clinical judgement. Module counts, administration times and reliability data for any single instrument were not verified."
 ---
 
 # Diagnostic Interview for Psychological Disorders

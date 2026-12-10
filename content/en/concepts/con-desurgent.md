@@ -13,8 +13,8 @@ related:
 - id: "ins-cattell-16pf", title: "Cattell's Sixteen Personality Factor Questionnaire", type: "أداة قياس"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The source is an Arabic psychology dictionary; its definition was not checked."
-- "The term is associated with Raymond Cattell's trait system, but the exact wording of the factor and its current status were not verified here."
+- "The source is an Arabic psychology dictionary; its definition was not checked, so the page keeps its unverified badge."
+- "Confirmed from Wikipedia: the 16PF factor F is named Liveliness, with low scorers described as serious, restrained, prudent and introspective, and the 1970 Handbook (Cattell, Eber, Tatsuoka; IPAT) exists. Use of the older labels surgency/desurgency was supported only by secondary results; the Big Five comparison and the NEO-PI-R entry were not checked."
 ---
 
 # Desurgent

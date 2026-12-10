@@ -13,8 +13,8 @@ related:
 - id: "sch-evolutionary-psychology", title: "Evolutionary Psychology", type: "school"
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 gaps:
-- "The source is an Arabic translation of David Buss's evolutionary psychology textbook; the exact definition was not checked."
-- "The page gives the general evolutionary definition and does not trace the history of the phrase."
+- "The source is an Arabic translation of David Buss's evolutionary psychology textbook; the exact definition was not checked, so the page keeps its unverified badge."
+- "The 6th edition of Buss, Evolutionary Psychology: The New Science of the Mind (Routledge, 2019) was confirmed from bookseller and publisher listings, but its treatment of this concept and the other bibliography entries were not opened. The page gives the general evolutionary definition and does not trace the history of the phrase."
 ---
 
 # Differential Reproductive Success

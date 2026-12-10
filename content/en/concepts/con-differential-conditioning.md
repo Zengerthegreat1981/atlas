@@ -14,8 +14,8 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-discrimination", title: "Discrimination", type: "مفهوم"
 gaps:
-- "The source is an Arabic counselling textbook; its examples were not checked."
-- "The term is standard in learning theory; no attribution to a single author is made, although Pavlov's laboratory is the usual source of early experiments."
+- "The source is an Arabic counselling textbook; its examples were not checked, so the page keeps its unverified badge."
+- "Confirmed from an EBSCO research starter: discrimination (differential) conditioning narrows generalisation through reinforced and unreinforced stimuli, and Pavlov reported breakdown in behaviour (experimental neurosis) with overly difficult discriminations. The publisher details of Pavlov (1927) and Domjan (2015) were not confirmed from a fetched page."
 ---
 
 # Differential Conditioning

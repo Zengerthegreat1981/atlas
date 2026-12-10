@@ -13,8 +13,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 gaps:
-- "The source is an Arabic translation of Beck's work on cognitive therapy; the context in which it uses the term was not checked."
-- "The concept is usually credited to Gregory Bateson and was not verified against his text; the page presents it as the general idea of learning to learn."
+- "The source is an Arabic translation of Beck's work on cognitive therapy; the context in which it uses the term was not checked, so the page keeps its unverified badge."
+- "Confirmed from public sources: Bateson's essay on deutero-learning dates from the 1942 symposium on science, philosophy and religion and is reprinted in Steps to an Ecology of Mind (1972). Harlow's learning-set paper details and the Beck entry were not opened."
 ---
 
 # Deutero-Learning

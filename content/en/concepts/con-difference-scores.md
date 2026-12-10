@@ -13,8 +13,8 @@ related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "The source is an Arabic clinical psychology text; its precise use of the phrase was not checked."
-- "The page covers the standard psychometric treatment of difference scores and credits no particular author."
+- "The source is an Arabic clinical psychology text; its precise use of the phrase was not checked, so the page keeps its unverified badge."
+- "Confirmed from public search results: Cronbach and Furby (1970) appeared in Psychological Bulletin 74(1), 68-80, and is the standard citation on the weak reliability of simple pre-post difference scores. The Jacobson and Truax (1991) entry and the dictionary entries were not opened."
 ---
 
 # Difference Scores

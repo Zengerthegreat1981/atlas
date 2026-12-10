@@ -568,3 +568,13 @@ dis-demonophobia: kept-unverified (definition/etymology confirmed via medicalvoc
 con-denial-of-disability: kept-unverified (Livneh & Antonak 2005 JCD 83:12-20 seen in search; complete/partial denial confirmed via PDXScholar fetch of Livneh 2019; direct PDF fetch unreadable; Arabic citation uncheckable)
 con-deontic-reasoning: kept-unverified (Cosmides 1989 citation and social-exchange performance spike confirmed via cep.ucsb.edu fetch; Cheng & Holyoak rivalry seen in search; PDF fetch too large; Arabic citation uncheckable)
 con-dependence: kept-unverified (DPD DSM-5 description confirmed via Wikipedia fetch; DSM-5 abuse+dependence merger confirmed in search; Bornstein 1993 not seen; NCBI fetch blocked; Arabic citation uncheckable)
+con-destructive-instinct: kept-unverified
+con-desurgent: kept-unverified
+con-deutero-learning: kept-unverified
+dis-developmental-dyscalculia: kept-unverified
+ins-diagnostic-expert-system: kept-unverified
+ins-diagnostic-interview-for-psychological-disorders: kept-unverified
+con-difference-scores: kept-unverified
+con-differential-conditioning: kept-unverified
+con-differential-reproductive-success: kept-unverified
+con-differential-threshold: kept-unverified

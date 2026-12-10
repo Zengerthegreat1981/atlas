@@ -15,8 +15,8 @@ related:
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
 - id: "thk-fromm", title: "Erich Fromm", type: "مفكر"
 gaps:
-- "The source is an Arabic encyclopaedic dictionary of psychoanalysis; the page follows the general history and was not checked against the entry."
-- "The status of death and destructive drives is disputed within psychoanalysis itself, and details of how various authors used the terms were not verified."
+- "The source is an Arabic encyclopaedic dictionary of psychoanalysis; the page follows the general history and was not checked against the entry, so the page keeps its unverified badge."
+- "Confirmed from public sources (Wikipedia): Beyond the Pleasure Principle appeared in 1920 and set the death drive against Eros and linked it to aggression, repetition and self-destructiveness. The Klein, Fromm and ego-psychology summaries and the remaining bibliography entries were not opened."
 ---
 
 # Destructive Instinct

@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-psychophysics-fechner", title: "Psychophysics", type: "مفهوم"
 gaps:
-- "The source is an Arabic dictionary of psychology; its entry was not checked."
-- "The relation of the differential threshold to Weber's law is described from general knowledge and the original publications were not verified."
+- "The source is an Arabic dictionary of psychology; its entry was not checked, so the page keeps its unverified badge."
+- "Confirmed from Wikipedia: the differential threshold (just noticeable difference) is the change detected about half the time, Weber found it to be roughly a constant proportion of the standard stimulus, Fechner extended this, and signal detection theory adds criterion effects. The textbook entries (Gescheider 1997; Green and Swets 1966) were not opened."
 ---
 
 # Differential Threshold

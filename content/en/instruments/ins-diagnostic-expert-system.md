@@ -20,9 +20,8 @@ related:
 - id: "ins-checklists-for-icd-10", title: "Checklists for ICD-10", type: "أداة قياس"
 - id: "con-diagnostic-reliability", title: "Diagnostic Reliability and Validity", type: "مفهوم"
 gaps:
-- "The particular system described in the source was not identified."
-- "Validation studies and performance figures were not reviewed."
-- "Dates and developers of early psychiatric expert systems were not checked."
+- "The particular system described in the source was not identified, and the Arabic source citation was not checked, so the page keeps its unverified badge."
+- "Confirmed from Wikipedia: expert systems consist of a knowledge base of if-then rules, an inference engine and a user interface, and computer-aided medical diagnosis tools date from the late 1950s and 1960s. Validation studies, named psychiatric systems and the bibliography entries were not opened."
 ---
 
 # Diagnostic Expert System

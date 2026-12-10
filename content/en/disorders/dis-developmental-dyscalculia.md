@@ -15,8 +15,8 @@ related:
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cluttering", title: "Cluttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence and the neural basis were not checked."
-- "No source page was opened."
+- "The Arabic source book (Al-Zayyat) citation was not checked, so the page keeps its unverified badge."
+- "Confirmed from the American Psychiatric Association and Wikipedia: DSM-5 covers dyscalculia as specific learning disorder with impairment in mathematics, with school-age onset and exclusions for intellectual, sensory, neurological and instructional causes; dyslexia is the most common comorbidity. The ICD-11 category name and the neural and genetic claims were not confirmed from a fetched page; prevalence figures (about 3 to 7 percent in the literature) are not stated on the page."
 ---
 
 # Developmental Dyscalculia
