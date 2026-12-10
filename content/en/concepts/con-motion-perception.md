@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-constancy-of-perception", title: "Constancy of Perception", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
-gaps: []
+gaps:
+  - "Wertheimer's 1912 citation and the phi phenomenon were confirmed; the neural and clinical statements are textbook-level and the Arabic source book was not checked."
 ---
 
 # Motion Perception

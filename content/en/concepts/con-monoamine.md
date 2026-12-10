@@ -14,7 +14,8 @@ related:
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 - id: "con-antidepressants-ssri", title: "Serotonin Reuptake Inhibitors", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+  - "The monoamine hypothesis, its criticism and the anatomy of monoamine systems were checked against secondary reviews only; the Arabic dictionary entry and the Stahl edition cited were not checked."
 ---
 
 # Monoamine

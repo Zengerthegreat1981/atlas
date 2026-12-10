@@ -1112,3 +1112,25 @@ dis-mild-depressive-episode: corrected: F32.0 and grading confirmed (NHS ICD-10 
 con-military-psychiatry: kept-unverified: Jones and Wessely 2005 confirmed (Routledge); fetch of history claims limited; Arabic source uncheckable
 con-mind-brain-dichotomy: kept-unverified: dualism origins confirmed (Wikipedia), Kendler/Engel citations confirmed via search; Arabic source uncheckable
 con-mindless-eating: kept-unverified: Wansink 2006 confirmed (Wikipedia), Robinson 2013 confirmed via search (PubMed fetch-blocked); Arabic source uncheckable
+dis-motor-apraxia: kept-unverified: Liepmann types and left parietal link confirmed via search; PMC/StatPearls fetch blocked; Arabic source-book citation uncheckable
+con-motor-code: kept-unverified: Paivio dual coding confirmed via Wikipedia fetch, 1986 book contents not confirmed; Arabic source-book citation uncheckable
+dis-motor-dysgraphia: kept-unverified: subtypes, DSM-5 SLD written expression, DCD co-occurrence confirmed (tp.amegroups fetch); Berninger book and Arabic source-book citation not checked
+con-motor-patterns-learning: kept-unverified: Fitts-Posner three stages confirmed (Human Kinetics excerpt fetch); Arabic source-book citation uncheckable
+con-motor-tension: kept-unverified: GAD muscle tension criterion confirmed via search (PDF fetch unreadable, fetch-blocked); Barlow book and Arabic citation uncheckable
+con-multiple-causation: kept-unverified: Engel 1977 citation confirmed via Wikipedia fetch; Rutter 2007 and Arabic citation not checked
+con-multistage-testing: kept-unverified: Yan/von Davier/Lewis 2014 book and MST content confirmed (Routledge fetch); Lord 1980 and Arabic citation not checked
+dis-musophobia: kept-unverified: term and specific phobia classification confirmed (Wikipedia fetch); DSM/Kaplan citations and Arabic citation not checked
+con-mutual-pretense-awareness: kept-unverified: Glaser and Strauss 1965 awareness contexts confirmed (Wikipedia fetch); publisher Aldine and mutual pretense origin not fully confirmed; Arabic citation uncheckable
+con-nagging-memory: kept-unverified: Rethinking rumination fetch-blocked (403); Brewin and Arabic citation unchecked
+con-mental-health: kept-unverified: WHO definition and Keyes 2002 confirmed via opened sources (WHO, OpenAlex/Crossref); added uncheckable Arabic source-book gap so badge stays
+con-mental-health-and-psychosocial-support-in-emergencies: corrected: aligned WHO Psychological First Aid 2011 co-authors/year with opened WHO page; IASC 2007 and MHPSS claims confirmed via Wikipedia; Arabic source-book citation uncheckable
+con-moderators-of-stress-experience: kept-unverified: Cohen&Wills 1985 confirmed via search (PubMed fetch-blocked); Taylor chapter topic confirmed; Arabic source uncheckable
+con-momentary-happiness: kept-unverified: Kahneman 2004 DRM confirmed (WDH page opened), Seligman 2002 confirmed; Arabic source uncheckable
+con-monoamine: kept-unverified: Schildkraut 1965 confirmed via search (fetch-blocked), criticism confirmed at Open University page; gap added; Arabic source uncheckable
+con-monotony: kept-unverified: Davies&Parasuraman 1982 and Fisher 1993 confirmed via search (fetch-blocked); Arabic source uncheckable
+con-mood-congruity: kept-unverified: Bower 1981/Blaney 1986 citations confirmed via search, Wikipedia mood congruence opened; Arabic source uncheckable
+con-mood-incongruent-symptoms: kept-unverified: congruent/incongruent specifier and mixed prognosis confirmed via search (AJP fetch-blocked); Arabic source uncheckable
+con-mood-neutral-delusion: kept-unverified: Kingdon&Turkington 2005 confirmed (Guilford page opened); term non-standard, DSM not opened; Arabic source uncheckable
+con-morale: kept-unverified: general definition confirmed (Wikipedia opened), Stouffer 1949 confirmed via search, Manning 1991 chapter not found; Arabic source uncheckable
+con-moron: corrected: Goddard 1910 coinage added, Greek root confirmed, ranges hedged; Trent not opened; Arabic source uncheckable so badge kept
+con-motion-perception: kept-unverified: Wertheimer 1912 confirmed (Wikipedia opened), MT/akinetopsia via search (PMC fetch-blocked); gap added; Arabic source uncheckable

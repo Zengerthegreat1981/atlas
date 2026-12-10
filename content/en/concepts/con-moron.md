@@ -15,7 +15,7 @@ related:
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 gaps:
-  - "The coining of the term in the early twentieth century and the score range used are stated from general knowledge and were not checked against primary documents."
+  - "The 1910 coinage by Goddard and the Greek root were confirmed in secondary sources; the exact mental-age and score ranges vary between sources and were not checked against primary documents."
 ---
 
 # Moron
@@ -24,7 +24,7 @@ Moron is a historical clinical term for the mildest of three categories of what 
 
 ## Origins
 
-The word was introduced in the early twentieth century in the United States, where it was adopted by a professional association concerned with feeble-mindedness and promoted in testing circles. It was taken from a Greek word meaning foolish or dull. The system ranked three grades by mental age, with idiot for the most severe, imbecile for the middle range and moron for the mildest. With the spread of intelligence tests, the labels were tied to score ranges, and moron was commonly applied to mental ages from about eight to twelve years, or to an intelligence quotient roughly between 50 and 70.
+The word was coined by the American psychologist Henry H. Goddard in 1910 and proposed to a professional association concerned with feeble-mindedness in the United States, then promoted in testing circles. It was taken from a Greek word meaning foolish or dull. The system ranked three grades by mental age, with idiot for the most severe, imbecile for the middle range and moron for the mildest. With the spread of intelligence tests, the labels were tied to score ranges, and moron was commonly applied to mental ages from about eight to twelve years (some sources give a narrower range), or to an intelligence quotient roughly between 50 and 70.
 
 ## Core Idea
 
