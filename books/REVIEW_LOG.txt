@@ -78,3 +78,13 @@ con-melancholic-temperament: corrected
 dis-menstrual-associated-sleep-disorder: corrected
 dis-minor-hysteria: corrected
 con-monadic-units: kept-unverified
+dis-monosymptomatic-hysteria: kept-unverified
+con-moral-narcissism: kept-unverified
+con-morphogenotype: kept-unverified
+con-narcissistic-scar: corrected
+con-narcissistic-striving: kept-unverified
+con-need-for-adventure: kept-unverified
+con-need-for-being-loved: kept-unverified
+con-need-for-freedom: kept-unverified
+con-need-for-growth: kept-unverified
+con-need-for-security: kept-unverified

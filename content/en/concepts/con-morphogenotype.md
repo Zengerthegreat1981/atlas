@@ -14,13 +14,14 @@ related:
 - id: "con-nature-nurture", title: "Nature and Nurture", type: "مفهوم"
 - id: "con-temperament-risk", title: "Temperament & Risk Factors", type: "مفهوم"
 gaps:
+  - "A public web search found no use of the word morphogenotype in constitutional-psychology sources (Kretschmer, Sheldon); its definition rests only on the Arabic source glossary."
   - "The term is understood to belong to constitutional body-type theory in personality psychology, but its originator and exact definition were not confirmed, so no author is named."
   - "The Arabic gloss (structural type) was taken from the source glossary."
 ---
 
 # Morphogenotype
 
-Morphogenotype is a rarely used technical term from the glossary of a personality theories textbook, rendered in Arabic as a structural pattern or type. It appears in the context of constitutional approaches, which relate body build to temperament and behavior, and refers to the underlying inherited structural makeup, as opposed to the physique actually seen in a person at a given time. Because the term is uncommon, its use depends on the theorist.
+Morphogenotype is a non-standard term whose use could not be confirmed in public sources; it appears as a rarely used technical term from the glossary of a personality theories textbook, rendered in Arabic as a structural pattern or type. It appears in the context of constitutional approaches, which relate body build to temperament and behavior, and refers to the underlying inherited structural makeup, as opposed to the physique actually seen in a person at a given time. Because the term is uncommon, its use depends on the theorist.
 
 ## Origins
 

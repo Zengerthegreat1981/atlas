@@ -24,7 +24,7 @@ A narcissistic scar is a psychoanalytic image for the lasting mark left on a per
 
 ## Origins
 
-The term belongs to psychoanalytic writing on narcissism, a body of work that began with Sigmund Freud's discussion of self-love and developed in later theories of the self. The notion of narcissistic injury, a blow to self-esteem, is widely used. The metaphor of the scar extends it by referring to what remains afterward. The reference source for this entry is a French-tradition encyclopedic dictionary of psychoanalysis translated into Arabic. The first author to use the particular phrase could not be established, so this page does not credit anyone.
+The term belongs to psychoanalytic writing on narcissism, a body of work that began with Sigmund Freud's discussion of self-love and developed in later theories of the self. The notion of narcissistic injury, a blow to self-esteem, is widely used. The metaphor of the scar extends it by referring to what remains afterward. The reference source for this entry is a French-tradition encyclopedic dictionary of psychoanalysis translated into Arabic. Public reference pages on the narcissistic wound note that the condition is sometimes informally called a narcissistic scar, without establishing who first used the phrase, so this page does not credit anyone.
 
 ## Core Idea
 
@@ -42,4 +42,5 @@ As a metaphor, the scar is evocative but not precisely defined and is difficult 
 
 - Freud, S. (1914). On narcissism: An introduction. In The Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 14. Hogarth Press.
 - Laplanche, J., and Pontalis, J.-B. The Language of Psycho-Analysis. Hogarth Press.
+- Wikipedia contributors. Narcissistic wound (narcissistic injury). Wikipedia, the free encyclopedia. Mentions the informal alternative name narcissistic scar.
 - Term source in the Atlas book collection: المعجم الموسوعي للتحليل النفسي (ج1), p. 145.
