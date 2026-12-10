@@ -21,7 +21,7 @@ In psychology, ascendance is a personality disposition toward dominance: a tende
 
 ## Origins
 
-The term entered psychology in the early twentieth century in the study of personality traits and was used in tests that tried to measure how a person behaves in everyday social settings. Ascendance was typically contrasted with submission along a single dimension, so that a person's score showed how far they leaned toward one end or the other.
+The term entered psychology in the early twentieth century in the study of personality traits; F. H. and G. W. Allport (1921) listed ascendance-submission among the traits of self-expression and measured it with a reaction study using hypothetical scenarios and was used in tests that tried to measure how a person behaves in everyday social settings. Ascendance was typically contrasted with submission along a single dimension, so that a person's score showed how far they leaned toward one end or the other.
 
 ## Core Idea
 
@@ -37,6 +37,7 @@ The single dimension of ascendance and submission is a simplification, because a
 
 ## Sources
 
+- Allport, F. H., & Allport, G. W. (1921). Personality traits: Their classification and measurement. Journal of Abnormal and Social Psychology, 16, 6-40.
 - Allport, G. W. Personality: A Psychological Interpretation. Henry Holt.
 - Anastasi, A., and Urbina, S. Psychological Testing. Prentice Hall.
 - Term source in the Atlas book collection: القياس النفسي، د. صفوت فرج, p. 818.

@@ -24,7 +24,7 @@ Associative aphasia is a term, found in older dictionaries of psychology, for a 
 
 ## Meaning of the Term
 
-The word aphasia means loss or impairment of language caused by brain damage, as in stroke or head injury. The label associative has been used in several ways in the aphasia literature, usually to refer to a break in connections between language areas or between concepts and words. Because different authors have used it differently, the term has no single stable definition, and the origin of the Atlas source's usage was not traced.
+The word aphasia means loss or impairment of language caused by brain damage, as in stroke or head injury. The label associative has been used in several ways in the aphasia literature, usually to refer to a break in connections between language areas or between concepts and words. In current medical vocabulary (for example the NLM MeSH thesaurus) associative aphasia is listed as another name for conduction aphasia, a fluent aphasia with disproportionately impaired repetition that Wernicke predicted in 1874 as a disconnection syndrome. Other authors have used the term more loosely, and the origin of the Atlas source's usage was not traced.
 
 ## Clinical Features
 

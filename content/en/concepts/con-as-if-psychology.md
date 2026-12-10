@@ -21,7 +21,7 @@ As-if psychology is a label for the view that people guide their lives by useful
 
 ## Origins
 
-Vaihinger set out his philosophy of "as if" in a work usually known in English as The Philosophy of As If. He argued that human thought relies on deliberate fictions that are known to be false or unproven but which prove practically useful in orienting action and understanding. Adler later drew on this idea in his individual psychology, and the personality textbook cited for this entry discusses it in connection with his theory.
+Vaihinger set out his philosophy of "as if" in a work first published in German in 1911 as Die Philosophie des Als Ob and known in English, in C. K. Ogden's translation, as The Philosophy of 'As If'. He argued that human thought relies on deliberate fictions that are known to be false or unproven but which prove practically useful in orienting action and understanding. Adler later drew on this idea in his individual psychology, and the personality textbook cited for this entry discusses it in connection with his theory.
 
 ## Core Idea
 
@@ -37,6 +37,6 @@ Critics have questioned whether guiding fictions can be tested empirically, and 
 
 ## Sources
 
-- Vaihinger, H. The Philosophy of 'As If'. Routledge and Kegan Paul.
+- Vaihinger, H. (1911). Die Philosophie des Als Ob. English translation by C. K. Ogden, The Philosophy of 'As If' (1924 in London; 1925 Harcourt, Brace, New York).
 - Ansbacher, H. L., and Ansbacher, R. R. (Eds.). The Individual Psychology of Alfred Adler. Basic Books.
 - Term source in the Atlas book collection: نظريات الشخصية_لندزي, p. 714.

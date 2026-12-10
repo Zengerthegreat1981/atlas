@@ -32,7 +32,7 @@ An association test is a method in which a person is given a stimulus, usually a
 
 ## Origins
 
-Interest in the way ideas are linked is old, and experimental studies of associations were carried out in the nineteenth century. The method of word association was later adopted in clinical work, where responses and the time taken to respond were examined for signs of emotional significance. Jung and colleagues are often named in this connection, though the details of who developed which form were not verified for this entry.
+Interest in the way ideas are linked is old, and experimental studies of associations were carried out in the nineteenth century; Francis Galton's word-association experiments are usually dated to 1879. The method of word association was later adopted in clinical work, where responses and the time taken to respond were examined for signs of emotional significance. Jung and colleagues at the Burghölzli clinic in Zurich are often named in this connection, and Kent and Rosanoff published a standardized free-association list in 1910, though the details of who developed which form were not verified for this entry.
 
 ## Procedure
 
