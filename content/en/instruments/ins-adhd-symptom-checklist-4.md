@@ -28,11 +28,11 @@ gaps:
 
 # ADHD Symptom Checklist-4
 
-The ADHD Symptom Checklist-4 is a rating scale that lists behaviors corresponding to the symptoms of attention deficit hyperactivity disorder as described in the fourth edition of the DSM. Parents or teachers indicate how often each behavior occurs, and the ratings are used to support screening and monitoring. The source book, a text on disruptive behavior disorders, discusses it as one of the available checklists.
+The ADHD Symptom Checklist-4 (ADHD-SC4), published by Kenneth Gadow and Joyce Sprafkin, is a rating scale that lists behaviors corresponding to the symptoms of attention deficit hyperactivity disorder as described in the fourth edition of the DSM. Published descriptions give it as a 50-item scale with parent and teacher versions that also covers oppositional defiant disorder symptoms, peer conflict and a stimulant side-effects checklist. Parents or teachers indicate how often each behavior occurs, and the ratings are used to support screening and monitoring. The source book, a text on disruptive behavior disorders, discusses it as one of the available checklists.
 
 ## Structure
 
-Checklists of this type list the inattentive, hyperactive and impulsive symptoms that the diagnostic manual uses, and ask the informant to rate frequency, often on a four-point scale. Scores can be summed by symptom group, and some systems also count how many symptoms are rated at a clinically meaningful level. Other disruptive-behavior symptoms, such as oppositional or conduct problems, may be covered in companion forms. The exact version and item count should be taken from the manual.
+Checklists of this type list the inattentive, hyperactive and impulsive symptoms that the diagnostic manual uses, and ask the informant to rate frequency, often on a four-point scale. Scores can be summed by symptom group, and some systems also count how many symptoms are rated at a clinically meaningful level. Oppositional defiant symptoms, peer conflict and a medication side-effects checklist are reported to be part of the same instrument. The exact version and item count should be taken from the manual.
 
 ## Use
 
@@ -46,5 +46,6 @@ Research on similar checklists usually looks at internal consistency, agreement 
 
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - American Psychiatric Association. (2000). *Diagnostic and Statistical Manual of Mental Disorders* (4th ed., text rev.). Washington, DC: Author.
+- Gadow, K. D., & Sprafkin, J. ADHD Symptom Checklist-4 manual. Checkmate Plus (publisher listing and abstracts of validation studies seen; manual itself not seen).
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - Source book for the term (Arabic-language reference): اضطراب السلوك الفوضوي - مجدي محمد الدسوقي, p. 74.
