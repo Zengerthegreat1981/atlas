@@ -15,14 +15,13 @@ related:
 - id: "con-fear-of-intimacy", title: "Fear of Intimacy", type: "مفهوم"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label in clinical literature was not verified."
-- "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "Definition and status were checked against public health-information pages, not against the research literature."
+- "The Cleveland Clinic page and the encyclopedia summary disagree on how to classify the term, which is reflected above."
 ---
 
 # Philophobia
 
-Philophobia is the name given to an intense, irrational fear of love, of falling in love or of emotional attachment. It appears in phobia catalogues and in the Arabic source as a fear of love. It is not a separate diagnosis in DSM-5-TR or ICD-11, and fear of closeness is usually understood in terms of attachment, anxiety, trauma or personality, not as a specific phobia.
+Philophobia is the name given to an intense, irrational fear of love, of falling in love or of emotional attachment. It appears in phobia catalogues and in the Arabic source as a fear of love. Public sources agree that it is not an official diagnosis and is not listed in the DSM-5. Some health-information pages, such as the Cleveland Clinic's, nonetheless describe it as a specific phobia and apply the DSM phobia criteria to it, while fear of closeness is also understood in terms of attachment, anxiety, trauma or personality.
 
 ## Meaning
 
@@ -49,4 +48,5 @@ Descriptions of care for specific phobias emphasize exposure-based cognitive-beh
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Cleveland Clinic. Philophobia (fear of falling in love). my.clevelandclinic.org/health/diseases/22521-philophobia-fear-of-falling-in-love
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 132.

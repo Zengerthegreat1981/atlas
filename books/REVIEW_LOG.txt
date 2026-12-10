@@ -118,3 +118,13 @@ con-perceptual-intelligence: kept-unverified
 con-perfect-solutions: kept-unverified
 dis-periodic-paranoia: kept-unverified
 dis-persecutory-paranoia: corrected
+dis-phagophobia: corrected
+con-phallic-woman: corrected
+con-phenomotives: kept-unverified
+dis-philophobia: corrected
+con-physical-unconscious: kept-unverified
+con-pressure-resistance-pattern: kept-unverified
+dis-pseudoparanoia: kept-unverified
+con-psychogeriatrics: corrected
+con-psychological-age: corrected
+con-psychological-climate: corrected

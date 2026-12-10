@@ -16,13 +16,13 @@ related:
 - id: "con-mind-body", title: "The Mind-Body Problem", type: "مفهوم"
 gaps:
 - "The term's origin and the intended meaning in the source were not confirmed"
-- "No equivalent English term was found"
+- "No equivalent English term was found; the closest candidate, von Hartmann's physiological unconscious, is only a possible parallel"
 - "Attribution to any theorist is not established"
 ---
 
 # Physical Unconscious
 
-The physical unconscious is a term found in an Arabic encyclopedia of rehabilitation psychology, where it refers to unconscious activity of the body, in contrast with unconscious mental contents. Its origin could not be traced to a specific theorist, and it is not a standard term in English-language psychology. This entry therefore describes the surrounding ideas in general terms and flags the uncertainty. The topic matters because many theories ask how much of behaviour is shaped by processes outside awareness, including bodily ones.
+The physical unconscious is a term found in an Arabic encyclopedia of rehabilitation psychology, where it refers to unconscious activity of the body, in contrast with unconscious mental contents. A web search for the exact phrase found no established English-language term and no named theorist. The nearest historical idea reported in search results is the "physiological unconscious" in Eduard von Hartmann's nineteenth-century scheme, described in Kihlstrom's reviews of the unconscious, but this was not opened in full and the link to the Arabic term is a guess. This entry therefore describes the surrounding ideas in general terms and flags the uncertainty. The topic matters because many theories ask how much of behaviour is shaped by processes outside awareness, including bodily ones.
 
 ## What the Phrase Might Cover
 

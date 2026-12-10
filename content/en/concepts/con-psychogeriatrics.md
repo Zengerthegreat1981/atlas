@@ -14,17 +14,17 @@ related:
 - id: "con-geriatric-depression", title: "Geriatric Depression", type: "مفهوم"
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Date and originator of the term were not confirmed."
-- "No source page was opened for this entry."
+- "The first use and originator of the term were not confirmed."
+- "History was checked against an encyclopedia summary and a search summary, not the original papers."
 ---
 
 # Psychogeriatrics
 
-Psychogeriatrics is the branch of psychiatry and clinical psychology concerned with the mental health of older adults. It covers mood, anxiety, psychotic and cognitive disorders in late life, along with the psychological and social problems that accompany aging. It matters because the proportion of older people in many societies is rising, and later-life mental illness is often missed or mistaken for normal aging.
+Psychogeriatrics is a synonym for geriatric psychiatry, also called geropsychiatry or old age psychiatry: the branch of psychiatry, with close links to clinical psychology, concerned with the mental health of older adults. It covers mood, anxiety, psychotic and cognitive disorders in late life, along with the psychological and social problems that accompany aging. It matters because the proportion of older people in many societies is rising, and later-life mental illness is often missed or mistaken for normal aging.
 
 ## Origins
 
-The field grew out of the older discipline of geriatrics and the recognition that mental disorders in later life differ from those in younger adults in presentation, causes and treatment. The term is used in clinical dictionaries, including the Arabic-English psychology dictionary from which it was taken for this collection. Its exact first use is not established here.
+The field grew out of the older discipline of geriatrics and the recognition that mental disorders in later life differ from those in younger adults in presentation, causes and treatment. The term is used in clinical dictionaries, including the Arabic-English psychology dictionary from which it was taken for this collection. In the United Kingdom "old age psychiatry" and "psychogeriatrics" were used interchangeably from the early 1970s, and the specialty won formal recognition there in 1989; historians place its beginnings in the 1940s and 1950s, with early dedicated services in Britain. Its exact first use is not established here.
 
 ## Scope
 
@@ -42,4 +42,5 @@ Critics note that treating age itself as a clinical category can promote stereot
 
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Corsini, R. J. (Ed.). The Corsini Encyclopedia of Psychology. Wiley.
+- Hilton, C. (2016). Psychogeriatrics in England: its route to recognition by the government as a distinct medical specialty, c. 1970-89. Medical History, 60(2).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 402.

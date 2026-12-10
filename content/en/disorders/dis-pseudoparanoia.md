@@ -15,13 +15,13 @@ related:
 - id: "dis-persistent-delusional-disorder", title: "Persistent Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-delusional-jealousy", title: "Delusional Jealousy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The older dictionary definition was not checked against an original; the sense given here is generic."
+- "No reliable definition was found online; the sense given here is inferred from the prefix and the dictionary gloss and is unconfirmed."
 - "Modern clinical equivalents are suggested only in outline."
 ---
 
 # Pseudoparanoia
 
-Pseudoparanoia is an old term from dictionaries of psychology for a condition that resembles paranoia, with suspicious or persecutory ideas, but is not a true paranoid disorder. The Arabic source renders it as false delusion. The word is not found in current diagnostic manuals and is of mostly historical interest.
+Pseudoparanoia is a rare term, listed in a bilingual English-Arabic psychology dictionary, that is read here as a condition resembling paranoia, with suspicious or persecutory ideas, but not a true paranoid disorder. The Arabic source renders it as false delusion. Web searches found no clinical definition; the term is non-standard, its exact meaning is unconfirmed, and the reading given here is inferred from the "pseudo-" prefix. It is not found in current diagnostic manuals.
 
 ## Meaning
 

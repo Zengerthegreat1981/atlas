@@ -14,14 +14,14 @@ related:
 - id: "con-instrumental-motive", title: "Instrumental Motive", type: "مفهوم"
 - id: "con-mastery-motive", title: "Mastery Motive", type: "مفهوم"
 gaps:
-- "The term's origin and definition were not confirmed"
+- "The term's origin and definition were not confirmed; a targeted web search found no source using the word"
 - "The glossary entry in the source was not examined"
 - "Attribution to any theorist is not established"
 ---
 
 # Phenomotives
 
-Phenomotives is a rare term from the vocabulary of personality theory, noted from the back matter of a classic textbook on personality theories under the Arabic rendering of manifest or apparent motives. Its origin and exact definition could not be confirmed in standard English dictionaries of psychology, and the account here is therefore generic and cautious. The term appears to belong to the family of ideas that separate the motives a person is aware of from motives that operate beneath awareness.
+Phenomotives is a rare term from the vocabulary of personality theory, noted from the back matter of a classic textbook on personality theories under the Arabic rendering of manifest or apparent motives. Web searches for the exact word, alone and together with the textbook title, found no definition or use of it, so it appears to be non-standard or a translation or spelling variant, and its origin is unconfirmed. The account here is therefore generic and cautious. The term appears to belong to the family of ideas that separate the motives a person is aware of from motives that operate beneath awareness.
 
 ## What Can Be Said
 

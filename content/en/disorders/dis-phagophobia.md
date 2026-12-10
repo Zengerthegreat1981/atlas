@@ -15,18 +15,17 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-feeding-and-eating-disorders", title: "Feeding and Eating Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label in clinical literature was not verified."
-- "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "Definition and classification were checked against an encyclopedia summary and its cited papers; the original papers were not opened."
+- "The DSM-5-TR and ARFID statements are general and were not checked against the manual."
 ---
 
 # Phagophobia
 
-Phagophobia is the name given to an intense, irrational fear of swallowing, or of choking while swallowing food, liquids or pills. It is described in phobia catalogues and in the Arabic source as a fear of swallowing things. It is not a separate diagnosis in DSM-5-TR or ICD-11, and the problem is considered under specific phobia, choking phobia or avoidant/restrictive food intake disorder, depending on the features.
+Phagophobia is the name given to an intense, irrational fear of swallowing, or of choking while swallowing food, liquids or pills. Public references describe it as a psychogenic form of dysphagia, that is, swallowing complaints with no physical cause found on examination, and classify it as a specific phobia (under DSM-IV, among "other phobias"). A 1997 paper by Shapiro, Franko and Gagne is cited for describing it as a distinct entity. It is not a separate diagnosis in DSM-5-TR or ICD-11, and the problem is considered under specific phobia, choking phobia or avoidant/restrictive food intake disorder, depending on the features.
 
 ## Meaning
 
-The word combines the Greek root for eating with the root for fear. A closely related, widely used term in clinical writing is choking phobia, which often follows an episode of choking or gagging. The term phagophobia itself is rare and is found mainly in lists.
+The word combines the Greek root for eating with the root for fear. A closely related term in clinical writing is choking phobia, reviewed by McNally in 1994 and often following an episode of choking or gagging. Some authors now call choking phobia an outdated label and argue for separating fear of swallowing (phagophobia) from fear of choking (sometimes called pseudodysphagia). Research on the topic is limited and definitions vary between studies.
 
 ## Clinical Features
 
@@ -49,4 +48,6 @@ Descriptions of care for specific phobias emphasize exposure-based cognitive-beh
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Shapiro, J., Franko, D. L., & Gagne, A. (1997). Phagophobia: A form of psychogenic dysphagia. A new entity. Annals of Otology, Rhinology & Laryngology, 106, 286-290.
+- McNally, R. J. (1994). Choking phobia: A review of the literature. Comprehensive Psychiatry, 35, 83-89.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 132.

@@ -16,7 +16,7 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
 - "The origin of the exact phrase was not confirmed"
-- "The source dictionary entry was not examined"
+- "The Lacanian paragraph and the source dictionary entry were not confirmed against a primary text"
 ---
 
 # Phallic Woman
@@ -25,7 +25,7 @@ The phallic woman is a term in psychoanalysis for a fantasy or image of a woman,
 
 ## Origins
 
-In his work on the infantile genital organisation in 1923 and in earlier writings, Freud described a belief of small children that all people possess a penis, and a fear and fascination that follow on discovering that some do not. Later analysts used the phrase phallic woman or phallic mother for a figure who retains the phallus in fantasy, and who may be seen as powerful, protective or frightening. Who first used the exact phrase was not confirmed here.
+In his work on the infantile genital organisation in 1923 and in earlier writings, Freud described a belief of small children that all people possess a penis, and a fear and fascination that follow on discovering that some do not. Later analysts used the phrase phallic woman or phallic mother for a figure who retains the phallus in fantasy, and who may be seen as powerful, protective or frightening. Reference works describe the phallic woman as the fantasy image of a woman, or mother, endowed with a phallus or a phallic attribute, and distinguish this from the loose everyday use of "phallic" for a woman with masculine traits. Who first used the exact phrase was not confirmed here.
 
 ## Core Idea
 
@@ -44,4 +44,5 @@ Feminist critics argue that the concept reflects male-centred assumptions of ear
 - Freud, S. (1923). The infantile genital organization. In Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 19. Hogarth Press.
 - Freud, S. (1927). Fetishism. In Standard Edition, Vol. 21. Hogarth Press.
 - Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
+- Fenichel, O. (1946). The Psychoanalytic Theory of Neurosis. Routledge & Kegan Paul (listed among the references of a public encyclopedia article on the phallic woman).
 - Term source in the Atlas book collection: المعجم الموسوعي للتحليل النفسي ج, p. 84.

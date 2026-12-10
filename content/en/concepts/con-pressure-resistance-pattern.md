@@ -21,7 +21,7 @@ gaps:
 
 # Pressure-Resistance Pattern
 
-A pressure-resistance pattern is a repeated interaction in which one person pushes for change or compliance and the other responds by pushing back, so that more pressure produces more resistance. It can occur between therapist and client, parent and child, partners, or teacher and student. The Arabic source lists the pattern in a clinical handbook of psychological disorders. Since no standard English name or originator could be confirmed, this entry treats it as a general description of an interaction cycle.
+A pressure-resistance pattern is a repeated interaction in which one person pushes for change or compliance and the other responds by pushing back, so that more pressure produces more resistance. It can occur between therapist and client, parent and child, partners, or teacher and student. The Arabic source lists the pattern in a clinical handbook of psychological disorders. Since no standard English name or originator could be confirmed, this entry treats it as a general description of an interaction cycle. The closest established descriptions found online are the demand-withdraw or pursuer-distancer pattern in couples, in which pursuit is met with more distance, and which public couples-therapy sources describe as self-reinforcing.
 
 ## Core Idea
 
@@ -44,4 +44,5 @@ Resistance may also reflect real obstacles, fear, a poor fit with the treatment 
 - Brehm, J. W. (1966). A Theory of Psychological Reactance. Academic Press.
 - Miller, W. R., & Rollnick, S. (2013). Motivational Interviewing: Helping People Change (3rd ed.). Guilford Press.
 - Barlow, D. H. (Ed.). (2008). Clinical Handbook of Psychological Disorders (4th ed.). Guilford Press.
+- Gottman Institute. The pursuer-distancer dynamic (blog article, gottman.com).
 - Term source in the Atlas book collection: مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي (ديفيد ه. بارلو), PDF page 1252.

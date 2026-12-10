@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The originator of the exact term and its standard measures were not confirmed."
-- "No source page was opened for this entry."
+- "The Lewin link and the dictionary's own definition were not confirmed; the organizational sense was checked in a public encyclopedia article that cites James and James (1989) and Jones and James (1979)."
+- "Standard measures were not confirmed."
 ---
 
 # Psychological Climate
@@ -22,11 +22,11 @@ Psychological climate is the shared or individual perception of the emotional an
 
 ## Origins
 
-Work on climate grew out of social psychology and organizational research, where researchers asked how people perceive their surroundings and how those perceptions guide action. Kurt Lewin and colleagues are often cited in connection with early studies of group atmosphere, though how the dictionary entry used here relates to that tradition is not confirmed. The term appears in a psychology dictionary as an entry in its own right.
+Work on climate grew out of social psychology and organizational research, where researchers asked how people perceive their surroundings and how those perceptions guide action. Kurt Lewin and colleagues are often cited in connection with early studies of group atmosphere, though how the dictionary entry used here relates to that tradition is not confirmed. In organizational psychology, secondary sources credit James and Jones (1974) with arguing that individual-level perceptions should be called psychological climate and kept separate from organizational climate, which arises when members of a unit share perceptions.
 
 ## Core Idea
 
-Climate is a perception, not an objective feature. Two members of the same group may describe it differently, so researchers distinguish individual psychological climate from aggregated or shared climate. Typical dimensions include warmth or support, openness of communication, degree of control, recognition of effort, and clarity of expectations.
+In the organizational literature, psychological climate is described as an individual employee's perception of how the work environment affects his or her own well-being (James & James, 1989). Climate is a perception, not an objective feature. Two members of the same group may describe it differently, so researchers distinguish individual psychological climate from aggregated or shared climate. Typical dimensions include warmth or support, openness of communication, degree of control, recognition of effort, and clarity of expectations.
 
 ## Applications
 
@@ -40,4 +40,5 @@ Critics point out that climate overlaps with related constructs such as culture,
 
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Corsini, R. J. (Ed.). The Corsini Encyclopedia of Psychology. Wiley.
+- James, L. A., & James, L. R. (1989), and Jones, A. P., & James, L. R. (1979), as cited in the Wikipedia article Organisation climate.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 96.

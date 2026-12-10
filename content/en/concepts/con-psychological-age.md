@@ -13,8 +13,8 @@ related:
 - id: "con-aging", title: "Aging", type: "مفهوم"
 - id: "con-needs", title: "Needs", type: "مفهوم"
 gaps:
-- "The exact originator and a standard operational measure were not confirmed."
-- "No source page was opened for this entry."
+- "The exact originator and a standard operational measure were not confirmed; a definition in terms of cognitive functioning is attributed to Birren and colleagues only through a secondary source."
+- "The general concept was confirmed in a public medical reference; the claims about counselling were not."
 ---
 
 # Psychological Age
@@ -27,7 +27,7 @@ Gerontology and developmental psychology have long distinguished several kinds o
 
 ## Core Idea
 
-A person's psychological age may be younger or older than their chronological age. Someone who keeps learning, adapts to change and stays socially engaged may be described as psychologically younger. Someone who withdraws, resists change or feels old before their time may be described as psychologically older. Subjective age, meaning the age a person says they feel, is a related and more easily measured notion.
+A person's psychological age may be younger or older than their chronological age. Someone who keeps learning, adapts to change and stays socially engaged may be described as psychologically younger. Someone who withdraws, resists change or feels old before their time may be described as psychologically older. Public health references, such as the MSD Manual, describe it as based on how a person acts and feels, for example an active, forward-planning 80-year-old being regarded as psychologically younger. Subjective age, meaning the age a person says they feel, is a related and more easily measured notion.
 
 ## Applications
 
@@ -41,4 +41,5 @@ The term is loosely defined and there is no single agreed measure. Some uses blu
 
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Corsini, R. J. (Ed.). The Corsini Encyclopedia of Psychology. Wiley.
+- MSD Manual Consumer Version. Overview of aging (msdmanuals.com).
 - Term source in the Atlas book collection: إرشاد الكبار وذويهم, p. 315.
