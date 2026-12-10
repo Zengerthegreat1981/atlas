@@ -28,6 +28,8 @@ In perception, Gestalt psychologists, among them Max Wertheimer, Wolfgang Kohler
 
 In the psychology of association and learning, writers described how ideas or responses that occur together tend to bind into larger units, as in the chunking of items in memory and the formation of habits from linked actions. Here, too, a principle of binding or union is discussed under various names.
 
+In infant perception research, the principle of cohesion (listed by the Cognitive Atlas) holds that connected surfaces are perceived as belonging to a single object. This is another possible sense, again unconfirmed for the source dictionary.
+
 In social psychology, cohesion has a separate and well-established meaning: the forces that bind members to a group and keep them together. Leon Festinger and colleagues studied group cohesion in the 1950s, and later researchers have linked it to group performance and satisfaction.
 
 ## Use of the Term

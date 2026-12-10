@@ -58,3 +58,13 @@ con-intermediate-memory: kept-unverified
 con-interrelation-diagnosis: kept-unverified
 con-invalidating-thoughts: kept-unverified
 con-invalidism: kept-unverified
+dis-kapophobia: corrected
+con-kleptolagnia: corrected
+dis-jealousy-paranoia: kept-unverified
+con-judging-preference: flagged: core J/P meaning verified (Briggs/Myers added to Jung; McCrae-Costa conscientiousness link), some bibliography entries not checked so quality kept
+con-lapsus-memoriae: kept-unverified
+dis-latent-paranoia: kept-unverified
+con-law-of-cohesion: kept-unverified
+con-law-of-combination: kept-unverified
+con-law-of-facilitation: kept-unverified
+con-learning-dilemma: kept-unverified

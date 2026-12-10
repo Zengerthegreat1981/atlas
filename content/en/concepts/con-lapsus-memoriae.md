@@ -14,7 +14,7 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "The dictionary sense is described generically; Freud's discussion of forgetting is mentioned without detail."
+- "The Latin phrase itself was not found in the sources opened; the dictionary sense is described generically."
 ---
 
 # Lapsus Memoriae
@@ -27,7 +27,7 @@ The expression belongs to a family of Latin terms used in older psychological an
 
 ## Explanations
 
-Cognitive psychologists explain such lapses by problems of retrieval, interference from similar items, divided attention and fatigue or stress. Sigmund Freud, in his book on the psychopathology of everyday life, proposed that some slips of memory result from motivated forgetting, in which unwelcome material is pushed out of awareness. This interpretation has been influential in culture but is hard to test, and experimental research generally prefers ordinary explanations, while accepting that emotion and motivation influence what is remembered.
+Cognitive psychologists explain such lapses by problems of retrieval, interference from similar items, divided attention and fatigue or stress. Sigmund Freud, in his book on the psychopathology of everyday life, proposed that some slips of memory result from motivated forgetting, in which unwelcome material is pushed out of awareness. His best known example, the opening one of the book, is his temporary failure to recall the name of the painter Signorelli, with the names Botticelli and Boltraffio coming to mind instead; the chapter restates an essay he wrote in 1898. This interpretation has been influential in culture but is hard to test, and experimental research generally prefers ordinary explanations, while accepting that emotion and motivation influence what is remembered.
 
 ## Clinical Relevance
 

@@ -16,12 +16,13 @@ related:
 - id: "dis-amorous-paranoia", title: "Amorous Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The origin of the compound term was not confirmed."
-- "No source page was opened."
+- "No dictionary or textbook entry defining the compound term was found; the description draws on general sources about delusional and morbid jealousy."
+- "Only the bibliographic details of Kingham and Gordon (2004) were confirmed."
 ---
 
 # Jealousy Paranoia
 
-Jealousy paranoia is an older term for a delusional system centered on the conviction that a partner is unfaithful. It appears in dictionaries of psychology beside other paranoid types such as amorous and exalted paranoia. Present-day classifications place such presentations in delusional disorder, jealous type, or in other psychotic and organic conditions.
+Jealousy paranoia is a non-standard, older term for a delusional system centered on the conviction that a partner is unfaithful. It appears in dictionaries of psychology beside other paranoid types such as amorous and exalted paranoia. Present-day classifications place such presentations in delusional disorder, jealous type, or in other psychotic and organic conditions.
 
 ## Meaning
 

@@ -16,12 +16,13 @@ related:
 - id: "dis-exalted-paranoia", title: "Exalted Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The origin of the compound term was not confirmed."
-- "No source page was opened; statements about population findings are general."
+- "No dictionary or textbook entry defining the compound term was found; it is non-standard and the description is generic."
+- "Statements about population findings are general and were not checked against the cited papers."
 ---
 
 # Latent Paranoia
 
-Latent paranoia is an older term for paranoid tendencies or a paranoid mental structure that is present but not openly expressed as a full delusional system. Dictionaries of psychology list it with acute, amorous, exalted and jealousy paranoia. It is not used in current diagnostic manuals, though similar ideas appear in discussions of paranoid personality traits and of the prodrome of psychotic disorders.
+Latent paranoia is a non-standard, older term for paranoid tendencies or a paranoid mental structure that is present but not openly expressed as a full delusional system. Dictionaries of psychology list it with acute, amorous, exalted and jealousy paranoia. It is not used in current diagnostic manuals, though similar ideas appear in discussions of paranoid personality traits and of the prodrome of psychotic disorders.
 
 ## Meaning
 
