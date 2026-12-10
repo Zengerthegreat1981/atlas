@@ -16,8 +16,8 @@ related:
 - id: "dis-bizarre-delusion", title: "Bizarre Delusion", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attribution of the syndrome name to a particular author was not confirmed."
-- "No source page was opened."
+- "A clinical reference page (patient.info) confirms that the syndrome is named after Gaetan Gatian de Clerambault, who described it as psychose passionnelle; it gives 1927, while other sources give 1921, so the date is left out of the page."
+- "It also confirms the central erotomanic theme, the one-month duration with exclusion of schizophrenia, mood and substance causes, the risk of stalking, and antipsychotic treatment; the exact DSM-5-TR and ICD-11 wording and the Arabic source citation were not checked."
 ---
 
 # Erotomanic Type Delusional Disorder

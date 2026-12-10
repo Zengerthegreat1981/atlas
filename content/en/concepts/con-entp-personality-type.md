@@ -13,7 +13,8 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "The source is a personality-types handout that gives its own Arabic nickname for each type (the inspiring type); the trait descriptions here were not checked against it."
+- "The source is a personality-types handout that gives its own Arabic nickname for each type (the inspiring type); the trait descriptions here were not checked against it, and the Arabic source citation could not be checked."
+- "Confirmed from public pages: the meaning of the letters, the Briggs, Myers and Jung origin, and the McCrae and Costa (1989) article details; the MBTI Manual edition entry and the criticism summary were not opened."
 - "The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
 ---
 

@@ -15,8 +15,8 @@ related:
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cryptogenic-epilepsy", title: "Cryptogenic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The date range of the term's use was not checked."
-- "No source page was opened."
+- "A fetched 1876 British journal article confirms that epileptic idiots was a classification category in nineteenth century asylum practice, with epilepsy and idiocy grouped as closely allied."
+- "The DSM-5-TR and ICD-11 statements and the modern causes were not checked against a source; the Arabic source citation could not be checked."
 ---
 
 # Epileptic Idiocy

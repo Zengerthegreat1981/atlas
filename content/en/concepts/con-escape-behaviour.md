@@ -13,7 +13,8 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning", type: "مفهوم"
 - id: "con-avoidance-oriented-coping", title: "Avoidance-Oriented Coping", type: "مفهوم"
 gaps:
-- "The source is a dictionary; its exact definition was not checked, so the description follows the standard learning-theory meaning."
+- "The source is a dictionary; its exact definition was not checked, so the description follows the standard learning-theory meaning. The Lancaster University glossary and a study guide confirm that escape learning is a response that ends an aversive stimulus, driven by negative reinforcement and distinct from avoidance."
+- "The clinical applications, the criticism section, the Skinner (1953) and Mowrer (1960) entries and the Arabic source citation were not checked against a source."
 ---
 
 # Escape Behaviour

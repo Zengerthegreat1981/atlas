@@ -14,7 +14,8 @@ related:
 - id: "con-anxiety", title: "Anxiety", type: "مفهوم"
 gaps:
 - "The source is an English-Arabic dictionary of psychology; whether it attributes the term to a particular author (a flight instinct paired with fear appears in some early instinct lists) was not checked."
-- "No originator was confirmed."
+- "No originator of the exact term was confirmed. A public biography page confirms that McDougall, in An Introduction to Social Psychology, paired the flight instinct with the emotion of fear; the 1908 first edition itself was not opened."
+- "The LeDoux (2012) paper was confirmed as Rethinking the Emotional Brain in Neuron with a section on defense, but its volume and pages, the modern research claims and the Arabic source citation were not checked."
 ---
 
 # Escape Instinct

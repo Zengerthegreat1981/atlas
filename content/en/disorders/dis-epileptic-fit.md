@@ -16,8 +16,8 @@ related:
 - id: "dis-cerebellar-epilepsy", title: "Cerebellar Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dissociative-amnesia", title: "Dissociative Amnesia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The current terminology recommended by epilepsy bodies was not checked."
-- "No source page was opened."
+- "Confirmed from the WHO epilepsy fact sheet: seizures arise from excessive electrical discharges in brain cells, may be partial or generalized, and anxiety and depression and stigma are common; the focal and generalized split matches the 2017 ILAE classification (PubMed page could not be fetched)."
+- "The textbook entries, the first aid advice and the term epileptic fit being recommended against by epilepsy bodies were not checked; the Arabic source citation could not be checked."
 ---
 
 # Epileptic Fit

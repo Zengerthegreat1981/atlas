@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a personality-types handout that gives its own Arabic nickname for each type (the sociable type); the trait descriptions here were not checked against it."
 - "The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
+- "Confirmed from a public page (Simply Psychology) and a search: the meaning of the letters, the typical traits, career links and the usual criticisms (retest instability, Big Five, Barnum effect); the McCrae and Costa (1989) article details were confirmed by search. The MBTI Manual entry and the Arabic source citation were not checked."
 ---
 
 # ESFP Personality Type

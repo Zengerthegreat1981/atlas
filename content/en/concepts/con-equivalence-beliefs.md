@@ -14,7 +14,8 @@ related:
 gaps:
 - "The Arabic source label (learning equivalent beliefs) comes from a counselling book collection; what theory it belongs to was not confirmed."
 - "A reading as the cognitive-therapy idea that two different things are treated as the same (for example, a thought equals a fact) is offered as a guess and may not match the source."
-- "No originator of the term was confirmed."
+- "No originator of the term was confirmed. A public NLP training page (nlpworld.co.uk) confirms that complex equivalence is an NLP term for treating two statements, such as an event and a meaning, as the same, but does not name who introduced it; no cognitive-therapy source using the exact label equivalence beliefs was found."
+- "The Beck (2020) and APA Dictionary entries and the Arabic source citation were not checked."
 ---
 
 # Equivalence Beliefs

@@ -670,3 +670,13 @@ con-endogenous: kept-unverified; endogenous vs reactive depression confirmed via
 con-enabler-role-group-therapist: kept-unverified; Yalom & Leszcz 5th ed. 2005 and Corey 9th ed. confirmed via catalogue search (library fetch blocked); whether term appears in them and Arabic source unchecked
 con-employee-centered-leadership: kept-unverified; Michigan studies/Likert employee vs production orientation confirmed via Wikipedia fetch, Likert 1961 and Yukl 8th ed. via search; Ohio State link and Arabic source unchecked
 con-empirical-validity: kept-unverified; empirical validity ~ criterion/predictive validity confirmed via Britannica snippet (fetch 403) and Wikipedia Validity fetch; Standards 2014 and Arabic source unchecked
+con-equivalence-beliefs: kept-unverified (NLP complex-equivalence page fetched; no cognitive-therapy source for exact label found; Arabic source unchecked)
+dis-erotomanic-type-delusional-disorder: kept-unverified (patient.info fetched confirms de Clerambault, features, one-month criterion; DSM/ICD wording and Arabic source unchecked)
+con-excitotoxicity: kept-unverified (Olney 1969 and Choi 1988 refs confirmed via search + Wikipedia Excitotoxicity fetch; Arabic source book not checkable; PubMed fetch blocked by cookies)
+con-escape-behaviour: kept-unverified (Lancaster glossary fetched confirms definition; Skinner/Mowrer entries and applications unchecked; Arabic source unchecked)
+con-escape-instinct: kept-unverified (McDougall flight-fear pairing confirmed via Wikipedia fetch; LeDoux 2012 title/journal confirmed from PDF, PMC fetch blocked, brocku 403; Arabic source unchecked)
+con-excitatory-neurotransmitter: kept-unverified (glutamate/GABA/receptor/ketamine/memantine claims and Kandel 6th ed. confirmed via search + McGraw-Hill fetch; NCBI fetch blocked; Arabic source not checkable)
+con-esfj-personality-type: kept-unverified (SimplyPsychology ESFJ fetched confirms letters/traits/careers/criticism; McCrae-Costa confirmed by search; Arabic source unchecked)
+con-esfp-personality-type: kept-unverified (SimplyPsychology ESFP fetched confirms letters/traits/criticism; Arabic source unchecked)
+con-evolved-psychological-mechanism: kept-unverified (Tooby & Cosmides 1992 chapter and concept/critiques confirmed via search + Stanford Encyclopedia fetch; Buss 6th ed. text not found online; cep.ucsb PDF unreadable; Arabic source not checkable)
+ins-essay-tests: kept-unverified (SAGE entry intro and Pearson Anastasi-Urbina listing fetched; rest paywalled/unreadable PDF; Linn-Gronlund 8th ed not confirmed; Arabic source unchecked)
