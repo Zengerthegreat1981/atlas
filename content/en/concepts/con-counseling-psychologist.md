@@ -16,6 +16,7 @@ related:
 gaps:
 - "Training and licensing requirements differ among countries and are not described here."
 - "The source textbook's own definition was not compared."
+- "The Brown and Lent handbook (4th ed., Wiley, 2008) and the counselling versus clinical psychology emphases were confirmed from Wikipedia and publisher listings; Gelso and Fretz (2001) was not checked."
 ---
 
 # Counseling Psychologist

@@ -13,7 +13,7 @@ related:
 - id: "con-coping-appraisal", title: "Coping Appraisal", type: "مفهوم"
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 gaps:
-- "The page assigns the model to Cox and Mackay from general knowledge of the occupational stress literature; the attribution and the model's stages were not checked in an opened source."
+- "The attribution to Cox and Mackay and the model's components (perceived demand versus perceived capability, appraisal, stress response, feedback from behavioural response and cognitive defence) were confirmed in an opened changingminds.org summary, which dates the model to 1978; the 1981 Corlett and Richardson chapter was found only as a citation in other works, and the exact dating of the model was not settled."
 - "The source document is a ministry report with a damaged title in the manifest."
 ---
 

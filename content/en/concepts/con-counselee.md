@@ -15,6 +15,7 @@ related:
 gaps:
 - "The Arabic term is from an Arabic counselling tradition; the English equivalents counselee, client and advisee are used with slightly different emphasis in different texts."
 - "Ethical codes of national bodies are not covered."
+- "Rogers (1951, Houghton Mifflin) and Corey (10th ed., 2017, Cengage) were confirmed in library and publisher listings; no dictionary entry for counselee was found in public search, so the terminology comparison rests on general usage."
 ---
 
 # Counselee

@@ -13,7 +13,7 @@ related:
 - id: "con-creative-destruction", title: "Creative Destruction", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "The stage model is attributed in general terms to early twentieth century writers and not to a single author, since the attribution was not confirmed."
+- "The four-stage model (preparation, incubation, illumination, verification) was confirmed as Graham Wallas, The Art of Thought (1926), drawing on Helmholtz and Poincare, in an opened Wikipedia article; the page keeps its general wording. The publisher is given as Jonathan Cape (London) on the page; a US Harcourt, Brace edition also exists and neither was confirmed in an opened page."
 - "The source is a physiological psychology reference and may stress different aspects than this overview."
 ---
 

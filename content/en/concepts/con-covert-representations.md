@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source text on cognitive therapy for depression is brief on this term; its sense was inferred from the Arabic title and general usage."
 - "No specific author is credited for the phrase."
+- "Cautela (1967), Covert sensitization, Psychological Reports, 20(2), 459-468, was confirmed from a DOI-indexed search record; the general account of covert versus overt events and the Beck et al. (1979) reference were not matched to an opened page."
 ---
 
 # Covert Representations

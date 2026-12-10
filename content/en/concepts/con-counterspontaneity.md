@@ -15,6 +15,7 @@ related:
 gaps:
 - "The page places the term in the psychodrama literature, which is where the source book uses it, but it does not attribute the term to a named founder because that was not confirmed."
 - "Technical details of psychodrama sessions are not described."
+- "The inverse relation of spontaneity and anxiety in Moreno's psychodrama theory was confirmed in an opened Psychology Today article; the exact term counterspontaneity was not found in any public source opened, and Blatner (2000, Springer) and Moreno (1953, Beacon House) were confirmed only as bibliographic entries."
 ---
 
 # Counterspontaneity

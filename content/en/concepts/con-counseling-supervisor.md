@@ -16,6 +16,7 @@ related:
 gaps:
 - "Models of supervision differ and the page does not endorse any one of them."
 - "The source's chapter on interviewing was not compared line by line."
+- "Bernard and Goodyear (5th ed., Pearson, 2013 printing, copyright 2014) and Milne (2009, BPS Blackwell) were confirmed in publisher and library listings; the three-function description was not checked in an opened text."
 ---
 
 # Counseling Supervisor

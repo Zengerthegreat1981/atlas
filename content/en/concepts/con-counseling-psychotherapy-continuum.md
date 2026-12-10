@@ -16,6 +16,7 @@ related:
 gaps:
 - "Authors disagree about where counselling ends and psychotherapy begins, and the page presents the continuum as one view among several."
 - "The source book on special needs counselling was not checked."
+- "The existence of both positions (the two fields as distinct versus largely interchangeable) was confirmed in an opened Psychology Today article and search results from professional bodies; the page's particular continuum framing and the Corey and Gelso and Fretz references were not matched to a page."
 ---
 
 # Counseling-Psychotherapy Continuum

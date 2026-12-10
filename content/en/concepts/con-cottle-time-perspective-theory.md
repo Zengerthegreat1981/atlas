@@ -13,7 +13,7 @@ related:
 - id: "con-time", title: "Lived Time", type: "مفهوم"
 - id: "con-time-consciousness", title: "Time-Consciousness: The Present That Holds Past and Future", type: "مفهوم"
 gaps:
-- "The page names Thomas Cottle on the basis of general knowledge of the Circles Test and the attribution was not confirmed from an opened source."
+- "The Circles Test and its 1967 publication by Thomas Cottle (Journal of Projective Techniques and Personality Assessment, 31(5), 58-71) were confirmed from a search record and bibliographic listing; the dating of Cottle's wider work to the 1960s and 1970s and the Lewin background were not checked in an opened source."
 - "The way the source book on attachment uses this theory could not be checked."
 ---
 

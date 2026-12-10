@@ -15,6 +15,7 @@ related:
 - id: "con-exposure-therapy", title: "Exposure Therapy", type: "مفهوم"
 gaps:
 - "Neurobiological details are summarised in general terms; no figures from specific studies are given."
+- "Tiffany and Wray (2012, Annals of the New York Academy of Sciences, 1248, 1-17) and Marlatt and Donovan (2005, Guilford) were confirmed in PMC and publisher listings; the cue-conditioning, relapse link and cognitive behavioural management points were confirmed in an opened Wikipedia article on cue reactivity; the dopamine statement was not matched to an opened page."
 - "The source is a popular book about pornography use; the page treats craving in the general addiction literature and does not endorse any claims specific to that book."
 ---
 
