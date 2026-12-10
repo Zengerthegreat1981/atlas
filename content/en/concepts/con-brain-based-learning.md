@@ -15,7 +15,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Bruer (1997, Educational Researcher 26(8), 4-16; DOI 10.3102/0013189X026008004) and Howard-Jones (2014, Nature Reviews Neuroscience 15(12), 817-824) were confirmed; Caine and Caine 1994 (Addison-Wesley) is listed in library records; the claims about the 1990s, Jensen and neuromyths and the Arabic source page were not checked."
 ---
 
 # Brain-Based Learning

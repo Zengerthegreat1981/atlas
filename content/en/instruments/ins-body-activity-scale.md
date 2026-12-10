@@ -23,6 +23,7 @@ gaps:
 - "Authorship, item content and scoring were not confirmed."
 - "Whether the scale is a published instrument or a form within a manual was not resolved."
 - "No psychometric data were opened."
+- "A web search for an instrument by this name in the ADHD literature found none; a review of activity measurement in ADHD (PMC4246670) lists other rating and accelerometer methods and does not mention it, so its existence as a published scale remains unconfirmed."
 ---
 
 # Body Activity Scale

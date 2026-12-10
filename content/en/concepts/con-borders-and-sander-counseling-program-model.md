@@ -14,7 +14,8 @@ edges: []
 related:
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
-gaps: []
+gaps:
+- "The Borders and Drury (1992) article (Journal of Counseling and Development 70(4), 487-498; authors L. DiAnne Borders and Sandra M. Drury) and the Gysbers and Henderson 2012 fifth edition (ACA) were confirmed; no source using the name Borders and Sander was found, so it may be a garbled form of Borders and Drury. The ASCA 2019 edition and Arabic source page were not checked."
 ---
 
 # Borders and Sander Counseling Program Model

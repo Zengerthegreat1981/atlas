@@ -15,6 +15,7 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
 - "The score range is conventional and differs between sources."
+- "The 71 to 84 range (DSM-IV-TR), its removal in DSM-5, the focus-of-clinical-attention placement and the older term borderline mental retardation (DSM-II) were confirmed from a published review; the DSM-5-TR text, Wechsler entry and Arabic source-book page were not opened."
 ---
 
 # Borderline Intellectual Functioning

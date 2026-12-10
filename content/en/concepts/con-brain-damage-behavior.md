@@ -13,7 +13,8 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Harlow (1868, Publications of the Massachusetts Medical Society 2(3), 327-347) was confirmed; Barkley 4th edition was corrected to its 2014 publication date (Guilford listing); Lezak and colleagues 5th edition (Oxford University Press, 2012) was confirmed; the clinical statements and the Arabic source page were not checked."
 ---
 
 # Brain Damage Behavior
@@ -40,5 +41,5 @@ Early theories sometimes assumed that all hyperactive children had minimal brain
 
 - Lezak, M. D., Howieson, D. B., Bigler, E. D., and Tranel, D. (2012). Neuropsychological Assessment, 5th ed. Oxford University Press.
 - Harlow, J. M. (1868). Recovery from the passage of an iron bar through the head. Publications of the Massachusetts Medical Society, 2, 327-347.
-- Barkley, R. A. (2015). Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment, 4th ed. Guilford Press.
+- Barkley, R. A. (2014). Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment, 4th ed. Guilford Press.
 - Source book for this term: تعديل سلوك الأطفال ذوي اضطراب نقص الانتباه وفرط النشاط دليل ع, p. 5.

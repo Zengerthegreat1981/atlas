@@ -11,7 +11,8 @@ crumb: "Psychology ← Concepts ← Bradypsychia"
 edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "Bradypsychia was found only as a near-synonym of bradyphrenia (Merriam-Webster, Wikipedia, the Quebec terminology office entry bradypsychie); the nineteenth-century history, the Sims, Sadock and Zuhran references and the Arabic source page were not checked."
 ---
 
 # Bradypsychia

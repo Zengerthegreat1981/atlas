@@ -13,7 +13,8 @@ active_end: "مستمر"
 edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
-gaps: []
+gaps:
+- "Kretschmer's German 1921 title, Sheldon's 1940 and 1942 books and the criticism of somatotyping were confirmed from Wikipedia and Britannica summaries; the exact English edition date of Physique and Character (1925 or 1931 reprint), the Hall and Lindzey edition and the Arabic source-book page were not checked."
 ---
 
 # Bodily Type Theories

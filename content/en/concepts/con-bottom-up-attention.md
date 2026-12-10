@@ -14,7 +14,8 @@ edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "Corbetta and Shulman (2002, Nature Reviews Neuroscience 3(3), 201-215) and Posner (1980, Quarterly Journal of Experimental Psychology 32(1), 3-25) were confirmed via Crossref; the James 1890 attribution, the other historical statements and the Arabic source page were not checked."
 ---
 
 # Bottom-Up Attention

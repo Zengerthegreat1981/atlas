@@ -13,7 +13,8 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-ptsd-criteria", title: "PTSD Diagnostic Criteria", type: "مفهوم"
-gaps: []
+gaps:
+- "The van der Kolk (2014, Viking), Ogden, Minton and Pain (2006, Norton) and Herman (1992, Basic Books) references were confirmed from publisher and library listings; the historical and clinical statements and the Arabic guide page were not checked."
 ---
 
 # Body Trauma

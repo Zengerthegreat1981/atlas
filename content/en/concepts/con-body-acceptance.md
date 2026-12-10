@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-body-dysmorphic", title: "Body Dysmorphic Disorder", type: "مفهوم"
 - id: "con-body-schema", title: "Body Schema: The Unconscious System of Movement and Posture", type: "مفهوم"
-gaps: []
+gaps:
+- "The Cash and Pruzinsky (2002, Guilford) and Tylka and Wood-Barcalow (2015, Body Image 14, 118-129) references were confirmed and the Tylka title completed; the Barlow handbook edition, the descriptive claims about treatments and the Arabic source-book page were not checked."
 ---
 
 # Body Acceptance
@@ -39,5 +40,5 @@ Researchers are cautious about claims that acceptance alone resolves serious bod
 
 - Barlow, D. H. (ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
 - Cash, T. F., and Pruzinsky, T. (eds.) (2002). Body Image: A Handbook of Theory, Research, and Clinical Practice. Guilford Press.
-- Tylka, T. L., and Wood-Barcalow, N. L. (2015). What is and what is not positive body image? Body Image, 14, 118-129.
+- Tylka, T. L., and Wood-Barcalow, N. L. (2015). What is and what is not positive body image? Conceptual foundations and construct definition. Body Image, 14, 118-129.
 - Source book for this term: مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي دينية ه. بارلو, p. PDF 1241.
