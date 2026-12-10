@@ -8,7 +8,7 @@ title: "DSM-5 Social Anxiety Disorder Severity Measure"
 en: "DSM-5 Social Anxiety Disorder Severity Measure"
 crumb: "Psychiatry ← Instruments ← DSM-5 Social Anxiety Disorder Severity Measure"
 part: "psychiatry"
-items_count: "A short list of items rated on a five-point frequency scale (exact count not confirmed)"
+items_count: "10 items rated 0 to 4 (never to all of the time), total 0-40, per APA adult form (confirmed via search summary; PDF fetch unreadable)"
 target_population: "Adults; separate child and parent versions exist"
 reliability: "Not confirmed"
 validity_note: "Presented as a severity-tracking aid, not a diagnostic test; evidence was not reviewed"
@@ -20,7 +20,8 @@ related:
 - id: "con-social-performance-observation-anxiety", title: "Social Performance and Observation Anxiety", type: "مفهوم"
 - id: "tec-outcome-measurement", title: "Outcome Measurement and Evaluation", type: "تقنية/تدخل علاجي"
 gaps:
-- "The number of items and the scoring rule were not confirmed against the official form."
+- "The 10 items, 0-4 scale, past-7-days period and 0-40 total were taken from APA search summaries; the official PDF could not be read when fetched."
+- "The existence of a parent-report version was not confirmed (a child age 11-17 version was seen in search results)."
 - "Published validation studies were not reviewed."
 - "The source of the original item wording was not checked."
 ---
@@ -35,7 +36,7 @@ DSM-5 introduced dimensional measures to supplement the categorical diagnoses. C
 
 ## Format
 
-The measure is a brief list of items about the past week, each rated on a five-point scale from never to all the time. The ratings are added to give a total, and the manual describes how to convert the total to an average. Adult, child self-report and parent-report versions are available from the American Psychiatric Association. Precise item numbers and scoring thresholds should be taken from the official form.
+The adult measure has 10 items about the past 7 days, each rated 0 to 4 from never to all of the time. The ratings are added to give a total from 0 to 40, and the form describes dividing the total by 10 to get an average on a five-point severity scale. Adult, child self-report and parent-report versions are available from the American Psychiatric Association. Item wording and scoring rules for missing answers should be taken from the official form.
 
 ## Use
 

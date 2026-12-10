@@ -13,7 +13,8 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "The source is a glossary in a personality theories textbook; the entry was not checked."
-- "The association with Henry Murray's personology is made from general knowledge and was not verified."
+- "Searches did not find the word durance in any public account of Murray's system; the Murray biography page fetched confirms only Explorations in Personality (1938, Oxford) and the TAT with Christiana Morgan. Neighbouring Murray terms (proceeding, serial, schedule) appeared in a lecture-slide summary."
+- "Hall and Lindzey (1978, Wiley, 3rd ed.) as a glossary source was not opened."
 ---
 
 # Durance

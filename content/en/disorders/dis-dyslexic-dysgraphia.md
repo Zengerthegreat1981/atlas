@@ -14,8 +14,8 @@ related:
 - id: "dis-developmental-dyscalculia", title: "Developmental Dyscalculia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source for the three-way classification of dysgraphia was not checked."
-- "No source page was opened."
+- "The three-way classification (dyslexic, motor, spatial) and the copying-versus-spontaneous-writing contrast were confirmed from Wikipedia (fetched) and a search summary naming Deuel (1995); Deuel's paper was not opened."
+- "DSM-5-TR and ICD-11 statements and the reversed-letters description were not opened or checked."
 ---
 
 # Dyslexic Dysgraphia
@@ -28,7 +28,7 @@ Writers with this pattern produce text that contains reversed or omitted letters
 
 ## Classification
 
-DSM-5-TR covers these difficulties within specific learning disorder, with impairment in written expression, and ICD-11 has developmental learning disorder with impairment in written expression. The three-way distinction of dyslexic, motor and spatial dysgraphia is common in educational literature and the exact source was not confirmed.
+DSM-5-TR covers these difficulties within specific learning disorder, with impairment in written expression, and ICD-11 has developmental learning disorder with impairment in written expression. The three-way distinction of dyslexic, motor and spatial dysgraphia is common in the literature and is usually credited to Deuel (1995); dyslexic dysgraphia is also called linguistic dysgraphia.
 
 ## Associations
 

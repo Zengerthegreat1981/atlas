@@ -16,7 +16,7 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The exact usage in the source dictionary was not checked."
-- "No source page was opened."
+- "Wikipedia (fetched) confirms dyslalia as an antiquated term for inability to produce speech sounds correctly, without neurological or hearing disorder; ICD-10 F80.0. Functional versus organic division confirmed from search summaries (Minnesota pressbooks, Britannica). DSM-5-TR and ICD-11 statements were not opened."
 ---
 
 # Dyslalia

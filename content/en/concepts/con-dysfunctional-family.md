@@ -13,6 +13,7 @@ related:
 - id: "con-family", title: "Family", type: "مفهوم"
 - id: "con-family-systems-therapy", title: "Family Systems Therapy", type: "مفهوم"
 gaps:
+- "The Felitti et al. (1998) reference (Am J Prev Med 14(4), 245-258, DOI 10.1016/S0749-3797(98)00017-8) was confirmed from search results; PubMed and CDC fetches were blocked or 404."
 - "The source is a book on depression; its definition was not checked."
 - "The page treats the term as a descriptive label and not as a diagnosis; no author is credited."
 ---

@@ -13,6 +13,8 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
+- "Searches found the phrase dynamic crossroads in no public glossary or personality text; it appears to be an Arabic gloss of an unidentified term."
+- "Lewin's 1935 book A Dynamic Theory of Personality (McGraw-Hill, translated by Adams and Zener) was confirmed from library catalogue snippets; the fetch of the catalogue page was redirected and not completed."
 - "The source is a personality theories textbook with a glossary; the entry and the theorist were not checked, so no author is named."
 - "The description is built from the words of the term and a general account of converging influences, and may differ from the source."
 ---

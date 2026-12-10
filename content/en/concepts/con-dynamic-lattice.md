@@ -13,7 +13,9 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The attribution to Raymond Cattell is made from general knowledge and the source entry was not checked."
+- "The attribution to Cattell and the ergs, sentiments, attitudes and subsidiation structure were confirmed from a fetched Arabic-psychology scale page and search summaries of study guides; Cattell's own texts were not opened."
+- "McGraw-Hill 1950 publication of Cattell's Personality (xii + 689 pp.) was confirmed from a library catalogue snippet; whether the lattice is set out there (versus later books) was not checked."
+- "The source entry in the Arabic book was not checked."
 - "Details of the structure, including the list of component types, are given in outline only."
 ---
 

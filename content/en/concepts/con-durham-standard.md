@@ -14,7 +14,8 @@ related:
 - id: "con-moral-responsibility", title: "Moral Responsibility", type: "مفهوم"
 gaps:
 - "The source is a clinical psychology textbook; the details it gives were not checked."
-- "Dates and court details are stated from general knowledge and were not verified."
+- "Date (decided 1 July 1954), court (D.C. Circuit), Judge Bazelon, citation and the product-test wording were confirmed from Wikipedia and a search summary; the opinion text itself (Justia) was blocked."
+- "Replacement by the ALI test in United States v. Brawner (1972) was confirmed from search summaries only."
 ---
 
 # Durham Standard

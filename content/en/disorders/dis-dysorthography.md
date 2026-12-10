@@ -17,12 +17,12 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The way the source collection defines the term was not checked."
-- "No source page was opened."
+- "The French-language definition (spelling, conjugation and grammar difficulty; often with dyslexia; loosely misused for any writing difficulty, properly dysgraphia) was confirmed from the Quebec OQLF terminology record (fetched). DSM-5-TR and ICD-11 statements were not opened."
 ---
 
 # Dysorthography
 
-Dysorthography is a persistent difficulty in learning to spell correctly, usually appearing together with dyslexia and affecting written work despite normal intelligence and adequate teaching. The term is used in French and other European educational and speech-language literature, and corresponds in English to a spelling disorder or specific difficulty with spelling. It matters because poor spelling affects school results and confidence.
+Dysorthography is a persistent difficulty in learning to spell correctly, usually appearing together with dyslexia and affecting written work despite normal intelligence and adequate teaching. The term is used in French and other European educational and speech-language literature, and corresponds in English to a spelling disorder or specific difficulty with spelling. The Quebec language office defines it as a learning disorder affecting spelling, conjugation and grammar, and notes that the word is sometimes misused for any written-expression difficulty, which is properly called dysgraphia. It matters because poor spelling affects school results and confidence.
 
 ## Clinical Features
 
