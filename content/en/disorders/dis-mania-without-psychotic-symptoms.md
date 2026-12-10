@@ -15,33 +15,30 @@ related:
 - id: "dis-mania-with-psychotic-symptoms", title: "Mania with Psychotic Symptoms", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code was recalled from memory and not checked against the manual."
-- "Boundaries with hypomania were described in general terms only."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Mania without Psychotic Symptoms
 
-Mania without psychotic symptoms is the ICD-10 category for a manic episode that is severe enough to disrupt functioning but is not accompanied by delusions or hallucinations. It is distinguished from hypomania, a milder form, and from mania with psychotic symptoms, a more severe one. The distinction matters for assessing severity, risk and the likelihood of an underlying bipolar disorder.
+Mania without psychotic symptoms is the ICD-10 clinical category F30.1. It describes a manic episode with elevated, expansive, or irritable mood and increased energy, but without the psychotic symptoms used to define F30.2. The WHO clinical guidelines distinguish it from hypomania by the severity of disruption to ordinary work and social activity.
 
 ## Clinical Features
 
-Mood is elevated, expansive or irritable, with a clear increase in energy and activity. People may sleep very little yet feel rested, talk rapidly, move quickly from topic to topic, take on many projects, spend or act impulsively and show reduced social inhibition. Self-esteem is inflated but does not reach delusional intensity. Concentration is often poor and distractibility high. The picture is notable for impairment in work, family or social life, although insight may be limited.
+The WHO description includes elevated mood, overactivity, pressure of speech, decreased need for sleep, reduced social inhibitions, impaired attention, distractibility, inflated self-esteem, and grandiose or over-optimistic ideas. It also describes possible reckless spending, aggressive or inappropriate behaviour, and an irritable or suspicious mood. These features are clinical descriptors, not a checklist for self-diagnosis.
 
 ## Diagnosis
 
-ICD-10 requires a period of abnormally elevated mood with increased activity, together with several associated features, lasting for a defined minimum duration and producing marked interference with ordinary functioning. The absence of hallucinations and delusions places the episode in this category. Clinicians exclude substance intoxication, medication effects and medical conditions that can mimic mania, and ask about previous episodes. Under DSM-5, a manic episode is a core feature of bipolar I disorder, and psychotic features are recorded as a specifier.
+The ICD-10 clinical guidance states that the episode should last at least one week and should severely disrupt ordinary work and social activity. The mood change should be accompanied by increased energy and several associated symptoms. The WHO ICD-10 browser identifies F30.1 as mania without psychotic symptoms and F30.2 as mania with psychotic symptoms.
 
 ## Course and Care
 
-Manic episodes may last weeks to months if unaddressed, and recurrence is common. Safety, sleep regularity and reduction of stimulation are frequently discussed themes in clinical descriptions. Decisions about specific therapies are made individually by clinicians, so none are recommended here.
+The ICD-10 clinical guidelines describe F30 as a single manic episode category. They direct repeated affective episodes to bipolar affective disorder (F31). Assessment and care for possible mania should be undertaken by a qualified clinician.
 
 ## Notes on Use
 
-The term reflects an older classification structure. In current practice, the same presentation would be coded as a manic episode within bipolar disorder or as an episode of the equivalent ICD-11 category.
+This page uses the specific ICD-10 label F30.1. It does not equate that label automatically with bipolar disorder, because the ICD-10 guidance reserves F31 for people with more than one affective episode.
 
 ## Sources
 
-- World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- World Health Organization. (1992). *The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines* (F30–F30.2).
 - Term source in the Atlas book collection: علم النفس الفسيولوجى (الكتاب الازرق) ♦, p. 359.

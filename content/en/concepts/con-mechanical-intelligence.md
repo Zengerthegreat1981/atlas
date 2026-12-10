@@ -15,16 +15,17 @@ related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
-- "Thorndike's classification is described from general knowledge; later theories of intelligence are mentioned only briefly."
+- "Later theories and test practices are mentioned only briefly."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Mechanical Intelligence
 
-Mechanical intelligence is the ability to deal with concrete objects, tools and machines, including understanding how they work, assembling and repairing them and handling spatial and physical relations. The term is associated with a threefold division of intelligence into abstract, mechanical and social proposed by Edward L. Thorndike in 1920. It matters as an early statement that intelligence is not one thing.
+Mechanical intelligence is Edward L. Thorndike's term for the ability to learn to understand and manage things and mechanisms. In his 1920 account, it was one of three practical divisions of intelligence, alongside social and abstract intelligence.
 
 ## Origins
 
-Thorndike described the three kinds in a 1920 article in Harper's Magazine on intelligence and its uses. Abstract intelligence concerned dealing with ideas and symbols, mechanical intelligence with concrete objects, and social intelligence with managing people. The Arabic source is a dictionary of modern psychology and education that records the term.
+Thorndike described the three kinds in his 1920 article, "Intelligence and Its Uses," in *Harper's Monthly Magazine*. He associated mechanical intelligence with things and mechanisms, social intelligence with people, and abstract intelligence with ideas and symbols.
 
 ## Core Idea
 

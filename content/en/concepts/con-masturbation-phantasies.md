@@ -20,19 +20,19 @@ gaps:
 
 # Masturbation Phantasies
 
-Masturbation phantasies are the imaginative scenes, thoughts and stories that accompany or prompt self-stimulation. The term appears in a dictionary of psychology terms and belongs mainly to psychoanalytic writing, where the phantasy content is seen as a way into a person's wishes and conflicts. It matters historically because it was one of the topics through which psychoanalysis brought sexual life into scientific discussion.
+Masturbation phantasies are imaginative scenes, thoughts, or narratives associated with self-stimulation. The spelling *phantasy* is used in some psychoanalytic writing. The term has appeared in psychoanalytic literature, but it is not a diagnosis or a standard clinical category.
 
 ## Psychoanalytic View
 
-Sigmund Freud and later analysts held that sexual phantasies reflect unconscious wishes and the early history of the drives, and that they can show how a person has organised desire. In his early papers he described the link between daydreams, symptoms and sexual wishes. Analysts of the following generations discussed the part that masturbation phantasies play in adolescence in working through relations with parents and in forming sexual identity. The use of the British spelling phantasy with a ph is associated with the Kleinian tradition, which uses it for unconscious phantasy.
+Psychoanalytic authors have treated sexual fantasy as relevant to wishes, conflicts, and the organization of desire. That interpretation is theoretical rather than a diagnostic inference from a particular fantasy. Later psychoanalytic literature has discussed the topic across development, including adolescence. The spelling *phantasy* is especially associated with the Kleinian tradition’s use of the term for unconscious mental life.
 
 ## Descriptive Findings
 
-Sex research from the mid twentieth century onward, such as the surveys of Alfred Kinsey and later studies, found that masturbation and sexual fantasy are common in both sexes across many societies and are not in themselves signs of disorder. The content of fantasies varies widely, and scientific studies tend to describe them as a normal part of sexual imagination.
+Sexual-fantasy research describes substantial variation in content and meaning. A fantasy alone does not establish a mental disorder; clinical relevance depends on distress, impairment, behavior, and context rather than on an assumed hidden meaning.
 
 ## Clinical Relevance
 
-Clinicians pay attention when phantasies are accompanied by marked distress, guilt, compulsion or interference with relationships, or when they involve harm to others. The role of guilt in the experience is often shaped by religious and cultural attitudes, and counselling typically offers accurate information and a non-judgemental setting.
+Clinical attention may be appropriate when thoughts are accompanied by marked distress, compulsive behavior, relationship impairment, or a risk of harm. Assessment should distinguish private fantasy from behavior and should take cultural and personal values into account.
 
 ## Criticism
 

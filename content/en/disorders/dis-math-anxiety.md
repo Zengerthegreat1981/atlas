@@ -17,11 +17,12 @@ related:
 gaps:
 - "Prevalence and cutoff values for clinical significance were not included."
 - "The direction of influence between anxiety and performance remains debated and was not resolved here."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Math Anxiety
 
-Math anxiety is a feeling of tension, apprehension or fear that interferes with working with numbers or solving mathematical problems in academic and everyday situations. It is not a formal diagnosis in the DSM-5-TR or ICD-11 but is widely studied in educational and cognitive psychology. It matters because it is associated with avoidance of mathematics, lower performance, and reduced choice of study and career paths.
+Math anxiety is a feeling of tension, apprehension, or fear associated with working with numbers or solving mathematical problems in academic and everyday situations. It is widely studied in educational and cognitive psychology. Research links it with avoidance and mathematical performance, while the direction and mechanisms of those relationships remain under study.
 
 ## Core Idea
 
@@ -29,7 +30,7 @@ Math anxiety is usually treated as a specific, situational form of anxiety rathe
 
 ## Measurement and Research
 
-Self-report scales were developed from the early 1970s onward, and some of the best known are the Mathematics Anxiety Rating Scale and the Fennema-Sherman scales. Studies generally find a modest negative association between math anxiety and achievement. Explanations discussed include the idea that worry occupies working memory, leaving fewer resources for calculation, and the idea that poor early performance generates anxiety. Both pathways may operate, and the evidence for causal direction is still debated.
+Self-report scales were developed from the early 1970s onward, and some of the best known are the Mathematics Anxiety Rating Scale and the Fennema-Sherman scales. Studies report a negative association between math anxiety and achievement, but its size and pattern vary with age, measure, and the components of anxiety studied. Explanations include worry using working-memory resources and earlier difficulty contributing to later anxiety. The evidence does not settle causal direction.
 
 ## Contributing Factors
 

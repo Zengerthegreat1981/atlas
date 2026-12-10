@@ -14,32 +14,31 @@ related:
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 - id: "con-love", title: "Love", type: "مفهوم"
 gaps:
-- "Prevalence figures are not given because they vary widely with method, definition and country."
+- "The Arabic source-book citation was not publicly checkable."
+- "Prevalence estimates were not assessed because definitions and samples vary."
 ---
 
 # Marital Infidelity
 
-Marital infidelity is a breach of the expectation of sexual or emotional exclusivity within a marriage, usually when one spouse has a sexual or romantic relationship with someone else. It is also called extramarital involvement or an affair. The Arabic source discusses it in a guide for counsellors. It matters because it is a common cause of marital crisis and a frequent reason for seeking therapy, and because its effects on both partners can be severe.
+Marital infidelity is commonly understood as secret emotional, sexual, or romantic behaviour that violates a couple’s expectation of exclusivity. Definitions vary: physical, emotional, and digital conduct may be judged differently by different partners. The term is therefore best understood in relation to the relationship agreement and the meaning the partners attach to the behaviour.
 
 ## Definition
 
-Definitions vary by culture, law and couple. Some include only sexual intercourse, while others include emotional involvement or online relationships. Researchers describe forms such as brief encounters, long-term affairs and emotional affairs without sex, and the meaning of the act for the couple depends on the rules they hold. Reported rates differ widely according to how the question is asked and in which country.
+The American Psychological Association’s discussion of infidelity reports that definitions vary and evolve. It notes research in which people were more likely to regard physical conduct as infidelity than emotional or digital conduct, but also emphasizes that committed partners’ own boundaries matter. This variation makes simple prevalence comparisons difficult.
 
 ## Associated Factors
 
-Studies have linked infidelity with low marital satisfaction, opportunity, attitudes permissive of infidelity, personality traits such as impulsivity, insecure attachment, and prior infidelity. However, many people with satisfying marriages also have affairs, and many people in unhappy marriages do not, so there is no single cause. Men have usually reported higher rates than women in older surveys, although the difference has narrowed in some samples.
+The APA review describes multiple motivations rather than one cause. It groups some motivations around the relationship, such as anger or disconnection, and others outside it, such as a desire for sexual variety or temptation while under the influence. These categories do not establish why any particular person acted.
 
 ## Consequences
 
-The discovery of an affair often brings shock, anger, lowered trust and symptoms resembling trauma, such as intrusive thoughts and anxiety. It may lead to separation or divorce, although a considerable number of couples stay together and some report that the crisis led to renewed work on the relationship. Children may be affected by the conflict that follows.
+Reported consequences include anger, insecurity, shame, guilt, jealousy, sadness, relationship dissolution, depressive symptoms, and lower self-esteem. The same APA account notes that outcomes differ: some couples repair the relationship, while others separate.
 
 ## Counselling
 
-Therapists generally help couples first to manage the crisis, then to understand the context of the affair, and finally to decide whether to rebuild trust or separate. Approaches described in the literature include integrative and forgiveness-based models. Evidence from trials is limited, and counsellors need to take religious and cultural values into account while avoiding the assignment of blame.
+Clinical approaches discussed by the APA include helping partners contain immediate harm, examine the context, and decide whether and how to continue the relationship. The appropriate approach is individual and should be led by qualified professionals.
 
 ## Sources
 
-- Glass, S. P., and Wright, T. L. (1985). Sex differences in type of extramarital involvement and marital dissatisfaction. Sex Roles, 12(9-10), 1101-1120.
-- Baucom, D. H., Snyder, D. K., and Gordon, K. C. (2009). Helping Couples Get Past the Affair. Guilford Press.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- American Psychological Association. (2026). How psychologists help patients heal from infidelity. *Monitor on Psychology*.
 - Term source in the Atlas book collection: دليل المرشد, p. 375.

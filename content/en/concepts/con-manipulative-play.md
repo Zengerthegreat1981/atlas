@@ -15,32 +15,31 @@ related:
 - id: "con-associative-play", title: "Associative Play", type: "مفهوم"
 - id: "tec-play-therapy", title: "Play Therapy", type: "تقنية/تدخل علاجي"
 gaps:
-- "Age ranges are approximate and differ between schemes."
+- "The Arabic source-book citation was not publicly checkable."
+- "The term varies across play-classification schemes."
 ---
 
 # Manipulative Play
 
-Manipulative play is play in which a child explores objects by handling them, for example by shaking, stacking, fitting, pouring or building, without needing a story or a set of rules. The Arabic source lists it in a book on the psychology of play. It matters because it is a main route by which young children learn about the properties of objects and develop motor control.
+Manipulative play is a term used in early-childhood education for activities in which children move, order, turn, screw, fit, or otherwise handle objects. Examples include threading, sorting, matching, stacking, and puzzles. The term is a useful description of object-focused activity, rather than a diagnosis or a rigid developmental stage.
 
 ## Meaning
 
-In many classifications of children's play, manipulative or constructive play involves the use of hands and fingers to move, combine and shape materials such as blocks, clay, sand, water, puzzles and beads. It is seen most in infants and toddlers but continues in later years in building and craft activities. It differs from pretend play, which is centred on imagination, and from games with rules.
+The New Zealand early-childhood curriculum source describes manipulative play as moving, ordering, turning, or screwing items to make them fit. It lists threading materials, screws, objects for sorting and matching, and stacking toys as examples. Another education source treats construction play as a related category involving objects, parts, and materials such as beads, puzzles, blocks, and construction sets. The boundaries between these categories depend on the classification being used.
 
 ## Developmental Significance
 
-Piaget described the early sensorimotor period, in which infants learn through actions on objects, and the practice of actions for pleasure was one of his forms of play. Later writers on play stressed that manipulation develops fine motor skills, hand-eye coordination, understanding of cause and effect, size, shape and number, and early problem solving. Constructive play with blocks has been linked in some studies to later spatial and mathematical skills, although the strength of the evidence varies.
+The curriculum source links manipulative activities with opportunities to explore size, shape, weight, sequence, comparison, patterns, textures, cause and effect, concentration, and persistence. It also connects this kind of play with active exploration, spatial understanding, thinking, and reasoning. These are educational aims and opportunities, not guarantees of individual outcomes.
 
 ## Practice
 
-Parents, teachers and therapists supply materials that suit the child's age and ability and allow open-ended use, such as blocks, containers and modelling materials, while ensuring that objects are safe for small children. Occupational therapists use manipulative activities to build hand function in children with delay or disability. Play therapists may observe how a child handles materials as part of assessment.
+Adults can provide varied materials and allow children to explore at their own pace. The same curriculum recommends appropriate resources and conversation about the child’s activity. Materials and supervision should be suitable for the child and setting.
 
 ## Criticism
 
-Categories of play overlap, and the same activity can be manipulative, social or symbolic depending on what the child is doing. Classifications such as those of Mildred Parten and Sara Smilansky are therefore best seen as aids to observation rather than strict divisions.
+An activity can be object-focused, social, constructive, symbolic, or rule-governed in different ways. Consequently, “manipulative play” works best as an observational description of what the child is doing at that time.
 
 ## Sources
 
-- Piaget, J. (1951). Play, Dreams and Imitation in Childhood. Heinemann.
-- Smilansky, S. (1968). The Effects of Sociodramatic Play on Disadvantaged Preschool Children. Wiley.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- New Zealand Ministry of Education. (2023). *Early Childhood Education Curriculum Standard*, appendix on manipulative play.
 - Term source in the Atlas book collection: علم النفس اللعب, p. 365.

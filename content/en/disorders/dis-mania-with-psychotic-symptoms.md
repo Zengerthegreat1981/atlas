@@ -15,33 +15,30 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-depressive-catatonia", title: "Depressive Catatonia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code was recalled from memory and not checked against the manual."
-- "Equivalence with the DSM-5 specifier 'with psychotic features' is approximate."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Mania with Psychotic Symptoms
 
-Mania with psychotic symptoms is an ICD-10 category for a manic episode in which delusions, hallucinations or related psychotic features are present alongside the elevated or irritable mood and increased activity that define mania. In the ICD-10 numbering of mood disorders it appears as a form of manic episode. It matters because psychotic features signal a more severe presentation and raise the question of differentiation from schizophrenia-spectrum conditions.
+Mania with psychotic symptoms is the ICD-10 clinical category F30.2. It describes a manic presentation with the features of F30.1 plus delusions or hallucinations, or with excitement, motor activity, and flight of ideas so extreme that ordinary communication is not possible. The WHO clinical guidelines describe it as a more severe form of mania.
 
 ## Clinical Features
 
-The underlying syndrome includes elevated, expansive or irritable mood, increased energy, decreased need for sleep, pressured speech, racing thoughts, inflated self-esteem and poor judgment. In the psychotic form, these features are joined by delusions, often grandiose, persecutory or referential in content, or by hallucinations. Descriptions note that psychotic content frequently matches the prevailing mood, but may also be mood-incongruent, for example bizarre or unrelated to the person's emotional state.
+The underlying manic picture includes elevated mood, increased energy and activity, pressure of speech, decreased need for sleep, inflated self-esteem, and distractibility. In F30.2, inflated self-esteem or grandiose ideas may become delusions, and suspiciousness may become persecutory delusions. The WHO guidance allows delusions or hallucinations to be specified as mood-congruent or mood-incongruent.
 
 ## Diagnosis
 
-In ICD-10, a manic episode with psychotic symptoms is coded when the manic criteria are met and delusions or hallucinations are present that are not better described as typical schizophrenia. The more recent DSM-5 describes a comparable idea with the specifier 'with psychotic features' attached to a manic episode in bipolar I disorder. Clinicians consider substance effects and medical illness before attributing the picture to a primary mood disorder, and examine the history for earlier episodes of depression or mania.
+In the ICD-10 clinical guidelines, an episode lasting at least one week and causing severe disruption of ordinary work and social activity is a diagnostic guide for mania. The guidance notes that differentiation from schizophrenia can be difficult when the person is seen at the height of the illness. Where psychotic symptoms are prominent and persistent, it identifies schizoaffective disorder as a diagnostic consideration.
 
 ## Course
 
-Episodes can arise suddenly and may require urgent assessment because of risks to health, finances and relationships. Episodes often remit, but recurrence is common in bipolar disorder, and follow-up is a regular part of care. Broad descriptions of care involve medical and psychological support and family involvement; individual treatment is a matter for the treating team.
+The ICD-10 text notes potential risks associated with severe sustained activity and excitement, including aggression, neglect of eating or drinking, dehydration, and self-neglect. These clinical descriptions do not determine an individual diagnosis or treatment. Assessment and care require a qualified clinician.
 
 ## Terminology
 
-The label belongs to the ICD-10 era. ICD-11 reorganized mood episodes and uses a different structure, so older records may need translation between systems.
+F30.2 is a category in the WHO ICD-10 clinical guidelines. The page uses that classification label rather than treating it as a separate lifelong disorder.
 
 ## Sources
 
-- World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- World Health Organization. (1992). *The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines* (F30.1–F30.2).
 - Term source in the Atlas book collection: علم النفس الفسيولوجى (الكتاب الازرق) ♦, p. 359.

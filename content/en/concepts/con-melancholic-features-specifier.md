@@ -16,16 +16,17 @@ related:
 - id: "con-dsm5-criteria", title: "DSM-5 Diagnostic Criteria", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "The criteria are summarised and not quoted; consult the current manual for exact wording and any text revision."
+- "The criteria are summarised rather than reproduced from the manual."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Melancholic Features Specifier
 
-The melancholic features specifier is a label in the DSM-5 that can be added to a diagnosis of major depressive disorder, or to the depressive phase of bipolar disorder, to indicate a pattern marked by loss of pleasure, lack of reactivity to good events and a cluster of physical-type symptoms. The Arabic source is the Arabic edition of the DSM-5. It matters because the pattern is thought to point to a more biological form of depression and to respond to somatic treatments.
+The melancholic features specifier is a DSM label for a major depressive episode with a pattern that includes loss of pleasure, lack of mood reactivity, and associated features such as early-morning awakening, psychomotor change, appetite or weight loss, and excessive guilt. It describes the presentation of an episode and does not, by itself, establish cause or select a treatment.
 
 ## Background
 
-The idea of a distinct melancholic form of depression is ancient, and the word melancholia has been used since antiquity. Modern classification retained it as a subtype, called melancholia in DSM-III and later melancholic features in DSM-IV and DSM-5. It is intended for the most severe end of depression, in which mood is not responsive to circumstances.
+The word melancholia has a long history in medicine. In current DSM classification, melancholic features are recorded as a specifier for a major depressive episode. The pattern may occur in more severe episodes, but the specifier is not itself a severity rating.
 
 ## Features
 
@@ -33,7 +34,7 @@ In DSM-5 the specifier is applied during the most severe period of the current e
 
 ## Clinical Importance
 
-Clinicians have long thought that melancholic depression responds better to antidepressants, particularly older tricyclic drugs, and to electroconvulsive therapy than to placebo or psychotherapy alone, and that it is more likely to show disturbances of sleep and of the stress hormone system. Evidence for this has been mixed, and some trials have found little difference in response between subtypes.
+The specifier can help describe clinically relevant symptoms, but it does not replace a full assessment of diagnosis, severity, safety, medical factors, and treatment options.
 
 ## Criticism
 

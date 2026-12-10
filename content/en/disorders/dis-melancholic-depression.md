@@ -15,13 +15,14 @@ related:
 - id: "dis-depressive-stupor", title: "Depressive Stupor", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The detailed list of melancholic features was summarized in general terms and not checked against the manual."
+- "The feature cluster was checked against a public APA dictionary entry, not the full diagnostic manual."
 - "Historical use of the word melancholia was not traced to specific authors."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Melancholic Depression
 
-Melancholic depression refers to a form of major depression marked by a profound loss of pleasure, lack of reactivity to usually pleasant events and a characteristic cluster of physical and psychological features. In DSM-5 it is recorded as the specifier 'with melancholic features' attached to a depressive episode, while the word melancholia itself has a long history in medicine. It matters because it is often described as the more biologically colored and severe end of depressive illness.
+Melancholic depression is a descriptive term for depression with a cluster of features including loss of pleasure and characteristic changes in mood, sleep, appetite, movement, or guilt. In DSM-5 and DSM-5-TR, "with melancholic features" is a specifier for a major depressive episode; it is not a stand-alone diagnosis.
 
 ## Clinical Features
 

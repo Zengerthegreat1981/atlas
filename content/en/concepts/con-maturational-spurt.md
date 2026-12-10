@@ -14,20 +14,21 @@ related:
 - id: "con-chronological-age", title: "Chronological Age", type: "مفهوم"
 - id: "con-biological-age", title: "Biological Age", type: "مفهوم"
 gaps:
-- "The Arabic source's wording is brief and the concept is treated in general terms; no study of growth rates is cited."
+- "No reliable public source was located that defines 'maturational spurt' as a standard technical term."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Maturational Spurt
 
-A maturational spurt is a period of rapid change in physical, motor or cognitive development that is attributed to biological maturation and not to practice or teaching. The term appears in a textbook on child and adolescent development. It matters because it connects developmental timing with the readiness to benefit from experience.
+"Maturational spurt" is not a standard technical term for which a reliable public definition was located. It is used here descriptively for a period of rapid developmental change associated with maturation. This usage should not imply that development is caused by biology alone or that all children change on the same timetable.
 
 ## Meaning
 
-Development does not proceed at a uniform rate. Height and weight increase quickly in infancy, slow in middle childhood and surge again at puberty. Similar bursts are described in motor skills, language and brain development. The term maturational spurt stresses that such surges are driven mainly by the unfolding of an inherited biological program, and that they may occur at different ages in different children.
+Development does not proceed at a uniform rate, and rates and timing differ among children. The phrase may be useful for discussing rapid change, but it should be distinguished from established measures of physical maturation and from specific developmental theories.
 
 ## Background
 
-The maturational view in developmental psychology is associated with Arnold Gesell, who in the 1920s to 1940s observed children and described sequences of behavior that appear in a regular order as the nervous system matures. Education researchers drew from this the idea of readiness, that instruction is best given when the child is ready. Later developmental science moved from pure maturation to an interactionist view in which maturation and experience affect one another.
+Arnold Gesell's maturational theory is historically associated with the view that children pass through developmental sequences at individual rates and that maturation has an important role. Later accounts of development also emphasize experience and social context; the term on this page should therefore not be treated as a validated explanation for a particular change.
 
 ## Examples
 

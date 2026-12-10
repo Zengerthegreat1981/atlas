@@ -14,32 +14,32 @@ related:
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 - id: "tec-couples-dialogue", title: "Couples Therapy Techniques", type: "تقنية/تدخل علاجي"
 gaps:
-- "Prevalence and treatment outcomes are described in general terms."
+- "The Arabic source-book citation was not publicly checkable."
+- "Marital dysfunction is a broad descriptive term rather than a single formal diagnosis."
 ---
 
 # Marital Dysfunction
 
-Marital dysfunction is a persistent pattern of disturbed interaction between spouses that causes distress and interferes with the functions of the marriage, such as emotional support, communication and shared decision making. It is a broad descriptive term in family psychology and couple therapy. The Arabic source is a book on marital disorders. It matters because marital distress is common, is linked to the health of adults and the adjustment of children, and is a frequent reason for seeking therapy.
+Marital dysfunction is a broad descriptive label for relationship patterns associated with low marital satisfaction, persistent conflict, withdrawal, or instability. It is not a single formal diagnostic category. Research on marital processes examines patterns of interaction and their associations with satisfaction, health, and later dissolution.
 
 ## Features
 
-Typical signs include frequent conflict or avoidance, harsh criticism and contempt, withdrawal, loss of affection and sexual closeness, mistrust, unequal division of roles and decisions, and in some cases violence. Research by John Gottman and others has found that styles of conflict, such as criticism, contempt, defensiveness and stonewalling, predict later separation better than the number of disagreements.
+In a longitudinal study of 73 married couples, Gottman and Levenson found that couples classified as nonregulated reported more severe problems and lower satisfaction, and showed more negative interaction, withdrawal, and defensiveness than regulated couples. They also had a greater likelihood of separation or consideration of dissolution. These findings describe associations in that study; they do not define every troubled marriage.
 
 ## Causes
 
-Explanations point to several factors that interact: personality and mental health of the partners, attachment styles, communication skills, stress from money, work or children, differences in values and expectations, family background and social support. Cultural and legal circumstances also shape what is regarded as dysfunction and what options couples have.
+The research literature reviewed by Bradbury, Fincham, and Beach considers interpersonal processes such as cognition, affect, physiology, behavioural patterns, social support, and violence. It also considers life stressors, transitions, economic factors, and the presence of children. This supports a multi-factor perspective rather than a single-cause explanation.
 
 ## Assessment
 
-Clinicians interview both partners together and separately, observe interaction and use questionnaires such as the Dyadic Adjustment Scale to measure satisfaction. They also screen for violence, substance misuse and depression, which affect the choice of treatment and the safety of the sessions.
+Because this is a descriptive concept, assessment should distinguish the observed relationship pattern from individual mental-health conditions and safety concerns. A page-level description cannot substitute for assessment by a qualified professional.
 
 ## Treatment
 
-Couple therapies with evidence of benefit include behavioral couple therapy, emotionally focused therapy and cognitive behavioral approaches. They aim to improve communication, problem solving and emotional bonds. Many couples improve, but a sizeable share relapse or separate, and therapy is not advised in the same form when there is ongoing violence.
+Research on marital satisfaction includes preventive and clinical interventions, but the appropriate response depends on the couple’s circumstances and safety. This page makes no treatment recommendation.
 
 ## Sources
 
-- Gottman, J. M. (1994). What Predicts Divorce? The Relationship Between Marital Processes and Marital Outcomes. Lawrence Erlbaum.
-- Spanier, G. B. (1976). Measuring dyadic adjustment. Journal of Marriage and the Family, 38(1), 15-28.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Gottman, J. M., & Levenson, R. W. (1992). Marital processes predictive of later dissolution: Behavior, physiology, and health. *Journal of Personality and Social Psychology*.
+- Bradbury, T. N., Fincham, F. D., & Beach, S. R. H. (2000). Research on the nature and determinants of marital satisfaction: A decade in review. *Journal of Marriage and Family, 62*, 964–980.
 - Term source in the Atlas book collection: كتاب الاختلالات الزواجيه صفاء اسماعيل, p. 299.

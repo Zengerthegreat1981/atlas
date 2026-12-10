@@ -15,20 +15,21 @@ related:
 - id: "con-maladaptive-thoughts", title: "Maladaptive Thoughts", type: "مفهوم"
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 gaps:
-- "The page describes the general idea; the source is a cognitive therapy text on depression and the use there is only summarised."
+- "The term is used broadly across theories; this page does not establish one universal mediating process."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Mediating Processes
 
-Mediating processes are the internal events, such as thoughts, interpretations, images and memories, that intervene between a stimulus and a person's response. The term is used in cognitive psychology and cognitive therapy, including the Arabic source on cognitive therapy of depression. The idea matters because it explains why people respond differently to the same situation and offers targets for treatment.
+Mediating processes are proposed intervening events or mechanisms that help explain how an input, experience, or intervention relates to a response. In cognitive approaches, appraisals, attention, memory, and interpretation are examples of processes that may be examined rather than assumed to be direct causes.
 
 ## Origins
 
-Strict behaviorism treated psychology as the study of observable stimuli and responses. In the middle of the twentieth century, learning theorists such as Clark Hull and Charles Osgood introduced mediating responses, internal events that link stimulus and response, to explain complex behavior such as language and generalisation. The cognitive revolution then made the study of internal processing central, with attention, memory and interpretation viewed as the steps between input and action.
+The term appears in several theoretical traditions. Contemporary cognitive models commonly focus on information processing and appraisal when explaining how events relate to emotion and behavior. Such models are not a claim that cognition has a simple one-way relation with either emotion or behavior.
 
 ## Use in Cognitive Therapy
 
-Aaron Beck and colleagues proposed that emotional reactions are mediated by the person's cognitive appraisal of events and not caused directly by them. In depression, for example, the same event, such as a missed deadline, may be seen as a minor setback or as proof of failure, and the resulting emotions differ. Beliefs and schemas act as mediators, which therapy aims to identify and test.
+In cognitive behavioral therapy, the meaning assigned to an event is central to the account of emotional and behavioral responses. Appraisal, emotion, and behavior are understood as mutually influencing parts of a regulatory system. Therapy may examine and test appraisals and beliefs as possible contributors to distress.
 
 ## Research
 

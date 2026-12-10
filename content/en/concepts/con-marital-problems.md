@@ -15,7 +15,8 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 - id: "tec-couples-dialogue", title: "Couples Therapy Techniques", type: "تقنية/تدخل علاجي"
 gaps:
-- "The list of problems is a general summary and no national survey is cited."
+- "The Arabic source-book citation was not publicly checkable."
+- "The page is a broad descriptive overview; it does not provide prevalence estimates."
 ---
 
 # Marital Problems
@@ -40,7 +41,5 @@ Help can come through premarital education, family and religious counsellors, ma
 
 ## Sources
 
-- Bradbury, T. N., Fincham, F. D., and Beach, S. R. H. (2000). Research on the nature and determinants of marital satisfaction: A decade in review. Journal of Marriage and the Family, 62(4), 964-980.
-- Cummings, E. M., and Davies, P. T. (2002). Effects of marital conflict on children: Recent advances and emerging themes. Journal of Child Psychology and Psychiatry, 43(1), 31-63.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Bradbury, T. N., Fincham, F. D., & Beach, S. R. H. (2000). Research on the nature and determinants of marital satisfaction: A decade in review. *Journal of Marriage and Family, 62*, 964–980.
 - Term source in the Atlas book collection: الصحة النفسية ، سناء زهران, p. 110.

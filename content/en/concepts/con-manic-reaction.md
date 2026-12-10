@@ -14,32 +14,32 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-major-depressive-disorder", title: "Major Depressive Disorder", type: "مفهوم"
 gaps:
-- "Symptom lists follow the general DSM description and are not quoted; historical diagnostic terminology is summarised only briefly."
+- "The Arabic source-book citation was not publicly checkable."
+- "The exact use of the standalone term in its source dictionary was not independently established."
 ---
 
 # Manic Reaction
 
-A manic reaction is an older term in psychiatric classification for an episode of elevated or irritable mood with increased energy, activity and speech, reduced need for sleep and impaired judgement. Today such states are called manic episodes and are a defining feature of bipolar I disorder. The Arabic source lists the term in a bilingual dictionary of psychology. It matters because recognising mania is essential for diagnosis and for safety.
+A manic reaction is historical psychiatric terminology. The first Diagnostic and Statistical Manual used the broader expression “manic-depressive reaction” in 1952; later classifications moved to the terminology of manic episodes and bipolar disorder. The standalone label should therefore be read as an older descriptive expression, not as a current formal diagnosis.
 
 ## Terminology
 
-The first edition of the American Psychiatric Association's manual, published in 1952, used the language of reactions, as in manic-depressive reaction, reflecting the influence of Adolf Meyer's view that psychiatric disorders are reactions of the whole person to life circumstances. Later editions replaced it with the terms manic episode and bipolar disorder. The word manic-depressive illness is associated with the German psychiatrist Emil Kraepelin.
+Historical accounts link the language of “reaction” in the 1952 manual to Adolf Meyer’s influence. Accounts also identify Emil Kraepelin with the term manic-depressive psychosis. These classifications and labels have changed substantially, so historical terminology should not be treated as interchangeable with a contemporary diagnosis.
 
 ## Clinical Features
 
-The core features include an abnormally elevated, expansive or irritable mood lasting at least a week or leading to hospital admission, along with several of the following: inflated self-esteem, decreased need for sleep, being unusually talkative, racing thoughts, distractibility, increased goal-directed activity and risky behavior such as reckless spending. Psychotic symptoms such as grandiose delusions may occur. A milder form with a shorter duration is called hypomania.
+The APA Dictionary defines a manic episode as a period of elevated, expansive, or irritable mood that may include increased activity or agitation, talkativeness or pressured speech, flight of ideas or racing thoughts, grandiosity, reduced need for sleep, distractibility, and risky activity. It distinguishes a manic episode from a hypomanic episode partly by duration: at least one week for mania and at least four consecutive days for hypomania in DSM-based descriptions.
 
 ## Course and Treatment
 
-Episodes often recur and may alternate with depression. Treatment of acute mania usually involves mood stabilisers such as lithium or valproate, or antipsychotic medicines, sometimes with sedatives, and hospital care when safety is a concern. Long-term treatment aims at preventing relapse and includes medication, psychoeducation, regular routines of sleep and support for the family.
+One or more manic episodes are characteristic of bipolar disorder in the APA Dictionary’s description. That association does not allow diagnosis from a symptom list, and this historical term should not be used as a substitute for clinical assessment.
 
 ## Differential Diagnosis
 
-Manic symptoms can be caused by substances, medical illnesses such as thyroid disease and some medications, so the assessment includes a physical examination and a drug history. They also have to be separated from the high energy of normal life and from other disorders, such as schizoaffective disorder.
+The historical terminology is useful mainly for interpreting older texts and records. Current diagnostic evaluation is a clinical task and should use current criteria and a full assessment.
 
 ## Sources
 
-- American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). APA.
-- Goodwin, F. K., and Jamison, K. R. Manic-Depressive Illness. Oxford University Press.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- American Psychological Association. (2023). “Manic episode.” *APA Dictionary of Psychology*.
+- Mason, B. L., Brown, E. S., & Croarkin, P. E. (2016). Historical underpinnings of bipolar disorder diagnostic criteria. *Behavioral Sciences, 6*(3), 14.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 420.
