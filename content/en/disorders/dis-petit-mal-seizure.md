@@ -16,8 +16,8 @@ related:
 - id: "dis-akinetic-epilepsy", title: "Akinetic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-non-epileptic-fits", title: "Non-Epileptic Fits", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The characteristic EEG pattern and typical age of onset were stated from general knowledge."
-- "No source page was opened."
+- "The Arabic dictionary entry (329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 186) could not be checked."
+- "The full texts of Kaplan and Sadock (2017) and Fisher et al. (2017) were not opened directly; clinical features, EEG pattern, and ILAE classification were checked via opened APA Dictionary, Wikipedia, Crossref, and OpenLibrary."
 ---
 
 # Petit Mal Seizure

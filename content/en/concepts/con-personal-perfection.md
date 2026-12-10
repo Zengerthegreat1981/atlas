@@ -15,7 +15,8 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "con-body-acceptance", title: "Body Acceptance", type: "مفهوم"
 gaps:
-- "The term's origin and exact wording in the source were not examined"
+- "The Arabic term source (القلق الإجتماعي, p. 9) was not examined, so its exact wording and origin remain unverified."
+- "The full texts of Clark and Wells (1995), Flett and Hewitt (2002), and Antony and Swinson were not opened directly; concepts and citations were checked via opened APA Dictionary, Wikipedia, and OpenLibrary."
 ---
 
 # Personal Perfection

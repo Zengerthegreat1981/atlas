@@ -15,7 +15,8 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "con-ego-involvement", title: "Ego-Involvement", type: "مفهوم"
 gaps:
-- "The source book page was not examined, so the match to Beck's usage is inferred from the title"
+- "The Arabic source book (العلاج المعرفي والاضطرابات الانفعالية, p. 220) was not examined, so the match to Beck's usage is inferred from the book title."
+- "The full texts of the cited Beck books were not opened directly; Beck's personal domain concept and citations were checked via opened secondary summaries, Wikipedia, Internet Archive, and OpenLibrary."
 ---
 
 # Personal Domain

@@ -15,8 +15,8 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "thk-rogers", title: "Carl Rogers", type: "مفكر"
 gaps:
-- "No single established definition of the dictionary term was confirmed"
-- "The dictionary entry was not examined"
+- "No standalone 'personality integration' headword was found in the APA Dictionary online (the concept is discussed under 'integration')."
+- "The Arabic dictionary entry (قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 368) and the full texts of the cited works were not examined directly; accounts and citations were checked via opened APA Dictionary, Wikipedia, Crossref, and OpenLibrary."
 ---
 
 # Personality Integration

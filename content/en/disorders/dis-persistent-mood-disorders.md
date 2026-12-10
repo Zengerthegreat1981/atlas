@@ -16,8 +16,8 @@ related:
 - id: "dis-other-specified-depressive-disorder", title: "Other Specified Depressive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-chronic-anxiety", title: "Chronic Anxiety", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 grouping and DSM-5 equivalents were described from general knowledge."
-- "No source page was opened."
+- "The Arabic term source (علم النفس الفسيولوجى (الكتاب الازرق) ♦, p. 361) could not be checked."
+- "The full texts of DSM-5-TR (2022) and Kaplan and Sadock (2017) were not opened directly; DSM-5 and ICD-11 details were checked via secondary summaries while ICD-10 F34 was checked via WHO ICD-10 online."
 ---
 
 # Persistent Mood Disorders

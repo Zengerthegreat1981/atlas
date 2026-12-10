@@ -15,7 +15,8 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 gaps:
-- "The dictionary entry was not examined, so the sense intended in the source is uncertain"
+- "The Arabic dictionary entry (قاموس مصطلحات علم النفس, p. 118) was not examined, so the specific sense intended in the source is uncertain."
+- "The full texts of Sullivan (1953), Piaget (1929), and Epley et al. (2007) were not opened directly; uses and citations were checked via opened APA Dictionary, Encyclopedia.com, Wikipedia, Crossref, and OpenLibrary."
 ---
 
 # Personification

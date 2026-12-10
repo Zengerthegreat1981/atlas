@@ -15,7 +15,9 @@ related:
 - id: "con-oedipal-stage", title: "Oedipal Stage", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "The Arabic dictionary entry (قاموس مصطلحات علم النفس, p. 119) was not examined."
+- "The full texts of Freud (1905), Freud (1923, Standard Edition Vol. 19), and Laplanche and Pontalis (1973) were not opened directly; psychoanalytic theory and citations were checked via opened APA Dictionary, FreudPage, Wellcome Collection, Wikipedia, and OpenLibrary."
 ---
 
 # Phallic Phase

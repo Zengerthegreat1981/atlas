@@ -15,8 +15,8 @@ related:
 - id: "con-optimistic-bias", title: "Optimistic Bias", type: "مفهوم"
 - id: "con-hope", title: "Hope", type: "مفهوم"
 gaps:
-- "No separate standard definition of personal optimism was confirmed"
-- "The source's use was not examined"
+- "No separate standard definition of 'personal optimism' was confirmed in English-language reference works."
+- "The Arabic term source (علم النفس الايجابي, p. 11) and the full texts of the cited works were not examined directly; constructs and citations were checked via opened APA Dictionary, NovoPsych, SeeMyPersonality, Wikipedia, Crossref, and OpenLibrary."
 ---
 
 # Personal Optimism

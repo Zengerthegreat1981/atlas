@@ -14,7 +14,8 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-moral-agency", title: "Moral Agency", type: "مفهوم"
 - id: "con-agency-anthropology", title: "Agency", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic translation of Nisbett's book (جغرافية الفكر - ريتشارد إي نيسبت, p. 227) could not be checked, and the full texts of Bandura (2001), Nisbett (2003), and Rotter (1966) were not opened directly."
 ---
 
 # Personal Agency
@@ -23,11 +24,11 @@ Personal agency is the sense and capacity of being the one who initiates and con
 
 ## Origins
 
-Albert Bandura developed social cognitive theory, in which human agency is described as intentionality, forethought, self-regulation and self-reflection. He argued that people are producers as well as products of their circumstances. Related ideas include locus of control, introduced by Julian Rotter, which describes whether people expect outcomes to depend on their own actions or on outside forces.
+Albert Bandura developed social cognitive theory, in which human agency is described as involving intentionality, forethought, self-reactiveness (self-regulation) and self-reflectiveness. He argued that people are producers as well as products of their circumstances. Related ideas include locus of control, introduced by Julian Rotter, which describes whether people expect outcomes to depend on their own actions or on outside forces.
 
 ## Cultural Perspective
 
-Nisbett's book Geography of Thought argues, on the basis of comparisons mostly between East Asian and Western samples, that people in different cultural traditions tend to differ in how they see themselves as acting in the world. He contrasts a more individual sense of agency in Western societies with a sense of group or collective agency in East Asian societies. Other cultural psychologists have discussed similar contrasts under the terms independent and interdependent self. Many scholars warn against exaggerating such contrasts, since individuals within each culture vary and findings can depend on method and sample.
+Nisbett's book The Geography of Thought argues, on the basis of comparisons mostly between East Asian and Western samples, that people in different cultural traditions tend to differ in how they see themselves as acting in the world. He contrasts a more individual sense of agency in Western societies with a sense of group or collective agency in East Asian societies. Other cultural psychologists have discussed similar contrasts under the terms independent and interdependent self. Many scholars warn against exaggerating such contrasts, since individuals within each culture vary and findings can depend on method and sample.
 
 ## Applications
 

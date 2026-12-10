@@ -14,7 +14,9 @@ related:
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 - id: "con-perseverance-character-strength", title: "Perseverance (Character Strength)", type: "مفهوم"
 - id: "con-ingenuity-character-strength", title: "Ingenuity (Character Strength)", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic translation of Seligman's book (السعادة الحقيقية_مارتن سليجمان, p. 297) was not examined."
+- "The full texts of Peterson and Seligman (2004), Seligman (2002), and Baltes and Staudinger (2000) were not opened directly; constructs and citations were checked via opened VIA Institute, Wikipedia, OpenLibrary, and Crossref."
 ---
 
 # Perspective (Character Strength)
