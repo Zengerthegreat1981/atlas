@@ -1,0 +1,50 @@
+con-post-formal-operations: written [] | badged: unverified (no source page opened)
+con-post-mortem-examination: written [] | badged: unverified; source context unclear
+con-potential-meaning: written [] | badged: unverified (no source page opened)
+con-power-rape: written [] | badged: unverified (no source page opened)
+con-practice-effect: written [] | badged: unverified (no source page opened)
+con-practice-games: written [] | badged: unverified (no source page opened)
+con-practice-guidelines: written [] | badged: unverified (no source page opened)
+con-pragma-love-style: written [] | badged: unverified (no source page opened)
+con-pratts-teacher-stress-model: written [] | badged: unverified; originating work not identified, described generically
+con-pre-conscious: written [] | badged: unverified (no source page opened)
+con-pre-genital: written [] | badged: unverified (no source page opened)
+con-preconceptual-stage: written [] | badged: unverified (no source page opened)
+con-preconceptual-thought: written [] | badged: unverified (no source page opened)
+con-preconscious-system: written [] | badged: unverified (no source page opened)
+con-predisposing-precipitating-and-maintaining-factors: written [] | badged: unverified (no source page opened)
+con-preferential-mate-choice: written [] | badged: unverified (no source page opened)
+con-pregenital-stage: written [] | badged: unverified (no source page opened)
+con-prelinguistic-stage: written [] | badged: unverified (no source page opened)
+con-presses: written [] | badged: unverified (no source page opened)
+con-pressure-resistance-pattern: written [] | badged: unverified; originator/standard term unclear, described generically
+con-primary-and-secondary-processes: written [] | badged: unverified (no source page opened)
+con-primary-function: written [] | badged: unverified; Arabic heading ambiguous, uses hedged
+con-primitive-defenses: written [] | badged: unverified (no source page opened)
+con-principal-component-analysis: written [] | badged: unverified (no source page opened)
+con-principle-of-deferred-judgment: written [] | badged: unverified (no source page opened)
+con-principle-of-economy-of-effort: written [] | badged: unverified; no originator named
+con-principle-type: written [] | badged: unverified; term origin unclear, described generically
+con-problem-solving-learning-gagne: written [] | badged: unverified (no source page opened)
+con-problems-avoidance: written [] | badged: unverified (no source page opened)
+con-process-research: written [] | badged: unverified (no source page opened)
+con-processing-speed-quotient: written [] | badged: unverified; specific test battery not identified
+con-production-centered-leadership: written [] | badged: unverified (no source page opened)
+con-productive-creativity: written [] | badged: unverified (no source page opened)
+con-propositional-models: written [] | badged: unverified (no source page opened)
+con-proprium: written [] | badged: unverified (no source page opened)
+con-protension: written [] | badged: unverified; psychometric sense not established, general/phenomenological meaning given
+con-prudence-character-strength: written [] | badged: unverified (no source page opened)
+con-psyche: written [] | badged: unverified (no source page opened)
+con-psychiatric-catchment-area: written [] | badged: unverified (no source page opened)
+con-psychiatric-emergency: written [] | badged: unverified (no source page opened)
+con-psychiatric-social-worker: written [] | badged: unverified (no source page opened)
+con-psychiatrist: written [] | badged: unverified (no source page opened)
+con-psychic-contagion: written [] | badged: unverified (no source page opened)
+con-psychic-reality: written [] | badged: unverified (no source page opened)
+con-psychic-self-regulating-system: written [] | badged: unverified (no source page opened)
+con-psychic-trauma: written [] | badged: unverified (no source page opened)
+con-psychical-conflict: written [] | badged: unverified (no source page opened)
+con-psycho-hormonal-balance: written [] | badged: unverified; no formal term identified, described generically
+con-psychocatharsis: written [] | badged: unverified (no source page opened)
+con-psychogalvanic-response: written [] | badged: unverified (no source page opened)
