@@ -15,8 +15,9 @@ related:
 - id: "dis-aphrodisiomania", title: "Aphrodisiomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The wording of ICD-11 limitations was stated from general knowledge and not checked here."
-- "No source page was opened."
+- "The ICD-10 F65 subcategories listed on the page were confirmed from a public ICD-10 mirror."
+- "The wording of the DSM-5-TR paraphilic disorder criteria and the ICD-11 limits was stated from general knowledge and not checked."
+- "The Arabic source book could not be checked."
 ---
 
 # Disorders of Sexual Preference

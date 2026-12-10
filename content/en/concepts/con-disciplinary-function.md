@@ -13,7 +13,8 @@ related:
 - id: "con-corporal-punishment", title: "Corporal Punishment", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 gaps:
-- "The source is a physiological psychology reference; how it uses the phrase (possibly about aversive stimuli or pain) was not checked and is not stated here."
+- "The APA Dictionary senses of discipline (training in habits, regulation of conduct by reward or punishment) and the Gershoff and Grogan-Kaylor 2016 citation were confirmed from public pages."
+- "The Arabic source book, a physiological psychology reference, could not be checked, so its technical sense of the phrase remains unconfirmed."
 - "The page describes discipline generally and does not claim a technical definition from the source."
 ---
 

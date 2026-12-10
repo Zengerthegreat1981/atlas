@@ -13,7 +13,8 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
-- "The source is a military psychology book; how it defines the phrase was not checked, and the page treats it as an instance of secondary gain without confirming that mapping."
+- "The Jones and Wessely 2005 book details were confirmed on the publisher page, which lists chapters on forward psychiatry; the page does not mention secondary gain, so that link to the term is general knowledge."
+- "The Arabic military psychology book could not be checked, so its definition of the phrase and the mapping to secondary gain remain unconfirmed."
 - "No originator is credited."
 ---
 

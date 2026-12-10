@@ -19,9 +19,9 @@ related:
 - id: "ins-child-behavior-rating-scale", title: "Child Behavior Rating Scale", type: "أداة قياس"
 - id: "dis-unsocialized-conduct-disorder", title: "Unsocialized Conduct Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The author, items and psychometric data of the schedule were not verified."
+- "The author, items and psychometric data of the schedule were not verified; public searches found related Arabic disruptive-behavior scales but not this schedule."
 - "Whether an English-language original exists was not determined."
-- "Agreement between observers was not reviewed."
+- "The Arabic source book could not be checked."
 ---
 
 # Disruptive Behavior Diagnostic Observation Schedule

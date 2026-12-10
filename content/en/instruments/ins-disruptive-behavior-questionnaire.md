@@ -20,9 +20,9 @@ related:
 - id: "dis-disruptive-behavior-disorder-not-otherwise-specified", title: "Disruptive Behavior Disorder Not Otherwise Specified", type: "اضطراب/حالة إكلينيكية"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "Authorship, item count and score ranges were not confirmed."
-- "Reported reliability and validity values were not reviewed."
-- "The age groups covered by the study were not verified."
+- "Authorship, item count and score ranges were not confirmed; public searches found related Arabic scales but not this study."
+- "Reported reliability and validity values and the age groups covered were not verified."
+- "The Arabic source book could not be checked."
 ---
 
 # Disruptive Behavior Questionnaire

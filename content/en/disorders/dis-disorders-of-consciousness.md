@@ -15,8 +15,8 @@ related:
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-catatonic-stupor", title: "Catatonic Stupor", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Specific prognostic statistics were not checked."
-- "No source page was opened."
+- "Definitions of coma, vegetative state, minimally conscious state and locked-in syndrome were confirmed from a fetched reference article, and the Coma Recovery Scale-Revised and unresponsive wakefulness syndrome naming from search results of the clinical literature."
+- "Specific prognostic statistics and the Kaplan and Sadock textbook chapter were not checked, and the Arabic source book could not be checked."
 ---
 
 # Disorders of Consciousness

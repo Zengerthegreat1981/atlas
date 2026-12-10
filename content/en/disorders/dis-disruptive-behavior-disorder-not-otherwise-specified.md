@@ -15,8 +15,8 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-depressive-conduct-disorder", title: "Depressive Conduct Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact wording of the DSM-IV-TR criteria was not checked."
-- "No source page was opened."
+- "The DSM-IV-TR residual category and its replacement in DSM-5 by other specified and unspecified categories were confirmed from public pages."
+- "The exact wording of the DSM-IV-TR criteria, the ICD-11 comparison and the Arabic source book were not checked."
 ---
 
 # Disruptive Behavior Disorder Not Otherwise Specified

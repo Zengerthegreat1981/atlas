@@ -15,8 +15,9 @@ related:
 - id: "dis-dacnomania", title: "Dacnomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Whether the source book intends hoarding disorder or a specific phobia was not confirmed."
-- "No source page was opened."
+- "Hoarding disorder as the recognised diagnosis in the obsessive-compulsive and related group, its insight specifier and CBT as first-line care were confirmed from the MSD Manual; the ICD-11 listing was not confirmed there."
+- "No public source for the term disposophobia was found; it is treated as informal."
+- "The Arabic source book could not be checked, so whether it intends hoarding or a specific phobia is unconfirmed."
 ---
 
 # Disposophobia

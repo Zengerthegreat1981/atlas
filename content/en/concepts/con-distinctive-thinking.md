@@ -13,7 +13,8 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "The source is a thinking-skills text; its exact definition was not checked, and the page reads the Arabic term as discriminating or distinguishing thinking."
+- "The Marzano, Pickering and Pollock 2001 ASCD book and its similarities-and-differences strategy were confirmed from the ASCD site."
+- "The Arabic thinking-skills source could not be checked, so its definition and the reading of the term as discriminating thinking remain unconfirmed."
 - "No author or program is credited."
 ---
 

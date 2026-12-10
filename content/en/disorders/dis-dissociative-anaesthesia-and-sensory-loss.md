@@ -15,8 +15,9 @@ related:
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The relationship of ICD-11 terminology was stated from general knowledge and not checked."
-- "No source page was opened."
+- "The ICD-10 code F44.6 and its description as sensory change without physical explanation were confirmed from a public ICD-10 mirror."
+- "The DSM-5-TR and ICD-11 terminology mapping was stated from general knowledge and not checked."
+- "The Arabic source book could not be checked."
 ---
 
 # Dissociative Anaesthesia and Sensory Loss
