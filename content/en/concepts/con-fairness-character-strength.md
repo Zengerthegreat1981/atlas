@@ -14,7 +14,7 @@ related:
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 - id: "con-in-group", title: "In-group", type: "مفهوم"
 gaps:
-- "The placement of fairness within the virtue of justice follows the classification as remembered from the original handbook; the page numbers were not checked."
+- "Placement of fairness with citizenship and leadership under justice, and the 24 strengths in six virtues, were confirmed from the APA book listing and secondary tables; the handbook page numbers and the Arabic source-book citation were not checked."
 ---
 
 # Fairness (Character Strength)

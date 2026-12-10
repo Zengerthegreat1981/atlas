@@ -16,6 +16,7 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-exposure-response-prevention", title: "Exposure and Response Prevention", type: "مفهوم"
 gaps:
+- "Goldstein and Chambless (1978), Behavior Therapy 9(1), 47-59, was confirmed by search results; the attribution of the term and Clark (1986) were not confirmed from an opened page, and the Ngo et al. guide and Arabic source-book citation were not checked."
 - "Prevalence and treatment-outcome figures were not given and were not checked."
 ---
 

@@ -14,7 +14,7 @@ related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
-- "The relative frequency of faking good in real selection settings differs widely across studies and was not summarized here."
+- "The Paulhus (1991) chapter citation (Academic Press, pp. 17-59) was confirmed; the Anastasi and Urbina reference, the job-applicant findings and the Arabic source-book citation were not checked."
 ---
 
 # Faking Good

@@ -14,7 +14,7 @@ related:
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "tec-play-therapy", title: "Play Therapy", type: "تقنية/تدخل علاجي"
 gaps:
-- "The source entry is a short dictionary item in Arabic; its precise wording was not compared."
+- "Freud's 1908 essay Creative Writers and Day-Dreaming (Standard Edition vol. 9) and its argument linking daydreaming to children's play were confirmed from catalogue records and a Wikipedia summary; Winnicott (1971) and the claims on maladaptive daydreaming were not checked, nor was the Arabic source entry."
 ---
 
 # Fantasy

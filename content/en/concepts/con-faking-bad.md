@@ -13,7 +13,7 @@ related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
-- "Detection rules for specific inventories vary by test and were not checked."
+- "The Rogers (2008) third edition was confirmed in library and publisher records; Anastasi and Urbina and the Arabic source-book citation were not checked, nor were detection rules for specific inventories."
 ---
 
 # Faking Bad

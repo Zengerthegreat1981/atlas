@@ -20,9 +20,8 @@ related:
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 - id: "con-debt-financial-stress-psychology-bridge", title: "The Psychology of Debt and Financial Stress", type: "مفهوم"
 gaps:
-- "The authorship, item count and date of the scale were not verified."
-- "Whether the Arabic source uses an international scale or a local adaptation was not determined."
-- "Psychometric data were not reviewed."
+- "A farm-specific Farm Stress Survey exists (Walker and Walker, 1986-1988, 28 items, six factors per a search summary), and a NIOSH farm stressor inventory was read at CDC; whether either is the scale in the Arabic source was not determined."
+- "The Arabic source-book citation and psychometric data were not checked."
 ---
 
 # Farm Stress Scale

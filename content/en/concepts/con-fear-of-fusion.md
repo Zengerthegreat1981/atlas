@@ -14,7 +14,7 @@ related:
 - id: "sch-object-relations", title: "Object Relations Theory", type: "مدرسة"
 - id: "con-attachment-anxiety", title: "Attachment Anxiety", type: "مفهوم"
 gaps:
-- "The relationship to specific theorists could not be verified at the level of page citations."
+- "Buie and Adler (1982), Int. J. Psychoanalytic Psychotherapy 9, 51-87, was confirmed in reference lists, and Mahler, Pine and Bergman (The Psychological Birth of the Human Infant, Basic Books, 1975) via Wikipedia; Kernberg (1975) and the page's links between fear of fusion and these authors were not confirmed, nor was the Arabic source-book citation."
 - "Empirical evidence for fear of fusion as a separate measurable construct is limited."
 ---
 

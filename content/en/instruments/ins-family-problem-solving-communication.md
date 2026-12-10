@@ -20,14 +20,13 @@ related:
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 - id: "con-primary-group", title: "Primary Group", type: "مفهوم"
 gaps:
-- "The relation to the circumplex model measures was taken from general knowledge and not verified."
-- "Items, norms and psychometric figures were not reviewed."
-- "The Arabic adaptation was not examined."
+- "The scale was confirmed as the Family Problem Solving Communication index (FPSC) by McCubbin, McCubbin and Thompson (1988), ten items in two subscales; it sits conceptually beside the circumplex model but was not developed by Olson."
+- "Norms, psychometric figures, the Arabic adaptation and the Arabic source-book citation were not examined."
 ---
 
 # Family Problem Solving Communication
 
-The Family Problem Solving Communication scale is a short family questionnaire that rates how well family members communicate and solve problems together. Its Arabic title is a scale of the level of family dialogue. The name matches a scale in the family measures associated with David Olson's circumplex model, though the Arabic adaptation described in the source book was not examined.
+The Family Problem Solving Communication scale is a short family questionnaire that rates how well family members communicate and solve problems together. Its Arabic title is a scale of the level of family dialogue. The name matches the Family Problem Solving Communication index (FPSC) developed by Marilyn McCubbin, Hamilton McCubbin and Anne Thompson in 1988, though the Arabic adaptation described in the source book was not examined.
 
 ## Concept
 
@@ -35,7 +34,7 @@ Family communication is seen in many models of family functioning as a key skill
 
 ## Format
 
-A typical measure has a handful of statements that each member rates, for example about whether they can discuss concerns openly or whether problems are resolved calmly. Scores are totalled for each person, and a family profile can be formed by comparing members. In the circumplex tradition the communication scale is one of the elements that sits beside cohesion and flexibility. The exact items in the Arabic version were not confirmed.
+The FPSC has ten items in two subscales, affirming communication and incendiary communication, which each member rates, for example about whether they can discuss concerns openly or whether problems are resolved calmly. Scores are totalled for each person, and a family profile can be formed by comparing members. In Olson's circumplex model communication is a facilitating dimension beside cohesion and flexibility, and the FPSC is often discussed in that framework. The exact items in the Arabic version were not confirmed.
 
 ## Use
 

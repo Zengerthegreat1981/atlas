@@ -16,8 +16,8 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence figures were not checked."
-- "No source page was opened."
+- "ICD-10 code F52.2 and its description (male erectile insufficiency, female lack of lubrication or genital swelling) were confirmed on the German federal health portal; DSM-5-TR and ICD-11 statements and prevalence were not checked against the manuals."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Failure of Genital Response

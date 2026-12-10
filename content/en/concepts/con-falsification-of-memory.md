@@ -15,7 +15,7 @@ related:
 - id: "stu-loftus-misinformation-effect", title: "Loftus's Original Studies of the Misinformation Effect and Memory Modification", type: "دراسة وبحث"
 - id: "thk-elizabeth-loftus", title: "Elizabeth F. Loftus", type: "مفكر"
 gaps:
-- "The source may use the term for clinical confabulation; this page covers both clinical and experimental senses and the distinction was not confirmed in the book."
+- "Loftus and Palmer (1974), including journal, volume and pages, was confirmed via the Wikipedia page on Loftus; Bartlett (1932), Loftus and Pickrell (1995) details and the Arabic source-book citation were not checked, and the source's use of the term (clinical confabulation versus experimental) was not confirmed."
 ---
 
 # Falsification of Memory
