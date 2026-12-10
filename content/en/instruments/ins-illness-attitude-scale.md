@@ -20,7 +20,7 @@ related:
 - id: "dis-somatic-obsession", title: "Somatic Obsession", type: "اضطراب/حالة إكلينيكية"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "The author, year and subscale list were given from general knowledge and not verified."
+- "The author (Kellner) and the nine subscale areas were confirmed from a public review abstract; the year of publication was not confirmed."
 - "Item count and norms were not reviewed."
 - "Reliability and validity data were not examined."
 ---
@@ -48,6 +48,7 @@ People with real medical illness may score high for good reason, so scores are r
 ## Sources
 
 - American Psychiatric Association. (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.). Arlington, VA: American Psychiatric Publishing.
+- Sirri, L., Grandi, S., & Fava, G. A. (2008). The Illness Attitude Scales: A clinimetric index for assessing hypochondriacal fears and beliefs. Psychotherapy and Psychosomatics, 77(6).
 - Groth-Marnat, G. (2009). *Handbook of Psychological Assessment* (5th ed.). Hoboken, NJ: Wiley.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): التشخيص النفسي الإكلينيكي الجزء 2, p. 401.

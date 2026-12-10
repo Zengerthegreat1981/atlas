@@ -15,7 +15,7 @@ related:
 - id: "con-creativity-as-a-process", title: "Creativity as a Process", type: "مفهوم"
 - id: "thk-helmholtz", title: "Hermann von Helmholtz", type: "مفكر"
 gaps:
-- "The Helmholtz account is stated from general knowledge and not checked against his text."
+- "The four stages and Wallas 1926 were confirmed from public pages; the Helmholtz account was seen only in secondary summaries and not checked against his text."
 - "Neuroscientific findings on insight are summarised without figures."
 ---
 

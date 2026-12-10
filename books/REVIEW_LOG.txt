@@ -1090,3 +1090,25 @@ con-mental-confusion: kept-unverified: Inouye 2014 Lancet 383:911-922 confirmed 
 con-mental-disengagement: corrected: COPE (Carver 1989, confirmed) groups it with behavioral disengagement and venting not denial; Arabic source uncheckable
 dis-mental-disorder: kept-unverified: DSM-5 definition confirmed via secondary summaries only (APA page fetched lacked wording); Arabic source uncheckable
 con-mental-faculties-theory: kept-unverified: faculty psychology/phrenology confirmed via Wikipedia, Boring citation and transfer studies not opened; Arabic source uncheckable
+con-minimization-cognitive-distortion: kept-unverified: Burns 1980 confirmed, Beck 1979 and Arabic source unopened (Wikipedia fetched)
+con-misinterpretation-of-personal-agency: kept-unverified: Rachman 1997 and OCCWG 1997 confirmed via Crossref; Arabic source unchecked
+dis-mixed-affective-episode: kept-unverified: two-week rule via secondary sources; WHO manual and Arabic source unopened
+dis-mixed-anxiety-and-depressive-reaction: kept-unverified: F43.22 and onset/duration confirmed at WHO browser; Arabic source unchecked
+dis-mixed-cortical-and-subcortical-vascular-dementia: kept-unverified: F01.3 confirmed; six-month rule not found; Arabic source unchecked
+dis-mixed-disorder-of-scholastic-skills: kept-unverified: F81.3 residual category confirmed; Arabic source unchecked
+dis-mixed-type-delusional-disorder: kept-unverified: mixed type and one month confirmed via Wikipedia/MSD; Arabic source unchecked
+dis-moderate-depressive-episode: kept-unverified: F32.1 confirmed; symptom counts unconfirmed; Arabic source unchecked
+dis-moderate-mental-retardation: kept-unverified: F71 and IQ 35-49 confirmed; Arabic source unchecked
+dis-moderate-retardation: kept-unverified: F71 IQ band seen; psychometrics book unchecked
+con-mental-growth: kept-unverified: mental age/growth claims and Anastasi & Urbina 1997 / Sattler citations confirmed via opened sources (APA Dictionary, Wikipedia, ERIC, SCIRP); Arabic source-book citation uncheckable so badge stays
+con-mental-growth-curves: kept-unverified: cognitive trajectory claims and Anastasi & Urbina 1997 / Schaie 2013 citations confirmed via opened sources (UW SLS, PMC, Wikipedia); Arabic source-book citation uncheckable so badge stays
+ins-illness-attitude-scale: corrected: Kellner and nine subscales confirmed (Karger abstract); year/Arabic source unconfirmed, badge kept; added Sirri 2008 source
+con-illness-representations: kept-unverified: model and IPQ-R confirmed (NCI page); Arabic source uncheckable
+con-illumination: kept-unverified: Wallas 1926 four stages confirmed (Wikipedia); Helmholtz secondary only; Arabic source uncheckable
+con-metacomponents: kept-unverified: componential subtheory confirmed (Wikipedia); Arabic source uncheckable
+con-metaerg: kept-unverified: ergs/learned dynamic traits confirmed, metaerg term only in secondary summaries; Arabic source uncheckable
+dis-microcephaly: kept-unverified: 2/3 SD cutoffs and causes confirmed (PMC review); Arabic source uncheckable
+dis-mild-depressive-episode: corrected: F32.0 and grading confirmed (NHS ICD-10 browser), wording set to research criteria; Arabic source uncheckable
+con-military-psychiatry: kept-unverified: Jones and Wessely 2005 confirmed (Routledge); fetch of history claims limited; Arabic source uncheckable
+con-mind-brain-dichotomy: kept-unverified: dualism origins confirmed (Wikipedia), Kendler/Engel citations confirmed via search; Arabic source uncheckable
+con-mindless-eating: kept-unverified: Wansink 2006 confirmed (Wikipedia), Robinson 2013 confirmed via search (PubMed fetch-blocked); Arabic source uncheckable

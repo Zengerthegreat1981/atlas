@@ -15,6 +15,7 @@ related:
 - id: "con-coping-appraisal", title: "Coping Appraisal", type: "مفهوم"
 - id: "con-health-motivation", title: "Health Motivation", type: "مفهوم"
 gaps:
+- "The Leventhal common-sense model (1980 chapter) and the IPQ-R (2002) were confirmed from a public cancer-control summary; the 1980 chapter and the 2003 meta-analysis were not opened."
 - "Details of the Arabic source were not checked."
 - "Effect sizes for belief-based interventions are not quoted."
 ---
