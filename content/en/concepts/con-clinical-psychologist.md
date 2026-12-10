@@ -13,7 +13,10 @@ related:
 - id: "con-clinical-child-psychology", title: "Clinical Child Psychology", type: "مفهوم"
 - id: "con-client-welfare", title: "Client Welfare", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
-gaps: []
+gaps:
+- "The Plante citation was corrected to 2020 (4th ed., Wiley) after a publisher-linked catalog page; the APA ethics code (2017) exists as cited."
+- "Training routes, prescribing rights and the Trull and Prinstein edition were not checked against a page."
+- "The Arabic source book (p. 65) could not be checked."
 ---
 
 # Clinical Psychologist
@@ -39,6 +42,6 @@ Clinical psychologists follow professional ethics codes covering confidentiality
 ## Sources
 
 - American Psychological Association. (2017). Ethical Principles of Psychologists and Code of Conduct. APA.
-- Plante, T. G. (2018). Contemporary Clinical Psychology (4th ed.). Wiley.
+- Plante, T. G. (2020). Contemporary Clinical Psychology (4th ed.). Wiley.
 - Trull, T. J., & Prinstein, M. J. (2013). Clinical Psychology (8th ed.). Wadsworth.
 - Term source in the Atlas book collection: علم النفس الاكلينيكي د. تيموثي, p. 65.

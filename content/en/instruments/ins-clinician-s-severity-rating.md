@@ -21,9 +21,9 @@ related:
 - id: "ins-scid-5", title: "Structured Clinical Interview for DSM-5 (SCID-5)", type: "أداة قياس"
 - id: "ins-hamilton-hdrs", title: "Hamilton Depression Rating Scale (HDRS / HAM-D)", type: "أداة قياس"
 gaps:
-- "The scale range and anchors were stated from general knowledge of structured interviews and not confirmed."
-- "Whether the source book refers to a specific interview schedule was not checked."
-- "Agreement statistics were not reviewed."
+- "The 0 to 8 Clinical Severity Rating, with 4 or above as the usual threshold, was confirmed in public descriptions of the ADIS interviews; the source book's own interview schedule was not checked."
+- "Agreement statistics and the Barlow handbook chapter were not reviewed."
+- "The Arabic source book (PDF p. 1242) could not be checked."
 ---
 
 # Clinician's Severity Rating

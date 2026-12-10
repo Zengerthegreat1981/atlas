@@ -15,8 +15,9 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The historical attribution to Kraepelin was not verified."
-- "Relation of the term to hormonal factors is described only in general terms."
+- "Kraepelin's involutional melancholia (1907, 7th edition; folded into manic-depressive illness by 1913) and its non-recognition in DSM-5 were confirmed from public pages."
+- "The term climacteric psychosis itself, its ICD-11 status and the link to hormonal factors were not confirmed and are described only in general terms."
+- "The Arabic source book (p. 96) could not be checked."
 ---
 
 # Climacteric Psychosis
@@ -25,7 +26,7 @@ Climacteric psychosis is an older name for a psychotic or severe depressive cond
 
 ## History
 
-In nineteenth and early twentieth century psychiatry, mental illness appearing in mid-life was grouped as involutional psychoses and linked to ageing and the climacteric. Emil Kraepelin used the term involutional melancholia, according to general historical accounts that were not checked against a source page. Later research found that these illnesses are best understood as mood disorders or psychoses that happen to appear in mid-life.
+In nineteenth and early twentieth century psychiatry, mental illness appearing in mid-life was grouped as involutional psychoses and linked to ageing and the climacteric. Emil Kraepelin proposed involutional melancholia as a distinct condition in the seventh edition of his textbook (1907), and by the eighth edition (1913) he had placed it under manic-depressive illness. Later research found that these illnesses are best understood as mood disorders or psychoses that happen to appear in mid-life.
 
 ## Clinical Features
 

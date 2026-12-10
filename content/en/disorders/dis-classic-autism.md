@@ -14,8 +14,9 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-autism-spectrum", title: "Autism Spectrum Disorder", type: "مفهوم"
 gaps:
-- "The attribution to Kanner and Asperger is general knowledge and was not confirmed against a source page."
-- "Current usage of the term classic autism was not checked."
+- "Kanner (1943), Nervous Child 2, 217-250, was confirmed against public pages; Asperger's 1944 work was confirmed only as to year, not title or journal."
+- "The phrases classic autism and Kanner-type did not appear in the pages consulted; DSM-IV and DSM-5 category details and the ADOS/ADI-R statements were not checked."
+- "The Arabic source book (p. 105) could not be checked."
 ---
 
 # Classic Autism

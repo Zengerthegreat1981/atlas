@@ -22,9 +22,9 @@ related:
 - id: "ins-bdi-ii", title: "Beck Depression Inventory-II (BDI-II)", type: "أداة قياس"
 - id: "ins-stai", title: "State-Trait Anxiety Inventory (STAI)", type: "أداة قياس"
 gaps:
-- "Authors and the item count were recalled from general knowledge and not verified."
-- "Cut-off scores were not opened."
-- "The practice guide for anger management in the source book was not examined in detail."
+- "The authors and citation (Snell, Gum, Shuck, Mosley and Hite, 1995, Journal of Clinical Psychology 51(2), 215-226) and the 21-cluster, four-option self-report format were confirmed from public pages; the full paper was not read."
+- "Cut-off scores and reliability and validity figures were not confirmed."
+- "The Arabic source book (p. 13) could not be checked."
 ---
 
 # Clinical Anger Scale
@@ -37,7 +37,7 @@ Anger has long been studied as an emotion and a personality trait, but clinical 
 
 ## Format
 
-Each item offers a group of statements describing increasing levels of a particular anger symptom, and the respondent picks the one that matches how they felt over the recent period, so the scoring resembles the format of well-known depression inventories. The total gives a severity score, and ranges are used to separate mild from more severe anger. The wording of items and the number of response options were not verified here.
+Each item offers a group of statements describing increasing levels of a particular anger symptom, and the respondent picks the one that matches how they felt over the recent period, so the scoring resembles the format of well-known depression inventories. The total gives a severity score, and ranges are used to separate mild from more severe anger. Public descriptions report 21 clusters of four graded statements, but the item wording and scoring bands were not verified here.
 
 ## Use and Limits
 

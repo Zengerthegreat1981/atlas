@@ -12,7 +12,10 @@ edges: []
 related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "The 1908 date, the cloacal birth theory (baby evacuated like a stool) and the Little Hans link were confirmed from an encyclopedia entry; the Wolf Man reference and the Laplanche and Pontalis and Chemama entries were not checked."
+- "The anal-phase linkage and the evaluation section were not checked against a page."
+- "The Arabic source book (p. 170) could not be checked."
 ---
 
 # Cloacal Theory

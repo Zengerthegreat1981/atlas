@@ -12,7 +12,10 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "Witmer's 1896 clinic and his 1907 article (The Psychological Clinic, 1, 1-9) were confirmed from Witmer's own text; the APA division is confirmed as Division 53, Society of Clinical Child and Adolescent Psychology."
+- "Mash and Barkley, Kazdin, and the statements on evidence-based treatments were not checked against a page."
+- "The Arabic source book (p. 916) could not be checked."
 ---
 
 # Clinical Child Psychology

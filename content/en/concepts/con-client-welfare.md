@@ -12,7 +12,10 @@ edges: []
 related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
-gaps: []
+gaps:
+- "The APA ethics code (2017 amendment) and its Principle A on beneficence and nonmaleficence were confirmed to exist; the full wording was not read."
+- "Beauchamp and Childress, Corey and colleagues, and the claims on confidentiality limits and mandated reporting were not checked against a page."
+- "The Arabic source book (p. 148) could not be checked."
 ---
 
 # Client Welfare

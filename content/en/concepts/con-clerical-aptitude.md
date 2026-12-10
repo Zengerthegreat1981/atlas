@@ -12,7 +12,10 @@ edges: []
 related:
 - id: "con-academic-aptitude", title: "Academic Aptitude", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
-gaps: []
+gaps:
+- "The Minnesota Clerical Test (name and number comparison, perceptual speed and accuracy) was confirmed from public descriptions."
+- "The Differential Aptitude Tests clerical subtest and the textbook entries in Sources were not checked against a page."
+- "The Arabic source book (p. 782) could not be checked."
 ---
 
 # Clerical Aptitude

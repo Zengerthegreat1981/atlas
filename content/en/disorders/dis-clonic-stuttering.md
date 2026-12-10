@@ -14,8 +14,9 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The clonic and tonic typology was not traced to its originators."
-- "Recovery rates were not checked."
+- "Public sources describe clonic dysfluency as quick repeated movements and tonic as spasm or fixation of the speech muscles, but the originators of the typology were not traced."
+- "DSM-5 childhood-onset fluency disorder was confirmed; the ICD-11 term and recovery rates were not checked."
+- "The Arabic source book (p. 97) could not be checked."
 ---
 
 # Clonic Stuttering
