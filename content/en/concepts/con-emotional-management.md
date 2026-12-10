@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a psychometrics text; it may refer to a scale or sub-scale on managing emotions, which was not checked."
 - "No originator of the term was confirmed."
+- "Mayer and Salovey (1997), chapter in Salovey and Sluyter (Eds.), Basic Books, pp. 3-31, was confirmed from a university repository record; Gross (2002), Psychophysiology 39(3), 281-291, was confirmed from search results (the PubMed page was blocked). The Arabic psychometrics text was not checked."
 ---
 
 # Emotional Management

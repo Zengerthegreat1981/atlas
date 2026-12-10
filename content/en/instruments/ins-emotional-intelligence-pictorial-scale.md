@@ -23,6 +23,7 @@ gaps:
 - "The original author of the pictorial scale was not identified."
 - "Item count, subscales and norms were not confirmed."
 - "Reliability and validity values were not reviewed."
+- "Web searches (English and Arabic) found no public record of this scale or its 2017 standardisation; the reference books listed under Sources were not opened."
 ---
 
 # Emotional Intelligence Pictorial Scale

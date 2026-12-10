@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a dictionary of modern psychology and education; its exact wording of the definition was not checked."
 - "The term is dated and general; no originator was confirmed."
+- "A public summary of US federal regulation 34 CFR 300.8(c)(4) was opened: it uses the category name 'emotional disturbance', listing five characteristics that persist over a long period and to a marked degree and adversely affect educational performance; this matches the general description above. DSM-5 and the APA Dictionary were not opened."
 ---
 
 # Emotionally Disturbed
@@ -41,4 +42,5 @@ The label is vague, can carry stigma, and has been criticised for placing the pr
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). American Psychiatric Publishing.
+- U.S. Department of Education. Individuals with Disabilities Education Act regulations, 34 CFR 300.8(c)(4), definition of emotional disturbance.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس الحديث والتربية (عبد الرحمن العيسوي), p. 69.

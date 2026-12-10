@@ -14,7 +14,8 @@ related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 gaps:
 - "The source is a practical guide to borderline personality; whether it defines the phrase formally or uses it as an everyday image was not checked."
-- "No originator of the term was confirmed."
+- "No originator of the term was confirmed; a public article (Psychology Today) was opened and shows the phrase 'pushing someone's buttons' in everyday use, but no formal definition was found."
+- "Linehan (1993) was confirmed to exist as a book (Guilford); that it discusses emotional buttons was not checked."
 ---
 
 # Emotional Buttons

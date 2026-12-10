@@ -23,6 +23,7 @@ gaps:
 - "The author, year and item structure were not confirmed."
 - "Norms and psychometric studies were not reviewed."
 - "The relation to well-known emotion regulation questionnaires was not checked."
+- "Public searches found no record of this scale or of the Arabic resilience book; the PMC page opened for background was blocked by a browser check, so nothing about the scale was confirmed."
 ---
 
 # Emotional Regulation Scale for Adolescents

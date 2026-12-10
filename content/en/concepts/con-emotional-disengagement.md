@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a clinical handbook of psychological disorders; the exact context in which it uses the term was not checked."
 - "No originator of the term was confirmed."
+- "Roth and Cohen (1986), American Psychologist 41(7), 813-819, and Barlow (Ed., 2014, 5th ed., Guilford) were confirmed as real publications; the handbook's use of the term was not opened."
 ---
 
 # Emotional Disengagement

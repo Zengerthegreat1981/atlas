@@ -637,3 +637,20 @@ con-ego-anxiety: kept-unverified (Freud 1926 signal anxiety confirmed via encycl
 con-ego-defensive-function-of-attitudes: kept-unverified (Katz 1960 citation confirmed via Wikipedia fetch; Arabic source unchecked)
 dis-dyslexic-dysgraphia: kept-unverified; three-type classification confirmed (Wikipedia Dysgraphic fetched; Deuel 1995 via search), added to page; DSM/ICD claims not opened; Arabic source unchecked
 dis-dysorthography: kept-unverified; OQLF Quebec terminology record fetched (definition, link to dyslexia, dysgraphia distinction), added; DSM/ICD claims not opened; Arabic source unchecked
+ins-emotion-diary-cards: corrected (added Linehan 1993 DBT diary card source, confirmed via mentalyc page fetch; Arabic book p.107 uncheckable, keeps badge)
+con-emotion-oriented-coping: kept-unverified (Endler & Parker 1990 JPSP 58(5) 844-854 and Roth-style details confirmed via sabi.unc.edu fetch + search; Arabic book uncheckable)
+con-ego-involvement: kept-unverified; Sherif & Cantril 1947 Wiley confirmed via web search of library catalogs; social judgment claims confirmed via Wikipedia fetch (brocku review fetch blocked 403); Allport, Hall & Lindzey, Arabic source unchecked
+con-egocentric-bias: kept-unverified; Ross & Sicoly 1979 citation confirmed (search abstract, Wikipedia Egocentric bias fetched); couples/sports samples not confirmed, full-text fetch empty; Arabic source unchecked
+dis-egodystonic-sexual-orientation: kept-unverified; DSM-III 1980/III-R 1987, ICD-10 1990, ICD-11 removal confirmed via Wikipedia fetch and search; WHO page and Arabic source unchecked
+con-emotional-buttons: kept-unverified (informal phrase seen in Psychology Today fetch; no originator/definition found; Linehan 1993 book exists; Simon&Schuster fetch blocked 403; Arabic source uncheckable)
+con-emotional-closeness: kept-unverified (Buss 6th ed 2019 Routledge confirmed by search; Routledge/UT Austin pages fetched, no edition detail; Arabic book uncheckable)
+con-emotional-disengagement: kept-unverified (Roth & Cohen 1986 confirmed via Duke fetch; Barlow 5th ed 2014 confirmed via search, Guilford page fetched shows 6th ed; psychiatrist.com fetch blocked 403; Arabic source uncheckable)
+con-eight-patterns-of-limited-thinking: kept-unverified; no standard 8-item list found (search + Simply Psychology fetch: 13 types, Beck 1963); source page and Arabic citation unchecked
+con-eight-philosophical-principles-of-integrative-psychology: kept-unverified; search found Erskine 2013 IJIP eight principles but PDF fetch unreadable and abstract page timed out; Arabic source unchecked
+ins-emotional-intelligence-pictorial-scale: kept-unverified (English and Arabic searches found no record of scale; doaj fetch blocked 403; Arabic source uncheckable)
+con-emotional-management: kept-unverified (Mayer & Salovey 1997 chapter confirmed via UNH fetch; Gross 2002 confirmed via search, PubMed fetch blocked by cookie wall; Arabic source uncheckable)
+ins-emotional-regulation-scale-adolescents: kept-unverified (no public record of scale; PMC fetch blocked by browser check; Arabic source uncheckable)
+con-emotional-stability: kept-unverified (Costa & McCrae 1992 confirmed via search, Wikipedia fetched; Arabic source uncheckable)
+con-emotionally-disturbed: corrected (added IDEA 34 CFR 300.8(c)(4) source/gap, confirmed via CTC page fetch; ed.gov and Ohio fetches blocked; Arabic dictionary uncheckable)
+dis-ejaculatio-praecox: kept-unverified; DSM-5 1 min/6 months/distress, ICD-10 F52.4, causes confirmed via Wikipedia fetch and search; ICD-11 detail, textbook editions, Arabic source unchecked
+con-elementary-hallucinations: kept-unverified; elementary vs complex and examples confirmed via Wikipedia Hallucination fetch (Springer entry blocked by login redirect); Arabic source unchecked

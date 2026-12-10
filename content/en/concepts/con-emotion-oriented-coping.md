@@ -14,7 +14,7 @@ related:
 - id: "con-avoidance-oriented-coping", title: "Avoidance-Oriented Coping", type: "مفهوم"
 - id: "con-coping-appraisal", title: "Coping Appraisal", type: "مفهوم"
 gaps:
-- "The attribution of the task, emotion and avoidance scheme to Endler and Parker (1990) is made from general knowledge and the article was not opened."
+- "The citation of Endler and Parker (1990), JPSP 58(5), 844-854, and its task, emotion and avoidance scheme were confirmed from an abstract index and a database record; the full article was not opened."
 - "The source is an Arabic text on life stress and adjustment; its wording was not checked."
 ---
 

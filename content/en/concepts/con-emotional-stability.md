@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is a psychometrics text; whether it uses the term for a trait, a scale or a general quality was not checked."
 - "No originator of the term was confirmed."
+- "Costa and McCrae (1992) NEO PI-R manual was confirmed as a real publication (Psychological Assessment Resources) and Wikipedia confirms the inventory measures Big Five domains including neuroticism; the manual itself was not opened."
 ---
 
 # Emotional Stability

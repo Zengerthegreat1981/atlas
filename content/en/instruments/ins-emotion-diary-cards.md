@@ -22,7 +22,7 @@ related:
 gaps:
 - "The specific card format in the source book was not reviewed."
 - "Evidence on the effect of diary monitoring was not examined."
-- "The origin of the practice in any named therapy was not verified."
+- "A public source (a DBT clinical tool page) was opened and confirms that Linehan's dialectical behavior therapy uses a daily diary card, citing Linehan (1993); the general books listed under Sources were not opened."
 ---
 
 # Emotion Diary Cards
@@ -48,6 +48,7 @@ A diary is not a standardised test with norms, and it cannot be scored against a
 ## Sources
 
 - Groth-Marnat, G. (2009). *Handbook of Psychological Assessment* (5th ed.). Hoboken, NJ: Wiley.
+- Linehan, M. M. (1993). *Cognitive-Behavioral Treatment of Borderline Personality Disorder*. New York: Guilford Press.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Source book for the term (Arabic-language reference): دليل عملي تكاملي لعلاج ما بعد الصدمة - محمد نجيب أحمد الصيود, p. 107.

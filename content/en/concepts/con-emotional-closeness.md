@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source discusses emotional closeness in the context of evolutionary accounts of mating and relationships; the exact definition used there was not checked."
 - "No single originator of the term was confirmed."
+- "The 6th edition (2019, Routledge) of Buss, Evolutionary Psychology, was confirmed from publisher and library listings; the book's chapter content was not opened."
 ---
 
 # Emotional Closeness
