@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Black Propaganda"
 edges: []
 related:
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from Wikipedia (fetched): black propaganda is attributed to a false source, grey does not identify its source, white does not hide its origin, and the British Political Warfare Executive ran black radio stations in the Second World War. Search summaries of Jowett and O'Donnell agree."
+- "Not confirmed: American agencies' role, the claim that the vocabulary took shape in the world wars, the Taylor and Arabic military psychology references, and the social psychology explanations."
 ---
 
 # Black Propaganda

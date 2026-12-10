@@ -21,7 +21,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-adolescent-depression", title: "Adolescent Depression", type: "مفهوم"
 gaps:
-- "The item count and age range were stated from general knowledge and not confirmed."
+- "The 1981 citation (JCPP 22(1), 73-88), the 18 items and the three-point response format were seen in search results and a secondary database page; the PubMed and PMC pages were blocked on fetch. Reported age ranges differ between sources (7 to 16 here, 8 to 14 or 7 to 13 elsewhere) and remain unconfirmed."
 - "Cut-off scores were not reviewed."
 - "The Arabic version's source in the unpublished file collection was not examined."
 ---

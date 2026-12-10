@@ -15,7 +15,9 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed in the Project Gutenberg text of the 1905 Three Essays: Freud discusses an original bisexual predisposition, and a footnote notes Fliess's claim to the idea. The exact phrase bisexual libido does not appear in that text, so the term itself is not confirmed as Freud's."
+- "The Laplanche and Pontalis edition details, the Kinsey and queer-theory remarks and the Arabic dictionary entry were not checked."
 ---
 
 # Bisexual Libido

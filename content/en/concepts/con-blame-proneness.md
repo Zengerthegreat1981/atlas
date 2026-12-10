@@ -13,7 +13,9 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
-gaps: []
+gaps:
+- "The Weiner (1985) citation was confirmed (Wikipedia fetch and search). The Heider, Kelley, Beck and Ellis attribution history, the Clark and Wells chapter details and the Arabic social anxiety source were not checked."
+- "No source was found that defines blame-proneness as a standard term."
 ---
 
 # Blame-Proneness

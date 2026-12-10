@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from Wikipedia (fetched): the 1956 Handbook I editors and co-authors and David McKay imprint, the 1964 affective handbook, the 2001 revision by Anderson and Krathwohl (Longman) with renamed levels, the later psychomotor proposal and the main criticisms."
+- "Not confirmed: the late 1940s examiners' meetings, the SOLO comparison and the Arabic source."
 ---
 
 # Bloom's Taxonomy of Educational Objectives

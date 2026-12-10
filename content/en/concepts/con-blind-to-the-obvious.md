@@ -16,7 +16,9 @@ related:
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "The Beck 1976 book details (International Universities Press) and the Alloy and Abramson 1979 citation were confirmed (catalog records, Wikipedia). No source was found showing that the phrase blind to the obvious appears in Beck's text, so its attribution to him is unconfirmed."
+- "The Beck, Rush, Shaw and Emery 1979 entry and the Arabic edition page were not checked."
 ---
 
 # Blind to the Obvious

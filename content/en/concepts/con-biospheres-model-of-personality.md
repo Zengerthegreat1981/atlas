@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public pages: Angyal's coining of biosphere, the autonomy and homonomy trends, and the 1941 book (Wikipedia, Encyclopedia.com, Springer entry)."
+- "Not confirmed: the Hall and Lindzey review, the 1941 publisher (sources differ), and the Arabic textbook account."
 ---
 
 # Biospheres Model of Personality
@@ -40,6 +42,6 @@ Angyal's concepts are hard to define operationally, so the theory generated litt
 ## Sources
 
 - Angyal, A. (1941). Foundations for a Science of Personality. Commonwealth Fund.
-- Angyal, A. (1965). Neurosis and Treatment: A Holistic Theory. John Wiley and Sons.
+- Angyal, A. (1965). Neurosis and Treatment: A Holistic Theory (E. Hanfmann and R. M. Jones, Eds.). John Wiley and Sons.
 - Hall, C. S., and Lindzey, G. Theories of Personality. John Wiley and Sons.
 - Source book for this term: نظريات الشخصية زياد أمين بركات مكتبة رف 404, p. 739.

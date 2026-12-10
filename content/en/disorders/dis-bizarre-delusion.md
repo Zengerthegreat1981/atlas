@@ -16,12 +16,12 @@ related:
 - id: "con-delusion-of-mind-being-read", title: "Delusion of Mind Being Read", type: "مفهوم"
 - id: "con-delusional-memory", title: "Delusional Memory", type: "مفهوم"
 gaps:
-- "Reliability of the bizarre label was recalled from general knowledge and not verified in a source page."
+- "Confirmed from Psychiatric Times (fetched) that DSM-5 removed the special weight of bizarre delusions in schizophrenia Criterion A, and from search summaries of APA Psychiatric News that delusional disorder keeps a bizarre-content specifier and that poor reliability of the bizarre label was part of the rationale (the APA pages returned 403 on fetch). The textbook examples, the APA Dictionary and Kaplan and Sadock entries and the Arabic source were not checked."
 ---
 
 # Bizarre Delusion
 
-A bizarre delusion is a fixed false belief that is clearly implausible and not understandable within the person's culture, for example a belief that internal organs have been removed without any scar. The term is used in psychiatry to describe one kind of delusion. DSM-5-TR retains the concept as a specifier in discussing delusional disorder and schizophrenia.
+A bizarre delusion is a fixed false belief that is clearly implausible and not understandable within the person's culture, for example a belief that internal organs have been removed without any scar. The term is used in psychiatry to describe one kind of delusion. DSM-5 and DSM-5-TR retain a bizarre-content specifier for delusional disorder, but they no longer give bizarre delusions special weight in the diagnostic criteria for schizophrenia.
 
 ## Concept
 

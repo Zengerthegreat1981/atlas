@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Blindism"
 edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from Wikipedia (fetched): blindisms are stereotyped movements such as rocking, eye pressing and repetitive hand movements in mainly congenitally blind children, they resemble autistic stereotypies, causes are not well understood and the leading theories lacked empirical support as of 2021. The Fraiberg 1977 Basic Books record was confirmed in a library catalogue."
+- "Not confirmed: Fraiberg's own treatment of these behaviours, the Warren and Lowenfeld references, the claim that the term is outdated or stigmatizing, and the Arabic dictionary entry."
 ---
 
 # Blindism
