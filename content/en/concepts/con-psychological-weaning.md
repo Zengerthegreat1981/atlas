@@ -13,32 +13,32 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "thk-bowlby", title: "John Bowlby", type: "مفكر"
 gaps:
-- "Originator and exact definition in the source dictionary were not confirmed."
-- "No source page was opened for this entry."
+- "The Arabic dictionary's own wording was not seen; the entry follows the psychoanalytic account of weaning in an Encyclopedia.com entry."
+- "Bowlby and the APA dictionary were not opened for this entry."
 ---
 
 # Psychological Weaning
 
-Psychological weaning is the gradual emotional separation of a person, usually a child or young adult, from dependence on a parent or caregiver, so that he or she can function independently. The term borrows from the physical weaning of an infant from the breast. It matters in developmental and family psychiatry because difficulty with this separation is linked to problems in adolescence and early adulthood.
+In psychoanalytic usage, weaning is more than the physical end of breastfeeding. It is the gradual interruption of the bodily bond between mother and infant, understood as a developmental crisis that leaves a lasting psychic trace. An earlier version of this entry treated the term as the later emotional separation of a young person from parents; that broader sense is a looser extension and is not the main meaning found in the reference source consulted.
 
 ## Origins
 
-Ideas about separation from parents appear in psychoanalytic writing on development, in attachment research and in family systems approaches. The term used in this entry appears in an Arabic dictionary of modern psychology and education terms, which classes it in a psychiatric context. Who first used the exact phrase is not established here.
+The idea belongs to psychoanalysis. Freud saw weaning as potentially traumatic and as a point at which longing for the mother appears. Klein linked it to the depressive position that accompanies the loss of the breast. Lacan described it as a crisis of separation leaving a permanent mark on the psyche, while also stressing its constructive side, since the image of nourishment later supports family and social life. Dolto described it as a kind of oral castration, and Golse emphasised the ambivalence felt by both mother and infant.
 
 ## Core Idea
 
-Weaning in this sense is not a single event but a process of loosening ties of dependency while keeping affection and connection. It involves growing autonomy in making decisions, managing emotions and taking responsibility. Parents may help or hinder it. Overprotection can delay independence, while abrupt or hostile rejection can leave the young person insecure.
+Weaning typically begins in the second half of the first year, when the infant loses interest in feeding and starts to seek autonomy. How it goes depends partly on the mother's responsiveness. Successful weaning is described as one in which mother and baby both accept the end of body-to-body contact, communicate through words and gestures, and manage the mixed loving and aggressive feelings that arise. The aim is for the child to gain distance without losing the sense of a secure relationship.
 
 ## Clinical Relevance
 
-Clinicians look at unresolved dependency when they see school refusal, separation anxiety, prolonged reliance on parents, or conflict around leaving home. Family work can help each member adjust expectations and roles. Therapy with young adults may focus on building a stable sense of self and tolerating the anxiety of independence.
+Analytic writers link difficult weaning to later problems. Weaning that comes very late can make separation and individuation harder, and the effects of weaning that comes too early vary. Severe disruptions, such as weaning after abandonment, have been tied in some accounts to anorexia, addiction or psychogenic mutism. The term has also been extended by some analysts to describe other separations, such as the end of an analysis or the withdrawal of a treatment.
 
 ## Criticism
 
-Views about how much separation is desirable vary across cultures. In many societies close interdependence between generations is valued, so a Western ideal of early independence may not apply. The term is also not standard in major diagnostic systems.
+These claims come from clinical theory and case reasoning, not from controlled studies, and the strength of the links to later disorders is uncertain. Cultural practices around feeding and separation differ widely, so no single pattern of weaning can be called normal. The phrase psychological weaning itself is not a standard diagnostic or research term.
 
 ## Sources
 
+- Encyclopedia.com. Weaning (entry on weaning in psychoanalytic dictionaries).
 - Bowlby, J. (1988). A Secure Base. Routledge.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 255.

@@ -14,7 +14,7 @@ related:
 - id: "con-time-consciousness", title: "Time-Consciousness: The Present That Holds Past and Future", type: "مفهوم"
 gaps:
 - "Which sub-meaning the source dictionary intends was not confirmed."
-- "No source page was opened for this entry."
+- "A web search found the term used for a person's subjective representation of clock time (time perception, time perspective and related areas), consistent with this entry; the cited sources themselves were not opened."
 ---
 
 # Psychological Time

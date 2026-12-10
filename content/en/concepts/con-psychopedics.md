@@ -14,12 +14,12 @@ related:
 - id: "con-adolescent-depression", title: "Adolescent Depression", type: "مفهوم"
 gaps:
 - "Etymology, originator and exact meaning were not confirmed."
-- "No source page was opened for this entry."
+- "A web search found no English dictionary entry; the closest match is the Central European (Czech) term psychopedie for special education of people with intellectual disability, which differs from the meaning given here."
 ---
 
 # Psychopedics
 
-Psychopedics is a rare term for the psychological treatment and education of children with emotional or behavioral difficulties. In the Arabic dictionary used here it is rendered as psychotherapy for children. It matters mainly as a historical label for early child-focused clinical work, which has since been absorbed into child psychology, child psychiatry and special education.
+Psychopedics is a rare term, not confirmed in standard English sources, for the psychological treatment and education of children with emotional or behavioral difficulties. In the Arabic dictionary used here it is rendered as psychotherapy for children. It matters mainly as a historical label for early child-focused clinical work, which has since been absorbed into child psychology, child psychiatry and special education.
 
 ## Origins
 

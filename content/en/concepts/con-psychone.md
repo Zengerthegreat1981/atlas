@@ -13,12 +13,12 @@ related:
 - id: "con-psychological-atomism", title: "Psychological Atomism", type: "مفهوم"
 gaps:
 - "Origin, author and precise definition were not confirmed; the description is generic."
-- "No source page was opened for this entry."
+- "A web search found no source defining this term; it is non-standard or its origin is unconfirmed."
 ---
 
 # Psychone
 
-Psychone is a rare and mostly historical term for a hypothetical basic unit of mental activity, an elementary element of psychological processes analogous to an atom or a neuron in other sciences. It appears in some specialised dictionaries as a name for the smallest unit that could be assumed in explaining the mind. It matters mainly as an example of attempts to build psychology on elementary units.
+Psychone is a term, not confirmed in any source found, for a hypothetical basic unit of mental activity, an elementary element of psychological processes analogous to an atom or a neuron in other sciences. It appears in some specialised dictionaries as a name for the smallest unit that could be assumed in explaining the mind. It matters mainly as an example of attempts to build psychology on elementary units.
 
 ## Origins
 

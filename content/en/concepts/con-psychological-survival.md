@@ -14,7 +14,7 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
 - "The origin of the exact term and its definition in the source book were not confirmed."
-- "No source page was opened for this entry."
+- "A web search found no standard definition of this exact term; the closest established concept is resilience."
 ---
 
 # Psychological Survival
@@ -35,7 +35,7 @@ Clinicians working with trauma survivors, refugees and people with serious illne
 
 ## Criticism
 
-The expression is not a technical term with an agreed definition. Stress on survival can overlook the lasting harm done to those who survive, and the word survivor can be rejected by people who do not wish to be defined by what happened. Distinctions from resilience and adjustment are not always clear.
+The expression is not a technical term in the sources checked with an agreed definition. Stress on survival can overlook the lasting harm done to those who survive, and the word survivor can be rejected by people who do not wish to be defined by what happened. Distinctions from resilience and adjustment are not always clear.
 
 ## Sources
 

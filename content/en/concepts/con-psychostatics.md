@@ -14,12 +14,12 @@ related:
 - id: "con-psychonomy", title: "Psychonomy", type: "مفهوم"
 gaps:
 - "Origin and exact definition were not confirmed; the account is generic."
-- "No source page was opened for this entry."
+- "Merriam-Webster (via search snippet) lists the word as the study of the conditions of mental processes; the structure-versus-process framing here is unconfirmed."
 ---
 
 # Psychostatics
 
-Psychostatics is a rare older term for the part of psychology that studies the structure or composition of the mind at rest, meaning its stable elements and organization, as opposed to its change over time. In the Arabic dictionary used here it is rendered as the study of psychological structure. It matters mainly as one half of a classical pair, with psychodynamics as the other.
+Psychostatics is a rare older term. Merriam-Webster lists it as the study of the conditions of mental processes; this entry reads it as the part of psychology that studies the structure of the mind at rest, as opposed to its change over time. In the Arabic dictionary used here it is rendered as the study of psychological structure. It matters mainly as one half of a classical pair, with psychodynamics as the other.
 
 ## Origins
 

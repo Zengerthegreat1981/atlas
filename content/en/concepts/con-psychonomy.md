@@ -13,8 +13,8 @@ related:
 - id: "con-psychological-atomism", title: "Psychological Atomism", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "First use of the term and exact definition in the source dictionary were not confirmed."
-- "No source page was opened for this entry."
+- "The first author of the word and the nineteenth-century usage were not confirmed."
+- "Wikipedia and a dictionary-derived entry confirm the Greek roots and the society's name; the form psychonomics is the standard one."
 ---
 
 # Psychonomy
@@ -23,7 +23,7 @@ Psychonomy is an older term for the study of the laws of mental activity, the pr
 
 ## Origins
 
-The word combines the Greek root for mind with the ending for law, in the pattern of terms such as astronomy and economy. Nineteenth-century writers used it for the systematic study of mental laws, as distinct from descriptive accounts of the mind. The exact first author is not established here. The Psychonomic Society, founded in the twentieth century, adopted a name built on the same root.
+The word combines the Greek roots for mind and law, in the pattern of terms such as astronomy and economy. The standard modern form is psychonomics, defined as the science of the laws of the mind. The exact first author is not established here. The Psychonomic Society, founded by experimental psychologists in Chicago around 1959-1960, took its name from psychonomics.
 
 ## Core Idea
 
@@ -41,4 +41,5 @@ Critics of the lawful view argue that mental life varies by person, culture and 
 
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Hothersall, D. History of Psychology. McGraw-Hill.
+- Psychonomic Society. Wikipedia (name derived from psychonomics, society founded in Chicago, 1959-1960).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 406.

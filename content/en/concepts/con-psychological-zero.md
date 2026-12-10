@@ -14,12 +14,12 @@ related:
 - id: "con-ordinal-scale", title: "Ordinal Scale", type: "مفهوم"
 gaps:
 - "The exact meaning given in the source dictionary was not confirmed."
-- "No source page was opened for this entry."
+- "A web search found no source defining this exact term; the entry is a generic description and may be non-standard."
 ---
 
 # Psychological Zero
 
-Psychological zero is a term in older psychological dictionaries for a neutral or null point on a subjective scale, where a sensation, feeling or judgment is neither positive nor negative or is absent. It is used when discussing how experience is placed on a continuum. The idea matters mainly for questions of measurement, because the nature of a scale's zero point determines what comparisons are meaningful.
+Psychological zero is described in one English-Arabic psychology dictionary as a neutral or null point on a subjective scale, where a sensation, feeling or judgment is neither positive nor negative or is absent. It is used when discussing how experience is placed on a continuum. The idea matters mainly for questions of measurement, because the nature of a scale's zero point determines what comparisons are meaningful.
 
 ## Origins
 

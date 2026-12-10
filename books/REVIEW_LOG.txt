@@ -128,3 +128,13 @@ dis-pseudoparanoia: kept-unverified
 con-psychogeriatrics: corrected
 con-psychological-age: corrected
 con-psychological-climate: corrected
+con-psychological-survival: kept-unverified
+con-psychological-time: kept-unverified
+con-psychological-weaning: rewritten
+con-psychological-zero: kept-unverified
+con-psychone: kept-unverified
+con-psychonomy: corrected
+con-psychopathic-constitution: corrected
+con-psychopedics: kept-unverified
+con-psychosis-triangle: kept-unverified
+con-psychostatics: corrected

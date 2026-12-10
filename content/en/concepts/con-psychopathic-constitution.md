@@ -13,8 +13,8 @@ related:
 - id: "con-psychotic-spectrum", title: "Psychotic Spectrum Disorders", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "Originator and exact historical scope were not confirmed."
-- "No source page was opened for this entry."
+- "The exact phrase was not found in public sources; the account follows Koch's related concept of psychopathic inferiority."
+- "Koch's 1888 and 1891-1893 dates were checked against a biographical article."
 ---
 
 # Psychopathic Constitution
@@ -23,7 +23,7 @@ Psychopathic constitution is an older psychiatric term for an inborn or deeply r
 
 ## Origins
 
-Continental European psychiatry in the late nineteenth and early twentieth centuries described psychopathic personalities, constitutional inferiority and related conditions. These labels covered a wide range of enduring character problems and were used inconsistently. The entry here comes from an English-Arabic psychology dictionary. Its specific originator is not established in this entry.
+Continental European psychiatry in the late nineteenth and early twentieth centuries described psychopathic personalities, constitutional inferiority and related conditions. These labels covered a wide range of enduring character problems and were used inconsistently. The German psychiatrist Julius Koch introduced the related idea of psychopathic inferiority in 1888 and expanded it in a three-part work in 1891-1893, attributing it to a congenital defect of the brain's constitution and arguing for diminished responsibility. Kurt Schneider later recast some of these conditions as abnormal personalities. The exact phrase used here comes from an English-Arabic psychology dictionary.
 
 ## Core Idea
 
@@ -39,6 +39,7 @@ The term was criticised for being vague, circular and open to moral judgment, si
 
 ## Sources
 
+- Julius Ludwig August Koch. Wikipedia (psychopathic inferiority, 1888; 1891-1893).
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Publishing.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 111.

@@ -14,7 +14,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The origin and exact content of the triangle in the source file were not confirmed; the description is generic."
-- "No source page was opened for this entry."
+- "A web search found no model called the psychosis triangle in public literature; it is non-standard or its origin is unconfirmed."
 ---
 
 # Psychosis Triangle
