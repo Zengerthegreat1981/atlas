@@ -13,7 +13,7 @@ related:
 - id: "con-stigma-of-mental-illness", title: "Stigma of Mental Illness", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 gaps:
-- "The origin of the phrase is not confirmed here, so it is not attributed to any one author."
+- "Sources differ on who first coined the phrase; Bliss and the mythopoetic movement are often credited, and Kupers is credited with the academic definition."
 - "The page does not survey the empirical literature on masculine norms and health outcomes in detail."
 ---
 
@@ -23,7 +23,7 @@ Toxic masculinity is a contested term for a set of culturally promoted male norm
 
 ## Origins
 
-The phrase came into use in the late twentieth century in discussions of men's roles and mental health, and spread widely in public discourse afterwards. Its exact source is unclear. It builds on a longer academic tradition studying masculinities and gender roles, including work on hegemonic masculinity, which describes the culturally dominant ideal of manhood in a given setting.
+The phrase emerged in the mythopoetic men's movement of the 1980s and 1990s, where Shepherd Bliss is often credited with using it, and it spread widely in public discourse afterwards. The psychiatrist Terry Kupers later gave it an academic definition, describing socially regressive male traits that foster domination, and applied it in a 2005 paper on prisons. Sources differ on exactly who coined it. It builds on a longer academic tradition studying masculinities and gender roles, including work on hegemonic masculinity, which describes the culturally dominant ideal of manhood in a given setting.
 
 ## Core Idea
 

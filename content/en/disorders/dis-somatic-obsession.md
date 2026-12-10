@@ -15,13 +15,13 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-monosymptomatic-hysteria", title: "Monosymptomatic Hysteria", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin of the term and who first used it were not confirmed."
+- "The origin of the term and who first used it were not confirmed; a search of public medical references (for example the MSD Manual page on somatic symptom disorder) found no entry under this name."
 - "Its boundary with hypochondriasis in older texts was not checked."
 ---
 
 # Somatic Obsession
 
-Somatic obsession refers to persistent, intrusive preoccupation with the body, its sensations or a feared illness, experienced as repetitive thoughts that the person finds hard to dismiss. The term is used in dictionaries of psychology and in older psychiatric writing, and it overlaps with obsessive-compulsive disorder, illness anxiety and body dysmorphic disorder. It is not an independent diagnosis in current manuals.
+Somatic obsession refers to persistent, intrusive preoccupation with the body, its sensations or a feared illness, experienced as repetitive thoughts that the person finds hard to dismiss. It is not a standard term in current psychiatric manuals or in the reference pages checked, and it appears to be a descriptive label that overlaps with obsessive-compulsive disorder, illness anxiety and body dysmorphic disorder. It is not an independent diagnosis in current manuals.
 
 ## Concept
 

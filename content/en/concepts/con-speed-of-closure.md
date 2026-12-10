@@ -19,11 +19,11 @@ gaps:
 
 # Speed of Closure
 
-Speed of closure is the ability to quickly combine scattered or incomplete visual information into a meaningful whole, such as recognizing a familiar object from fragments or a degraded picture. In factor-analytic studies of cognitive abilities it is treated as a perceptual ability distinct from verbal and reasoning abilities. It is discussed in a psychometrics textbook among the named factors.
+Speed of closure is the ability to quickly combine scattered or incomplete visual information into a meaningful whole, such as recognizing a familiar object from fragments or a degraded picture. In factor-analytic studies of cognitive abilities it is treated as a perceptual ability distinct from verbal and reasoning abilities. In the Cattell-Horn-Carroll (CHC) classification it is listed as closure speed under visual processing (Gv), defined as quickly combining disconnected, vague or partly obscured visual stimuli into a meaningful whole without knowing the pattern in advance. It is discussed in a psychometrics textbook among the named factors.
 
 ## Origins
 
-Factor-analytic studies in the early to mid twentieth century identified perceptual factors related to closure, and Louis Thurstone's work on perceptual abilities used tasks with hidden or incomplete figures. Later reference works, including Ekstrom's kit of factor-referenced tests, define closure factors and provide tests. The precise origin of the name speed of closure was not confirmed here.
+Factor-analytic studies in the early to mid twentieth century identified perceptual factors related to closure, and Louis Thurstone's work on perceptual abilities used tasks with hidden or incomplete figures. Later reference works, including Ekstrom's kit of factor-referenced tests, define closure factors and provide tests. Factor-analytic work published in Psychometrika in 1952 labelled a first closure factor as speed of closure and a second as flexibility of closure. The precise first use of the name was not confirmed here.
 
 ## Core Idea
 

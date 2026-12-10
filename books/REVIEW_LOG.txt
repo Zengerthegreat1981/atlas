@@ -148,3 +148,13 @@ dis-sexual-relationship-disorder: corrected
 con-shut-in-personality: corrected
 con-small-t-trauma: corrected
 con-social-therapist: kept-unverified
+con-solomons-theory-of-reflective-thinking: kept-unverified
+dis-somatic-obsession: kept-unverified
+con-speed-of-closure: corrected
+con-stimulus-complexity: verified
+con-supplementary-play: kept-unverified
+con-suspected-awareness: verified
+con-symptom-tradition: kept-unverified
+con-thematic-formulation: kept-unverified
+con-toxic-masculinity: corrected
+con-tree-of-addictions: kept-unverified
