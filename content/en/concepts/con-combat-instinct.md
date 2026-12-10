@@ -13,7 +13,8 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 - id: "thk-abandura", title: "Albert Bandura", type: "مفكر"
-gaps: []
+gaps:
+- "McDougall (1908) and the instinct-emotion pairing of pugnacity with anger were confirmed from public summaries; Dollard et al. (1939), Bandura (1973) and the Arabic source-book citation were not checked."
 ---
 
 # Combat Instinct

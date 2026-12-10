@@ -13,7 +13,8 @@ related:
 - id: "con-anger-control-in", title: "Anger Control-In", type: "مفهوم"
 - id: "con-anger-expression-in", title: "Anger Expression-In", type: "مفهوم"
 - id: "con-anger-expression-out", title: "Anger Expression-Out", type: "مفهوم"
-gaps: []
+gaps:
+- "Spielberger et al. (1983) was confirmed in a publisher record; Novaco (1975) and Nhat Hanh (2001) were not opened, 'cold anger' is confirmed only as an informal term, and the Arabic source-book citation was not checked."
 ---
 
 # Cold Anger

@@ -13,7 +13,8 @@ related:
 - id: "con-collective-unconscious", title: "The Collective Unconscious", type: "مفهوم"
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
-gaps: []
+gaps:
+- "The publisher of McDougall (1920) and the existence of Allport's group-fallacy critique (1924) were confirmed; Le Bon, Durkheim (1898 essay, Revue de Metaphysique et de Morale, May 1898) were confirmed in part from secondary sources; the Arabic source-book citation was not checked."
 ---
 
 # Collective Mind
@@ -39,7 +40,7 @@ The term is useful in describing shared beliefs, norms and moods, and in discuss
 ## Sources
 
 - Le Bon, G. (1895/1896). The Crowd: A Study of the Popular Mind. T. Fisher Unwin.
-- McDougall, W. (1920). The Group Mind. Cambridge University Press.
+- McDougall, W. (1920). The Group Mind. Cambridge University Press (US edition: G. P. Putnam's Sons).
 - Durkheim, E. (1898). Representations individuelles et representations collectives. Revue de Metaphysique et de Morale, 6, 273-302.
 - Allport, F. H. (1924). Social Psychology. Houghton Mifflin.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 29.

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "con-fear", title: "Fear", type: "مفهوم"
-gaps: []
+gaps:
+- "Freud's 1895 anxiety-neurosis paper (Standard Edition vol. 3) and the Trussell 2011 reference were confirmed; the WHO handbook entry and the Arabic dictionary rendering and citation were not checked."
 ---
 
 # Coitus Interruptus
@@ -37,7 +38,7 @@ Studies of couples report that the method can involve anxiety about accidental p
 
 ## Sources
 
-- Freud, S. (1895). On the grounds for detaching a particular syndrome from neurasthenia under the description anxiety neurosis. In The Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 3. Hogarth Press.
+- Freud, S. (1895). On the grounds for detaching a particular syndrome from neurasthenia under the description anxiety neurosis. In The Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 3, pp. 85-115. Hogarth Press.
 - Trussell, J. (2011). Contraceptive failure in the United States. Contraception, 83(5), 397-404.
 - World Health Organization. (2018). Family Planning: A Global Handbook for Providers. WHO and Johns Hopkins Center for Communication Programs.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 29.

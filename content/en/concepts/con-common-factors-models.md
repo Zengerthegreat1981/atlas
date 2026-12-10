@@ -13,7 +13,8 @@ related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "Rosenzweig (1936), the dodo bird image, Frank (1961), Luborsky (1975) and Lambert's 1992 estimates were confirmed from public summaries; the page numbers of Rosenzweig, Wampold's 2001 contextual model and the Arabic source-book citation were not confirmed."
 ---
 
 # Common Factors Models

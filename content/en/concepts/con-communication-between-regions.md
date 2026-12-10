@@ -13,7 +13,7 @@ related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "con-cognitive-structure", title: "Cognitive Structure", type: "مفهوم"
 gaps:
-- "The exact formulation of 'communication between regions' in the source book was not confirmed; the attribution to Lewin's topological psychology is the likeliest reading and should be checked."
+- "The exact formulation of 'communication between regions' in the source book was not confirmed; Lewin's 1935 and 1936 books and his region-and-boundary picture of the person were confirmed from public sources, but the specific wording and the Arabic citation were not checked."
 ---
 
 # Communication Between Regions

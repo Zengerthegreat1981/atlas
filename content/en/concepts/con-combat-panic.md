@@ -13,7 +13,8 @@ related:
 - id: "con-fear", title: "Fear", type: "مفهوم"
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
-gaps: []
+gaps:
+- "Grinker and Spiegel (1945), Jones and Wessely (2005), the shell shock and combat exhaustion terms and the proximity-immediacy-expectancy principles were confirmed from public sources; Marshall (1947) and the Arabic source-book citation were not checked."
 ---
 
 # Combat Panic

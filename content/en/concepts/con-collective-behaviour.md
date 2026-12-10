@@ -13,7 +13,8 @@ related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "con-in-group", title: "In-group", type: "مفهوم"
 - id: "con-collective-unconscious", title: "The Collective Unconscious", type: "مفهوم"
-gaps: []
+gaps:
+- "The history, Blumer 1939 chapter, Turner and Killian 1957, and Smelser 1962 were confirmed against public summaries; Reicher 2001 and the Arabic source-book citation were not checked."
 ---
 
 # Collective Behaviour
@@ -22,7 +23,7 @@ Collective behaviour is the study of relatively spontaneous, unstructured and sh
 
 ## Origins
 
-Early writers on crowds, such as Gustave Le Bon in the late nineteenth century, argued that people in crowds lose individual judgment. The sociological tradition developed in the United States, where Robert Park and Herbert Blumer defined collective behavior as a field in the 1920s and 1930s. Neil Smelser's 1962 theory of collective behavior proposed a value-added sequence of conditions, including structural conduciveness, strain, a generalized belief, precipitating factors, mobilization and social control.
+Early writers on crowds, such as Gustave Le Bon in the late nineteenth century, argued that people in crowds lose individual judgment. The sociological tradition developed in the United States, where the term was used by Franklin Giddings in 1908 and developed by Robert Park and Ernest Burgess and later by Herbert Blumer, whose 1939 chapter set out crowd, public, mass and social movement as its main forms. Neil Smelser's 1962 theory of collective behavior proposed a value-added sequence of conditions, including structural conduciveness, strain, a generalized belief, precipitating factors, mobilization and social control.
 
 ## Forms
 

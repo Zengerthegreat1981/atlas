@@ -14,7 +14,8 @@ related:
 - id: "con-catastrophic-thinking", title: "Catastrophic Thinking", type: "مفهوم"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "Burns (1980) popularizing Beck's ideas and the list of distortions were confirmed from public sources; Beck (1976), Resick et al. (2017) and the Arabic source-book citation were not checked."
 ---
 
 # Common Thinking Errors

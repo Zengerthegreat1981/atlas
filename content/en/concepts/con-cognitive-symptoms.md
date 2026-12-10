@@ -13,7 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-cognitive-slowness", title: "Cognitive Slowness", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "The three journal references (Green 2000, Kahn and Keefe 2013, Wykes 2011) were confirmed in PubMed and publisher records, and the general description matches public summaries of cognition in schizophrenia; the Arabic source-book citation was not checked."
 ---
 
 # Cognitive Symptoms
