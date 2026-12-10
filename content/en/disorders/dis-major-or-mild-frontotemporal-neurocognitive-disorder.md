@@ -16,7 +16,7 @@ related:
 - id: "dis-dementia-in-hiv-disease", title: "Dementia in HIV Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Specific genes and age ranges were stated from general knowledge."
-- "No source page was opened."
+- "Onset age, the MAPT, GRN and C9orf72 genes, variant features and imaging were confirmed on Wikipedia, and the Rascovsky et al. citation was confirmed from its record; the DSM-5 criteria wording and the Arabic edition page were not opened."
 ---
 
 # Major or Mild Frontotemporal Neurocognitive Disorder

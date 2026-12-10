@@ -14,6 +14,7 @@ related:
 - id: "con-antidepressants-ssri", title: "Serotonin Reuptake Inhibitors", type: "مفهوم"
 gaps:
 - "Dosing is described in principle only; specific regimens must be taken from current product information and guidelines."
+- "The pharmacokinetic definition (dose rate matching elimination, clearance, loading dose) was confirmed on Wikipedia; the psychiatric guidance statements, listed textbooks and the Arabic reference page were not opened."
 ---
 
 # Maintenance Dose

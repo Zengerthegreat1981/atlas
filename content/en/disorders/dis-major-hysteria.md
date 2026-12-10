@@ -16,7 +16,7 @@ related:
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Historical details were stated from general knowledge."
-- "No source page was opened."
+- "The Salpêtrière work, the major and minor hysteria distinction and Bernheim's suggestion critique were checked on Wikipedia and search results; Freud's 1885 visit was seen in a search summary, and the DSM-5-TR and ICD-11 equivalents and listed books were not opened."
 ---
 
 # Major Hysteria

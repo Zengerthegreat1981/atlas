@@ -14,7 +14,7 @@ related:
 - id: "con-interview", title: "Interview: The Conversation as a Method of Knowing", type: "مفهوم"
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 gaps:
-- "Detection methods are listed in general terms and no specific instrument is evaluated."
+- "DSM-5 malingering indicators and the factitious disorder contrast were confirmed from a secondary source; the Rogers volume and the Arabic source page were not opened, and detection methods are listed in general terms."
 ---
 
 # Malingerer

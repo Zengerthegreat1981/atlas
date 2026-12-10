@@ -13,7 +13,7 @@ related:
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 - id: "con-interview", title: "Interview: The Conversation as a Method of Knowing", type: "مفهوم"
 gaps:
-- "The field is described in outline; no specific studies are cited."
+- "The wartime origin was confirmed from secondary accounts; the cited textbooks and the Arabic dictionary page were not opened, and no specific studies are cited."
 ---
 
 # Man-Machine System

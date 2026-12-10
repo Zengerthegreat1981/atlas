@@ -16,7 +16,7 @@ related:
 - id: "con-catastrophic-thinking", title: "Catastrophic Thinking", type: "مفهوم"
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
 gaps:
-- "The cognitive model is described in general terms and treatment outcome research is not reviewed."
+- "The 1960s origin, the 1976 book and the levels of thought were confirmed from secondary sources; the Arabic source page was not checked, and the cognitive model is described in general terms without treatment outcome research."
 ---
 
 # Maladaptive Thoughts

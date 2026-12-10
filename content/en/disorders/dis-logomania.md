@@ -16,7 +16,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The coinage of the term was not confirmed."
-- "No source page was opened."
+- "Dictionary definitions (Vocabulary.com) of logomania as pathologically excessive talking and a synonym of logorrhea were confirmed; the DSM-5-TR, APA Dictionary and Kaplan and Sadock entries and the Arabic dictionary page were not opened."
 ---
 
 # Logomania

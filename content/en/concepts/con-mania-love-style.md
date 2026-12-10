@@ -14,7 +14,7 @@ related:
 - id: "con-attachment-anxiety", title: "Attachment Anxiety", type: "مفهوم"
 - id: "con-attachment-love", title: "Attachment Love", type: "مفهوم"
 gaps:
-- "The typology is described from general knowledge of Lee's work; later scales are mentioned only briefly."
+- "The eros-plus-ludus composition of mania, the 1973 date and the Hendrick scale were confirmed from a secondary source; Lee's book itself and the Hendrick 1986 article were not opened, and the Arabic source page was not checked."
 ---
 
 # Mania Love Style
@@ -23,7 +23,7 @@ Mania is one of the styles of love in the typology proposed by the sociologist J
 
 ## Origins
 
-Lee analysed interviews and a card-sorting study and described his results in the book The Colors of Love in 1973. He proposed three primary styles, eros, ludus and storge, and three secondary styles formed by combining them, namely mania, pragma and agape. Mania is described as a mixture of eros and storge, the passionate and the companionate styles, in a form that is anxious and unstable.
+Lee analysed interviews and a card-sorting study and described his results in the book The Colors of Love in 1973. He proposed three primary styles, eros, ludus and storge, and three secondary styles formed by combining them, namely mania, pragma and agape. Mania is described as a mixture of eros and ludus, the passionate and the game-playing styles, in a form that is anxious and unstable.
 
 ## Core Features
 

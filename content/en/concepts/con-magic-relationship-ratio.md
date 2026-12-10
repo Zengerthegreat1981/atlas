@@ -15,6 +15,7 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
 - "The ratio is described from the published description of Gottman's research; later replications and criticisms are only noted briefly."
+- "The five-to-one ratio during conflict and the one-to-one warning level were confirmed on a Gottman Institute page; the Gottman and Levenson 1992 paper and the book were not opened, and the Arabic book page is uncheckable."
 ---
 
 # Magic Relationship Ratio

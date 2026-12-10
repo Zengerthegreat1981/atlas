@@ -16,7 +16,7 @@ related:
 - id: "dis-dementia-in-hiv-disease", title: "Dementia in HIV Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Statements on risk factors and biomarkers were given from general knowledge."
-- "No source page was opened."
+- "Amyloid and tau, APOE e4, early memory loss and biomarkers were confirmed on Wikipedia, and the McKhann et al. citation from its record; low education as a risk factor and the DSM-5 criteria wording were not confirmed, and the Arabic page was not opened."
 ---
 
 # Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease
@@ -46,6 +46,6 @@ The illness is progressive over years. Care focuses on diagnosis, safety, suppor
 ## Sources
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- McKhann, G. M., Knopman, D. S., Chertkow, H., et al. (2011). The diagnosis of dementia due to Alzheimer's disease: Recommendations from the National Institute on Aging and the Alzheimer's Association workgroups. Alzheimer's & Dementia, 7(3), 263-269.
+- McKhann, G. M., Knopman, D. S., Chertkow, H., et al. (2011). The diagnosis of dementia due to Alzheimer's disease: Recommendations from the National Institute on Aging and the Alzheimer's Association workgroup. Alzheimer's & Dementia, 7(3), 263-269.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - Term source in the Atlas book collection: Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية, p. 229.

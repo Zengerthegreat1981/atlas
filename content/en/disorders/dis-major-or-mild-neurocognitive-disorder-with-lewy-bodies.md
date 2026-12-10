@@ -15,7 +15,7 @@ related:
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease", title: "Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-delirium-superimposed-on-dementia", title: "Delirium Superimposed on Dementia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Exact diagnostic thresholds for core and suggestive features were not confirmed against the latest consensus criteria."
+- "Core and supportive features and the probable and possible levels were confirmed from a secondary source describing the 2017 consensus criteria; the DSM text and the Arabic source page were not checked."
 - "Biomarker details were omitted."
 ---
 

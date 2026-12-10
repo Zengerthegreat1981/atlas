@@ -15,7 +15,7 @@ related:
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease", title: "Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-huntingtons-disease", title: "Major or Mild Neurocognitive Disorder Due to Huntington's Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The relative timing rule between motor symptoms and cognitive decline was not checked against the current manual text."
+- "The one-year timing convention separating Parkinson disease dementia from Lewy body dementia was confirmed from a secondary source, but not against the current DSM text, and the Arabic source page was not checked."
 - "Prevalence and progression figures were deliberately left out because they were not confirmed."
 ---
 

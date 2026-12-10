@@ -16,7 +16,7 @@ related:
 - id: "dis-galactosemia", title: "Galactosemia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Specific percentile thresholds differ between sources and were stated generally."
-- "No source page was opened."
+- "Definition, causes, autism association and the Williams et al. citation were checked against Wikipedia, the Merck Manual reference list and the abstract; DSM-5-TR, Kaplan and Sadock and the Arabic scale page were not opened."
 ---
 
 # Macrocephaly

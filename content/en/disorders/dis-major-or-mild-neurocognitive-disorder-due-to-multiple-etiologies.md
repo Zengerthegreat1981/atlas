@@ -15,8 +15,7 @@ related:
 - id: "dis-dementia-senilis", title: "Dementia Senilis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dementia-in-hiv-disease", title: "Dementia in HIV Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Statements about autopsy findings were given from general knowledge."
-- "No source page was opened."
+- "The Schneider 2007 finding of mixed pathology in over half of dementia cases was confirmed from a search summary only; the DSM text and the Arabic source page were not checked."
 ---
 
 # Major or Mild Neurocognitive Disorder Due to Multiple Etiologies

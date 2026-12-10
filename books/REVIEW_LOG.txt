@@ -1041,3 +1041,16 @@ con-limen: corrected: definition and source list aligned with opened MeSH record
 con-magic-relationship-ratio: kept-unverified: 5:1 ratio confirmed (Gottman Institute); 1992 paper and Arabic source unopened
 con-maintenance-dose: kept-unverified: definition confirmed (Wikipedia); psychiatric statements and Arabic source unopened
 dis-major-hysteria: kept-unverified: Charcot, major/minor hysteria, Bernheim confirmed; Freud dates, DSM/ICD and Arabic source unconfirmed
+dis-major-or-mild-frontotemporal-neurocognitive-disorder: kept-unverified: genes, variants, onset, Rascovsky citation confirmed; DSM wording and Arabic source unopened
+dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease: corrected: McKhann title workgroup; biology and citation confirmed; DSM wording and Arabic source unopened
+dis-major-or-mild-neurocognitive-disorder-due-to-huntingtons-disease: kept-unverified: HTT CAG, inheritance, Ross-Tabrizi citation confirmed; DSM wording and Arabic source unopened
+dis-major-or-mild-neurocognitive-disorder-due-to-multiple-etiologies: kept-unverified: Schneider 2007 confirmed via search only (PubMed fetch-blocked); Arabic DSM page uncheckable
+dis-major-or-mild-neurocognitive-disorder-due-to-parkinsons-disease: kept-unverified: general claims and 1-year rule confirmed via Wikipedia; DSM text blocked; Arabic source uncheckable
+dis-major-or-mild-neurocognitive-disorder-with-lewy-bodies: kept-unverified: core/supportive features confirmed via Wikipedia; DSM text fetch-blocked; Arabic source uncheckable
+dis-major-or-mild-vascular-neurocognitive-disorder: kept-unverified: VASCOG citation and criteria confirmed from PMC; Arabic source uncheckable
+con-maladaptive-behavior: kept-unverified: Kazdin 2001 confirmed via library records, APA dictionary and Barlow not opened; Arabic source uncheckable
+con-maladaptive-thoughts: kept-unverified: Beck 1960s origin and 1976/1979 books confirmed via Wikipedia/search; Arabic source uncheckable
+con-maladjustment: kept-unverified: general meaning confirmed via reference sources; Lazarus and APA entry not opened; Arabic source uncheckable
+con-malingerer: corrected-none; kept-unverified: DSM malingering indicators confirmed via JAAPL; Arabic source uncheckable
+con-man-machine-system: kept-unverified: WWII origin confirmed via secondary accounts (Chapanis fetch blocked); Arabic source uncheckable
+con-mania-love-style: corrected: mania is eros+ludus not eros+storge (Wikipedia colour wheel theory); Arabic source uncheckable

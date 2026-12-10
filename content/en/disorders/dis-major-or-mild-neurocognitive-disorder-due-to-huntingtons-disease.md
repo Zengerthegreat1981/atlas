@@ -16,7 +16,7 @@ related:
 - id: "dis-dementia-in-hiv-disease", title: "Dementia in HIV Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Statements about gene, inheritance and progression were given from general knowledge."
-- "No source page was opened."
+- "The CAG expansion in HTT, autosomal dominant inheritance, repeat length and onset, psychiatric features, suicide risk and the Ross and Tabrizi citation were confirmed from public pages; the DSM-5 criteria wording, caudate imaging detail and the Arabic page were not opened."
 ---
 
 # Major or Mild Neurocognitive Disorder Due to Huntington's Disease

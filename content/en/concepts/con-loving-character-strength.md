@@ -17,6 +17,7 @@ related:
 - id: "con-love", title: "Love", type: "مفهوم"
 gaps:
 - "The classification is summarised from general knowledge of the Values in Action work; measurement results are not reviewed."
+- "Love under the virtue of humanity, 24 strengths and 6 virtues, and the 2004 handbook were confirmed from public pages; the Authentic Happiness (2002) presentation and the Arabic edition page were not confirmed."
 ---
 
 # Loving (Character Strength)

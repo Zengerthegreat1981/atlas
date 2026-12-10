@@ -15,7 +15,7 @@ related:
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease", title: "Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-multiple-etiologies", title: "Major or Mild Neurocognitive Disorder Due to Multiple Etiologies", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Specific imaging criteria and the temporal relationship rules were not confirmed."
+- "The VASCOG 2014 citation and its temporal and imaging criteria were confirmed from the open full text; the DSM wording and the Arabic source page were not checked."
 - "Prevalence estimates were not included."
 ---
 

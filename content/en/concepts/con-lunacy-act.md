@@ -14,6 +14,7 @@ related:
 - id: "wrk-asylums", title: "Asylums: Essays on the Social Situation of Mental Patients and Other Inmates", type: "عمل"
 gaps:
 - "Provisions of individual Acts are described in outline only; consult legal histories for exact content."
+- "The 1845 Commissioners, the 1890 judicial-order requirement, the 1930 voluntary admission and the 1959 repeal were checked against Wikipedia; the claims about medical certificates, licensing and historians' views, and the Arabic textbook page, were not confirmed."
 ---
 
 # Lunacy Act
@@ -22,7 +23,7 @@ Lunacy Act is the name given to several statutes in the United Kingdom, and in o
 
 ## Background
 
-In the early nineteenth century many people with mental illness were held in private madhouses and workhouses with little oversight. Parliamentary inquiries exposed abuses and led to laws on inspection and licensing. Acts passed in 1845 set up a national body, the Commissioners in Lunacy, to inspect asylums, and required counties to provide asylums for poor patients.
+In the early nineteenth century many people with mental illness were held in private madhouses and workhouses with little oversight. Parliamentary inquiries exposed abuses and led to laws on inspection and licensing. The Lunacy Act 1845 set up a national body, the Lunacy Commission, whose members were the Commissioners in Lunacy, to inspect asylums, and the County Asylums Act 1845 helped establish a public network of county asylums.
 
 ## The 1890 Act
 

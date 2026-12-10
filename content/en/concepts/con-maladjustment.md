@@ -15,7 +15,7 @@ related:
 - id: "dis-adjustment-disorders", title: "Adjustment Disorders", type: "اضطراب/حالة إكلينيكية"
 - id: "con-maladaptive-behavior", title: "Maladaptive Behavior", type: "مفهوم"
 gaps:
-- "The term is used broadly and is not a diagnosis in current classification systems."
+- "The general meaning was confirmed from reference sources, but the APA Dictionary entry and the Lazarus book were not opened; the term is used broadly and is not a diagnosis, and the Arabic source page was not checked."
 ---
 
 # Maladjustment

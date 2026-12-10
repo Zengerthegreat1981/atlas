@@ -15,7 +15,7 @@ related:
 - id: "con-adaptive-flexibility", title: "Adaptive Flexibility", type: "مفهوم"
 - id: "con-adaptive-problem", title: "Adaptive Problem", type: "مفهوم"
 gaps:
-- "Examples are illustrative; no diagnostic criteria are cited."
+- "Examples are illustrative; no diagnostic criteria are cited. The Kazdin 2001 edition details were confirmed from library records, but the Barlow and Durand text, the APA Dictionary entry and the Arabic source page were not opened."
 ---
 
 # Maladaptive Behavior
