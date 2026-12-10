@@ -20,7 +20,7 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 - id: "con-verbal-intelligence", title: "Verbal Intelligence", type: "مفهوم"
 gaps:
-- "The authors and dates were taken from general knowledge and not verified."
+- "The Ammons and Ammons 1948 date of the test was confirmed from reference lists; the four-picture plate format and the scoring details were not confirmed for this test."
 - "Current norms and the rules for IQ estimates were not reviewed."
 - "The Arabic adaptation, if any, was not examined."
 ---

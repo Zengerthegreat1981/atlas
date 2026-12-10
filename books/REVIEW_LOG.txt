@@ -767,3 +767,23 @@ con-foreign-hull: kept-unverified: foreign hull concept confirmed only by a seco
 con-forepleasure: kept-unverified: Freud 1905 fore-pleasure/end-pleasure confirmed via secondary pages (Geyskens article teaser); primary texts and Arabic source unchecked
 con-forgetting: kept-unverified: Ebbinghaus 1885/1913 and Anderson&Hulbert 2021 confirmed (Wikipedia, Cambridge repository); other claims, Baddeley and Arabic source unchecked; gaps added
 con-forced-choice-pattern: kept-unverified: EPPS design and Brown&Maydeu-Olivares 2011 citation confirmed (Wikipedia, Kent repository search; fetch-blocked); manual year uncertain, Anastasi and Arabic source unchecked
+con-functional-curriculum: corrected: gap note; Brown 1979 citation confirmed via Wisconsin page; badge stays (Arabic source)
+con-functional-validity: kept-unverified: term not standard, no fetch support; gap added
+con-fusion-family-systems: kept-unverified: secondary overviews only (EBSCO fetched); books unopened
+con-future-anxiety: kept-unverified: Zaleski 1996 vol 21 pp165-174 via search; bib fetch failed (fetch-blocked)
+dis-galactosemia: corrected: PMC4413015 fetched confirms GALT/Duarte/screening; gap updated; badge stays
+con-games-with-rules: kept-unverified: Piaget scheme via search, fetch gave little
+con-gamma-aminobutyric-acid: kept-unverified: NCBI fetch-blocked, StatPearls via search
+dis-gatophilia: kept-unverified: ailurophilia confirmed via dictionary.com; no gatophilia entry found
+con-gebhards-theory-of-reflective-teaching: kept-unverified: no named Gebhard theory found; Gebhard-Oprandy book only; fetch limited
+dis-gelotophobia: corrected: Titze 1996 confirmed via BPS and Wikipedia fetches; lede and gaps updated
+con-frequentist-hypothesis: kept-unverified: Gigerenzer&Hoffrage 1995 and Cosmides&Tooby 1996 confirmed (library record, cep.ucsb.edu); Buss edition and Arabic source unchecked
+dis-friggatriskaidekaphobia: kept-unverified: name construction confirmed (glossophilia; worldwidewords fetch-blocked 429); DSM/Marks/APA entries and Arabic source unchecked; gaps updated
+con-frozen-grief: kept-unverified: Boss ambiguous loss, frozen grief, 1999/2000 and 2006 books confirmed (Wikipedia); ICD-11 and Arabic source unchecked
+con-frustration: kept-unverified: Dollard 1939 and revision, Berkowitz 1989 confirmed (Wikipedia; PubMed fetch cookie-blocked); APA entry and Arabic source unchecked
+con-frustration-threshold: kept-unverified: Rosenzweig 1944 chapter not found online (yorku page opened, 1941 paper only); Arabic source unchecked; gaps updated
+ins-fuchs-rorschach-test: kept-unverified: Rorschach 1921 confirmed (Wikipedia; Britannica fetch-blocked); no Fuchs/Fu-Ro variant found online
+ins-full-range-picture-vocabulary-test: kept-unverified: Ammons 1948 date confirmed via search and Wikipedia Quick Test page; four-picture format unconfirmed; gaps updated
+con-full-scale-iq: kept-unverified: Wechsler FSIQ M100 SD15 sum of scaled scores confirmed (Wikipedia, search); manuals and Arabic source unchecked
+con-function-of-the-symptom: kept-unverified: symptom-function concept seen in secondary pages (EBSCO fetched, Minuchin/Bowen only loosely); citations and Arabic source unchecked
+con-functional-age: kept-unverified: APA Dictionary definition confirmed (dictionary.apa.org); other books and Arabic source unchecked

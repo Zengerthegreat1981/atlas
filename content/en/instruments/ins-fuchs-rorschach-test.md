@@ -20,9 +20,8 @@ related:
 - id: "ins-beck-rorschach-system", title: "Beck Rorschach System", type: "أداة قياس"
 - id: "ins-cloud-picture-test", title: "Cloud Picture Test", type: "أداة قياس"
 gaps:
-- "The author, date and nature of the adaptation were not identified."
-- "Scoring and norms were not reviewed."
-- "Current use was not checked."
+- "No source describing a Fuchs or Fu-Ro Rorschach variant was found online; the author, date and nature of the adaptation were not identified."
+- "Only the general history of the Rorschach test (Hermann Rorschach, 1921) was confirmed; scoring, norms and current use were not reviewed."
 ---
 
 # Fuchs-Rorschach Test

@@ -15,6 +15,7 @@ related:
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 gaps:
 - "The term appears in dictionaries with varying wording; no single originator was established."
+- "Rosenzweig's 1944 chapter could not be located in searches; his related work on frustration tolerance in the 1930s and 1940s was seen only indirectly, and the Arabic source was not checked."
 - "No normative values for frustration tolerance are claimed."
 ---
 

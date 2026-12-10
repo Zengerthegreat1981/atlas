@@ -16,6 +16,7 @@ related:
 gaps:
 - "The term is not standard in current English-language testing manuals; the explanation is a faithful reading of the Arabic usage and may not match an exact English category."
 - "No single originator was identified."
+- "A search found no standard psychometric definition of the term; the Standards, Messick and Anastasi entries were not opened."
 ---
 
 # Functional Validity

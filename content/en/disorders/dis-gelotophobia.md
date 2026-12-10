@@ -15,13 +15,12 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-agraphobia", title: "Agraphobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The coinage and the roles of the researchers named were not confirmed."
-- "No source page was opened."
+- "Titze's 1996 description and the later questionnaire work of Ruch and Proyer were confirmed from web sources; the exact coinage wording and the cited books were not opened."
 ---
 
 # Gelotophobia
 
-Gelotophobia is the fear of being laughed at, a persistent and exaggerated expectation that others will ridicule one. The word comes from the Greek for laughter and was introduced in psychological research on humor and shame; the name is commonly associated with Michael Titze, though this attribution was not verified here. It matters as a studied dimension of social fear and as a factor in bullying, shame and social anxiety.
+Gelotophobia is the fear of being laughed at, a persistent and exaggerated expectation that others will ridicule one. The word comes from the Greek for laughter and was introduced in psychological research on humor and shame; the name is associated with the German psychotherapist Michael Titze, whose 1996 work described it. It matters as a studied dimension of social fear and as a factor in bullying, shame and social anxiety.
 
 ## Description
 

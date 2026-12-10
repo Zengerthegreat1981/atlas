@@ -16,8 +16,8 @@ related:
 - id: "dis-chrysophobia", title: "Chrysophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Studies on bad-luck days were not examined."
-- "No source page was opened."
+- "The name's construction from Frigg, Greek thirteen and phobia was confirmed on a word-history page, which notes the term is absent from major dictionaries; who coined it was not found."
+- "Studies on bad-luck days, the DSM-5-TR, Marks and APA Dictionary entries, and the Arabic source were not checked."
 ---
 
 # Friggatriskaidekaphobia

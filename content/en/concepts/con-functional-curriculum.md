@@ -15,6 +15,7 @@ related:
 - id: "con-disability-or-dysfunction", title: "Disability or Dysfunction", type: "مفهوم"
 gaps:
 - "The page describes the approach in general terms; specific programmes differ between countries."
+- "Only the Brown et al. (1979) citation (authors, journal, volume, pages) was confirmed online; the textbook entries and the Arabic source were not opened."
 ---
 
 # Functional Curriculum

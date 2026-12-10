@@ -15,6 +15,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
 - "Receptor subtype details and drug effects are summarised in general terms only."
+- "Search summaries of StatPearls confirmed the receptor and benzodiazepine statements; the cited textbooks and the Arabic source were not opened."
 ---
 
 # Gamma-Aminobutyric Acid

@@ -15,6 +15,7 @@ related:
 - id: "con-brain-based-learning", title: "Brain-Based Learning", type: "مفهوم"
 gaps:
 - "The exact publication and wording of Gebhard's framework in the source were not verified."
+- "A search confirmed Gebhard as a co-author of a language teaching awareness guide in the Cambridge series but did not confirm any named theory; the Dewey, Schon and Richards and Lockhart entries were not opened."
 - "The page gives a general account of reflective teaching and avoids detailed claims about Gebhard's model."
 ---
 

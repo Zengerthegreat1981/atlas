@@ -14,7 +14,7 @@ related:
 - id: "con-statistical-significance", title: "Statistical Significance", type: "مفهوم"
 - id: "con-normal-distribution", title: "Normal Distribution", type: "مفهوم"
 gaps:
-- "The exact formulation used in the source chapter was not checked; the page describes the general idea from evolutionary psychology."
+- "Gigerenzer and Hoffrage (1995) and Cosmides and Tooby (1996) citations were confirmed from library records and the authors' page; the exact formulation in the Arabic source chapter and the Buss edition were not checked."
 - "The experimental results on natural frequencies are debated and were not re-verified."
 ---
 

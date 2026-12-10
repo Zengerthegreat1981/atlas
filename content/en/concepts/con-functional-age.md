@@ -14,8 +14,8 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-norm", title: "Norm", type: "مفهوم"
 gaps:
-- "The sources do not give one standard method; calculations vary by field."
-- "Specific formulas are not described because none were verified."
+- "The APA Dictionary entry on functional age (physiological, psychological and social factors compared with age norms) was confirmed; Anastasi, Birren and Schaie citations and the Arabic source were not checked."
+- "The sources do not give one standard method; no formulas are described."
 ---
 
 # Functional Age

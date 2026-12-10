@@ -14,7 +14,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The history of the frustration-aggression idea was summarised from general knowledge and not checked page by page."
+- "The 1939 Dollard et al. authorship, its later revision, and Berkowitz (1989) Psychological Bulletin 106, 59-73 were confirmed on secondary pages; the APA Dictionary entry and the Arabic source were not checked."
 ---
 
 # Frustration

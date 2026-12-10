@@ -14,8 +14,7 @@ related:
 - id: "con-composite-iq", title: "Composite IQ", type: "مفهوم"
 - id: "ins-wais", title: "Wechsler Adult Intelligence Scale", type: "أداة قياس"
 gaps:
-- "The sections describe the Wechsler-style score in general; exact subtests and norms differ by edition and were not checked."
-- "Cut-off labels differ between manuals."
+- "The Full Scale IQ derivation from summed subtest scaled scores with mean 100 and SD 15 was confirmed for the WAIS-IV on secondary pages; exact subtests and norms by edition, cut-off labels and the Arabic source were not checked."
 ---
 
 # Full Scale IQ

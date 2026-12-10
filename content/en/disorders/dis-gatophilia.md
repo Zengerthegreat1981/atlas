@@ -16,7 +16,7 @@ related:
 - id: "dis-callomania", title: "Callomania", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The source dictionary's definition was not checked."
-- "No source page was opened."
+- "Ailurophilia as love of cats was confirmed in a dictionary, but no dictionary entry for gatophilia itself was found, so its status as a listed term and the etymology given are unconfirmed."
 ---
 
 # Gatophilia

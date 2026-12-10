@@ -14,7 +14,7 @@ related:
 - id: "dis-prolonged-grief", title: "Prolonged Grief Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
-- "The attribution of the term to a specific author is based on the general literature on ambiguous loss and was not checked page by page."
+- "The link between frozen grief and Pauline Boss, and her ambiguous loss book (2000 by some listings, 1999 copyright) and 2006 book, were confirmed on secondary pages; the ICD-11 entry and the Arabic source were not checked."
 - "No outcome data are claimed."
 ---
 

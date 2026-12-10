@@ -16,6 +16,7 @@ related:
 - id: "con-triangulation", title: "Triangulation", type: "مفهوم"
 gaps:
 - "The page uses the Bowen-theory sense; other schools use the word differently and are not covered."
+- "Secondary overviews confirm fusion as the opposite pole of differentiation of self; the Bowen, Kerr and Nichols books and the stated criticisms were not opened."
 ---
 
 # Fusion

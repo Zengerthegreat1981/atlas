@@ -15,7 +15,7 @@ related:
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Frequency figures and details of long-term outcomes were not checked."
-- "No source page was opened."
+- "Classic GALT deficiency, autosomal recessive inheritance, Duarte variant, newborn screening and lifelong galactose restriction were checked against a review article; the long-term outcome details were not."
 ---
 
 # Galactosemia

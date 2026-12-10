@@ -14,7 +14,7 @@ related:
 - id: "thk-sminuchin", title: "Salvador Minuchin", type: "مفكر"
 - id: "con-family-systems-therapy", title: "Family Systems Therapy", type: "مفهوم"
 gaps:
-- "The idea is shared by several schools; no single author is credited here."
+- "The symptom-function idea in family theory from the 1950s (Jackson 1957) and Bowen's regulatory view were seen on secondary pages; the Minuchin, Bowen and Nichols citations and the Arabic source were not checked."
 - "Evidence for the claim that symptoms always serve a family function is limited."
 ---
 
