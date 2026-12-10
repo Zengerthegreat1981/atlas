@@ -13,7 +13,7 @@ related:
 - id: "con-constitutional-type", title: "Constitutional Type", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The attribution to Ernst Kretschmer is made from general knowledge and the source entry was not checked."
+- "The attribution to Kretschmer, the 1921 date of Körperbau und Charakter, the Springer publisher and the three main types plus a dysplastic fourth type were confirmed (Wikipedia, Britannica); the Arabic source entry was not checked."
 - "The relation of Kretschmer's types to mental illness is summarized in outline and was not verified in detail."
 ---
 
@@ -23,7 +23,7 @@ The dysplastic type is a category in the constitutional typology of the German p
 
 ## Origins
 
-In the 1920s Kretschmer published a study on physique and character based on observation of psychiatric patients. He described three main builds: the pyknic type, a rounded and stocky body, the leptosomatic or asthenic type, thin and narrow, and the athletic type, with strong muscle and bone. He linked the pyknic to a cyclothymic temperament and to manic-depressive illness, and the leptosomatic to a schizothymic temperament and to schizophrenia.
+In the 1920s Kretschmer published a study on physique and character based on observation of psychiatric patients. He described three main builds: the pyknic type, a rounded and stocky body, the leptosomatic or asthenic type, thin and narrow, and the athletic type, with strong muscle and bone. Some sources count the dysplastic as a fourth category beside these three. He linked the pyknic to a cyclothymic temperament and to manic-depressive illness, and the leptosomatic to a schizothymic temperament and to schizophrenia.
 
 ## Core Idea
 
@@ -40,5 +40,5 @@ Later studies did not support strong links between build and psychiatric illness
 ## Sources
 
 - Hall, C. S., & Lindzey, G. (1978). Theories of Personality (3rd ed.). Wiley.
-- Kretschmer, E. (1921). Körperbau und Charakter. Springer. (English: Physique and Character.)
+- Kretschmer, E. (1921). Körperbau und Charakter. Springer. (English: Physique and Character, 1925.)
 - Term source in the Atlas book collection: موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2), p. 109.

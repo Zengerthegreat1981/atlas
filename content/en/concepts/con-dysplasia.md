@@ -14,7 +14,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
 - "The source is a personality theories textbook with a glossary; which theorist the entry refers to was not confirmed."
-- "The Sheldon sense is given from general knowledge and the Kretschmer sense is treated on the separate page for the dysplastic type."
+- "Public sources checked (Wikipedia on Sheldon and constitutional psychology, an NPTEL-style somatotype chapter) confirm Sheldon's 1940 book and three-component method but do not mention dysplasia; the Sheldon sense of regional unevenness is therefore unconfirmed. Dysplastic is confirmed as Kretschmer's fourth type (see the separate page)."
+- "The Hall and Lindzey and Sheldon references were not opened."
 ---
 
 # Dysplasia

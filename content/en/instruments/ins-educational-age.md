@@ -21,7 +21,7 @@ related:
 - id: "con-emotional-age", title: "Emotional Age", type: "مفهوم"
 gaps:
 - "The formula and tables used in the Arabic source were not checked."
-- "The historical origin of the term was not traced."
+- "The criticisms (unequal units across ages, equivalents being a median raw score, no arithmetic, standard scores preferred) were confirmed on a Pearson Assessments page; the historical origin of the term was not traced."
 - "Examples of specific tests that report educational age were not verified."
 ---
 

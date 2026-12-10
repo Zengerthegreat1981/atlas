@@ -14,7 +14,7 @@ related:
 - id: "con-repression", title: "Repression and the Primary Defense Mechanisms", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
-- "The attribution of the four-function scheme to Daniel Katz (1960) is made from general knowledge and the original article was not opened."
+- "Katz (1960), Public Opinion Quarterly 24(2), 163-204, and the ego-defensive function were confirmed on Wikipedia (Functional attitude theory) and search summaries; the original article was not opened. The self-affirmation claim was not checked."
 - "The source is a general introduction to psychology and its wording was not checked."
 ---
 

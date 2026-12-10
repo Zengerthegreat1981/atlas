@@ -8,7 +8,7 @@ title: "Egna Minnen Betraffande Uppfostran"
 en: "Egna Minnen Betraffande Uppfostran"
 crumb: "Psychology ← Instruments ← Egna Minnen Betraffande Uppfostran"
 part: "psychology"
-items_count: "Dozens of statements rated separately for father and mother (exact count varies by version)"
+items_count: "81 items in 15 subscales in the original 1980 version, rated separately for father and mother; short forms have 23 items"
 target_population: "Adolescents and adults"
 reliability: "Reported in many studies; figures not reviewed"
 validity_note: "Measures remembered parenting, not observed parenting; evidence was not reviewed"
@@ -20,7 +20,7 @@ related:
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 - id: "con-spoiling-parenting-style", title: "Spoiling Parenting Style", type: "مفهوم"
 gaps:
-- "The authors, years and factor structure were given from general knowledge and not verified."
+- "Confirmed via search results and the Miami S-EMBU page: the name means My memories of upbringing, the original EMBU dates from 1980 (Perris and colleagues, Jacobsson, Lindstrom, von Knorring) with 81 items in 15 subscales; the four-factor labels hold for the child version, short forms keep three. The original paper itself could not be opened (PubMed fetch blocked)."
 - "Item numbers and the Arabic adaptation were not reviewed."
 - "Cross-cultural reliability data were not checked."
 ---
@@ -31,7 +31,7 @@ Egna Minnen Betraffande Uppfostran, abbreviated EMBU and translated as My Memori
 
 ## Origin
 
-The questionnaire grew out of Swedish research on psychiatric patients and healthy people in the late 1970s and early 1980s, associated with Carlo Perris and colleagues. The aim was to describe perceived parental rearing styles in a way that could be compared across groups, for example in studies of anxiety and depression.
+The questionnaire was introduced in 1980 in Swedish research on healthy people and psychiatric patients, associated with Carlo Perris and colleagues; the original inventory has 81 items in 15 subscales. The aim was to describe perceived parental rearing styles in a way that could be compared across groups, for example in studies of anxiety and depression.
 
 ## Structure
 

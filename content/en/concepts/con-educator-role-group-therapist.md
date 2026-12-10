@@ -15,7 +15,7 @@ related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 gaps:
 - "The source is an Arabic text on group therapy; the roles it lists were not checked."
-- "The page describes the role in general terms and no author is credited."
+- "Yalom and Leszcz, sixth edition, Basic Books, December 2020 was confirmed on the publisher page; the page itself describes the role in general terms, credits no author, and the specific claims were not matched to a public source."
 ---
 
 # Educator Role

@@ -16,7 +16,7 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
 - "The source is an encyclopedic dictionary of psychoanalysis; its entry was not checked, and the page does not say whether it treats ego anxiety as a separate category."
-- "Terms for Freud's later theory are given in outline."
+- "Confirmed from an Encyclopedia.com summary: Freud's Inhibitions, Symptoms and Anxiety (German 1926) treats the ego as the seat of anxiety and distinguishes signal from automatic anxiety, reversing the earlier view that anxiety follows repression. The label ego anxiety as a separate term was not found in the sources opened."
 ---
 
 # Ego Anxiety

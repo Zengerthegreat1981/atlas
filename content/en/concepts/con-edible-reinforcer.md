@@ -14,7 +14,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "The source is an Arabic book on child behavior modification; its entry was not checked."
-- "Evidence cited is general and not tied to specific programs."
+- "Confirmed from a PMC article on conditioned reinforcement: edibles act as primary or backup reinforcers, preference assessments identify reinforcers, and deprivation level affects their value; a 2024 review reports caregiver concerns about unhealthy edibles. The Cooper, Heron and Heward 2020 text was not opened; evidence cited is general."
 ---
 
 # Edible Reinforcer

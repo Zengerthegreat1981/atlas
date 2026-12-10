@@ -618,3 +618,22 @@ ins-domain-referenced-test: kept-unverified (SAGE criterion-referenced entry fet
 con-down-regulation: kept-unverified; receptor down-regulation definition confirmed (Wikipedia fetched; PMC/psychiatrist.com fetches blocked), antidepressant-delay claim via search summaries only; Arabic source unchecked
 con-domain-selected-validity: kept-unverified (term not found in public literature; SAGE content validity page fetched (paywalled, intro only); Standards 2014 via search; Arabic source unchecked)
 con-disc-dominance-style: corrected (Wikipedia DISC fetched: Marston 1928 confirmed; clarified original dimensions vs modern outgoing/task axes; Arabic source unchecked, keeps badge)
+ins-dsm-5-social-anxiety-disorder-severity-measure: corrected; items count fixed to 10 items, 0-4 scale, 0-40 total (search summary of APA PDF; PDF fetch unreadable, other fetches 404); parent version unconfirmed; Arabic source unchecked, badge kept
+con-durham-standard: kept-unverified; Wikipedia Durham pages fetched (1 July 1954, D.C. Cir., Bazelon, 214 F.2d 862 confirmed), Brawner/ALI via search; Justia fetch blocked (403); Arabic source unchecked
+con-dysplasia: kept-unverified (Sheldon sense of dysplasia not found in fetched sources; Kretschmer side confirmed)
+con-dysplastic-type: corrected (Kretschmer 1921, types confirmed via Wikipedia fetch; Arabic source unchecked)
+ins-early-childhood-environment-rating-scale: corrected (Harms and Clifford 1980, 37 items/7 subscales confirmed via ers.fpg.unc.edu fetch; Arabic adaptation unchecked)
+con-dual-group-processes-model: kept-unverified; found same-titled PSPR 9(2) article (DOI 10.1207/s15327957pspr0902_1) via search, added to page; authors unconfirmed, sciencegate/sagepub fetches blocked (403); Arabic source unchecked
+con-durance: kept-unverified; Wikipedia Murray page fetched (1938 Explorations, TAT with Morgan confirmed) but term 'durance' not found anywhere; Arabic source unchecked
+con-edible-reinforcer: kept-unverified (PMC 10364091 fetched supports primary reinforcer/preference assessment/deprivation; Springer fetch blocked by redirect; Arabic source unchecked)
+con-educator-role-group-therapist: kept-unverified (Yalom & Leszcz 6th ed 2020 confirmed via Hachette fetch; role content generic, no source for specifics)
+con-dynamic-lattice: kept-unverified; Cattell attribution and ergs/sentiments/attitudes/lattice structure confirmed (arabpsychology page fetched; Cattell 1950 McGraw-Hill via search); Illinois State fetch 410; Arabic source unchecked
+con-dynamic-crossroads: kept-unverified; term not found in any public source (search), Lewin 1935 book confirmed via catalogue snippets, catalogue fetch redirected and not completed; Arabic source unchecked
+con-dysfunctional-family: kept-unverified; Felitti 1998 citation confirmed via search results (PubMed fetch blocked by cookies, CDC 404); general-claim sections not source-checked; Arabic source unchecked
+dis-dyslalia: kept-unverified; Wikipedia Dyslalia fetched (antiquated term, ICD-10 F80.0), functional/organic via search; DSM-5-TR/ICD-11 claims not opened; Arabic source unchecked
+ins-educational-age: kept-unverified (Pearson Assessments page fetched confirms criticisms of age equivalents; origin untraced, Arabic source unchecked)
+ins-egna-minnen-betraffande-uppfostran: corrected (1980, 81 items/15 subscales via search and Miami S-EMBU fetch; PubMed fetch blocked; Arabic source unchecked)
+con-ego-anxiety: kept-unverified (Freud 1926 signal anxiety confirmed via encyclopedia.com fetch; term ego anxiety unconfirmed)
+con-ego-defensive-function-of-attitudes: kept-unverified (Katz 1960 citation confirmed via Wikipedia fetch; Arabic source unchecked)
+dis-dyslexic-dysgraphia: kept-unverified; three-type classification confirmed (Wikipedia Dysgraphic fetched; Deuel 1995 via search), added to page; DSM/ICD claims not opened; Arabic source unchecked
+dis-dysorthography: kept-unverified; OQLF Quebec terminology record fetched (definition, link to dyslexia, dysgraphia distinction), added; DSM/ICD claims not opened; Arabic source unchecked
