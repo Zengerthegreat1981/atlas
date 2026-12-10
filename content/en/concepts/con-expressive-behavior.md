@@ -13,8 +13,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits", type: "مفهوم"
 - id: "con-expressive-movements", title: "Expressive Movements", type: "مفهوم"
 gaps:
-- "The source is a textbook of personality theories; its exact definition was not checked."
-- "The link to Gordon Allport's work on expressive movement is made from memory and was not verified."
+- "The Allport and Vernon (1933) book, published by Macmillan, and its work on handwriting size, stride and speech rate were confirmed from a library record and an encyclopedia entry."
+- "The Arabic personality theories source, the Hall and Lindzey (1957) reference and the expressive-versus-instrumental wording were not checked."
 ---
 
 # Expressive Behavior

@@ -702,3 +702,8 @@ con-expository-organizer: kept-unverified (expository/comparative organizers and
 con-expressed-interests: kept-unverified (Super four-way scheme confirmed via iResearchNet fetch; Arabic source and edition details unchecked)
 con-expressional-fluency: kept-unverified (Guilford SI divergent production confirmed via search + Wikipedia fetch, which did not mention fluency; Thurstone ref unopened; Arabic source unchecked)
 con-expressive-behavior: kept-unverified (Allport & Vernon 1933 confirmed via search + encyclopedia.com fetch; Hall & Lindzey and Arabic source unchecked)
+con-expressive-creativity: kept-unverified (Taylor five levels confirmed via search + exploringyourmind fetch, level names vary in secondary sources; 1959 chapter not opened; Arabic source unchecked)
+dis-expressive-language-disability: kept-unverified (ICD-10 F80.1, ICD-11, DSM-5 language disorder confirmed via search + Wikipedia fetch; APA/WHO refs and Arabic source unchecked)
+con-expressive-movements: kept-unverified (Darwin 1872 John Murray confirmed via Wikipedia fetch; Allport & Vernon 1933 via search; Arabic source unchecked)
+con-expressive-suppression: kept-unverified (Gross & John 2003 confirmed via search; PubMed fetch blocked by cookie page; Arabic source unchecked)
+con-expressive-trait: kept-unverified (term not found as established category; Allport trait page fetch gave only 1921 paper; Arabic source unchecked)

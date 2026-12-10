@@ -14,7 +14,8 @@ related:
 - id: "con-trait-vs-categorical", title: "Trait vs Categorical Models", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The specific theorist or work that introduced the label could not be confirmed; the entry follows the usage in the source textbook only in general terms."
+- "The specific theorist or work that introduced the label could not be confirmed; searches found Allport's trait definition (adaptive and stylistic behavior) but no source for the term expressive trait as a category."
+- "The Hall and Lindzey, Pervin and John references and the Arabic source were not checked."
 ---
 
 # Expressive Trait

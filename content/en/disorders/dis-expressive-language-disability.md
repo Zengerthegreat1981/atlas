@@ -16,8 +16,8 @@ related:
 - id: "dis-auditory-aphasia", title: "Auditory Aphasia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence and prognosis were not checked."
-- "No source page was opened."
+- "ICD-10 code F80.1 for expressive language disorder, its ICD-11 placement under developmental language disorder, and the DSM-5 category of language disorder were confirmed from public pages; exact DSM-5-TR code numbers were not settled."
+- "Prevalence and prognosis were not checked, the APA and WHO publications were not opened, and the Arabic source book was not checked."
 ---
 
 # Expressive Language Disability

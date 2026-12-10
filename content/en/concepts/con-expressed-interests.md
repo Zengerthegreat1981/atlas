@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The source is a text on educational and psychological measurement; the classification of interests it follows was not checked, and the four-way scheme described here is attributed from memory to Donald Super, which was not verified."
+- "The four-way scheme (expressed, manifest, tested, inventoried) credited to Donald Super was confirmed from public encyclopedia pages."
+- "The Arabic measurement textbook, the exact edition details of the Super and Crites and Anastasi references, and the claim about predictive power were not checked."
 ---
 
 # Expressed Interests

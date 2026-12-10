@@ -13,8 +13,8 @@ related:
 - id: "con-expressive-behavior", title: "Expressive Behavior", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits", type: "مفهوم"
 gaps:
-- "The source is a textbook of personality theories; its exact definition was not checked."
-- "The description of the Allport and Vernon studies is general and was not verified against the book."
+- "Darwin's 1872 book (John Murray) and Allport and Vernon's 1933 study (Macmillan) were confirmed from public pages."
+- "The Arabic personality theories source and the specific claims about movement and mood or personality were not checked."
 ---
 
 # Expressive Movements

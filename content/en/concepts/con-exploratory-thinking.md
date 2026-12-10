@@ -13,8 +13,8 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "con-exploratory-behaviour", title: "Exploratory Behaviour", type: "مفهوم"
 gaps:
-- "The source is a book on thinking skills and problem solving; its exact definition was not checked, so the description is general."
-- "No originator of the term was confirmed."
+- "The Bruner (1961) and Guilford (1967) references were confirmed as real (Bruner's essay was also reprinted in On Knowing, 1962), but no source was found that defines exploratory thinking as a standard term; the closest established concept is exploratory talk (Barnes, Mercer)."
+- "The Arabic source book (thinking skills and problem solving) was not checked, and no originator of the term was confirmed."
 ---
 
 # Exploratory Thinking

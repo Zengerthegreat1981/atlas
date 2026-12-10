@@ -13,7 +13,8 @@ related:
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 - id: "con-emergentive-creativity", title: "Emergentive Creativity", type: "مفهوم"
 gaps:
-- "The source is a physiological psychology reference; the attribution of the level scheme to Irving Taylor was made from memory and was not verified."
+- "Taylor's five-level scheme (expressive, productive or technical, inventive, innovative, emergentive) was confirmed from secondary summaries, which vary slightly in the names of levels two and five; Taylor's 1959 chapter itself was not opened."
+- "The Sawyer reference, the Arabic physiological psychology source and the therapy claims were not checked."
 ---
 
 # Expressive Creativity

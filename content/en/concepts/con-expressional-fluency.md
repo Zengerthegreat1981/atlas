@@ -13,7 +13,8 @@ related:
 - id: "con-associational-fluency", title: "Associational Fluency", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "The source is a physiological psychology reference; its exact definition was not checked, and the attribution of the factor to J. P. Guilford's model of intellect was made from memory and not verified."
+- "Expressional fluency as a divergent-production factor in Guilford's Structure of Intellect model was confirmed from search summaries; the Guilford 1967 book was seen only in a bibliography list and the Thurstone 1938 reference was not opened."
+- "The Arabic physiological psychology source, the test description and the neuropsychology claims were not checked."
 ---
 
 # Expressional Fluency

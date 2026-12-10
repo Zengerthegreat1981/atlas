@@ -13,8 +13,8 @@ related:
 - id: "con-emotional-management", title: "Emotional Management", type: "مفهوم"
 - id: "con-emotion-oriented-coping", title: "Emotion-Oriented Coping", type: "مفهوم"
 gaps:
-- "The source is a resilience scale for adults; whether it includes a suppression subscale or only mentions the term was not checked."
-- "Statements about effects on health and relationships summarise general findings and were not verified in detail."
+- "The Gross and John (2003) reference, the Emotion Regulation Questionnaire and the definition of suppression as late response-focused modulation were confirmed from search summaries; the PubMed fetch was blocked by a cookie page."
+- "Whether the Arabic resilience scale includes a suppression subscale, and the detailed health and relationship effects, were not checked."
 ---
 
 # Expressive Suppression

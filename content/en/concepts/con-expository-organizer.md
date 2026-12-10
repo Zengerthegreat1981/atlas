@@ -13,7 +13,8 @@ related:
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 gaps:
-- "The source is an educational psychology textbook; its exact definition was not checked, so the description follows the usual account of expository organizers within Ausubel's theory."
+- "The expository versus comparative organizer distinction and the Ausubel (1960) reference (J. Educ. Psychol. 51, 267-272) were confirmed from public pages."
+- "The Arabic educational psychology textbook was not checked; the 1968 book and the claims about research effects were not independently verified."
 ---
 
 # Expository Organizer
