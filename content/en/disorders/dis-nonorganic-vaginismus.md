@@ -17,7 +17,7 @@ related:
 - id: "dis-lack-or-loss-of-sexual-desire", title: "Lack or Loss of Sexual Desire", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The overlap with DSM-5 genito-pelvic pain/penetration disorder was described broadly."
-- "No source page was opened."
+- "The ICD-10 F52.5 definition (pelvic-floor spasm, nonorganic) was confirmed on a public ICD page; the DSM-5 overlap statement, listed textbooks and the Arabic source-book page were not checked."
 ---
 
 # Nonorganic Vaginismus

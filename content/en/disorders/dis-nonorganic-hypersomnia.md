@@ -16,7 +16,7 @@ related:
 - id: "dis-nightmare", title: "Nightmare", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The relation to DSM-5 hypersomnolence disorder was described broadly."
-- "No source page was opened."
+- "The ICD-10 F51.1 category framing was supported by public ICD and sleep-literature pages, but the ICD-10 and DSM-5-TR books themselves and the Arabic source-book page were not checked."
 ---
 
 # Nonorganic Hypersomnia

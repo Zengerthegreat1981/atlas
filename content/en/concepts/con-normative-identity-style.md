@@ -13,7 +13,8 @@ related:
 - id: "con-informational-identity-style", title: "Informational Identity Style", type: "مفهوم"
 - id: "con-diffuse-avoidant-identity-style", title: "Diffuse-Avoidant Identity Style", type: "مفهوم"
 - id: "thk-erikson", title: "Erik Erikson", type: "مفكر"
-gaps: []
+gaps:
+- "The Berzonsky 1989 reference (pages 268-282, Crossref) and the description of the normative style were confirmed from opened pages; the 2011 handbook chapter, the cultural-context claims and the Arabic source thesis were not checked."
 ---
 
 # Normative Identity Style

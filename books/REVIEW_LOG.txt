@@ -1181,3 +1181,27 @@ con-neurotic-tendencies: kept-unverified
 con-new-kraepelinian-model: kept-unverified
 dis-nightmare: kept-unverified
 con-nominal-scale: kept-unverified
+con-negative-acceleration: kept-unverified: negative acceleration definition, power law of practice, Newell & Rosenbloom 1981, and Hilgard & Bower (Prentice-Hall) confirmed via opened APA Dictionary, Wikipedia, and OpenLibrary; Arabic source-book citation uncheckable so badge stays
+dis-nonorganic-hypersomnia: kept-unverified: ICD-10 nonorganic hypersomnia concept supported via opened PMC/search pages; DSM/textbook and Arabic book citation uncheckable
+dis-nonorganic-vaginismus: kept-unverified: ICD-10 F52.5 definition confirmed via opened gesund.bund.de page; textbooks and Arabic book citation uncheckable
+con-object-choice: kept-unverified: Freud 1914/SE refs and anaclitic/narcissistic types confirmed (encyclopedia, Wikipedia); Arabic dictionary citation uncheckable
+con-object-loss-and-mourning: kept-unverified: Freud 1917 SE14 and Stroebe & Schut 1999 confirmed (Wikipedia; pubmed fetch-blocked); Arabic source-book citation uncheckable
+con-object-transference: kept-unverified: Freud 1912 SE12 and Gabbard 2014 confirmed by search, Wikipedia transference opened; term-specific origin and Arabic citation uncheckable
+con-nonspecific-factors: kept-unverified: references/claims confirmed via opened Wikipedia/Crossref pages; Arabic source-book citation uncheckable so badge stays
+con-normative-identity-style: kept-unverified: references/claims confirmed via opened Wikipedia/Crossref pages; Arabic source-book citation uncheckable so badge stays
+con-norming-stage: kept-unverified: references/claims confirmed via opened Wikipedia/Crossref pages; Arabic source-book citation uncheckable so badge stays
+con-negative-adaptation: corrected: clarified English APA Dictionary sense of negative adaptation (gradual loss of sensitivity) vs Arabic התوافق السلبي (maladjustment/maladaptive coping), confirmed Lazarus & Folkman 1984 and Vaillant 1977 via OpenLibrary; Arabic source-book citation uncheckable so badge stays
+con-objective-evaluation: kept-unverified: general objective-scoring concept supported by Wikipedia/Dictionary.com search; Anastasi/Linn/APA texts not opened, Arabic citation uncheckable
+con-objective-tests: kept-unverified: objective test definition and projective contrast confirmed (Wikipedia Objective test opened); textbook refs and Arabic citation uncheckable
+con-obsessional-character: kept-unverified: Freud 1908 SE9 and traits confirmed (Wikipedia Anal eroticism opened, search); DSM-5/McWilliams not opened, Arabic citation uncheckable
+dis-obstinacy: kept-unverified: ODD/normal oppositionality framing confirmed (Merck Manual opened); DSM-5-TR/Kaplan not opened, second-year negativism unconfirmed, Arabic citation uncheckable
+con-negative-brain: kept-unverified: negativity bias, Baumeister et al. 2001, and Fredrickson 2001 confirmed via opened Crossref and Wikipedia; popular-psychology wording and Arabic source-book citation uncheckable so badge stays
+con-nostalgia: kept-unverified: Hofer 1688, Sedikides/Batcho refs confirmed via opened Wikipedia/Crossref; Arabic book citation uncheckable so badge stays
+con-novice-and-expert-problem-solvers: kept-unverified: Chi 1981 and chess/physics findings confirmed via opened Wikipedia/Crossref; Arabic book citation uncheckable so badge stays
+dis-nosophilia: kept-unverified: dictionary gloss confirmed via opened encyclopedia.com; Arabic book citation uncheckable
+dis-nudomania: kept-unverified: dictionary gloss confirmed via opened encyclopedia.com; Arabic book citation uncheckable
+dis-obesophobia: kept-unverified: definition/pocrescophobia confirmed via opened Cleveland Clinic page; DSM claims and Arabic book citation unchecked
+con-obsessive-passion: kept-unverified: Vallerand 2003 JPSP 85(4) 756-767 citation confirmed by search, Wikipedia Passion opened (PDF/Springer fetch-blocked); Arabic scanned-book citation uncheckable
+con-occupational-adjustment: kept-unverified: Dawis & Lofquist 1984 TWA confirmed by search and JCU page opened (umn.edu fetch-blocked); 1960s-70s dating and Arabic citation unconfirmed
+con-odd-even-reliability: kept-unverified: Spearman-Brown 1910 formula and BJP citations confirmed (Wikipedia opened); Anastasi and Arabic citation uncheckable
+con-negative-cognitive-triad: kept-unverified: negative cognitive triad (self, world, future), Beck 1967 (Harper & Row), and Beck et al. 1979 (Guilford Press) confirmed via opened APA Dictionary, Wikipedia, and OpenLibrary; Arabic source-book citation uncheckable so badge stays

@@ -16,8 +16,7 @@ related:
 - id: "dis-feeding-and-eating-disorders", title: "Feeding and Eating Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The use of the label in clinical literature was not verified."
-- "The alternate name pocrescophobia was recalled from general knowledge."
-- "No source page was opened."
+- "The Cleveland Clinic page (opened) confirmed the fear-of-weight-gain definition, the alternate name pocrescophobia and its link with eating disorders; the DSM-5-TR statements, listed textbooks and the Arabic source-book page were not checked."
 ---
 
 # Obesophobia

@@ -17,6 +17,7 @@ related:
 gaps:
 - "The earliest usage of the term was not traced."
 - "The term appears in dictionaries and is rarely used clinically."
+- "An opened encyclopedia.com word list glosses nudomania as a mania for nudity; the listed textbooks and the Arabic source-book page were not checked."
 ---
 
 # Nudomania

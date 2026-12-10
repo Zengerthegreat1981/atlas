@@ -13,7 +13,8 @@ related:
 - id: "con-forming-stage", title: "Forming Stage", type: "مفهوم"
 - id: "tec-group-therapy", title: "Group Therapy Processes", type: "تقنية/تدخل علاجي"
 - id: "con-closed-groups", title: "Closed Groups", type: "مفهوم"
-gaps: []
+gaps:
+- "Tuckman 1965 and Tuckman and Jensen 1977 and the norming description were confirmed from an opened page; the Yalom and Leszcz entry, the group-therapy section and the Arabic source-book page were not checked."
 ---
 
 # Norming Stage

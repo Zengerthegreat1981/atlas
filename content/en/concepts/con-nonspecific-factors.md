@@ -13,7 +13,8 @@ related:
 - id: "con-common-factors-models", title: "Common Factors Models", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 - id: "tec-motivational-interviewing", title: "Motivational Interviewing", type: "تقنية/تدخل علاجي"
-gaps: []
+gaps:
+- "Rosenzweig 1936 (Crossref), Frank 1961, Wampold 2001 and the Dodo bird verdict were confirmed from opened pages; the 1960s usage of the term, the Frank 3rd-edition entry and the Arabic source-book page were not checked."
 ---
 
 # Nonspecific Factors

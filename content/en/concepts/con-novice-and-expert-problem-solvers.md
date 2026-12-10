@@ -13,7 +13,8 @@ related:
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
 - id: "con-cognitive-strategies", title: "Cognitive Strategies", type: "مفهوم"
 - id: "con-metacognitive-abilities", title: "Metacognitive Abilities", type: "مفهوم"
-gaps: []
+gaps:
+- "The Chi, Feltovich and Glaser 1981 reference (Crossref) and the physics and chess findings were confirmed from opened pages; de Groot, the expertise reversal effect, the Chase and Simon and Ericsson references and the Arabic educational psychology source were not checked."
 ---
 
 # Novice and Expert Problem Solvers

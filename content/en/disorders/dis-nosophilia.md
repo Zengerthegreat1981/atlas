@@ -16,6 +16,7 @@ related:
 gaps:
 - "The earliest usage of the term was not traced."
 - "The word appears in specialist dictionaries and its modern clinical use is uncertain."
+- "An opened encyclopedia.com word list glosses nosophilia as an abnormal desire to be ill; the listed textbooks and the Arabic source-book page were not checked."
 ---
 
 # Nosophilia

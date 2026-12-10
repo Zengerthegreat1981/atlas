@@ -13,7 +13,8 @@ related:
 - id: "con-batcho-nostalgia-theory", title: "Batcho Nostalgia Theory", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
-gaps: []
+gaps:
+- "Hofer 1688 coinage and the Sedikides, Wildschut and Batcho references (Crossref) were confirmed from opened pages; the Davis and eighteenth-century medical claims, the applications section and the Arabic source-book page were not checked."
 ---
 
 # Nostalgia
