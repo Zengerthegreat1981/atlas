@@ -13,7 +13,8 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-fluctuation-of-attention", title: "Fluctuation of Attention", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source book entry was not examined."
 ---
 
 # Perceptual Span

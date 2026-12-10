@@ -17,8 +17,8 @@ related:
 - id: "dis-induced-delusional-disorder", title: "Induced Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mixed-type-delusional-disorder", title: "Mixed Type Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 grouping was described from general knowledge and not checked against the text."
-- "No source page was opened."
+- "The internal Atlas term source (generic__Generic 9__Flash_E3CDE3CF, p. 358) could not be checked."
+- "The full texts of DSM-5-TR and Kaplan and Sadock were not opened directly; criteria were checked via WHO ICD-10 online and clinical reference summaries."
 ---
 
 # Persistent Delusional Disorder

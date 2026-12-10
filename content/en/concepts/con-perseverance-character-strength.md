@@ -14,7 +14,8 @@ related:
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 - id: "con-hope", title: "Hope", type: "مفهوم"
 - id: "con-citizenship-character-strength", title: "Citizenship (Character Strength)", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic translation of Seligman's book was not examined."
 ---
 
 # Perseverance (Character Strength)

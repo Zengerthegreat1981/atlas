@@ -14,7 +14,8 @@ related:
 - id: "con-metacognitive-abilities", title: "Metacognitive Abilities", type: "مفهوم"
 - id: "con-cognitive-strategies", title: "Cognitive Strategies", type: "مفهوم"
 - id: "con-cognitive-competence", title: "Cognitive Competence", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source book entry was not examined."
 ---
 
 # Performance Components
