@@ -137,3 +137,5 @@
 - T0004 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
 
 - T0005 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
+
+- T0006 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
