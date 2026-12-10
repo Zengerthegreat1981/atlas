@@ -190,3 +190,21 @@ ins-achenbach-youth-self-report: corrected (112 problem items, ages 11-18, 0-2 s
 con-achievement-quotient: kept-unverified (ratio definition consistent with Franzen text; Arabic source not checked)
 ins-achievement-tests: kept-unverified (definition matches Merriam-Webster/Britannica-type sources; textbook references not opened)
 con-acoustic-code: verified (Conrad 1964 BJP 55:75-84 and Baddeley 1966 QJEP 18(4):362-365 confirmed; Baddeley STM acoustic coding result seen)
+ins-action-program-test: kept-unverified (BADS authors/year/publisher confirmed; Action Program Test as BADS subtest and Jordanian study not confirmed)
+con-active-metabolite: verified (norfluoxetine and nordazepam as active metabolites confirmed; quality line removed)
+con-active-observation: kept-unverified (Craik & Lockhart 1972 citation confirmed; term 'active observation' as a defined construct not found)
+ins-actualizing-assessment-battery: kept-unverified (no source found for an instrument by this name; searches only returned other self-actualization measures; page already states details unconfirmed)
+dis-acute-delirium: verified (core features, causes, non-drug care, limited antipsychotic use confirmed; quality line removed)
+dis-acute-insomnia: kept-unverified (3-month acute/chronic boundary and CBT-I first-line confirmed; claim about early intervention preventing chronicity unchecked)
+dis-acute-polymorphic-psychotic-disorder: kept-unverified (ICD-10 F23.0/F23.1 subtypes, abrupt onset ~2 weeks, short course confirmed; bouffee delirante link and ICD-11/DSM mapping unconfirmed)
+dis-acute-schizophrenia-like-psychotic-disorder: kept-unverified (ICD-10 F23.2 code confirmed; one-month duration and DSM mapping not confirmed from sources opened)
+con-adaptive-flexibility: kept-unverified
+con-adaptive-problem: kept-unverified
+con-adequate-stimulus: kept-unverified
+ins-adhd-symptom-checklist-4: corrected
+con-adjustive-function-of-attitudes: verified
+dis-adjustment-disorder-with-anxiety: kept-unverified
+dis-adjustment-disorder-with-disturbance-of-conduct: kept-unverified
+con-adolescence-limited-path: kept-unverified
+con-advance-organizers: kept-unverified
+con-adversarial-growth: kept-unverified
