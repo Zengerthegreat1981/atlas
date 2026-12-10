@@ -13,7 +13,8 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "The source is a short Arabic note on psychiatry and therapy; the Arabic term (a complex of dependence) may denote a particular psychoanalytic usage that was not checked."
+- "The Arabic source note was not checked, and no public source was found naming a standard psychoanalytic theory called dependency conflict; the dependence-independence tension itself appears in psychoanalytic literature (for example Racker's technique papers, as seen in a search result)."
+- "Bowlby (1988) and Mahler, Pine and Bergman (1975) were confirmed to exist as Basic Books titles in reference lists; their specific fit to this term was not checked."
 - "No originator is named."
 ---
 

@@ -15,8 +15,9 @@ related:
 - id: "dis-conduct-disorder-confined-to-the-family-context", title: "Conduct Disorder Confined to the Family Context", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The degree to which ICD-11 retains the combined category was not checked."
-- "No source page was opened."
+- "ICD-10 F92.0 as conduct disorder (F91) with persistent depressed mood (F32) was confirmed from the NHS ICD-10 class browser."
+- "The ICD-11 and DSM-5-TR statements were not confirmed."
+- "The Arabic source citation was not checked."
 ---
 
 # Depressive Conduct Disorder

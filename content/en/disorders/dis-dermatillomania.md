@@ -15,8 +15,8 @@ related:
 - id: "dis-bruxism", title: "Bruxism", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cluttering", title: "Cluttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source book may use the term more broadly than the DSM diagnosis."
-- "No source page was opened."
+- "Definition, features, adolescent onset, comorbidity, prevalence of a few percent and habit reversal training were confirmed from the MSD Manual."
+- "The ICD-11 category and the Arabic source citation were not checked."
 ---
 
 # Dermatillomania

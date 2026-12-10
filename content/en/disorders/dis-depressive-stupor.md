@@ -15,8 +15,8 @@ related:
 - id: "dis-depressive-catatonia", title: "Depressive Catatonia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact definition used by the source dictionary was not checked."
-- "No source page was opened."
+- "The historical link between stupor, stuporous melancholia and catatonia was confirmed from a PMC history of stupor (Kraepelin, Kahlbaum)."
+- "The modern classification statements and the Arabic source citation were not checked."
 ---
 
 # Depressive Stupor

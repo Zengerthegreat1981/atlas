@@ -20,9 +20,9 @@ related:
 - id: "con-depression-subtypes", title: "Depression Subtypes & SAD", type: "مفهوم"
 - id: "ins-bdi-ii", title: "Beck Depression Inventory-II (BDI-II)", type: "أداة قياس"
 gaps:
-- "The authorship, item count and cut-off score were not confirmed."
+- "The Arabic scale's authorship, item count and cut-off remain unconfirmed."
+- "The international Geriatric Depression Scale (Brink et al. 1982; Yesavage et al. 1983; Sheikh and Yesavage 1986 short form) was confirmed on the Stanford page as a 30-item long form and 15-item short form with yes/no answers; the relation of the Arabic scale to it was not established."
 - "Psychometric studies were not reviewed."
-- "The relation to the international geriatric depression scale was not checked."
 ---
 
 # Depression Elderly Scale

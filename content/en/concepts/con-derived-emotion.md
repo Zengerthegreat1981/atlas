@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Derived Emotion"
 edges: []
 related: []
 gaps:
-- "The source is an Arabic mental health textbook; the framework it uses to distinguish derived from primary emotions was not checked."
-- "Theories differ on which emotions are basic, and no theorist is credited here."
+- "Plutchik (2001), American Scientist 89(4), 344-350, and his eight primary emotions with blends of adjacent ones were confirmed (Wikipedia and catalog records)."
+- "The Arabic textbook's framework was not checked."
 ---
 
 # Derived Emotion

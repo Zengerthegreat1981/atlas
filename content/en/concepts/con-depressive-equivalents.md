@@ -13,8 +13,8 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-depression-subtypes", title: "Depression Subtypes & SAD", type: "مفهوم"
 gaps:
-- "The source is an Arabic dictionary of psychology; its exact definition was not checked."
-- "The concept of masked depression is older and its validity is debated; no single originator is named here."
+- "Kielholz's 1973 chapter and the Hans Huber symposium volume (Masked Depression: An International Symposium) were confirmed from citation lists; the term's later decline was confirmed from Wikipedia."
+- "The Arabic dictionary definition and the DSM-5 reference were not checked."
 ---
 
 # Depressive Equivalents

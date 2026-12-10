@@ -15,8 +15,9 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acquired-hysteria", title: "Acquired Hysteria", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The definition used by the source dictionary was not checked."
-- "No source page was opened."
+- "ICD-11 6B61.0 dissociative amnesia with dissociative fugue was confirmed from an ICD-11 listing; the DSM specifier was confirmed from secondary search summaries."
+- "That depressive fugue is a historical term was not confirmed in a dictionary."
+- "The Arabic source citation was not checked."
 ---
 
 # Depressive Fugue

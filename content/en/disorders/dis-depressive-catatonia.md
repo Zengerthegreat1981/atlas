@@ -15,8 +15,9 @@ related:
 - id: "dis-catatonia-associated-with-another-mental-disorder", title: "Catatonia Associated With Another Mental Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Bush-Francis scale name was given from memory and the reference was not checked."
-- "No source page was opened."
+- "Catatonia in mood disorders, the Bush-Francis Catatonia Rating Scale, and benzodiazepines and ECT as established treatments were confirmed from a PMC review."
+- "The DSM-5-TR and ICD-11 classification statements and the Fink and Taylor reference were not opened directly."
+- "The Arabic source citation was not checked."
 ---
 
 # Depressive Catatonia

@@ -13,8 +13,8 @@ related:
 - id: "con-depression-subtypes", title: "Depression Subtypes & SAD", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The source is an Arabic dictionary; the Arabic gloss (a mournful or sad type) does not make clear whether it means a personality type or an illness subtype, and its entry was not checked."
-- "The page covers both readings generally and credits no typologist."
+- "Akiskal and Akiskal (2007), Journal of Affective Disorders 100(1-3), 1-6, was confirmed from search results; its fit to this page was not read in full."
+- "The Arabic dictionary entry was not checked, and the two readings of the term remain uncredited generalisations."
 ---
 
 # Depressive Type
