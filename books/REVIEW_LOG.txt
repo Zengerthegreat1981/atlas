@@ -102,3 +102,9 @@ con-objective-memory-ability: kept-unverified
 con-interrelation-diagnosis: kept-unverified
 con-invalidating-thoughts: kept-unverified
 con-hypnonarcosis: corrected
+dis-omphalophobia: corrected
+dis-oneirophobia: corrected
+con-ontological-well-being: rewritten
+con-operative-image: kept-unverified
+con-operative-knowledge: corrected
+con-other-perception-theory: kept-unverified

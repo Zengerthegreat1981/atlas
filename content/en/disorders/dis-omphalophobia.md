@@ -15,9 +15,9 @@ related:
 - id: "dis-necrophobia", title: "Necrophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-halitophobia", title: "Halitophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label in clinical literature was not verified."
+- "The label is used in popular health sources but was not verified in the clinical literature."
 - "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "Public consumer health pages (Healthline) describe it as a specific phobia of the navel; no peer-reviewed study of this particular phobia was found."
 ---
 
 # Omphalophobia
@@ -30,7 +30,7 @@ The word comes from the Greek word for navel and the root for fear. It is one of
 
 ## Clinical Features
 
-A person might feel strong disgust or anxiety when they see or touch their own or another person's navel, or when it is exposed in clothing, swimming or medical settings. They may avoid certain clothes, activities or examinations. Physical anxiety reactions such as nausea, sweating or a racing heart may occur. Disgust is often prominent in phobias that involve the body, in addition to fear.
+A person might feel strong disgust or anxiety when they see or touch their own or another person's navel, or when it is exposed in clothing, swimming or medical settings. They may avoid certain clothes, activities or examinations. Reported reactions include panic, a strong urge to escape, dry mouth, trembling, sweating, nausea, chest tightness and a racing heart. Pools, beaches and changing rooms are commonly avoided. Disgust is often prominent in phobias that involve the body, in addition to fear.
 
 ## Possible Links
 
@@ -49,4 +49,5 @@ Descriptions of care for specific phobias emphasize exposure-based cognitive-beh
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Healthline. Omphalophobia (public health information page, consulted online).
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 132.

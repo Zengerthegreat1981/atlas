@@ -17,12 +17,12 @@ related:
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 gaps:
 - "The origin of the term was not traced and it is described generically."
-- "No source page was opened."
+- "The exact phrase was not found as a formal dictionary entry in public pages; the sense given follows the general definition of obsessions as intrusive, unwanted thoughts, images or urges (Johns Hopkins Psychiatry Guide; DSM-5 wording as reproduced by Penn Medicine)."
 ---
 
 # Obsessional Impulse
 
-An obsessional impulse is a sudden, intrusive urge to carry out an act, often one that is harmful, embarrassing or senseless, which the person recognizes as unwanted and resists. It is described in the psychiatric literature on obsessive-compulsive phenomena and is listed in specialist dictionaries. It matters because such urges can be frightening, even though people who have them seldom act on them.
+An obsessional impulse is a sudden, intrusive urge to carry out an act, often one that is harmful, embarrassing or senseless, which the person recognizes as unwanted and resists. It is a descriptive phrase in the psychiatric literature on obsessive-compulsive phenomena; public sources define the broader category of obsessions rather than this exact phrase. It matters because such urges can be frightening, even though people who have them seldom act on them.
 
 ## Core Idea
 
@@ -34,7 +34,7 @@ Obsessional impulses differ from impulses seen in impulse-control disorders, whe
 
 ## Place in Classification
 
-DSM-5-TR defines obsessions to include recurrent and persistent thoughts, urges or images that are experienced as intrusive and unwanted, and the urge form is therefore part of obsessive-compulsive disorder. ICD-11 uses similar wording. The phrase obsessional impulse is older and descriptive, and is not a separate diagnosis.
+DSM-5-TR defines obsessions to include recurrent and persistent thoughts, urges or images that are experienced as intrusive and unwanted, and the urge form is therefore part of obsessive-compulsive disorder. ICD-11 wording was not checked here. The phrase obsessional impulse is older and descriptive, and is not a separate diagnosis.
 
 ## Assessment and Care
 

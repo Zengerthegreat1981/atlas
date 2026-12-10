@@ -13,6 +13,7 @@ related:
 - id: "con-imagery", title: "Imagery", type: "مفهوم"
 gaps:
 - "The origin and exact meaning of the term in the source dictionary are unclear"
+- "Public sources on Piaget and Inhelder (Geneva Piaget archives, 1966 book) use the contrast figurative versus operative aspects, but none defines operative image as a technical term."
 - "the link to Piagetian theory is offered as a possible reading and was not confirmed"
 ---
 
@@ -38,6 +39,7 @@ Since the label is not standard, readers need to check the sense intended by eac
 
 ## Sources
 
+- Piaget, J., & Inhelder, B. (1966). L'image mentale chez l'enfant. Paris: Presses Universitaires de France.
 - Piaget, J., & Inhelder, B. (1971). Mental Imagery in the Child. London: Routledge and Kegan Paul.
 - Kosslyn, S. M., Thompson, W. L., & Ganis, G. (2006). The Case for Mental Imagery. New York: Oxford University Press.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). Washington, DC: American Psychological Association.

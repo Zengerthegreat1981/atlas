@@ -15,9 +15,9 @@ related:
 - id: "con-fear", title: "Fear", type: "مفهوم"
 - id: "dis-nonorganic-hypersomnia", title: "Nonorganic Hypersomnia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label in clinical literature was not verified."
+- "The label is used in popular sources but was not verified in the clinical literature."
 - "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "A public encyclopedia entry (Wikipedia, Oneirophobia) was read; it does not say who coined the term and cites few clinical sources."
 ---
 
 # Oneirophobia
@@ -49,4 +49,5 @@ Descriptions of care for specific phobias emphasize exposure-based cognitive-beh
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Oneirophobia. Wikipedia (public encyclopedia entry, consulted online), which cites Owczarski (2017), Dreaming, 27(4), 278-289.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 132.

@@ -15,6 +15,7 @@ related:
 gaps:
 - "Whether the source dictionary uses the term for a character type, a symptom pattern or a typology is not confirmed"
 - "the origin of the label is unclear"
+- "A public encyclopedia entry (Encyclopedia.com, obsessional neurosis) stresses that psychoanalysis speaks of obsessional functioning or structure rather than a separate personality type; the page's typology wording is only partly confirmed."
 ---
 
 # Obsessional Type

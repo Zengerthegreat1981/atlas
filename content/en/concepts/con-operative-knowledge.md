@@ -13,13 +13,13 @@ related:
 - id: "con-imagery", title: "Imagery", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
-- "The exact term in the source collection was not examined"
+- "Piaget's operative versus figurative knowledge is confirmed by public summaries; the source collection's own use of the exact term was not examined."
 - "its origin is unclear and the Piagetian reading may not match the source's intended meaning"
 ---
 
 # Operative Knowledge
 
-Operative knowledge is a term used in some psychology and education texts for knowledge of how to act on things and transform them, as opposed to knowledge that merely records how things look. The most common source of the distinction is the work of Jean Piaget, though the label may also be used more loosely for practical or procedural knowledge. The origin of the exact phrase in the source collection is not clear, so this page presents it generically. It matters because it separates understanding from memorised description.
+In Piaget's theory, operative knowledge is the active side of intelligence: all the actions, overt or mental, by which a person follows, recovers or anticipates the transformations of objects. It contrasts with figurative knowledge, which covers perception, imitation, mental imagery, drawing and language that hold on to states between transformations. Piaget held that figurative knowledge draws its meaning from the operative side. The label may also be used more loosely for practical or procedural knowledge in other texts. It matters because it separates understanding from memorised description.
 
 ## Piagetian Sense
 

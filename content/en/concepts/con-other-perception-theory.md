@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "No established theory with this exact name was confirmed"
+- "No established theory with this exact name was confirmed; a web search for the exact phrase found nothing, only general research on spouses' perceptions of each other."
 - "its originator and content in the source book are unclear"
 - "the page describes the topic generically"
 ---
@@ -42,4 +42,5 @@ Perception is only one factor, together with communication skills, stress, perso
 - Bradbury, T. N., & Fincham, F. D. (1990). Attributions in marriage: Review and critique. Psychological Bulletin, 107(1), 3-33.
 - Gottman, J. M. (1994). What Predicts Divorce? The Relationship Between Marital Processes and Marital Outcomes. Hillsdale, NJ: Lawrence Erlbaum.
 - Baucom, D. H., & Epstein, N. (1990). Cognitive-Behavioral Marital Therapy. New York: Brunner/Mazel.
+- Dwire, J. D., & Acklin, M. W. (2024). Assessing self-other agreement and dyadic adjustment in marital dyads. Frontiers in Psychology. doi:10.3389/fpsyg.2024.1363165 (related research, not a source for the term).
 - Term source in the Atlas book collection: كتاب الاختلالات الزواجيه صفاء اسماعيل, p. 300.

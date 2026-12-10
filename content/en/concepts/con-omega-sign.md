@@ -12,9 +12,8 @@ edges: []
 related:
 - id: "con-positive-negative-symptoms", title: "Positive & Negative Symptoms", type: "مفهوم"
 gaps:
-- "No named originator of the term is confirmed"
-- "the sign is described generically"
-- "the source book's definition was not checked"
+- "Public journal abstracts and summaries were used; full texts could not be opened, so details of attribution (Darwin 1872, Veraguth about 1911) are secondhand."
+- "The source book's definition was not checked."
 ---
 
 # Omega Sign
@@ -23,7 +22,7 @@ The omega sign is a facial sign sometimes noted in clinical descriptions of seve
 
 ## Description
 
-The sign is seen as a fold or pair of folds in the central forehead, raised at the inner ends of the brows, giving an expression of worry or sorrow. It reflects activity of facial muscles that also contribute to expressions of sadness in healthy people. Older neurological and psychiatric texts also describe a related forehead fold, sometimes called the Veraguth fold, in the same context of melancholic depression. The origin of the term omega sign as such is not clearly established.
+The sign is seen as a fold or pair of folds in the central forehead, raised at the inner ends of the brows, giving an expression of worry or sorrow. It reflects activity of facial muscles that also contribute to expressions of sadness in healthy people. Older texts also describe a related sign, the Veraguth fold, a fold of the upper eyelid, in the same context of melancholic depression. Summaries of the literature credit Charles Darwin (1872) with describing the brow wrinkling, which he called the omega melancholicum, and Otto Veraguth (around 1911) with the eyelid fold. The vertical brow creases are produced by the corrugator muscles.
 
 ## Clinical Context
 
@@ -31,7 +30,7 @@ In the examination of a patient with low mood, clinicians observe general appear
 
 ## Value and Limits
 
-The sign has no known measure of sensitivity or specificity that is widely accepted, and it cannot confirm or exclude depression. Facial expression is influenced by culture, personality, age, medication, neurological disease and the skill of the observer. People may also deliberately mask feelings. Modern assessment therefore relies on structured interviews, rating scales and the criteria of diagnostic manuals, while the facial sign is treated as supportive observation only.
+A 1985 report in the American Journal of Psychiatry found preliminary evidence that agitation, reflected in corrugator muscle activity, may explain the sign. A 2019 letter notes that both signs were once considered diagnostic of melancholic depression but have largely dropped out of routine practice because they lack specificity. No widely accepted sensitivity or specificity is known, and the sign cannot confirm or exclude depression. Facial expression is influenced by culture, personality, age, medication, neurological disease and the skill of the observer. People may also deliberately mask feelings. Modern assessment therefore relies on structured interviews, rating scales and the criteria of diagnostic manuals, while the facial sign is treated as supportive observation only.
 
 ## Related Study
 
@@ -40,5 +39,6 @@ Research on facial expression of emotion, including studies of the facial action
 ## Sources
 
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2015). Kaplan and Sadock's Synopsis of Psychiatry (11th ed.). Philadelphia: Wolters Kluwer.
+- Agitation-increased electromyogram activity in the corrugator muscle region: a possible explanation of the "Omega sign"? American Journal of Psychiatry, 142(3), 348 (1985).
 - Ekman, P., & Friesen, W. V. (1978). Facial Action Coding System. Palo Alto, CA: Consulting Psychologists Press.
 - Term source in the Atlas book collection: (طب نفسي وعلاجي 705) ٢٠٢٤, p. 1.

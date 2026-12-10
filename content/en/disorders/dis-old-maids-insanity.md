@@ -16,16 +16,16 @@ related:
 gaps:
 - "The origin and period of use of the term were not traced and are described generically."
 - "The term is dated and not part of current classifications."
-- "No source page was opened."
+- "Searches of public pages found no source using the exact phrase; it is unconfirmed whether it is a genuine historical term or only a dictionary gloss."
 ---
 
 # Old Maid's Insanity
 
-Old maid's insanity is an old dictionary term for mental disturbance supposedly occurring in unmarried women of middle or later age. It reflects past social attitudes and is not a diagnosis in modern classification systems. It is included in the Atlas for historical and terminological completeness, and not as a description of any real clinical entity.
+Old maid's insanity is a dated phrase for mental disturbance supposedly occurring in unmarried women of middle or later age. It reflects past social attitudes and is not a diagnosis in modern classification systems. It is included in the Atlas for historical and terminological completeness, and not as a description of any real clinical entity.
 
 ## Meaning
 
-The phrase appears in older specialist dictionaries and is glossed in the Arabic source as a madness of spinsters. It belongs to a group of nineteenth and early twentieth century labels that tied mental disorder to a woman's marital status, reproductive life or age, similar in spirit to terms linking illness to the menopause or the puerperium. The specific origin of the phrase has not been traced here.
+The phrase appears in older specialist dictionaries and is glossed in the Arabic source as a madness of spinsters. It belongs to a group of nineteenth and early twentieth century labels that tied mental disorder to a woman's marital status, reproductive life or age, similar in spirit to terms linking illness to the menopause or the puerperium. The phrase appears in the Arabic-English dictionary named in Sources, but no public source consulted uses it, so its origin and real use are unconfirmed.
 
 ## Historical Context
 
