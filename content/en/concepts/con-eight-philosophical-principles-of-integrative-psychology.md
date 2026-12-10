@@ -14,7 +14,8 @@ related:
 - id: "con-mind-body", title: "The Mind-Body Problem", type: "مفهوم"
 gaps:
 - "The source is an Arabic text on integrative therapy; the eight principles it lists were not confirmed and are not reproduced here."
-- "No author or school is credited because none was confirmed."
+- "A search found that Erskine (2013), in the International Journal of Integrative Psychotherapy, presents eight philosophical principles of integrative psychotherapy (the Eriksonian-Berne tradition); the article text could not be read (PDF fetch unreadable), so the list was not confirmed and the Arabic source may use a different one."
+- "No author or school is credited because the Arabic source's attribution was not confirmed."
 ---
 
 # Eight Philosophical Principles of Integrative Psychology

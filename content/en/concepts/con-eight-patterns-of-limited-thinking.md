@@ -16,6 +16,7 @@ related:
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
 - "The source is a web page on cognitive behavioral therapy; the eight patterns it lists were not confirmed and are not reproduced here."
+- "A general search found no standard eight-item list; published lists have 13 types (Simply Psychology article, fetched) and Beck is credited there with identifying distortions in 1963. Beck (2020) and the APA Dictionary were not opened."
 - "No author is credited for the list."
 ---
 

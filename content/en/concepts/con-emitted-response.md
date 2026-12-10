@@ -13,7 +13,7 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-latent-learning", title: "Latent Learning", type: "مفهوم"
 gaps:
-- "The attribution of the term to B. F. Skinner is made from general knowledge and the original book was not opened."
+- "Skinner (1938), The Behavior of Organisms, Appleton-Century, was confirmed (Wikipedia fetched), which also states that operant behavior has no observable eliciting stimulus; the word emitted itself was not found on that page, though search results describe operants as emitted. The 1930s timing of the distinction and the original book text were not checked."
 - "The source is an Arabic counseling text; its wording was not checked."
 ---
 

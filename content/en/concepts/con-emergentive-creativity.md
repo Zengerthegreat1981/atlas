@@ -13,8 +13,8 @@ related:
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "The attribution of the five-level scheme to Irving A. Taylor (1959) is made from general knowledge and the original article was not opened."
-- "The description of the other levels is brief and unverified."
+- "Taylor (1959), The Nature of the Creative Process, in P. Smith (Ed.), Creativity, Hastings House, was confirmed by search and a fetched secondary page (thesecondprinciple.com), which lists five levels with expressive, productive, inventive and innovative matching this page; that page names the fifth level imaginative, and secondary sources differ on the top-level name, so the label emergentive was not confirmed. Taylor's original text was not opened."
+- "The description of the other levels is brief and not checked against the original."
 ---
 
 # Emergentive Creativity

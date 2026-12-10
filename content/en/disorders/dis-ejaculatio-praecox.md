@@ -14,8 +14,7 @@ related:
 - id: "dis-disorders-of-sexual-preference", title: "Disorders of Sexual Preference", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence figures were not checked."
-- "No source page was opened."
+- "Confirmed from Wikipedia (fetched): DSM-5 criteria of about one minute after vaginal penetration, over six months, with distress; ICD-10 code F52.4; main proposed causes. The occurrence-in-most-encounters threshold, ICD-11 wording and prevalence figures were not confirmed, and the Arabic source and textbook editions were not checked."
 ---
 
 # Ejaculatio Praecox

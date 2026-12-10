@@ -15,8 +15,8 @@ related:
 - id: "dis-compulsive-sexual-behaviour", title: "Compulsive Sexual Behaviour", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The dates when manuals dropped the category were not confirmed."
-- "No source page was opened."
+- "Confirmed from Wikipedia and a WHO working group summary: ICD-10 (adopted 1990) code F66.1, DSM-III 1980 category dropped in DSM-III-R 1987, ICD-11 approved 2019 and in effect January 2022 without the category."
+- "The WHO ICD-11 browser page and the DSM texts were not opened; the Arabic source was not checked."
 ---
 
 # Egodystonic Sexual Orientation
@@ -29,7 +29,7 @@ The category was included in the ICD-10 chapter on psychological and behavioural
 
 ## Classification History
 
-Earlier manuals listed homosexuality itself as a disorder. These were revised, and DSM-III contained a similar egodystonic category that was dropped in later editions. ICD-11 removed the category entirely, and the World Health Organization states that sexual orientation is not a mental disorder. Exact dates for these changes were not verified here.
+Earlier manuals listed homosexuality itself as a disorder. These were revised, and DSM-III (1980) contained a similar category, egodystonic homosexuality, which was removed in DSM-III-R in 1987. ICD-10 was adopted in 1990 with the category as F66.1. A WHO working group recommended deleting it in 2014, citing lack of clinical utility and potential for harm, and ICD-11, approved in 2019 and in effect from January 2022, omits it.
 
 ## Clinical and Social Context
 

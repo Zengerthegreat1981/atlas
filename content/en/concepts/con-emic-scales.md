@@ -13,7 +13,7 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "The attribution of the emic and etic distinction to Kenneth Pike (1954) is made from general knowledge and was not verified."
+- "Pike coining emic and etic in 1954 from phonemic and phonetic was confirmed in Wikipedia (fetched); Berry (1989), Int. J. Psychol. 24, 721-735 was confirmed by search only. The use of the phrase emic scales itself was not found in a public source."
 - "The source is an Arabic family counseling text; the way it uses the term for scales was not checked."
 ---
 

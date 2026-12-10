@@ -654,3 +654,6 @@ con-emotional-stability: kept-unverified (Costa & McCrae 1992 confirmed via sear
 con-emotionally-disturbed: corrected (added IDEA 34 CFR 300.8(c)(4) source/gap, confirmed via CTC page fetch; ed.gov and Ohio fetches blocked; Arabic dictionary uncheckable)
 dis-ejaculatio-praecox: kept-unverified; DSM-5 1 min/6 months/distress, ICD-10 F52.4, causes confirmed via Wikipedia fetch and search; ICD-11 detail, textbook editions, Arabic source unchecked
 con-elementary-hallucinations: kept-unverified; elementary vs complex and examples confirmed via Wikipedia Hallucination fetch (Springer entry blocked by login redirect); Arabic source unchecked
+con-emergentive-creativity: kept-unverified; Taylor 1959 chapter and 5-level scheme confirmed via search + thesecondprinciple fetch, but fifth level named imaginative there, emergentive label unconfirmed; Arabic source unchecked
+con-emic-scales: kept-unverified; Pike 1954 emic/etic confirmed via Wikipedia fetch, Berry 1989 via search; term 'emic scales' not found in sources; Arabic source unchecked
+con-emitted-response: kept-unverified; Skinner 1938 Appleton-Century confirmed via Wikipedia fetch, respondent/operant distinction confirmed, 'emitted' wording only via search; Arabic source unchecked

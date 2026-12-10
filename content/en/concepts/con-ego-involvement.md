@@ -14,7 +14,7 @@ related:
 - id: "con-bias", title: "Bias", type: "مفهوم"
 - id: "thk-gallport", title: "Gordon W. Allport", type: "مفكر"
 gaps:
-- "The attribution of work on ego-involvement to Sherif and Cantril (1947) and Allport is made from general knowledge and was not verified."
+- "Sherif and Cantril (1947), The Psychology of Ego-Involvements, Wiley, was confirmed in library catalog records and social judgment theory claims in a Wikipedia article; Allport's writing on the topic and the Hall and Lindzey edition were not confirmed."
 - "The source is a personality theories glossary; its entry was not checked."
 ---
 
@@ -41,5 +41,5 @@ Ego-involvement is not a single measured trait. Researchers have separated diffe
 ## Sources
 
 - Hall, C. S., & Lindzey, G. (1978). Theories of Personality (3rd ed.). Wiley.
-- Sherif, M., & Cantril, H. (1947). The Psychology of Ego-Involvements. Wiley.
+- Sherif, M., & Cantril, H. (1947). The Psychology of Ego-Involvements: Social Attitudes and Identifications. Wiley.
 - Term source in the Atlas book collection: نظريات الشخصية_لندزي, p. 716.

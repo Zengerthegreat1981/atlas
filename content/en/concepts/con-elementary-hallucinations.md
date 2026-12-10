@@ -14,7 +14,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The source is an Arabic book on cognitive therapy for early psychosis; its definition was not checked."
-- "The contrast with complex hallucinations is given in standard descriptive terms and no author is credited."
+- "The elementary versus complex contrast, tinnitus as an elementary auditory hallucination, and epilepsy and migraine examples were confirmed in the Wikipedia Hallucination article (fetched); Sims (2002) and the APA Dictionary were not opened."
 ---
 
 # Elementary Hallucinations

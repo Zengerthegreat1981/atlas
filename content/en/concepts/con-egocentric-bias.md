@@ -13,7 +13,7 @@ related:
 - id: "con-bias", title: "Bias", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
-- "The attribution of the classic study of overestimated contribution to Ross and Sicoly (1979) is made from general knowledge and was not verified."
+- "Ross and Sicoly (1979), JPSP 37(3), 322-336, was confirmed by search (abstract: five experiments on memory availability and responsibility for group products); that couples and sports teams were the samples was not confirmed from a fetched page. Fairness findings are supported by Greenberg (1983) per Wikipedia. The Arabic source was not checked."
 - "The source is a popular science book; its wording was not checked."
 ---
 
