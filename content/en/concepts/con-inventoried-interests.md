@@ -23,7 +23,7 @@ Inventoried interests are the interests a person reports on a structured questio
 
 ## Origins
 
-Early researchers in vocational psychology distinguished several ways of identifying interests: expressed interests (what a person says they like), manifest interests (what they actually do), tested interests (what they know) and inventoried interests (what they report on a questionnaire). The interest inventory tradition grew in the first half of the twentieth century, with well-known instruments such as the Strong Interest Inventory and Kuder preference records. The classification used in the Arabic source follows this general line.
+Donald Super is credited with organizing four ways of identifying interests: expressed interests (what a person says they like), manifest interests (what they actually do), tested interests (what they know) and inventoried interests (what they report on a questionnaire). The interest inventory tradition grew in the first half of the twentieth century, with well-known instruments such as the Strong Interest Inventory and Kuder preference records. The classification used in the Arabic source follows this general line.
 
 ## Core Idea
 

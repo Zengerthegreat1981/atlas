@@ -14,6 +14,7 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 gaps:
+- "Checked against public sources: the APA Dictionary definition of intuition, Jung's four functions, and Kahneman's account of intuition. Origin of the Latin term, the application examples and the Arabic source-book page were not checked."
 - "How intuition is defined varies between personality theory, cognitive psychology and everyday usage."
 ---
 

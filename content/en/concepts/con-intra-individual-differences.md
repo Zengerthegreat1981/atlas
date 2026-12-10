@@ -14,7 +14,7 @@ related:
 - id: "con-individual-differences", title: "Individual Differences", type: "مفهوم"
 - id: "con-index-scores", title: "Index Scores", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Cronbach (1957) exists as cited and concerns individual differences and the two disciplines. Allport (1937), Hamaker (2012) and the Arabic source-book page were not checked."
 ---
 
 # Intra-Individual Differences

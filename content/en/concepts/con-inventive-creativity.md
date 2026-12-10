@@ -14,7 +14,7 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "con-creative-process", title: "Creative Process", type: "مفهوم"
 gaps:
-- "The classification of creativity into levels or kinds (including an inventive kind) varies by author; attribution of this label is not confirmed."
+- "Secondary sources confirm a five-level scheme attributed to Irving Taylor that includes an inventive level, but level names vary and the original text was not opened; the Arabic source-book citation is uncheckable."
 ---
 
 # Inventive Creativity
@@ -23,7 +23,7 @@ Inventive creativity is the form of creativity that produces new devices, method
 
 ## Origins
 
-Several writers have proposed ladders of creative levels. Irving Taylor, for example, is often cited in textbooks for a scheme with expressive, productive, inventive, innovative and emergentive levels. Because the source book entry and its author are not fully confirmed here, this page describes the idea generically, and readers should check the original scheme before relying on the labels.
+Several writers have proposed ladders of creative levels. Irving Taylor, for example, is often cited in textbooks for a five-level scheme running from expressive through inventive and innovative to an emergent level; the label of the second level (productive or technical) and of the fifth differ between secondary sources. Because the source book entry and its author are not fully confirmed here, this page describes the idea generically, and readers should check the original scheme before relying on the labels.
 
 ## Core Idea
 

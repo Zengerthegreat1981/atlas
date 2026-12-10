@@ -14,7 +14,7 @@ related:
 - id: "con-indirect-measurement", title: "Indirect Measurement", type: "مفهوم"
 - id: "con-index-scores", title: "Index Scores", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Stevens (1946) with its four scale levels and the Celsius example. Michell (1999), Norman (2010), the Likert and IQ remarks and the Arabic source-book page were not checked."
 ---
 
 # Interval Scale

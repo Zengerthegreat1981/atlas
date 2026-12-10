@@ -15,7 +15,7 @@ related:
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 - id: "con-dependency-conflict", title: "Dependency Conflict", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Lewin (1935) as the source of approach-avoidance conflict. Freud (1923), Brenner (1982), the defence and treatment passages and the Arabic source-book page were not checked."
 ---
 
 # Intrapsychic Conflict

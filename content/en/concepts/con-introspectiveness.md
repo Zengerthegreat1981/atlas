@@ -14,7 +14,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
 - "The measure from which the source takes this term was not confirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Wundt, Titchener and behaviourist criticism, Nisbett and Wilson (1977), and the Trapnell and Campbell (1999) citation. Boring (1953), the Eurich remark and the Arabic source-book page were not checked."
 ---
 
 # Introspectiveness

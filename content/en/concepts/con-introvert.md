@@ -14,6 +14,7 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
+- "Checked against public sources: Jung's origin of the terms, Eysenck's arousal account, low extraversion in the Big Five, ambiversion, and shyness versus introversion. The APA Dictionary entry for introvert was not opened, and the Arabic source-book page was not checked."
 - "Exact figures on how common introversion is differ by instrument and are not given here."
 ---
 

@@ -954,3 +954,43 @@ con-interest-maturity: kept-unverified: Low 2005, Super 1957, Strong 1943 refs c
 con-internalization: kept-unverified: Ryan&Deci 2000, Laplanche&Pontalis details, APA definition confirmed; Vygotsky edition and Arabic source-book citation unchecked
 con-interoceptive-cues: kept-unverified: Clark 1986, Craig 2002, Barlow&Craske 2007 refs confirmed; meta-analysis claim and Arabic source-book citation unchecked
 con-interpersonal-anxiety: corrected: editor order of Current Psychotherapies 10th ed fixed (Wedding & Corsini); Sullivan self-system and DSM/ICD confirmed; Clark&Wells and Arabic source-book citation unconfirmed, badge kept
+con-intuitive-thought-stage: kept-unverified: Piaget substage ages 4-7, centration, conservation confirmed (Lumen); Piaget books and Arabic source-book citation unchecked
+con-inventive-creativity: corrected: Taylor five-level scheme confirmed via secondary sources but level labels vary, softened; Arabic source-book citation uncheckable, badge kept
+con-inventoried-interests: kept-unverified: Super's four interest categories and APA-style definition confirmed (iResearchNet, Holland 1997 listed); Super&Crites 1962 and Arabic source-book citation unchecked
+con-involuntary-dyskinetic-movements: kept-unverified: Guy 1976 ECDEU manual and AIMS procedure confirmed (Merck Manual); DSM-5 and Arabic source-book citation unchecked
+con-ipsative-measurement: kept-unverified: Cattell 1944 and Hicks 1970 refs confirmed via secondary citations; fetch-blocked for Sage/Springer/PMC full text; Arabic source-book citation uncheckable
+con-intersexual-selection: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-interval-scale: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-intj-personality-type: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-intp-personality-type: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-intra-individual-differences: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-intrapsychic-conflict: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-introspectiveness: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-introversive-type: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-introvert: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+con-intuition: kept-unverified: no errors found; claims confirmed via fetched public sources, but Arabic source-book citation and some refs unchecked so badge stays
+dis-jealous-type-delusional-disorder: corrected: DSM subtype checked; uncheckable Arabic source and unreviewed clinical claims retain unverified
+con-joint-custody: corrected: Bauserman meta-analysis checked; remaining sources and Arabic citation retain unverified
+con-judgment-under-uncertainty: corrected: Tversky and Kahneman article checked; remaining sources and Arabic citation retain unverified
+con-jury-selection: corrected: US jury-selection law checked; psychology sources and Arabic citation retain unverified
+con-jury-shadowing: corrected: National Center for State Courts source added; unreviewed sources and Arabic citation retain unverified
+con-juvenile-court: corrected: U.S. origins and due-process source checked; unreviewed sources and Arabic citation retain unverified
+con-kellys-individuality-corollary: kept-unverified: Arabic source-book citation not publicly checkable
+con-kellys-range-corollary: kept-unverified: Arabic source-book citation not publicly checkable
+con-khat-use: kept-unverified: Arabic source-book citation not publicly checkable
+con-kindness-character-strength: kept-unverified: Arabic source-book citation not publicly checkable
+con-knowledge-illusion: kept-unverified: Arabic source-book citation not publicly checkable
+dis-koumpounophobia: kept-unverified: Arabic source-book citation not publicly checkable
+con-labeling-and-self-stereotyping: kept-unverified: Arabic source-book citation not publicly checkable
+con-lability-of-affect: kept-unverified: Arabic source-book citation not publicly checkable
+con-lack-of-empathy: kept-unverified: Arabic source-book citation not publicly checkable
+con-lack-of-guilt: kept-unverified: Arabic source-book citation not publicly checkable
+dis-kainophobia: corrected: unsupported dictionary claim removed; Arabic citation and listed sources retain unverified
+con-kaplan-time-orientation-theory: kept-unverified: no reliable public source identified for the Kaplan attribution
+con-kappa-coefficient: corrected: Cohen and Landis-Koch claims checked; APA and Arabic citations retain unverified
+con-kellys-commonality-corollary: corrected: public secondary sources checked; listed books and Arabic citation retain unverified
+con-isfj-personality-type: kept-unverified: letters, traits, careers, MBTI criticisms confirmed (Simply Psychology); MBTI Manual, Pittenger 1993 (existence confirmed via search), Arabic source-book citation unchecked
+con-isfp-personality-type: kept-unverified: letters, traits, careers, MBTI criticisms confirmed (Simply Psychology); MBTI Manual and Arabic source-book citation unchecked
+con-istp-personality-type: kept-unverified: general MBTI description confirmed via search; fetch-blocked (MasterClass 403), Arabic source-book citation uncheckable
+con-item-bank: kept-unverified: definition, stored fields, CAT use confirmed (Wikipedia); textbooks and Arabic source-book citation unchecked; gaps updated
+dis-jacksonian-epilepsy: kept-unverified: Jacksonian march, naming after Jackson, ILAE aware/impaired split confirmed (Wikipedia); causes, Todd paralysis, refs and Arabic source-book citation unchecked (medlink/NCBI fetch-blocked); gaps updated

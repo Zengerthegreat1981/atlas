@@ -15,8 +15,7 @@ related:
 - id: "dis-akinetic-epilepsy", title: "Akinetic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cerebellar-epilepsy", title: "Cerebellar Epilepsy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Details of Jackson's own descriptions were not checked."
-- "No source page was opened."
+- "Jacksonian march, the naming after John Hughlings Jackson and the ILAE aware or impaired-awareness split were confirmed in a general encyclopedia page; Jackson's own descriptions, causes, Todd paralysis details and the listed references were not checked in full, and the Arabic source-book citation is uncheckable."
 ---
 
 # Jacksonian Epilepsy

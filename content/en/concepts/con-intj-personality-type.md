@@ -15,7 +15,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 - id: "con-enfp-personality-type", title: "ENFP Personality Type", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Myers-Briggs origins in Jung, the 16 types, the McCrae and Costa (1989) article and its Big Five mapping, and the publisher's caution against hiring use. The Manual, Jung's volume, the population-share remark and the Arabic source-book page were not checked."
 ---
 
 # INTJ Personality Type

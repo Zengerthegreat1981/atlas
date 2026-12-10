@@ -13,7 +13,8 @@ related:
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-norm", title: "Norm", type: "مفهوم"
-gaps: []
+gaps:
+- "The definition and stored fields were confirmed in a general encyclopedia page; the cited textbooks and the Arabic source-book citation were not checked."
 ---
 
 # Item Bank

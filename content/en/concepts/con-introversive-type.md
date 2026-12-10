@@ -14,7 +14,7 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Jung's Psychological Types (1921, Collected Works Vol. 6), Eysenck's arousal account, introversion as low extraversion in the Big Five, and shyness versus introversion. John and Srivastava (1999) and the Arabic source-book page were not checked."
 ---
 
 # Introversive Type

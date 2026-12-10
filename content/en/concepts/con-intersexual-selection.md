@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "sch-evolutionary-psychology", title: "Evolutionary Psychology", type: "مدرسة"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Darwin's 1871 Descent of Man and the intersexual versus intrasexual distinction, runaway selection and the Buss 1989 article exist as cited. Sensory bias, Andersson (1994) and the Arabic source-book page were not checked."
 ---
 
 # Intersexual Selection

@@ -14,7 +14,7 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Checked against public sources: Myers-Briggs origins in Jung, the McCrae and Costa (1989) article, retest instability of type, and the Pittenger (2005) citation details. The Manual and the Arabic source-book page were not checked."
 ---
 
 # INTP Personality Type
