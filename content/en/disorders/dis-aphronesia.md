@@ -24,7 +24,7 @@ Aphronesia is a rare, archaic term that appears in some older dictionaries for f
 
 ## Origins
 
-The word derives from a Greek root for lack of sense. Old medical and psychological vocabularies used a large number of terms for impaired understanding, such as imbecility, idiocy and folly, which gradually fell out of use because of stigma and imprecision. The source of this specific term in the Arabic dictionary is not confirmed.
+The word appears to derive from the Greek adjective aphron, meaning senseless or foolish, which also gives the Greek noun aphrosyne (folly). Aphronesia itself was not found in the standard sources consulted, so it may be a rare or non-standard coinage. Old medical and psychological vocabularies used a large number of terms for impaired understanding, such as imbecility, idiocy and folly, which gradually fell out of use because of stigma and imprecision. The source of this specific term in the Arabic dictionary is not confirmed.
 
 ## Modern Equivalents
 

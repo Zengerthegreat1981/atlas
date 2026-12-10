@@ -17,11 +17,12 @@ related:
 gaps:
 - "The exact meaning intended by the source book was not confirmed."
 - "The term is informal and is not found in classification systems."
+- "Wikipedia's Chemophobia article was consulted for the IUPAC wording and the non-clinical status; the Atlas source's own gloss remains unknown."
 ---
 
 # Chemophobia
 
-Chemophobia is a popular term for an irrational fear or avoidance of chemicals, especially synthetic ones. It is not a clinical diagnosis, and it is sometimes used loosely in discussions of public attitudes to science. Its entry in the Atlas collection comes from a book on fears, where it is listed among phobias without further detail.
+Chemophobia (also called chemonoia) is a popular term for an aversion to or prejudice against chemicals or chemistry; IUPAC's toxicology glossary defines it as an irrational fear of chemicals. Despite the suffix it is mostly described as a non-clinical attitude, not a phobia in the medical sense, and some commentators argue that concern about particular chemicals is not always irrational. It is not a clinical diagnosis, and it is sometimes used loosely in discussions of public attitudes to science. Its entry in the Atlas collection comes from a book on fears, where it is listed among phobias without further detail.
 
 ## Meaning and Origin of the Term
 
@@ -45,4 +46,5 @@ Descriptively, the psychological approach with the strongest research support fo
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
+- Wikipedia contributors. Chemophobia. Wikipedia (en.wikipedia.org/wiki/Chemophobia), citing IUPAC (2007) glossary of terms used in toxicology and Saleh, R., Bearth, A., & Siegrist, M. (2019), "Chemophobia" today, Risk Analysis.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 128.

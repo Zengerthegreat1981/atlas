@@ -17,6 +17,7 @@ related:
 gaps:
 - "The intended meaning was not determined; both colour and chlorine readings are possible."
 - "No standard source was found for the term."
+- "Popular phobia lists give the meaning as fear of the colour green, but no clinical source was found, and the chlorine reading remains possible."
 ---
 
 # Chlorophobia
@@ -45,4 +46,5 @@ Descriptively, the psychological approach with the strongest research support fo
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
+- Wikipedia contributors. List of phobias. Wikipedia (en.wikipedia.org/wiki/List_of_phobias); a popular list that itself warns unsourced entries may be unreliable.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 128.

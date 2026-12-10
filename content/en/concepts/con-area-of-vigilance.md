@@ -18,7 +18,7 @@ gaps:
 
 # Area of Vigilance
 
-Area of vigilance is a term from an Arabic-language reference on psychology, appearing alongside area of modulation, that relates to sustained alertness. The exact definition could not be confirmed.
+Area of vigilance is a term listed in an Arabic-language psychology reference, appearing alongside area of modulation. It is not a standard term in the English-language literature, and its meaning is unconfirmed; the link to sustained alertness is only inferred from the word vigilance.
 
 ## Context
 

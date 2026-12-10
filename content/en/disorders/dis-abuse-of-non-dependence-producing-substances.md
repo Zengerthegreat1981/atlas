@@ -15,20 +15,20 @@ related:
 - id: "dis-alcohol-use-disorder", title: "Alcohol Use Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "ICD-10 code details and the ICD-11 equivalent were not verified."
-- "Examples of substances are generic and not checked against the ICD text."
+- "The Clinical Features, Assessment and Treatment sections are general and were not checked against a specific textbook."
 ---
 
 # Abuse of Non-Dependence-Producing Substances
 
-Abuse of non-dependence-producing substances is a category from the ICD-10 classification covering the harmful or inappropriate use of substances that do not typically produce dependence, such as some laxatives, antacids, vitamins, steroids, herbal remedies and analgesics. It is recorded when a person misuses such a product, usually without medical need, in a way that damages health. The category sits among mental and behavioral disorders in that older classification.
+Abuse of non-dependence-producing substances is category F55 of the WHO's ICD-10, in the chapter on mental and behavioural disorders. It covers harmful or inappropriate use of substances that are not classed as psychoactive in the sense of the F10-F19 block, so they do not cause dependence in the usual way. ICD-10 lists nine subcodes by type of substance: antidepressants, laxatives, analgesics, antacids, vitamins, steroids or hormones, herbal or folk remedies, other substances and unspecified substance.
 
 ## Origins and Classification
 
-ICD-10, published by the World Health Organization, included a code for this type of harmful use, which was described as a pattern of taking non-psychoactive or non-dependence-forming products without medical need. The later ICD-11 reorganized substance-related categories, and the exact mapping of this entry into ICD-11 was not checked. DSM-5-TR does not have an identical category.
+ICD-10, published by the World Health Organization, places F55 outside the psychoactive substance block (F10-F19), which is the part of the classification that deals with dependence syndromes. The subcodes follow the type of product misused. The later ICD-11 reorganized substance-related categories, and the exact mapping of this entry into ICD-11 was not checked. DSM-5-TR was not compared.
 
 ## Clinical Features
 
-Examples cited in clinical texts include repeated laxative use for weight control or to feel cleansed, overuse of pain relievers, frequent use of antacids, misuse of vitamins or tonics and use of anabolic steroids. The motives vary and include worry about health, body image concerns, habit and the belief that the product is harmless. Because these substances do not cause the typical features of dependence, the term emphasizes harm and misuse rather than craving.
+Examples within the ICD-10 subcodes include repeated laxative use for weight control or to feel cleansed, overuse of pain relievers, frequent use of antacids, misuse of vitamins or tonics and use of anabolic steroids. The motives vary and include worry about health, body image concerns, habit and the belief that the product is harmless. Because these substances do not cause the typical features of dependence, the term emphasizes harm and misuse rather than craving.
 
 ## Assessment
 
@@ -40,7 +40,7 @@ Care aims to stop the harmful pattern and to address its cause. This may involve
 
 ## Sources
 
-- World Health Organization. (2019). International Classification of Diseases, 11th Revision (ICD-11). World Health Organization.
+- World Health Organization. International Statistical Classification of Diseases and Related Health Problems, 10th Revision (ICD-10), category F55 (subcodes F55.0-F55.9 as listed by the German federal health portal, gesund.bund.de).
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: علم النفس الفسيولوجى (الكتاب الازرق) ♦, p. 367.

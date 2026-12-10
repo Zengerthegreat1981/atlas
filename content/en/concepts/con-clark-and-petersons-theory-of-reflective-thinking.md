@@ -14,6 +14,7 @@ related:
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
 gaps:
 - "The exact formulation of 'Clark and Peterson's theory of reflective thinking' in the source book was not checked; this page describes the teacher-thinking framework generically."
+- "The Clark and Peterson (1986) chapter was confirmed as Teachers' thought processes in the Handbook of Research on Teaching (3rd ed., ed. Wittrock, Macmillan); its title does not use the phrase reflective thinking, so the phrase is likely the source book's wording. Page ranges differ between listings (255-296 or 255-297)."
 ---
 
 # Clark and Peterson's Theory of Reflective Thinking

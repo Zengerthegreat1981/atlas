@@ -21,7 +21,7 @@ gaps:
 
 # Automatonophobia
 
-Automatonophobia is a name used in lists of phobias for an intense fear of objects that falsely seem to be conscious or alive, such as mannequins, dolls, waxwork figures or humanoid robots. It is a descriptive label rather than a separate diagnosis in DSM-5-TR or ICD-11. Interest in it comes from the unease that lifelike figures can cause, which in some people becomes marked and disabling.
+Automatonophobia is a name used in lists of phobias for an intense fear of objects that falsely seem to be conscious or alive, such as mannequins, dolls, waxwork figures, statues, ventriloquist dummies, animatronic figures or humanoid robots. It is a descriptive label rather than a separate diagnosis in DSM-5-TR or ICD-11. Interest in it comes from the unease that lifelike figures can cause, which in some people becomes marked and disabling.
 
 ## Meaning and Origin of the Term
 
@@ -44,5 +44,6 @@ Descriptively, the psychological approach with the strongest research support fo
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
+- Healthline. Automatonophobia (consumer health article describing it as fear of human-like figures; not a clinical reference).
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 127.

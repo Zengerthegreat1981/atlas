@@ -25,7 +25,7 @@ Bacteriophobia is a term for an excessive, persistent fear of bacteria and the i
 
 ## Meaning and Origin of the Term
 
-The word combines bacterium, the microscopic organism, with the Greek-derived suffix for fear. Reference works on psychology list it among the many named phobias, and the Atlas collection takes it from a standard English-Arabic dictionary of psychology, where it is rendered with a term meaning phobia of bacteria. Related labels, such as germophobia and mysophobia, are used for similar fears.
+The word combines bacterium, the microscopic organism, with the Greek-derived suffix for fear. Reference works on psychology list it among the many named phobias, and the Atlas collection takes it from a standard English-Arabic dictionary of psychology, where it is rendered with a term meaning phobia of bacteria. Consumer and clinic health pages treat it as another name for mysophobia (also called germophobia or germaphobia), the fear of contamination and germs, classed as a type of specific phobia; the word germs there covers bacteria, viruses and other microorganisms.
 
 ## Clinical Features
 
@@ -44,5 +44,6 @@ Descriptively, the psychological approach with the strongest research support fo
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
+- Cleveland Clinic. Mysophobia (germophobia) (patient-information page listing bacteriophobia among alternative names).
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 67.

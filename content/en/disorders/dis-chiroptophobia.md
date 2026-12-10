@@ -17,6 +17,7 @@ related:
 gaps:
 - "The Greek derivation is the usual account and was not checked against a source page."
 - "The word comes from a popular catalogue of phobias, and its definition was not confirmed in a standard clinical source."
+- "Popular phobia lists give the meaning as fear of bats, which matches the page; no clinical or dictionary source for the term was found."
 ---
 
 # Chiroptophobia
@@ -45,4 +46,5 @@ Descriptively, the psychological approach with the strongest research support fo
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
+- Wikipedia contributors. List of phobias. Wikipedia (en.wikipedia.org/wiki/List_of_phobias); a popular list that itself warns unsourced entries may be unreliable.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 128.

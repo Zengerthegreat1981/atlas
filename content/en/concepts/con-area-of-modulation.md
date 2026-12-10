@@ -17,11 +17,11 @@ gaps:
 
 # Area of Modulation
 
-Area of modulation is a term from an Arabic-language reference on psychological measurement, used for a region within a scale or test range where responses are regulated. The exact definition could not be confirmed.
+Area of modulation is a term listed in an Arabic-language psychology reference. It is not a standard term in the English-language literature, and no reliable definition could be found; its meaning and origin are unconfirmed.
 
 ## Context
 
-The term appears together with area of vigilance in the same part of a measurement text. In general, modulation in psychology refers to the adjustment of the strength of a response or signal.
+The term appears together with area of vigilance in the same part of the source book. In general, modulation in psychology refers to the adjustment of the strength of a response or signal.
 
 ## Status of This Entry
 

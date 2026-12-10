@@ -15,6 +15,7 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The exact definition of 'cognitive defenses' in the source book was not confirmed; the page is a general description."
+- "The term is not standard in sources checked; the page describes the nearest established concepts (cognitive avoidance of worry, thought suppression)."
 ---
 
 # Cognitive Defenses
@@ -35,11 +36,12 @@ Cognitive and behavioral treatments try to reduce such avoidance. Exposure to fe
 
 ## Limits
 
-The Atlas source lists the term in a clinical handbook of psychological disorders, and the exact definition there was not confirmed here, so this page presents a general description. Research on thought suppression has produced mixed results, and not every form of avoidance is harmful, since attention control and temporary distancing can help in some circumstances. The concept overlaps with experiential avoidance and with defense mechanisms, and authors use these terms differently.
+Cognitive defenses is not a standard label in the literature checked; the closest established ideas are the cognitive avoidance theory of worry (Borkovec and colleagues), which treats worry as verbal thinking that dampens imagery and emotional processing, and experiential avoidance. The Atlas source lists the term in a clinical handbook of psychological disorders, and the exact definition there was not confirmed here, so this page presents a general description. Research on thought suppression has produced mixed results, and not every form of avoidance is harmful, since attention control and temporary distancing can help in some circumstances. The concept overlaps with experiential avoidance and with defense mechanisms, and authors use these terms differently.
 
 ## Sources
 
 - Wegner, D. M., Schneider, D. J., Carter, S. R., & White, T. L. (1987). Paradoxical effects of thought suppression. Journal of Personality and Social Psychology, 53(1), 5-13.
 - Borkovec, T. D., Alcaine, O. M., & Behar, E. (2004). Avoidance theory of worry and generalized anxiety disorder. In R. G. Heimberg, C. L. Turk, & D. S. Mennin (Eds.), Generalized Anxiety Disorder: Advances in Research and Practice. Guilford Press.
 - Barlow, D. H. (Ed.). (2014). Clinical Handbook of Psychological Disorders (5th ed.). Guilford Press.
+- Sibrava, N. J., & Borkovec, T. D. (2006). The cognitive avoidance theory of worry. In G. C. L. Davey & A. Wells (Eds.), Worry and Its Psychological Disorders. Wiley (title seen in search results; text not read).
 - Term source in the Atlas book collection: مرجع إكلينيكي في الاضطرابات النفسية - دليل علاجي تفصيلي دينية ه. بارلو, p. PDF 1242.

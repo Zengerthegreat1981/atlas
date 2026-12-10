@@ -17,11 +17,12 @@ related:
 gaps:
 - "The origin of the term and individual colour phobias was not traced."
 - "The word comes from a popular catalogue of phobias, and its definition was not confirmed in a standard clinical source."
+- "Public sources (Cleveland Clinic, Wikipedia) treat chromophobia and chromatophobia as the same fear of colours, usually a conditioned response, and say clinical colour phobias are rare; no formal diagnostic source was found."
 ---
 
 # Chromatophobia
 
-Chromatophobia is a term for an intense fear of colours, either of colour in general or of particular colours. It is a descriptive label used in psychology dictionaries and phobia lists, not a formal diagnostic category. A standard English-Arabic dictionary of psychology in the Atlas collection lists it with a term meaning fear of colours.
+Chromatophobia is a term for an intense fear of colours, either of colour in general or of particular colours. It is also written chromophobia in public health sources. It is a descriptive label used in psychology dictionaries and phobia lists, not a formal diagnostic category. A standard English-Arabic dictionary of psychology in the Atlas collection lists it with a term meaning fear of colours.
 
 ## Meaning and Origin of the Term
 
@@ -45,4 +46,6 @@ Descriptively, the psychological approach with the strongest research support fo
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
+- Cleveland Clinic. Chromophobia (fear of colors). my.clevelandclinic.org/health/diseases/22580-chromophobia-fear-of-colors
+- Wikipedia contributors. Chromophobia. Wikipedia (en.wikipedia.org/wiki/Chromophobia).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 93.

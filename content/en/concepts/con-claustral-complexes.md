@@ -15,11 +15,12 @@ related:
 - id: "con-collective-unconscious", title: "The Collective Unconscious", type: "مفهوم"
 gaps:
 - "The originating theorist and exact definition of 'claustral complexes' were not confirmed; the page describes the term generically."
+- "Secondary summaries attribute the claustral complex (with an anti-claustral form) to Murray's 1938 Explorations in Personality; the primary text was not read, so this is unconfirmed."
 ---
 
 # Claustral Complexes
 
-Claustral complexes is a term used in personality-theory literature for a cluster of motives and fantasies about enclosure, shelter and the wish to return to a protected, womb-like state, together with the fear of being confined. It belongs to the family of depth-psychological ideas that explain adult behavior through early experience, and its precise origin should be confirmed from the source text.
+Claustral complex is a term associated in secondary summaries with Henry A. Murray's personology (Explorations in Personality, 1938), where it refers to residues of prenatal experience: a wish for small, warm, secluded places and, in an opposite form, a need to escape confinement. More broadly it is a term for a cluster of motives and fantasies about enclosure, shelter and the wish to return to a protected, womb-like state, together with the fear of being confined. It belongs to the family of depth-psychological ideas that explain adult behavior through early experience, and its attribution to Murray rests on secondary summaries, not on the primary text, which was not opened.
 
 ## Meaning
 
@@ -27,7 +28,7 @@ The word claustral comes from the Latin for an enclosed place. In personality th
 
 ## Context
 
-Ideas about prenatal and birth experience, security and regression were part of psychoanalytic and related traditions in the early twentieth century, and personality textbooks often introduce them when reviewing theorists who developed lists of motives or complexes. The page in the source book belongs to such a survey of personality theories. Which theorist introduced the term, and whether it was a formal construct or an illustrative label, is not confirmed here.
+Ideas about prenatal and birth experience, security and regression were part of psychoanalytic and related traditions in the early twentieth century, and personality textbooks often introduce them when reviewing theorists who developed lists of motives or complexes. The page in the source book belongs to such a survey of personality theories. Secondary summaries credit Murray, but this has not been checked against the primary text.
 
 ## Interpretation
 
@@ -42,4 +43,5 @@ The term is mostly of historical interest. Modern psychology tends to explain at
 - Hall, C. S., & Lindzey, G. (1978). Theories of Personality (3rd ed.). Wiley.
 - Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Murray, H. A. (1938). Explorations in Personality. Oxford University Press (cited in secondary summaries; primary text not read).
 - Term source in the Atlas book collection: نظريات الشخصية_لندزي, p. 715.
