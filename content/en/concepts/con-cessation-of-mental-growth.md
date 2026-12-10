@@ -15,7 +15,8 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-aging", title: "Aging", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
-gaps: []
+gaps:
+- "Fluid versus crystallized trajectories confirmed on Wikipedia; Horn and Cattell 1967, Schaie 1994, Terman 1916 and the army-recruit claim were not opened, nor the Arabic source book."
 ---
 
 # Cessation of Mental Growth

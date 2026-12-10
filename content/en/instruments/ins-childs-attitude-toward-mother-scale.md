@@ -21,7 +21,7 @@ related:
 - id: "con-parental-emotional-deprivation", title: "Parental Emotional Deprivation", type: "مفهوم"
 - id: "con-attitude-formation", title: "Attitude Formation", type: "مفهوم"
 gaps:
-- "The author and publisher were recalled from general knowledge as Walter Hudson's clinical measurement package and not verified."
+- "Hudson as author, 25 items, 25-175 score range and higher score meaning more problems were seen on a secondary scale-database page; WALMYR is the publisher. The cut-offs and the date of the scoring manual (a catalogue lists 1997, Tallahassee) were not confirmed from the publisher."
 - "Item count, scoring and cut-offs were not confirmed."
 - "Reliability and validity evidence were not reviewed."
 ---

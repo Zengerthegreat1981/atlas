@@ -15,7 +15,8 @@ related:
 - id: "con-stress-axis", title: "Stress Axis", type: "مفهوم"
 gaps:
 - "Whether true cerebellar seizures exist is disputed and was not checked in a source page."
-- "The origin of the term was not traced."
+- "The Hughlings Jackson 1871 attribution came from a search summary only; the full source was blocked."
+- "Fisher 2017, Kolb and Whishaw, the APA Dictionary and the Arabic source book were not checked."
 ---
 
 # Cerebellar Epilepsy
@@ -24,7 +25,7 @@ Cerebellar epilepsy is an old term for seizure-like episodes thought to arise fr
 
 ## Origin of the Term
 
-The term dates from earlier neurology, when seizures were classified by the part of the brain thought to be involved. Some historical accounts described brief tonic attacks in people with cerebellar lesions, sometimes called cerebellar fits. The first user of the label was not traced, and it is not part of the present classification of epilepsy by the International League Against Epilepsy.
+The term dates from earlier neurology, when seizures were classified by the part of the brain thought to be involved. Some historical accounts described brief tonic attacks in people with cerebellar lesions, sometimes called cerebellar fits. The older term cerebellar fits is generally associated with John Hughlings Jackson's 1871 description of a boy with a cerebellar lesion and tetanus-like attacks (seen in a search summary of a case report; the full text was not opened). The first user of the label was not traced, and it is not part of the present classification of epilepsy by the International League Against Epilepsy.
 
 ## Current View
 

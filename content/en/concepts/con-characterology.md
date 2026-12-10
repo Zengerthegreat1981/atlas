@@ -14,7 +14,8 @@ edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "ins-neo-pi-r", title: "The Revised NEO Personality Inventory", type: "أداة قياس"
-gaps: []
+gaps:
+- "Confirmed from public pages: Le Senne, Traité de caractérologie (PUF, 1945) with emotivity, activity and resonance; Klages English translation 1929. Allport critique, Kretschmer link and the Arabic source book were not checked."
 ---
 
 # Characterology
@@ -40,6 +41,6 @@ Critics, including Gordon Allport in the English-speaking world, argued that the
 ## Sources
 
 - Le Senne, R. (1945). Traité de caractérologie. Presses Universitaires de France.
-- Klages, L. (1926). The Science of Character. Allen and Unwin. Translated by W. H. Johnston.
+- Klages, L. (1929). The Science of Character (W. H. Johnston, Trans.). London: Allen and Unwin. (German original: Grundlagen der Charakterkunde, 1926.)
 - Allport, G. W. (1937). Personality: A Psychological Interpretation. Henry Holt.
 - Source book for this term: معجم علم النفس ٤ (2), p. 240.

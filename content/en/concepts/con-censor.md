@@ -17,7 +17,8 @@ related:
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 - id: "con-repression", title: "Repression and the Primary Defense Mechanisms", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed on Wikipedia: censorship introduced in The Interpretation of Dreams, press-censorship analogy, later assigned to the superego. The two-censorships scheme, Laplanche and Pontalis and the Arabic source book were not checked."
 ---
 
 # Censor

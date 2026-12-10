@@ -17,7 +17,8 @@ related:
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 - id: "con-repression", title: "Repression and the Primary Defense Mechanisms", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed on Wikipedia and a Freud text search: dream-censorship disguising dream-thoughts, as in The Interpretation of Dreams. Laplanche and Pontalis, Erdelyi (1985) and the Arabic source book were not checked."
 ---
 
 # Censorship

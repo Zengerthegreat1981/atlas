@@ -16,7 +16,8 @@ related:
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
-gaps: []
+gaps:
+- "Wikipedia confirms the 1960s serotonin chemical imbalance theory is unsupported; Schildkraut 1965, Moncrieff 2022 (journal pages blocked), Lacasse and Leo 2005 and the Arabic source book were not opened."
 ---
 
 # Chemical Imbalance Theory

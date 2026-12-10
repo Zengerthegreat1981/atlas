@@ -21,7 +21,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "ins-scid-5", title: "Structured Clinical Interview for DSM-5 (SCID-5)", type: "أداة قياس"
 gaps:
-- "The specific checklist series meant by the source book was not identified."
+- "Search results show WHO produced the ICD-10 Symptom Checklist and the International Diagnostic Checklists (IDCL, Janca and colleagues, 1990s) for ICD-10; which one the source book means was not identified, and the journal page could not be opened."
 - "Content of individual checklists was not opened."
 - "The relationship to the ICD-11 revision was not examined."
 ---

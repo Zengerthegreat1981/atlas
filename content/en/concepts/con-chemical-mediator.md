@@ -15,7 +15,8 @@ related:
 - id: "con-serotonin-dysregulation", title: "Serotonin Dysregulation", type: "مفهوم"
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
-gaps: []
+gaps:
+- "Loewi 1921 frog-heart experiment and the 1936 Nobel Prize shared with Dale confirmed on Wikipedia; Dale's acetylcholine role, the Loewi citation and the Arabic source book were not checked."
 ---
 
 # Chemical Mediator

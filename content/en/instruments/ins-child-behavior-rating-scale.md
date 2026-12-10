@@ -22,7 +22,7 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The term may denote a type of scale rather than one instrument; the source book describes it as an observation checklist."
-- "No manual or validation data were reviewed."
+- "A search found a teacher-rated Child Behavior Rating Scale (Bronson et al., 1990, Abt Associates) and related instruments such as the Child Behavior Checklist, so the name is used for more than one scale; no manual or validation data were reviewed."
 ---
 
 # Child Behavior Rating Scale
