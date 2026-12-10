@@ -13,7 +13,8 @@ related:
 - id: "con-looking-glass-self", title: "Looking-Glass Self (Cooley)", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: the Rosenberg (1965) book details and its scale. The Rogers, Beck and Cooley attributions and the Arabic source-book page were not checked."
 ---
 
 # Negative Self-Concept

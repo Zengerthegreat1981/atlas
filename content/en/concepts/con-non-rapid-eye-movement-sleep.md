@@ -13,7 +13,8 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
-gaps: []
+gaps:
+- "Stage descriptions and cycle timing confirmed from public sources; the AASM manual and Carskadon and Dement entries and the Arabic source page were not checked."
 ---
 
 # Non-Rapid Eye Movement Sleep

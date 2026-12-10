@@ -13,7 +13,8 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 - id: "con-full-scale-iq", title: "Full Scale IQ", type: "مفهوم"
 - id: "con-composite-iq", title: "Composite IQ", type: "مفهوم"
-gaps: []
+gaps:
+- "WAIS-IV (2008, Pearson) and its verbal and perceptual indices confirmed; the Raven manual citation, the score scale of mean 100 and standard deviation 15, and the Arabic source page were not checked."
 ---
 
 # Non-Verbal IQ

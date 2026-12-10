@@ -15,8 +15,7 @@ related:
 - id: "dis-failure-of-genital-response", title: "Failure of Genital Response", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-lack-or-loss-of-sexual-desire", title: "Lack or Loss of Sexual Desire", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code F52.6 was recalled from memory and not checked."
-- "The mapping to genito-pelvic pain/penetration disorder in DSM-5 was described broadly."
+- "ICD-10 code F52.6 and DSM-5 merger into genito-pelvic pain/penetration disorder confirmed; contributing factors, care advice and the Arabic source page were not checked."
 ---
 
 # Nonorganic Dyspareunia

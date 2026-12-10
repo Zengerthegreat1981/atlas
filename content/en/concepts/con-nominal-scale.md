@@ -13,7 +13,8 @@ related:
 - id: "con-interval-scale", title: "Interval Scale", type: "مفهوم"
 - id: "con-ipsative-measurement", title: "Ipsative Measurement", type: "مفهوم"
 - id: "con-direct-measurement", title: "Direct Measurement", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: Stevens (1946) citation and the four levels, nominal scale properties, the mode and chi-square as suitable statistics, and criticism of the typology. The Cohen (1960) reference and the Arabic source-book page were not checked."
 ---
 
 # Nominal Scale

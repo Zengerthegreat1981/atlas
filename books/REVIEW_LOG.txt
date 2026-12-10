@@ -1160,3 +1160,24 @@ con-naturalistic-fallacy: kept-unverified: Moore 1903 coinage and open-question 
 con-nature-nurture-issue: kept-unverified: Galton 1874 Macmillan confirmed via Wellcome; other refs and Arabic source unchecked
 con-necessity-and-psychic-determinism: kept-unverified: Freud 1901 slips as motivated confirmed (online text); other refs and Arabic source uncheckable
 dis-necrophobia: kept-unverified: definition as specific phobia confirmed via Wikipedia; DSM-5-TR/ICD-11 and textbook refs unopened, Arabic source uncheckable
+con-negative-self-concept: kept-unverified
+con-negative-suggestion: kept-unverified
+dis-nervous-tics: kept-unverified
+con-neuroleadership: corrected
+con-nomothetic-approach: kept-unverified: claims confirmed via Wikipedia/SEP/PMC/Sleep Foundation (PubMed fetch-blocked); Arabic source and some citations uncheckable
+con-non-bizarre-delusions: kept-unverified: claims confirmed via Wikipedia/SEP/PMC/Sleep Foundation (PubMed fetch-blocked); Arabic source and some citations uncheckable
+dis-non-epileptic-fits: kept-unverified: claims confirmed via Wikipedia/SEP/PMC/Sleep Foundation (PubMed fetch-blocked); Arabic source and some citations uncheckable
+con-non-rapid-eye-movement-sleep: kept-unverified: claims confirmed via Wikipedia/SEP/PMC/Sleep Foundation (PubMed fetch-blocked); Arabic source and some citations uncheckable
+dis-neurocognitive-disorders: kept-unverified
+con-neurotic-acting-out: kept-unverified
+dis-non-rapid-eye-movement-sleep-arousal-disorders: kept-unverified: DSM-5 criteria confirmed via PsychDB; Arabic source and manuals uncheckable (PMC fetch-blocked)
+con-non-verbal-iq: kept-unverified: WAIS-IV confirmed via Wikipedia; Raven citation, scale and Arabic source uncheckable
+dis-nonorganic-disorder-of-the-sleep-wake-schedule: kept-unverified: F51.2 confirmed via NHS ICD-10 browser; Arabic source uncheckable
+dis-nonorganic-dyspareunia: kept-unverified: F52.6 and DSM-5 merger confirmed; Arabic source uncheckable
+dis-nonorganic-encopresis: kept-unverified: DSM-5 age and frequency confirmed via Lumen text (WSU fetch-blocked); Arabic source uncheckable
+dis-nonorganic-enuresis: kept-unverified: DSM-5 age and frequency confirmed via Lumen text (WSU fetch-blocked); Arabic source uncheckable
+con-needs: kept-unverified: Murray 1938, Maslow 1943, Ryan & Deci 2000, Hull drive theory, and EPPS confirmed via opened Crossref/Wikipedia/OpenLibrary; Arabic source-book citation uncheckable so badge stays
+con-neurotic-tendencies: kept-unverified
+con-new-kraepelinian-model: kept-unverified
+dis-nightmare: kept-unverified
+con-nominal-scale: kept-unverified

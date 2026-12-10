@@ -15,7 +15,7 @@ related:
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease", title: "Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-delirium-superimposed-on-dementia", title: "Delirium Superimposed on Dementia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of subtypes was based on the DSM-5 outline from memory and not checked."
+- "Confirmed from public summaries: the delirium, mild and major syndromes, the six cognitive domains, the independence distinction and the existence of etiological subtypes. The full subtype list, the ICD-11 remark, the ICD-10 reference and the Arabic source-book page were not checked."
 - "Prevalence figures were not included."
 ---
 

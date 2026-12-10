@@ -13,7 +13,8 @@ related:
 - id: "thk-william-kraepelin", title: "Emil Kraepelin", type: "مفكر"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-diagnostic-criteria-evolution", title: "Evolution of Diagnostic Criteria", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: the Feighner et al. (1972) citation, Klerman's 1978 essay as the origin of the term, and the criteria's influence on DSM-III. The list of principles, the Decker reference and the Arabic source-book page were not checked."
 ---
 
 # New-Kraepelinian Model

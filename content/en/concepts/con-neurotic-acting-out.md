@@ -15,6 +15,7 @@ related:
 - id: "con-transference", title: "Transference and Countertransference in the Therapeutic Relationship", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
+- "Confirmed from public sources: Freud's 1914 paper (Standard Edition, vol. 12) and its link between repetition in action and transference. The Laplanche and Pontalis reference, the neurotic-versus-severe contrast and the Arabic source-book page were not checked."
 - "The precise phrase 'neurotic acting out' and its entry in the source dictionary were not compared with other analytic dictionaries."
 ---
 

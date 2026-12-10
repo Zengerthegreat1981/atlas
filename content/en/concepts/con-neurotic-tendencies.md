@@ -14,6 +14,7 @@ related:
 - id: "con-maladjustment", title: "Maladjustment", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
+- "Confirmed from a public source: Woodworth's World War I Personal Data Sheet. The Horney, Eysenck, Costa and McCrae references, the other inventories and the Arabic source-book page were not checked."
 - "The source is a measurement text, and the specific scale or inventory it refers to was not identified."
 ---
 

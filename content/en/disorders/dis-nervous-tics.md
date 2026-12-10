@@ -15,6 +15,7 @@ related:
 - id: "dis-hysterical-tic", title: "Hysterical Tic", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
+- "Confirmed from a public summary of DSM-5-TR: the three tic disorder categories and their durations. The textbook and dictionary references and the Arabic source-book page were not checked."
 - "Specific prevalence and course figures were omitted."
 - "The source's classification of nervous tics was not examined."
 ---

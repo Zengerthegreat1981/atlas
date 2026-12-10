@@ -15,7 +15,7 @@ related:
 - id: "dis-hypersomnia", title: "Hypersomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-insomnia", title: "Acute Insomnia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code for nightmares was recalled from memory and not checked."
+- "Confirmed from public summaries: the DSM-5 criteria, specifiers, REM timing, the contrast with sleep terrors and ICD-10 code F51.5. The ICSD-3 reference, the childhood course and the Arabic source-book page were not checked."
 - "Prevalence figures were omitted."
 ---
 

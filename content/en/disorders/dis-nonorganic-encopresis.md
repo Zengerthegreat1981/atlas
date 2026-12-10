@@ -14,8 +14,7 @@ related:
 - id: "dis-childhood-eating-problems", title: "Childhood Eating Problems", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-nonorganic-dyspareunia", title: "Nonorganic Dyspareunia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The age threshold and frequency criteria were recalled from DSM-5 and not checked against the text."
-- "No source page was opened."
+- "DSM-5 age of four and monthly frequency confirmed from a public course text; the ICD-10 wording, contributing factors, course and the Arabic source page were not checked."
 ---
 
 # Nonorganic Encopresis

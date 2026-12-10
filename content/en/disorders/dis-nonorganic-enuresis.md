@@ -15,8 +15,7 @@ related:
 - id: "dis-childhood-eating-problems", title: "Childhood Eating Problems", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-nightmare", title: "Nightmare", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The age threshold and frequency criteria were recalled from DSM-5 and not checked against the text."
-- "No source page was opened."
+- "DSM-5 age of five and the frequency criterion confirmed from a public course text; the ICD-10 wording, course and the Arabic source page were not checked."
 ---
 
 # Nonorganic Enuresis

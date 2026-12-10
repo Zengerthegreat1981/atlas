@@ -13,12 +13,13 @@ related:
 - id: "con-leadership", title: "Leadership", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from a public source: the 2006 Rock and Schwartz article in strategy+business and the 2008 SCARF paper. Your Brain at Work, the NeuroLeadership Institute details, the critics and the Arabic source-book page were not checked."
 ---
 
 # Neuroleadership
 
-Neuroleadership is a field that applies findings from neuroscience and the psychology of the brain to leadership, management and the way people work. The term was introduced by David Rock around 2006, in a paper with Jeffrey Schwartz on the neuroscience of leadership, and popularized by Rock's book Your Brain at Work (2009). It aims to explain why people respond as they do to feedback, change, stress and collaboration, and to turn this knowledge into practical guidance.
+Neuroleadership is a field that applies findings from neuroscience and the psychology of the brain to leadership, management and the way people work. The field was set out in 2006 in a paper by David Rock and Jeffrey Schwartz on the neuroscience of leadership, and further popularized by Rock's book Your Brain at Work (2009). It aims to explain why people respond as they do to feedback, change, stress and collaboration, and to turn this knowledge into practical guidance.
 
 ## Origins
 

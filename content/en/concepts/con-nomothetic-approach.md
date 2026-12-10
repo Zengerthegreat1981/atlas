@@ -13,7 +13,8 @@ related:
 - id: "con-case-study", title: "Case Study", type: "مفهوم"
 - id: "con-idiographic-functional-analysis", title: "Idiographic Functional Analysis", type: "مفهوم"
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
-gaps: []
+gaps:
+- "Windelband 1894 address and Allport 1937 book confirmed; the Yin citation details and the Arabic source page were not checked."
 ---
 
 # Nomothetic Approach

@@ -14,6 +14,7 @@ related:
 - id: "con-contrasuggestion", title: "Contrasuggestion", type: "مفهوم"
 - id: "con-hypnonarcosis", title: "Hypnonarcosis", type: "مفهوم"
 gaps:
+- "Confirmed from public sources: Colloca and Miller (2011) citation and its nocebo findings. The Hull (1933) reference, the hypnosis and classroom claims and the Arabic dictionary page were not checked."
 - "The dictionary may use the term in more than one sense (a suggestion that induces an unwanted effect, or a suggestion to refrain); the exact sense was not confirmed."
 ---
 

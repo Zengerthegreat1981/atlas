@@ -15,8 +15,7 @@ related:
 - id: "dis-acute-insomnia", title: "Acute Insomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code F51.2 was recalled from memory and not checked."
-- "The match to DSM-5 circadian rhythm sleep-wake disorders was described broadly."
+- "ICD-10 code F51.2 and its definition confirmed from the ICD-10 class browser; the DSM-5 and ICSD correspondence, care advice and the Arabic source page were not checked."
 ---
 
 # Nonorganic Disorder of the Sleep-Wake Schedule

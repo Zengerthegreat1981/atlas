@@ -17,6 +17,7 @@ related:
 gaps:
 - "Terminology varies across sources; naming of functional seizures was described in general terms."
 - "Frequency and outcome data were omitted."
+- "Clinical features and video-EEG diagnosis confirmed from a public review; textbook and manual citations and the Arabic source page were not checked."
 ---
 
 # Non-Epileptic Fits

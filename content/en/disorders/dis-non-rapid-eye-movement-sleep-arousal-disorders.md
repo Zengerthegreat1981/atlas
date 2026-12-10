@@ -15,8 +15,8 @@ related:
 - id: "dis-hypersomnia", title: "Hypersomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-insomnia", title: "Acute Insomnia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Subtype features and prevalence were summarized in general terms and not checked."
-- "Conditions of onset in adults were described generally."
+- "DSM-5 criteria and the two types confirmed from a public summary; triggers, adult onset and care advice and the manual citations were not checked."
+- "The Arabic source page was not checked."
 ---
 
 # Non-Rapid Eye Movement Sleep Arousal Disorders

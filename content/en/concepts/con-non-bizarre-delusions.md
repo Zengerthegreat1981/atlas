@@ -14,7 +14,8 @@ related:
 - id: "con-mood-neutral-delusion", title: "Mood-Neutral Delusion", type: "مفهوم"
 - id: "con-grandiose-religious-delusion", title: "Grandiose Religious Delusion", type: "مفهوم"
 - id: "con-delusion-of-control", title: "Delusion of Control", type: "مفهوم"
-gaps: []
+gaps:
+- "DSM-5 handling of bizarre delusions confirmed from secondary sources; Kendler et al. (1983) citation details and the Arabic source page were not checked."
 ---
 
 # Non-Bizarre Delusions
