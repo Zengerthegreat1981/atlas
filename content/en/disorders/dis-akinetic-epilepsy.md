@@ -14,7 +14,6 @@ related:
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-brain-damage-behavior", title: "Brain Damage Behavior", type: "مفهوم"
 gaps:
-- "The correspondence between akinetic seizures and modern atonic seizures is stated generally and was not verified."
 - "Current classification wording was not checked against the ILAE source."
 ---
 
@@ -24,7 +23,7 @@ Akinetic epilepsy is an older term for an epileptic condition in which seizures 
 
 ## Meaning
 
-In older neurological and psychiatric dictionaries, akinetic seizures were those in which the person briefly stops moving or loses postural control, with a short lapse of consciousness. Modern classification by the International League Against Epilepsy uses terms such as atonic seizure and focal or generalized onset seizure, and the label akinetic is no longer standard.
+In older neurological and psychiatric dictionaries, akinetic seizures were those in which the person briefly stops moving or loses postural control, with a short lapse of consciousness. Modern classification by the International League Against Epilepsy uses terms such as atonic seizure and focal or generalized onset seizure, and the label akinetic is no longer standard. Akinetic seizure is listed as an alternative name for atonic seizure; the term is credited to Lennox in 1945, who renamed it astatic in 1951, and the ILAE adopted atonic in 1981. The ILAE defines an atonic seizure as sudden loss or diminution of muscle tone, usually under two seconds.
 
 ## Clinical Features
 
@@ -40,6 +39,7 @@ Anti-seizure medicines are the mainstay, with choices guided by seizure type and
 
 ## Sources
 
+- Fisher, R. S., et al. (2017). Operational classification of seizure types by the International League Against Epilepsy. Epilepsia, 58(4), 522-530.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - Kendell, R., & Zealley, A. (Eds.). Companion to Psychiatric Studies. Churchill Livingstone.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.

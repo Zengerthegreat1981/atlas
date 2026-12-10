@@ -23,7 +23,7 @@ An aim-inhibited instinct, in Freudian theory, is an instinctual impulse whose d
 
 ## Origins
 
-Freud used the idea in his writing on group psychology in 1921. He described affectionate ties as sexual impulses diverted from their direct sexual aim.
+Freud used the idea in his writing on group psychology in 1921. He described affectionate ties as sexual impulses diverted from their direct sexual aim, notably in the chapter on being in love and hypnosis, where he argues that lasting ties between people rest on aim-inhibited impulses.
 
 ## Core Idea
 

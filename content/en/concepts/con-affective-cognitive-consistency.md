@@ -21,7 +21,7 @@ Affective-cognitive consistency is the degree to which a person's feelings about
 
 ## Origins
 
-Milton Rosenberg studied the idea in the 1950s, proposing that attitudes with feelings and beliefs in harmony are stable, while inconsistency creates pressure toward change.
+Milton Rosenberg proposed the model in 1956 and developed it in the following years, proposing that attitudes with feelings and beliefs in harmony are stable, while inconsistency creates pressure toward change.
 
 ## Core Idea
 
@@ -38,5 +38,6 @@ Consistency is not always demanded: people tolerate many inconsistencies, and so
 ## Sources
 
 - Rosenberg, M. J. (1960). An analysis of affective-cognitive consistency. In C. I. Hovland & M. J. Rosenberg (Eds.), Attitude Organization and Change. Yale University Press.
+- Rosenberg, M. J. (1960). Cognitive reorganization in response to the hypnotic reversal of attitudinal affect. Journal of Personality, 28, 39-63.
 - Festinger, L. (1957). A Theory of Cognitive Dissonance. Stanford University Press.
 - Term source in the Atlas book collection: مقدمه في علم النفس, p. 420.

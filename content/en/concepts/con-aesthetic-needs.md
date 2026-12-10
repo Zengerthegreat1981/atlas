@@ -19,7 +19,7 @@ gaps: []
 
 # Aesthetic Needs
 
-Aesthetic needs are the human desires for beauty, order and form. Abraham Maslow listed them among the higher needs in his later work on motivation, although they are not part of the five-level hierarchy usually shown.
+Aesthetic needs are the human desires for beauty, order and form. Abraham Maslow listed them among the higher needs, and the expanded hierarchy that places them between esteem and self-actualization is associated with his 1970 revision of Motivation and Personality; they are not part of the five-level hierarchy usually shown.
 
 ## Origins
 

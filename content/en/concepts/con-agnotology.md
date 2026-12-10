@@ -16,11 +16,11 @@ gaps: []
 
 # Agnotology
 
-Agnotology is the study of how and why ignorance is produced, maintained or spread, including by deliberate efforts to create doubt. The term was proposed by the historian of science Robert Proctor.
+Agnotology is the study of how and why ignorance is produced, maintained or spread, including by deliberate efforts to create doubt. The term is associated with the historian of science Robert Proctor, who asked for a word for the topic; it was coined by Iain Boal.
 
 ## Origins
 
-Proctor and the linguist Iain Boal coined the term in the 1990s, and Proctor and Londa Schiebinger edited a collection on the topic in 2008. Proctor's work on the history of tobacco industry doubt about health effects was a main case.
+The social historian Iain Boal coined the term in 1992 at Proctor's request, and it first appeared in print in a footnote of Proctor's 1995 book The Cancer Wars. Proctor and Londa Schiebinger edited a collection on the topic in 2008. Proctor's work on the history of tobacco industry doubt about health effects was a main case.
 
 ## Core Idea
 

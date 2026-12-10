@@ -25,7 +25,7 @@ Agraphobia is a term for a specific phobia that appears in popular and historica
 
 ## Meaning
 
-The word is formed on Greek roots, and in different lists it has been explained in different ways, so its exact meaning is uncertain. The source book in the Atlas collection, a work on the psychology of fear, uses it as one item in a catalogue of fears. Because it does not appear in modern classification, readers should not assume a standard definition.
+The word is formed on Greek roots, and in different lists it has been explained in different ways, so its exact meaning is uncertain. The source book in the Atlas collection, a work on the psychology of fear, uses it as one item in a catalogue of fears. The word resembles agoraphobia, and the listing may reflect confusion in popular lists; popular phobia lists consistently give the sexual-abuse gloss but explain neither its origin nor the reason for it. Because it does not appear in modern classification, readers should not assume a standard definition.
 
 ## Clinical Features
 

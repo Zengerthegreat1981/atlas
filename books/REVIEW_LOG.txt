@@ -208,3 +208,15 @@ dis-adjustment-disorder-with-disturbance-of-conduct: kept-unverified
 con-adolescence-limited-path: kept-unverified
 con-advance-organizers: kept-unverified
 con-adversarial-growth: kept-unverified
+ins-alexander-passalong-test: corrected
+ins-alexander-performance-scale: corrected
+con-aesthetic-needs: corrected
+con-affectional-bond: corrected
+con-affective-cognitive-consistency: corrected
+con-affective-flattening: kept-unverified
+con-affective-memory: kept-unverified
+dis-age-related-cognitive-decline: corrected
+con-agnotology: corrected
+dis-agraphobia: kept-unverified
+con-aim-inhibited-instinct: kept-unverified
+dis-akinetic-epilepsy: corrected

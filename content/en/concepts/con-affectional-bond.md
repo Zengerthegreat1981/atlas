@@ -23,7 +23,7 @@ An affectional bond is a long-lasting emotional tie to a specific person, marked
 
 ## Origins
 
-Mary Ainsworth distinguished affectional bonds from attachments in the 1960s and 1970s. A bond is a relatively enduring tie to a particular, unique individual, who is not interchangeable with anyone else.
+Mary Ainsworth distinguished affectional bonds from attachments; her 1989 paper "Attachments beyond infancy" treats parental caregiving bonds, sexual pair-bonds, friendships and other kinship bonds as affectional bonds. A bond is a relatively enduring tie to a particular, unique individual, who is not interchangeable with anyone else.
 
 ## Core Idea
 

@@ -15,7 +15,6 @@ related:
 - id: "con-aging", title: "Aging", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "The inclusion of the term in DSM-IV and ICD-10 was stated from general knowledge and not verified."
 - "Evidence for preventive measures was not checked."
 ---
 
@@ -29,7 +28,7 @@ Common experiences include slower thinking, more effort needed to learn new mate
 
 ## Classification
 
-DSM-IV included age-related cognitive decline among other conditions that may be a focus of clinical attention, and later systems use the broader framework of neurocognitive disorders, in which mild neurocognitive disorder requires evidence of a noticeable decline that is greater than expected for age. ICD-10 had a similar category for mild cognitive disorder. The exact current status of the term was not checked.
+DSM-IV included age-related cognitive decline among other conditions that may be a focus of clinical attention, and later systems use the broader framework of neurocognitive disorders, in which mild neurocognitive disorder requires evidence of a noticeable decline that is greater than expected for age. ICD-10 had a similar category for mild cognitive disorder. A 1994 working-party paper describes the condition as an additional condition that may be a focus of clinical attention in the DSM-IV draft, and as potentially classifiable under ICD-10 F06.7 (mild cognitive disorder), a category that does not name aging as a cause. DSM-5 replaced this framework with the neurocognitive disorders. The exact current status of the term was not checked.
 
 ## Assessment
 
