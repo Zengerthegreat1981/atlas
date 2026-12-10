@@ -17,7 +17,9 @@ related:
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
-gaps: []
+gaps:
+- "Ellis (1962) as the origin of the construct, Clark (1986, Behav Res Ther 24(4):461-470) and Sullivan, Bishop and Pivik (1995, Psychological Assessment 7(4):524-532) were confirmed from search results and an encyclopedia page."
+- "The pain and panic claims and the Arabic source-book page were not checked."
 ---
 
 # Catastrophic Thinking

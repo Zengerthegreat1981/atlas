@@ -15,7 +15,8 @@ related:
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Details of the DSM-5 criteria were recalled from general knowledge and not verified in a source page."
+- "The DSM-5 specifier, the three-of-twelve features rule, the benzodiazepine and ECT treatments and the Bush-Francis scale were confirmed on a public encyclopedia page; Taylor and Fink (2003, Am J Psychiatry 160(7):1233-1241) was confirmed from search results."
+- "The DSM-5-TR wording and the Arabic DSM-5 source-book page were not checked."
 ---
 
 # Catatonia Associated With Another Mental Disorder

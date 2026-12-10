@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
-gaps: []
+gaps:
+- "Parsons, Choosing a Vocation (Houghton Mifflin, 1909, published after his death) was confirmed; one public page also mentions 1911, so the date is slightly disputed. Super (1980) title and journal details were confirmed from search results only."
+- "Holland, Lent, Brown and Hackett attributions and the Arabic source-book page were not checked."
 ---
 
 # Career Choice

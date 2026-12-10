@@ -14,7 +14,9 @@ related:
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
-gaps: []
+gaps:
+- "Waddington's 1942 Nature paper (vol. 150, pp. 563-565) was confirmed from search results and the DOI record; the full text could not be opened (publisher redirect)."
+- "No source for 'canalized thinking' as a cognitive-behavioural term was found; the Beck and Beck (J. S.) references and the Arabic source-book page were not checked."
 ---
 
 # Canalized Thinking

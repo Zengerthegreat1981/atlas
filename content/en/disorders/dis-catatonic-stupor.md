@@ -14,7 +14,8 @@ related:
 - id: "dis-catatonia-associated-with-another-mental-disorder", title: "Catatonia Associated With Another Mental Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attribution to Kahlbaum and Kraepelin is general historical knowledge and was not verified in a source page."
+- "Kahlbaum (1874) as the describer of catatonia and Kraepelin's link to dementia praecox were confirmed on a public encyclopedia page; the claim that stupor was a main form in those accounts was not separately confirmed."
+- "The Fink and Taylor (2003) book was confirmed as a real work; the Arabic source-book page was not checked."
 ---
 
 # Catatonic Stupor

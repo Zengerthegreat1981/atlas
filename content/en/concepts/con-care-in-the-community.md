@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
-gaps: []
+gaps:
+- "Powell's 1961 Water Tower speech, the 1988 Griffiths report and the NHS and Community Care Act 1990 were confirmed on a public encyclopedia page; the 1962 Hospital Plan, Goffman (1961) and the Thornicroft and Tansella and Burns references were not opened."
+- "The Arabic source-book page was not checked."
 ---
 
 # Care in the Community

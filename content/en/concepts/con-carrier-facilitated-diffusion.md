@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-serotonin-dysregulation", title: "Serotonin Dysregulation", type: "مفهوم"
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
-gaps: []
+gaps:
+- "The description of facilitated diffusion (passive, carrier-mediated, saturable, specific, glucose transporters) was confirmed on a public encyclopedia page and in physiology course texts."
+- "The tryptophan and large neutral amino acid competition, the textbook references and the Arabic source-book page were not checked."
 ---
 
 # Carrier Facilitated Diffusion

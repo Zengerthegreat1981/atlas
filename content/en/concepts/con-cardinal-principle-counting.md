@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
-gaps: []
+gaps:
+- "Gelman and Gallistel (1978) as the source of the counting principles and the knower-level research of Wynn and Carey were confirmed through search results and an open-access review (PMC); the exact bibliographic details of Wynn (1990) and Carey (2009), and the age of about two and a half, were not separately confirmed."
+- "The Arabic source-book page was not checked."
 ---
 
 # Cardinal Principle

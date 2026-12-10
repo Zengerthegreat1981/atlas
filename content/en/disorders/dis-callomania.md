@@ -15,8 +15,8 @@ related:
 - id: "dis-aboulomania", title: "Aboulomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-anorexia", title: "Anorexia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Usage of the term across sources was not compared."
-- "No source page was opened."
+- "Callomania appears only in passing in a public word list (wordinfo.info, under adipomania) as a delusion of being beautiful; no modern or historical psychiatric source was found, so the 'mania for beauty' reading and the origin of the term are unconfirmed."
+- "Bibliography entries (APA Dictionary, DSM-5-TR, Berrios) and the Arabic source-book page were not checked."
 ---
 
 # Callomania

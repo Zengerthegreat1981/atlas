@@ -15,8 +15,8 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened to confirm how classification systems place this fear."
-- "The history of the term was not traced."
+- "A public encyclopedia page (cancer phobia, also called carcinophobia) confirms the description as a chronic fear of developing cancer; DSM-5-TR placement, the history of the term and the textbook references were not checked."
+- "The Arabic source-book page was not checked."
 ---
 
 # Cancerphobia
