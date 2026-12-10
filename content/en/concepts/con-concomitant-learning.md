@@ -13,8 +13,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 gaps:
-- "The source treats this as an educational and mental health term; the original wording was not checked."
-- "The term is often credited to a particular educator, but the attribution was not confirmed and is not given here."
+- "Public search results associate the term with William H. Kilpatrick, who contrasted primary and concomitant learning (attitudes and habits formed alongside the main content); this page does not name him because the original wording was not opened."
+- "The dictionary and textbook entries and the Arabic source-book citation were not checked."
 ---
 
 # Concomitant Learning

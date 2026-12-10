@@ -14,8 +14,8 @@ related:
 - id: "con-ocd-disorder", title: "Obsessive-Compulsive Disorder (OCD)", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "In current clinical language such thoughts are normally called obsessions; the source's phrase is kept as the entry title."
-- "The cited book's exact wording was not checked, and no treatment outcome figures are given."
+- "In current clinical language such thoughts are normally called obsessions; the source's phrase is kept as the entry title. Public pages confirmed the link between intrusive thoughts and obsessions, the effect of suppression, and exposure and response prevention as a main treatment."
+- "Salkovskis (1985) was confirmed as Behaviour Research and Therapy 23(5), 571-583; the DSM-5 and APA Dictionary entries and the Arabic source-book citation were not checked."
 ---
 
 # Compulsive Thoughts

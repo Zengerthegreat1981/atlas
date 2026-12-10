@@ -13,8 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "No concordance figures for any disorder are given because none were verified from opened sources."
-- "Related pages on twin or heritability research do not yet exist in the English edition."
+- "The definition and twin-study logic were confirmed from a public genetics page, and the distinction between pairwise and probandwise rates from methodological papers found by search; no concordance figures are given."
+- "Plomin et al. (2013), Gottesman (1991) and the Arabic source-book citation were not opened."
 ---
 
 # Concordance Rate

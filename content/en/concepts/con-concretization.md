@@ -13,8 +13,8 @@ related:
 - id: "con-concept-formation-disorder", title: "Concept Formation Disorder", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
-- "The Arabic title in the manifest refers to attachment to concrete things; the English term is a faithful rendering and the source entry was not verified."
-- "Stage names and ages are not given in detail because they were not checked against an opened source."
+- "The Piaget concrete operational stage (reasoning about concrete objects, roughly ages 7 to 11) and the shift to abstract reasoning in adolescence were confirmed from a public page; Inhelder and Piaget (1958) was not opened."
+- "The clinical statements and the Arabic source-book citation were not checked."
 ---
 
 # Concretization

@@ -13,8 +13,8 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "Freud's own examples were not re-read for this page; the description is a general summary of the standard account."
-- "Other fields use the word condensation in different senses, which this page does not cover."
+- "Condensation as a dream-work mechanism in Freud's Interpretation of Dreams (1900), also seen in jokes, slips and symptoms, was confirmed from public pages; Laplanche and Pontalis (1973) and the APA Dictionary were not opened."
+- "Other fields use the word condensation in different senses, which this page does not cover; the Arabic source-book citation was not checked."
 ---
 
 # Condensation

@@ -15,7 +15,8 @@ related:
 - id: "dis-compulsive-gambling", title: "Compulsive Gambling", type: "اضطراب/حالة إكلينيكية"
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 gaps:
-- "The ICD-11 wording was recalled from general knowledge and not verified in a source page."
+- "ICD-11 placement under impulse control disorders (code 6C72), the absence of a DSM-5-TR diagnosis, and the Kraus et al. 2018 World Psychiatry letter (17, 109-110) were confirmed from public pages; the WHO ICD-11 entry itself and the DSM-5-TR text were not opened."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Compulsive Sexual Behaviour

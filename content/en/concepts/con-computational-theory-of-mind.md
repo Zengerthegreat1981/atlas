@@ -14,8 +14,8 @@ related:
 - id: "sch-evolutionary-psychology", title: "Evolutionary Psychology", type: "مدرسة"
 - id: "sch-cognitive-neuroscience", title: "Cognitive Neuroscience", type: "مدرسة"
 gaps:
-- "The source chapter is in an evolutionary psychology textbook; its specific presentation was not compared."
-- "Names of individual proponents are left out because attributions were not confirmed from opened sources."
+- "The Stanford Encyclopedia entry confirms the definition, the Turing-based origins and the main criticisms (connectionism, biological plausibility, content); Pinker (1997, Norton) was confirmed as presenting a computational theory of mind within evolutionary psychology."
+- "The Buss handbook edition and the Arabic source-book chapter were not checked, and names of individual proponents are left out."
 ---
 
 # Computational Theory of Mind

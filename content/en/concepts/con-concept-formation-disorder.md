@@ -13,8 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "This is a descriptive phrase used in the source book on early psychosis; it is not confirmed as a formal diagnostic category in DSM or ICD."
-- "No theorist is named because the origin of the phrase was not established."
+- "This is a descriptive phrase; a public page on thought disorder did not list it, and it is not confirmed as a formal diagnostic category in DSM or ICD. Kingdon and Turkington (2005, Guilford) was confirmed as covering thought disorder."
+- "The proverb and sorting-task details, the DSM-5 and APA Dictionary entries and the Arabic source-book citation were not checked."
 ---
 
 # Concept Formation Disorder

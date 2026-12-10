@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-cognitive-structure", title: "Cognitive Structure", type: "مفهوم"
 gaps:
-- "The source is an educational psychology textbook; its own definition was not compared."
-- "The page does not name a specific theorist of concept learning."
+- "Bruner, Goodnow and Austin (1956, Wiley) was confirmed as a source on concept attainment, but the page's own description of generalisation, errors and teaching applications was not matched to a public textbook definition."
+- "The Woolfolk citation lacks an edition and the Arabic source-book citation was not checked; no theorist of concept learning is named."
 ---
 
 # Concept Generalization

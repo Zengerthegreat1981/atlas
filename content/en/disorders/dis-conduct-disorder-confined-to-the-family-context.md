@@ -15,7 +15,8 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
-- "The ICD-10 wording and its replacement in ICD-11 were recalled from general knowledge and were not verified in a source page."
+- "The ICD-10 F91.0 category (aggressive or dissocial behaviour almost entirely at home or with family members, listed among F91 subtypes) was confirmed on a public ICD-10 browser; the ICD-11 and DSM-5-TR statements and the subtype detail were not verified."
+- "The Arabic source-book citation was not checked."
 ---
 
 # Conduct Disorder Confined to the Family Context
