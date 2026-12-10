@@ -16,7 +16,7 @@ related:
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
 - "No source page was opened; the link with anxiety, perfectionism and indecisiveness is a general description."
-- "The word comes from a popular catalogue of phobias, and its definition was not confirmed in a standard clinical source."
+- "The word is credited in popular sources to Walter Kaufmann (1973); the coinage was not checked in the book, and the definition was not confirmed in a standard clinical source."
 ---
 
 # Decidophobia
@@ -25,7 +25,7 @@ Decidophobia is the name given to a morbid fear of making decisions. It appears 
 
 ## Meaning and Origin of the Term
 
-The word is formed from the Latin root of decide, meaning to cut off or settle, with the suffix for fear. The Atlas source lists it as a fear of making decisions. The term is mostly found in popular and reference lists, and its first use was not traced.
+The word is formed from the Latin root of decide, meaning to cut off or settle, with the suffix for fear. The Atlas source lists it as a fear of making decisions. The word appears in the subtitle of the philosopher Walter Kaufmann's 1973 book Without Guilt and Justice: From Decidophobia to Autonomy, and popular articles credit him with coining it, although that attribution was not checked against the book itself. Elsewhere the term is mostly found in popular and reference lists.
 
 ## Clinical Features
 
@@ -45,4 +45,5 @@ Descriptively, the psychological approach with the strongest research support fo
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. Kaplan and Sadock's Comprehensive Textbook of Psychiatry. Wolters Kluwer.
 - Barlow, D. H. (Ed.). Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual. Guilford Press.
+- Kaufmann, W. (1973). Without Guilt and Justice: From Decidophobia to Autonomy. Peter H. Wyden.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 129.

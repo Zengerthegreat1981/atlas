@@ -35,10 +35,11 @@ The hypothesis supports interventions that build lasting resources instead of wa
 
 ## Criticism and Limits
 
-Empirical work has often found evidence for both patterns, and which one appears depends on how the resource is measured. Perceived support tends to show main effects, while structural measures such as network size are less consistent. Observational data also leave open reverse causation, since healthier people may attract more support. For these reasons the two hypotheses are now usually treated as complementary rather than as rivals.
+Empirical work has often found evidence for both patterns, and which one appears depends on how the resource is measured. In the influential review by Cohen and Wills, main effects were found mainly when support was measured as integration in a broad social network, while buffering was found mainly when support was measured as perceived availability of help. Observational data also leave open reverse causation, since healthier people may attract more support. For these reasons the two hypotheses are now usually treated as complementary rather than as rivals.
 
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Cohen, S., & Wills, T. A. (1985). Stress, social support, and the buffering hypothesis. Psychological Bulletin, 98(2), 310-357.
 - Taylor, S. E. (2018). Health Psychology (10th ed.). McGraw-Hill Education.
 - Term source in the Atlas book collection: علم النفس الصحي هناء احمد محمد شويخ, p. 200.

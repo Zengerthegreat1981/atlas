@@ -27,7 +27,7 @@ gaps:
 
 # Dissociative Scale
 
-The Dissociative Scale, in the Arabic title a scale of dissociation, is a self-report measure for experiences such as feeling detached from oneself, memory gaps and absorption. It is listed in a clinical diagnosis text. Several dissociation questionnaires exist, and the particular one meant here was not confirmed.
+The Dissociative Scale, in the Arabic title a scale of dissociation, is a self-report measure for experiences such as feeling detached from oneself, memory gaps and absorption. It is listed in a clinical diagnosis text. Several dissociation questionnaires exist, and the particular one meant here was not confirmed. The best known is the Dissociative Experiences Scale (DES) of Bernstein and Putnam (1986), a 28-item self-report inventory scored as the average of item ratings on a 0 to 100 scale, which may or may not be the instrument in the source.
 
 ## Concept
 
@@ -47,6 +47,7 @@ Self-report of dissociation is affected by how well a person notices these exper
 
 ## Sources
 
+- Bernstein, E. M., & Putnam, F. W. (1986). Development, reliability, and validity of a dissociation scale. *Journal of Nervous and Mental Disease, 174*, 727-735.
 - Groth-Marnat, G. (2009). *Handbook of Psychological Assessment* (5th ed.). Hoboken, NJ: Wiley.
 - American Psychiatric Association. (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.). Arlington, VA: American Psychiatric Publishing.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

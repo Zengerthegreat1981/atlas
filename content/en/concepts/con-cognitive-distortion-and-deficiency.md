@@ -14,7 +14,7 @@ related:
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "The originator of the distortion versus deficiency distinction was not confirmed; the page describes it generically."
+- "The distinction is associated with Kendall's work on children; the original publications were not read, and who first proposed it was not confirmed."
 ---
 
 # Distortion and Deficiency of Cognitive Functioning
@@ -27,7 +27,7 @@ In a cognitive distortion the person processes information, but in a systematica
 
 ## Origin of the Distinction
 
-The distinction is used in the literature on cognitive-behavioral therapy, where researchers separate dysfunctional content from missing processes. The specific author who first proposed it is not confirmed here, and the Atlas source places it in a book on cognitive therapy of depression.
+The distinction is used in the literature on cognitive-behavioral therapy with children, where it is associated with Philip Kendall and colleagues: early child programs such as self-instruction training aimed at deficiencies, while adult approaches from Beck and Ellis targeted dysfunctional thinking. Kendall, Stark and Adam (1990) asked whether childhood depression reflects deficit or distortion. Whether Kendall first proposed the contrast was not confirmed, and the Atlas source places it in a book on cognitive therapy of depression.
 
 ## Clinical Implications
 
@@ -40,6 +40,7 @@ The line between a distortion and a deficiency is not always clear, since a skew
 ## Sources
 
 - Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). Cognitive Therapy of Depression. Guilford Press.
+- Kendall, P. C., Stark, K. D., & Adam, T. (1990). Cognitive deficit or cognitive distortion in childhood depression? Journal of Abnormal Child Psychology, 18, 255-270.
 - Kendall, P. C., & Dobson, K. S. (Eds.). (1993). Psychopathology and Cognition. Academic Press.
 - D'Zurilla, T. J., & Nezu, A. M. (2007). Problem-Solving Therapy: A Positive Approach to Clinical Intervention (3rd ed.). Springer.
 - Term source in the Atlas book collection: لعلاج المعرفي للاكتئاب, p. 5.

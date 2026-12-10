@@ -28,3 +28,13 @@ con-critical-type: kept-unverified
 con-criticize-defend-pattern: kept-unverified
 con-customer-client: verified
 dis-cyanophobia: kept-unverified
+dis-decidophobia: corrected
+con-diana-complex: kept-unverified
+con-differential-forgetting: kept-unverified
+con-direct-effects-hypothesis: corrected
+ins-dissociative-scale: corrected
+con-cognitive-distortion-and-deficiency: corrected
+con-dyadic-units: kept-unverified
+con-emotional-age: kept-unverified
+dis-emotional-disorder: kept-unverified
+con-empirical-reliability: kept-unverified
