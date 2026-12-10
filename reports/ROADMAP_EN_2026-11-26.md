@@ -131,3 +131,5 @@
 - T0001 (50 concept pages, priority 1): written to content/en, all quality unverified, 4 anger pages thin (~150 words). Build and release check clean.
 
 - T0002 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
+
+- T0003 (50 pages): written to content/en, unverified; 0 under 250 words. Build and release check clean.
