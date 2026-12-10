@@ -16,7 +16,7 @@ related:
 - id: "dis-jealousy-paranoia", title: "Jealousy Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The historical usage of the term was described generically and its origin was not traced."
-- "No source page was opened."
+- "The persecutory features and the one-month criterion were checked against a public professional manual; the APA Dictionary entry was not opened."
 ---
 
 # Persecutory Paranoia
@@ -45,4 +45,5 @@ Because insight is often limited, engagement is a main challenge, and descriptio
 - World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Merck Manual Professional Version. Delusional Disorder. https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/delusional-disorder (accessed for this review).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 356.

@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source encyclopedia's definition was not examined"
 - "the term is not confirmed as a standard technical label, and the page describes it generically"
+- "A web search and a general denial overview found no use of the exact phrase; only denial as a defence, adaptive or harmful, is confirmed"
 ---
 
 # Pathogenic Denial

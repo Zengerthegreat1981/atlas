@@ -14,6 +14,7 @@ related:
 gaps:
 - "The context and originator of the term in Hall and Lindzey were not confirmed"
 - "the page describes the idea generically and may not match the source's intended meaning"
+- "A web search found no use of the exact phrase in connection with Hall and Lindzey; only the book's existence and authors were confirmed"
 ---
 
 # Partial Irreversibility

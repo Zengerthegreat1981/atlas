@@ -14,8 +14,8 @@ related:
 - id: "con-rationalization", title: "Rationalization", type: "مفهوم"
 gaps:
 - "The source book's usage was not examined"
-- "no named originator is confirmed"
-- "the page describes the idea generically"
+- "No named originator of the exact term is confirmed; a web search found no standard definition of over-positivity"
+- "The closest established label, toxic positivity, is described in a general reference only"
 ---
 
 # Over-Positivity
@@ -24,7 +24,7 @@ Over-positivity is the tendency to insist on a positive view of events regardles
 
 ## Meaning
 
-Over-positive thinking may take the form of unrealistic expectations, denial of risk or of one's own part in difficulties, and pressure on oneself or others to feel happy. It differs from healthy optimism, which acknowledges obstacles but retains hope, and from realistic confidence. Some writers speak of toxic positivity when social pressure to be positive invalidates real emotions.
+Over-positive thinking may take the form of unrealistic expectations, denial of risk or of one's own part in difficulties, and pressure on oneself or others to feel happy. It differs from healthy optimism, which acknowledges obstacles but retains hope, and from realistic confidence. Some writers speak of toxic positivity, also called excessive positivity, when social pressure to be positive invalidates real emotions. General references describe it as emotional handling that fails to acknowledge negative feelings such as sadness and anger; it is not a clinical diagnosis.
 
 ## Cognitive Therapy View
 
@@ -42,4 +42,5 @@ Suggested responses include naming feelings without judging them, using balanced
 
 - Beck, J. S. (2011). Cognitive Behavior Therapy: Basics and Beyond (2nd ed.). New York: Guilford Press.
 - Weinstein, N. D. (1980). Unrealistic optimism about future life events. Journal of Personality and Social Psychology, 39(5), 806-820.
+- Wikipedia. Toxic positivity. https://en.wikipedia.org/wiki/Toxic_positivity (accessed for this review).
 - Term source in the Atlas book collection: عين العقل - دليل المعالج المعرفي لتنمية التفكير العقلاني الإيجابي عبد الستار إبراهيم, p. 69.

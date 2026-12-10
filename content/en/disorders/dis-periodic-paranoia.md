@@ -14,8 +14,8 @@ related:
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-latent-paranoia", title: "Latent Paranoia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin of the term was not traced and is described generically."
-- "No source page was opened."
+- "The origin of the term was not traced and is described generically; a web search found no recognized psychiatric definition of the phrase."
+- "The APA Dictionary and textbook entries were not opened."
 ---
 
 # Periodic Paranoia
@@ -24,7 +24,7 @@ Periodic paranoia is an older descriptive term for paranoid delusions that appea
 
 ## Meaning
 
-In older psychiatry, paranoia referred to systematized delusions, often of persecution or grandeur, with relatively preserved other functions. Writers described different types by their course, such as acute, chronic, latent and periodic forms. Periodic paranoia was one such label, pointing to episodic exacerbations and remissions. The term was not a precise one, and authors differed in how they used it.
+In older psychiatry, paranoia referred to systematized delusions, often of persecution or grandeur, with relatively preserved other functions. Some dictionaries list types of paranoia by course, such as acute, chronic, latent and periodic forms, although this was not confirmed in general references. Periodic paranoia, where used, was such a label, pointing to episodic exacerbations and remissions. The term was not a precise one, and authors differed in how they used it.
 
 ## Modern Counterparts
 
@@ -43,4 +43,5 @@ Descriptions of care follow the underlying diagnosis. They commonly involve buil
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
+- Britannica and general references on paranoia were consulted, but none defined the exact phrase.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 356.

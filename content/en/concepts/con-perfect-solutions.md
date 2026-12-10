@@ -16,6 +16,7 @@ related:
 gaps:
 - "The term's exact use in the source was not examined"
 - "No established origin of the phrase was found"
+- "A web search found general material on perfectionism and social anxiety but no standard construct called perfect solutions"
 ---
 
 # Perfect Solutions

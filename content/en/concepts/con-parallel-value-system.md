@@ -17,6 +17,7 @@ gaps:
 - "No standard definition of the exact term was confirmed in logotherapy sources"
 - "the page describes the topic generically and does not attribute the term to Frankl"
 - "the source book section was not examined"
+- "A web search and a logotherapy overview page found no use of the exact phrase; its meaning is unconfirmed"
 ---
 
 # Parallel Value System

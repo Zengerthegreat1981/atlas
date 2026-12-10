@@ -108,3 +108,13 @@ con-ontological-well-being: rewritten
 con-operative-image: kept-unverified
 con-operative-knowledge: corrected
 con-other-perception-theory: kept-unverified
+con-over-positivity: corrected
+dis-pantophobia: corrected
+con-parallel-value-system: kept-unverified
+dis-paranoid-dementia: rewritten
+con-partial-irreversibility: kept-unverified
+con-pathogenic-denial: kept-unverified
+con-perceptual-intelligence: kept-unverified
+con-perfect-solutions: kept-unverified
+dis-periodic-paranoia: kept-unverified
+dis-persecutory-paranoia: corrected

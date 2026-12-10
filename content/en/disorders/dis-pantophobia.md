@@ -16,13 +16,13 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The use of the label in clinical literature was not verified."
-- "The origin of the term is unclear and is described generically."
-- "No source page was opened."
+- "The origin of the term is only described generically; one reference attributes it to Ribot, which was not confirmed."
+- "The APA Dictionary and textbook entries were not opened; a general encyclopedia page was."
 ---
 
 # Pantophobia
 
-Pantophobia is the name given to a fear of everything, or a state of generalized dread in which fear attaches to many different objects or situations. It appears in specialist dictionaries and in phobia catalogues. It is not a diagnosis in DSM-5-TR or ICD-11, and the pattern it describes would be considered under anxiety disorders, particularly generalized anxiety disorder, or under multiple specific phobias.
+Pantophobia, also spelled panphobia, panophobia or omniphobia, is the name given to a vague and persistent dread or fear of everything, in which fear attaches to many different objects or situations or to none in particular. It appears in specialist dictionaries and in phobia catalogues, and general references note that it is not recorded as a phobia in medical classifications. It is not a diagnosis in DSM-5-TR or ICD-11, and the pattern it describes would be considered under anxiety disorders, particularly generalized anxiety disorder, or under multiple specific phobias.
 
 ## Meaning
 
@@ -49,4 +49,5 @@ Descriptions of care for specific phobias emphasize exposure-based cognitive-beh
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Wikipedia. Panphobia. https://en.wikipedia.org/wiki/Panphobia (accessed for this review).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 354.
