@@ -15,7 +15,7 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
 - "The Arabic dictionary's gloss was not checked word by word."
-- "Details of the 1852 Carpenter paper citation should be confirmed."
+- "Carpenter's 1852 original text was not read in full (title and publication details confirmed via Wellcome Collection)."
 ---
 
 # Ideomotor Action

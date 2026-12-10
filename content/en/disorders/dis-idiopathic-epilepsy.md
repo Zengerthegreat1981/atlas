@@ -15,8 +15,8 @@ related:
 - id: "dis-akinetic-epilepsy", title: "Akinetic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-epileptic-fit", title: "Epileptic Fit", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Years of the classifications were stated from general knowledge."
-- "No source page was opened."
+- "The Arabic dictionary source (p. 171) and Kaplan & Sadock (2017) were not checked directly."
+- "The 1989 and 2017 classification years and Fisher (2014) and Scheffer (2017) citations were confirmed via opened Wikipedia and Crossref records, though the full 2010 and 2017 ILAE papers were not read in full."
 ---
 
 # Idiopathic Epilepsy
@@ -33,7 +33,7 @@ Syndromes typically placed in the idiopathic group included childhood absence ep
 
 ## Terminology Revision
 
-In 2010 and again in 2017 the ILAE advised retiring idiopathic because it suggests the cause is unknown when in fact a genetic origin is presumed. Many clinicians and textbooks still use it. The term is nonetheless found in many reference works and is important to know in reading older literature.
+In 2010 and 2017 the ILAE advised retiring idiopathic as a general etiologic category because it suggests the cause is unknown when in fact a genetic origin is presumed, though the 2017 position paper allowed retaining "idiopathic generalized epilepsies" for four well-defined syndromes (CAE, JAE, JME, and GTCA). Many clinicians and textbooks still use the term. It is nonetheless found in many reference works and is important to know in reading older literature.
 
 ## Typical Course
 

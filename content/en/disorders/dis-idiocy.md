@@ -15,8 +15,8 @@ related:
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-epileptic-idiocy", title: "Epileptic Idiocy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The year of the legislative change and the mental age thresholds were stated from general knowledge."
-- "No source page was opened."
+- "The Arabic dictionary source (p. 104) was not checked."
+- "AAIDD (2021) and Kaplan & Sadock (2017) publisher pages were fetch-blocked and checked via search summaries only; historical mental-age thresholds, Rosa's Law (2010), DSM-5 (2013), and ICD-11 terminology were confirmed on opened Wikipedia pages."
 ---
 
 # Idiocy

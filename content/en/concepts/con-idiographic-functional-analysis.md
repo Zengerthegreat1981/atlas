@@ -15,8 +15,8 @@ related:
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "The identity of the Arabic edition and its editor was inferred from the title and should be confirmed."
-- "The result of trials comparing formulation-based treatment is described qualitatively only."
+- "The Arabic edition (p. PDF 1247) and its editor mapping from the listed title were not checked."
+- "The result of trials comparing formulation-based and manualised treatment is stated qualitatively without trial figures."
 ---
 
 # Idiographic Functional Analysis

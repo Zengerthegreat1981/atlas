@@ -14,8 +14,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "thk-gallport", title: "Gordon W. Allport", type: "مفكر"
 gaps:
-- "The Arabic source page was not read."
-- "The exact link between the Greek roots and the Arabic gloss is stated from general knowledge."
+- "The Arabic source page (p. 105) was not read."
+- "The Greek etymology was confirmed, though the Arabic dictionary gloss and its link to the Greek roots were not checked."
 ---
 
 # Idiosyncrasy

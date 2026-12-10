@@ -15,7 +15,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-trait-vs-categorical", title: "Trait vs Categorical Models", type: "مفهوم"
 gaps:
-- "Windelband's role is stated from general knowledge and not checked against his text."
+- "Windelband's original 1894 German address was not read directly (role confirmed via secondary sources)."
 - "The Arabic source's specific claims were not checked."
 ---
 
