@@ -1,0 +1,140 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أطلس — لوحة المتابعة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#15181d;--dim:#697082;--line:#e3e6ec;
+--ok:#1f9d5b;--warn:#d98317;--todo:#b4bac6;--accent:#3f6fd8;--accent2:#c0447a;--bar:#eceff4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101318;--card:#171b22;--ink:#eef1f6;
+--dim:#98a0b0;--line:#262c37;--bar:#232833;--todo:#4a515f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;padding:22px 16px 60px}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:26px;font-weight:800;margin:0 0 2px}
+.sub{color:var(--dim);font-size:13px;margin-bottom:20px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}
+@media(max-width:820px){.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi .n{font-size:32px;font-weight:800;line-height:1.1}
+.kpi .l{color:var(--dim);font-size:12px;margin-top:4px}
+h2{font-size:15px;font-weight:700;margin:26px 0 12px;color:var(--dim)}
+.m{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.m:last-child{border:0}
+.m .lab{flex:1;font-size:13.5px}
+.m .num{font-variant-numeric:tabular-nums;font-size:13px;color:var(--dim);white-space:nowrap}
+.m .num b{color:var(--ink);font-size:15px}
+.track{width:120px;height:7px;background:var(--bar);border-radius:6px;overflow:hidden;flex:none}
+.track i{display:block;height:100%;border-radius:6px;background:var(--ok)}
+.chip{font-size:11px;padding:2px 8px;border-radius:20px;background:var(--bar);color:var(--dim)}
+.th{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.dot{width:11px;height:11px;border-radius:50%}
+.t{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:13px;border-bottom:1px solid var(--line)}
+.t:last-child{border:0}
+.t .ph{font-size:10.5px;color:var(--dim);width:22px;flex:none}
+.t .st{width:9px;height:9px;border-radius:50%;flex:none;background:var(--todo)}
+.t.done .st{background:var(--ok)}.t.active .st{background:var(--warn)}
+.t .ti{flex:1}.t.done .ti{color:var(--dim)}
+.t .n{font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+.p0{display:flex;flex-wrap:wrap;gap:7px}
+.p0 span{font-size:11.5px;padding:4px 10px;border-radius:8px;background:var(--bar);color:var(--dim)}
+.p0 span.on{background:var(--ok);color:#fff}
+.rec{font-size:12px;color:var(--dim);padding:5px 0;border-bottom:1px solid var(--line)}
+.rec:last-child{border:0}
+.gp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.gp .row{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.gp .pct{font-size:30px;font-weight:800}
+.gp .cap{font-size:12.5px;color:var(--dim)}
+.gp .track{width:100%;height:14px;background:var(--bar);border-radius:8px;overflow:hidden}
+.gp .track i{display:block;height:100%;border-radius:8px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.gp .note{font-size:11px;color:var(--dim);margin-top:8px}
+.gp .creative{display:flex;gap:16px;margin-top:10px;font-size:11.5px;color:var(--dim)}
+.foot{margin-top:28px;color:var(--dim);font-size:11.5px;text-align:center;line-height:1.9}
+code{background:var(--bar);padding:2px 7px;border-radius:5px;font-size:11px;font-family:ui-monospace,monospace;direction:ltr;display:inline-block}
+</style></head><body><div class="wrap">
+<h1>أطلس النفس البشرية</h1>
+<div class="sub" id="sub"></div>
+<div class="gp" id="gp"></div>
+<div class="grid g4" id="kpis"></div>
+<h2>المرحلة 0 — البنية التحتية والتنظيف الميكانيكي</h2>
+<div class="card"><div class="p0" id="p0"></div></div>
+<h2>المؤشرات — كل واحد مقاوم للحشو</h2>
+<div class="card" id="metrics"></div>
+<h2>المساران</h2>
+<div class="grid g2" id="tracks"></div>
+<div class="foot" id="foot"></div>
+</div>
+<script>
+const D = {"gen": "2026-09-07 14:23", "files": 6633, "base_files": 6618, "git": {"h": "a9ebc6bf", "d": "2026-09-07 13:43", "s": "Task 6: إصلاح حقل level الفارغ في 5 ملفات أعمال (existence, divided-se", "dirty": 1}, "metrics": [{"label": "الروابط المطبوعة آلياً", "cur": 2, "base": 1268, "target": 0, "pct": 100, "delta": 1266}, {"label": "روابط الحشو", "cur": 19, "base": 1615, "target": 0, "pct": 99, "delta": 1596}, {"label": "أقسام السقّالة الظاهرة", "cur": 11, "base": 532, "target": 0, "pct": 98, "delta": 521}, {"label": "«لا يوجد اقتباس موثوق»", "cur": 789, "base": 4502, "target": 0, "pct": 82, "delta": 3713}, {"label": "الجمل القالبية", "cur": 2, "base": 850, "target": 0, "pct": 100, "delta": 848}, {"label": "belongs_to نصي غير محلول", "cur": 0, "base": 2819, "target": 0, "pct": 100, "delta": 2819}, {"label": "ملفات متنها أقل من 600 حرف", "cur": 213, "base": 1554, "target": 300, "pct": 100, "delta": 1341}, {"label": "ملفات فيها قسم المصادر", "cur": 6633, "base": 1, "target": 5000, "pct": 100, "delta": 6632}], "tracks": {"spark": {"tasks": [{"phase": "م1", "no": 1, "title": "التراث العربي-الإسلامي", "state": "done", "sub": 10, "partial": 0, "stopped": 0, "files": 250, "last": "2026-08-25"}, {"phase": "م1", "no": 2, "title": "الملفات المشكوك فيها", "state": "done", "sub": 4, "partial": 0, "stopped": 0, "files": 60, "last": "2026-08-27"}, {"phase": "م1", "no": 3, "title": "التدقيق القرائي thk-a→l", "state": "done", "sub": 28, "partial": 0, "stopped": 0, "files": 946, "last": "2026-08-27"}, {"phase": "م1", "no": 4, "title": "التعميق والمصادر", "state": "done", "sub": 1, "partial": 0, "stopped": 0, "files": 30, "last": "2026-09-02"}, {"phase": "م2", "no": 5, "title": "works: المخطط الغائب", "state": "done", "sub": 13, "partial": 0, "stopped": 0, "files": 484, "last": "2026-08-27"}, {"phase": "م2", "no": 6, "title": "works: التعميق", "state": "todo", "sub": 0, "partial": 0, "stopped": 0, "files": 0, "last": ""}, {"phase": "م2", "no": 7, "title": "studies: المخطط والتكرار", "state": "done", "sub": 5, "partial": 0, "stopped": 0, "files": 121, "last": "2026-08-27"}, {"phase": "م2", "no": 8, "title": "instruments", "state": "done", "sub": 4, "partial": 0, "stopped": 0, "files": 103, "last": "2026-08-27"}, {"phase": "م2", "no": 9, "title": "techniques", "state": "done", "sub": 12, "partial": 0, "stopped": 0, "files": 350, "last": "2026-08-27"}, {"phase": "م2", "no": 10, "title": "disorders + syndromes", "state": "done", "sub": 11, "partial": 0, "stopped": 0, "files": 308, "last": "2026-08-28"}, {"phase": "م2", "no": 11, "title": "events", "state": "done", "sub": 5, "partial": 0, "stopped": 0, "files": 129, "last": "2026-08-28"}, {"phase": "م2", "no": 12, "title": "contexts/experiences/metaphors", "state": "done", "sub": 9, "partial": 0, "stopped": 0, "files": 256, "last": "2026-08-31"}, {"phase": "م3", "no": 13, "title": "الدراسة موجودة وصاحبها غائب", "state": "active", "sub": 0, "partial": 2, "stopped": 0, "files": 80, "last": "2026-08-31"}, {"phase": "م3", "no": 14, "title": "دراسات وأدوات حديثة", "state": "active", "sub": 1, "partial": 2, "stopped": 0, "files": 31, "last": "2026-09-01"}, {"phase": "م3", "no": 15, "title": "تقنيات واضطرابات غائبة", "state": "active", "sub": 1, "partial": 2, "stopped": 0, "files": 22, "last": "2026-09-01"}, {"phase": "م3", "no": 16, "title": "النوع الجديد drg-", "state": "active", "sub": 0, "partial": 2, "stopped": 0, "files": 15, "last": "2026-08-27"}, {"phase": "م3", "no": 17, "title": "طبقة ما بعد 2010", "state": "active", "sub": 2, "partial": 1, "stopped": 0, "files": 8, "last": "2026-09-01"}], "recent": [{"id": "12.5", "st": "✅", "date": "2026-08-31", "what": "experiences: 30 ملف — تحويل ضمير المتكلم (لينهان، كينغ، آينسورث، ماي، إريكسون، مونتين، ساغان-سارتر/روكانتان، مانديلا-التنصيب، نيتشه×2، أوتو، بيرس-ليفين، أفلاطون، بريمو ليفي، رامانا مهارشي، باك، شوارتز، روزا باركس، روسو، الرومي، مينوشين) وإبقاء الوصفي للظواهر العامة (التجربة الصوفية/جيمس، الاقتراب من الموت، الذروة/ماسلو، الخروج من الجسد، نوبة الهلع، الساوداد) — تمييز صريح لتنصيب مانديلا عن سجن روبن آيلاند وفصل حدثي نيتشه (سيلس-ماريا/تورينو)؛ **تصحيح تصنيفين خاطئين**: رامانا مهارشي من `sch-buddhism-early` إلى `sch-advaita-vedanta`، والرومي من `sch-islamic-sufism` (غير موجود) إلى `sch-wahdat-alwujud`؛ حذف edge غير موجود بدل اختراع بديل (الساوداد)؛ حذف أسماء باحثين مشوّهة/غير محققة (أوتو) واستبدالها بمصادر حقيقية؛ تصحيح slug خاطئ (تبدد الشخصية/الواقع)", "n": "30 ملفاً"}, {"id": "12.6", "st": "✅", "date": "2026-08-31", "what": "experiences+metaphors (أول دفعة met-): 30 ملف — تحويل ضمير المتكلم (شوبنهاور، سينيكا، سقراط، سولجينتسين، سبينوزا، غروف، هوكينغ، هايز، كايسن، سفيدنبورغ، غراندن، تريزا الأفيلية، تيك نات هانه، تولستوي، فرويد/الغرابة، سارتر/الدوار، ساتير، بليك، جيمس، ستايرون، فتغنشتاين) + 7 استعارات ACT ومرآة القلب عند الغزالي — **تصحيحان واقعيان جوهريان**: خزي/ذنب منسوب خطأً لأرندت (المصدر الصحيح هيلين بلوك لويس 1971) ومستشفى ماكلين المنسوب خطأً لفيرجينيا (الصحيح ماساتشوستس)؛ **تصحيح مؤسستين** حين تعذّر توثيق التوجيه الأولي (غراندن: Franklin Pierce لا أريزونا؛ ساتير: إيسالن لا أسبن)؛ حذف اقتباس مختلَق (هايز)؛ تصحيح edge غير موجود (خزي/ذنب) وslug خاطئ (الدوار الوجودي)؛ إضافة `## المصادر` يدوياً لـ9 ملفات كانت ناقصة العنوان الرسمي بعد التوحيد", "n": "30 ملفاً"}, {"id": "12.7", "st": "✅", "date": "2026-08-31", "what": "metaphors (30/30 met- خالصة): أرسطو، ابن سينا، بودريار، بيك، بنثام، بيون، بوين، العقل كمجتمع، القرد البوذي، السهم الثاني، حمار بوريدان، تأثير الفراشة، فراشات كاخال، مسرح ديكارت، نظارات CBT، دوائر غيلبرت، الزومبي الفلسفي، الغرفة الصينية، سلم بورجس، الخشبة الطاوية، الجين الأناني، بيت DBT المشتعل، عقل DBT الحكيم، جذمور دولوز، فارماكون دريدا، شيطان/شمعة ديكارت، جروح EFT، فيل هايت، الطفل الحكيم لفيرنتزي — **تمييز حاسم** بين إدوارد لورنز وكونراد لورنز (اسمان متشابهان، شخصان مختلفان تماماً في الأطلس)؛ **3 تصحيحات edges غير موجودة**: بودريار (sch-post-modernism→sch-postmodernism-philosophical)، الخشبة الطاوية (sch-daoism→sch-daoism-philosophical)، الجين الأناني (sch-evolutionary-psychology المسودة→sch-biological-neuro المعتمد)؛ فصل تصنيفي بين مينسكي/فودور/توبي-كوزميديز في ملف العقل كمجتمع", "n": "30 ملفاً"}, {"id": "12.8", "st": "✅", "date": "2026-08-31", "what": "metaphors (30/30 met- خالصة): شطرنج فاينمان، سفينة فوكو، تمثال فرانكل، علم آثار فرويد، حصان/فارس فرويد، لوح الكتابة السحري، جبل الجليد×2، الصورة الناقصة جشطالت، شبح رايل، مفارقة غودمان، خلايا هب، جدلية هيغل، إزاحة/مطرقة/دروب هايدغر×3، نهر هيراقليطس، ليفياثان هوبز، كرات بلياردو هيوم، حي بن يقظان، قائد أوركسترا IFS، شبكة إندرا، غرفة ماري السوداء، بلورة/ظل يونغ×2، ثورة/حمامة كانط×2، قفزة كيركغارد، ثدي كلاين، تحول جشطالت كون — **حسم تكرار جبل الجليد بتمييز حقيقي بلا حذف** (فرويد الأصلي مقابل التوظيف الشعبي اللاحق)؛ **تمييزان حاسمان بين أسماء متشابهة**: نلسون غودمان مقابل بول غودمان، جيلبرت رايل مقابل أنتوني رايل؛ **تصحيح edge** (هيراقليطس: sch-presocratics→sch-heraclitean)؛ توثيق صريح لنسب غير مؤكدة بدل اختلاقها (يونغ 90%، ثورة كانط الكوبرنيكية)", "n": "30 ملفاً"}, {"id": "12.9", "st": "✅", "date": "2026-08-31", "what": "metaphors (30/30 met- خالصة، عائلة \"العقل كـ...\" كاملة 8 ملفات): لاكان×2، لايبنتز×2، ليفين، لوك، ميرلو-بونتي، العقل كحاسوب/حقل/حديقة/آلة/مرآة/مظلة/مسرح/جدول، ناغل، نويرات، نيتشه×2، بيلي، أفلاطون×4، أفلوطين، بوبر، سايكي كفراشة/رقّ، بوتنام×2 — **اكتشاف حرج**: met-mind-as-mirror كان يحتوي قسمين مكرَّرين حرفياً من ملفي الحديقة والحاسوب، حُذفا واستُبدلا بتمايز حقيقي + إضافة رورتي 1979 الغائب كلياً؛ **تصحيح خطأ محتوى**: نيتشه \"النمر\"→\"الأسد\" ليطابق النص الأصلي واسم الملف؛ **تصحيح مصدر مختلَق**: كتاب يونغ غير موجود استُبدل بالعنوان الصحيح؛ **إعادة كتابة كاملة**: النفس كرقّ محفور كانت منسوبة خطأً لدريدا/فوكو/فرويد بدل مصدرها الحقيقي (دي كوينسي 1845)؛ توثيق صريح لعدم تأكد نسبة \"العقل كمظلة\" لفرانك زابا", "n": "30 ملفاً"}, {"id": "12.10", "st": "✅", "date": "2026-08-31", "what": "metaphors (30/30 met- خالصة — آخر دفعة Task 12): كواين، رولز، روجرز، راسل×2، سارتر×2، ساتير، مخطط يانغ، شوبنهاور، الذات كممثل/برسونا×2، الذات كسرد/سجن/مشروع×3، الحاوية الحسية-الحركية، سفينة ثيسيوس، سيزيف، صندوق سكينر، المجتمع ككائن، زخارف سان ماركو، سبينوزا، كلب الرواقيين، تيار وعي جيمس، ناي المثنوي، السهروردي، العلاج كخيمياء/آثار/محقق/حوار×4 — **حسم 5 تكرارات محتملة بتمييز حقيقي بلا حذف**: قناع الممثل/برسونا يونغ، ثلاثية الذات (سرد/سجن/مشروع)، تيار وعي جيمس مقابل ملف \"العقل كجدول ماء\"، حاوية أوغدن الجسدية مقابل حاوية بيون النفسية، علاج كآثار مقابل ملف فرويد الأصلي؛ **تصحيح جوهري في related** كان سيُرفض (con-bad-faith بعنوان خاطئ في met-self-as-prison)؛ **إعادة كتابة كاملة لـ3 ملفات** (الخيمياء: خطأ تسمية + أمثلة غير موثقة؛ المحقق: حشو غير موثق؛ الحوار: عنوان لا يطابق المحتوى إطلاقاً)؛ طلب slug جديد رسمي (`sch-sociology`) مسجَّل في requests-spark.md", "n": "30 ملفاً"}, {"id": "12.11", "st": "✅", "date": "2026-08-31", "what": "metaphors (16/16 met- خالصة — **آخر دفعة في Task 12 كامل: 386/386 ملف مُنجَز**): العلاج كبستنة/رحلة/تحليق/مرآة/تسلق/إعادة توصيل/ترجمة×7، الدماغ الثلاثي (نقد علمي صريح لماكلين)، اختبار تورينغ، اللاوعي كبحر، حجاب الجهل، لوح الشمع الأرسطي، مرايا وينيكوت×2، خنفساء فتغنشتاين، أخيل والسلحفاة — **إعادة بناء كاملة لملفين كانا حشواً بلا مصدر** (البستنة، تسلق الجبل)؛ **توثيق صريح لضعف مصدر** بدل الاختلاق (التحليق العلاجي)؛ **4 تمييزات حاسمة إضافية بلا حذف**: مرآة المعالج مقابل مرآة العقل الفلسفية ومرآتي لاكان ووينيكوت، حجاب الجهل مقابل الوضع الأصلي الكامل، لوح الشمع الأرسطي مقابل صفحة لوك، مرايا وينيكوت مقابل مرحلة مرآة لاكان؛ تصحيح edge غير موجود (زينون: sch-presocratics→sch-eleatic)", "n": "16 ملفاً"}, {"id": "13.2", "st": "مكتمل جزئياً", "date": "2026-08-31", "what": "إنشاء مفكرين غائبين (Task 13): 7 ملفات جديدة فعلياً (فرنسيس كريك، لاري سكواير، كارل ستومبف، روبرت وودوورث، لويس ثيرستون، جيمس يركس، جيه. كريستوفر موران) من أصل ~32 اسماً مُستهدَفاً — **⚠️ اكتشاف بنيوي**: ~24 اسماً من القائمة موجودون بالفعل بملفات كاملة لكن في `content/ar/drafts/thinkers/` (مسار قديم غير موثّق في تقارير T13، منفصل عن `drafts/spark/thinkers/` الرسمي) — يفسر جزءاً كبيراً من تعارضات الـslug الظاهرة في build_slug_index.py؛ يحتاج قراراً تحريرياً لدمج/توحيد المسارين", "n": "7 ملفات جديدة"}, {"id": "17.2", "st": "✅", "date": "2026-09-01", "what": "إغلاق فجوة Task 17: con-hallucinogens-mental-health (أياهواسكا/جرعات دقيقة/MEQ30/فضيحة MAPS) وcon-digital-mental-health (تنميط رقمي/EMA/معالجو LLM/تنبؤ خوارزمي بالانتحار) — **Task 17 مغلق 6/6 مفهوماً**، preflight نظيف", "n": "2 ملف جديد"}, {"id": "14.2", "st": "✅", "date": "2026-09-01", "what": "إغلاق فجوة Task 14: Many Labs 1/3/4 (ML4=فشل نظرية إدارة الرعب)، فشل استنزاف الأنا، فشل وضعية القوة (تراجع كارني العلني)، بارك الجرذان (contested)، + 5 أدوات (PSS, استبيان ACE, WHODAS 2.0, CORE-OM, RAADS-R) — **Task 14 مغلق**، preflight نظيف، صفر تعارض slug جديد", "n": "11 ملف جديد"}, {"id": "15.2", "st": "✅", "date": "2026-09-01", "what": "إغلاق فجوة Task 15: تحليل وظيفي ABA + MCI + خرف جبهي-صدغي + خرف وعائي + عسر قراءة + عسر حساب + تلعثم — **⚠️ اكتُشف ومُصحِّح فوراً**: مكوّنات CBT-I كانت مكتوبة بالفعل معتمدة (content/ar/techniques/tec-cbt-insomnia.md)، حُذف الملف المكرر قبل أي تقرير — **Task 15 مغلق (7 ملفات فعلية لا 8)**", "n": "7 ملف جديد"}, {"id": "4.1", "st": "✅", "date": "2026-09-02", "what": "**أول دفعة في Task 4 على الإطلاق** (التاسك لم تُصدَر له دفعة قط قبل اليوم): 30 ملفاً، preflight **صفر**، وسيط الطول **1,986 → 4,131**، و`## المصادر` **1 → 23** من 30 (و7 بلا مصادر **عن عمد** لتعذّر مرجعين يستوفيان القاعدة 5). **🔎 والاكتشاف الأهم: التاسك كاشف تلفيق لا مجرد إضافة مصادر** — نصف الملفات تقريباً حملت مادة مختلَقة أُزيلت: `thk-jbissel` (ادّعاؤه المركزي كاذب — *Jung Journal* أسّسها جون بيبي 1979 لا هو 2007 → **حُجر**)، `thk-krochmal` (عنوان عبري غير مفهوم، طبعة 1894 وهمية، إقامة في فيلنا لم تحدث، مترجم مختلَق)، `thk-bodunrin` (3 أخطاء إسناد ومصدر هو محاضرة شخص آخر)، `thk-bbundy` (4 عناوين وهمية)، `thk-dtacey`، `thk-fahrenberg`، `thk-erickson-erl`، `thk-hstein`، `thk-ehutchins`، `thk-arascovsky` (هوية مشكوك فيها، قُلِّص 9,058→4,080). **وأخطاء واقعية صُحِّحت**: بهرتريهاري ادّعى سبقه على أفلوطين وفيلون، وجيلبرت نُسبت إليه دراسة بريكمان 1978، وشوارتز أُغفل إسهامه الرئيسي. **ملاحظة على الأداة**: `task.py verify` يعدّ المصادر بمطابقة سلسلة فرعية فيَعُدّ 28 والحقيقي 23. التقرير: `T4/task-4.1.md`", "n": "30 ملفاً"}], "done": 11, "total": 17, "subs": 106, "files": 3193}, "minimax": {"tasks": [{"phase": "م1", "no": 1, "title": "التراث العربي-الإسلامي", "state": "done", "sub": 14, "partial": 0, "stopped": 0, "files": 350, "last": "2026-08-26"}, {"phase": "م1", "no": 2, "title": "الملفات المشكوك فيها", "state": "done", "sub": 50, "partial": 0, "stopped": 0, "files": 643, "last": "2026-08-27"}, {"phase": "م1", "no": 3, "title": "التدقيق القرائي thk-m→z", "state": "todo", "sub": 0, "partial": 0, "stopped": 0, "files": 0, "last": ""}, {"phase": "م1", "no": 4, "title": "التعميق والمصادر", "state": "done", "sub": 1, "partial": 0, "stopped": 0, "files": 2, "last": "2026-08-27"}, {"phase": "م2", "no": 5, "title": "belongs_to الباقي", "state": "active", "sub": 9, "partial": 1, "stopped": 0, "files": 400, "last": "2026-08-27"}, {"phase": "م2", "no": 6, "title": "branches: إنقاذ", "state": "todo", "sub": 0, "partial": 0, "stopped": 0, "files": 0, "last": ""}, {"phase": "م2", "no": 7, "title": "relations: إنقاذ", "state": "todo", "sub": 0, "partial": 0, "stopped": 0, "files": 0, "last": ""}, {"phase": "م2", "no": 8, "title": "schools: التوثيق", "state": "done", "sub": 10, "partial": 0, "stopped": 0, "files": 370, "last": "2026-08-31"}, {"phase": "م2", "no": 9, "title": "concepts: إعادة الربط", "state": "done", "sub": 43, "partial": 0, "stopped": 0, "files": 1332, "last": "2026-09-01"}, {"phase": "م2", "no": 10, "title": "concepts: كسر القالب", "state": "todo", "sub": 0, "partial": 0, "stopped": 0, "files": 0, "last": ""}, {"phase": "م2", "no": 11, "title": "debates + critiques", "state": "done", "sub": 10, "partial": 0, "stopped": 0, "files": 276, "last": "2026-09-01"}, {"phase": "م2", "no": 12, "title": "dialogues/questions/terms/axioms", "state": "done", "sub": 12, "partial": 0, "stopped": 0, "files": 354, "last": "2026-09-01"}, {"phase": "م3", "no": 13, "title": "المدارس الغائبة", "state": "done", "sub": 18, "partial": 0, "stopped": 0, "files": 141, "last": "2026-09-01"}, {"phase": "م3", "no": 14, "title": "علم النفس العربي الحديث", "state": "done", "sub": 1, "partial": 0, "stopped": 0, "files": 17, "last": "2026-08-27"}, {"phase": "م3", "no": 15, "title": "الفلاسفة الغائبون", "state": "done", "sub": 4, "partial": 0, "stopped": 0, "files": 27, "last": "2026-09-02"}, {"phase": "م3", "no": 16, "title": "أعمال وحوارات غائبة", "state": "done", "sub": 4, "partial": 0, "stopped": 0, "files": 22, "last": "2026-09-02"}, {"phase": "م3", "no": 17, "title": "النوع الجديد eth-", "state": "done", "sub": 4, "partial": 0, "stopped": 0, "files": 15, "last": "2026-09-02"}], "recent": [{"id": "15.4", "st": "✅", "date": "2026-09-02", "what": "فلاسفة/مفكرون غائبون دفعة 4: نوفاليس، روم، إيشر، ناندي (4 جديدة) + تحقق فقط (تيركل موجودة مسبقاً) — تصادم ترقيم حُسم يدوياً", "n": "4 (28 إجمالاً Task 15)"}, {"id": "15.3", "st": "✅", "date": "2026-09-02", "what": "فلاسفة غائبون دفعة 3 (نطاق m-z): نِد بلوك، بارناس، راتكليف، هامان، ياكوبي، شليغل (6 جديدة) — تصادم ترقيم شديد عبر جولتين حُسم بالكامل، رُبطت 3 أزواج مفكرين مكتشفة أثناء الدفعة", "n": "6 (24 إجمالاً Task 15)"}, {"id": "17.3", "st": "✅", "date": "2026-09-02", "what": "وثائق eth- إضافية: BACP، خطة عمل WHO للصحة النفسية، أخلاقيات الإفصاح التشخيصي (3 جديدة، 13/15-20) — تصادم ترقيم حُسم يدوياً", "n": "3 (13/15-20)"}, {"id": "16.4", "st": "✅", "date": "2026-09-02", "what": "آخر 4 أعمال متبقية (بارتلت، هِب، نايسر، ديبور) — **Task 16 مكتمل بالكامل الآن**", "n": "4"}, {"id": "16.3", "st": "✅", "date": "2026-09-02", "what": "حسم ازدواج wrk- الثقيل (سارتر ×3، كون ×2، ميرلوبونتي ×2) — 3 دمجات فعلية، 15 ملف معدَّل، أُصلح تشويه تنسيقي حاد في wrk-phenomenology-perception-merleau-ponty", "n": "0 (صيانة)"}, {"id": "17.2", "st": "✅", "date": "2026-09-02", "what": "مرور ربط شبكة eth- الداخلية (لا ملفات جديدة) — 7 ملفات معدَّلة، صفر مخالفة preflight/قائمة سوداء متبقية", "n": "0 (صيانة)"}, {"id": "16.2", "st": "✅", "date": "2026-09-02", "what": "حوارات Task 16: freud-ferenczi، klein-afreud، jung-pauli، jabri-hanafi، einstein-freud (5 dia-) + إعادة تصنيف صحيحة (eysenck→dbt، pinker-gould→dbt، kandel→con) + تصادم ترقيم 4 حالات حُسم يدوياً", "n": "8"}, {"id": "13.12", "st": "✅", "date": "2026-09-02", "what": "مدارس غائبة دفعة 12: علم اجتماع كلاسيكي، مدرسة هايدلبرغ الظاهراتية (2 جديدة) + 5 تحقق فقط + قرار عدم إنشاء صحيح (صوفي إسلامي) + 3 إصلاحات ربط على ملفات معتمدة (thk-pogden رابط محجور محذوف، thk-mjohnson وthk-mramose أُضيفا، عنوان thk-bdanner صُحح)", "n": "2 (106/~147)"}, {"id": "13.11", "st": "✅", "date": "2026-09-02", "what": "مدارس غائبة دفعة 11: نظرية محاكية، علاج علائقي والدي، تنفس هولوتروبي، سيكوسينتيسيز (4 جديدة) + 3 تحقق فقط + دمجان فعليان (Milan، العلاج البنيوي — كلاهما وُحِّد لملف واحد) + إصلاح رابط مكسور في thk-ydolan", "n": "4 (104/~147)"}, {"id": "13.10", "st": "✅", "date": "2026-09-02", "what": "مدارس غائبة دفعة 10: موريتا، بيسشكيان-إيجابي، دائرة الأمان، هيبنوثيرابي، مضاد للطب النفسي (5 جديدة) + 4 تحقق فقط + قرار عدم إنشاء صحيح (sport-psychology، أُصلح ربط thk-rsuinn في br-sport-psychology.md)", "n": "5 (100/~147)"}, {"id": "13.9", "st": "✅", "date": "2026-09-01", "what": "مدارس غائبة دفعة 9: فلسفة الرياضيات (4)، شايفية، باطنية إسلامية، غوتمان، فلبينية، إصلاح بروتستانتي، مظلات يابانية (3)، آستيكا", "n": "13"}, {"id": "13.8", "st": "✅", "date": "2026-09-01", "what": "مدارس غائبة دفعة 8 (13 مدرسة جديدة، 10 subagents) — داووية، رولفينغ، PREP، جشطالت-برلين، حوار مفتوح، اقتصاد سلوكي، سلوكية منطقية، هوية عقل-دماغ، مادية إقصائية، رباعية فلسفة العلم (بوبر/كون/لاكاتوش/فايرأباند). اكتُشف تكرار محتوى صحيح-قرار-عدم-إنشاء لـ2 مرشح (جشطالت جسدي، فروع إيجابي). (82/~147 إجمالاً)", "n": "13 ملفاً"}], "done": 12, "total": 17, "subs": 180, "files": 3949}}, "median": {"axioms": 2243, "branches": 1322, "concepts": 1363, "contexts": 2725, "critiques": 2432, "debates": 2312, "dialogues": 1701, "disorders": 4608, "events": 1834, "experiences": 2469, "instruments": 1586, "metaphors": 2522, "questions": 2116, "relations": 1446, "schools": 2750, "studies": 1355, "syndromes": 1450, "techniques": 1903, "terms": 1792, "thinkers": 1997, "works": 2859}, "phase0": [{"no": 1, "t": "إيقاف النماذج + لقطة"}, {"no": 2, "t": "atlas_parse.py"}, {"no": 3, "t": "atlas_health.py"}, {"no": 4, "t": "task.py"}, {"no": 5, "t": "الأعطال البنيوية"}, {"no": 6, "t": "حذف المطبوع والحشو"}, {"no": 7, "t": "حصاد السقّالات"}, {"no": 8, "t": "belongs_to الآلي"}, {"no": 9, "t": "التوحيد النصي"}, {"no": 10, "t": "تقليم الملفات الثلاثة"}, {"no": 11, "t": "فصل بنية المسارين"}, {"no": 12, "t": "الداشبورد"}], "p0": true, "global": {"done": 6309, "total": 6633, "pct": 95}, "creative": {"spark": {"subs": 4, "files": 156}, "minimax": {"subs": 31, "files": 222}}};
+const el = (h)=>{const d=document.createElement('div');d.innerHTML=h;return d.firstElementChild};
+
+document.getElementById('sub').textContent =
+  `آخر تحديث ${D.gen} · لقطة ${D.git.h} (${D.git.d})` + (D.git.dirty? ` · ${D.git.dirty} تغيير غير محفوظ` : ' · المستودع محفوظ');
+
+const G=document.getElementById('gp');
+const cr = D.creative;
+G.innerHTML = `
+  <div class="row"><div><span class="pct">${D.global.pct}%</span>
+    <span class="cap"> — ${D.global.done.toLocaleString('en')} من ${D.global.total.toLocaleString('en')} ملف</span></div>
+    <span class="cap">التقدّم الكلي — Tasks 1-12 (كل الملفات الموجودة)</span></div>
+  <div class="track"><i style="width:${D.global.pct}%"></i></div>
+  <div class="note">النسبة محسوبة على أساس «مسابح» الملفات المشتركة بين التاسكات (زي منطق task.py نفسه) —
+    مش عدّ تاسكات مكتملة شكلياً. Tasks 13-17 (مرحلة الإنشاء) مستبعدة من النسبة عمداً لأنها محتوى
+    جديد بلا سقف ثابت.</div>
+  <div class="creative">
+    <span>🆕 Spark (إنشاء 13-17): ${cr.spark.subs} دفعة · ${cr.spark.files} ملف جديد</span>
+    <span>🆕 MiniMax (إنشاء 13-17): ${cr.minimax.subs} دفعة · ${cr.minimax.files} ملف جديد</span>
+  </div>`;
+
+const sp=D.tracks.spark, mm=D.tracks.minimax;
+const kp=[
+ [D.files.toLocaleString('en'),'ملف في الأطلس'],
+ [(sp.subs+mm.subs).toLocaleString('en'),'sub-task مكتملة'],
+ [`${sp.done+mm.done} / ${sp.total+mm.total}`,'تاسك مكتمل'],
+ [(sp.files+mm.files).toLocaleString('en'),'ملف اتعالج'],
+];
+const K=document.getElementById('kpis');
+kp.forEach(([n,l])=>K.appendChild(el(`<div class="card kpi"><div class="n">${n}</div><div class="l">${l}</div></div>`)));
+
+const P=document.getElementById('p0');
+D.phase0.forEach(t=>P.appendChild(el(`<span class="${D.p0&&t.no<=4?'on':''}">${t.no}. ${t.t}</span>`)));
+
+const M=document.getElementById('metrics');
+D.metrics.forEach(m=>{
+  const d = m.delta>0? `<span class="chip">−${m.delta.toLocaleString('en')}</span>` :
+            (m.delta<0? `<span class="chip">+${(-m.delta).toLocaleString('en')}</span>` : '');
+  M.appendChild(el(`<div class="m"><span class="lab">${m.label}</span>${d}
+    <span class="num"><b>${m.cur.toLocaleString('en')}</b> / ${m.target.toLocaleString('en')}</span>
+    <span class="track"><i style="width:${m.pct}%"></i></span>
+    <span class="num" style="width:34px;text-align:left">${m.pct}%</span></div>`));
+});
+
+const T=document.getElementById('tracks');
+[['spark','Spark','الإكلينيكي والتجريبي','#3f6fd8'],
+ ['minimax','MiniMax','البنيوي والفلسفي','#c0447a']].forEach(([k,name,desc,c])=>{
+  const t=D.tracks[k];
+  let h=`<div class="card"><div class="th"><span class="dot" style="background:${c}"></span>
+    <b style="font-size:15px">${name}</b><span class="chip">${desc}</span>
+    <span style="margin-inline-start:auto" class="chip">${t.subs} sub-task</span></div>`;
+  t.tasks.forEach(x=>{
+    const n = x.sub? `${x.sub} دفعة${x.partial?' ⚠':''}` : '';
+    h+=`<div class="t ${x.state}"><span class="ph">${x.phase}</span><span class="st"></span>
+        <span class="ti">${x.no}. ${x.title}</span><span class="n">${n}</span></div>`;
+  });
+  if(t.recent.length){
+    h+=`<div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+        <div style="font-size:11px;color:var(--dim);margin-bottom:6px">آخر ما تم</div>`;
+    t.recent.slice().reverse().forEach(r=>{
+      h+=`<div class="rec">${r.st} <b style="color:var(--ink)">${r.id}</b> — ${r.what} <span style="opacity:.7">${r.n}</span></div>`;
+    });
+    h+='</div>';
+  }
+  T.appendChild(el(h+'</div>'));
+});
+
+document.getElementById('foot').innerHTML =
+ `للتحديث: دوس دبل-كليك على <code>atlas-refresh.command</code> على سطح المكتب<br>
+  أو <code>python3 scripts/atlas_dashboard.py</code> من مجلد Atlas`;
+</script></body></html>

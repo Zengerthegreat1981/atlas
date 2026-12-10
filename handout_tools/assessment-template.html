@@ -1,0 +1,677 @@
+<!-- ============================================================================
+  ASSESSMENT HANDOUT TEMPLATE  (tier: Assessment — see workshop-assessment-handout-tool-maker.md)
+  Elementor-paste shape: paste this whole file into ONE Elementor HTML widget. No iframe needed.
+  Everything is scoped to #asmApp / #asmPrintRoot. To reuse: search-replace "asm" -> your prefix.
+
+  WHAT TO EDIT (all in the CONFIG object near the top of the <script>):
+    storageKey, brand text, sections (items + tone), choices, bands, total, descriptors,
+    flagItems, disclosures, compare cards, source links.
+  The sample instrument below is a PLACEHOLDER ("نص تجريبي"). Replace every placeholder before shipping;
+  the page shows a visible warning while any "نص تجريبي" text remains in the descriptors/items.
+  Bands vs possible score ranges are validated at load: mismatches are listed on page 0 and in the report footer.
+============================================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* ---- armor: font, icon exception, resets (scoped; no !important on padding) ---- */
+:is(#asmApp, #asmPrintRoot), :is(#asmApp, #asmPrintRoot) *{ font-family:'Cairo',sans-serif !important; box-sizing:border-box; }
+:is(#asmApp, #asmPrintRoot) .fa, :is(#asmApp, #asmPrintRoot) .fas, :is(#asmApp, #asmPrintRoot) .far, :is(#asmApp, #asmPrintRoot) .fab, :is(#asmApp, #asmPrintRoot) .fa-solid, :is(#asmApp, #asmPrintRoot) .fa-regular, :is(#asmApp, #asmPrintRoot) .fa-brands, :is(#asmApp, #asmPrintRoot) i[class*="fa-"]{ font-family:"Font Awesome 6 Free","Font Awesome 6 Brands" !important; }
+:is(#asmApp, #asmPrintRoot){ line-height:1.75; font-size:16px; text-align:right; color:var(--color-fg-default); }
+:is(#asmApp, #asmPrintRoot) h1, :is(#asmApp, #asmPrintRoot) h2, :is(#asmApp, #asmPrintRoot) h3, :is(#asmApp, #asmPrintRoot) h4, :is(#asmApp, #asmPrintRoot) h5, :is(#asmApp, #asmPrintRoot) h6{ margin:0; padding:0; line-height:1.3; color:inherit; font-weight:700; letter-spacing:normal; }
+:is(#asmApp, #asmPrintRoot) p{ margin:0; }
+:is(#asmApp, #asmPrintRoot) ul, :is(#asmApp, #asmPrintRoot) ol{ margin:0; padding:0; list-style:none; }
+:is(#asmApp, #asmPrintRoot) a{ text-decoration:none; }
+:is(#asmApp, #asmPrintRoot) button{ font-family:'Cairo',sans-serif !important; line-height:normal; text-transform:none; letter-spacing:normal; }
+:is(#asmApp, #asmPrintRoot) img, :is(#asmApp, #asmPrintRoot) svg, :is(#asmApp, #asmPrintRoot) canvas, :is(#asmApp, #asmPrintRoot) table, :is(#asmApp, #asmPrintRoot) iframe{ max-width:100%; }
+:is(#asmApp, #asmPrintRoot) img{ height:auto; }
+:is(#asmApp, #asmPrintRoot) [hidden]{ display:none !important; }
+
+/* ---- tokens ---- */
+:is(#asmApp, #asmPrintRoot){
+  --color-canvas-default:#FFFFFF; --color-canvas-subtle:#f6f8fa; --primary-surface:#abd3e6;
+  --color-border-default:rgba(0,0,0,.08); --color-fg-default:#181818; --color-fg-muted:#455a64;
+  --color-accent-fg:#077988; --gh-purple:#04404C; --gh-orange:#F0A944; --gh-pink:#F4D5AE; --brand-grey:#9A9F9E;
+  --on-band:#102a33; --on-accent:#FFFFFF; --page-bg:#FFFFFF; --surface-2:rgba(0,0,0,.04);
+  --shadow:0 10px 30px rgba(4,64,76,.10); --t-info:rgba(7,121,136,.10); --t-info-bd:rgba(7,121,136,.30);
+  --state-color:#087b88; --trait-color:#80519b; --control-color:#c06b18;
+  --pagination-bar-height:0px;
+  direction:rtl; isolation:isolate; min-width:0;
+}
+:is(#asmApp, #asmPrintRoot).dark-theme{
+  --color-canvas-default:#22222D; --color-canvas-subtle:#18181f; --color-border-default:rgba(255,255,255,.08);
+  --color-fg-default:#EAE6DF; --color-fg-muted:#c1bdb8; --color-accent-fg:#59c5d3; --on-band:#EAE6DF;
+  --page-bg:#0F0F13; --surface-2:rgba(255,255,255,.04); --shadow:0 10px 30px rgba(0,0,0,.45);
+  --t-info:rgba(89,197,211,.10); --t-info-bd:rgba(89,197,211,.28);
+  --state-color:#64d2d9; --trait-color:#c7a0ec; --control-color:#f2ad61;
+  background-color:var(--page-bg);
+}
+#asmApp{ position:relative; }
+:is(#asmApp, #asmPrintRoot){ background-color:var(--color-canvas-subtle); padding:40px 20px 110px; display:flex; justify-content:center; margin:0;
+    max-width:100%; overflow-x:hidden; overflow-wrap:break-word; word-break:break-word; transition:background-color .2s ease; }
+:is(#asmApp, #asmPrintRoot) .handout-container{ max-width:900px; width:100%; background:var(--color-canvas-default); border:1px solid var(--color-border-default);
+    border-radius:14px; box-shadow:var(--shadow); overflow:hidden; min-width:0; }
+
+/* ---- header band ---- */
+:is(#asmApp, #asmPrintRoot) .band{ background:var(--primary-surface); padding:34px 32px 30px; position:relative; }
+:is(#asmApp, #asmPrintRoot).dark-theme .band{ background:var(--color-canvas-default); border-bottom:1px solid var(--color-border-default); }
+:is(#asmApp, #asmPrintRoot) .band-top{ display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
+:is(#asmApp, #asmPrintRoot) .band-id{ display:flex; align-items:center; gap:14px; }
+:is(#asmApp, #asmPrintRoot) .logo-tile{ width:46px; height:46px; border-radius:12px; background:var(--color-accent-fg); color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+:is(#asmApp, #asmPrintRoot) .eyebrow-chip{ font-size:12.5px; font-weight:700; color:var(--color-accent-fg); background:rgba(255,255,255,.6); padding:6px 14px; border-radius:999px; display:inline-block; }
+:is(#asmApp, #asmPrintRoot).dark-theme .eyebrow-chip{ background:rgba(255,255,255,.04); }
+:is(#asmApp, #asmPrintRoot) .repo-title{ font-size:30px; font-weight:800; color:var(--on-band); margin-bottom:10px; line-height:1.35; }
+:is(#asmApp, #asmPrintRoot) .band-sub{ font-size:15px; color:var(--on-band); opacity:.85; max-width:640px; margin-top:6px; }
+
+/* ---- progress ---- */
+:is(#asmApp, #asmPrintRoot) .progress-bar-wrap{ position:relative; top:0; z-index:30; background:var(--color-canvas-default); padding:10px 32px 12px; border-bottom:1px solid var(--color-border-default); }
+:is(#asmApp, #asmPrintRoot) .progress-bar-wrap.is-floating{ position:fixed; z-index:500; margin:0; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+:is(#asmApp, #asmPrintRoot) .progress-bar-spacer{ display:none; }
+:is(#asmApp, #asmPrintRoot) .progress-bar-spacer.is-active{ display:block; }
+:is(#asmApp, #asmPrintRoot) .progress-bar-label{ font-size:12px; font-weight:700; color:var(--color-fg-muted); display:flex; justify-content:space-between; margin-bottom:6px; }
+:is(#asmApp, #asmPrintRoot) .progress-bar-track{ height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; }
+:is(#asmApp, #asmPrintRoot) .progress-bar-fill{ height:100%; border-radius:999px; background:var(--color-accent-fg); width:0%; transition:width .15s ease; }
+
+/* ---- pages & typography ---- */
+:is(#asmApp, #asmPrintRoot) .content{ padding:8px 32px 12px; }
+:is(#asmApp, #asmPrintRoot) .page-section{ display:none; padding:26px 0 8px; }
+:is(#asmApp, #asmPrintRoot) .page-section.active{ display:block; }
+:is(#asmApp, #asmPrintRoot) .eyebrow-label{ font-size:12.5px; font-weight:700; color:var(--color-accent-fg); letter-spacing:.04em; margin-bottom:8px; display:block; }
+:is(#asmApp, #asmPrintRoot) .chapter-title{ font-size:25px; font-weight:800; margin:6px 0 20px; color:var(--color-fg-default); line-height:1.5; }
+:is(#asmApp, #asmPrintRoot) .body-text{ font-size:15px; margin:12px 0; line-height:1.9; color:var(--color-fg-default); }
+:is(#asmApp, #asmPrintRoot) .muted-text{ font-size:13.5px; color:var(--color-fg-muted); line-height:1.9; }
+:is(#asmApp, #asmPrintRoot) .source-note{ font-size:11.5px; line-height:1.85; color:var(--color-fg-muted); margin-top:6px; }
+:is(#asmApp, #asmPrintRoot) .english{ display:block; direction:ltr; text-align:left; font-size:13px; line-height:1.7; color:var(--color-fg-muted); margin-top:5px; }
+:is(#asmApp, #asmPrintRoot) .card{ background:var(--color-canvas-default); border:1px solid var(--color-border-default); border-radius:12px; padding:20px 22px; margin-bottom:18px; }
+:is(#asmApp, #asmPrintRoot) .card h3{ font-size:16.5px; font-weight:700; margin-bottom:8px; }
+:is(#asmApp, #asmPrintRoot) .callout{ background:var(--t-info); border:1px solid var(--t-info-bd); border-radius:12px; padding:18px 20px; margin-bottom:18px; display:flex; gap:14px; align-items:flex-start; }
+:is(#asmApp, #asmPrintRoot) .callout-icon{ width:34px; height:34px; border-radius:9px; background:var(--color-accent-fg); color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:15px; }
+:is(#asmApp, #asmPrintRoot) .callout div{ font-size:14.5px; }
+:is(#asmApp, #asmPrintRoot) .callout div b{ display:block; margin-bottom:4px; font-size:15px; }
+:is(#asmApp, #asmPrintRoot) .disclaimer{ background:var(--t-info); border:1px solid var(--t-info-bd); border-radius:12px; padding:16px 18px; font-size:13px; margin:10px 0; }
+:is(#asmApp, #asmPrintRoot) details{ margin:20px 0; font-size:13px; }
+:is(#asmApp, #asmPrintRoot) summary{ cursor:pointer; font-weight:700; line-height:1.8; }
+:is(#asmApp, #asmPrintRoot) .compare-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:18px 0; }
+:is(#asmApp, #asmPrintRoot) .compare-card{ border-radius:12px; padding:18px 20px; border:1px solid var(--color-border-default); background:var(--surface-2); }
+:is(#asmApp, #asmPrintRoot) .compare-card h4{ font-size:15px; font-weight:800; margin-bottom:8px; }
+
+/* ---- tone families (one color = one meaning) ---- */
+:is(#asmApp, #asmPrintRoot) .state-tone{ --tone:var(--state-color); } :is(#asmApp, #asmPrintRoot) .trait-tone{ --tone:var(--trait-color); } :is(#asmApp, #asmPrintRoot) .control-tone{ --tone:var(--control-color); }
+:is(#asmApp, #asmPrintRoot) .compare-card.state-tone{ background:rgba(8,123,136,.09); border-color:rgba(8,123,136,.35); }
+:is(#asmApp, #asmPrintRoot) .compare-card.trait-tone{ background:rgba(128,81,155,.09); border-color:rgba(128,81,155,.35); }
+:is(#asmApp, #asmPrintRoot) .compare-card.control-tone{ background:rgba(192,107,24,.09); border-color:rgba(192,107,24,.35); }
+:is(#asmApp, #asmPrintRoot) .compare-card.state-tone h4, :is(#asmApp, #asmPrintRoot) .compare-card.trait-tone h4, :is(#asmApp, #asmPrintRoot) .compare-card.control-tone h4{ color:var(--tone); }
+:is(#asmApp, #asmPrintRoot) .section-number-badge{ display:inline-flex; width:30px; height:30px; border-radius:9px; align-items:center; justify-content:center; background:var(--tone,var(--color-accent-fg)); color:#fff; font-size:14px; font-weight:700; margin-inline-end:10px; vertical-align:middle; }
+:is(#asmApp, #asmPrintRoot) .stat-card-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin:14px 0 22px; align-items:stretch; }
+:is(#asmApp, #asmPrintRoot) .stat-card{ background:var(--surface-2); border:1px solid var(--color-border-default); border-radius:12px; padding:14px 16px; border-top:4px solid var(--tone,var(--color-accent-fg)); }
+:is(#asmApp, #asmPrintRoot) .stat-card-title{ font-size:14px; font-weight:700; margin-bottom:8px; line-height:1.7; }
+:is(#asmApp, #asmPrintRoot) .score-line{ display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 10px; margin:10px 0; }
+:is(#asmApp, #asmPrintRoot) .stat-card-pct{ font-size:30px; font-weight:800; color:var(--tone,var(--color-accent-fg)); }
+:is(#asmApp, #asmPrintRoot) .score-max{ font-size:12px; color:var(--color-fg-muted); }
+:is(#asmApp, #asmPrintRoot) .level-pill{ display:inline-block; padding:3px 11px; border-radius:999px; background:var(--t-info); font-size:12px; font-weight:700; margin-bottom:12px; }
+:is(#asmApp, #asmPrintRoot) .descriptor{ font-size:13.5px; line-height:1.95; margin:0; }
+:is(#asmApp, #asmPrintRoot) .direction-tag{ font-size:11px; color:var(--color-fg-muted); margin-top:12px; line-height:1.8; }
+:is(#asmApp, #asmPrintRoot) .bar-chart{ margin:18px 0 12px; }
+:is(#asmApp, #asmPrintRoot) .bar-row{ display:flex; align-items:center; gap:10px; margin-bottom:14px; }
+:is(#asmApp, #asmPrintRoot) .bar-label{ flex:0 0 160px; font-size:12px; font-weight:600; text-align:right; }
+:is(#asmApp, #asmPrintRoot) .bar-track{ flex:1; min-width:0; background:var(--surface-2); border-radius:5px; height:18px; overflow:hidden; border:1px solid var(--color-border-default); }
+:is(#asmApp, #asmPrintRoot) .bar-fill{ height:100%; border-radius:4px; background:var(--tone,var(--color-accent-fg)); }
+:is(#asmApp, #asmPrintRoot) .bar-value{ flex:0 0 110px; direction:ltr; text-align:left; white-space:nowrap; font-size:12px; font-weight:700; }
+:is(#asmApp, #asmPrintRoot) .chart-key{ display:flex; flex-wrap:wrap; gap:12px; font-size:11.5px; margin:10px 0 16px; color:var(--color-fg-muted); }
+:is(#asmApp, #asmPrintRoot) .chart-key span{ display:flex; align-items:center; gap:6px; }
+:is(#asmApp, #asmPrintRoot) .swatch{ width:12px; height:12px; border-radius:3px; display:inline-block; background:var(--tone); }
+
+/* ---- questions ---- */
+#asmApp .question-card{ min-width:0; border:0; border-bottom:1px dashed var(--color-border-default); padding:0 0 26px; margin:0 0 28px; scroll-margin-top:110px; }
+#asmApp .question-card legend{ float:none; padding:0; margin:0 0 14px; width:100%; font-size:17px; line-height:1.75; font-weight:600; }
+#asmApp .question-card .english{ font-weight:400; font-size:14px; }
+#asmApp .options{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+#asmApp .options.opt-2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+#asmApp .option-item{ display:flex; align-items:center; gap:9px; min-height:76px; padding:12px 10px; border:1px solid var(--color-border-default); border-radius:8px; cursor:pointer; line-height:1.55; font-size:13px; font-weight:600; transition:background .15s,border-color .15s; background:var(--color-canvas-default); margin:0; }
+#asmApp .option-item .english{ font-size:11px; margin-top:4px; }
+#asmApp input[type=radio]{ appearance:auto; -webkit-appearance:radio; width:18px; height:18px; flex:0 0 18px; margin:0; accent-color:var(--color-accent-fg); }
+#asmApp .option-item.selected{ background:var(--t-info); border-color:var(--color-accent-fg); box-shadow:inset 0 0 0 1px var(--color-accent-fg); }
+#asmApp .question-card.missing{ outline:2px solid var(--gh-orange); outline-offset:7px; border-radius:5px; }
+
+/* ---- identity, buttons, status ---- */
+#asmApp .identity-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 16px; margin-top:18px; }
+#asmApp .identity-grid>div{ min-width:0; }
+#asmApp .person-label{ display:block; font-size:13px; font-weight:700; margin:14px 0 6px; }
+#asmApp .person-input{ display:block; max-width:100%; width:100%; padding:12px 14px; border:1px solid var(--color-border-default); border-radius:8px; font:15px Cairo,sans-serif; background:var(--color-canvas-default); color:var(--color-fg-default); min-height:46px; text-align:start; }
+#asmApp .required{ color:#b3261e; font-weight:800; }
+#asmApp .identity-error{ border-color:#b3261e !important; outline:2px solid #b3261e; outline-offset:1px; }
+#asmApp .audience-field{ border:0; padding:0; margin:20px 0 12px; min-width:0; }
+#asmApp .audience-field legend{ font-size:13px; font-weight:700; margin-bottom:8px; }
+#asmApp .audience-choice, #asmApp .consent-choice{ display:flex; align-items:flex-start; gap:10px; padding:12px 14px; border:1px solid var(--color-border-default); border-radius:8px; margin-bottom:9px; line-height:1.7; cursor:pointer; }
+#asmApp .audience-choice input, #asmApp .consent-choice input{ accent-color:var(--color-accent-fg); width:18px; height:18px; flex:0 0 18px; margin-top:4px; }
+#asmApp .consent-choice a{ color:var(--color-accent-fg); font-weight:700; text-decoration:underline; }
+#asmApp .inline-actions{ display:flex; flex-wrap:wrap; gap:10px; margin:20px 0; }
+#asmApp .app-btn{ border:1px solid var(--color-border-default); border-radius:10px; padding:12px 18px; font-size:13.5px; font-weight:700; background:var(--color-canvas-default); color:var(--color-fg-default); cursor:pointer; min-height:44px; }
+#asmApp .app-btn.primary{ background:var(--color-accent-fg); color:var(--color-canvas-default); border-color:var(--color-accent-fg); }
+#asmApp .app-btn:disabled{ opacity:.5; cursor:wait; }
+#asmApp :is(button,a,input):focus-visible{ outline:3px solid var(--gh-orange); outline-offset:4px; }
+#asmApp .status{ font-size:13px; line-height:1.8; margin:12px 0; background:var(--t-info); border-radius:8px; padding:12px 16px; }
+#asmApp .status:empty{ display:none; }
+#asmApp .report-empty{ text-align:center; padding:32px 12px; }
+#asmApp .report-empty i{ font-size:34px; color:var(--color-accent-fg); margin-bottom:12px; }
+#asmApp .template-warning{ background:#fff3cd; color:#5c4400; border:1px solid #e0b43a; border-radius:8px; padding:10px 14px; font-size:13px; margin:12px 0; }
+
+/* ---- report ---- */
+:is(#asmApp, #asmPrintRoot) .report{ font-size:14px; line-height:1.85; }
+:is(#asmApp, #asmPrintRoot) .report-header{ background:var(--primary-surface); padding:24px; border-radius:12px; margin:0 0 22px; color:#102a33; }
+:is(#asmApp, #asmPrintRoot) .report-header h2{ font-size:25px; line-height:1.5; margin-bottom:10px; color:#102a33; }
+:is(#asmApp, #asmPrintRoot) .report-header .english{ color:#35505a; }
+:is(#asmApp, #asmPrintRoot) .report-header .eyebrow-chip{ color:#077988; background:rgba(255,255,255,.65); }
+:is(#asmApp, #asmPrintRoot) .report-meta{ display:flex; gap:6px 18px; flex-wrap:wrap; margin-top:12px; font-size:12px; overflow-wrap:anywhere; }
+:is(#asmApp, #asmPrintRoot) .report h3{ font-size:18px; font-weight:800; line-height:1.6; margin:10px 0 12px; }
+:is(#asmApp, #asmPrintRoot) .report .card h3{ font-size:16.5px; margin:0 0 8px; }
+:is(#asmApp, #asmPrintRoot) .clinical-panel{ border-inline-start:4px solid var(--trait-color); }
+:is(#asmApp, #asmPrintRoot) .clinical-panel h3{ color:var(--trait-color); }
+:is(#asmApp, #asmPrintRoot) .flag-alert{ color:#b3261e; font-weight:700; }
+:is(#asmApp, #asmPrintRoot) .report-footer{ font-size:11px; color:var(--color-fg-muted); border-top:1px solid var(--color-border-default); padding-top:16px; margin:20px 0 10px; line-height:1.8; }
+:is(#asmApp, #asmPrintRoot) .report-footer a, :is(#asmApp, #asmPrintRoot) .callout a{ color:var(--color-accent-fg); text-decoration:underline; }
+
+/* ---- FAB ---- */
+:is(#asmApp, #asmPrintRoot) .fab-cluster{ position:fixed; bottom:calc(var(--pagination-bar-height,64px) + 16px); left:24px; display:flex; align-items:flex-end; gap:10px; z-index:999; }
+:is(#asmApp, #asmPrintRoot) .fab-collapse-toggle{ flex-shrink:0; width:32px; height:32px; border-radius:50%; background:linear-gradient(160deg,#0a9aab,var(--color-accent-fg)); color:#fff; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:13px; box-shadow:0 3px 10px rgba(7,121,136,.30); margin-bottom:4px; }
+:is(#asmApp, #asmPrintRoot) .fab-collapse-toggle i{ transition:transform .25s ease; display:block; }
+:is(#asmApp, #asmPrintRoot) .fab-collapse-toggle[aria-expanded="false"] i{ transform:rotate(180deg); }
+:is(#asmApp, #asmPrintRoot) .fab-stack{ display:flex; flex-direction:column; align-items:center; gap:16px; padding:14px 9px; background:rgba(255,255,255,.78); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.6); border-radius:30px; box-shadow:0 12px 28px rgba(20,30,40,.20),0 2px 8px rgba(20,30,40,.10); max-height:min(600px,calc(100dvh - var(--pagination-bar-height,64px) - 80px)); overflow-y:auto; opacity:1; transition:max-height .3s ease,opacity .25s ease,padding .3s ease; }
+:is(#asmApp, #asmPrintRoot).dark-theme .fab-stack{ background:rgba(34,34,45,.85); border-color:rgba(255,255,255,.08); }
+:is(#asmApp, #asmPrintRoot) .fab-stack.collapsed{ max-height:0; opacity:0; padding-top:0; padding-bottom:0; border-width:0; pointer-events:none; visibility:hidden; overflow:hidden; }
+:is(#asmApp, #asmPrintRoot) .fab-item{ display:flex; flex-direction:column; align-items:center; gap:6px; }
+:is(#asmApp, #asmPrintRoot) .fab-btn{ display:flex; align-items:center; justify-content:center; width:50px; height:50px; border-radius:50%; background:linear-gradient(160deg,#0a9aab,var(--color-accent-fg)); color:#fff; border:none; cursor:pointer; box-shadow:0 4px 12px rgba(7,121,136,.35); font-size:19px; }
+:is(#asmApp, #asmPrintRoot) .fab-label{ font-size:12px; font-weight:700; white-space:nowrap; }
+#asmApp:not(.in-view) :is(.fab-cluster,.pagination-bar){ display:none; }
+
+/* ---- pagination bar ---- */
+:is(#asmApp, #asmPrintRoot) .pagination-bar{ position:fixed; bottom:0; left:0; right:0; z-index:400; max-width:100vw; background:var(--color-canvas-default); border-top:1px solid var(--color-border-default); box-shadow:0 -4px 16px rgba(0,0,0,.08); padding:10px 16px max(10px,env(safe-area-inset-bottom)); display:flex; justify-content:center; gap:10px; }
+:is(#asmApp, #asmPrintRoot) .pagination-bar button{ border:1px solid var(--color-border-default); background:var(--color-canvas-default); color:var(--color-fg-default); border-radius:10px; padding:10px 16px; font-size:13.5px; font-weight:700; cursor:pointer; display:flex; align-items:center; gap:8px; min-height:44px; }
+:is(#asmApp, #asmPrintRoot) .pagination-bar button.primary{ background:var(--color-accent-fg); color:var(--color-canvas-default); border-color:var(--color-accent-fg); }
+:is(#asmApp, #asmPrintRoot) .pagination-bar button:disabled{ opacity:.35; cursor:not-allowed; }
+:is(#asmApp, #asmPrintRoot) .pagination-bar .page-indicator{ font-size:12.5px; color:var(--color-fg-muted); align-self:center; padding:0 6px; white-space:nowrap; }
+
+/* ---- disclaimer overlay ---- */
+:is(#asmApp, #asmPrintRoot) .disclaimer-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.55); z-index:2000; display:flex; align-items:center; justify-content:center; padding:20px; overflow-y:auto; }
+:is(#asmApp, #asmPrintRoot) .disclaimer-box{ background:var(--color-canvas-default); border-radius:10px; max-width:480px; width:100%; padding:28px 26px; text-align:center; box-shadow:0 10px 40px rgba(0,0,0,.3); margin:auto; max-height:calc(100dvh - 40px); overflow:auto; }
+:is(#asmApp, #asmPrintRoot) .disclaimer-box i{ font-size:30px; color:var(--color-accent-fg); margin-bottom:12px; }
+:is(#asmApp, #asmPrintRoot) .disclaimer-box h3{ font-size:17px; margin:0 0 12px; font-weight:800; }
+:is(#asmApp, #asmPrintRoot) .disclaimer-box p{ font-size:13px; color:var(--color-fg-muted); margin-bottom:18px; line-height:1.9; }
+:is(#asmApp, #asmPrintRoot) .disclaimer-box .app-btn.primary{ padding:11px 30px; }
+
+/* ---- mobile ---- */
+@media (max-width:600px){
+  #asmApp{ padding:16px 8px 100px; }
+  :is(#asmApp, #asmPrintRoot) .band{ padding:20px 16px 18px; } :is(#asmApp, #asmPrintRoot) .band-top{ flex-wrap:wrap; gap:10px; margin-bottom:14px; }
+  :is(#asmApp, #asmPrintRoot) .logo-tile{ width:38px; height:38px; font-size:16px; } :is(#asmApp, #asmPrintRoot) .eyebrow-chip{ font-size:11px; padding:5px 12px; }
+  :is(#asmApp, #asmPrintRoot) .repo-title{ font-size:21px; line-height:1.4; margin-bottom:8px; } :is(#asmApp, #asmPrintRoot) .band-sub{ font-size:13px; max-width:100%; }
+  :is(#asmApp, #asmPrintRoot) .content{ padding:6px 16px 8px; } :is(#asmApp, #asmPrintRoot) .chapter-title{ font-size:22px; }
+  :is(#asmApp, #asmPrintRoot) .card, :is(#asmApp, #asmPrintRoot) .callout, :is(#asmApp, #asmPrintRoot) .disclaimer{ padding:16px 14px; }
+  :is(#asmApp, #asmPrintRoot) .progress-bar-wrap{ padding:8px 16px 10px; } :is(#asmApp, #asmPrintRoot) .progress-bar-label{ font-size:11px; } :is(#asmApp, #asmPrintRoot) .progress-bar-track{ height:5px; }
+  #asmApp .options{ grid-template-columns:repeat(2,minmax(0,1fr)); } #asmApp .question-card legend{ font-size:16px; }
+  #asmApp .option-item{ min-height:78px; padding:10px 8px; } #asmApp .identity-grid{ grid-template-columns:1fr; }
+  #asmApp .inline-actions .app-btn{ flex:1 1 auto; }
+  :is(#asmApp, #asmPrintRoot) .compare-grid, :is(#asmApp, #asmPrintRoot) .stat-card-grid{ grid-template-columns:1fr; }
+  :is(#asmApp, #asmPrintRoot) .report-header{ padding:18px 16px; } :is(#asmApp, #asmPrintRoot) .report-header h2{ font-size:21px; }
+  :is(#asmApp, #asmPrintRoot) .bar-row{ flex-wrap:wrap; gap:5px 8px; } :is(#asmApp, #asmPrintRoot) .bar-label{ flex:0 0 100%; } :is(#asmApp, #asmPrintRoot) .bar-track{ flex:1 1 0; }
+  :is(#asmApp, #asmPrintRoot) .fab-cluster{ left:10px; bottom:calc(var(--pagination-bar-height,64px) + 12px); }
+  :is(#asmApp, #asmPrintRoot) .fab-collapse-toggle{ width:28px; height:28px; font-size:11px; } :is(#asmApp, #asmPrintRoot) .fab-btn{ width:44px; height:44px; font-size:16px; } :is(#asmApp, #asmPrintRoot) .fab-label{ font-size:10.5px; }
+  :is(#asmApp, #asmPrintRoot) .pagination-bar{ padding:8px 8px max(8px,env(safe-area-inset-bottom)); gap:6px; }
+  :is(#asmApp, #asmPrintRoot) .pagination-bar button{ padding:8px 10px; font-size:12px; gap:0; min-width:40px; } :is(#asmApp, #asmPrintRoot) .pagination-bar .btn-label{ display:none; }
+  :is(#asmApp, #asmPrintRoot) .pagination-bar .page-indicator{ font-size:11px; padding:0 4px; }
+  :is(#asmApp, #asmPrintRoot) [style*="padding:24px"]{ padding:16px !important; }
+}
+@media (max-width:400px){
+  :is(#asmApp, #asmPrintRoot) .content{ padding:4px 12px 6px; } :is(#asmApp, #asmPrintRoot) .band{ padding:16px 12px 14px; } :is(#asmApp, #asmPrintRoot) .repo-title{ font-size:19px; }
+  :is(#asmApp, #asmPrintRoot) .pagination-bar{ gap:3px; padding-inline:5px; } :is(#asmApp, #asmPrintRoot) .pagination-bar button{ min-height:40px; padding:7px 8px; font-size:11px; }
+  :is(#asmApp, #asmPrintRoot) .pagination-bar .page-indicator{ font-size:10px; padding:0 2px; }
+}
+@media (prefers-reduced-motion:reduce){ #asmApp *, #asmApp *::before, #asmApp *::after{ animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+
+/* ---- print: separate report-only copy; hides all WordPress chrome ---- */
+#asmPrintRoot{ display:none; }
+@media print{
+  @page{ size:A4; margin:14mm; }
+  body:has(> #asmPrintRoot) > :not(#asmPrintRoot){ display:none !important; }
+  #asmPrintRoot{ display:block !important; direction:rtl; padding:0 !important; background:#fff !important; color:#181818 !important; font:13px/1.8 Cairo,Tahoma,sans-serif;
+    --color-canvas-default:#fff; --color-fg-default:#181818; --color-fg-muted:#455a64; --color-accent-fg:#077988; --color-border-default:#d0d7de;
+    --surface-2:#f6f8fa; --t-info:#edf6f7; --t-info-bd:#b8d7db; --primary-surface:#abd3e6;
+    --state-color:#087b88; --trait-color:#80519b; --control-color:#c06b18;
+    print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+  #asmPrintRoot .report{ font-size:13px; } #asmPrintRoot .report-header{ padding:18px; margin-bottom:16px; }
+  #asmPrintRoot .stat-card-grid{ grid-template-columns:1fr 1fr; gap:12px; }
+  #asmPrintRoot :is(.stat-card,.card,.report-header,.callout,.disclaimer,.compare-card,.report-footer){ break-inside:avoid; page-break-inside:avoid; }
+  #asmPrintRoot .report h3{ break-after:avoid; }
+}
+</style>
+
+<div id="asmApp" dir="rtl" lang="ar">
+  <div class="disclaimer-overlay" data-role="disclaimer">
+    <div class="disclaimer-box" role="dialog" aria-modal="true" aria-labelledby="asm-disc-title" tabindex="-1">
+      <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+      <h3 id="asm-disc-title">قبل أن تبدأ</h3>
+      <p data-role="disclaimer-text"></p>
+      <button class="app-btn primary" data-action="dismiss" type="button">فهمت، متابعة</button>
+    </div>
+  </div>
+
+  <div class="handout-container">
+    <header class="band">
+      <div class="band-top"><div class="band-id"><div class="logo-tile"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i></div><span class="eyebrow-chip" data-role="eyebrow"></span></div></div>
+      <h1 class="repo-title" data-role="title"></h1>
+      <p class="band-sub english" lang="en" data-role="title-en"></p>
+      <p class="band-sub" data-role="counts"></p>
+    </header>
+
+    <div class="progress-bar-wrap" data-role="progress-wrap">
+      <div class="progress-bar-label"><span data-role="progress-label"></span><span data-role="progress-pct">0%</span></div>
+      <div class="progress-bar-track" role="progressbar" aria-label="اكتمال الإجابات" aria-valuemin="0" aria-valuenow="0"><div class="progress-bar-fill" data-role="progress-fill"></div></div>
+    </div>
+    <div class="progress-bar-spacer" data-role="progress-spacer"></div>
+
+    <div class="content">
+      <section class="page-section active" data-page="0" aria-labelledby="asm-intro-title">
+        <span class="eyebrow-label">قبل الإجابة</span>
+        <h2 class="chapter-title" id="asm-intro-title" data-role="intro-title"></h2>
+        <p class="body-text" data-role="intro-text"></p>
+        <div class="compare-grid" data-role="intro-families"></div>
+        <div class="template-warning" data-role="template-warning" hidden></div>
+        <p class="body-text">يرجى إدخال اسمك الحقيقي وبيانات التواصل الصحيحة ليظهر اسمك بوضوح في التقرير.</p>
+        <div class="identity-grid">
+          <div><label class="person-label" for="asm-first">الاسم الأول <span class="required">*</span></label><input class="person-input" id="asm-first" data-role="first" type="text" maxlength="60" autocomplete="given-name" required></div>
+          <div><label class="person-label" for="asm-last">اسم العائلة <span class="required">*</span></label><input class="person-input" id="asm-last" data-role="last" type="text" maxlength="60" autocomplete="family-name" required></div>
+          <div><label class="person-label" for="asm-email">البريد الإلكتروني <span class="required">*</span></label><input class="person-input" id="asm-email" data-role="email" type="email" maxlength="254" autocomplete="email" inputmode="email" dir="ltr" required></div>
+          <div><label class="person-label" for="asm-phone">رقم الهاتف المحمول <span class="required">*</span></label><input class="person-input" id="asm-phone" data-role="phone" type="tel" maxlength="24" autocomplete="tel" inputmode="tel" dir="ltr" required></div>
+        </div>
+        <fieldset class="audience-field"><legend>لمن تريد إعداد التقرير؟ <span class="required">*</span></legend>
+          <label class="audience-choice"><input type="radio" name="asm-audience" value="client" data-role="audience-client" required> تقرير مبسط للعميل</label>
+          <label class="audience-choice"><input type="radio" name="asm-audience" value="clinician" data-role="audience-clinician" required> تقرير تفصيلي للطبيب أو الأخصائي</label>
+        </fieldset>
+        <label class="consent-choice"><input type="checkbox" data-role="consent" required> <span>أوافق على <a data-role="terms-link" target="_blank" rel="noopener noreferrer">الشروط والأحكام</a> <span class="required">*</span></span></label>
+        <p class="source-note" data-role="privacy-note"></p>
+        <p class="status" data-role="saved-status"></p>
+        <div class="inline-actions">
+          <button class="app-btn primary" data-action="start" type="button">ابدأ الإجابة <i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+          <button class="app-btn" data-action="reset" type="button">بدء جديد</button>
+          <button class="app-btn" data-action="saved-report" type="button" hidden>عرض التقرير المحفوظ</button>
+        </div>
+        <details><summary>ملاحظات على النسخة وحدود التفسير</summary><div class="disclaimer" data-role="disclosures"></div></details>
+      </section>
+
+      <form data-role="quiz" novalidate><div data-role="question-pages"></div></form>
+
+      <section class="page-section" data-role="report-page" aria-label="تقرير النتائج">
+        <div class="report-empty" data-role="report-empty"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i><h2 class="chapter-title">تقريرك يظهر هنا بعد اكتمال الإجابات</h2><p class="body-text" data-role="report-empty-text"></p><button class="app-btn primary" data-action="calculate" type="button">إصدار التقرير</button></div>
+        <div class="report" data-role="report" hidden tabindex="-1"></div>
+        <div class="inline-actions" data-role="report-actions" hidden>
+          <button class="app-btn primary" data-action="print" type="button"><i class="fa-solid fa-print" aria-hidden="true"></i> حفظ / طباعة التقرير</button>
+          <button class="app-btn" data-action="rephrase" data-role="rephrase" type="button" title="يغيّر ألفاظ الشرح فقط، ولا يغيّر الدرجات">تغيير صياغة الشرح</button>
+          <button class="app-btn" data-action="reset" type="button">بدء جديد</button>
+        </div>
+      </section>
+      <p class="status" data-role="status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="fab-cluster">
+    <button class="fab-collapse-toggle" type="button" data-action="toggle-fab" aria-label="إظهار أزرار الصفحة" aria-expanded="false"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <div class="fab-stack collapsed" data-role="fab-tray" inert>
+      <div class="fab-item"><button class="fab-btn" type="button" data-action="top" aria-label="رجوع لأعلى الصفحة"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button><span class="fab-label">للأعلى</span></div>
+      <div class="fab-item"><button class="fab-btn" type="button" data-action="theme" aria-label="تبديل الوضع الداكن" aria-pressed="false"><i class="fa-solid fa-moon" data-role="theme-icon" aria-hidden="true"></i></button><span class="fab-label" data-role="theme-label">الوضع الداكن</span></div>
+      <div class="fab-item"><button class="fab-btn" type="button" data-action="print" aria-label="حفظ أو طباعة التقرير"><i class="fa-solid fa-print" aria-hidden="true"></i></button><span class="fab-label">طباعة</span></div>
+      <div class="fab-item"><button class="fab-btn" type="button" data-action="bottom" aria-label="نزول لآخر الصفحة"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></button><span class="fab-label">للأسفل</span></div>
+    </div>
+  </div>
+
+  <nav class="pagination-bar" aria-label="التنقل بين صفحات المقياس" data-role="pagination">
+    <button type="button" data-action="first" title="أول صفحة" aria-label="أول صفحة"><i class="fa-solid fa-angles-right" aria-hidden="true"></i><span class="btn-label">أول صفحة</span></button>
+    <button type="button" data-action="prev" title="السابق" aria-label="السابق"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span class="btn-label">السابق</span></button>
+    <span class="page-indicator" data-role="page-indicator" aria-live="polite"></span>
+    <button type="button" class="primary" data-action="next" title="التالي" aria-label="التالي"><span class="btn-label" data-role="next-label">التالي</span><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" data-action="last" title="آخر صفحة" aria-label="آخر صفحة"><span class="btn-label">آخر صفحة</span><i class="fa-solid fa-angles-left" aria-hidden="true"></i></button>
+  </nav>
+</div>
+
+<script>
+(function () {
+'use strict';
+const script = document.currentScript;
+const sibling = script && script.previousElementSibling;
+const root = sibling && sibling.id === 'asmApp' ? sibling : document.getElementById('asmApp');
+if (!root || root.id !== 'asmApp' || root.dataset.initialized) return;
+root.dataset.initialized = 'true';
+
+/* =========================================================================
+   CONFIG — the only block you edit for a new instrument.
+   Rule: counts, keys, maxima, bands and progress totals are all DERIVED from this object.
+   ========================================================================= */
+const ph = (what, level, i) => 'نص تجريبي — ' + what + ' — ' + level + ' — الصياغة ' + (i + 1) + ' (استبدله قبل النشر)';
+const LEVELS = ['low', 'medium', 'high', 'outside'];
+const makeDescriptors = (audience) => {
+  const out = {};
+  [['A', 'القسم الأول'], ['B', 'القسم الثاني'], ['C', 'القسم الثالث'], ['TOTAL', 'المجموع']].forEach(([k, name]) => {
+    out[k] = {};
+    LEVELS.forEach(l => { out[k][l] = [0, 1, 2].map(i => ph(name + ' (' + audience + ')', l, i)); });
+  });
+  return out;
+};
+const CONFIG = {
+  storageKey: 'asm-sample-v1',            // bump when items or scoring change
+  terms: { url: 'https://example.com/terms', text: 'الشروط والأحكام' },
+  disclaimer: 'هذه نسخة تجريبية من القالب. الأوصاف توضيحية وليست تشخيصًا ولا درجات معيارية.',
+  eyebrow: 'مقياس تجريبي',
+  title: 'عنوان المقياس بالعربية',
+  titleEn: 'Official English title',
+  introTitle: 'عنوان صفحة المقدمة',
+  introText: 'اختر الإجابة الأقرب لك في كل عبارة. يمكنك الرجوع لأي قسم ومراجعة إجاباتك قبل إصدار التقرير.',
+  privacyNote: 'تظهر بيانات التواصل في التقرير. الإجابات محفوظة محليًا في هذا المتصفح، وبيانات التواصل في جلسة المتصفح الحالية فقط. هذه النسخة لا ترسل البيانات أو النتائج إلى أي جهة.',
+  // 4-point frequency scale: [arabic, english, value]
+  choices: [['نادرًا جدًا', 'Almost Never', 1], ['أحيانًا', 'Sometimes', 2], ['غالبًا', 'Often', 3], ['دائمًا', 'Almost Always', 4]],
+  // tone: state | trait | control  (one colour = one meaning)
+  families: {
+    state:   { label: 'الحالة الراهنة',  card: 'يتعلق بما تشعر به وقت الإجابة، وقد يتغير باختلاف الموقف.' },
+    trait:   { label: 'الميل المعتاد',   card: 'يتعلق بنمطك المعتاد عبر الوقت، وقد يختلف عن شعورك الآن.' },
+    control: { label: 'التحكم',          card: 'يصف سلوكيات الضبط والتهدئة؛ الدرجة الأعلى هنا لا تعني مشكلة أكبر.' }
+  },
+  sections: [
+    { key: 'A', tone: 'state',   titleAr: 'القسم الأول (تجريبي)',  titleEn: 'Section A', prompt: 'أجب عن شعورك وقت الإجابة.',
+      bands: { low: [4, 7], medium: [8, 12], high: [13, 16] },
+      items: [['Sample item A1', 'عبارة تجريبية أ١'], ['Sample item A2', 'عبارة تجريبية أ٢'], ['Sample item A3', 'عبارة تجريبية أ٣'], ['Sample item A4', 'عبارة تجريبية أ٤']] },
+    { key: 'B', tone: 'trait',   titleAr: 'القسم الثاني (تجريبي)', titleEn: 'Section B', prompt: 'أجب عن ميلك المعتاد عبر الوقت.',
+      bands: { low: [4, 7], medium: [8, 12], high: [13, 16] },
+      items: [['Sample item B1', 'عبارة تجريبية ب١'], ['Sample item B2', 'عبارة تجريبية ب٢'], ['Sample item B3', 'عبارة تجريبية ب٣'], ['Sample item B4', 'عبارة تجريبية ب٤']] },
+    { key: 'C', tone: 'control', titleAr: 'القسم الثالث (تجريبي)', titleEn: 'Section C', prompt: 'اختر مدى تكرار كل عبارة في طريقة تعاملك.',
+      bands: { low: [3, 5], medium: [6, 9], high: [10, 12] },
+      items: [['Sample item C1', 'عبارة تجريبية ج١'], ['Sample item C2', 'عبارة تجريبية ج٢'], ['Sample item C3', 'عبارة تجريبية ج٣']] }
+  ],
+  // Supplied sum across all sections. Set enabled:false to hide it. Never name it after an official index.
+  total: { enabled: true, titleAr: 'المجموع العام للأقسام', bands: { low: [11, 20], medium: [21, 33], high: [34, 44] } },
+  // Per-card direction notes (one line each, by tone)
+  directionNotes: { state: 'حالة راهنة: وقت الإجابة.', trait: 'ميل معتاد: عبر الوقت.', control: 'درجة أعلى في هذا البُعد = تكرار أعلى لسلوكيات التحكم.' },
+  // Flag: any listed item answered >= min triggers the clinician prompt. [sectionIndex, itemIndex]
+  flagItems: [{ s: 0, q: 0, min: 3 }],
+  flagTextOn:  'تم اختيار «غالبًا» أو «دائمًا» في بند يستحق الاستيضاح؛ يُستوضح المقصود، والتواتر، والسياق، ووجود خطر حالي قبل أي استنتاج.',
+  flagTextOff: 'لم يُحدَّد «غالبًا» أو «دائمًا» في البنود المُعلَّمة. هذا وحده لا يستبعد سلوكًا أو خطرًا، وتظل المقابلة المباشرة ضرورية.',
+  howToRead: 'الحالة تصف ما يحدث وقت الإجابة، والميل المعتاد يصف النمط عبر الوقت، والتحكم يصف سلوكيات الضبط. ارتفاع درجات التحكم يحمل معنى مختلفًا عن ارتفاع درجات الأقسام الأخرى.',
+  compare: [
+    { tone: 'state', title: 'الحالة والميل المعتاد', text: 'قد ترتفع الحالة الآن مع ميل معتاد أقل، أو العكس؛ لا يُستبدل أحدهما بالآخر.' },
+    { tone: 'control', title: 'التحكم', text: 'ارتفاع التحكم يشير إلى تواتر أعلى لاستراتيجيات الضبط ولا يعني زيادة الشدة.' }
+  ],
+  // Optional cited statistic for the client report. Set to null to hide. Every statistic needs a link + caveat.
+  stat: { title: 'أنت لست وحدك', text: 'نص إحصائية تجريبي — استبدله بإحصائية موثقة.', caveat: 'الرقم لا يقارن درجتك بدرجات الآخرين.', linkText: 'المصدر', url: 'https://example.com/source' },
+  referral: 'لو في جزء من النتيجة مقلقك أو بيأثر على حياتك أو علاقاتك، يمكنك مناقشته مع مختص.',
+  clinicianNotes: ['ملاحظة سريرية تجريبية — استبدلها: تُقرأ الأبعاد منفصلة، ولا تُستخدم هذه الفئات للتشخيص أو المقارنة المعيارية.'],
+  // Disclosures: say what was NOT verified. Range mismatches are appended automatically.
+  disclosures: [
+    'لم يُتحقق من مطابقة البنود والترجمة والمفتاح للنسخة الرسمية (عدّل هذه الجملة بحسب الواقع).',
+    'الأوصاف توضيحية وليست تشخيصًا أو درجات معيارية أو مئينات.'
+  ],
+  references: [{ text: 'مرجع تعريف الأبعاد', url: 'https://example.com/reference' }],
+  descriptors: { client: makeDescriptors('client'), clinician: makeDescriptors('clinician') }
+};
+
+/* ========================= derived data & validation ========================= */
+const S = CONFIG.sections;
+const choiceVals = CONFIG.choices.map(c => c[2]);
+const vMin = Math.min(...choiceVals), vMax = Math.max(...choiceVals);
+const N = S.reduce((n, s) => n + s.items.length, 0);
+const TOTAL_PAGES = S.length + 2;               // intro + sections + report
+const REPORT_PAGE = S.length + 1;
+const labels = { low: 'منخفض', medium: 'متوسط', high: 'مرتفع', outside: 'خارج نطاق التفسير' };
+const maxOf = i => S[i].items.length * vMax;
+const totalMax = N * vMax;
+function validateBands(name, bands, lo, hi) {
+  const issues = [];
+  const order = ['low', 'medium', 'high'];
+  order.forEach(l => { const b = bands[l]; if (!b) { issues.push(name + ': لا توجد حدود لمستوى ' + labels[l] + '.'); return; }
+    if (b[0] < lo || b[1] > hi) issues.push(name + ': حدود «' + labels[l] + '» (' + b[0] + '–' + b[1] + ') خارج المدى الممكن (' + lo + '–' + hi + ').'); });
+  for (let k = 1; k < order.length; k++) { const a = bands[order[k - 1]], b = bands[order[k]];
+    if (a && b && b[0] !== a[1] + 1) issues.push(name + ': الحدود غير متصلة بين «' + labels[order[k - 1]] + '» و«' + labels[order[k]] + '».'); }
+  const first = bands.low, last = bands.high;
+  if (first && first[0] > lo) issues.push(name + ': درجات من ' + lo + ' إلى ' + (first[0] - 1) + ' ستُصنَّف «خارج نطاق التفسير».');
+  if (last && last[1] < hi) issues.push(name + ': درجات من ' + (last[1] + 1) + ' إلى ' + hi + ' ستُصنَّف «خارج نطاق التفسير».');
+  return issues;
+}
+const rangeIssues = [];
+S.forEach((s, i) => rangeIssues.push(...validateBands(s.titleAr, s.bands, s.items.length * vMin, maxOf(i))));
+if (CONFIG.total.enabled) rangeIssues.push(...validateBands(CONFIG.total.titleAr, CONFIG.total.bands, N * vMin, totalMax));
+if (rangeIssues.length && window.console) console.warn('[assessment] band/range issues:', rangeIssues);
+const disclosureList = CONFIG.disclosures.concat(rangeIssues);
+const hasPlaceholder = JSON.stringify([CONFIG.descriptors, S.map(s => s.items)]).indexOf('نص تجريبي') !== -1 || S.some(s => s.items.some(it => it[1].indexOf('تجريبية') !== -1));
+
+/* ========================= helpers ========================= */
+const $ = selector => root.querySelector(selector);
+const $$ = selector => [...root.querySelectorAll(selector)];
+const role = name => `[data-role="${name}"]`;
+const action = name => `[data-action="${name}"]`;
+const KEY = CONFIG.storageKey;
+function getStored(k){try{return localStorage.getItem(k)}catch{return null}}
+function save(k,v){try{localStorage.setItem(k,v)}catch{}}
+function remove(k){try{localStorage.removeItem(k)}catch{}}
+function sessionGet(k){try{return sessionStorage.getItem(k)}catch{return null}}
+function sessionSave(k,v){try{sessionStorage.setItem(k,v)}catch{}}
+function sessionRemove(k){try{sessionStorage.removeItem(k)}catch{}}
+function parse(raw,fallback){try{return JSON.parse(raw)||fallback}catch{return fallback}}
+function escapeText(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function classify(score,bands){for(const l of ['low','medium','high']){const b=bands[l];if(b&&score>=b[0]&&score<=b[1])return l}return 'outside'}
+function calculateScores(a){return S.map((s,i)=>s.items.reduce((sum,_,q)=>sum+Number(a[i+'-'+q]||0),0))}
+function fingerprint(a){return S.map((s,i)=>s.items.map((_,q)=>a[i+'-'+q]||'').join('')).join('|')}
+function chooseVariant(previous){const c=[0,1,2].filter(i=>i!==previous);return c[Math.floor(Math.random()*c.length)]}
+function scorePercent(score,max){const v=Math.round(score/max*1000)/10;return (Number.isInteger(v)?String(v):v.toFixed(1))+'%'}
+function reportDates(iso){return new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(iso))+' · توقيت القاهرة'}
+const keysList = S.map(s => s.key).concat(CONFIG.total.enabled ? ['TOTAL'] : []);
+function createReport(a,previous,audience){
+  const scores=calculateScores(a);const total=scores.reduce((x,y)=>x+y,0);
+  const levels=S.map((s,i)=>classify(scores[i],s.bands));
+  if(CONFIG.total.enabled)levels.push(classify(total,CONFIG.total.bands));
+  const variants=levels.map((lv,i)=>chooseVariant(previous&&previous.levels&&previous.levels[i]===lv?previous.variants[i]:undefined));
+  return {version:1,audience,fingerprint:fingerprint(a),scores,total,levels,variants,createdAt:new Date().toISOString()};
+}
+const descText=(r,i)=>CONFIG.descriptors[r.audience][keysList[i]][r.levels[i]][r.variants[i]];
+
+/* ========================= static text from CONFIG ========================= */
+$(role('eyebrow')).textContent=CONFIG.eyebrow;
+$(role('title')).textContent=CONFIG.title;
+$(role('title-en')).textContent=CONFIG.titleEn;
+$(role('counts')).textContent=S.length+' أقسام · '+N+' عبارة · تقرير عربي يوضح درجاتك ومعنى كل بُعد.';
+$(role('intro-title')).textContent=CONFIG.introTitle;
+$(role('intro-text')).textContent=CONFIG.introText;
+$(role('disclaimer-text')).textContent=CONFIG.disclaimer;
+$(role('privacy-note')).textContent=CONFIG.privacyNote;
+$(role('terms-link')).href=CONFIG.terms.url; $(role('terms-link')).textContent=CONFIG.terms.text;
+$('[role=progressbar]').setAttribute('aria-valuemax',String(N));
+$(role('report-empty-text')).textContent='أكمل العبارات الـ'+N+'، ثم اضغط «إصدار التقرير».';
+$(role('intro-families')).innerHTML=['state','trait','control'].filter(t=>S.some(s=>s.tone===t)).map(t=>`<div class="compare-card ${t}-tone"><h4>${escapeText(CONFIG.families[t].label)}</h4><p class="body-text" style="margin:0">${escapeText(CONFIG.families[t].card)}</p></div>`).join('');
+$(role('disclosures')).innerHTML=disclosureList.map(d=>`<p>${escapeText(d)}</p>`).join('');
+if(hasPlaceholder){const w=$(role('template-warning'));w.hidden=false;w.textContent='تنبيه للمطوّر: ما زال القالب يحتوي نصوصًا تجريبية. استبدل كل ما فيه «تجريبي» قبل النشر.'}
+
+/* ========================= question pages ========================= */
+let current = 0, reportState = null, previousReport = null;
+let answers = {}; const restored = parse(getStored(KEY), {});
+S.forEach((sec, s) => {
+  const page = document.createElement('section');
+  page.className = 'page-section ' + sec.tone + '-tone'; page.dataset.page = String(s + 1);
+  page.innerHTML = `<span class="eyebrow-label">القسم ${s+1} من ${S.length}</span><h2 class="chapter-title"><span class="section-number-badge">${s+1}</span>${escapeText(sec.titleAr)}<span class="english" lang="en">${escapeText(sec.titleEn)}</span></h2><p class="muted-text" style="margin:12px 0 24px">${escapeText(sec.prompt)}</p>`;
+  sec.items.forEach(([english, arabic], q) => {
+    const field = document.createElement('fieldset'); field.className = 'question-card'; field.dataset.key = s + '-' + q;
+    field.innerHTML = `<legend>${q+1}. ${escapeText(arabic)}<span class="english" lang="en">(${q+1}) ${escapeText(english)}</span></legend><div class="options">${CONFIG.choices.map(([a,e,v])=>`<label class="option-item"><input type="radio" name="${s}-${q}" value="${v}"><span>${escapeText(a)}<span class="english" lang="en">${escapeText(e)}</span></span></label>`).join('')}</div>`;
+    page.append(field);
+    const value = Number(restored[s + '-' + q]);
+    if (choiceVals.includes(value)) { answers[s + '-' + q] = String(value); const inp = field.querySelector(`input[value="${value}"]`); inp.checked = true; inp.closest('label').classList.add('selected'); }
+  });
+  if (s === S.length - 1) page.insertAdjacentHTML('beforeend', '<div class="inline-actions"><button class="app-btn primary" type="submit">إصدار التقرير <i class="fa-solid fa-chart-simple" aria-hidden="true"></i></button></div>');
+  $(role('question-pages')).append(page);
+});
+$(role('report-page')).dataset.page = String(REPORT_PAGE);
+remove(KEY + '-person');
+for (const f of ['first','last','email','phone']) $(role(f)).value = (sessionGet(KEY + '-' + f) || '').slice(0, f === 'email' ? 254 : 80);
+const storedAudience = sessionGet(KEY + '-audience'); if (storedAudience === 'client' || storedAudience === 'clinician') $(role('audience-' + storedAudience)).checked = true;
+
+/* ========================= status, validation, progress, paging ========================= */
+function status(m){$(role('status')).textContent=m||''}
+function audienceValue(){return $(role('audience-clinician')).checked?'clinician':$(role('audience-client')).checked?'client':''}
+function validIdentity(){
+  const checks=[['first',v=>v.length>=2,'اكتب الاسم الأول الحقيقي.'],['last',v=>v.length>=2,'اكتب اسم العائلة.'],['email',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),'اكتب بريدًا إلكترونيًا صحيحًا.'],['phone',v=>/^\+?[0-9٠-٩۰-۹\s()\-]{7,24}$/.test(v)&&v.replace(/[^0-9٠-٩۰-۹]/g,'').length>=7,'اكتب رقم هاتف صحيحًا.']];
+  $$('.identity-error').forEach(el=>el.classList.remove('identity-error'));
+  for(const [k,test,msg] of checks){const f=$(role(k));if(!test(f.value.trim())){f.classList.add('identity-error');renderPage(0);status(msg);f.focus({preventScroll:true});return false}}
+  if(!audienceValue()){renderPage(0);status('اختر تقرير العميل أو تقرير الطبيب/الأخصائي.');$(role('audience-client')).focus({preventScroll:true});return false}
+  if(!$(role('consent')).checked){renderPage(0);status('وافق على الشروط والأحكام قبل متابعة الاختبار.');$(role('consent')).focus({preventScroll:true});return false}
+  return true;
+}
+function updateProgress(){
+  const n=Object.keys(answers).length;
+  $(role('progress-label')).textContent='تمت الإجابة عن '+n+' من '+N;
+  $(role('progress-pct')).textContent=Math.round(n/N*100)+'%';
+  $(role('progress-fill')).style.width=Math.round(n/N*100)+'%';
+  $('[role=progressbar]').setAttribute('aria-valuenow',String(n));
+  save(KEY,JSON.stringify(answers));
+  $(role('saved-status')).textContent=n?'لديك '+n+' إجابة محفوظة في هذا المتصفح.':'';
+}
+function scrollToApp(bottom){
+  if(bottom){const rect=$('.page-section.active').getBoundingClientRect();window.scrollTo({top:window.scrollY+rect.bottom-window.innerHeight+$(role('pagination')).offsetHeight+24,behavior:'smooth'})}
+  else $('.handout-container').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderPage(page,scroll=true){
+  current=Math.max(0,Math.min(TOTAL_PAGES-1,page));
+  $$('.page-section').forEach(sec=>sec.classList.toggle('active',Number(sec.dataset.page)===current));
+  $(role('page-indicator')).textContent='صفحة '+(current+1)+' من '+TOTAL_PAGES;
+  $(action('first')).disabled=$(action('prev')).disabled=current===0;
+  $(action('next')).disabled=$(action('last')).disabled=current===TOTAL_PAGES-1;
+  $(role('next-label')).textContent=current===S.length?'التقرير':'التالي';
+  $(action('next')).setAttribute('aria-label',current===S.length?'إصدار التقرير':'التالي');
+  if(scroll)scrollToApp(false);
+  updateFloating();
+}
+function findMissing(){return $$('.question-card').filter(f=>!answers[f.dataset.key])}
+function requireComplete(){
+  const missing=findMissing();$$('.missing').forEach(f=>f.classList.remove('missing'));
+  if(!missing.length)return true;
+  missing.forEach(f=>f.classList.add('missing'));
+  const first=missing[0];renderPage(Number(first.closest('.page-section').dataset.page));
+  status('باقي '+missing.length+' سؤالًا. أكمل كل الإجابات قبل إصدار التقرير أو حفظه.');
+  first.scrollIntoView({behavior:'smooth',block:'center'});first.querySelector('input').focus({preventScroll:true});
+  return false;
+}
+
+/* ========================= report ========================= */
+function audiencePanel(r){
+  const summary='في هذه الإجابة، '+S.map((s,i)=>s.titleAr+' '+labels[r.levels[i]]).join('، ')+'. كل وصف يخص جانبًا مختلفًا؛ المجموع لا يحوّلها إلى درجة واحدة.';
+  if(r.audience==='clinician'){
+    const flagged=CONFIG.flagItems.some(f=>Number(answers[f.s+'-'+f.q])>=f.min);
+    return `<section class="card clinical-panel"><h3>ملاحظات سريرية للمختص</h3><p class="descriptor"><strong>الصياغة الوصفية:</strong> ${escapeText(summary)} هذه مقارنة وصفية داخل ملف الاستجابة، ولا تمثل درجة معيارية أو مئينًا.</p>${CONFIG.clinicianNotes.map(n=>`<p class="descriptor" style="margin-top:10px">${escapeText(n)}</p>`).join('')}<p class="descriptor" style="margin-top:10px"><strong>بنود تستحق الاستيضاح:</strong> ${flagged?`<span class="flag-alert">${escapeText(CONFIG.flagTextOn)}</span>`:escapeText(CONFIG.flagTextOff)}</p><p class="descriptor" style="margin-top:10px"><strong>حدود القياس:</strong> ${escapeText(disclosureList.join(' '))}</p></section>`;
+  }
+  const st=CONFIG.stat;
+  return `<section class="card"><h3>الصورة العامة لدرجاتك</h3><p class="descriptor">${escapeText(summary)}</p><p class="descriptor" style="margin-top:8px">${escapeText(CONFIG.referral)}</p></section>`+(st?`<section class="callout"><div class="callout-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div><div><b>${escapeText(st.title)}</b>${escapeText(st.text)} ${escapeText(st.caveat)} <a href="${escapeText(st.url)}" target="_blank" rel="noopener noreferrer">${escapeText(st.linkText)}</a>.</div></section>`:'');
+}
+function drawReport(){
+  if(!reportState)return;
+  const r=reportState;const name=($(role('first')).value.trim()+' '+$(role('last')).value.trim()).trim();
+  const usedTones=['state','trait','control'].filter(t=>S.some(s=>s.tone===t));
+  const bars=S.map((s,i)=>`<div class="bar-row ${s.tone}-tone"><span class="bar-label">${escapeText(s.titleAr)}</span><div class="bar-track" role="img" aria-label="${escapeText(s.titleAr)}: ${r.scores[i]} من ${maxOf(i)}، ${scorePercent(r.scores[i],maxOf(i))}"><div class="bar-fill" style="width:${r.scores[i]/maxOf(i)*100}%"></div></div><span class="bar-value">${r.scores[i]} / ${maxOf(i)} · ${scorePercent(r.scores[i],maxOf(i))}</span></div>`).join('');
+  const cards=S.map((s,i)=>`<article class="stat-card ${s.tone}-tone"><div class="stat-card-title">${escapeText(s.titleAr)}<span class="english" lang="en">${escapeText(s.titleEn)}</span></div><div class="score-line"><span class="stat-card-pct">${r.scores[i]}</span><span class="score-max">من ${maxOf(i)} · المدى ${s.items.length*vMin}–${maxOf(i)}</span></div><span class="level-pill">${labels[r.levels[i]]}</span><p class="descriptor">${escapeText(descText(r,i))}</p><p class="direction-tag">${escapeText(CONFIG.directionNotes[s.tone])}</p></article>`).join('');
+  const totalCard=CONFIG.total.enabled?`<section class="card"><h3>${escapeText(CONFIG.total.titleAr)}</h3><span class="english" lang="en">Global scores · supplied sum</span><div class="score-line"><span class="stat-card-pct" style="color:var(--color-accent-fg)">${scorePercent(r.total,totalMax)}</span><span class="score-max">${r.total} من ${totalMax}</span></div><span class="level-pill">${labels[r.levels[S.length]]}</span><p class="descriptor">${escapeText(descText(r,S.length))}</p><p class="source-note">هذه النسبة = المجموع ÷ ${totalMax}؛ وهي نسبة حسابية وليست نسبة مئينية معيارية، وليست مؤشرًا رسميًا.</p></section>`:'';
+  const cmp=CONFIG.compare.length?`<section class="compare-grid">${CONFIG.compare.map(c=>`<div class="compare-card ${c.tone}-tone"><h4>${escapeText(c.title)}</h4><p class="descriptor">${escapeText(c.text)}</p></div>`).join('')}</section>`:'';
+  $(role('report')).innerHTML=`<header class="report-header"><span class="eyebrow-chip">${r.audience==='clinician'?'تقرير تفصيلي للمختص':'تقرير مبسط للعميل'}</span><h2 style="margin-top:12px">${escapeText(CONFIG.title)}</h2><p class="english" lang="en">${escapeText(CONFIG.titleEn)}</p><div class="report-meta"><span>الاسم: ${escapeText(name)}</span><span>البريد: ${escapeText($(role('email')).value.trim())}</span><span>الهاتف: ${escapeText($(role('phone')).value.trim())}</span><span>التاريخ: ${reportDates(r.createdAt)}</span><span>${N} إجابة مكتملة من ${N}</span></div></header>
+  <div class="callout"><div class="callout-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div><div><b>كيف تقرأ تقريرك؟</b>${escapeText(CONFIG.howToRead)}</div></div>
+  <section class="card"><h3>لمحة عن درجات الأقسام</h3><div class="chart-key">${usedTones.map(t=>`<span class="${t}-tone"><i class="swatch" aria-hidden="true"></i>${escapeText(CONFIG.families[t].label)}</span>`).join('')}</div><div class="bar-chart">${bars}</div><p class="source-note">طول كل شريط = الدرجة الخام ÷ أقصى درجة للقسم. هذه النسبة للعرض البصري فقط؛ ليست نسبة مئينية معيارية أو تقديرًا للشدة، ولا تقارن معنى أبعاد التحكم بمعنى الأبعاد الأخرى.</p></section>
+  <h3>ماذا تعني نتيجة كل قسم؟</h3><div class="stat-card-grid">${cards}</div>${totalCard}${cmp}${audiencePanel(r)}
+  <footer class="report-footer"><p>${disclosureList.map(escapeText).join(' ')}</p>${CONFIG.references.length?`<p>${CONFIG.references.map(x=>`<a href="${escapeText(x.url)}" target="_blank" rel="noopener noreferrer">${escapeText(x.text)}</a>`).join(' · ')}</p>`:''}</footer>`;
+  $(role('report')).hidden=false;$(role('report-empty')).hidden=true;$(role('report-actions')).hidden=false;
+  $(role('rephrase')).hidden=r.audience==='clinician';$(action('saved-report')).hidden=false;
+}
+function issueReport(){if(!validIdentity()||!requireComplete())return false;reportState=createReport(answers,reportState||previousReport,audienceValue());previousReport=reportState;save(KEY+'-report',JSON.stringify(reportState));drawReport();status('');renderPage(REPORT_PAGE);return true}
+function rephraseReport(){if(!reportState)return issueReport();if(!validIdentity()||!requireComplete())return false;reportState=createReport(answers,reportState,audienceValue());previousReport=reportState;save(KEY+'-report',JSON.stringify(reportState));drawReport();status('تم تغيير صياغة الشرح. الدرجات والتصنيفات لم تتغير.');$(role('report')).scrollIntoView({behavior:'smooth',block:'start'});return true}
+function ensureReport(){if(!validIdentity()||!requireComplete())return false;if(!reportState)return issueReport();return true}
+function invalidateReport(){if(reportState)previousReport=reportState;reportState=null;remove(KEY+'-report');$(role('report')).hidden=true;$(role('report-empty')).hidden=false;$(role('report-actions')).hidden=true;$(action('saved-report')).hidden=true}
+
+/* ========================= events ========================= */
+$(role('quiz')).addEventListener('change',e=>{const input=e.target;if(!input.matches('input[type=radio]'))return;answers[input.name]=input.value;const field=input.closest('fieldset');field.classList.remove('missing');field.querySelectorAll('label').forEach(l=>l.classList.toggle('selected',l.querySelector('input').checked));invalidateReport();updateProgress();status('')});
+$(role('quiz')).addEventListener('submit',e=>{e.preventDefault();issueReport()});
+for(const f of ['first','last','email','phone'])$(role(f)).addEventListener('input',()=>{sessionSave(KEY+'-'+f,$(role(f)).value);$(role(f)).classList.remove('identity-error');if(reportState)drawReport()});
+for(const f of ['audience-client','audience-clinician'])$(role(f)).addEventListener('change',()=>{sessionSave(KEY+'-audience',audienceValue());invalidateReport()});
+$(role('consent')).addEventListener('change',()=>{if(!$(role('consent')).checked)invalidateReport()});
+function theme(dark){root.classList.toggle('dark-theme',dark);$(role('theme-icon')).className='fa-solid '+(dark?'fa-sun':'fa-moon');$(role('theme-label')).textContent=dark?'الوضع الفاتح':'الوضع الداكن';$(action('theme')).setAttribute('aria-pressed',String(dark))}
+theme(getStored(KEY+'-theme')==='dark');
+
+/* print root: a report-only clone, always light, hides all site chrome */
+let printRoot=null;
+function cleanClone(node){node.removeAttribute('hidden');node.removeAttribute('tabindex');node.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));return node}
+function preparePrint(){if(printRoot)printRoot.remove();printRoot=document.createElement('div');printRoot.id='asmPrintRoot';printRoot.dir='rtl';printRoot.lang='ar';
+  if(reportState)printRoot.append(cleanClone($(role('report')).cloneNode(true)));
+  else{const p=document.createElement('p');p.textContent='أكمل جميع الإجابات وأصدر التقرير قبل الطباعة. لا يوجد تقرير مكتمل للطباعة.';printRoot.append(p)}
+  document.body.append(printRoot)}
+function cleanupPrint(){if(printRoot){printRoot.remove();printRoot=null}}
+window.addEventListener('beforeprint',preparePrint);window.addEventListener('afterprint',cleanupPrint);
+function printReport(){if(!ensureReport())return;preparePrint();window.print();setTimeout(cleanupPrint,2000)}
+
+function reset(){
+  if(!confirm('هل تريد بدء اختبار جديد ومسح الإجابات والتقرير المحفوظين على هذا المتصفح؟'))return;
+  answers={};previousReport=null;$(role('quiz')).reset();
+  $$('.option-item.selected').forEach(l=>l.classList.remove('selected'));
+  for(const f of ['first','last','email','phone']){$(role(f)).value='';sessionRemove(KEY+'-'+f)}
+  $(role('audience-client')).checked=false;$(role('audience-clinician')).checked=false;$(role('consent')).checked=false;sessionRemove(KEY+'-audience');
+  invalidateReport();$$('.missing').forEach(f=>f.classList.remove('missing'));updateProgress();renderPage(0);
+  status('تم مسح الإجابات والتقرير. يمكنك البدء من جديد.');
+}
+root.addEventListener('click',event=>{
+  const button=event.target.closest('[data-action]');if(!button||button.disabled)return;
+  switch(button.dataset.action){
+    case 'dismiss':$(role('disclaimer')).hidden=true;$('.fab-cluster').inert=false;$(action('start')).focus();break;
+    case 'start':if(validIdentity()){renderPage(1);status('')}break;
+    case 'first':renderPage(0);status('');break;
+    case 'prev':renderPage(current-1);status('');break;
+    case 'next':if(current===0){if(validIdentity())renderPage(1)}else if(current===S.length)issueReport();else renderPage(current+1);break;
+    case 'last':if(validIdentity()){renderPage(REPORT_PAGE);status('')}break;
+    case 'calculate':issueReport();break;
+    case 'rephrase':rephraseReport();break;
+    case 'saved-report':if(validIdentity())renderPage(REPORT_PAGE);break;
+    case 'reset':reset();break;
+    case 'theme':{const dark=!root.classList.contains('dark-theme');theme(dark);save(KEY+'-theme',dark?'dark':'light');break}
+    case 'toggle-fab':{const tray=$(role('fab-tray'));const collapsed=tray.classList.toggle('collapsed');tray.inert=collapsed;button.setAttribute('aria-expanded',String(!collapsed));button.setAttribute('aria-label',collapsed?'إظهار أزرار الصفحة':'إخفاء أزرار الصفحة');break}
+    case 'top':scrollToApp(false);break;
+    case 'bottom':scrollToApp(true);break;
+    case 'print':printReport();break;
+  }
+});
+
+/* floating progress bar (spacer-anchored, WP admin-bar aware) + in-view gating of fixed UI */
+const progressWrap=$(role('progress-wrap')),spacer=$(role('progress-spacer'));
+function updateFloating(){
+  const container=$('.handout-container');const appRect=root.getBoundingClientRect();
+  root.classList.toggle('in-view',appRect.bottom>0&&appRect.top<window.innerHeight);
+  const floated=progressWrap.classList.contains('is-floating');
+  const anchor=(floated?spacer:progressWrap).getBoundingClientRect().top;
+  const adminBar=document.getElementById('wpadminbar');
+  const topOffset=adminBar?Math.max(0,adminBar.getBoundingClientRect().bottom):0;
+  const shouldFloat=anchor<topOffset&&container.getBoundingClientRect().bottom>progressWrap.offsetHeight+topOffset+80;
+  if(shouldFloat){
+    if(!floated){spacer.style.height=progressWrap.offsetHeight+'px';spacer.classList.add('is-active');progressWrap.classList.add('is-floating')}
+    const rect=container.getBoundingClientRect();
+    progressWrap.style.left=rect.left+'px';progressWrap.style.width=rect.width+'px';progressWrap.style.top=topOffset+'px';
+    progressWrap.style.paddingInline=rect.width<=600?'16px':'32px';
+  }else if(floated){
+    progressWrap.classList.remove('is-floating');spacer.classList.remove('is-active');
+    ['left','width','top','paddingInline'].forEach(prop=>{progressWrap.style[prop]=''});
+  }
+}
+function sizePagination(){root.style.setProperty('--pagination-bar-height',$(role('pagination')).offsetHeight+'px');updateFloating()}
+let framePending=false;
+window.addEventListener('scroll',()=>{if(framePending)return;framePending=true;requestAnimationFrame(()=>{framePending=false;updateFloating()})},{passive:true});
+window.addEventListener('resize',sizePagination);
+if(typeof ResizeObserver!=='undefined')new ResizeObserver(sizePagination).observe($(role('pagination')));
+
+/* restore a saved report only if it still matches the answers exactly */
+const savedReport=parse(getStored(KEY+'-report'),null);
+if(savedReport&&savedReport.version===1&&$(role('consent')).checked&&savedReport.audience===audienceValue()&&Object.keys(answers).length===N&&savedReport.fingerprint===fingerprint(answers)){
+  const expected=calculateScores(answers);const total=expected.reduce((a,b)=>a+b,0);
+  const lv=S.map((s,i)=>classify(expected[i],s.bands));if(CONFIG.total.enabled)lv.push(classify(total,CONFIG.total.bands));
+  if(Array.isArray(savedReport.variants)&&savedReport.variants.length===lv.length&&savedReport.variants.every(i=>Number.isInteger(i)&&i>=0&&i<=2)&&JSON.stringify(savedReport.scores)===JSON.stringify(expected)&&savedReport.total===total&&JSON.stringify(savedReport.levels)===JSON.stringify(lv)&&Number.isFinite(new Date(savedReport.createdAt).getTime())){reportState=savedReport;previousReport=savedReport;drawReport()}
+}
+
+/* disclaimer: focus trap, FAB inert until dismissed */
+$('.fab-cluster').inert=true;
+$(role('disclaimer')).addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();$(action('dismiss')).focus()}});
+$(role('disclaimer')).querySelector('.disclaimer-box').focus({preventScroll:true});
+updateProgress();renderPage(0,false);sizePagination();
+})();
+</script>
