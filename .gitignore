@@ -39,3 +39,6 @@ app.js
 # إعدادات مهارات Claude Code المحلية (فيها بريدُ حسابٍ شخصي)
 .agents/
 reports/.atlas_worker.lock
+
+# Local-only handout tools (kept out of the Atlas repo)
+handout_tools/
