@@ -13,8 +13,8 @@ related:
 - id: "con-ethical-standards", title: "Ethical Standards", type: "مفهوم"
 - id: "con-research-ethics-psychology", title: "Research Ethics in Psychology", type: "مفهوم"
 gaps:
-- "The source is a psychometrics text; which national or association code it refers to (its page deals with testing practice) was not checked."
-- "The entry was first recorded under the slug trm-ethical-standards-of-psychologists and moved to the concepts folder."
+- "Confirmed from public sources: the first APA code was adopted in 1952 and published in 1953 after consultation with psychologists, and later revisions followed; the APA Code (2017 amendment) and the 2014 Standards for Educational and Psychological Testing are real references."
+- "The Arabic psychometrics source (p. 824) and which national or association code it refers to could not be checked; the general testing provisions described were not matched to a fetched page."
 ---
 
 # Ethical Standards of Psychologists

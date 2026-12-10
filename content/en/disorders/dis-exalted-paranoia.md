@@ -16,8 +16,8 @@ related:
 - id: "dis-bizarre-delusion", title: "Bizarre Delusion", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The earliest authors of the term were not identified."
-- "No source page was opened."
+- "Confirmed from public sources: paranoia is an obsolete older name for what is now delusional disorder, DSM lists a grandiose subtype, ICD-11 classifies delusional disorder (6A24), and Kraepelin's concept of paranoia involved systematized, non-bizarre delusions."
+- "Not confirmed: that the label exalted paranoia was used by particular nineteenth or early twentieth century authors (a search found no source naming it as a Kraepelinian subtype, so its origin remains unidentified), the Sims textbook reference, and the Arabic dictionary source (p. 179)."
 ---
 
 # Exalted Paranoia

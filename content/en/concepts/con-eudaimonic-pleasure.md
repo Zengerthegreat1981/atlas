@@ -13,8 +13,8 @@ related:
 - id: "con-eudaimonia-wellbeing", title: "Eudaimonia and Well-Being", type: "مفهوم"
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 gaps:
-- "The source is a treatment workbook for depression; how it defines the term, and whether it contrasts it with other kinds of pleasure, was not checked."
-- "The Arabic label (absolute happiness) is looser than the English term; the English form was chosen to match the established concept of eudaimonia."
+- "Confirmed from public sources: Ryan and Deci 2001 (Annual Review of Psychology 52:141-166) as the hedonic versus eudaimonic well-being review, and Aristotle's eudaimonia in the Nicomachean Ethics as flourishing through virtuous activity; the use of eudaimonic well-being in depression treatment is supported by a systematic review seen in search results."
+- "The Arabic workbook source (p. 595) was not checked, so how it defines eudaimonic pleasure, and the page's statements on behavioural activation as practised in that workbook, remain unconfirmed."
 ---
 
 # Eudaimonic Pleasure

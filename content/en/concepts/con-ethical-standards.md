@@ -13,8 +13,8 @@ related:
 - id: "con-research-ethics-psychology", title: "Research Ethics in Psychology", type: "مفهوم"
 - id: "con-ethics-forensic-assessment", title: "Ethics in Forensic Assessment", type: "مفهوم"
 gaps:
-- "The source is a clinical psychology textbook; the specific code or country it discusses was not checked."
-- "The entry was first recorded under the slug trm-ethical-standards and moved to the concepts folder."
+- "Confirmed from public sources: the Nuremberg Code (1947) and the Declaration of Helsinki (adopted 1964 by the World Medical Association, building on Nuremberg), the four principles in Beauchamp and Childress (8th ed., Oxford University Press, 2019), and the APA code as a real reference."
+- "The Arabic clinical psychology source (p. 149) and which code or country it discusses could not be checked; the general statements on applications and criticism are not tied to a single source."
 ---
 
 # Ethical Standards

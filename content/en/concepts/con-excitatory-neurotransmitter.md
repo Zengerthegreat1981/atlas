@@ -13,7 +13,8 @@ related:
 - id: "con-excitotoxicity", title: "Excitotoxicity", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
 gaps:
-- "The source is a psychiatric drug reference; the specific transmitters and drugs it discusses on this page were not checked."
+- "Confirmed from public sources: glutamate as the main excitatory transmitter with NMDA, AMPA and kainate receptors, GABA as the main inhibitory transmitter, ketamine and memantine as NMDA antagonists, and the Kandel et al. 2021 (6th ed.) reference."
+- "The Arabic drug-reference source (p. 25) could not be checked, and the Stahl 2021 edition and the acetylcholine, dopamine and noradrenaline statements were not confirmed from a fetched page."
 ---
 
 # Excitatory Neurotransmitter

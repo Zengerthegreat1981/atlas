@@ -13,8 +13,8 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "The source is a personality-types handout that gives its own Arabic nickname for each type (the active type); the trait descriptions here were not checked against it."
-- "The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
+- "Confirmed from public sources: the MBTI was developed by Katharine Briggs and Isabel Briggs Myers from Jung's Psychological Types and sorts people into 16 types; criticisms (retest instability, midpoint clustering) and the Pittenger 1993 critique (Journal of Career Planning and Employment 54(1):48-52, found in search records and an Indiana University PDF listing) were confirmed."
+- "The Arabic handout (p. 23) and its nickname for the type could not be checked, and the ESTP trait and career descriptions were not confirmed from a fetched page, so the page keeps its unverified badge. The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
 ---
 
 # ESTP Personality Type

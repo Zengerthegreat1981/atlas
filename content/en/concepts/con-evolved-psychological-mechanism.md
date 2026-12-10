@@ -13,8 +13,8 @@ related:
 - id: "con-evolutionary-ethics", title: "Evolutionary Ethics", type: "مفهوم"
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 gaps:
-- "The source is a textbook of evolutionary psychology; its exact definition was not checked."
-- "The related page on adaptation belongs to anthropology and covers adaptation in general; it is linked for context only."
+- "Confirmed from public sources: the Tooby and Cosmides 1992 chapter in The Adapted Mind (Oxford University Press), the description of mechanisms as special-purpose adaptations to recurrent ancestral problems, and the main critiques (just-so stories, contested modularity); Buss's use of the term was confirmed only through secondary summaries."
+- "The Arabic source book (pp. 869-881) and the exact wording and edition details of Buss's 2019 6th edition could not be checked."
 ---
 
 # Evolved Psychological Mechanism

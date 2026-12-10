@@ -14,8 +14,8 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The source is a personality-types handout that gives its own Arabic nickname for each type (the decisive type); the trait descriptions here were not checked against it."
-- "The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
+- "Confirmed from public sources: the MBTI was developed by Katharine Briggs and Isabel Briggs Myers from Jung's Psychological Types and sorts people into 16 types on four dichotomies; criticisms (retest instability, scores clustering near the midpoint, Barnum effect) and McCrae and Costa 1989 (Journal of Personality 57(1):17-40, mapping MBTI scales onto Big Five dimensions) were confirmed."
+- "The Arabic handout (p. 23) and its nickname for the type could not be checked, and the ESTJ trait and career descriptions were not confirmed from a fetched page, so the page keeps its unverified badge. The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
 ---
 
 # ESTJ Personality Type

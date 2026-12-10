@@ -16,8 +16,8 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Evidence on specific psychological mechanisms was not checked."
-- "No source page was opened."
+- "Confirmed from public sources: essential (primary) hypertension means high blood pressure without an identifiable cause and is the large majority of cases; stroke, heart, kidney and cognitive risks; chronic stress associated with raised blood pressure; psychological factors affecting other medical conditions sits among the DSM-5-TR somatic symptom and related disorders (the Merck Manual page does not name hypertension)."
+- "Not confirmed: the Arabic source book (p. 154), the claim that early psychosomatic personality-type theories were not confirmed, the details of the three textbook references, and whether the DSM-5-TR text itself names hypertension."
 ---
 
 # Essential Hypertension

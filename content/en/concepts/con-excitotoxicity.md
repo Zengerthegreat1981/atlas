@@ -13,8 +13,8 @@ related:
 - id: "con-excitatory-neurotransmitter", title: "Excitatory Neurotransmitter", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
 gaps:
-- "The source is a popular book on understanding mental illness; the extent to which it links excitotoxicity to specific disorders was not checked."
-- "The role of excitotoxicity in psychiatric disorders other than stroke and neurodegeneration is a hypothesis and was not confirmed."
+- "Confirmed from public sources: Olney 1969 Science 164(3880):719-721 and its role in coining the term excitotoxicity, and Choi 1988 Neuron 1(8):623-634 with its emphasis on calcium influx."
+- "The Arabic source book (p. 326) could not be checked, and the statements on memantine, riluzole, psychiatric links and food additives were not confirmed from a fetched page."
 ---
 
 # Excitotoxicity
