@@ -1,0 +1,46 @@
+---
+slug: "dis-other-specified-depressive-disorder"
+id: "DIS-0359"
+type: "اضطراب/حالة إكلينيكية"
+level: "متقدم"
+quality: "unverified"
+title: "Other Specified Depressive Disorder"
+en: "Other Specified Depressive Disorder"
+crumb: "Psychiatry ← Disorders ← Other Specified Depressive Disorder"
+active_end: "مستمر"
+language: "Multilingual"
+part: psychiatry
+related:
+- id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
+- id: "dis-mild-depressive-episode", title: "Mild Depressive Episode", type: "اضطراب/حالة إكلينيكية"
+gaps:
+- "The specific examples listed in the manual were described from general knowledge."
+- "No source page was opened."
+---
+
+# Other Specified Depressive Disorder
+
+Other specified depressive disorder is a DSM-5 residual category for depressive symptoms that cause clinically significant distress or impairment but do not meet full criteria for a specific depressive disorder, with the clinician stating why. It matters because depressive states that fall below a diagnostic threshold, or that are brief, still carry suffering and risk and deserve attention.
+
+## Meaning
+
+In DSM-5 and DSM-5-TR, the other specified categories are used for presentations in which symptoms characteristic of a disorder class cause clinically significant distress or impairment but do not meet the full criteria for any specific disorder in the class. The clinician records the category and then names the specific reason that full criteria are not met, for example by writing a short description. The category is therefore a way of communicating clinical judgment and not a separate disease.
+
+## Examples
+
+The manual provides illustrative patterns, including recurrent brief depression, short-duration depressive episodes, and depressive episodes with insufficient symptoms. These involve, for example, episodes lasting a few days at a time, or episodes with too few symptoms to count as a major depressive episode. The clinician records the exact reason. Other patterns can be recorded if described.
+
+## Use and Limits
+
+The category is a practical tool for cases that fall short of a threshold, such as symptoms of too short a duration, too few symptoms or an atypical pattern. It allows access to care and documentation without forcing a case into a definition that does not fit. Because the group is heterogeneous, research on it is limited, and findings about specific disorders cannot be assumed to apply. Clinicians are encouraged to describe the symptoms and course carefully.
+
+## Assessment and Care
+
+Assessment explores the symptom pattern, duration, severity and effect on daily life, and considers medical conditions, substance use and other mental disorders. Descriptions of care follow the symptoms and their severity, and treatment decisions are made between a person and a qualified clinician.
+
+## Sources
+
+- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
+- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Term source in the Atlas book collection: (طب نفسي وعلاجي 705) ٢٠٢٤, p. 1.
