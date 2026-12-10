@@ -13,7 +13,9 @@ active_end: "مستمر"
 edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
-gaps: []
+gaps:
+- "The name 'involvement' is not a stage in Edelwich and Brodsky (whose first stage is enthusiasm) nor in the Freudenberger and North twelve phases; the four-stage scheme is untraced."
+- "Other citations and the Arabic source book were not checked directly."
 ---
 
 # Burnout Involvement Stage
@@ -22,7 +24,7 @@ The involvement stage of burnout is the first phase described in some stage mode
 
 ## Origins
 
-Writers on burnout in the 1970s and 1980s, including Herbert Freudenberger and Edelwich and Brodsky, noted that those who burn out are often the most committed. Staged accounts therefore start with a phase of enthusiasm and high expectations. The specific four-stage scheme used in the source study, which names involvement, stagnation, detachment and juncture, could not be traced to an original author, so this entry follows the general literature.
+Writers on burnout in the 1970s and 1980s, including Herbert Freudenberger and Edelwich and Brodsky, noted that those who burn out are often the most committed. Staged accounts therefore start with a phase of enthusiasm and high expectations. The specific four-stage scheme used in the source study, which names involvement, stagnation, detachment and juncture, could not be traced to an original author. Edelwich and Brodsky (1980) name four stages: enthusiasm, stagnation, frustration and apathy, with intervention proposed as a response; Freudenberger and North describe twelve phases that begin with a compulsion to prove oneself. The nearest equivalent is Edelwich and Brodsky's enthusiasm stage, so this entry follows the general literature.
 
 ## Core Idea
 

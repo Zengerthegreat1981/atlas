@@ -19,14 +19,14 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-observation", title: "Observation", type: "مفهوم"
 gaps:
-- "The author, scales and item count were not confirmed beyond the name."
+- "Authorship (Burks; Burks and Gruber for the 2nd edition), publisher (Western Psychological Services) and out-of-print status were confirmed from a Buros Center listing; the scales and item count were not."
 - "Norms and reliability data were not opened."
-- "Whether a current edition remains in print was not checked."
+- "A product description seen in search results gives an age range of 4 to 18 years; this was not confirmed from the manual."
 ---
 
 # Burks Behavior Rating Scale
 
-Burks Behavior Rating Scales are a rating system in which a parent or teacher describes a child's behavior across several problem areas, creating a profile that can guide further assessment. The name is linked to the psychologist Harold Burks. An Arabic guide to psychological tests and scales lists it among instruments for children.
+Burks Behavior Rating Scales are a rating system in which a parent or teacher describes a child's behavior across several problem areas, creating a profile that can guide further assessment. The scales were authored by Harold F. Burks (the second edition, Burks' Behavior Rating Scales, 2nd ed., with Christian P. Gruber) and published by Western Psychological Services; the publisher reported in October 2024 that the test is out of print. An Arabic guide to psychological tests and scales lists it among instruments for children.
 
 ## Format
 

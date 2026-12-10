@@ -20,18 +20,18 @@ related:
 - id: "ins-stai", title: "State-Trait Anxiety Inventory (STAI)", type: "أداة قياس"
 - id: "con-observation", title: "Observation", type: "مفهوم"
 gaps:
-- "The developers, the year and the delivery format (computer or telephone) were recalled from general knowledge and not verified."
-- "No outcome studies were reviewed."
+- "The developers and the telephone delivery format were confirmed from abstracts and search summaries of the 2002 trial; the PubMed and journal pages could not be fetched, so full texts were not read."
+- "Only the 2002 trial headline results were seen; later studies were not reviewed."
 - "The Arabic title is absent from the manifest."
 ---
 
 # BT STEPS
 
-BT STEPS is a name given to a structured, computer-guided self-help program for people with obsessive-compulsive disorder, based on behavioral therapy. The source book, an Arabic text on behavioral treatment of obsessive-compulsive disorder, lists it among the aids used in treatment. Because it is a treatment aid and not a test, its place among instruments is as a structured self-assessment and guidance tool.
+BT STEPS is a structured, computer-guided self-help program, accessed by telephone, developed by Isaac Marks, John Greist, Lee Baer and colleagues for people with obsessive-compulsive disorder, based on behavioral therapy. The source book, an Arabic text on behavioral treatment of obsessive-compulsive disorder, lists it among the aids used in treatment. Because it is a treatment aid and not a test, its place among instruments is as a structured self-assessment and guidance tool.
 
 ## Background
 
-Exposure and response prevention is a well-known behavioral approach to obsessive-compulsive disorder. Since therapist time is scarce, researchers have tried delivering parts of the approach through computer programs or telephone systems that take the person through assessment and then through planned exercises. BT STEPS is generally described as one such system, linked to research groups interested in self-help for anxiety and related problems.
+Exposure and response prevention is a well-known behavioral approach to obsessive-compulsive disorder. Since therapist time is scarce, researchers have tried delivering parts of the approach through computer programs or telephone systems that take the person through assessment and then through planned exercises. BT STEPS is one such system: patients reach it by telephone from home through an interactive voice response system, which guides self-assessment and exposure and ritual prevention. In a randomized trial of 218 patients at eight North American sites (Greist, Marks, Baer and colleagues, 2002), the computer-guided program was effective compared with relaxation, though clinician-guided therapy was more effective; the authors disclosed that Marks and Baer receive royalties from BT STEPS.
 
 ## General Structure
 
@@ -43,6 +43,7 @@ Research on computer-aided or self-guided therapy for obsessive-compulsive disor
 
 ## Sources
 
+- Greist, J. H., Marks, I. M., Baer, L., et al. (2002). Behavior therapy for obsessive-compulsive disorder guided by a computer or by a clinician compared with relaxation as a control. *Journal of Clinical Psychiatry*, 63(2), 138-145.
 - Foa, E. B., & Franklin, M. E. (2001). Obsessive-compulsive disorder. In D. H. Barlow (Ed.), *Clinical Handbook of Psychological Disorders* (3rd ed.). New York: Guilford Press.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): الوسواس القهري علاجه السلوكي, p. 294.

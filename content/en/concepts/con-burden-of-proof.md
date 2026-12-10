@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Burden of Proof"
 edges: []
 related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
-gaps: []
+gaps:
+- "Walton (2014, Cambridge University Press) was confirmed from catalogue records; Popper 1959 and the Melton et al. book (no year given) were not checked."
+- "The legal and forensic statements are general knowledge and were not tied to a source; the Arabic source book page was not checked."
 ---
 
 # Burden of Proof

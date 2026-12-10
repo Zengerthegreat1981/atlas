@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
-gaps: []
+gaps:
+- "'Juncture' is not a stage name in Edelwich and Brodsky (enthusiasm, stagnation, frustration, apathy; intervention is proposed as a response) nor in the Freudenberger and North twelve phases; the scheme is untraced."
+- "The WHO ICD-11 and Maslach citations and the Arabic source book were not checked directly."
 ---
 
 # Burnout Juncture Stage
@@ -21,7 +23,7 @@ The juncture stage of burnout is a critical turning point in which the person, h
 
 ## Origins
 
-Staged accounts of burnout in the helping professions describe an arc from idealistic involvement through stagnation and frustration to detachment or apathy. Edelwich and Brodsky added the idea that the process can be interrupted by intervention. The source study names a critical stage as juncture, indicating a crossroads, but the original author of this exact scheme could not be confirmed, so the entry is marked as unverified.
+Staged accounts of burnout in the helping professions describe an arc from idealistic involvement through stagnation and frustration to detachment or apathy. Edelwich and Brodsky added the idea that the process can be interrupted by intervention. The source study names a critical stage as juncture, indicating a crossroads, but the original author of this exact scheme could not be confirmed. Edelwich and Brodsky (1980) name four stages: enthusiasm, stagnation, frustration and apathy, with intervention proposed as a response; Freudenberger and North describe twelve phases that begin with a compulsion to prove oneself. So the term juncture is not a recognised stage name, and the entry is marked as unverified.
 
 ## Core Idea
 

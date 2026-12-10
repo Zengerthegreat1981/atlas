@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
-gaps: []
+gaps:
+- "The stage names involvement, stagnation, detachment and juncture were not found in Edelwich and Brodsky (enthusiasm, stagnation, frustration, apathy) or in the Freudenberger and North twelve-phase model; the source of this four-stage scheme is untraced."
+- "Maslach and Jackson 1981, Freudenberger 1974 and the Arabic source book were not checked directly."
 ---
 
 # Burnout Detachment Stage
@@ -23,7 +25,7 @@ The detachment stage of burnout is a phase in which a person under prolonged wor
 
 ## Origins
 
-The word burnout was brought into psychology by Herbert Freudenberger in the 1970s, who described exhaustion among volunteers in a free clinic. Christina Maslach and colleagues then developed a three-part description of emotional exhaustion, depersonalization and reduced personal accomplishment, and measured it with the Maslach Burnout Inventory. Other authors, including Edelwich and Brodsky, proposed stage models that describe a progression from enthusiasm to disillusionment. The exact stage model used in the source study, with stages named involvement, stagnation, detachment and juncture, could not be traced to a primary author here.
+The word burnout was brought into psychology by Herbert Freudenberger in the 1970s, who described exhaustion among volunteers in a free clinic. Christina Maslach and colleagues then developed a three-part description of emotional exhaustion, depersonalization and reduced personal accomplishment, and measured it with the Maslach Burnout Inventory. Other authors, including Edelwich and Brodsky, proposed stage models that describe a progression from enthusiasm to disillusionment. The stage names used in the source study (involvement, stagnation, detachment and juncture) do not match the recognised multi-stage models: Edelwich and Brodsky (1980) name four stages: enthusiasm, stagnation, frustration and apathy, with intervention proposed as a response; Freudenberger and North describe twelve phases that begin with a compulsion to prove oneself. 'Detachment' as a named stage therefore could not be traced to a primary author.
 
 ## Core Idea
 

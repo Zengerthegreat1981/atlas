@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "Stagnation as a burnout stage name is confirmed in Edelwich and Brodsky (1980), but there it is the second stage after enthusiasm, not after 'involvement'; the four-stage set of the source study is untraced."
+- "The publisher of the 1980 book and the other citations were not confirmed directly; the Arabic source book was not checked."
 ---
 
 # Burnout Stagnation Stage
@@ -23,7 +25,7 @@ The stagnation stage of burnout is a phase in which initial enthusiasm fades and
 
 ## Origins
 
-Edelwich and Brodsky, writing about burnout among human service workers in 1980, used the word stagnation for the stage in which the realities of the job meet earlier expectations. Their scheme has been widely cited in textbooks. The four-stage set in the source study uses stagnation as the second phase after involvement, but the original source of that exact set was not confirmed.
+Edelwich and Brodsky, writing about burnout among human service workers in 1980, used the word stagnation for the stage in which the realities of the job meet earlier expectations. Their scheme has been widely cited in textbooks. Their four stages are enthusiasm, stagnation, frustration and apathy. The four-stage set in the source study (involvement, stagnation, detachment, juncture) borrows stagnation as its second phase but its other names do not match, and the original source of that set was not confirmed.
 
 ## Core Idea
 

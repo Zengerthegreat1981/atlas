@@ -16,7 +16,9 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
-gaps: []
+gaps:
+- "Murray and Lopez 1996 (Harvard School of Public Health for WHO and the World Bank, introducing the DALY) and Whiteford et al. 2013 (Lancet, GBD 2010) were confirmed from search summaries; direct fetches of the pages were blocked."
+- "The World Health Report 2001 and the Arabic source book page were not checked."
 ---
 
 # Burden of Mental Illness

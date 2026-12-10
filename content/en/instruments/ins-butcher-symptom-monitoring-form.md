@@ -8,7 +8,7 @@ title: "Butcher Treatment Planning Inventory Symptom Monitoring Form"
 en: "Butcher Treatment Planning Inventory Symptom Monitoring Form"
 crumb: "Psychiatry ← Instruments ← Butcher Treatment Planning Inventory Symptom Monitoring Form"
 part: "psychiatry"
-items_count: "Not confirmed; a short form for repeated symptom ratings"
+items_count: "80 items (per a search summary of the publisher's information)"
 target_population: "Adults in psychotherapy or treatment planning"
 reliability: "Not confirmed"
 validity_note: "Intended for tracking symptom change over the course of treatment; evidence not reviewed"
@@ -20,7 +20,7 @@ related:
 - id: "con-dsm5-criteria", title: "DSM-5 Diagnostic Criteria", type: "مفهوم"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "It is not established whether this form belongs with the Butcher Treatment Planning Inventory, as the manifest title suggests."
+- "Search summaries describe the Symptom Monitoring Form as an 80-item brief form of the Butcher Treatment Planning Inventory (BTPI, Butcher 1998, Multi-Health Systems per Buros) used to track progress; the mmpi.umn.edu page was blocked on fetch, so this rests on the summary and the Buros listing."
 - "Form content and scoring were not opened."
 - "No psychometric data were reviewed."
 ---
@@ -35,7 +35,7 @@ Progress monitoring has become a common part of psychotherapy, since regular fee
 
 ## Likely Format
 
-Such forms contain a brief list of symptoms or concerns with a rating for severity or frequency over a defined recent period. They are meant to be completed quickly, at each session or at set intervals, and may include a space for comments. Scores are charted so that trends are visible. The items and rating scales of this particular form were not checked.
+Such forms contain a brief list of symptoms or concerns with a rating for severity or frequency over a defined recent period. They are meant to be completed quickly, at each session or at set intervals, and may include a space for comments. Scores are charted so that trends are visible. The BTPI itself is a 210-item true-or-false measure, and the Symptom Monitoring Form is one of its shorter forms intended for re-administration; the items and scoring of this form were not checked.
 
 ## Use and Limits
 
@@ -43,7 +43,7 @@ Monitoring tools are not diagnostic. Their value lies in showing change for an i
 
 ## Sources
 
-- Butcher, J. N. (2005). *Butcher Treatment Planning Inventory (BTPI)*. Minneapolis, MN: Pearson Assessments (details of manual not verified).
+- Butcher, J. N. (1998). *Butcher Treatment Planning Inventory (BTPI)*. Toronto: Multi-Health Systems (publisher and year per the Buros Center listing; a manual by The Psychological Corporation, 1998, is also reported).
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): التخطيط للعلاج النفسي (2011), p. 387.

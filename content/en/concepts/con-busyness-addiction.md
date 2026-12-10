@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-narcissistic-personality", title: "Narcissistic Personality Disorder", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
-gaps: []
+gaps:
+- "Oates 1971 as the origin of the term workaholism and the Andreassen et al. 2012 scale citation were confirmed from search summaries (publisher of the Oates book not confirmed; PMC fetch blocked)."
+- "The publisher page for the Davies book does not mention busyness, so the claim that the guide uses the term was not confirmed; the Arabic source book page was not checked."
 ---
 
 # Busyness Addiction
@@ -40,6 +42,6 @@ Busyness addiction is not part of the DSM or ICD, and describing busyness as an 
 ## Sources
 
 - Oates, W. E. (1971). Confessions of a Workaholic: The Facts About Work Addiction. World Publishing.
-- Andreassen, C. S., Griffiths, M. D., et al. (2012). Development of a work addiction scale. Scandinavian Journal of Psychology, 53(3), 265-272.
-- Davies, S. How to Leave a Narcissist.
+- Andreassen, C. S., Griffiths, M. D., Hetland, J., & Pallesen, S. (2012). Development of a work addiction scale. Scandinavian Journal of Psychology, 53(3), 265-272.
+- Davies, S. (2023). How to Leave a Narcissist ... For Good: Moving On From Abusive and Toxic Relationships (previously published as Never Again). Souvenir Press.
 - Source book for this term: كيف تترك شخصًا نرجسيا د سارة ديفيز, p. 74.
