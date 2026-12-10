@@ -14,7 +14,8 @@ related:
 - id: "con-differential-forgetting", title: "Differential Forgetting", type: "مفهوم"
 - id: "con-working-memory-sentence-parsing", title: "Working Memory in Sentence Parsing", type: "مفهوم"
 - id: "con-delusional-memory", title: "Delusional Memory", type: "مفهوم"
-gaps: []
+gaps:
+- "Ebbinghaus 1885 and the 1913 English edition, and the Anderson and Hulbert 2021 review details, were confirmed; the explanation theories, clinical statements, educational claims, and the Baddeley text were not checked against opened sources."
 ---
 
 # Forgetting

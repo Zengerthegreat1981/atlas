@@ -16,6 +16,7 @@ related:
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
 - "The source may use the term for a specific scale; the page describes the forced-choice format in general."
+- "The EPPS paired-statement, desirability-matched, ipsative design was confirmed from a public page, but the year of the Edwards manual is given variously (1953, 1954, 1959) and was not settled; Anastasi and Urbina and the Arabic source were not checked."
 ---
 
 # Forced-Choice Pattern

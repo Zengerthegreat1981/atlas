@@ -15,7 +15,7 @@ related:
 - id: "con-isolation", title: "Isolation", type: "مفهوم"
 gaps:
 - "The page attributes the term to Kurt Lewin's field theory from general knowledge; the source passage in the personality-theory glossary was not located."
-- "Lewin's own definitions were not checked against his text."
+- "A secondary web page describing the foreign hull as the environment outside current awareness that can enter the life space was read; Lewin's own text and Hall and Lindzey were not checked."
 ---
 
 # Foreign Hull

@@ -24,7 +24,7 @@ Fluid abilities are mental abilities involved in reasoning, solving new problems
 
 ## Origins
 
-Raymond Cattell introduced the pair of terms in the 1940s and 1950s, and with John Horn he developed the theory in the 1960s. Horn and Cattell published a refinement and test of the theory in 1966. Later, the framework was combined with John Carroll's work into the Cattell-Horn-Carroll model, which underlies several modern intelligence tests.
+Raymond Cattell introduced the pair of terms in 1943, and with John Horn he developed the theory in the 1960s. Horn and Cattell published a refinement and test of the theory in 1966. Later, the framework was combined with John Carroll's work into the Cattell-Horn-Carroll model, which underlies several modern intelligence tests.
 
 ## Core Idea
 

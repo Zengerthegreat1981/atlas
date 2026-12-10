@@ -8,7 +8,7 @@ title: "Freiburg Personality Inventory"
 en: "Freiburg Personality Inventory"
 crumb: "Psychiatry ← Instruments ← Freiburg Personality Inventory"
 part: "psychiatry"
-items_count: "Several hundred true-or-false items in the full form; count varies by edition"
+items_count: "About 114 items in the original form A and 138 in the 1983 revised long form; count varies by form and edition"
 target_population: "Adolescents and adults"
 reliability: "Reported in the manual; not reviewed"
 validity_note: "Describes trait dimensions relevant to health and behaviour; evidence was not reviewed"
@@ -20,18 +20,18 @@ related:
 - id: "ins-cattell-16pf", title: "Cattell's Sixteen Personality Factor Questionnaire", type: "أداة قياس"
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 gaps:
-- "The authors, year and scale list were taken from general knowledge and not verified."
+- "Authors and dates were confirmed; the exact scale list of the original 1970 form, as listed on this page, was not confirmed (the revised form lists scales such as excitability, aggressiveness, inhibition and emotionality)."
 - "Norms and reliability figures were not reviewed."
 - "The version cited in the source book was not identified."
 ---
 
 # Freiburg Personality Inventory
 
-The Freiburg Personality Inventory (Freiburger Persönlichkeitsinventar, FPI) is a German self-report questionnaire that measures several personality dimensions relevant to health and behaviour, such as nervousness, aggressiveness, depressiveness and emotional lability. It was developed at the University of Freiburg by Jochen Fahrenberg and colleagues. Arabic psychiatry texts mention it as a general personality questionnaire.
+The Freiburg Personality Inventory (Freiburger Persönlichkeitsinventar, FPI) is a German self-report questionnaire that measures several personality dimensions relevant to health and behaviour, such as nervousness, aggressiveness, depressiveness and emotional lability. It was developed at the University of Freiburg by Jochen Fahrenberg, Rainer Hampel and Herbert Selg. Arabic psychiatry texts mention it as a general personality questionnaire.
 
 ## Origin
 
-The inventory was first published in the 1970s in German and revised in later editions. It was designed to describe personality traits that matter in clinical and psychosomatic research, with scales built from items grouped statistically. The dates and the number of revisions were given from general knowledge and were not verified.
+The inventory was first published in 1970 in German, a revised long form followed in 1983, and the test was re-standardized in 2001. It was designed to describe personality traits that matter in clinical and psychosomatic research, with scales built from items grouped statistically. The 1970, 1983 and 2001 dates and the authors were confirmed from an encyclopedia entry on the test.
 
 ## Structure
 

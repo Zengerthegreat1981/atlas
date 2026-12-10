@@ -747,3 +747,23 @@ con-feral-child: kept-unverified (Wikipedia Feral_child and Genie fetched; Newto
 con-field-cognition-modes: corrected (description changed to innate ways perception/memory/inference function per Brainscape fetch; six-kinds list confirmed by search; Wikipedia Tolman fetched; primary 1949 text not read, Arabic source unchecked)
 con-field-expectancies: kept-unverified (six kinds and sign-gestalt-expectations confirmed via search and Brainscape fetch; Wikipedia Tolman fetch lacks Honzik 1930; Arabic source unchecked)
 con-figurative-knowledge: kept-unverified (Wellcome record fetched confirms Piaget & Inhelder 1971 Routledge; figurative/operative via search; Genetic Epistemology and Arabic source unchecked)
+con-fluid-abilities: corrected: Cattell 1943 date; Horn&Cattell 1966 citation confirmed; Arabic source unchecked, badge kept
+con-focus-on-and-venting-of-emotions: corrected: scale count 13 (1989) vs 15 (full COPE), classification softened; Arabic source unchecked, badge kept
+con-formal-communication: kept-unverified: directions of formal communication confirmed from open course text; Robbins/Judge and Katz/Kahn editions and Arabic source book not checkable
+con-formative-evaluation: kept-unverified: Scriven 1967, Bloom 1971, Black and Wiliam 1998 confirmed from opened pages; Arabic source book not checkable
+con-forming-stage: kept-unverified: Tuckman 1965 and 1977 confirmed from opened pages; Yalom edition and Arabic source book not checkable
+ins-forward-digit-span: kept-unverified: procedure and average span confirmed via Wikipedia; textbook sources and Arabic source book not checkable
+ins-four-picture-test: corrected: date fixed to 1930 per Tennessee dissertation page; Arabic dictionary citation uncheckable so badge stays
+con-focusing-versus-scanning: kept-unverified: Bruner/Goodnow/Austin 1956 Wiley and strategy names confirmed via secondary pages; Gardner 1959 and Arabic source unchecked
+dis-folie-du-doute: corrected: Legrand du Saulle 1875 book confirmed, gaps updated; textbook sources and Arabic source unchecked, badge kept
+con-folk-biology: kept-unverified: Atran 1998 BBS 21(4) 547-569 confirmed on Cambridge page; Medin&Atran 1999, Buss and Arabic source unchecked
+con-food-refusal: corrected: Kerzner 2015 title fixed (DOI redirect to AAP URL confirms; PubMed fetch-blocked); DSM and Arabic source unchecked, badge kept
+con-free-play: kept-unverified: Parten 1932 citation confirmed; Gray and Pellegrini books and Arabic source book not checkable
+con-freedom-of-will: kept-unverified: Libet 1983 citation and finding confirmed via abstract; Kane, Bandura and Arabic source book not checkable
+con-freezing-reaction-in-combat: kept-unverified: freezing and tonic immobility confirmed from PMC review; Grossman and Arabic military psychology book not checkable
+ins-freiburg-personality-inventory: corrected: authors, 1970 and 1983 dates and item counts fixed per Wikipedia; original scale list and Arabic source unconfirmed
+ins-french-test-of-insight: kept-unverified: test unidentified; French kit (Ekstrom, French, Harman, Dermen 1976) confirmed to exist via Plymouth database but no insight test confirmed; Arabic source uncheckable
+con-foreign-hull: kept-unverified: foreign hull concept confirmed only by a secondary web page; Lewin/Hall-Lindzey texts and Arabic source unchecked
+con-forepleasure: kept-unverified: Freud 1905 fore-pleasure/end-pleasure confirmed via secondary pages (Geyskens article teaser); primary texts and Arabic source unchecked
+con-forgetting: kept-unverified: Ebbinghaus 1885/1913 and Anderson&Hulbert 2021 confirmed (Wikipedia, Cambridge repository); other claims, Baddeley and Arabic source unchecked; gaps added
+con-forced-choice-pattern: kept-unverified: EPPS design and Brown&Maydeu-Olivares 2011 citation confirmed (Wikipedia, Kent repository search; fetch-blocked); manual year uncertain, Anastasi and Arabic source unchecked

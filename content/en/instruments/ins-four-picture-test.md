@@ -20,18 +20,18 @@ related:
 - id: "ins-association-test", title: "Association Test", type: "أداة قياس"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The authorship and date were taken from general knowledge and not verified."
+- "Authorship and the 1930 date were confirmed from a dissertation abstract; use in Belgian and French-speaking practice and the picture details were not confirmed."
 - "The scoring system was not described in detail."
 - "Validity studies were not reviewed."
 ---
 
 # Four Picture Test
 
-The Four Picture Test is a projective technique in which the person is shown four pictures and asked to make up a story that uses all four. It is associated with the Dutch psychologist D. J. van Lennep, who developed it in the middle of the twentieth century. It is listed in Arabic psychology dictionaries among picture-based projective tests.
+The Four Picture Test is a projective technique in which the person is shown four pictures and asked to make up a story that uses all four. It is associated with the Dutch psychologist D. J. van Lennep, who developed it in 1930. It is listed in Arabic psychology dictionaries among picture-based projective tests.
 
 ## Origin
 
-The test was described by van Lennep in the Netherlands and has been used in European psychology, especially in Dutch, Belgian and French-speaking practice. The dates and the number of editions were not verified for this page.
+The test was described by van Lennep in the Netherlands and has been used in European psychology, especially in Dutch, Belgian and French-speaking practice. The 1930 date and van Lennep's authorship are given in a doctoral dissertation on the test; the number of editions and the geographic spread of its use were not verified.
 
 ## Procedure
 

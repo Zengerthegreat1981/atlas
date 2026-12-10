@@ -16,8 +16,8 @@ related:
 - id: "dis-dacnomania", title: "Dacnomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-aboulomania", title: "Aboulomania", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attribution to Legrand du Saulle and the date were not confirmed."
-- "No source page was opened."
+- "The 1875 book by Legrand du Saulle was confirmed through catalogue and encyclopedia entries; the book text itself was not read."
+- "The textbook and dictionary entries listed in Sources were not opened, and the clinical description was not checked against them."
 ---
 
 # Folie du Doute
@@ -26,7 +26,7 @@ Folie du doute, French for madness of doubt, is a historical name for a form of 
 
 ## Origins
 
-French psychiatrists of the nineteenth century described persons driven by doubt and by a fear of touching things, and the phrase is commonly connected with the work of Legrand du Saulle in the 1870s. This attribution is common in the literature but was not verified here, and the exact title and date should be checked before citation.
+French psychiatrists of the nineteenth century described persons driven by doubt and by a fear of touching things, and the phrase is commonly connected with the work of Henri Legrand du Saulle, who published La folie du doute (avec délire du toucher) in Paris in 1875. A later article by Kovalevsky in the Journal of Mental Science (1887) also credits him with describing the condition.
 
 ## Clinical Features
 

@@ -20,11 +20,11 @@ gaps:
 
 # Focus on and Venting of Emotions
 
-Focus on and venting of emotions is a way of coping with stress in which a person pays attention to their distress and expresses it openly. It is one of the scales in the COPE inventory, a questionnaire that measures how people deal with stressful situations, and it is classified with emotion-focused coping.
+Focus on and venting of emotions is a way of coping with stress in which a person pays attention to their distress and expresses it openly. It is one of the scales in the COPE inventory, a questionnaire that measures how people deal with stressful situations, and it is often discussed alongside emotion-focused coping, though the authors treated it as a response that may be less useful.
 
 ## Origins
 
-Charles Carver, Michael Scheier, and Jagdish Weintraub published the COPE inventory in 1989, building on stress and coping theory by Richard Lazarus and Susan Folkman. It includes fifteen scales, among them active coping, planning, seeking social support, denial, acceptance, and focus on and venting of emotions. A later brief version shortened the scales.
+Charles Carver, Michael Scheier, and Jagdish Weintraub published the COPE inventory in 1989, building on stress and coping theory by Richard Lazarus and Susan Folkman. The 1989 paper reported thirteen scales, and the full version later available from Carver's site lists fifteen, among them active coping, planning, seeking social support, denial, acceptance, and focus on and venting of emotions. A later brief version shortened the scales.
 
 ## Core Idea
 

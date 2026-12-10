@@ -14,6 +14,7 @@ related:
 - id: "con-basic-object-cathexis", title: "Basic Object Cathexis", type: "مفهوم"
 gaps:
 - "Details of Freud's later revisions of the idea were not checked."
+- "Only secondary pages were read to confirm the fore-pleasure and end-pleasure distinction in the 1905 Three Essays and its role in Jokes; the primary texts and Laplanche and Pontalis were not opened."
 ---
 
 # Forepleasure

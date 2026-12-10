@@ -41,5 +41,5 @@ Typical advice for mild cases includes regular meal times, repeated calm exposur
 ## Sources
 
 - American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). Washington, DC: APA.
-- Kerzner, B., et al. (2015). A practical approach to classification and treatment of feeding difficulties in children. Pediatrics, 135(2), 344-353.
+- Kerzner, B., et al. (2015). A practical approach to classifying and managing feeding difficulties. Pediatrics, 135(2), 344-353.
 - Term source in the Atlas book collection: مشكلات الطفولة والمراهقة - اسسها الفسيولوجية والنفسية, p. 418.
