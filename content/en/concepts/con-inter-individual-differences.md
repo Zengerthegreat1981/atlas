@@ -13,7 +13,7 @@ related:
 - id: "con-individual-differences", title: "Individual Differences", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Cronbach (1957), Molenaar (2004) and Anastasi and Urbina (1997) references were confirmed from bibliographic records; the descriptive statements on reliability, ergodicity and heritability were not checked against the sources, and the Arabic source-book entry was not confirmed."
 ---
 
 # Inter-Individual Differences

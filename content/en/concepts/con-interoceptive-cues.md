@@ -14,7 +14,7 @@ related:
 - id: "con-anxiety-neurocircuitry", title: "Anxiety Neurocircuitry", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Clark (1986), Craig (2002) and Barlow and Craske (2007, 4th ed.) references were confirmed from bibliographic records and a catalogue listing, and the use of interoceptive exposure in Barlow and Craske's panic treatment was supported; the meta-analysis statement, the example exercises and the Arabic source-book entry were not confirmed."
 ---
 
 # Interoceptive Cues

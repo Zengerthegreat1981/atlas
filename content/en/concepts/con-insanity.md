@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-insanity-defense-mnaghten", title: "The Insanity Defense and the M'Naghten Rule", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed: insanity is a legal rather than clinical category, and the M'Naghten rules date from the 1843 case in England."
+- "The ICD/DSM statement, the historical claims, the book citations and the Arabic source page cited (p. 130) were not checked."
 ---
 
 # Insanity

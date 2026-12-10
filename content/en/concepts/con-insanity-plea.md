@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-insanity-defense-mnaghten", title: "The Insanity Defense and the M'Naghten Rule", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from Scientific American and search excerpts: the plea is rare, succeeds in a minority of cases, and acquittees are usually hospitalised for years; some US states use guilty-but-mentally-ill verdicts and a few disallow the defence."
+- "Malingering checks, the book citations and the Arabic source page cited (p. 867) were not checked."
 ---
 
 # Insanity Plea

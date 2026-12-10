@@ -14,7 +14,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-attribute-learning", title: "Attribute Learning", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from a university guide: Gagné proposed the nine events in 1965 and the list matches the page."
+- "The information-processing background, the criticism section, the book citations and the Arabic source page cited (p. 320) were not checked."
 ---
 
 # Instructional Events
@@ -23,7 +24,7 @@ Instructional events are the planned external steps of a lesson that support the
 
 ## Origins
 
-Gagné developed the sequence in the 1960s and 1970s, drawing on information-processing theories of learning. He argued that learning involves internal stages such as attention, encoding, storage and retrieval, and that instruction should be arranged to support each of them. The events appear in his book The Conditions of Learning and in later work with Briggs and Wager.
+Gagné proposed the sequence in 1965, and it is usually linked to information-processing theories of learning. He argued that learning involves internal stages such as attention, encoding, storage and retrieval, and that instruction should be arranged to support each of them. The events appear in his book The Conditions of Learning and in later work with Briggs and Wager.
 
 ## The Nine Events
 

@@ -15,7 +15,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Ryan and Deci (2000) reference and the Laplanche and Pontalis (1973) publication details were confirmed from public records, and the APA Dictionary definition of internalization was opened; the Vygotsky edition, the internalization entry of Laplanche and Pontalis, the attributions to Klein, Winnicott and Freud, and the Arabic source-book entry were not confirmed."
 ---
 
 # Internalization

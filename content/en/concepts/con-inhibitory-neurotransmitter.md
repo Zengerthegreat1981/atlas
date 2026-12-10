@@ -13,7 +13,8 @@ related:
 - id: "con-excitatory-neurotransmitter", title: "Excitatory Neurotransmitter", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from Kenhub and search excerpts: GABA and glycine as main inhibitory transmitters, GABA-A and glycine receptors as chloride channels, GABA-B acting through potassium channels, and receptor-dependent effects of dopamine."
+- "The clinical and research statements, the textbook citations and the Arabic source page cited (p. 26) were not checked."
 ---
 
 # Inhibitory Neurotransmitter

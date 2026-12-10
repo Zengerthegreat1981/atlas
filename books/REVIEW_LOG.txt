@@ -934,3 +934,23 @@ dis-induced-delusional-disorder: kept-unverified: searched and opened public pag
 con-inductive-ability: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
 con-inductive-thinking-teaching-model: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
 con-idiosyncratic-unconscious: kept-unverified: Jung personal unconscious (APA Dict/Wikipedia), Jung 1969, Ellenberger 1970, and Freud 1915 confirmed; exact English phrase unconfirmed as standard term and Arabic source unchecked
+con-instrumental-motive: kept-unverified: refs confirmed via Crossref/search; Arabic source-book citation uncheckable
+con-intellect: kept-unverified: DeYoung 2007 ref and intellect/openness confirmed (Crossref, Wikipedia, APA Dictionary); Arabic source-book citation uncheckable
+con-intellectual-narcissism: kept-unverified: Raskin&Hall 1979 and Miller 2017 refs confirmed via Crossref; Arabic scale/domain not found online, Arabic source-book citation uncheckable
+con-intellectual-style: kept-unverified: Pashler 2008, Sternberg 1997, Zhang&Sternberg 2006 refs confirmed; model details and Arabic source-book citation unchecked
+con-ingenuity-character-strength: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-inhibitory-neurotransmitter: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-innovative-creativity: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-insanity: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-insanity-plea: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-insight-problems: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-insightful-thinking: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-instinct-derivative: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-instructional-events: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-instrumental-learning: kept-unverified: Arabic source-book citation unverifiable; web-checked core claims, fixed minor wording
+con-intelligence-quotient: kept-unverified: Flynn 1987 and core IQ facts confirmed (Crossref, Wikipedia); Wechsler/Terman publishers and Arabic source-book citation unconfirmed
+con-inter-individual-differences: kept-unverified: Cronbach 1957, Molenaar 2004, Anastasi&Urbina 1997 refs confirmed; Arabic source-book citation uncheckable
+con-interest-maturity: kept-unverified: Low 2005, Super 1957, Strong 1943 refs confirmed; scale in Arabic book and its citation uncheckable
+con-internalization: kept-unverified: Ryan&Deci 2000, Laplanche&Pontalis details, APA definition confirmed; Vygotsky edition and Arabic source-book citation unchecked
+con-interoceptive-cues: kept-unverified: Clark 1986, Craig 2002, Barlow&Craske 2007 refs confirmed; meta-analysis claim and Arabic source-book citation unchecked
+con-interpersonal-anxiety: corrected: editor order of Current Psychotherapies 10th ed fixed (Wedding & Corsini); Sullivan self-system and DSM/ICD confirmed; Clark&Wells and Arabic source-book citation unconfirmed, badge kept

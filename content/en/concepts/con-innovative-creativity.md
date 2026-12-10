@@ -14,8 +14,8 @@ related:
 - id: "con-expressive-creativity", title: "Expressive Creativity", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "The attribution to Taylor's levels is a general-knowledge match and the source book's own definition is unconfirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from secondary summaries of Taylor (1959, Hastings House): five levels (expressive, productive, inventive, innovative, and a top level named emergentive in some sources and imaginative in others); the innovative level is improvement through modification."
+- "Taylor's original text, the other citations and the source book's own definition (Arabic, p. 145) were not checked."
 ---
 
 # Innovative Creativity
@@ -24,15 +24,15 @@ Innovative creativity is a term used in the Arabic literature on physiological p
 
 ## Background
 
-Taylor proposed in the 1950s and 1960s that creativity occurs at several levels, which are commonly listed as expressive, productive, inventive, innovative and emergentive. They run from spontaneous, unskilled expression at the first level to the formulation of entirely new principles at the last. This scheme has been repeated in many textbooks, including Arabic ones.
+Taylor proposed in 1959 that creativity occurs at several levels, which are commonly listed as expressive, productive, inventive, innovative and emergentive. They run from spontaneous, unskilled expression at the first level to the formulation of entirely new principles at the last. This scheme has been repeated in many textbooks, including Arabic ones.
 
 ## Meaning
 
-At the innovative level, a person grasps the principles of an existing field well enough to alter them, so that a known product, tool or method is improved or applied in a new way. Examples include refining a technique or adapting a method from one domain to another. It lies between inventing a new device and merely combining existing parts.
+At the innovative level, a person grasps the principles of an existing field well enough to alter them, so that a known product, tool or method is improved or applied in a new way. Examples include refining a technique or adapting a method from one domain to another. In Taylor's order it follows the inventive level and precedes the emergentive level.
 
 ## Relation to Other Levels
 
-The inventive level involves discovering new relations among existing elements, and the emergentive level involves a new principle or assumption that transforms the field. The innovative level is therefore described as less radical than the emergentive but more demanding than expressive or technical production.
+The inventive level involves ingenuity with materials, methods and techniques, and the emergentive level involves a new principle or assumption that transforms the field. The innovative level is therefore described as less radical than the emergentive but more demanding than expressive or technical production.
 
 ## Use
 

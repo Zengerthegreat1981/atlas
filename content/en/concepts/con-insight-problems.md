@@ -13,7 +13,8 @@ related:
 - id: "con-four-faces-of-insight", title: "Four Faces of Insight", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from a PMC article: insight problems versus step-by-step problems, impasse and restructuring, and the special-process versus business-as-usual views; the nine-dot and candle problems were confirmed only as standard examples in search excerpts."
+- "The citations, the neuroimaging and incubation statements and the Arabic source page cited (p. 744) were not checked."
 ---
 
 # Insight Problems

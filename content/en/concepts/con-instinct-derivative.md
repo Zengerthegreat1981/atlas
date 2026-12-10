@@ -15,7 +15,8 @@ related:
 - id: "con-aim-inhibited-instinct", title: "Aim-Inhibited Instinct", type: "مفهوم"
 - id: "con-destructive-instinct", title: "Destructive Instinct", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from Encyclopedia.com: Freud's 1915 essay on the vicissitudes of drives (reversal, turning against the self); repression and sublimation were confirmed in search excerpts. The term derivative itself was not found in an opened source."
+- "The citations and the Arabic source page cited (p. 719) were not checked."
 ---
 
 # Instinct Derivative

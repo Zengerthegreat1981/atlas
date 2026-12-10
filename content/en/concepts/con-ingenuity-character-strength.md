@@ -14,8 +14,8 @@ related:
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "The exact place of ingenuity in the source's list of strengths was not checked."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Opened the VIA Institute page (24 strengths including creativity) and the Authentic Happiness site (creative ideas are original and useful); the originality/ingenuity label and the wisdom-and-knowledge grouping were seen only in search excerpts."
+- "The book citations, the 2005 article and the Arabic source page cited (p. 297) were not checked."
 ---
 
 # Ingenuity (Character Strength)
@@ -28,7 +28,7 @@ Seligman and Christopher Peterson developed the Values in Action classification 
 
 ## Meaning
 
-Ingenuity stresses practical cleverness, the ability to find a workable solution with limited resources, as distinct from artistic or purely novel production. The strength overlaps with creative problem solving and with the idea that creative output must be both new and useful.
+In the VIA definition, creativity means thinking of novel and productive ways to do things, including artistic achievement but not limited to it. Ingenuity is one of its labels, and the strength overlaps with creative problem solving and with the idea that creative output must be both new and useful.
 
 ## Measurement
 

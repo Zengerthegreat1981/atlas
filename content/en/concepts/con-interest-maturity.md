@@ -14,7 +14,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "The specific interest-maturity scale described in the Arabic measurement book was not confirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Low et al. (2005), Super (1957) and Strong (1943) references were confirmed from bibliographic records (Harper imprint and publication details of Super as New York: Harper); the stage descriptions, the claims on rank-order stability and the Arabic source-book entry were not checked."
 ---
 
 # Interest Maturity

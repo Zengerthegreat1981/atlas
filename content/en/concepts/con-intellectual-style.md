@@ -15,7 +15,7 @@ related:
 - id: "con-individual-differences", title: "Individual Differences", type: "مفهوم"
 gaps:
 - "The source book was not opened, so which model it uses for intellectual style is unconfirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Pashler et al. (2008), Sternberg (1997) and Zhang and Sternberg (2006) references were confirmed from bibliographic records and catalogue listings; the descriptions of the models (Witkin, Pask, the Thinking Styles Inventory) were not checked against the sources."
 ---
 
 # Intellectual Style

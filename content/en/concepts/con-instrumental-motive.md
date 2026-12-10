@@ -13,7 +13,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-health-motivation", title: "Health Motivation", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Deci and Ryan (2000) and Lepper, Greene and Nisbett (1973) references were checked against bibliographic records, and the Gardner and Lambert (1972) book details against secondary sources; the Arabic source-book entry and the page's descriptive claims were not checked against the books themselves."
 ---
 
 # Instrumental Motive

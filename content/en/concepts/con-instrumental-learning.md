@@ -15,7 +15,8 @@ related:
 - id: "con-social-learning", title: "Social Learning Theory (Miller-Dollard)", type: "مفهوم"
 - id: "con-feedback-in-learning", title: "Feedback in Learning", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from Simply Psychology: Thorndike's puzzle-box work (1898 dissertation, Animal Intelligence 1911), the law of effect, and its role as a basis for operant conditioning and Skinner's work."
+- "The Hilgard and Marquis usage, the applications and criticism, the book citations and the Arabic source page cited (p. 58) were not checked."
 ---
 
 # Instrumental Learning

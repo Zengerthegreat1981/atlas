@@ -14,7 +14,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
 - "The source book's own sense of the term, including whether it describes a state or a trait, was not checked."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Sullivan (1953) and Current Psychotherapies (10th ed., 2014) references and the self-system and DSM/ICD statements were confirmed from public sources, with the editor order of the latter corrected; the Clark and Wells (1995) chapter, Sullivan's account of anxiety passing from caregiver to infant, and the Arabic source-book entry were not confirmed."
 ---
 
 # Interpersonal Anxiety
@@ -45,5 +45,5 @@ The term is used differently in different books. Cultural norms affect which soc
 
 - Sullivan, H. S. (1953). The Interpersonal Theory of Psychiatry. W. W. Norton.
 - Clark, D. M., & Wells, A. (1995). A cognitive model of social phobia. In R. G. Heimberg et al. (Eds.), Social Phobia: Diagnosis, Assessment, and Treatment. Guilford Press.
-- Corsini, R. J., & Wedding, D. (Eds.) (2014). Current Psychotherapies (10th ed.). Cengage.
+- Wedding, D., & Corsini, R. J. (Eds.) (2014). Current Psychotherapies (10th ed.). Cengage.
 - Term source in the Atlas book collection: نظريات الارشاد و العلاج النفسي, p. 649.

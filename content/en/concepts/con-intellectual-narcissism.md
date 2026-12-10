@@ -15,7 +15,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
 - "The structure and domains of the cited Arabic scale were not checked, and intellectual narcissism may be local to that scale."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Raskin and Hall (1979) and Miller et al. (2017) references were confirmed from bibliographic records, and a search found no published Arabic narcissism scale with an intellectual-narcissism subscale; the DSM-5 entry, the claims about Arabic scale content and the Arabic source-book entry were not confirmed."
 ---
 
 # Intellectual Narcissism

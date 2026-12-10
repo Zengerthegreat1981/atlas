@@ -14,7 +14,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The DeYoung, Quilty and Peterson (2007) reference and the Intellect versus Openness distinction were confirmed from public sources, and the APA Dictionary definition of intellect was opened; the dictionary edition, the Cambridge Handbook edition, the classical-philosophy and Arabic aql passages and the Arabic source-book entry were not confirmed."
 ---
 
 # Intellect

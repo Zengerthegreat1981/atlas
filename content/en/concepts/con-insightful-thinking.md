@@ -14,7 +14,8 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Confirmed from Wikipedia: Gestalt origin of insight, Köhler's apes, aha moment, incubation and fixation; the box-stacking example was not stated there."
+- "The citations, the education and training statements and the Arabic source page cited (p. 12) were not checked."
 ---
 
 # Insightful Thinking

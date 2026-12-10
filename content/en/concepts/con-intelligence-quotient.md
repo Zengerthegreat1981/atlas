@@ -15,7 +15,7 @@ related:
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 - id: "con-index-scores", title: "Index Scores", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Flynn (1987) reference, the mean of 100 with a standard deviation of 15, the two-thirds band between 85 and 115, the Binet and Simon scale, and Terman's adoption of Stern's ratio were confirmed from public sources; the publishers of the Wechsler and Terman books, the specific link of the ratio to the 1916 revision, the 16-point older scales, and the Arabic source-book entry were not confirmed."
 ---
 
 # Intelligence Quotient
