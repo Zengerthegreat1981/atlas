@@ -16,6 +16,7 @@ related:
 gaps:
 - "The page reflects the ICD-10 usage; ICD-11 uses related but differently organised categories."
 - "The source file is a generic flashcard-style document."
+- "The core ICD-10 wording (damage to physical or mental health; not enough on social disapproval alone) was checked against online copies of the text; the duration requirement and the brief-intervention claims were not."
 ---
 
 # Harmful Use
@@ -24,7 +25,7 @@ Harmful use is a diagnostic term in the World Health Organization's ICD-10 for a
 
 ## Definition
 
-In ICD-10, harmful use is diagnosed when there is clear evidence that the substance use has caused physical or psychological harm, the nature of the harm can be identified, and the pattern has persisted for at least a month or occurred repeatedly in a year. It is not diagnosed if the person meets criteria for dependence syndrome or another substance-related disorder for the same substance. Disapproval by others or by society alone is not enough.
+In ICD-10, harmful use is diagnosed when there is clear evidence that the substance use has caused physical or psychological harm, the nature of the harm can be identified, and the pattern has persisted for at least a month or occurred repeatedly in a year (a duration requirement that appears in the research criteria rather than the clinical descriptions). Acute intoxication or a hangover alone is not enough evidence of harm. It is not diagnosed if the person meets criteria for dependence syndrome or another substance-related disorder for the same substance. Disapproval by others or by society alone is not enough.
 
 ## Comparison with Other Systems
 

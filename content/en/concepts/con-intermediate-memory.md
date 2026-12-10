@@ -40,7 +40,7 @@ Bedside tests include recalling three words after a few minutes, orientation to 
 
 ## Caution
 
-Authors use different labels and time boundaries, so the term should be read in context. The page in the Arabic source was not consulted, and the usage given here is the common clinical one.
+Public clinical guides mostly use a recent versus remote scheme, and some add a recent-past tier of weeks to months; the exact label intermediate memory was not found in them. Authors use different labels and time boundaries, so the term should be read in context. The page in the Arabic source was not consulted, and the usage given here is the common clinical one.
 
 ## Sources
 

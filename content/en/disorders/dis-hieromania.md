@@ -16,12 +16,12 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The origin and first use of the word were not confirmed."
-- "No source page was opened."
+- "A public search found no dictionary or journal entry defining this exact word; the meaning rests on the Arabic dictionary gloss and the Greek roots."
 ---
 
 # Hieromania
 
-Hieromania is an older term for religious mania, a state of excessive religious excitement, preoccupation or delusional belief. The word is formed from the Greek roots for sacred and madness. It is not an official diagnosis and appears chiefly in historical psychiatric dictionaries, including the Arabic dictionary that lists it as a religious mania.
+Hieromania is listed in an Arabic English-Arabic psychology dictionary as religious mania, meaning excessive religious excitement, preoccupation or delusional belief. The word appears to combine the Greek roots for sacred and madness. It is a non-standard, rare term: no authoritative definition or origin could be confirmed in public sources, and it is not an official diagnosis. Related historical labels such as religious mania and Plato's divine madness are documented, but this exact word is not.
 
 ## Meaning
 

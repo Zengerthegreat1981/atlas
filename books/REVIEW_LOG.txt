@@ -48,3 +48,13 @@ con-four-faces-of-insight: kept-unverified
 ins-general-activity-scale: corrected
 dis-grand-mal-epilepsy: verified
 dis-group-paranoia: kept-unverified
+con-harmful-use: corrected
+dis-hieromania: kept-unverified
+con-hypnonarcosis: kept-unverified
+con-inclusiveness-versus-exclusiveness: corrected
+dis-instinctual-anxiety: kept-unverified
+con-integrate-model: kept-unverified
+con-intermediate-memory: kept-unverified
+con-interrelation-diagnosis: kept-unverified
+con-invalidating-thoughts: kept-unverified
+con-invalidism: kept-unverified

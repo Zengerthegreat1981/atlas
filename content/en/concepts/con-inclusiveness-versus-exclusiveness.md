@@ -24,7 +24,7 @@ gaps:
 
 ## Possible Background
 
-Studies of concept formation and of cognitive style in the twentieth century described how people differ in category width, for example in the work on equivalence range and category width associated with the cognitive-styles tradition. In psychopathology, the term "overinclusion" refers to the inclusion of irrelevant or loosely related items in a category, described in some people with schizophrenia. Whether the Arabic phrase renders one of these terms or a different source was not checked.
+Studies of concept formation and of cognitive style in the twentieth century described how people differ in category width. The literature names equivalence range (Gardner, 1953), measured by how many or few groups a person uses when sorting objects, and category width (Pettigrew, 1958). In psychopathology, the term "overinclusion" (Cameron, 1951) refers to the inclusion of irrelevant or loosely related items in a category, described in some people with schizophrenia. The exact pair "inclusiveness versus exclusiveness" was not found in public sources, so it is most likely a label for this broad-versus-narrow category-width idea. Whether the Arabic phrase renders one of these terms or a different source was not checked.
 
 ## Core Idea
 
@@ -41,6 +41,7 @@ Because the origin and measurement are unclear, the contrast should be used desc
 ## Sources
 
 - Rosch, E. (1978). Principles of categorization. In E. Rosch & B. B. Lloyd (Eds.), Cognition and Categorization. Lawrence Erlbaum.
+- Pettigrew, T. F. (1958). The measurement and correlates of category width as a cognitive variable. Journal of Personality, 26(4), 532-544.
 - Gardner, R. W., & Schoen, R. A. (1962). Differentiation and abstraction in concept formation. Psychological Monographs, 76(41).
 - Eysenck, M. W., & Keane, M. T. (2020). Cognitive Psychology: A Student's Handbook (8th ed.). Psychology Press.
 - Term source in the Atlas book collection: علم النفس المعرفي - عدنان يوسف العتوم, p. 332.
