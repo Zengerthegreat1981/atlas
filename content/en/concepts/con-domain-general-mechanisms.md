@@ -13,8 +13,8 @@ related:
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "The source is an evolutionary psychology textbook covering several pages; the specific argument used there was not checked."
-- "Names of individual proponents on each side are not given because they were not confirmed."
+- "The Arabic evolutionary psychology textbook (pages 869-881) was not checked, so the argument it uses is unconfirmed."
+- "Buss, Evolutionary Psychology (6th ed., Routledge, 2019) was confirmed in publisher listings, but the chapter text on domain-general versus domain-specific mechanisms was not seen; the general framing matches Wikipedia's evolutionary psychology entry seen in search results. Names of individual proponents on each side are not given."
 ---
 
 # Domain-General Mechanisms

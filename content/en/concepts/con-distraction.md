@@ -13,7 +13,7 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 gaps:
-- "The source is an Arabic psychology terms glossary; its exact definition was not checked."
+- "The Eysenck and Keane (8th ed., 2020, Psychology Press) reference was confirmed on the publisher page, and the internal/external distractor distinction matches a Springer reference entry seen only in search results; the APA Dictionary entry text and the Arabic glossary citation were not checked."
 - "The page covers both the cognitive sense and the coping sense of the word without crediting an author."
 ---
 

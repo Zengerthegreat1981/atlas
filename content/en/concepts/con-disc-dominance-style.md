@@ -13,8 +13,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The source is a book explaining results of an Extended DISC leadership scale; the publisher's exact wording and norms were not checked."
-- "The history of DISC is described in general terms and not credited to a single author."
+- "The Arabic source (an Extended DISC leadership scale results book) was not checked, so the vendor's wording and norms are unconfirmed."
+- "Marston's 1928 book (Kegan Paul, Trench, Trubner) and the history of DISC were confirmed on Wikipedia; the details of Extended DISC and of the first assessments (dated to the 1940s or 1956 depending on the source) were not confirmed."
 ---
 
 # Dominance Style (DISC)
@@ -23,7 +23,7 @@ The dominance style is one of the four behavioral styles in DISC models, a famil
 
 ## Background
 
-DISC groups behavior into four styles according to whether a person is more outgoing or reserved and more task-focused or people-focused. Dominance sits in the outgoing, task-focused corner. The framework is used mainly in training, coaching and leadership development, and the questionnaires that report it are commercial instruments with differing items and scoring rules.
+The DISC model goes back to William Moulton Marston's 1928 book Emotions of Normal People, which described four behavior types; Marston himself did not build a test, and the first assessments came later. In Marston's account the dimensions concern whether a person sees the environment as favorable or unfavorable and whether they feel in control of it. Modern commercial DISC models usually present the four styles as combinations of being more outgoing or reserved and more task-focused or people-focused. Dominance sits in the outgoing, task-focused corner. The framework is used mainly in training, coaching and leadership development, and the questionnaires that report it are commercial instruments with differing items and scoring rules.
 
 ## Typical Description
 

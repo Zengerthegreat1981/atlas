@@ -13,8 +13,8 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 gaps:
-- "The source is an Arabic educational and psychological measurement textbook; its exact definition was not checked."
-- "The page reads the term as a form of content validity concerned with how the behavioral domain was selected; this reading is not confirmed."
+- "No public source using the exact term domain-selected validity was found; it is probably an Arabic textbook rendering of content-related validity and domain definition, and the Arabic source page was not checked."
+- "The general account of content validity (representation of a content domain, domain definition first, expert judgment) matches search summaries of SAGE entries, and the 2014 Standards (AERA, with APA and NCME) was confirmed by search; the table of specifications and content validity ratio details were not traced to a fetched page."
 ---
 
 # Domain-Selected Validity

@@ -13,8 +13,8 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "The source is a counseling and therapeutic process text; the stages of the model itself were not confirmed and are not listed here."
-- "The model is credited by name only, and the bibliographic details of the original work were not verified."
+- "The source is a counseling and therapeutic process text in Arabic; it was not checked, and the stages of the model were not found in public sources, so they are not listed here."
+- "A book by David N. Dixon and John A. Glover, Counseling: A Problem-Solving Approach (Wiley, New York, 1984), was confirmed in Open Library and a journal reference list; whether the model in the Arabic source derives from it was not confirmed."
 ---
 
 # Dixon and Glover Problem-Solving Model
@@ -40,5 +40,6 @@ Step models can look too tidy for complex problems that have no clear solution, 
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Dixon, D. N., & Glover, J. A. (1984). Counseling: A Problem-Solving Approach. Wiley.
 - D'Zurilla, T. J., & Nezu, A. M. (2007). Problem-Solving Therapy: A Positive Approach to Clinical Intervention (3rd ed.). Springer.
 - Term source in the Atlas book collection: العملية الارشادية والعلاجية محمد (2), p. 453.

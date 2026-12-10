@@ -13,7 +13,7 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 gaps:
-- "The attribution of the term to the French psychologist Henri Piéron was made from general knowledge and the date was not confirmed."
+- "Piéron (1881-1964) as founder and his 1963 book Examens et docimologie (Presses universitaires de France) were confirmed on Wikipedia; the early marker-variability studies described were not traced to individual publications."
 - "The source is an Arabic psychology dictionary; its entry was not checked."
 ---
 

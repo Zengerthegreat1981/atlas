@@ -13,8 +13,8 @@ related:
 - id: "con-convergers", title: "Convergers", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "The source is a cognitive psychology textbook; whether it relies on Kolb's learning style model or on divergent thinking research was not checked."
-- "The learning-style attribution to Kolb is made from general knowledge and was not verified."
+- "The Arabic cognitive psychology textbook was not checked, so which sense it uses is unconfirmed; the Kolb diverger style (concrete experience plus reflective observation) was confirmed from an EBSCO summary and the Kolb 1984 citation from an LSI manual."
+- "The career examples attributed to Kolb's materials and the criticism of the inventory were not traced to specific texts; Pashler et al. (2008) was confirmed by a Crossref record."
 ---
 
 # Divergers

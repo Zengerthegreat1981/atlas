@@ -20,9 +20,8 @@ related:
 - id: "con-grade-norms", title: "Grade Norms", type: "مفهوم"
 - id: "ins-achievement-tests", title: "Achievement Tests", type: "أداة قياس"
 gaps:
-- "Usage of the term varies between authors and was not compared across sources."
-- "Specific construction procedures and statistical methods were not reviewed."
-- "Equivalence with criterion-referenced testing was stated in general terms only."
+- "That domain-referenced test is another name for a criterion-referenced test, interpreted against a well-defined content domain, was confirmed in a SAGE encyclopedia entry on criterion-referenced testing."
+- "Anastasi and Urbina (7th ed., 1997) was confirmed on the publisher page and has a section on domain-referenced test interpretation; Linn and Gronlund (8th ed., 2000) and the Cohen and Swerdlik edition were not opened, and the construction details and the Arabic source page were not checked."
 ---
 
 # Domain-Referenced Test

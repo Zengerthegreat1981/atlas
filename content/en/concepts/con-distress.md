@@ -13,8 +13,8 @@ related:
 - id: "con-cox-mackay-model-of-stress", title: "Cox-Mackay Model Of Stress", type: "مفهوم"
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 gaps:
-- "The source is a physiological psychology reference; its exact usage was not checked."
-- "The coining of the contrasting term eustress is attributed to Hans Selye from general knowledge, and the date and work were not confirmed."
+- "The Arabic physiological psychology reference was not checked."
+- "Selye as coiner of eustress is supported by Wikipedia (which dates the coinage to 1975-76 and names his 1975 Journal of Human Stress article and the 1974 book Stress without Distress); the exact first use was not traced in a primary text, and The Stress of Life (rev. ed. 1976) was not opened."
 ---
 
 # Distress

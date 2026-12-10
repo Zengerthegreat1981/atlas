@@ -14,8 +14,8 @@ related:
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "The source is a self-help book on overcoming depression; the way it defines the mode was not checked."
-- "The attribution to mindfulness-based cognitive therapy is made from general knowledge and the original authors were not verified."
+- "The Arabic self-help book on overcoming depression was not checked, so its own definition of the mode is unconfirmed."
+- "The doing and being mode distinction in mindfulness-based cognitive therapy was confirmed on Wikipedia and in search summaries, and the Segal, Williams and Teasdale book (2002; 2nd ed., Guilford) on the publisher page; the attribution of the doing mode to Teasdale and Barnard's Interacting Cognitive Subsystems model is supported, but the claims about evidence for relapse prevention were not individually traced."
 ---
 
 # Doing Mode

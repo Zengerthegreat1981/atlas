@@ -617,3 +617,4 @@ con-drug-clearance: kept-unverified; core definition/half-life relation confirme
 ins-domain-referenced-test: kept-unverified (SAGE criterion-referenced entry fetched: synonym confirmed; Pearson page fetched for Anastasi & Urbina; Linn & Gronlund not opened; Arabic source unchecked; National Academies fetch blocked)
 con-down-regulation: kept-unverified; receptor down-regulation definition confirmed (Wikipedia fetched; PMC/psychiatrist.com fetches blocked), antidepressant-delay claim via search summaries only; Arabic source unchecked
 con-domain-selected-validity: kept-unverified (term not found in public literature; SAGE content validity page fetched (paywalled, intro only); Standards 2014 via search; Arabic source unchecked)
+con-disc-dominance-style: corrected (Wikipedia DISC fetched: Marston 1928 confirmed; clarified original dimensions vs modern outgoing/task axes; Arabic source unchecked, keeps badge)
