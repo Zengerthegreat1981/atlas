@@ -14,7 +14,9 @@ related:
 - id: "thk-heidegger", title: "Martin Heidegger", type: "مفكر"
 - id: "sch-existential-therapy", title: "Existential Psychotherapy", type: "مدرسة"
 - id: "thk-may", title: "Rollo May", type: "مفكر"
-gaps: []
+gaps:
+- "Yalom, Existential Psychotherapy (Basic Books, 1980) and May, Angel and Ellenberger, Existence (Basic Books, 1958) were confirmed as real; the Heidegger link to existential psychotherapy was confirmed in public scholarship, while the attributions to Kierkegaard, Nietzsche, Binswanger and May were not individually checked."
+- "The Arabic source-book page was not checked."
 ---
 
 # Authentic Being
@@ -41,5 +43,5 @@ Critics find the concept vague and difficult to test empirically, and some argue
 
 - Heidegger, M. Being and Time. Blackwell.
 - Yalom, I. D. Existential Psychotherapy. Basic Books.
-- May, R. (Ed.). Existence: A New Dimension in Psychiatry and Psychology. Basic Books.
+- May, R., Angel, E., & Ellenberger, H. F. (Eds.). (1958). Existence: A New Dimension in Psychiatry and Psychology. Basic Books.
 - Term source in the Atlas book collection: مدخل إلى العلاج النفسي الوجودي, p. 143.

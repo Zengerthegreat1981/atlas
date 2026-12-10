@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
-gaps: []
+gaps:
+- "Moore, An Introduction to the Psychology of Hearing (6th ed., Brill, 2013) was confirmed; Goldstein, Sensation and Perception was not found in the search."
+- "The physiological description is standard textbook content not traced to a specific page, and the Arabic source-book page was not checked."
 ---
 
 # Auditory Perception

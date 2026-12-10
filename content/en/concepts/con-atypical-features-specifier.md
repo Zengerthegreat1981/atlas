@@ -11,7 +11,9 @@ crumb: "Psychiatry ← Concepts ← Atypical Features Specifier"
 edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "The DSM-5 criteria summary (mood reactivity plus two accessory features, not with melancholic or catatonic features) was confirmed against public summaries; the exact DSM wording was not read."
+- "The historical origin of the specifier and the treatment statements were not traced to a source, and the Arabic edition page was not checked."
 ---
 
 # Atypical Features Specifier

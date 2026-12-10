@@ -23,6 +23,7 @@ related:
 gaps:
 - "The scale title appears to cover more than one published measure; a specific instrument was not identified."
 - "Items, authorship and psychometrics were not confirmed."
+- "Fischer and Turner (1970, J Consult Clin Psychol 35(1), 79-90) was confirmed as the real source of the related ATSPPH scale (29 items; 10-item short form by Fischer and Farina, 1995), but it is not confirmed as the scale named here."
 - "The structural-equation study cited in the source book was not read."
 ---
 

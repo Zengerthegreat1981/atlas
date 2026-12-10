@@ -16,7 +16,7 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
 - "The relation of this older label to modern syndrome names was not checked in a source page."
-- "The origin of the term was not traced."
+- "Public sources confirm that auditory aphasia was used historically as a near-synonym of word deafness and sensory aphasia, with Kussmaul and Wernicke disputing their relation; who first introduced the exact term was not traced."
 ---
 
 # Auditory Aphasia

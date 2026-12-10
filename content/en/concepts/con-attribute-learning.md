@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-attitude-learning", title: "Attitude Learning", type: "مفهوم"
-gaps: []
+gaps:
+- "Bruner, Goodnow and Austin (1956, Wiley) and Rosch (1975, J Exp Psychol Gen 104(3), 192-233) were confirmed as real; the Wiley publisher and year of the former are from the standard citation."
+- "The Arabic source-book page citation could not be checked, so the use of the term attribute learning there is unconfirmed."
 ---
 
 # Attribute Learning

@@ -11,7 +11,8 @@ crumb: "Psychiatry ← Concepts ← Autogynephilia"
 edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "Blanchard (1989), J Nerv Ment Dis 177(10), 616-623, and the DSM-5 transvestic disorder specifier were confirmed in public sources; the exact DSM wording and the Arabic edition page were not read."
 ---
 
 # Autogynephilia

@@ -15,7 +15,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "The ICD-10 wording and DSM-5-TR equivalents were recalled from general knowledge and not verified in a source page."
+- "ICD-10 F50.3 (some but not all features of bulimia nervosa) and the DSM-5-TR example of bulimia nervosa of low frequency and/or limited duration were confirmed in public pages; the ICD-11 statement and the Arabic source-book page were not checked."
 ---
 
 # Atypical Bulimia Nervosa

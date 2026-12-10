@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Authoritarian Leadership"
 edges: []
 related:
 - id: "con-leadership", title: "Leadership", type: "مفهوم"
-gaps: []
+gaps:
+- "The Lewin, Lippitt and White (1939) study and its citation (J Soc Psychol 10(2), 271-299) were confirmed; the Northouse coverage of the three styles was not confirmed."
+- "The Arabic dictionary entry (called dictatorial leadership) was not checked."
 ---
 
 # Authoritarian Leadership

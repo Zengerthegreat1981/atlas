@@ -15,7 +15,7 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 gaps:
-- "Subtype boundaries were not verified against a source page."
+- "Causes (usually bilateral temporal lesions, most often stroke) and the word-deafness distinction from Wernicke aphasia were confirmed in public reviews; subtype boundaries remain debated."
 - "Prevalence was not checked."
 ---
 
