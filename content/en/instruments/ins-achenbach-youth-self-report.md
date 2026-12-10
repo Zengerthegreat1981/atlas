@@ -9,7 +9,7 @@ en: "Achenbach Youth Self-Report"
 crumb: "Psychology ← Instruments ← Achenbach Youth Self-Report"
 active_end: "مستمر"
 part: "psychology"
-items_count: "Not confirmed; a multi-item self-report form with problem and competence sections"
+items_count: "112 problem items plus competence items (per public descriptions of the 11-18 form)"
 target_population: "Adolescents who rate their own emotional and behavioral problems (commonly described as ages 11 to 18)"
 reliability: "Not confirmed; published manuals report reliability figures that were not reviewed"
 validity_note: "Part of the Achenbach System of Empirically Based Assessment, which pairs self-, parent- and teacher-report forms; evidence not reviewed here"
@@ -21,7 +21,7 @@ related:
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 - id: "con-observation", title: "Observation", type: "مفهوم"
 gaps:
-- "The exact number of items, age range and current edition were not confirmed."
+- "The current edition was not confirmed; the 112 problem items and the age range of 11 to 18 match public descriptions."
 - "Reliability and validity coefficients were not looked up."
 - "The Arabic adaptation referred to in the source book was not identified."
 ---
@@ -32,7 +32,7 @@ The Achenbach Youth Self-Report is a questionnaire in which adolescents describe
 
 ## Structure and Content
 
-The form asks the young person to rate how true a list of statements has been for them over a recent period, using a three-point response format. The statements describe feelings, thoughts and behaviors, and responses are grouped into scales that are usually described as covering internalizing problems (such as anxiety, withdrawal and somatic complaints) and externalizing problems (such as rule-breaking and aggressive behavior), together with a total problem score. Some versions also include a section on activities, social relations and school functioning. The exact scale names and item counts vary between editions and were not checked for this entry.
+The form asks the young person to rate how true a list of statements has been for them over a recent period, using a three-point response format (not true, somewhat or sometimes true, very true or often true; scored 0 to 2). The statements describe feelings, thoughts and behaviors, and responses are grouped into scales that are usually described as covering internalizing problems (such as anxiety, withdrawal and somatic complaints) and externalizing problems (such as rule-breaking and aggressive behavior), together with a total problem score. Some versions also include a section on activities, social relations and school functioning. The 11-18 form is described publicly as having 112 problem items and a separate competence section; scale names vary between editions and were not checked for this entry.
 
 ## Psychometric Properties and Use
 

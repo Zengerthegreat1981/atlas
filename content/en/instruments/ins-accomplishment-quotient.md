@@ -21,7 +21,7 @@ related:
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 gaps:
-- "The originator of the term was not verified."
+- "Franzen's early-1920s usage was confirmed, but whether he first coined the term was not established."
 - "Formula conventions differ between older texts and were not compared."
 - "Relation to the existing concept entry was not reconciled."
 ---
@@ -36,7 +36,7 @@ Educational age is the level of school achievement shown by a test, and mental a
 
 ## History
 
-The ratio belongs to the period of age-scale testing associated with Binet and Terman, when quotient scores were used for intelligence and for achievement. Related concepts such as the achievement ratio and the educational quotient were also described. The specific originator of the accomplishment quotient was not verified here, and so no attribution is made.
+The ratio belongs to the period of age-scale testing associated with Binet and Terman, when quotient scores were used for intelligence and for achievement. Related concepts such as the achievement ratio and the educational quotient were also described. In Franzen's 1922 monograph The Accomplishment Ratio, the name accomplishment quotient was an earlier label for a subject ratio, a subject age divided by mental age, and Franzen later averaged such ratios into an accomplishment ratio; he presents these terms as his own. Texts differ on the exact formula, and the educational age over mental age form given above is the common textbook version.
 
 ## Limits
 
@@ -54,5 +54,6 @@ An unexpectedly low quotient prompts consideration of causes such as learning di
 
 - Terman, L. M. (1916). The Measurement of Intelligence. Houghton Mifflin.
 - Anastasi, A., & Urbina, S. (1997). Psychological Testing (7th ed.). Prentice Hall.
+- Franzen, R. H. (1922). The Accomplishment Ratio. Project Gutenberg eBook 76891.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 12.

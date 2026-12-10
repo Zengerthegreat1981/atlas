@@ -31,11 +31,11 @@ The Acceptance of Self and Others Scale is a self-report questionnaire associate
 
 ## Background
 
-Interest in self-acceptance and acceptance of others grew in the 1950s with humanistic and client-centered psychology, which linked these attitudes to psychological adjustment. Fey published work in this period on acceptance of self and others, including a study of its relation to acceptance by others. The exact date of the scale's construction and its first publication were not verified.
+Interest in self-acceptance and acceptance of others grew in the 1950s with humanistic and client-centered psychology, which linked these attitudes to psychological adjustment. Fey published work in this period on acceptance of self and others, including a study of its relation to acceptance by others. Public test listings describe the scale as Fey's 1955 Acceptance of Others Scale, with a short Acceptability to Others section, used to study self-acceptance, acceptance of others and feeling accepted by others. The date of construction was not verified beyond that publication.
 
 ## Structure
 
-The instrument is generally described as a two-part questionnaire, with one set of statements about the self and another about other people, answered on a rating format. Item numbers, wording and scoring details were not confirmed in this entry. Arabic sources call it Fey's scale and include a version adapted for Arabic-speaking samples.
+The instrument is generally described as a questionnaire on acceptance of others, with a related section on feeling acceptable to others and a self-acceptance measure used alongside it, answered on a rating format; how these parts are packaged differs between descriptions. Item numbers, wording and scoring details were not confirmed in this entry. Arabic sources call it Fey's scale and include a version adapted for Arabic-speaking samples.
 
 ## Psychometric Properties
 
