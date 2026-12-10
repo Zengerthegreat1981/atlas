@@ -16,6 +16,7 @@ related:
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 gaps:
 - "The specific passage in the source book was not examined"
+- "Only the Charles, Gafni and Whelan (1997) reference was confirmed (bibliographic record and abstract); the Taylor and Ogden textbook entries and the general claims were not checked against opened pages."
 ---
 
 # Patient-Provider Relationship

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-half-life", title: "Half-Life", type: "مفهوم"
 gaps:
-- "The source reference page was not examined"
+- "The definition, the competitive-antagonist behaviour and the buprenorphine, aripiprazole and buspirone examples were confirmed from open pages; varenicline, brexpiprazole, the withdrawal-timing point and the textbook editions were not opened"
+- "The Arabic source reference page was not examined"
 - "examples of drugs are chosen from widely cited cases"
 ---
 

@@ -15,7 +15,7 @@ related:
 - id: "con-delusion-of-control", title: "Delusion of Control", type: "مفهوم"
 - id: "con-positive-negative-symptoms", title: "Positive & Negative Symptoms", type: "مفهوم"
 gaps:
-- "The source booklet was not examined"
+- "The list of Schneider first-rank symptoms and the questioning of their specificity were confirmed from a Wikipedia page and search results; Frith 1992, the Kaplan and Sadock edition, the explanations and management sections, and the Arabic source booklet were not examined"
 - "prevalence figures are not given"
 ---
 

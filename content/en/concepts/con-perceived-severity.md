@@ -16,6 +16,7 @@ related:
 - id: "con-coping-appraisal", title: "Coping Appraisal", type: "مفهوم"
 gaps:
 - "Source book's exact wording was not examined"
+- "Confirmed from the SAGE record (Rosenstock 1974 citation and DOI) and an encyclopedia page on the health belief model (1950s origin, constructs, criticisms); the Glanz and Taylor textbook entries and the Arabic source page were not checked."
 ---
 
 # Perceived Severity

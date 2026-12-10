@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-parental-domination", title: "Parental Domination", type: "مفهوم"
 gaps:
-- "The source file was not examined"
+- "Baumrind 1966 and the Maccoby and Martin 1983 chapter were confirmed through search results; the Adler 1956 volume was confirmed only through secondary summaries"
+- "The Arabic source file was not examined"
 - "no quantitative findings are given"
 ---
 

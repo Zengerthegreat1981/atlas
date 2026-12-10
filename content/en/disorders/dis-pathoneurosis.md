@@ -18,7 +18,7 @@ related:
 gaps:
 - "The origin of the term and its first use were not traced."
 - "Its meaning is taken from dictionary glosses, including the Arabic source, and was not verified in other sources."
-- "No source page was opened."
+- "Ferenczi's chapter 'Disease- or Patho-Neuroses' (Taylor & Francis listing) was seen, but only its title and a search-summary description, which matches the illness-related sense; the full text and the Arabic source page were not checked."
 ---
 
 # Pathoneurosis

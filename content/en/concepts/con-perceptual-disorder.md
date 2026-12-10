@@ -16,6 +16,7 @@ related:
 gaps:
 - "The usage in the source book was not examined"
 - "No single established definition was confirmed"
+- "A publisher page for Sims' Symptoms in the Mind lists a chapter on the pathology of perception, but its text and the DSM and APA Dictionary entries were not opened, so the groupings above were not confirmed."
 ---
 
 # Perceptual Disorder

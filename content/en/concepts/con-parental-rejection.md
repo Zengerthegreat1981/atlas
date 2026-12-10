@@ -14,7 +14,7 @@ related:
 - id: "con-parental-domination", title: "Parental Domination", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "The source dictionary entry was not examined"
+- "Khaleque and Rohner 2012 and the four expressions of rejection were confirmed through search results; the Rohner and Khaleque handbook edition and the Arabic dictionary entry were not examined"
 - "effect sizes are not given"
 ---
 

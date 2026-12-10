@@ -16,6 +16,7 @@ related:
 - id: "con-health-promotion", title: "Health Promotion", type: "مفهوم"
 gaps:
 - "Source book's exact wording was not examined"
+- "Confirmed from the SAGE record (Rosenstock 1974 citation and DOI) and an encyclopedia page on the health belief model (1950s origin, constructs, criticisms); the Glanz and Taylor textbook entries and the Arabic source page were not checked."
 ---
 
 # Perceived Barriers
@@ -24,7 +25,7 @@ Perceived barriers are the obstacles a person believes stand in the way of takin
 
 ## Origins
 
-The health belief model took shape in the 1950s among social psychologists working in the United States Public Health Service, who wanted to understand why people did not take part in programmes such as tuberculosis screening. Irwin Rosenstock's historical account describes how the model developed from that practical question and from earlier learning and decision theories. Perceived barriers were later described as often the single strongest predictor of behaviour among the model's components, a claim associated with reviews of the early research.
+The health belief model took shape in the 1950s among social psychologists working in the United States Public Health Service, who wanted to understand why people did not take part in programmes such as tuberculosis screening. Irwin Rosenstock's historical account describes how the model developed from that practical question and from earlier learning and decision theories. Reviews of the research later reported that perceived barriers and perceived benefits tend to predict behaviour better than perceived susceptibility and severity do.
 
 ## Core Idea
 

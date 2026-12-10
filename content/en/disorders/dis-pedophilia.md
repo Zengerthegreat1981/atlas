@@ -15,9 +15,9 @@ related:
 - id: "dis-heterosexual-pedophilia", title: "Heterosexual Pedophilia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-homosexual-pedophilia", title: "Homosexual Pedophilia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The DSM-5-TR criteria were summarized from general knowledge and not checked against the text."
+- "The DSM-5-TR criteria (six months, age 16 and five years older, age 13 or younger, specifiers) match the MSD Manual summary but were not checked against the DSM-5-TR text."
 - "Prevalence and causal accounts were stated only in general terms."
-- "No source page was opened."
+- "The ICD-10 listing of pedophilia (F65.4) under disorders of sexual preference was seen in code listings, not in the WHO text."
 ---
 
 # Pedophilia

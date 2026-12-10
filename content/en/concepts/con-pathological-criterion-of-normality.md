@@ -14,7 +14,7 @@ related:
 - id: "con-norm", title: "Norm", type: "مفهوم"
 - id: "con-normal-distribution", title: "Normal Distribution", type: "مفهوم"
 gaps:
-- "The source file was not examined"
+- "Offer and Sabshin's perspectives on normality (health, utopian ideal, average, transaction) were confirmed from a university glossary page, which dates the work differently than the cited 1984 book; the DSM-5 and WHO citations and the Arabic source file were not examined"
 - "the list of criteria is the common textbook set and not necessarily the source's own"
 ---
 

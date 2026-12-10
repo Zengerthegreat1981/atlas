@@ -13,7 +13,8 @@ related:
 - id: "con-body-schema", title: "Body Schema: The Unconscious System of Movement and Posture", type: "مفهوم"
 - id: "con-fine-motor-skills", title: "Fine Motor Skills", type: "مفهوم"
 - id: "con-gross-motor-skills", title: "Gross Motor Skills", type: "مفهوم"
-gaps: []
+gaps:
+- "The 1937 paper, the 1950 book, the epilepsy-surgery method and the homunculus naming were confirmed from library records and an encyclopedia page; the Doidge passage in the Arabic edition (p. 201) was not examined."
 ---
 
 # Penfield's Homunculus

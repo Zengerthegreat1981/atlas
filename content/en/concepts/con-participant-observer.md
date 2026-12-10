@@ -14,7 +14,7 @@ related:
 - id: "con-transference", title: "Transference and Countertransference in the Therapeutic Relationship", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
 gaps:
-- "The source dictionary entry was not examined"
+- "Sullivan's The Psychiatric Interview (1954) and his participant-observer stance were confirmed through search results and an encyclopedia page; the Malinowski fieldwork role was confirmed through a Wikipedia page, which does not mention Argonauts; Mitchell and Black (1995) and the Arabic dictionary entry were not examined"
 - "the page follows the general history of the term in psychiatry and research methods"
 ---
 

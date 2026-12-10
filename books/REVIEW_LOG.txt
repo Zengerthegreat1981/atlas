@@ -1250,3 +1250,24 @@ dis-paralytic-dementia: kept-unverified: general paresis facts confirmed (encycl
 con-parental-domination: kept-unverified: Barber 1996 and Baumrind 1966 citations confirmed via search, authoritarian style confirmed; Arabic source unchecked
 con-parental-emotional-deprivation: kept-unverified: Bowlby 1951 claims confirmed; Rutter 2010 unconfirmed; Arabic source unchecked
 con-parental-favoritism: kept-unverified: Trivers 1974 confirmed; Brody 1998 and Buss unconfirmed, Arabic source unchecked
+con-parental-pampering: kept-unverified: Baumrind 1966 (EBSCO fetched, search), Maccoby&Martin 1983 (catalog search), Adler pampering (secondary; fetch-blocked for Britannica) confirmed; Arabic source unchecked
+con-parental-partiality: kept-unverified: Brody 1998, Dunn 1983 citations confirmed via search, Trivers confirmed earlier; fetch of EBSCO sibling page gave only general support; Arabic source unchecked
+dis-pathoneurosis: kept-unverified: Arabic source not checkable; Ferenczi usage consistent, MW fetch blocked
+con-patient-provider-relationship: kept-unverified: Charles 1997 confirmed; textbooks and Arabic source unchecked
+dis-pedophilia: kept-unverified: DSM criteria confirmed via MSD Manual; ICD-10 not from WHO text; Arabic source unchecked
+con-penfields-homunculus: kept-unverified: 1937/1950 refs confirmed; Arabic Doidge page unchecked
+con-parental-rejection: kept-unverified: Khaleque&Rohner 2012 (66 studies, 22 countries) and four expressions confirmed via search; fetches partly fetch-blocked (PMC, PDF unreadable); handbook edition and Arabic dictionary unchecked
+con-perceived-barriers: corrected: softened strongest-predictor claim to match meta-analysis summary; badge stays (Arabic source, textbooks unchecked)
+con-perceived-benefits: kept-unverified: HBM constructs and Rosenstock cite confirmed; Arabic source and textbooks unchecked
+con-perceived-severity: kept-unverified: HBM constructs, weaker-predictor claim and Rosenstock cite confirmed; Arabic source and textbooks unchecked
+con-partial-agonist: kept-unverified: definition and buprenorphine/aripiprazole/buspirone confirmed (Wikipedia fetched; NCBI fetch-blocked, StatPearls via search); varenicline/brexpiprazole/textbook editions and Arabic source unchecked
+con-perceived-susceptibility: kept-unverified: HBM constructs and Rosenstock cite confirmed; Arabic source and textbooks unchecked
+con-perceiving-preference: kept-unverified: MBTI J-P, Jung origin, criticisms confirmed via Wikipedia; Pittenger cite via record (PDF fetch redirected); Arabic source unchecked
+con-perceptual-disorder: kept-unverified: no standard definition confirmed; Sims chapter title seen only; Arabic source unchecked
+con-participant-observer: kept-unverified: Sullivan Psychiatric Interview 1954 and participant-observer stance (search, encyclopedia.com fetched), Malinowski popularizer (Wikipedia fetched) confirmed; Argonauts and Mitchell&Black unopened; Arabic source unchecked
+con-perceptual-distortion: kept-unverified: APA Dictionary definition, Muller-Lyer and moon illusions, perceptual constancy, clinical distortions, and Gregory/Goldstein/VandenBos citations confirmed via opened APA Dictionary, Illusions Index, Wikipedia, PMC, and OpenLibrary; Arabic source dictionary uncheckable
+con-passive-diffusion: kept-unverified: gradient, lipid solubility, ionization/pH confirmed (MSD Manual fetched); Fick/efflux/benzodiazepine claims, textbook editions and Arabic source unchecked
+con-passivity-experiences: kept-unverified: Schneider first-rank symptoms list and loss of specificity confirmed (Wikipedia fetched; PMC fetch-blocked); Frith, Kaplan&Sadock and Arabic source unchecked
+con-pathological-criterion-of-normality: kept-unverified: Offer&Sabshin four perspectives confirmed (Lancaster glossary fetched, dating differs); DSM-5, WHO citations and Arabic source unchecked
+dis-pathological-fire-setting: kept-unverified: ICD-10 F63.1 and tension/relief features confirmed (gesund.bund.de fetched); DSM-5 criteria and Arabic source unchecked
+dis-pathological-stealing: kept-unverified: ICD-10 F63.2 and tension/relief features confirmed (gesund.bund.de fetched); DSM-5 criteria and Arabic source unchecked

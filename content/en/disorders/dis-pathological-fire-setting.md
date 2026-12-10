@@ -15,8 +15,8 @@ related:
 - id: "dis-disruptive-behavior-disorder-not-otherwise-specified", title: "Disruptive Behavior Disorder Not Otherwise Specified", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-conduct-disorder-confined-to-the-family-context", title: "Conduct Disorder Confined to the Family Context", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The DSM-5 criteria were summarized from general knowledge and not checked against the text."
-- "No source page was opened."
+- "The ICD-10 code, the tension-then-relief pattern and the absence of a practical motive were confirmed from a public ICD-10 information page; the DSM-5 criteria and exclusions were not checked against the text"
+- "The Arabic source book was not examined"
 ---
 
 # Pathological Fire-Setting

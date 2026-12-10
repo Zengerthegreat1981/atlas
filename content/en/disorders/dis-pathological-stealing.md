@@ -16,8 +16,8 @@ related:
 - id: "dis-bibliomania", title: "Bibliomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-disruptive-behavior-disorder-not-otherwise-specified", title: "Disruptive Behavior Disorder Not Otherwise Specified", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The DSM-5 criteria were summarized from general knowledge and not checked against the text."
-- "No source page was opened."
+- "The ICD-10 code, the tension-then-relief pattern and the absence of a practical motive were confirmed from a public ICD-10 information page; the DSM-5 criteria and exclusions were not checked against the text"
+- "The Arabic source book was not examined"
 ---
 
 # Pathological Stealing

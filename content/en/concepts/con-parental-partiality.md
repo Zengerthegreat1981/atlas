@@ -13,7 +13,8 @@ related:
 - id: "con-parental-favoritism", title: "Parental Favoritism", type: "مفهوم"
 - id: "con-parental-domination", title: "Parental Domination", type: "مفهوم"
 gaps:
-- "The source file was not examined"
+- "Brody 1998 and Dunn 1983 bibliographic details were confirmed through search results; their specific findings and the claims about perceived fairness were not checked in the full texts"
+- "The Arabic source file was not examined"
 - "the term may overlap with parental favoritism and the source's separate treatment is not described"
 ---
 

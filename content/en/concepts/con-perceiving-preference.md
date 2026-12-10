@@ -14,6 +14,7 @@ related:
 - id: "con-cognitive-preferences", title: "Cognitive Preferences", type: "مفهوم"
 gaps:
 - "Historical details of the judging-perceiving pair were not checked in a primary source"
+- "Confirmed from an encyclopedia page on the MBTI (judging-perceiving pair, Briggs and Myers building on Jung, criticisms, link to conscientiousness) and a bibliographic record for Pittenger (1993); the MBTI Manual, the Jung edition and the Arabic source page were not checked."
 ---
 
 # Perceiving Preference

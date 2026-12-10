@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-half-life", title: "Half-Life", type: "مفهوم"
 gaps:
-- "The source reference page was not examined"
+- "The concentration gradient, lipid solubility and ionization principles were confirmed from the MSD Manual; Fick's law, non-saturability, efflux pumps, the benzodiazepine example and the textbook editions were not confirmed"
+- "The Arabic source reference page was not examined"
 ---
 
 # Passive Diffusion
