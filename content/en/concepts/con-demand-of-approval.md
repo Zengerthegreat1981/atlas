@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is an Arabic text on social anxiety; its exact wording and framework were not checked."
 - "Similar ideas appear in several cognitive and rational-emotive models, and the page does not attribute the term to one theorist."
+- "The Clark and Wells model and Ellis's approval idea were confirmed from public summaries; the book chapters themselves and the Arabic source were not opened."
 ---
 
 # Demand of Approval
@@ -35,7 +36,7 @@ Cognitive behavioural therapy treats the demand as an assumption to be tested. C
 
 ## Related Concepts
 
-Closely related ideas include fear of negative evaluation, perfectionism and people-pleasing. In rational emotive behaviour therapy, demandingness is regarded as a core source of emotional disturbance. Measures of fear of negative evaluation are used in research to quantify one aspect of the problem.
+Closely related ideas include fear of negative evaluation, perfectionism and people-pleasing. In rational emotive behaviour therapy, demandingness is regarded as a core source of emotional disturbance, and the idea that one must have love or approval from all significant people appears first in Ellis's list of irrational ideas, although the empirical support for the centrality of demandingness has been questioned. Measures of fear of negative evaluation are used in research to quantify one aspect of the problem.
 
 ## Sources
 

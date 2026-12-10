@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is an Arabic translation of an evolutionary psychology textbook; the section cited was not checked."
 - "The evolutionary interpretation of deontic reasoning is debated, and the page presents it as one position among others."
+- "The Cosmides (1989) citation (Cognition, 31, 187-276) and the improved performance on social exchange rules were confirmed from a Center for Evolutionary Psychology page; the Cheng and Holyoak (1985) and Buss (2019) records were not opened, and the relevance-theory and decision-theoretic accounts were not checked."
 ---
 
 # Deontic Reasoning

@@ -15,8 +15,8 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-cleithrophobia", title: "Cleithrophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The names of the phobia lists used by the source book were not checked."
-- "No source page was opened."
+- "The definition as fear of evil supernatural beings (from Greek daimon and phobos) was confirmed from a public medical vocabulary page; the phrases about treatment and cultural judgement were not checked against Marks (1987)."
+- "The Arabic source-book entry was not checked."
 ---
 
 # Demonophobia

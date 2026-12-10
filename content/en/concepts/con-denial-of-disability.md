@@ -14,6 +14,7 @@ related:
 gaps:
 - "The source is an Arabic encyclopaedia of rehabilitation psychology; its stage model and wording were not checked."
 - "Models of adjustment to disability differ, and the page does not assign the idea of denial to a particular theorist."
+- "The Livneh and Antonak (2005) article details were confirmed from search results, and a 2019 review by Livneh and colleagues confirmed that denial models separate complete from partial denial; the stage-model claims and the Arabic source were not checked."
 ---
 
 # Denial of Disability

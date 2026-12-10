@@ -14,6 +14,7 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
 - "The source is a short Arabic psychiatric note; its definition was not checked and may be narrower than described here."
+- "Confabulation as unintentional false memory, its link with Korsakoff syndrome, and delusional memories as a research topic were confirmed from public pages; the Loftus (2005) record and the textbook and dictionary entries were not opened."
 - "The term is used in descriptive psychopathology for several related phenomena, and no single originator is credited."
 ---
 

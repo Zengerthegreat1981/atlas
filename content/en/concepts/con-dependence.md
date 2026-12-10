@@ -15,6 +15,7 @@ related:
 gaps:
 - "The source is an Arabic glossary of psychology terms; the Arabic word may mean reliance or dependency more broadly, and its entry was not checked."
 - "The term has several technical senses (interpersonal, substance and developmental), and this page describes them briefly without crediting a single theorist."
+- "The DSM-5 description of dependent personality disorder and the merging of substance abuse and dependence into substance use disorder were confirmed from public pages; the Bornstein (1993) book was not found in the sources opened, and the Arabic entry was not checked."
 ---
 
 # Dependence

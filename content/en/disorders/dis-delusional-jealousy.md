@@ -16,8 +16,8 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bizarre-delusion", title: "Bizarre Delusion", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin of the label Othello syndrome in the psychiatric literature was not confirmed."
-- "No source page was opened."
+- "The Othello syndrome label was traced to Todd and Dewhurst (1955) in a published history of Todd's work; the original paper itself was not opened."
+- "The Arabic source-book entry (p. 443) was not checked, and the DSM-5-TR and ICD-11 statements were not checked against the manuals themselves."
 ---
 
 # Delusional Jealousy
@@ -34,7 +34,7 @@ The symptom occurs in delusional disorder, schizophrenia, mood disorders, alcoho
 
 ## Classification
 
-DSM-5-TR lists delusional disorder with a jealous type specifier, and ICD-11 includes delusional disorder as a separate category. The name Othello syndrome comes from Shakespeare's play and is used descriptively; its introduction into psychiatric writing was not verified here.
+DSM-5-TR lists delusional disorder with a jealous type specifier, and ICD-11 includes delusional disorder as a separate category. The name Othello syndrome comes from Shakespeare's play. It was introduced into psychiatric writing by John Todd and Kenneth Dewhurst in 1955 (The Othello syndrome: a study in the psychopathology of sexual jealousy, Journal of Nervous and Mental Disease, 122, 367-374). Some later authors consider the label misleading because it suggests a single unitary syndrome.
 
 ## Risk and Care
 
@@ -44,5 +44,6 @@ Clinical literature stresses careful risk assessment for partners and others, be
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - World Health Organization. (2019). International Classification of Diseases, 11th Revision (ICD-11). World Health Organization.
+- Todd, J., & Dewhurst, K. (1955). The Othello syndrome: a study in the psychopathology of sexual jealousy. Journal of Nervous and Mental Disease, 122(4), 367-374.
 - Oyebode, F. (2018). Sims' Symptoms in the Mind: Textbook of Descriptive Psychopathology (6th ed.). Elsevier.
 - Term source in the Atlas book collection: معجم علم النفس ٤ (2), p. 443.

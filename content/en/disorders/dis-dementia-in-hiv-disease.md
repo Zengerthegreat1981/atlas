@@ -15,8 +15,8 @@ related:
 - id: "dis-age-related-cognitive-decline", title: "Age-Related Cognitive Decline", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-delirium", title: "Acute Delirium", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Current prevalence estimates were not checked."
-- "No source page was opened."
+- "The Merck Manual gives about 5 to 15 percent for dementia in advanced HIV infection with milder forms more common; the page keeps its general wording and no figure is claimed."
+- "The ICD-10 code F02.4 title was confirmed from a public code listing; the Arabic source-book entry and the DSM-5-TR wording were not checked."
 ---
 
 # Dementia in HIV Disease

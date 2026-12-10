@@ -16,8 +16,8 @@ related:
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 - id: "dis-bizarre-delusion", title: "Bizarre Delusion", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "No source was opened to confirm how the source book defines the label."
-- "No source page was opened."
+- "The source book's definition of the label was not checked (Arabic citation)."
+- "The DSM-5 insight specifier (good or fair, poor, absent with delusional beliefs) was confirmed from public summaries; the ICD-11 wording and the textbook pages were not opened."
 ---
 
 # Delusional Obsessive-Compulsive Disorder

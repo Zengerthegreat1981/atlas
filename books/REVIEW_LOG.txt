@@ -563,3 +563,8 @@ dis-depressive-stupor: kept-unverified (stupor/melancholia/catatonia history con
 con-depressive-type: kept-unverified (Akiskal 2007 citation confirmed via search; scilit fetch blocked; Arabic citation uncheckable)
 con-derived-emotion: kept-unverified (Plutchik 2001 and wheel confirmed via Wikipedia fetch/search; Arabic citation uncheckable)
 dis-dermatillomania: kept-unverified (MSD Manual fetch confirms features/prevalence/HRT; Arabic citation uncheckable)
+dis-dementia-senilis: kept-unverified (presenile/senile merger under Alzheimer disease confirmed via PMC6556090 fetch; term authors/periods not identified; Arabic citation uncheckable)
+dis-demonophobia: kept-unverified (definition/etymology confirmed via medicalvocabulary.org fetch; not an official DSM diagnosis per search; Marks 1987 and Arabic citation unchecked)
+con-denial-of-disability: kept-unverified (Livneh & Antonak 2005 JCD 83:12-20 seen in search; complete/partial denial confirmed via PDXScholar fetch of Livneh 2019; direct PDF fetch unreadable; Arabic citation uncheckable)
+con-deontic-reasoning: kept-unverified (Cosmides 1989 citation and social-exchange performance spike confirmed via cep.ucsb.edu fetch; Cheng & Holyoak rivalry seen in search; PDF fetch too large; Arabic citation uncheckable)
+con-dependence: kept-unverified (DPD DSM-5 description confirmed via Wikipedia fetch; DSM-5 abuse+dependence merger confirmed in search; Bornstein 1993 not seen; NCBI fetch blocked; Arabic citation uncheckable)

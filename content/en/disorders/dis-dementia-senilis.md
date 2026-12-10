@@ -15,8 +15,8 @@ related:
 - id: "dis-age-related-cognitive-decline", title: "Age-Related Cognitive Decline", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-degenerative-disease", title: "Degenerative Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The periods and authors who used the term were not checked."
-- "No source page was opened."
+- "The merging of presenile and senile forms under Alzheimer disease (research from the 1970s, wide use of the term by the early 1980s) was confirmed from a public review; the specific writers who used the Latin term were not identified."
+- "The Arabic dictionary entry was not checked."
 ---
 
 # Dementia Senilis
