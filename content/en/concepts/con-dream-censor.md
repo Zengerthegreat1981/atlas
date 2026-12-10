@@ -16,13 +16,13 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "The source is a bilingual dictionary of psychology; its entry was not checked."
-- "Details of later revisions of the theory by Freud are not covered."
+- "The source is a bilingual dictionary of psychology; its entry could not be checked."
+- "Confirmed from public pages (Wikipedia, Freud Museum): the censorship that distorts the dream wish, the dream work, and the book's November 1899 publication with a 1900 title page. The structural-theory attribution, the 1950s sleep research and the APA Dictionary entry were not checked."
 ---
 
 # Dream Censor
 
-The dream censor is a concept in Sigmund Freud's psychoanalytic theory of dreams. It is a hypothetical agency of the mind that disguises forbidden or disturbing wishes so that they can appear in a dream without waking the sleeper. In his account of dreams, published in 1900, the censorship explains why dreams are often strange and hard to understand.
+The dream censor is a concept in Sigmund Freud's psychoanalytic theory of dreams. It is a hypothetical agency of the mind that disguises forbidden or disturbing wishes so that they can appear in a dream without waking the sleeper. In his account of dreams, first published in November 1899 (title page dated 1900), the censorship explains why dreams are often strange and hard to understand.
 
 ## Origins
 
@@ -43,5 +43,5 @@ Experimental sleep and dream research from the 1950s on, including the discovery
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Freud, S. (1900). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
+- Freud, S. (1900 on title page; published November 1899). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 86.

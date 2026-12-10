@@ -13,7 +13,8 @@ related:
 - id: "con-apparent-volume-of-distribution", title: "Apparent Volume of Distribution", type: "مفهوم"
 - id: "con-polypharmacy-interactions", title: "Polypharmacy & Drug Interactions", type: "مفهوم"
 gaps:
-- "The source is a psychiatric drug reference; its exact definition was not checked."
+- "The source is a psychiatric drug reference; its exact definition could not be checked."
+- "Confirmed (Wikipedia, Clearance (pharmacology)): clearance as elimination rate divided by concentration, the sum of organ clearances, and the relation of half-life to clearance and volume of distribution. Steady-state timing, maintenance dose and the age, enzyme, smoking and lithium statements were supported only by search summaries, since StatPearls was blocked."
 - "Numerical values for particular drugs are not given."
 ---
 
@@ -41,4 +42,5 @@ Doctors reduce doses in older people and in organ impairment and watch for inter
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Stahl, S. M. (2021). Stahl's Essential Psychopharmacology (5th ed.). Cambridge University Press.
+- Clearance (pharmacology). Wikipedia (accessed 2026).
 - Term source in the Atlas book collection: المرجع الدوائي فى الطب النفسي (2), p. 22.

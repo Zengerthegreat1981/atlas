@@ -598,3 +598,22 @@ dis-disruptive-behavior-disorder-not-otherwise-specified: kept-unverified (Lumen
 ins-disruptive-behavior-questionnaire: kept-unverified (searches found related Egyptian disruptive-behavior scale studies but not this paper; ekb.eg fetches failed with connection reset; Arabic source uncheckable)
 dis-dissociative-anaesthesia-and-sensory-loss: kept-unverified (ICD-10 F44.6 title and description confirmed by gesund.bund.de fetch; DSM-5-TR/ICD-11 mapping and Arabic source unchecked)
 con-distinctive-thinking: kept-unverified (Marzano, Pickering & Pollock 2001 ASCD confirmed via ASCD page fetch; Arabic source uncheckable)
+con-distraction: kept-unverified (Eysenck & Keane 8th ed 2020 confirmed on Routledge page; APA entry not reached, Springer fetch blocked by login redirect; Arabic source unchecked)
+con-distress: kept-unverified (Wikipedia Eustress fetched: Selye coinage 1975/76 supported; Arabic source unchecked)
+con-docimology: kept-unverified (Wikipedia Docimology fetched: Piéron founder, 1963 PUF book confirmed; Arabic dictionary unchecked)
+dis-doromania: kept-unverified; term not found in any public source, only Greek root dōron confirmed (fetched Wikipedia Greek roots list); gaps updated
+con-double-orientation: corrected; Bleuler 1911 double bookkeeping confirmed (PMC8563555 fetched) and 'double orientation' as alias (Psychology Today fetched); Arabic source unchecked, badge kept
+con-divergers: kept-unverified (EBSCO Kolb page fetched, Pashler via Crossref; Arabic source unchecked; SAGE/PubMed fetch blocked)
+con-dixon-and-glover-problem-solving-model: kept-unverified (Open Library fetched confirms Dixon & Glover 1984 Wiley book, added to Sources; model stages not found; Arabic source unchecked)
+ins-dotting-test: kept-unverified; only existence of dotting/serial dotting psychomotor tasks confirmed (Cambridge JINS 2016 page fetched; PubMed and UCT thesis fetches blocked); version/author/norms unconfirmed
+con-dream-censor: corrected; publication given as Nov 1899 (title page 1900) per Wikipedia, censorship/dream work confirmed (Wikipedia, Freud Museum fetched); Arabic source unchecked, badge kept
+con-dream-dramatization: corrected; date fixed, dream work/representability confirmed (Wikipedia, Freud Museum fetched); Arabic textbook unchecked, badge kept
+con-dream-elaboration: corrected; secondary elaboration/revision confirmed in Freud text (yorku.ca fetched) and Freud Museum; Arabic source unchecked, badge kept
+con-dream-material: kept-unverified; day residues/wish confirmed only generally (Wikipedia fetched), other claims and Arabic source unchecked
+con-doing-mode: kept-unverified (Wikipedia MBCT + Guilford page fetched, 2nd ed confirmed; Arabic source unchecked)
+con-domain-general-mechanisms: kept-unverified (Taylor & Francis page fetched for Buss title/author only; Routledge page 404; edition/year from search; Arabic source and chapter text unchecked)
+con-drive-profile: kept-unverified; no public definition of 'drive profile' found (Wikipedia Drive theory fetched, mentions Szondi drive diagram; Siegling PDF and Maricopa fetches blocked 403); Arabic source unchecked
+con-drug-clearance: kept-unverified; core definition/half-life relation confirmed (Wikipedia Clearance fetched; StatPearls blocked); dosing/factor claims only via search summaries; Arabic source unchecked
+ins-domain-referenced-test: kept-unverified (SAGE criterion-referenced entry fetched: synonym confirmed; Pearson page fetched for Anastasi & Urbina; Linn & Gronlund not opened; Arabic source unchecked; National Academies fetch blocked)
+con-down-regulation: kept-unverified; receptor down-regulation definition confirmed (Wikipedia fetched; PMC/psychiatrist.com fetches blocked), antidepressant-delay claim via search summaries only; Arabic source unchecked
+con-domain-selected-validity: kept-unverified (term not found in public literature; SAGE content validity page fetched (paywalled, intro only); Standards 2014 via search; Arabic source unchecked)

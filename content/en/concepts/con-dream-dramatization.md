@@ -14,8 +14,9 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "The source is a mental health textbook that lists dream processes; its exact wording was not checked."
-- "The term is given in line with the Freudian dream work, and whether the source credits another author was not checked."
+- "The source is a mental health textbook that lists dream processes; its exact wording could not be checked."
+- "Confirmed: Freud's dream work includes condensation, displacement and representability (turning thoughts into images, compared to a rebus; the chapter title names dramatisation); whether the textbook credits another author was not checked."
+- "The statements on Gestalt therapy and modern neuroscience were not checked."
 ---
 
 # Dream Dramatization
@@ -24,7 +25,7 @@ Dream dramatization is one of the processes of the dream work in psychoanalytic 
 
 ## Origins
 
-Freud's book on the interpretation of dreams, first published in 1900, proposed that the dream's latent thoughts are transformed into the manifest dream by a series of operations. Condensation and displacement are the best known. Another is the translation of ideas into images, which supplies the dream's dramatic quality. Writers who summarize the theory in textbooks of mental health sometimes list dramatization along with elaboration as separate steps.
+Freud's book on the interpretation of dreams, first published in November 1899 (title page dated 1900), proposed that the dream's latent thoughts are transformed into the manifest dream by a series of operations. Condensation and displacement are the best known. Another is the translation of ideas into images, which supplies the dream's dramatic quality. Writers who summarize the theory in textbooks of mental health sometimes list dramatization along with elaboration as separate steps.
 
 ## Core Idea
 
@@ -41,5 +42,5 @@ Modern neuroscience explains the visual character of dreams by the activity of v
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Freud, S. (1900). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
+- Freud, S. (1900 on title page; published November 1899). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
 - Term source in the Atlas book collection: أسس الصحة النفسية, p. 529.

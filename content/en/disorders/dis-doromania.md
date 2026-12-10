@@ -16,9 +16,9 @@ related:
 - id: "dis-aboulomania", title: "Aboulomania", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dacnomania", title: "Dacnomania", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "No reliable modern reference describing the term was identified."
-- "The source dictionary's exact definition was not checked."
-- "No source page was opened."
+- "A web search for the term found no public reference defining it; it is not standard in current literature and its origin is unconfirmed."
+- "The Greek root dōron (gift) was confirmed through a public list of Greek roots; the source dictionary's exact definition could not be checked."
+- "The textbook references listed were not checked for this term."
 ---
 
 # Doromania
@@ -31,7 +31,7 @@ In older descriptions, the person feels compelled to give presents, often beyond
 
 ## Terminology
 
-The name combines the Greek word for gift with mania. It belongs to a family of terms such as kleptomania and dipsomania that name a compulsion by its object. These words appear in dictionaries of psychology but are not part of DSM-5-TR or ICD-11, and its origin in the literature was not confirmed.
+The name combines the Greek word for gift with mania. It belongs to a family of terms such as kleptomania and dipsomania that name a compulsion by its object. These words appear in dictionaries of psychology but are not part of DSM-5-TR or ICD-11, and its origin in the literature could not be confirmed in public sources.
 
 ## Modern Interpretation
 

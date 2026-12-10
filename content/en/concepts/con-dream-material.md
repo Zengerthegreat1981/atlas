@@ -15,7 +15,8 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "The source is a bilingual dictionary of psychology; its entry was not checked."
+- "The source is a bilingual dictionary of psychology; its entry could not be checked."
+- "Confirmed from Wikipedia: Freud held that every dream connects to experience of the previous day (day residues) and that dreams express wishes. Childhood sources, bodily stimuli, therapy-school uses and dream-content research claims were not checked."
 - "The page uses the Freudian sense of the term; other traditions may use it differently."
 ---
 
@@ -42,5 +43,5 @@ Systematic studies code dream reports for characters, settings, emotions and soc
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Freud, S. (1900). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
+- Freud, S. (1900 on title page; published November 1899). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 153.

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The source is a psychopharmacology reference; the passage on which the page is based was not checked."
+- "The source is a psychopharmacology reference; the passage on which the page is based could not be checked."
+- "Confirmed (Wikipedia, Downregulation and upregulation): receptor down-regulation as a fall in receptor number after prolonged stimulus, internalization and degradation, up-regulation after antagonists, and links to tolerance and withdrawal. The antidepressant delayed-onset receptor hypothesis was supported by search summaries (Stahl, J Clin Psychiatry 2000; Commons and Linnros) but those pages were blocked, and the evidence is mainly from animal studies."
 - "The second sense, regulation of emotion, is added from general usage and is not what the source necessarily describes."
 ---
 
@@ -40,4 +41,5 @@ The phrase is also used for the lowering of gene expression, and in discussions 
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Stahl, S. M. (2021). Stahl's Essential Psychopharmacology (5th ed.). Cambridge University Press.
+- Downregulation and upregulation. Wikipedia (accessed 2026).
 - Term source in the Atlas book collection: المرجع الدوائي فى الطب النفسي (2), p. 27.

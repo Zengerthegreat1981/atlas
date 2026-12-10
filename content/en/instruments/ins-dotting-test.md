@@ -20,9 +20,10 @@ related:
 - id: "ins-actometer", title: "Actometer", type: "أداة قياس"
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
-- "The exact version, author and norms were not identified."
+- "Confirmed only that dotting tasks exist as psychomotor measures (the Serial Dotting Test is described in a 2016 neuropsychology study as a task tied to processing speed and accuracy, and a university thesis examined a dotting machine); the exact version, author and norms were not identified."
 - "Reliability and validity data were not reviewed."
-- "The use of the task in occupational selection was described generally and not checked."
+- "The use of the task in occupational selection and child testing was described generally and was not confirmed."
+- "The Arabic source-book entry and the textbook references were not checked."
 ---
 
 # Dotting Test
@@ -48,6 +49,7 @@ Computerised and more detailed motor tests have replaced many simple dotting tas
 ## Sources
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
+- Rossetti, M. A., et al. (2016). Two novel psychomotor tasks in idiopathic normal pressure hydrocephalus. Journal of the International Neuropsychological Society, 22(3), 341-349.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 152.

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The source is an Arabic dictionary of psychology; its entry was not checked."
+- "The source is an Arabic dictionary of psychology; its entry could not be checked."
+- "No public source defining 'drive profile' as a standard term was found. The Wikipedia article on drive theory confirms the general drive concept and mentions Leopold Szondi's 'drive diagram', which may be related, but the link to this entry is unconfirmed."
 - "The page describes a drive profile in general terms; no test or author is named because none was confirmed."
 ---
 
@@ -40,4 +41,5 @@ A profile is only as good as the measures behind it. Self-ratings can be biased,
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Reber, A. S., & Reber, E. (2001). The Penguin Dictionary of Psychology (3rd ed.). Penguin.
+- Drive theory. Wikipedia (accessed 2026), which mentions Szondi's drive diagram.
 - Term source in the Atlas book collection: معجم علم النفس ٣ (2), p. 242.

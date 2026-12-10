@@ -14,8 +14,9 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "The source is a mental health textbook that lists dream processes; its exact wording was not checked."
-- "The page equates the term with secondary revision in Freud's theory, a reading that was not confirmed against the source."
+- "The source is a mental health textbook that lists dream processes; its exact wording could not be checked."
+- "Confirmed in the text of The Interpretation of Dreams (York University Classics archive) and a Freud Museum page: secondary elaboration/revision is the final factor that fills gaps and makes the dream coherent ('shreds and patches'). The Arabic term's equivalence in the source was not checked."
+- "The memory-research and activation-synthesis remarks were not checked."
 ---
 
 # Dream Elaboration
@@ -41,5 +42,5 @@ Memory research shows that recall of dreams reconstructs them and often adds coh
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Freud, S. (1900). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
+- Freud, S. (1900 on title page; published November 1899). Die Traumdeutung. Franz Deuticke. (English: The Interpretation of Dreams.)
 - Term source in the Atlas book collection: أسس الصحة النفسية, p. 529.
