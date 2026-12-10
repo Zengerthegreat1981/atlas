@@ -15,6 +15,7 @@ related:
 - id: "con-guilt", title: "Guilt (Existentialist School View)", type: "مفهوم"
 gaps:
 - "The grouping of kindness under humanity follows the 2004 classification and later summaries; the Arabic source's own wording is not examined here."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Kindness (Character Strength)

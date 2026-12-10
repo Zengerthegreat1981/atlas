@@ -15,6 +15,7 @@ related:
 gaps:
 - "The theory attributed to Kaplan in the source book could not be identified with confidence; the entry describes time orientation generally."
 - "The source is a book on attachment psychology, and how it uses the theory is not confirmed."
+- "Searches for a Kaplan time-orientation theory did not identify a reliable public source; the general time-orientation references in the Sources list were not checked in public sources."
 ---
 
 # Kaplan Time Orientation Theory

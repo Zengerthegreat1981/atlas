@@ -13,6 +13,7 @@ related:
 - id: "con-divorce", title: "Divorce", type: "مفهوم"
 gaps:
 - "Legal definitions and rules differ among countries and states and are not covered in detail."
+- "The Bauserman meta-analysis was checked, but the remaining listed sources and the Arabic source-book citation were not checked in public sources."
 ---
 
 # Joint Custody

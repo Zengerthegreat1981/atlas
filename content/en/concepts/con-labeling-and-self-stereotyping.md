@@ -15,6 +15,7 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
 - "The Arabic source's wording (a style of labels and branding) comes from a cognitive-therapy manual and may reflect that manual's own list of thinking errors."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Labeling and Self-Stereotyping

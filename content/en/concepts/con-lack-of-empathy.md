@@ -15,6 +15,7 @@ related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 gaps:
 - "Empathy deficits are discussed generally; the specific scale in the source book is not described."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Lack of Empathy

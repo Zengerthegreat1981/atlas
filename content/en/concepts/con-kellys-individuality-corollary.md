@@ -14,6 +14,7 @@ related:
 - id: "con-intersubjectivity", title: "Intersubjectivity", type: "مفهوم"
 gaps:
 - "The entry gives a paraphrase of the corollary; consult Kelly's 1955 text for the exact wording."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Kelly's Individuality Corollary

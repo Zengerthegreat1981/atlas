@@ -15,6 +15,7 @@ related:
 - id: "con-antisocial-personality", title: "Antisocial Personality Disorder", type: "مفهوم"
 gaps:
 - "Cut-off levels and prevalence are not given."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Lack of Guilt

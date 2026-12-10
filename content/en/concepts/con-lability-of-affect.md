@@ -15,6 +15,7 @@ related:
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 gaps:
 - "No specific prevalence or cut-off figures are given."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Lability of Affect

@@ -13,7 +13,8 @@ related:
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-interval-scale", title: "Interval Scale", type: "مفهوم"
-gaps: []
+gaps:
+- "Cohen's 1960 article and the Landis and Koch interpretation ranges were checked; the APA Dictionary and Arabic source-book citations were not checked in public sources."
 ---
 
 # Kappa Coefficient

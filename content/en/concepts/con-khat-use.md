@@ -13,6 +13,7 @@ related:
 - id: "con-antipsychotic-response", title: "Antipsychotic Response", type: "مفهوم"
 gaps:
 - "Prevalence and legal status vary by country and year and are not given here."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Khat Use

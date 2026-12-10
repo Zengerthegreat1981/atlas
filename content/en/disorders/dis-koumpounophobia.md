@@ -16,7 +16,8 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The earliest use of the word was not confirmed."
-- "No research on this fear was reviewed, and no source page was opened."
+- "No peer-reviewed research specific to fear of buttons was confirmed from an opened public source."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Koumpounophobia

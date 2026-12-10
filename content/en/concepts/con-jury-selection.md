@@ -14,6 +14,7 @@ related:
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
 - "Procedures differ among legal systems; the description follows common-law jury practice."
+- "United States constitutional material on voir dire and peremptory challenges was checked, but the psychology sources and the Arabic source-book citation were not checked in public sources."
 ---
 
 # Jury Selection

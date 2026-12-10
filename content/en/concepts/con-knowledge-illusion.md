@@ -15,6 +15,7 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
 - "Replication status of individual studies on explanatory depth is not assessed here."
+- "The Arabic source-book citation has not been independently checked against a public source."
 ---
 
 # Knowledge Illusion

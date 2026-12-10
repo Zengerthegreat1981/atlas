@@ -14,6 +14,7 @@ related:
 - id: "con-childhood-stealing", title: "Childhood Stealing", type: "مفهوم"
 gaps:
 - "Court structures and age limits differ widely among countries and states and are not detailed here."
+- "The 1899 Illinois origin and later U.S. due-process development were checked, but the listed psychology sources and the Arabic source-book citation were not checked in public sources."
 ---
 
 # Juvenile Court

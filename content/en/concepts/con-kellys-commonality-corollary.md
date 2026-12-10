@@ -14,6 +14,7 @@ related:
 - id: "con-inter-individual-differences", title: "Inter-Individual Differences", type: "مفهوم"
 gaps:
 - "The entry gives a paraphrase of the corollary; consult Kelly's 1955 text for the exact wording."
+- "Public secondary sources confirmed the theory, its 1955 origin and the commonality corollary, but the listed books and Arabic source-book citation were not checked in public sources."
 ---
 
 # Kelly's Commonality Corollary

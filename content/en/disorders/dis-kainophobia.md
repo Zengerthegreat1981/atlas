@@ -15,13 +15,13 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The first use of the term was not confirmed."
-- "No source page was opened."
+- "The term was not located in the public APA Dictionary search used for this review; its historical origin and the listed source entries were not checked in public sources."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Kainophobia
 
-Kainophobia is a fear of newness, novelty or change, named from the Greek word kainos, meaning new. The word appears in dictionaries of psychology and books on phobias, and is also seen as cainophobia or neophobia. It is a descriptive label and is not a formal diagnosis in DSM-5-TR or ICD-11.
+Kainophobia is a descriptive label for fear of newness, novelty or change. It is not a formal diagnosis in DSM-5-TR or ICD-11. Public sources checked for this review did not establish that it is a standard diagnostic or dictionary term in psychology.
 
 ## Meaning
 

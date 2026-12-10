@@ -15,8 +15,8 @@ related:
 - id: "dis-amorous-paranoia", title: "Amorous Paranoia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-erotomanic-type-delusional-disorder", title: "Erotomanic Type Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The statement about Parkinson disease and dopamine agonists is from general knowledge."
-- "No source page was opened."
+- "The DSM-5-TR subtype was checked against the APA Dictionary, but the broader clinical associations and risk statements were not checked against the cited literature."
+- "The Arabic source-book citation could not be checked in a public source."
 ---
 
 # Jealous Type Delusional Disorder

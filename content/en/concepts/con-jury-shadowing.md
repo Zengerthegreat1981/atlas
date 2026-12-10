@@ -15,6 +15,7 @@ related:
 gaps:
 - "Practice details vary by consultant and jurisdiction; no specific firm or study is cited."
 - "The Arabic rendering (shadow jury) is taken from the source book."
+- "A National Center for State Courts source was checked for the method; the listed psychology sources and the Arabic source-book citation were not checked in public sources."
 ---
 
 # Jury Shadowing
@@ -39,6 +40,7 @@ It is one of several techniques consultants use, along with focus groups, commun
 
 ## Sources
 
+- National Center for State Courts. (2006). Jury Trial Innovations (2nd ed.), §5.8, “Shadow Juries.”
 - Kovera, M. B. (Ed.). (2017). The Psychology of Juries. American Psychological Association.
 - Hans, V. P., and Vidmar, N. (1986). Judging the Jury. Plenum Press.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.

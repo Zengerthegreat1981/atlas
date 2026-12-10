@@ -15,6 +15,7 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 gaps:
 - "The source book is an evolutionary psychology text; its specific treatment is not described here."
+- "The 1974 Tversky and Kahneman article was checked, but the later sources and the Arabic source-book citation were not checked in public sources."
 ---
 
 # Judgment Under Uncertainty
