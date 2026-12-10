@@ -15,7 +15,7 @@ related:
 - id: "dis-erotomanic-type-delusional-disorder", title: "Erotomanic Type Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-induced-delusional-disorder", title: "Induced Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The wording of the DSM-5 specifier was checked only from memory."
+- "The mixed type specifier and the one-month duration were confirmed in public summaries (Wikipedia, MSD Manual), not in DSM-5 itself."
 - "Prevalence was not included."
 ---
 

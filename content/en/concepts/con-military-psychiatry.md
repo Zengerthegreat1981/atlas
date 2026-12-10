@@ -15,7 +15,7 @@ related:
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-war", title: "War: Organized Violence Between Political Communities", type: "مفهوم"
 gaps:
-  - "Historical dates for the naming of war-related conditions are described generally and were not checked."
+  - "Jones and Wessely (2005) was confirmed as a real book; the historical statements were described generally and not checked against it."
 ---
 
 # Military Psychiatry

@@ -15,7 +15,7 @@ related:
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Causes and head circumference thresholds were summarized in general terms and not checked against a reference."
+- "The 2 SD and 3 SD thresholds, primary and secondary forms and causes were confirmed from a public review; no single cutoff is universal."
 - "Specific genetic conditions were not named."
 ---
 

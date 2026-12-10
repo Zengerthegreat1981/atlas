@@ -15,7 +15,7 @@ related:
 - id: "tec-mindfulness-practice", title: "Mindfulness-Based Approaches", type: "تقنية/تدخل علاجي"
 gaps:
   - "The Arabic equivalent in the source (the crazy eating) was interpreted as the English popular term; this match was not confirmed."
-  - "Individual studies on food environment effects were not reviewed, and a number of well known studies in this area have been questioned, so none are cited."
+  - "The book (Wansink, 2006) and the Robinson et al. (2013) review were confirmed from public records; individual studies on food environment effects were not reviewed, and a number of well known studies in this area have been questioned, so none are cited."
 ---
 
 # Mindless Eating

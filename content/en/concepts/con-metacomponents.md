@@ -15,7 +15,7 @@ related:
 - id: "con-mechanical-intelligence", title: "Mechanical Intelligence", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-  - "The term is described here as part of Robert Sternberg's componential account of intelligence; this attribution is based on general knowledge and the original publications were not opened."
+  - "The three component types and Sternberg's triarchic theory were confirmed from public encyclopedia pages; the original 1984 and 1985 publications were not opened."
 ---
 
 # Metacomponents

@@ -15,7 +15,7 @@ related:
 - id: "dis-adjustment-disorder-with-anxiety", title: "Adjustment Disorder with Anxiety", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code F43.22 was recalled from memory and not checked."
+- "Code F43.22 and the onset-within-one-month and six-month limits were seen in the WHO ICD-10 online browser; the DSM-5 comparison and the course statements were not checked."
 - "Duration and stressor rules were described generally."
 ---
 

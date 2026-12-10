@@ -16,7 +16,7 @@ related:
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
   - "The Arabic term (misreading of the personal sense) was matched to the concept of agency in obsessive-compulsive thinking; the source material on OCD was not examined."
-  - "No theorist is credited for the specific phrase."
+  - "No theorist is credited for the specific phrase. The two journal references were confirmed through Crossref but their contents were not read."
 ---
 
 # Misinterpretation of Personal Agency

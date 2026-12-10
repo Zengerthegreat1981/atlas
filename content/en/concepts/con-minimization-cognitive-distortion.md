@@ -16,7 +16,7 @@ related:
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
   - "The source is an Arabic scale for cognitive distortions in university youth; the scale's own definition was not examined."
-  - "The term is also used in other senses, for example in discussing denial of harm; only the cognitive-distortion sense is covered."
+  - "The 1960s-1970s dating of cognitive therapy was not confirmed in the sources opened, and the Beck et al. (1979) entry was not opened; Burns (1980) was confirmed. The term is also used in other senses, for example in discussing denial of harm; only the cognitive-distortion sense is covered."
 ---
 
 # Minimization

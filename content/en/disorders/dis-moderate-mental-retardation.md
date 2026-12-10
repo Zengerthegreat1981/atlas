@@ -15,7 +15,7 @@ related:
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-idiocy", title: "Idiocy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The IQ range 35 to 49 and the F71 code were recalled from memory and not checked."
+- "The F71 code and the IQ range of about 35 to 49 were confirmed in a public ICD-10 listing; the descriptive statements were not checked against the manual."
 - "The term is outdated; modern manuals use intellectual disability."
 ---
 

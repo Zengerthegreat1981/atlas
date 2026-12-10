@@ -15,7 +15,7 @@ related:
 - id: "dis-dementia-senilis", title: "Dementia Senilis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F01.3 code was recalled from memory and not checked."
+- "The F01.3 code and its place under vascular dementia were confirmed in public ICD-10 listings; the six-month duration rule was not found in the sources opened."
 - "Imaging criteria were not described in detail."
 ---
 

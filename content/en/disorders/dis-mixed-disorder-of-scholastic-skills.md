@@ -15,7 +15,7 @@ related:
 - id: "dis-dyslexic-dysgraphia", title: "Dyslexic Dysgraphia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-expressive-language-disability", title: "Expressive Language Disability", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F81.3 code was recalled from memory and not checked."
+- "The F81.3 code and its residual-category description were confirmed in a public ICD-10 listing; the DSM-5 correspondence was not opened."
 - "Overlap with DSM-5 specific learning disorder was described in general terms."
 ---
 

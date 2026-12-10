@@ -14,7 +14,7 @@ related:
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-  - "The term is attributed to the trait theory of Raymond Cattell on the basis of general knowledge of the personality theory literature; the original publication was not opened."
+  - "Cattell's ergs and learned dynamic traits (sentiments) were confirmed from public pages, but sources use the term metaerg inconsistently and the original publication was not opened."
   - "The Arabic equivalent in the source (an acquired drive or impulse) was taken at face value."
 ---
 

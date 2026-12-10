@@ -15,8 +15,8 @@ related:
 - id: "dis-mild-depressive-episode", title: "Mild Depressive Episode", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-melancholic-depression", title: "Melancholic Depression", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 symptom counts were recalled from memory and not checked against the manual."
-- "The code F32.1 was not verified."
+- "The ICD-10 symptom counts were not confirmed from the manual; a public ICD-10 listing only says four or more typical symptoms are usually present."
+- "The code F32.1 was confirmed in a public ICD-10 listing."
 ---
 
 # Moderate Depressive Episode

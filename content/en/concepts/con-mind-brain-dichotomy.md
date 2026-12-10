@@ -14,7 +14,7 @@ related:
 - id: "sch-biological-neuro", title: "Biological & Neuropsychology", type: "مدرسة"
 - id: "sch-neurobiology-mental-illness", title: "Neurobiology of Mental Illness", type: "مدرسة"
 gaps:
-  - "The attribution of the historical split to particular philosophers is left general."
+  - "The attribution of the historical split to particular philosophers is left general; the Kendler (2005) and Engel (1977) citations were confirmed from bibliographic records."
 ---
 
 # Mind-Brain Dichotomy

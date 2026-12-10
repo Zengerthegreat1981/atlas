@@ -15,7 +15,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mania-without-psychotic-symptoms", title: "Mania without Psychotic Symptoms", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 code and the minimum duration rule were recalled from memory and not checked."
+- "The mixed-episode wording and two-week rule were confirmed only from a secondary summary (CamCops) and the NHS ICD-10 browser (F31.6 and F38.0), not from the WHO manual itself; the DSM-5 and ICD-11 statements were not opened."
 - "Comparison with the DSM-5 mixed features specifier is approximate."
 ---
 

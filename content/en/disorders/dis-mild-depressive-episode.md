@@ -15,8 +15,8 @@ related:
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-chronic-anxiety", title: "Chronic Anxiety", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 symptom counts were recalled from memory and not checked against the manual."
-- "The code F32.0 was not verified."
+- "The four-symptom total and two-week duration were supported by secondary summaries; the official ICD-10 research criteria text was not opened."
+- "The code F32.0 and the mild, moderate and severe grading were confirmed from a public ICD-10 browser."
 ---
 
 # Mild Depressive Episode
@@ -29,7 +29,7 @@ ICD-10 describes three typical symptoms of depression: depressed mood, loss of i
 
 ## Diagnosis
 
-According to the ICD-10 guidelines, a mild episode requires at least two of the three typical symptoms plus at least two of the other symptoms, with a total of at least four, lasting for at least about two weeks. Clinicians may add whether somatic symptoms are present. The diagnosis requires that there has been no manic or hypomanic episode, which would change the category, and that the symptoms are not due to a substance or medical condition. In DSM-5, the comparable idea is recorded by a specifier of mild severity on major depressive disorder.
+According to the ICD-10 diagnostic criteria for research, a mild episode requires at least two of the three typical symptoms plus at least two of the other symptoms, with a total of at least four, lasting for at least about two weeks. Clinicians may add whether somatic symptoms are present. The diagnosis requires that there has been no manic or hypomanic episode, which would change the category, and that the symptoms are not due to a substance or medical condition. In DSM-5, the comparable idea is recorded by a specifier of mild severity on major depressive disorder.
 
 ## Course and Care
 
