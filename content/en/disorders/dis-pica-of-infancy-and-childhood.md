@@ -15,8 +15,8 @@ related:
 - id: "dis-childhood-eating-problems", title: "Childhood Eating Problems", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording and category code for this label were not checked in a source page."
-- "Prevalence figures and the age cut-offs used in each classification were omitted."
+- "Prevalence figures and exact age cut-offs used in each classification were omitted."
+- "The Arabic source book (p. 375) and the full texts of the ICD-10 manual, DSM-5-TR, APA Dictionary (2nd ed.), and Kaplan and Sadock (10th ed.) were not examined."
 ---
 
 # Pica of Infancy and Childhood

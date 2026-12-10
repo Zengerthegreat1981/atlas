@@ -14,7 +14,7 @@ related:
 - id: "thk-fperls", title: "Fritz Perls", type: "مفكر"
 - id: "con-gestalt-closure", title: "Gestalt Closure", type: "مفهوم"
 gaps:
-- "The source file in the book collection was not examined"
+- "The source file in the book collection (file 20) and the full texts of Perls (1969), Perls et al. (1951), and Yontef (1993) were not examined."
 ---
 
 # Phony Layer

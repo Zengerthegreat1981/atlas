@@ -14,7 +14,8 @@ related:
 - id: "con-panic-agoraphobia", title: "Panic Disorder & Agoraphobia", type: "مفهوم"
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 - id: "con-avoidance-oriented-coping", title: "Avoidance-Oriented Coping", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic dictionary entry (Zahran, p. 373) and the full text of Barlow's Anxiety and Its Disorders were not examined."
 ---
 
 # Phobic Reactions
@@ -35,7 +36,7 @@ Exposure therapy, in which the person is gradually and repeatedly brought into c
 
 ## Sources
 
-- American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). Washington, DC: APA.
+- American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). Arlington, VA: American Psychiatric Publishing.
 - Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14.
 - Barlow, D. H. Anxiety and Its Disorders. Guilford Press (multiple editions).
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 373.

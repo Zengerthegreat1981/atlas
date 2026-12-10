@@ -15,8 +15,7 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-osmophobia", title: "Osmophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label in the phobia literature was not verified; the migraine usage and misophonia contrast were stated from general knowledge."
-- "No source page was opened."
+- "The Arabic source book (p. 132) and full texts of DSM-5-TR, APA Dictionary of Psychology (2nd ed.), and Kaplan and Sadock (10th ed.) were not examined."
 ---
 
 # Phonophobia

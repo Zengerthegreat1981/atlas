@@ -14,7 +14,8 @@ related:
 - id: "con-instrumental-motive", title: "Instrumental Motive", type: "مفهوم"
 - id: "con-mastery-motive", title: "Mastery Motive", type: "مفهوم"
 - id: "con-health-motivation", title: "Health Motivation", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source book (p. 83) and the full texts of Cannon (1932) and Hull (1943) were not examined."
 ---
 
 # Physiological Motive

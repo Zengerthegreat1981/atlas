@@ -15,7 +15,8 @@ related:
 - id: "sch-generative-phonology", title: "Generative Phonology", type: "مدرسة"
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 - id: "con-stages-of-language-acquisition", title: "Stages of First Language Acquisition", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic cognitive psychology textbook entry (Al-Atoum, p. 294) and the full texts of the cited English textbooks were not examined."
 ---
 
 # Phonology

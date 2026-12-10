@@ -15,8 +15,7 @@ related:
 - id: "dis-osmophobia", title: "Osmophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-phonophobia", title: "Phonophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the label as a psychological fear was not verified; the medical usage was stated from general knowledge."
-- "No source page was opened."
+- "The Arabic dictionary entry (p. 187) and the full texts of DSM-5-TR, APA Dictionary of Psychology (2nd ed.), and Kaplan and Sadock (10th ed.) were not examined."
 ---
 
 # Photophobia

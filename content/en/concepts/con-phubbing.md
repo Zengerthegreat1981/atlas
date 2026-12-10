@@ -13,7 +13,8 @@ related:
 - id: "con-digital-drug-addiction", title: "Digital Drug Addiction", type: "مفهوم"
 - id: "con-busyness-addiction", title: "Busyness Addiction", type: "مفهوم"
 - id: "con-social-learning", title: "Social Learning Theory (Miller-Dollard)", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source book (p. 133) and the full paywalled article texts of the cited empirical studies were not examined."
 ---
 
 # Phubbing
@@ -22,7 +23,7 @@ Phubbing is the habit of snubbing a person one is with by paying attention to a 
 
 ## Origins of the Term
 
-The term was publicised in 2012 by an advertising agency working with the dictionary's editors, and quickly entered everyday and academic usage. Scholars then needed measurement tools. Varoth Chotpitayasunondh and Karen Douglas published scales in 2016 to measure phubbing and being phubbed, and related studies separated general phubbing from partner phubbing in romantic couples.
+The term was publicised in 2012 by an advertising agency working with the dictionary's editors, and quickly entered everyday and academic usage. Scholars then needed measurement tools. Varoth Chotpitayasunondh and Karen Douglas examined the antecedents and social norms of phubbing and being phubbed in 2016 and published validated generic scales for both in 2018, while related studies separated general phubbing from partner phubbing in romantic couples.
 
 ## Findings
 
@@ -39,6 +40,7 @@ Suggested remedies include agreeing on phone-free times such as meals, putting t
 ## Sources
 
 - Chotpitayasunondh, V., & Douglas, K. M. (2016). How phubbing becomes the norm: The antecedents and consequences of snubbing via smartphone. Computers in Human Behavior, 63, 9-18.
+- Chotpitayasunondh, V., & Douglas, K. M. (2018). Measuring phone snubbing behavior: Development and validation of the Generic Scale of Phubbing (GSP) and the Generic Scale of Being Phubbed (GSBP). Computers in Human Behavior, 88, 5-17.
 - Roberts, J. A., & David, M. E. (2016). My life has become a major distraction from my cell phone: Partner phubbing and relationship satisfaction among romantic partners. Computers in Human Behavior, 54, 134-141.
 - Przybylski, A. K., & Weinstein, N. (2013). Can you connect with me now? How the presence of mobile communication technology influences face-to-face conversation quality. Journal of Social and Personal Relationships, 30(3), 237-246.
 - Term source in the Atlas book collection: كيف تقطع علاقتك بهاتفك - مكتبة زاد, p. 133.

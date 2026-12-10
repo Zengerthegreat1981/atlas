@@ -14,7 +14,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-feedback-in-learning", title: "Feedback in Learning", type: "مفهوم"
 - id: "con-motor-patterns-learning", title: "Motor Patterns Learning", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic dictionary entry (p. 189) and the full texts of Bryan and Harter (1899), Ericsson et al. (1993), and Anderson's Learning and Memory were not examined."
 ---
 
 # Plateau
@@ -23,7 +24,7 @@ In psychology a plateau is a period in learning or performance during which ther
 
 ## Origins
 
-The classic report is a study of learning telegraphy by William Lowe Bryan and Noble Harter, published in 1897 and extended in 1899. They observed that learners improved at sending and receiving code, then went through a flat period before improving again, which they discussed as the result of mastering lower-level habits before higher-level ones could develop. The finding led to many later discussions of plateaus in skill learning, though later researchers noted that plateaus are not seen in every task or every learner.
+The classic report is a study of learning telegraphy by William Lowe Bryan and Noble Harter, published in 1897 and extended in 1899. They observed that while sending speed rose steadily, learners receiving code went through a flat period before improving again, which they discussed as the result of mastering lower-level habits before higher-level ones could develop. The finding led to many later discussions of plateaus in skill learning, though later researchers noted that plateaus are not seen in every task or every learner.
 
 ## Possible Explanations
 

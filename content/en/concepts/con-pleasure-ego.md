@@ -15,7 +15,8 @@ related:
 - id: "con-forepleasure", title: "Forepleasure", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "The Arabic psychoanalytic dictionary entry (p. 173) and the full texts of Freud (1911, 1915) and Laplanche and Pontalis (1973) were not examined."
 ---
 
 # Pleasure Ego
