@@ -14,8 +14,8 @@ related:
 - id: "con-act-acceptance", title: "Acceptance & Commitment Therapy", type: "مفهوم"
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 gaps:
-- "The source is an Arabic translation of an acceptance and commitment therapy workbook for depression; its exact explanation was not checked."
-- "The concept belongs to relational frame theory; details of the original publications were not verified."
+- "Confirmed from a public review (PMC8476683) that RFT treats deictic framing as I-you, here-there, now-then relations; that review and a 2023 Psychological Record study also dispute whether it underlies perspective taking, which the page's criticism section reflects."
+- "The term self-as-context and the Hayes, Strosahl and Wilson (2012) and Hayes et al. (2001) entries were seen only in search results, and the Arabic workbook citation was not checked."
 ---
 
 # Deictic Framing

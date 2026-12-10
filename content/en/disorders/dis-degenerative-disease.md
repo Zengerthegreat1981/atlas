@@ -15,8 +15,8 @@ related:
 - id: "dis-age-related-cognitive-decline", title: "Age-Related Cognitive Decline", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-delirium", title: "Acute Delirium", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Whether the source book used the term in the modern neurological or the older hereditary sense was not confirmed."
-- "No source page was opened."
+- "Only the general meaning (progressive neuronal loss in Alzheimer, Parkinson and similar diseases) is standard; the DSM-5-TR and Kaplan and Sadock entries were not opened."
+- "Whether the Arabic source book used the term in the modern neurological or the older hereditary sense was not confirmed."
 ---
 
 # Degenerative Disease

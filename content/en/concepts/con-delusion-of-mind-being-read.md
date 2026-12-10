@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source is an Arabic text on cognitive therapy for psychosis; its exact wording was not checked."
-- "Descriptive psychopathology texts use several overlapping terms for this experience, and the page follows the common usage without fixing a single authorship."
+- "Confirmed from Wikipedia's thought broadcasting article that Schneider listed thought broadcasting among first-rank symptoms and that it occurs in schizophrenia and in some mood and substance-induced psychoses; the term mind being read is not a standard label and is treated here as overlapping with thought broadcasting."
+- "Kingdon and Turkington (2005) and Oyebode (2018) were not found to discuss the topic in searches; The Arabic source book's exact wording and page citation could not be checked."
 ---
 
 # Delusion of Mind Being Read

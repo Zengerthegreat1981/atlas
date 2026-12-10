@@ -15,8 +15,8 @@ related:
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-age-related-cognitive-decline", title: "Age-Related Cognitive Decline", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence figures and long-term outcome data were not checked."
-- "No source page was opened."
+- "Confirmed from a public review (PMC8107052) that DSD is delirium in a person with dementia, is diagnosed clinically against a baseline from collateral history, affects roughly 22 to 31 percent of older hospitalised patients, carries worse outcomes, and is managed mainly by treating precipitants and non-drug measures; duration ranges from days to months."
+- "The DSM-5-TR, ICD-11 and Kaplan and Sadock entries were not opened, and the Arabic source book citation was not checked."
 ---
 
 # Delirium Superimposed on Dementia

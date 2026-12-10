@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source is an Arabic psychiatry text; its exact use of the term (the Arabic title suggests reversion or deterioration) was not checked."
-- "The theory is commonly credited to Benedict Morel in the nineteenth century, but the dates and details were not checked against primary texts."
+- "Confirmed from public pages (Wikipedia entry on Morel, search records): Morel's 1857 Traite published by Bailliere, the hereditary descending sequence ending in sterility, and the link to eugenics. Pick (1989) is cited in secondary literature but its text was not opened."
+- "The Arabic source book's exact use of the term and its page citation could not be checked."
 ---
 
 # Degeneration Theory

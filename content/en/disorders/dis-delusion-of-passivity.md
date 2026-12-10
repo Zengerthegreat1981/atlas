@@ -15,8 +15,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bizarre-delusion", title: "Bizarre Delusion", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The relation of the term to Schneider's list in the source dictionary was not checked."
-- "No source page was opened."
+- "Confirmed from Wikipedia's Kurt Schneider article that passivity experiences, thought insertion, withdrawal and broadcasting belong to Schneider's first-rank symptoms and that their diagnostic weight is debated."
+- "The DSM-5-TR and Oyebode entries were not opened, and the Arabic dictionary citation was not checked."
 ---
 
 # Delusion Of Passivity

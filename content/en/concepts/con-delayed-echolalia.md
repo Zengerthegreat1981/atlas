@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source is an Arabic text on autism and communication disorders; its examples were not checked."
-- "The page does not claim a particular origin for the term, which is standard in speech-language pathology."
+- "Confirmed from a public review (PMC11113044) that delayed echolalia is repetition of speech uttered at a significantly later time, with communicative, self-regulatory and self-soothing functions, and that the gestalt language processing idea (Peters 1977; Prizant 1983) is contested; the page's gestalt remark should be read with that caveat."
+- "Prizant and Duchan (1981) is a real paper on immediate echolalia; its title and pages were seen only in citation lists. The Arabic source book's exact wording and page citation could not be checked."
 ---
 
 # Delayed Echolalia

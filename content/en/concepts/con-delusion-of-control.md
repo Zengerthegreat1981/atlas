@@ -13,8 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-dopamine-psychosis", title: "Dopamine Hypothesis of Psychosis", type: "مفهوم"
 gaps:
-- "The source is an Arabic text on cognitive therapy for psychosis; its exact wording was not checked."
-- "The page uses the standard descriptive psychopathology term, which is often grouped among passivity experiences, and does not claim a first author."
+- "Confirmed from public papers (PMC4159976 and search results) that passivity symptoms involve loss of the sense of agency, were classed by Schneider as first-rank symptoms, and that Frith proposed a faulty comparator account, which is itself seen as incomplete."
+- "Frith (1992) and Oyebode (2018) were confirmed to exist but their chapters were not opened; The Arabic source book's exact wording and page citation could not be checked."
 ---
 
 # Delusion of Control

@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Delta Wave"
 edges: []
 related: []
 gaps:
-- "The source is an Arabic dictionary of psychology; its exact entry was not checked."
-- "Frequency boundaries differ slightly between authors; the page gives approximate ranges."
+- "Confirmed from Wikipedia's delta wave article and search results that delta is usually 0.5 to 4 Hz, high amplitude, typical of slow-wave sleep, abnormal in awake adults and normal in infants; older and newer definitions use 1 to 4 Hz and 0.5 to 2 Hz."
+- "The textbook entries were not opened and the Arabic dictionary citation was not checked."
 ---
 
 # Delta Wave

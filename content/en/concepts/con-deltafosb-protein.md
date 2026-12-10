@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 gaps:
-- "The source is a popular Arabic book on pornography and the brain; its claims about the protein were not checked, and some are not established in the scientific literature."
-- "The role of DeltaFosB in behavioural addictions in humans is not settled, and the page notes this."
+- "Confirmed from Wikipedia's DeltaFosB article and a search record that DeltaFosB is a truncated splice product of FOSB, persists for weeks in nucleus accumbens neurons, and that evidence is mainly from rodents; Nestler (2008) Phil Trans R Soc B 363:3245-3255 was confirmed from its record (the full text was blocked)."
+- "The Arabic popular book's claims were not checked, and some are not established in the scientific literature."
 ---
 
 # DeltaFosB Protein
