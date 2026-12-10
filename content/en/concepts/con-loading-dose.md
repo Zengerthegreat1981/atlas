@@ -13,7 +13,7 @@ related:
 - id: "con-antidepressants-ssri", title: "Serotonin Reuptake Inhibitors", type: "مفهوم"
 - id: "con-chemical-mediator", title: "Chemical Mediator", type: "مفهوم"
 gaps:
-- "Dosing is described in principle only; no drug-specific schedule is given and prescribers must consult current product information."
+- "Dosing is described in principle only; no drug-specific schedule is given and prescribers must consult current product information. The opened pharmacology source was fetch-blocked; the Arabic source-book citation and cited textbooks were not independently checkable."
 ---
 
 # Loading Dose

@@ -14,32 +14,22 @@ related:
 - id: "con-constancy-of-perception", title: "Constancy of Perception", type: "مفهوم"
 - id: "con-frustration-threshold", title: "Frustration Threshold", type: "مفهوم"
 gaps:
-- "Quantitative thresholds for specific senses are not given."
+- "The Arabic source-book citation could not be checked on a public page."
 ---
 
 # Limen
 
-Limen is a term from psychophysics for a threshold, the point at which a stimulus becomes strong enough to produce a sensation or a noticeable change in sensation. The word is Latin for threshold. It is used in the dictionary of psychology to name both the absolute limen, the weakest detectable stimulus, and the difference limen, the smallest detectable change. It matters as a basic concept in the measurement of sensation.
+Limen is a historical psychophysical term for a threshold. In current controlled vocabulary, “difference limen” is an entry term for differential threshold and just-noticeable difference.
 
-## Origins
+## Difference Limen
 
-The idea was developed in the nineteenth century by German researchers who began to study sensation quantitatively. Ernst Heinrich Weber examined the smallest differences that people could notice between weights, and Gustav Fechner, who founded psychophysics in the 1860 work Elemente der Psychophysik, built methods for measuring thresholds. Fechner used the term for the border between what is and is not sensed.
+The National Library of Medicine’s MeSH definition describes a differential threshold as the smallest difference that can be discriminated between two stimuli, or a difference just above threshold. The same vocabulary lists difference limen and just-noticeable difference as related terms.
 
-## Core Idea
+## Scope
 
-The absolute limen is the minimum stimulus energy that is detected on a given proportion of trials, conventionally half. The difference limen, also called the just noticeable difference, is the amount of change in a stimulus that is detected half of the time. Because detection varies from trial to trial, thresholds are statistical values obtained from repeated measurements and not fixed points.
-
-## Methods
-
-Classical methods for estimating limens include the method of limits, the method of constant stimuli and the method of adjustment. Signal detection theory, developed in the mid twentieth century, later showed that responses depend not only on sensitivity but also on the observer's criterion for reporting a stimulus, and this changed how thresholds are interpreted.
-
-## Applications
-
-Thresholds are measured in hearing and vision tests, in the study of pain and touch, and in the design of displays and products. Subliminal stimulation refers to stimuli below the limen, and the idea has been discussed in research on perception without awareness, although claims about its practical effects have often been exaggerated.
+The term is used when distinguishing a change that can be detected from one that cannot under specified measurement conditions. It should not be assumed that there is one universal numerical limen for a sense or for every observer; the measurement context must be stated.
 
 ## Sources
 
-- Fechner, G. T. (1860). Elemente der Psychophysik. Breitkopf und Hartel.
-- Gescheider, G. A. (1997). Psychophysics: The Fundamentals (3rd ed.). Lawrence Erlbaum.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- National Library of Medicine. (2027). *Differential threshold* [MeSH Descriptor].
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 149.

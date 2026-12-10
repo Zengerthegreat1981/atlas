@@ -14,7 +14,7 @@ related:
 - id: "con-survey", title: "Survey: Asking Questions to Measure a Population", type: "مفهوم"
 - id: "con-interview", title: "Interview: The Conversation as a Method of Knowing", type: "مفهوم"
 gaps:
-- "Examples are constructed for illustration; no specific instrument is evaluated."
+- "Examples are constructed for illustration; no specific instrument is evaluated. The Arabic source-book citation and cited textbooks were not independently checkable."
 ---
 
 # Loaded Items
@@ -42,4 +42,5 @@ Whether an item is loaded is partly a matter of judgement and depends on the cul
 - Converse, J. M., and Presser, S. (1986). Survey Questions: Handcrafting the Standardized Questionnaire. Sage.
 - Tourangeau, R., Rips, L. J., and Rasinski, K. (2000). The Psychology of Survey Response. Cambridge University Press.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Australian Bureau of Statistics. (2023). *General forms design principles: Question structure*.
 - Term source in the Atlas book collection: عبد العزيز عبد الله البريثن 2011 الارشاد الأسري عمان دار الشروق, p. 186.

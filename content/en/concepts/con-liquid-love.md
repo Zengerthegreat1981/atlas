@@ -14,7 +14,7 @@ related:
 - id: "con-love", title: "Love", type: "مفهوم"
 - id: "con-attachment-love", title: "Attachment Love", type: "مفهوم"
 gaps:
-- "Bauman's argument is summarised from general knowledge of his book; no empirical studies are reviewed."
+- "The publisher page for Bauman's book was fetch-blocked; the Arabic source-book citation and cited textbooks were not independently checkable. No empirical studies are reviewed."
 ---
 
 # Liquid Love

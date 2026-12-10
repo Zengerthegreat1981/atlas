@@ -16,7 +16,7 @@ related:
 - id: "dis-clonic-stuttering", title: "Clonic Stuttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The Arabic term in the source may reflect a different sense (such as stuttering-like repetition); this was not confirmed."
-- "No source page was opened."
+- "The Arabic source-book citation and cited textbooks were not independently checkable."
 ---
 
 # Lisping
@@ -48,4 +48,5 @@ Many children outgrow it, while others benefit from speech therapy. Individual a
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - Bernthal, J. E., Bankson, N. W., & Flipsen, P. (2017). Articulation and Phonological Disorders: Speech Sound Disorders in Children (8th ed.). Pearson.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- American Speech-Language-Hearing Association. (n.d.). *Speech Sound Disorders: Articulation and Phonology*.
 - Term source in the Atlas book collection: معجم علم النفس ٣ (2), p. 278.

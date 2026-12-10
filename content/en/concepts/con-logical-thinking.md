@@ -16,7 +16,7 @@ related:
 - id: "con-aristotelian-logic", title: "Aristotelian Logic in Arabic", type: "مفهوم"
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
-- "Teaching programmes for logical thinking are mentioned generally; none is evaluated."
+- "Teaching programmes for logical thinking are mentioned generally; none is evaluated. The Arabic source-book citation and cited works were not independently checkable."
 ---
 
 # Logical Thinking
@@ -44,4 +44,5 @@ Schools teach logical thinking through mathematics, science, philosophy and prog
 - Inhelder, B., and Piaget, J. (1958). The Growth of Logical Thinking from Childhood to Adolescence. Basic Books.
 - Evans, J. St. B. T. (2008). Dual-processing accounts of reasoning, judgment, and social cognition. Annual Review of Psychology, 59, 255-278.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- StatPearls. (2024). *Piaget*. NCBI Bookshelf.
 - Term source in the Atlas book collection: مهارات التفكير وحل المشكلات, p. 11.

@@ -1023,3 +1023,21 @@ con-learned-helplessness-model-of-depression: kept-unverified: 1978 reformulatio
 con-learning-by-contiguity: kept-unverified: Guthrie 1935 contiguity/one-trial confirmed; Hergenhahn and Arabic source uncheckable
 con-logical-thinking: corrected: confirmed Piaget formal-operations account; Arabic source-book citation uncheckable
 con-logical-validity: corrected: confirmed modern content-based validity framework; Arabic source-book citation uncheckable
+dis-lisping: corrected: confirmed speech-sound assessment and distortion guidance; Arabic source-book citation uncheckable
+dis-logomania: kept-unverified: dictionary definition confirmed (Vocabulary.com); Arabic source uncheckable
+con-loving-character-strength: kept-unverified: humanity virtue, 24 strengths, 2004 book confirmed; Arabic source uncheckable
+con-lunacy-act: corrected: softened county asylum claim per Wikipedia 1845/1890/1930 pages; Arabic source uncheckable
+dis-macrocephaly: kept-unverified: definition, causes, citation confirmed (issue 15 per Merck); Arabic source uncheckable
+con-learning-by-insight: corrected: body narrowed to opened source; Arabic source-book citation remains uncheckable
+con-learning-to-learn: corrected: body and sources aligned with opened APA and publication records; Arabic source-book citation remains uncheckable
+con-least-effort-principle: corrected: historical attribution and source list narrowed to opened catalog record; Arabic source-book citation remains uncheckable
+dis-leptosomia: corrected: historical status and Kretschmer claims aligned with opened source; Arabic source-book citation remains uncheckable
+con-libidinal-fixation: corrected: body and sources aligned with opened APA and Freud text; Arabic source-book citation remains uncheckable
+con-libidinal-stages: corrected: body and sources aligned with opened APA and Freud text; Arabic source-book citation remains uncheckable
+con-libido-development: corrected: body and sources aligned with opened APA and Freud text; Arabic source-book citation remains uncheckable
+con-life-course-persistent-path: corrected: body and sources aligned with opened original paper and review; Arabic source-book citation remains uncheckable
+con-life-record-data: corrected: body and source list aligned with opened Cattell account; Arabic source-book citation remains uncheckable
+con-limen: corrected: definition and source list aligned with opened MeSH record; Arabic source-book citation remains uncheckable
+con-magic-relationship-ratio: kept-unverified: 5:1 ratio confirmed (Gottman Institute); 1992 paper and Arabic source unopened
+con-maintenance-dose: kept-unverified: definition confirmed (Wikipedia); psychiatric statements and Arabic source unopened
+dis-major-hysteria: kept-unverified: Charcot, major/minor hysteria, Bernheim confirmed; Freud dates, DSM/ICD and Arabic source unconfirmed

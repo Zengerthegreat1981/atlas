@@ -14,7 +14,7 @@ related:
 - id: "con-grade-norms", title: "Grade Norms", type: "مفهوم"
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 gaps:
-- "Procedures for building local norms are outlined in general terms."
+- "Procedures for building local norms are outlined in general terms. The opened testing overview was fetch-blocked; the Arabic source-book citation and cited textbooks were not independently checkable."
 ---
 
 # Local Norms

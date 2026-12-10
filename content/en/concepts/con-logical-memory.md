@@ -14,7 +14,7 @@ related:
 - id: "con-immediate-memory", title: "Immediate Memory", type: "مفهوم"
 - id: "con-affective-memory", title: "Affective Memory", type: "مفهوم"
 gaps:
-- "Details of specific test versions are not given."
+- "Details of specific historical test versions are not given. The Arabic source-book citation and cited books were not independently checkable."
 ---
 
 # Logical Memory
@@ -42,4 +42,5 @@ In education, the concept supports teaching methods that stress understanding, s
 - Bartlett, F. C. (1932). Remembering: A Study in Experimental and Social Psychology. Cambridge University Press.
 - Lezak, M. D., Howieson, D. B., and Loring, D. W. Neuropsychological Assessment. Oxford University Press.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Pearson. (2025). *WMS-5 Technical and Interpretive Manual*, chapter 1.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 150.

@@ -15,7 +15,7 @@ related:
 - id: "con-attachment-anxiety", title: "Attachment Anxiety", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "The concept is not a diagnostic category in DSM or ICD, and research on it is limited."
+- "The Arabic source-book citation and some cited textbooks were not independently checkable. The page reflects a contemporary description of Tennov's term rather than a diagnostic classification."
 ---
 
 # Limerence
@@ -43,4 +43,5 @@ Critics note that the concept rests on interviews and informal samples, that bou
 - Tennov, D. (1979). Love and Limerence: The Experience of Being in Love. Stein and Day.
 - Hatfield, E., and Walster, G. W. (1978). A New Look at Love. Addison-Wesley.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- TIME. (1980, January 21). *Sexes: Let's Fall in Limerence*.
 - Term source in the Atlas book collection: ملف الكاتب, p. 12.

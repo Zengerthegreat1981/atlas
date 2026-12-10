@@ -13,7 +13,7 @@ related:
 - id: "con-constancy-of-perception", title: "Constancy of Perception", type: "مفهوم"
 - id: "con-body-schema", title: "Body Schema: The Unconscious System of Movement and Posture", type: "مفهوم"
 gaps:
-- "Mechanisms are described in general terms and no individual experiments are cited."
+- "Mechanisms are described in general terms and no individual experiments are cited. The opened visual-stability chapter was fetch-blocked; the Arabic source-book citation and cited textbooks were not independently checkable."
 ---
 
 # Location Constancy

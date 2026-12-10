@@ -13,32 +13,27 @@ related:
 - id: "con-antisocial-personality", title: "Antisocial Personality Disorder", type: "مفهوم"
 - id: "con-conflict", title: "Conflict", type: "مفهوم"
 gaps:
-- "Predictors and outcomes are summarised without citing specific cohort results."
+- "The Arabic source-book citation could not be checked on a public page."
 ---
 
 # Life Course Persistent Path
 
-The life-course-persistent path is one of two developmental routes to antisocial behaviour described in a taxonomy proposed by the psychologist Terrie Moffitt in 1993. It refers to people whose antisocial conduct begins in early childhood and continues across adolescence and adult life. The Arabic source discusses it in a book on disruptive behaviour disorders. The idea matters because it separates a small group with a poor long-term outlook from the larger group whose misconduct is temporary.
+The life-course-persistent path is one half of Terrie Moffitt’s 1993 developmental taxonomy of antisocial behavior. The original paper proposed two categories: a small group whose antisocial behavior appears at every life stage and a larger group whose antisocial behavior is limited to adolescence.
 
-## Origins
+## The Proposal
 
-Moffitt described the model in a paper in Psychological Review in 1993 and developed it in later work using data from a long-term birth cohort study in New Zealand. She proposed that the two groups differ in causes as well as in timing, and she contrasted the persistent path with an adolescence-limited path in which rule breaking appears at puberty and fades in early adulthood.
+For the life-course-persistent path, Moffitt proposed that children’s neuropsychological problems interact cumulatively with criminogenic environments. The theory describes continuity across the life course while allowing its behavioral expression to change with age and social opportunity.
 
-## Core Idea
+## Later Evaluation
 
-On the persistent path, problems are thought to begin with early neuropsychological vulnerabilities, such as difficult temperament, language and attention difficulties, interacting with adverse family environments, for example harsh or inconsistent parenting. The resulting problems build on each other over time: poor school adjustment, rejection by peers and limited opportunity, so that antisocial behaviour continues and takes new forms at each age, from aggression in childhood to violence and fraud in adulthood.
+A 2013 review found support for a persistent, childhood-emerging neurodevelopmental pattern involving individual vulnerabilities and adversity. It also concluded that the developmental taxonomy needed revision: adolescence-onset behavior is not always limited to adolescence, and differences between groups may be quantitative rather than qualitative.
 
-## Applications
+## Scope
 
-The model has been used to explain why early intervention is stressed in prevention research. Programmes that support parents, early language and school readiness aim to alter the course in the first years, before problems accumulate. Clinicians also use the distinction when judging prognosis for children with conduct problems.
-
-## Criticism
-
-Later research has found that groups of this kind are not always as clearly separated as the original taxonomy suggested, that more than two trajectories may exist, and that some persistent offenders show change in adulthood. Evidence for the role of neuropsychological factors is also mixed, and causal claims should be treated with care.
+The label is a longitudinal research classification. It cannot be assigned with certainty from a cross-sectional assessment of a child or adolescent because persistence into later life has not yet been observed.
 
 ## Sources
 
-- Moffitt, T. E. (1993). Adolescence-limited and life-course-persistent antisocial behavior: A developmental taxonomy. Psychological Review, 100(4), 674-701.
-- Moffitt, T. E. (2018). Male antisocial behaviour in adolescence and beyond. Nature Human Behaviour, 2, 177-186.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Moffitt, T. E. (1993). Adolescence-limited and life-course-persistent antisocial behavior: A developmental taxonomy. *Psychological Review*, 100, 674–701.
+- Fairchild, G., et al. (2013). Evaluating and reformulating the developmental taxonomic theory of antisocial behaviour. *Journal of Child Psychology and Psychiatry*, 54, 924–940.
 - Term source in the Atlas book collection: اضطراب السلوك الفوضوي - مجدي محمد الدسوقي, p. 100.

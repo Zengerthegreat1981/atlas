@@ -16,7 +16,7 @@ related:
 - id: "con-domain-selected-validity", title: "Domain-Selected Validity", type: "مفهوم"
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 gaps:
-- "The Arabic source's definition is not reproduced; the page gives the usual measurement meaning and a note on the term in logic."
+- "The Arabic source's definition is not reproduced, and its citation and one cited textbook were not independently checkable; the page gives the usual measurement meaning and a note on the term in logic."
 ---
 
 # Logical Validity
