@@ -13,7 +13,9 @@ active_end: "مستمر"
 edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
-gaps: []
+gaps:
+- "Angyal (1941, Commonwealth Fund) and the biopositive and bionegative terms as marks of health and disturbance were confirmed in encyclopedia pages; the exact usage in Hall and Lindzey was not seen, and secondary sources describe the terms as concerning the organization of the mind."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Bionegative

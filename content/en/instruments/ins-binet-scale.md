@@ -20,9 +20,8 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 gaps:
-- "Dates and authorship are given from general knowledge of the history and not checked in a primary source."
-- "Details of individual revisions were not reviewed."
-- "The translation of the term mental age was not compared across sources."
+- "The 1905 Binet and Simon scale, mental age and Terman's 1916 Stanford revision were confirmed from public sources; sources disagree on the volume number of the 1905 article (11 or 12), so the volume is unresolved."
+- "Details of individual revisions and the Anastasi and Urbina and Sattler entries were not reviewed. The Arabic source-book citation could not be checked."
 ---
 
 # Binet Scale

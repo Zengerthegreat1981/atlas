@@ -14,7 +14,9 @@ edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "ins-neo-pi-r", title: "The Revised NEO Personality Inventory", type: "أداة قياس"
-gaps: []
+gaps:
+- "Goldberg (1993) citation, Allport and Odbert 1936, Cattell, Tupes and Christal, Costa and McCrae NEO-PI-R 1992 and HEXACO were confirmed from public sources; the John and Srivastava (1999) chapter details and the Costa and McCrae manual were not opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Big Five Personality Factors

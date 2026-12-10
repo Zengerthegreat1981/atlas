@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Binomial Model"
 edges: []
 related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
-gaps: []
+gaps:
+- "The use of the binomial error model for mastery and cut-score decisions (Lord and Novick 1968, chap. 23) and Bernoulli's derivation of the distribution were confirmed from public sources; the exact wording of the textbooks was not seen."
+- "The Crocker and Algina and Hays entries and the Arabic source-book citation could not be checked."
 ---
 
 # Binomial Model

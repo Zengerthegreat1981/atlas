@@ -13,7 +13,9 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-ptsd-criteria", title: "PTSD Diagnostic Criteria", type: "مفهوم"
-gaps: []
+gaps:
+- "The big T and small t usage in EMDR training material, and Shapiro (2018) as a source of the distinction, were confirmed in secondary web sources; Shapiro's own wording was not seen."
+- "DSM-5 and Herman (1992) were not opened, and the Arabic source-book citation could not be checked."
 ---
 
 # Big T Trauma

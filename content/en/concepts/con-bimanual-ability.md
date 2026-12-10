@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Bimanual Ability"
 edges: []
 related:
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
-gaps: []
+gaps:
+- "Guilford (1958, Am J Psychol 71, 164-174) and Swinnen (2002, Nat Rev Neurosci 3, 348-359) were confirmed in citation records; the Fleishman (1964) entry and the account of factor-analytic work were not checked."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Bimanual Ability

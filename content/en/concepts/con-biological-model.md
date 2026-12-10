@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-dopamine-hypothesis", title: "Dopamine Hypothesis", type: "مفهوم"
 - id: "con-serotonin-dysregulation", title: "Serotonin Dysregulation", type: "مفهوم"
-gaps: []
+gaps:
+- "Engel (1977), Science 196, 129-136, and Kandel (1998), Am J Psychiatry 155(4), 457-469, were confirmed in citation records; the Carlson entry and the historical remarks on syphilis were not checked."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Biological Model

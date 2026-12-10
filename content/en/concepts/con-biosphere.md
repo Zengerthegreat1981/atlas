@@ -13,7 +13,9 @@ active_end: "مستمر"
 edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
-gaps: []
+gaps:
+- "Angyal (1941, Commonwealth Fund) and the biosphere as a unit of person and environment were confirmed in encyclopedia pages; the word itself was coined earlier by Eduard Suess (1875) and popularised by Vernadsky."
+- "The Bronfenbrenner (1979) link and the Arabic source-book citation could not be checked."
 ---
 
 # Biosphere
@@ -22,7 +24,7 @@ In the personality theory of Andras Angyal, the biosphere is the unified process
 
 ## Origins
 
-Angyal developed the idea in Foundations for a Science of Personality (1941), where he rejected the view that psychology should begin by dividing the person into traits or the environment into stimuli. The word biosphere was already used in earth science, notably by Vladimir Vernadsky, but Angyal applied it to the organization of a single life process that includes both organism and surroundings.
+Angyal developed the idea in Foundations for a Science of Personality (1941), where he rejected the view that psychology should begin by dividing the person into traits or the environment into stimuli. The word biosphere was already used in earth science: the geologist Eduard Suess coined it in 1875, and Vladimir Vernadsky later developed it in the 1920s, but Angyal applied it to the organization of a single life process that includes both organism and surroundings.
 
 ## Core Idea
 

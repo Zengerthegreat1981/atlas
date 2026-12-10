@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Biological Age"
 edges: []
 related:
 - id: "con-aging", title: "Aging", type: "مفهوم"
-gaps: []
+gaps:
+- "Horvath (2013), Genome Biology 14, R115, and the description of epigenetic clocks were confirmed from public sources; the Birren and Schaie and Hayflick entries and the biological, psychological and social age grouping were not checked."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Biological Age

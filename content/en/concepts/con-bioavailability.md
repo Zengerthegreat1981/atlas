@@ -11,7 +11,9 @@ crumb: "Psychiatry ← Concepts ← Bioavailability"
 edges: []
 related:
 - id: "con-serotonin-dysregulation", title: "Serotonin Dysregulation", type: "مفهوم"
-gaps: []
+gaps:
+- "The definition, AUC measurement, first-pass metabolism and the 100 percent intravenous value were confirmed in Merck Manual and encyclopedia pages; the textbook entries were not opened and the historical remarks on origins were not confirmed."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Bioavailability
