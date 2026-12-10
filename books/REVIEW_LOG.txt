@@ -243,3 +243,8 @@ con-arguing-voices: kept-unverified
 con-arousal-function: kept-unverified
 ins-arthur-performance-scale: kept-unverified
 con-articulatory-code: kept-unverified
+con-anger-rape: verified
+con-anti-reward-system: verified
+dis-anorexia: verified
+dis-anthophobia: verified
+ins-anti-semitism-scale: kept-unverified

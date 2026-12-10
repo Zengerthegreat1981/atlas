@@ -20,14 +20,14 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
-- "The edition of the Wechsler preschool scale containing the subtest was not confirmed."
+- "Public sources place the subtest in the WPPSI-R; the manual itself was not opened."
 - "Scoring bonuses, time limits and norms were not opened."
-- "Whether it replaced or supplemented Animal House in particular editions was not verified."
+- "Details of the optional-subtest rules in the WPPSI-R were not checked against the manual."
 ---
 
 # Animal Pegs
 
-Animal Pegs is the name of a subtest in children's intelligence testing in which the child places colored pegs in holes beneath pictures of animals, following a color key. The Arabic psychometrics book of the source lists it with Animal House, a related coding task. Both are described in connection with Wechsler-style scales for young children.
+Animal Pegs is the name of a subtest of the revised Wechsler Preschool and Primary Scale of Intelligence (WPPSI-R, 1989), where it is the renamed version of the Animal House task of the original WPPSI. In it the child places colored pegs in holes beneath pictures of animals, following a color key. The Arabic psychometrics book of the source lists it with Animal House. It was a supplemental (optional) subtest, and the WPPSI-III dropped it in favor of Animal Coding.
 
 ## Task Description
 

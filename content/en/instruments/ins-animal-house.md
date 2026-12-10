@@ -19,18 +19,18 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
-- "The edition of the Wechsler preschool scale containing the subtest was not confirmed."
+- "Public sources confirm the subtest belongs to the original WPPSI; the manual itself was not opened."
 - "Scoring rules and norms were not opened."
 - "Whether the task appears in a current edition was not checked."
 ---
 
 # Animal House
 
-Animal House is a subtest name that is associated with children's intelligence testing, where a child learns to match animal pictures to colored symbols and then applies the code. In Arabic psychometrics books it is listed as a task within an intelligence assessment for young children. It is often discussed alongside Animal Pegs, a similar named task.
+Animal House is the name of a subtest of the original Wechsler Preschool and Primary Scale of Intelligence (WPPSI, 1967), where a child learns to match animal pictures to colored items and then applies the code. In the revised scale (WPPSI-R, 1989) the same task was renamed Animal Pegs. In Arabic psychometrics books it is listed as a task within an intelligence assessment for young children. It is discussed alongside Animal Pegs, which is the WPPSI-R name of the same task.
 
 ## Task Description
 
-In the format generally described for this kind of subtest, a board shows animal pictures, each paired with a colored shape or disc. The child is given the discs and asked to place the correct one under each animal, following a key, usually against a time limit. The task requires remembering or looking up the pairing, careful attention and quick motor response. A later version replaced the code with a similar peg-based task.
+In the format generally described for this kind of subtest, a board shows animal pictures with a hole beneath each. The child is given small colored cylinders (pegs) and asked to place the color shown in the key into the hole under each animal, against a time limit. The task requires remembering or looking up the pairing, careful attention and quick motor response. The WPPSI-R renamed the task Animal Pegs, and the WPPSI-III dropped it in favor of a new subtest, Animal Coding, which later appeared in the WPPSI-IV.
 
 ## What It Is Thought to Measure
 

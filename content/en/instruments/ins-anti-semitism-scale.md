@@ -20,7 +20,7 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "con-observation", title: "Observation", type: "مفهوم"
 gaps:
-- "The authors and publication details are only recalled, not confirmed from the source article."
+- "Authorship and publication details (Levinson and Sanford, 1944) were confirmed from citation records; the article itself was not opened."
 - "The structure and item count of the scale were not checked."
 - "Later criticism of the scale and its political context was not reviewed."
 ---
