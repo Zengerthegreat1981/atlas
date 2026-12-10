@@ -17,7 +17,7 @@ related:
 gaps:
 - "The meaning of the term differs between sources, and which meaning the Arabic source intends was not verified."
 - "The first use of the term was not traced."
-- "No source page was opened."
+- "English dictionary definitions and textbook bibliographic records were confirmed on opened pages, while full textbook texts, the APA Dictionary entry, and the Arabic source (Zahran, p. 371) remain unverified."
 ---
 
 # Phaneromania

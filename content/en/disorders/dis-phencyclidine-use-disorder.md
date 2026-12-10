@@ -15,8 +15,8 @@ related:
 - id: "dis-alcohol-use-disorder", title: "Alcohol Use Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-hallucinogens", title: "Mental and Behavioural Disorders due to Use of Hallucinogens", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The criteria were summarized from general knowledge and the exact wording was not checked."
-- "No source page was opened."
+- "DSM-5/DSM-5-TR substance use disorder criteria (10 applicable criteria without a formal withdrawal criterion), NMDA pharmacology, and bibliographic records (DSM-5-TR, VandenBos 2015, Kaplan and Sadock 10th ed.) were confirmed on opened Theravive, MentalHealth.com, Wikipedia, and OpenLibrary pages; NCBI fetch-blocked (reCAPTCHA)."
+- "The full texts of DSM-5-TR, APA Dictionary, Kaplan and Sadock, and the Arabic DSM-5 source book (p. 182) were not examined directly."
 ---
 
 # Phencyclidine Use Disorder
@@ -25,7 +25,7 @@ Phencyclidine use disorder is a DSM-5 diagnosis in the hallucinogen-related diso
 
 ## Clinical Features
 
-The diagnosis requires a pattern of use over twelve months with at least two of eleven features. These include using more or for longer than intended, unsuccessful efforts to cut down, much time spent obtaining or recovering from the substance, craving, failure to fulfil obligations, continued use despite social or physical problems, giving up important activities, risky use, tolerance and, in DSM-5, no formal withdrawal criterion for this class. Severity is rated as mild, moderate or severe by the number of features.
+The diagnosis requires a pattern of use over twelve months with at least two of ten features (unlike the eleven-feature framework used for most substance use disorders, DSM-5 includes no formal withdrawal criterion for this class). These include using more or for longer than intended, unsuccessful efforts to cut down, much time spent obtaining or recovering from the substance, craving, failure to fulfil obligations, continued use despite social or physical problems, giving up important activities, risky use and tolerance. Severity is rated as mild, moderate or severe by the number of features.
 
 ## Context
 

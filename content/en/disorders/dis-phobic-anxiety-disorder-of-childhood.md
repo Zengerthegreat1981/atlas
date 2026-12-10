@@ -16,8 +16,8 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 definition was described from general knowledge and not checked against the text."
-- "No source page was opened."
+- "ICD-10 F93.1 and F93.2 definitions, DSM-5 specific phobia duration, and bibliographic records (WHO 1992, DSM-5-TR, VandenBos 2015, Kaplan and Sadock 10th ed.) were confirmed on opened WHO ICD-10, Wikipedia, and OpenLibrary pages."
+- "The full texts of DSM-5-TR, APA Dictionary, Kaplan and Sadock, and the Arabic source book (علم النفس الفسيولوجى (الكتاب الازرق) ♦, p. 373) were not examined directly."
 ---
 
 # Phobic Anxiety Disorder of Childhood

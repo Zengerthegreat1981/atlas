@@ -13,7 +13,8 @@ related:
 - id: "con-drug-clearance", title: "Drug Clearance", type: "مفهوم"
 - id: "con-active-metabolite", title: "Active Metabolite", type: "مفهوم"
 - id: "con-incentive-sensitization-theory-of-addiction", title: "Incentive-Sensitization Theory of Addiction", type: "مفهوم"
-gaps: []
+gaps:
+- "Core mechanisms, carbamazepine autoinduction, ethanol induction, and textbook bibliographic records were confirmed on opened pages, while full textbook texts (Stahl, Goodman and Gilman, Katzung) and the Arabic source book (المرجع الدوائي فى الطب النفسي (2), p. 27) were not examined."
 ---
 
 # Pharmacokinetic Tolerance

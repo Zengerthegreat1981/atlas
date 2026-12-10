@@ -14,9 +14,8 @@ related:
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-hallucinogens", title: "Mental and Behavioural Disorders due to Use of Hallucinogens", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-pharmacopsychosis", title: "Pharmacopsychosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The pharmacology and symptom list were stated from general knowledge."
-- "The criteria were summarized and not compared with the manual text."
-- "No source page was opened."
+- "DSM-5 criteria, NMDA receptor antagonist pharmacology, and bibliographic records (DSM-5-TR, VandenBos 2015, Kaplan and Sadock 10th ed.) were confirmed on opened PsychDB, Theravive, Wikipedia, and OpenLibrary pages."
+- "The full texts of DSM-5-TR, APA Dictionary, Kaplan and Sadock, and the Arabic DSM-5 source book (p. 186) were not examined directly."
 ---
 
 # Phencyclidine Intoxication

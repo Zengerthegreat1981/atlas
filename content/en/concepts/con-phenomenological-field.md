@@ -15,7 +15,8 @@ related:
 - id: "sch-humanistic", title: "Humanistic Psychology", type: "مدرسة"
 - id: "con-field", title: "Field: Structured Space and the Struggle for Position", type: "مفهوم"
 - id: "con-lived-body", title: "The Lived Body (Leib vs. Körper)", type: "مفهوم"
-gaps: []
+gaps:
+- "Rogers's 1951 phenomenal field propositions, Snygg and Combs (1949), and bibliographic records (Rogers 1951, Snygg and Combs 1949, Koch 1959) were confirmed on opened pages (the-pca.org.uk, self-transcendence.org, OpenLibrary), while full chapter texts and the Arabic source book (الإرشاد النفسي عبر مراحل العمر, p. 614) were not examined."
 ---
 
 # Phenomenological Field

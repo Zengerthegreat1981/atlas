@@ -13,7 +13,8 @@ related:
 - id: "con-drug-clearance", title: "Drug Clearance", type: "مفهوم"
 - id: "con-active-metabolite", title: "Active Metabolite", type: "مفهوم"
 - id: "con-pharmacokinetic-tolerance", title: "Pharmacokinetic Tolerance", type: "مفهوم"
-gaps: []
+gaps:
+- "Core phase one mechanisms, CYP1A2 and CYP2D6 interactions, and bibliographic records (Stahl, Goodman and Gilman, Hiemke et al. 2018) were confirmed on opened pages, while full textbook and guideline texts and the Arabic source book (المرجع الدوائي فى الطب النفسي (2), p. 18) were not examined."
 ---
 
 # Phase One Metabolism
@@ -40,5 +41,5 @@ Pharmacogenetic testing for some enzymes is available and is considered in speci
 
 - Stahl, S. M. Stahl's Essential Psychopharmacology. Cambridge University Press (multiple editions).
 - Brunton, L. L., Hilal-Dandan, R., & Knollmann, B. C. (Eds.). Goodman and Gilman's The Pharmacological Basis of Therapeutics. McGraw-Hill (multiple editions).
-- Hiemke, C., et al. (2018). Consensus guidelines for therapeutic drug monitoring in neuropsychopharmacology. Pharmacopsychiatry, 51(1-2), 9-62.
+- Hiemke, C., et al. (2018). Consensus guidelines for therapeutic drug monitoring in neuropsychopharmacology: Update 2017. Pharmacopsychiatry, 51(1-2), 9-62.
 - Term source in the Atlas book collection: المرجع الدوائي فى الطب النفسي (2), p. 18.

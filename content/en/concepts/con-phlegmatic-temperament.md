@@ -14,7 +14,8 @@ related:
 - id: "con-melancholic-temperament", title: "Melancholic Temperament", type: "مفهوم"
 - id: "con-cycloid-temperament", title: "Cycloid Temperament", type: "مفهوم"
 - id: "con-temperament-risk", title: "Temperament & Risk Factors", type: "مفهوم"
-gaps: []
+gaps:
+- "Humoral origins, Kant, Wundt, Eysenck's two-dimensional mapping, and bibliographic records (Eysenck 1967, Stelmack and Stalikas 1991, Kagan 1994) were confirmed on opened Wikipedia, Lumen Learning, Crossref, and OpenLibrary pages, while full texts and the Arabic source dictionary (قاموس مصطلحات علم النفس, p. 120) were not examined."
 ---
 
 # Phlegmatic Temperament

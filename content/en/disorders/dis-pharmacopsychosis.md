@@ -15,8 +15,8 @@ related:
 - id: "dis-chronic-hallucinatory-psychosis", title: "Chronic Hallucinatory Psychosis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-hallucinogens", title: "Mental and Behavioural Disorders due to Use of Hallucinogens", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The term was described from dictionary glosses and its origin was not traced."
-- "No source page was opened."
+- "The historical origin of the term pharmacopsychosis was not traced."
+- "Substance-induced psychosis, ICD-10 F10-F19 (.5 psychotic disorder), and bibliographic records (DSM-5-TR, WHO 1992, VandenBos 2015, Kaplan and Sadock 10th ed.) were confirmed on opened pages, while full textbook texts, the APA Dictionary entry, and the Arabic source (Zahran, p. 371) were not examined."
 ---
 
 # Pharmacopsychosis

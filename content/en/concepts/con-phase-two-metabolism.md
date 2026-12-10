@@ -14,7 +14,8 @@ related:
 - id: "con-active-metabolite", title: "Active Metabolite", type: "مفهوم"
 - id: "con-phase-one-metabolism", title: "Phase One Metabolism", type: "مفهوم"
 - id: "con-pharmacokinetic-tolerance", title: "Pharmacokinetic Tolerance", type: "مفهوم"
-gaps: []
+gaps:
+- "Glucuronidation, morphine-6-glucuronide, lorazepam and lamotrigine pharmacokinetics, and bibliographic records (Stahl, Goodman and Gilman, Katzung) were confirmed on opened pages, while full textbook texts and the Arabic source book (المرجع الدوائي فى الطب النفسي (2), p. 19) were not examined."
 ---
 
 # Phase Two Metabolism
