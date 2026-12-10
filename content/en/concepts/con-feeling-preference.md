@@ -15,7 +15,7 @@ related:
 - id: "con-enfp-personality-type", title: "ENFP Personality Type", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "Reliability and validity of the MBTI preference scales are debated and were not summarized from individual studies."
+- "Wikipedia (fetched) confirmed the Briggs-Myers origin, Jung basis, sixteen types and the not-for-selection guidance; the sex-difference remark, manual citation and Arabic source were not checked. Reliability and validity of the MBTI preference scales are debated and were not summarized from individual studies."
 ---
 
 # Feeling Preference

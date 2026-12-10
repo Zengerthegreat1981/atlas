@@ -15,7 +15,7 @@ related:
 - id: "con-emotional-closeness", title: "Emotional Closeness", type: "مفهوم"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
-- "Reported links to depression and relationship outcomes were not checked against individual studies."
+- "The Descutner and Thelen (1991) citation and definition were confirmed from a search record and Wikipedia; the Bowlby citation, treatment claims and the Arabic source page were not checked."
 ---
 
 # Fear of Intimacy

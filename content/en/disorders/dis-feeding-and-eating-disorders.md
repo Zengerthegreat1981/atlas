@@ -17,7 +17,7 @@ related:
 - id: "con-restrained-eating", title: "Restrained Eating", type: "مفهوم"
 gaps:
 - "Statistics on frequency and mortality were not checked."
-- "No source page was opened."
+- "A search confirmed the DSM-5 chapter list and that ICD-11 also groups feeding and eating disorders; the pressbooks chapter fetch was blocked (403); textbook and Arabic source were not checked."
 ---
 
 # Feeding and Eating Disorders

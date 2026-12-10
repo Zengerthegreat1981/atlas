@@ -15,7 +15,7 @@ related:
 - id: "con-isolation", title: "Isolation", type: "مفهوم"
 - id: "sch-object-relations", title: "Object Relations Theory", type: "مدرسة"
 gaps:
-- "Several individual cases are poorly documented, and claims about some are disputed; none is treated here as established beyond the widely cited examples."
+- "Wikipedia (Feral child, Genie) confirmed Victor of Aveyron (found 1800, Itard), Kamala and Amala (1920s India, disputed) and Genie (found November 1970, California); the Newton book was confirmed by search; Curtiss 1977 title and Arabic source unchecked. Several individual cases are poorly documented, and claims about some are disputed; none is treated here as established beyond the widely cited examples."
 ---
 
 # Feral Child

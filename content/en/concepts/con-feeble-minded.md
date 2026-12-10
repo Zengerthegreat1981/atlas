@@ -15,7 +15,7 @@ related:
 - id: "con-discrimination", title: "Discrimination", type: "مفهوم"
 gaps:
 - "The exact scope of the term in the Arabic source was not checked."
-- "Dates of specific laws were not verified against the statutes."
+- "The Mental Deficiency Act 1913 (royal assent 15 August 1913, using the category feeble-minded) and Goddard introducing moron (1910) were confirmed from Wikipedia; sterilization laws, Trent and the DSM citation were not checked."
 ---
 
 # Feeble-Minded

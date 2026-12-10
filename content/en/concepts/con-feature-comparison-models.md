@@ -14,7 +14,7 @@ related:
 - id: "con-cognitive-structure", title: "Cognitive Structure", type: "مفهوم"
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
 gaps:
-- "Details of later revisions and empirical comparisons with network models were not checked."
+- "The Smith, Shoben and Rips (1974) citation (Psychological Review 81(3), 214-241) was confirmed by search; the PMC article fetched confirms the defining/characteristic feature account but not the two-stage details; Collins and Loftus and the Arabic source were not checked."
 ---
 
 # Feature Comparison Models

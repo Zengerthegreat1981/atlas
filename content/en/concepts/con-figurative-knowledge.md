@@ -15,7 +15,7 @@ related:
 - id: "con-assimilation", title: "Assimilation: Becoming Part of the Mainstream", type: "مفهوم"
 - id: "con-cognitive-structure", title: "Cognitive Structure", type: "مفهوم"
 gaps:
-- "The source is an archive of counseling books and the exact passage was not located; the description follows Piaget's distinction as generally taught."
+- "The 1971 Piaget and Inhelder Mental Imagery in the Child citation (London: Routledge & Kegan Paul, translator P. A. Chilton) and the figurative/operative contrast were confirmed from a Wellcome Collection record and a search; Genetic Epistemology was not checked. The source is an archive of counseling books and the exact passage was not located; the description follows Piaget's distinction as generally taught."
 ---
 
 # Figurative Knowledge

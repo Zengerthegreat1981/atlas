@@ -13,7 +13,8 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-social-learning", title: "Social Learning Theory (Miller-Dollard)", type: "مفهوم"
 - id: "con-blooms-taxonomy-of-educational-objectives", title: "Bloom's Taxonomy of Educational Objectives", type: "مفهوم"
-gaps: []
+gaps:
+- "Hattie and Timperley (2007) and Black and Wiliam (1998) citations were confirmed by search; the full texts could not be read, and the Arabic source was not checked."
 ---
 
 # Feedback in Learning

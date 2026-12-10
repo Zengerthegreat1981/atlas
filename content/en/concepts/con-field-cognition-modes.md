@@ -14,12 +14,12 @@ related:
 - id: "stu-tolman-cognitive-maps", title: "Edward Tolman's Cognitive Maps in Rats and Men Study", type: "دراسة وبحث"
 - id: "con-latent-learning", title: "Latent Learning", type: "مفهوم"
 gaps:
-- "The Atlas source file for this term is an archive of counseling books; the passage describing the term was not located, so the attribution to Tolman rests on general knowledge of his classification and should be checked."
+- "The six-part list is confirmed by a search and the description of field-cognition modes by a study-aid page; the primary 1949 text was not read. The Atlas source file for this term is an archive of counseling books; the passage describing the term was not located, so the attribution to Tolman rests on general knowledge of his classification and should be checked."
 ---
 
 # Field Cognition Modes
 
-Field cognition modes are one of six kinds of learning proposed by Edward Tolman, in which an organism acquires ways of organizing information about its environment, so that it can find its way and choose among routes. The idea belongs to his cognitive behaviorism and is related to the notion of cognitive maps.
+Field cognition modes are one of six kinds of learning proposed by Edward Tolman. In secondary summaries they are described as innate ways in which perception, memory, and inference function, which experience can also shape and which support the formation of field expectancies. The idea belongs to his cognitive behaviorism and is related to the notion of cognitive maps.
 
 ## Origins
 
@@ -27,7 +27,7 @@ In 1949 Tolman published an article arguing that there is more than one kind of 
 
 ## Core Idea
 
-Field-cognition modes concern how an organism represents the spatial and causal layout of its surroundings. Tolman argued that animals do not only learn chains of responses but form a map-like picture, which allows them to take shortcuts or detours when the usual path is blocked. The modes were considered more complex and more human than basic associations, and they were influenced by the Gestalt idea that perception organizes fields.
+Field-cognition modes concern the manner in which perception, memory, and inference work, and are partly innate and partly shaped by experience. Related to this, Tolman argued that animals do not only learn chains of responses but form a map-like picture, which allows them to take shortcuts or detours when the usual path is blocked. The modes were considered more complex and more human than basic associations, and they were influenced by the Gestalt idea that perception organizes fields.
 
 ## Applications
 

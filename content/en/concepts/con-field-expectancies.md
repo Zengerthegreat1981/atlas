@@ -16,7 +16,7 @@ related:
 - id: "con-expectancy-function", title: "Expectancy Function", type: "مفهوم"
 - id: "con-field-cognition-modes", title: "Field Cognition Modes", type: "مفهوم"
 gaps:
-- "The passage in the source archive was not located; the attribution to Tolman rests on general knowledge of his 1949 classification and should be checked."
+- "The six-part list and the sign-gestalt-expectation description were confirmed by a search and a study-aid page fetch, but the Tolman and Honzik citation was not checked and the passage in the source archive was not located; the attribution to Tolman rests on general knowledge of his 1949 classification and should be checked."
 ---
 
 # Field Expectancies
