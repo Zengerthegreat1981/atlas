@@ -14,7 +14,7 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-constant-error", title: "Constant Error", type: "مفهوم"
 gaps:
-- "Formulas are given in general terms; the exact form used by a particular test should be taken from its manual."
+- "The formula (rights minus wrongs divided by options minus one, omits scored zero) was confirmed from public search summaries; fetched PDFs were unreadable. The exact form used by a particular test should be taken from its manual; the Arabic source page was not checked."
 - "The ongoing debate about whether correction is advisable is summarised only briefly."
 ---
 

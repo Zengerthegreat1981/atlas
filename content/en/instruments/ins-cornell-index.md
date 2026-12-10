@@ -20,7 +20,7 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "ins-comprehensive-anxiety-screening-tool", title: "Comprehensive Anxiety Screening Tool", type: "أداة قياس"
 gaps:
-- "The exact version, authorship, item count and publication year were not verified."
+- "The Cornell Selectee Index (1944) and Cornell Medical Index (1949) were confirmed from public pages, but which of them the Arabic source means, and item counts, were not verified."
 - "Reliability and validity figures were not reviewed."
 - "The relation between this entry and the well-known Cornell medical questionnaire family was not confirmed."
 ---
@@ -31,7 +31,7 @@ The Cornell Index is a self-report questionnaire used in psychiatric and general
 
 ## Purpose
 
-Screening questionnaires of this kind were developed so that a clinician could survey many symptom areas quickly before an interview. The person answers yes or no to a long list of statements about bodily complaints, mood, nervousness and past illness. The idea is that the pattern and number of positive answers show where attention is needed. The Arabic source lists the index among clinical screening tools, and the name points to Cornell University, but the exact version described there was not confirmed.
+Screening questionnaires of this kind were developed so that a clinician could survey many symptom areas quickly before an interview. The person answers yes or no to a long list of statements about bodily complaints, mood, nervousness and past illness. The idea is that the pattern and number of positive answers show where attention is needed. The Arabic source lists the index among clinical screening tools, and the name points to Cornell University, but the exact version described there was not confirmed. Two related Cornell instruments exist: the Cornell Selectee Index, published in 1944 for screening military inductees, and the Cornell Medical Index, created in 1949 and held by Cornell University Medical College as a standardised medical and psychiatric history form.
 
 ## Format and Scoring
 

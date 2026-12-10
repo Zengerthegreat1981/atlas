@@ -14,8 +14,8 @@ related:
 - id: "con-coping-appraisal", title: "Coping Appraisal", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "Labels and groupings of styles differ between authors; the page gives common groupings only in general terms."
-- "The source is a health psychology text whose own classification was not compared."
+- "Labels and groupings of styles differ between authors; the problem-focused, emotion-focused and avoidance distinctions were confirmed from public pages, but the exact 1984 wording was not."
+- "The Arabic source book page could not be checked, so its own classification was not compared."
 ---
 
 # Coping Styles

@@ -14,8 +14,8 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
 gaps:
-- "The source is a clinical psychology textbook and uses the term in a health-behaviour or stress context; which model it follows could not be confirmed."
-- "The page describes the idea in general terms, with attributions limited to those the author is confident of."
+- "Secondary appraisal (Lazarus and Folkman) and coping appraisal in protection motivation theory (Rogers, 1983, with response efficacy and self-efficacy) were confirmed from public pages; the Rogers chapter itself was not opened."
+- "The source book (Arabic) page could not be checked, so which model it follows is unconfirmed."
 ---
 
 # Coping Appraisal

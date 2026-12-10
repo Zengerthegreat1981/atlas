@@ -21,7 +21,7 @@ related:
 - id: "con-emotion-oriented-coping", title: "Emotion-Oriented Coping", type: "مفهوم"
 - id: "con-emotional-management", title: "Emotional Management", type: "مفهوم"
 gaps:
-- "Item counts and subscale names were stated from general knowledge and not confirmed."
+- "Item count (60 items, 15 scales of four items, four-point response) and the 1989 reference were confirmed from the author's public page; the Arabic source-book page could not be checked."
 - "Arabic adaptation studies were not reviewed."
 - "Dispositional and situational versions were not compared."
 ---
@@ -36,7 +36,7 @@ The scale was constructed from theory on stress and coping, particularly the dis
 
 ## Structure
 
-The full inventory is made up of several scales, each representing a specific coping strategy, with a few items per scale. Respondents rate on a four-point scale how much they do or did what each item states. Researchers can use scale scores separately, or combine them into broader groupings of adaptive and less adaptive coping. A shorter version was later developed for situations where time is limited.
+The full inventory is made up of several scales, each representing a specific coping strategy, with four items per scale (60 items in 15 scales in the full version). Respondents rate on a four-point scale how much they do or did what each item states. Researchers usually use the scale scores separately; the developer advises against combining them into overall adaptive or maladaptive composites. A shorter version, the Brief COPE, was later developed for situations where time is limited.
 
 ## Use and Critique
 

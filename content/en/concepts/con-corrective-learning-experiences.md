@@ -15,6 +15,7 @@ related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 gaps:
 - "The source book discusses this in a general psychopathology context; the model it draws on was not identified."
+- "Alexander and French (1946) as the origin of the corrective emotional experience was confirmed from public pages; the Oxford Guide chapters and the criticism section were not checked."
 - "Different therapy schools use closely related phrases, and the page does not credit the term to one."
 ---
 

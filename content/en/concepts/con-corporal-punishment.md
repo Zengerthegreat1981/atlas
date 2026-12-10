@@ -14,7 +14,8 @@ related:
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 gaps:
 - "Legal status differs by country and changes over time, so the page makes no statements about current law."
-- "Effect sizes from individual studies are not quoted because none were checked."
+- "The Gershoff and Grogan-Kaylor (2016) citation and its main findings (associations with aggression, antisocial behaviour and mental health problems, no clear benefit) were confirmed from public summaries; the paper itself and General Comment No. 8 were not opened."
+- "The Arabic source book page could not be checked."
 ---
 
 # Corporal Punishment

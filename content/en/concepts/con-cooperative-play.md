@@ -14,8 +14,8 @@ related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "thk-vygotsky", title: "Lev Vygotsky", type: "مفكر"
 gaps:
-- "The stage sequence of play is given as it appears in a commonly cited classification; the original publication was not opened."
-- "Typical ages are approximate."
+- "The six-category sequence and the Parten (1932) reference were confirmed from public secondary pages; the original article was not opened."
+- "Typical ages are approximate; the Arabic source-book page could not be checked."
 ---
 
 # Cooperative Play

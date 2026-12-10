@@ -16,7 +16,7 @@ related:
 - id: "con-health-promotion", title: "Health Promotion", type: "مفهوم"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The research findings on Type A and hostility were recalled from general knowledge and not verified in a source page."
+- "The Kop (1999) reference was confirmed from its public abstract record (Psychosomatic Medicine 61, 476-487, hostility among chronic factors); the Type A and depression statements and the Taylor textbook page were not checked in a source."
 ---
 
 # Coronary Heart Disease

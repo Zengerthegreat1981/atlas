@@ -14,8 +14,8 @@ related:
 - id: "con-in-group", title: "In-group", type: "مفهوم"
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 gaps:
-- "The source is a chapter of an evolutionary psychology textbook; the examples and studies it uses were not checked."
-- "The page names no individual researchers."
+- "The Kurzban, Tooby and Cosmides (2001) PNAS reference was confirmed (volume, pages and its coalition-tracking argument) from public abstract pages; the Buss chapter pages in the Arabic source book could not be checked."
+- "The page names no individual researchers in its text."
 ---
 
 # Cooperative Coalitions
