@@ -13,8 +13,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The source is a book explaining results of an Extended DISC leadership scale; the publisher's exact wording and norms were not checked."
-- "The history of DISC is described in general terms; the link between early writing on emotion and the later questionnaires is not verified here."
+- "Marston (1928) as the origin of the four DISC types and Clarke (1956) as author of the first instrument were confirmed on the Wikipedia DISC page; the original label for the fourth type is compliance."
+- "The publisher's wording and norms of the Extended DISC scale in the Arabic source book were not checked."
 ---
 
 # Compliance Style (DISC)
@@ -23,7 +23,7 @@ The compliance style is one of the four behavioral styles in DISC models, a fami
 
 ## Background
 
-DISC is a popular framework in training and leadership development. It sorts behavior along two dimensions, how outgoing or reserved a person is and how task-focused or people-focused, which together yield four styles: dominance, influence, steadiness and compliance. Its roots are often traced to early twentieth-century writing about emotions and behavior, but modern DISC questionnaires are commercial products and differ in wording and scoring.
+DISC is a popular framework in training and leadership development. It sorts behavior along two dimensions, how outgoing or reserved a person is and how task-focused or people-focused, which together yield four styles: dominance, influence, steadiness and compliance. Its roots are traced to William Moulton Marston's 1928 book Emotions of Normal People, which named four primary responses: dominance, inducement, submission and compliance (the last glossed as adjustment to a stronger force). The first self-report instrument based on it came later, from Walter Clarke in 1956. Modern DISC questionnaires are commercial products and differ in wording and scoring.
 
 ## Typical Description
 

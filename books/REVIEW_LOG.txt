@@ -475,3 +475,6 @@ con-concordance-rate: kept-unverified (searched; fetched Wikipedia Concordance (
 con-concretization: kept-unverified (searched via Piaget stage fetch of Wikipedia Piaget's theory confirming concrete operational stage; Inhelder-Piaget 1958 not opened; Arabic citation unchecked)
 con-condensation: kept-unverified (searched; fetched Wikipedia Condensation (psychology) confirming Freud's concept; Interpretation of Dreams chapter VI seen via search; Laplanche-Pontalis not opened; Arabic citation unchecked)
 dis-conduct-disorder-confined-to-the-family-context: kept-unverified (searched; fetched NHS ICD-10 browser confirming F91.0 definition and subtypes; ICD-11 and DSM statements unchecked; Arabic citation unchecked)
+ins-comprehensive-anxiety-screening-tool: kept-unverified (search found no instrument of this exact name; closest SPQ/CESA noted; Arabic source unchecked)
+ins-comprehensive-attention-battery: kept-unverified (no instrument of this exact name found; DalCAB page fetched, not shown identical; Arabic source unchecked)
+con-compulsive-cleanliness: kept-unverified (AAFP OCD review fetched confirms contamination/washing, ERP, SSRIs; Arabic dictionary citation unchecked)

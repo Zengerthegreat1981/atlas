@@ -21,7 +21,7 @@ related:
 - id: "ins-gad7", title: "Generalized Anxiety Disorder 7-item Scale (GAD-7)", type: "أداة قياس"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "No single published instrument of this name was identified; the term may be descriptive."
+- "A web search in this review found no published instrument with this exact name; the closest named screens were the Specific Phobia Questionnaire and the Center for Epidemiologic Studies Anxiety Scale (the latter page could not be opened), so the term may be descriptive."
 - "Items, scoring and cut-offs were not confirmed."
 - "The source book on phobias was not examined beyond the entry location."
 ---

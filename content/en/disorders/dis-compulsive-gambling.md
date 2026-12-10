@@ -15,7 +15,8 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 gaps:
-- "The history of the classification was recalled from general knowledge and not verified in a source page."
+- "Confirmed in search summaries: pathological gambling entered DSM-III in 1980 as an impulse control disorder, DSM-5 renamed it gambling disorder and moved it to substance-related and addictive disorders, and ICD-11 lists gambling disorder as 6C50; the Petry book (APA, 2005) exists. Publisher pages for the DSM and WHO texts could not be opened (blocked)."
+- "The four-of-nine criteria threshold, the risk-factor statements and the Arabic source-book citation were not checked in a fetched page."
 ---
 
 # Compulsive Gambling

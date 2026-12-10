@@ -15,8 +15,8 @@ related:
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 gaps:
-- "Names and number of composite scores differ between test editions; the page describes the general idea and gives no edition-specific details."
-- "The source entry in the Arabic psychometrics text was not compared line by line."
+- "Full Scale IQ mean 100 and SD 15 and the index-score structure of the WAIS were confirmed on the Wikipedia WAIS page; the textbook entries in Sources and the Arabic psychometrics source were not checked."
+- "Names and number of composite scores differ between test editions; the page gives no edition-specific details."
 ---
 
 # Composite IQ

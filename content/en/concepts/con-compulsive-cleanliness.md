@@ -14,7 +14,7 @@ related:
 - id: "con-ocd-disorder", title: "Obsessive-Compulsive Disorder (OCD)", type: "مفهوم"
 - id: "con-exposure-therapy", title: "Exposure Therapy", type: "مفهوم"
 gaps:
-- "The source is a dictionary of psychology and education terms; its exact definition was not checked."
+- "Confirmed in the AAFP review (2015): contamination with washing or cleaning is a listed OCD symptom pattern, exposure and response prevention is the most effective psychotherapy, and SSRIs are first-line medication; the older psychodynamic remark, the textbook entries and the Arabic dictionary citation were not checked."
 - "Prevalence figures and specific treatment outcomes are deliberately omitted because they were not verified."
 ---
 

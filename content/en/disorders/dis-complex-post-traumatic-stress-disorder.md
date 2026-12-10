@@ -16,7 +16,8 @@ related:
 - id: "dis-bpd", title: "Borderline Personality Disorder (BPD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-stress-disorder", title: "Acute Stress Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The role of Herman and the ICD-11 status were recalled from general knowledge and not verified in a source page."
+- "Confirmed in the US VA National Center for PTSD page: complex PTSD is an ICD-11 diagnosis and not in DSM-5, Herman 1992 is the first formulation, and the ICD-11 core and self-organisation symptoms match the page."
+- "The detail that DSM-5-TR adds a dissociative specifier, the diagnostic duration wording, and the Arabic source-book citation were not checked."
 ---
 
 # Complex Post-Traumatic Stress Disorder

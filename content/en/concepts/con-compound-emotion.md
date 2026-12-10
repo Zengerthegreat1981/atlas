@@ -13,8 +13,7 @@ related:
 - id: "con-primary-emotion", title: "Primary Adaptive Emotions", type: "مفهوم"
 - id: "con-moral-emotion", title: "Moral Emotion", type: "مفهوم"
 gaps:
-- "Which blends are named in the source textbook was not checked."
-- "The page does not attribute the idea of emotion blends to a specific theorist."
+- "Plutchik's eight primary emotions and mixture model, and the 2001 American Scientist citation, were confirmed on Wikipedia and in search results; the Ekman (1992) and dictionary entries and the specific blends in the Arabic textbook were not checked."
 ---
 
 # Compound Emotion
@@ -23,7 +22,7 @@ A compound emotion is a feeling that is understood as a blend or combination of 
 
 ## Core Idea
 
-The compound view starts from the assumption that there are basic emotions, for example fear, anger, joy and sadness, which are fairly distinct in experience and expression. More elaborate feelings are then explained as mixtures, or as basic emotions combined with thoughts, memories or social meanings. On this view a person may feel anger and sadness together, or joy tinged with fear, and the mixture gives the emotion its particular character.
+The best known version is Robert Plutchik's model (the wheel of emotions, 1980), which proposes eight primary emotions and treats other emotions as mixtures of them. The compound view starts from the assumption that there are basic emotions, for example fear, anger, joy and sadness, which are fairly distinct in experience and expression. More elaborate feelings are then explained as mixtures, or as basic emotions combined with thoughts, memories or social meanings. On this view a person may feel anger and sadness together, or joy tinged with fear, and the mixture gives the emotion its particular character.
 
 ## Examples
 

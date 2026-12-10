@@ -13,8 +13,8 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 - id: "con-cognitive-strategies", title: "Cognitive Strategies", type: "مفهوم"
 gaps:
-- "The source is a cognitive psychology textbook and the specific framework it draws on (a cognitive-style dimension) could not be identified with confidence."
-- "No theorist is named on this page for that reason."
+- "The origin of the cognitive complexity-simplicity construct in Bieri (1955), a student of Kelly, was confirmed on a repertory-grid manual page (University of Barcelona); the Bieri paper itself and the other Sources entries were not opened."
+- "The source is a cognitive psychology textbook and the specific framework it draws on was not identified; the Arabic source-book citation was not checked."
 ---
 
 # Complexity Versus Simplicity
@@ -27,7 +27,7 @@ Cognitive complexity usually refers to the number of distinct dimensions or cate
 
 ## Background
 
-Several traditions have used the contrast. Personal construct theory and work on conceptual systems described people as differing in how many constructs they use to interpret others. In the study of cognitive styles, texts treat complexity and simplicity as one of several bipolar dimensions along with others such as flexibility and rigidity. The source Arabic cognitive psychology textbook lists it among such pairs, but this page does not assign the dimension to a specific author.
+Several traditions have used the contrast. The term cognitive complexity-simplicity is usually credited to James Bieri (1955), a student of George Kelly, who applied Kelly's repertory grid to measure how many independent dimensions a person uses to construe others' behaviour. Personal construct theory and work on conceptual systems described people as differing in how many constructs they use to interpret others. In the study of cognitive styles, texts treat complexity and simplicity as one of several bipolar dimensions along with others such as flexibility and rigidity. The source Arabic cognitive psychology textbook lists it among such pairs, but this page does not tie the textbook's wording to a specific author.
 
 ## Applications
 

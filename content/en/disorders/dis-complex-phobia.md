@@ -15,7 +15,8 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
-- "The simple and complex phobia distinction was not traced to its author and is not used in DSM-5-TR."
+- "The informal simple versus complex phobia division (complex = agoraphobia and social phobia) was confirmed in patient-information sources (News-Medical, HSE/NHS); its original author was not traced and it is not used in DSM-5-TR."
+- "The textbook entries in Sources (Sadock, Barlow) and the Arabic source-book citation were not checked."
 ---
 
 # Complex Phobia

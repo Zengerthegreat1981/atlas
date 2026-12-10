@@ -20,8 +20,8 @@ related:
 - id: "con-supervisory-attention", title: "Supervisory Attention", type: "مفهوم"
 - id: "ins-backward-digit-span", title: "Backward Digit Span", type: "أداة قياس"
 gaps:
-- "Whether this is a published battery or a descriptive term was not resolved."
-- "The tasks included were not identified."
+- "A web search in this review found no published test with this exact name; a similarly titled published battery, the Dalhousie Computerized Attention Battery (eight reaction-time tests across alerting, orienting and executive control, Frontiers in Psychology, 2016), was opened but is not shown to be the same instrument."
+- "The tasks included in the named battery were not identified."
 - "The source book is a general-reader text, so no manual data are available."
 ---
 
