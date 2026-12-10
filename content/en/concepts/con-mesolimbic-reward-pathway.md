@@ -15,6 +15,7 @@ related:
 - id: "sch-biological-neuro", title: "Biological & Neuropsychology", type: "مدرسة"
 gaps:
   - "Anatomical detail is given at textbook level and no specific experimental study is described."
+  - "The Arabic source-book citation (فهم الأمراض النفسية منطقيا (دين برنيت), p. 333) could not be verified from public sources."
 ---
 
 # Mesolimbic Reward Pathway

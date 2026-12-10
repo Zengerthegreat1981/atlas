@@ -42,5 +42,5 @@ Critics have questioned whether Western diagnostic categories fit all cultures, 
 ## Sources
 
 - Inter-Agency Standing Committee. (2007). IASC Guidelines on Mental Health and Psychosocial Support in Emergency Settings. IASC.
-- World Health Organization. Psychological First Aid: Guide for Field Workers. World Health Organization.
+- World Health Organization, War Trauma Foundation, and World Vision International. (2011). Psychological First Aid: Guide for Field Workers. World Health Organization.
 - Term source in the Atlas book collection: دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا (2017), p. 18.

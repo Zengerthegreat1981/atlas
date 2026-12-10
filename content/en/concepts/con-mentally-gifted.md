@@ -16,6 +16,7 @@ related:
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 gaps:
   - "Cut-off scores differ between countries and programs; no single national standard is stated."
+  - "The Arabic source-book citation (الإرشاد النفسي عبر مراحل العمر, p. 602) could not be verified from public sources."
 ---
 
 # Mentally Gifted

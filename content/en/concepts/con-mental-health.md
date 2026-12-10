@@ -14,7 +14,8 @@ related:
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
-gaps: []
+gaps:
+  - "The Arabic source-book citation (مكتبة نور المعاني مصطلحات في علم النفس (2), p. 70) could not be verified from public sources."
 ---
 
 # Mental Health

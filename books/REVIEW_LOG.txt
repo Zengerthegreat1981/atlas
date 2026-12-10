@@ -1134,3 +1134,29 @@ con-mood-neutral-delusion: kept-unverified: Kingdon&Turkington 2005 confirmed (G
 con-morale: kept-unverified: general definition confirmed (Wikipedia opened), Stouffer 1949 confirmed via search, Manning 1991 chapter not found; Arabic source uncheckable
 con-moron: corrected: Goddard 1910 coinage added, Greek root confirmed, ranges hedged; Trent not opened; Arabic source uncheckable so badge kept
 con-motion-perception: kept-unverified: Wertheimer 1912 confirmed (Wikipedia opened), MT/akinetopsia via search (PMC fetch-blocked); gap added; Arabic source uncheckable
+con-mental-mechanisms: corrected: noted broader APA Dictionary sense of mental mechanism and Vaillant 1992 editor role; Freud 1936 and defense claims confirmed via opened Wikipedia/APA/Crossref; Arabic source-book citation uncheckable
+con-mental-styles: kept-unverified: cognitive/learning styles claims, Sternberg & Zhang 2001, and Pashler et al. 2008 confirmed via opened Wikipedia/OpenAlex/Crossref; Arabic source-book citation uncheckable so badge stays
+con-narcissistic-defences: kept-unverified: Kernberg 1975 book confirmed; idealization not found in his list (page does not attribute), Arabic source uncheckable
+con-narcissistic-regression: kept-unverified: Freud 1914 withdrawal of libido to self confirmed (illness, sleep); Laplanche and Arabic source uncheckable
+con-narcodiagnosis: kept-unverified: Horsley 1943 Narco-Analysis OUP confirmed via Wellcome catalogue; other refs and Arabic source unchecked; gap added
+con-need-for-a-frame-of-orientation: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-abasement: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-control: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-deference: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-infavoidance: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-recognition: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-relatedness: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-success: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-for-transcendence: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-need-integrate: kept-unverified: Fromm/Murray/SDT/Atkinson/Deci citations and core claims confirmed via Wikipedia, SimplyPsychology, search (PubMed fetch-blocked); Arabic source-book citation uncheckable so badge stays
+con-mental-toughness: kept-unverified: sport-psychology claims and Jones et al. 2002 / Clough et al. 2002 citations confirmed via opened Wikipedia/Crossref/SCIRP; Arabic source-book citation uncheckable so badge stays
+con-mentally-gifted: kept-unverified: giftedness/IQ claims and Terman 1925 / Subotnik et al. 2011 citations confirmed via opened Wikipedia/Crossref; Arabic source-book citation uncheckable so badge stays
+con-mesolimbic-reward-pathway: kept-unverified: neurobiology/reward claims and Schultz et al. 1997 / Berridge & Robinson 1998 citations confirmed via opened Wikipedia/Crossref; Arabic source-book citation uncheckable so badge stays
+con-metacognitive-abilities: kept-unverified: metacognition claims and Flavell 1979 / Schraw & Dennison 1994 citations confirmed via opened Wikipedia/Crossref; Arabic source-book citation uncheckable so badge stays
+con-narcohypnosis: kept-unverified: related drug-assisted terms confirmed via MeSH entry; origin and refs unchecked, Arabic source uncheckable
+dis-nasal-reflex-neurosis: corrected: Fliess 1893 monograph The Nasal Reflex Neurosis confirmed (PMC article), attribution fixed; Arabic source uncheckable
+con-natural-reinforcement: kept-unverified: fetch-blocked on all result pages; nothing confirmed
+con-naturalistic-fallacy: kept-unverified: Moore 1903 coinage and open-question argument confirmed via SEP; Arabic source uncheckable
+con-nature-nurture-issue: kept-unverified: Galton 1874 Macmillan confirmed via Wellcome; other refs and Arabic source unchecked
+con-necessity-and-psychic-determinism: kept-unverified: Freud 1901 slips as motivated confirmed (online text); other refs and Arabic source uncheckable
+dis-necrophobia: kept-unverified: definition as specific phobia confirmed via Wikipedia; DSM-5-TR/ICD-11 and textbook refs unopened, Arabic source uncheckable

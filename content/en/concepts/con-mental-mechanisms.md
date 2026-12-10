@@ -19,7 +19,7 @@ gaps:
 
 # Mental Mechanisms
 
-Mental mechanisms is an older psychiatric and psychoanalytic term for the unconscious mental processes by which a person manages conflict, anxiety and painful feelings, and which shape symptoms and behavior. In modern usage the same ground is usually covered by the phrase defense mechanisms, and the older label survives mostly in dictionaries and historical texts. The Arabic term in the source is translated as the mental tricks or devices of the mind.
+Mental mechanisms is an older psychiatric and psychoanalytic term for the unconscious mental processes by which a person manages conflict, anxiety and painful feelings, and which shape symptoms and behavior. In modern usage the same ground is usually covered by the phrase defense mechanisms, and the older label survives mostly in dictionaries and historical texts (where mental mechanism can also refer more broadly to general ego functions such as perception, memory and language alongside defenses). The Arabic term in the source is translated as the mental tricks or devices of the mind.
 
 ## Origins
 
@@ -40,5 +40,5 @@ The concept has been criticized as hard to test, since mechanisms are inferred a
 ## Sources
 
 - Freud, A. (1936). The Ego and the Mechanisms of Defence. Hogarth Press.
-- Vaillant, G. E. (1992). Ego Mechanisms of Defense: A Guide for Clinicians and Researchers. American Psychiatric Press.
+- Vaillant, G. E. (Ed.). (1992). Ego Mechanisms of Defense: A Guide for Clinicians and Researchers. American Psychiatric Press.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس الحديث والتربية (عبد الرحمن العيسوي), p. 158.
