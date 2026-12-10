@@ -15,6 +15,7 @@ related:
 - id: "con-basic-personality-structure", title: "Basic Personality Structure", type: "مفهوم"
 gaps:
 - "The term's use in the source (a personality theories text) could not be matched to a specific author with certainty; the association with W. H. Sheldon's physique classification is tentative."
+- "No opened public source mentioned gynandromorphy as a Sheldon index, so that attribution remains unconfirmed."
 - "The Arabic label is unusual and the English rendering may not match the text exactly."
 ---
 

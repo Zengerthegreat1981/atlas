@@ -18,7 +18,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The factor names, authors and years were given from general knowledge and not verified."
+- "A bibliographic listing confirmed a 1943 Guilford-Martin GAMIN manual; the factor names were not confirmed."
 - "Item numbers and norms were not reviewed."
 - "The current availability of the inventory was not checked."
 ---

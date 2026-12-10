@@ -15,7 +15,7 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-agraphobia", title: "Agraphobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The earliest use of the word gynophobia was not confirmed."
+- "An 1886 earliest use attributed to Oliver Wendell Holmes Sr. appears in an encyclopedia page citing the Oxford English Dictionary; it was not checked at the dictionary itself."
 - "No research specific to this fear was reviewed."
 ---
 

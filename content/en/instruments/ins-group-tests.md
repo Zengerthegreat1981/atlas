@@ -20,7 +20,7 @@ related:
 - id: "con-teacher-made-tests", title: "Teacher-Made Tests", type: "مفهوم"
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 gaps:
-- "The details of the Army tests were given from general knowledge and not verified."
+- "The Army Alpha and Beta history was confirmed on Wikipedia; other details were not checked against a primary source."
 - "Examples of current group tests were not listed."
 - "The dictionary definition in the source book was not compared."
 ---

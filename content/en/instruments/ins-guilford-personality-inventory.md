@@ -21,7 +21,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
 - "Which Guilford inventory the Arabic title refers to was not determined."
-- "The trait list was given from general knowledge and not verified."
+- "The ten Guilford-Zimmerman traits and its 1948 date were confirmed on Wikipedia; the mapping to the Arabic entry and the Guilford-Martin details were not."
 - "Norms and reliability were not reviewed."
 ---
 

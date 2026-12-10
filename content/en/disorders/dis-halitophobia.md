@@ -16,7 +16,7 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Prevalence and course data were not checked against a source."
-- "No source page was opened."
+- "The Phillips and Menard (2011) citation and the ICD-11 and DSM coding were checked against a public encyclopedia page; the primary articles were not opened."
 ---
 
 # Halitophobia

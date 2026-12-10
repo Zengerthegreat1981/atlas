@@ -14,7 +14,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 gaps:
-- "The page follows the common attribution to Raymond Cattell, which was not verified in the source text."
+- "The 1948 Psychological Review citation (55, 48-63) was confirmed in a bibliographic listing; the Arabic source text and Cattell's detailed claims were not checked."
 - "Cattell's specific dimensions and measures are not described."
 ---
 

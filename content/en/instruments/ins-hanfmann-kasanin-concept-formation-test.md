@@ -20,7 +20,7 @@ related:
 - id: "ins-absurdities-test", title: "Absurdities Test", type: "أداة قياس"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "Names and dates were given from general knowledge and not verified."
+- "The 1937 publication (Journal of Psychology, 3, 521-540) and the Vygotsky and Sakharov lineage were seen only in secondary sources; the original paper was not opened."
 - "Scoring rules and any norms were not reviewed."
 - "Findings on schizophrenia were described in general terms and were not checked against studies."
 ---

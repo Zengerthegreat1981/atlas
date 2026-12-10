@@ -20,7 +20,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The factor names, authors and years were given from general knowledge and not verified."
+- "A bibliographic listing confirmed a Guilford-Martin STDCR manual; the factor names and years were not confirmed."
 - "Items and norms were not reviewed."
 - "Current availability was not checked."
 ---

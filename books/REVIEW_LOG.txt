@@ -807,3 +807,23 @@ ins-group-dimensions-description-questionnaire: kept-unverified: fetch-blocked (
 con-group-effect: kept-unverified: Wikipedia social facilitation opened (Triplett, Zajonc fit); Arabic source uncheckable
 con-gifted: kept-unverified: Renzulli 1978 confirmed via UConn page; Gagne 2004/Colangelo not confirmed; Arabic dictionary uncheckable
 dis-global-developmental-delay: kept-unverified: CPS statement fetched confirms age/domains/causes; DSM/ICD/Sadock/Arabic book not opened
+con-guilt-complex: kept-unverified: Jung complex origin confirmed (wiki), 1934 review and Arabic source not checked
+con-guilt-feeling: kept-unverified: Baumeister 1994 citation confirmed via search, pubmed fetch-blocked; Arabic source uncheckable
+con-guilt-theory-of-neurosis: kept-unverified: Mowrer real-guilt theory and 1961/1964 works confirmed (wiki), publishers and Arabic source unchecked
+con-guilt-trip: kept-unverified: usage confirmed (wiki, Simon, Forward); Arabic source uncheckable
+con-gynandromorphy: kept-unverified: Sheldon 1940/1942 books confirmed, gynandromorphy index not found in opened sources; gaps updated
+dis-gynophobia: kept-unverified: meaning, Greek roots, ICD-11 inclusion, misogyny distinction confirmed (wiki); Arabic source uncheckable; gaps updated
+con-half-life: kept-unverified: half-life, 4-5 half-lives steady state, first-order caveats confirmed (wiki); Arabic source uncheckable
+dis-halitophobia: kept-unverified: ORS ICD-11/DSM coding and Phillips-Menard 2011 citation confirmed (wiki; PMC fetch-blocked); Arabic source uncheckable; gaps updated
+con-handicapped-children: kept-unverified: 1975 US Act and CRPD 2006 confirmed (wiki); Arabic source uncheckable
+ins-hanfmann-kasanin-concept-formation-test: kept-unverified: Hanfmann/Kasanin, Vygotsky lineage, 1937 paper confirmed via search and wiki; Arabic source uncheckable; gaps updated
+con-group-loyalty: kept-unverified: Wikipedia SIT (Tajfel/Turner 1979 ref) and moral foundations (Haidt 2012 Pantheon, loyalty) opened; Forsyth and Arabic dictionary not checked
+con-group-membership: kept-unverified: Baumeister&Leary 1995 (PB 117, 497-529) confirmed via search; Wikipedia need-to-belong opened; Arabic book uncheckable
+con-group-morale: kept-unverified: Shils&Janowitz 1948 POQ 12 280-315 confirmed via search (page fetch blocked/fetch-blocked); Hawthorne/Forsyth/Arabic not opened
+ins-group-personality-projective-test: kept-unverified: Holtzman group inkblot technique opened at encyclopedia.com (group projective plausible, limited reliability remark); this test itself unidentified; Arabic book uncheckable
+con-group-syntality: kept-unverified: Cattell 1948 Psych Rev 55:48-63 confirmed by search and Wikipedia Cattell page opened; gap updated; Arabic source uncheckable
+ins-group-tests: kept-unverified: Wikipedia Army Alpha opened confirms WWI group tests; gap updated; textbook/Arabic dictionary not checked
+con-growth-potential: kept-unverified: Davidson et al 2010 Wiley-Blackwell confirmed via search (fetch-blocked for review); Maslow/Rogers/Arabic book not opened
+ins-guilford-martin-gamin-inventory: kept-unverified: fetch-blocked (dtic 403); search confirmed 1943 GAMIN manual; factor names unconfirmed; gap updated
+ins-guilford-martin-stdcr-inventory: kept-unverified: fetch-blocked (dtic 403); search listed STDCR manual; factors unconfirmed; arabpsychology page opened, mentions Guilford-Martin ancestry of GZTS
+ins-guilford-personality-inventory: kept-unverified: Wikipedia GZTS opened confirms ten traits and 1948; arabpsychology page opened; mapping to Arabic entry unconfirmed
