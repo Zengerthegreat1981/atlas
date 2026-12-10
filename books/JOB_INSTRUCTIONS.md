@@ -22,3 +22,8 @@ Agent rules for each assigned page content/en/<folder>/<slug>.md:
 - No direct quotations added, no invented facts; the standalone word "pending" must not appear; never change slug, id, type, part, level, related, edges; UTF-8, LF; touch only assigned pages and the review log; no git commands that change anything; no files outside the scratchpad subfolder named after the agent's task.
 - Log each page to books/REVIEW_LOG.txt right after finishing it (append one line). Final reply under 80 words.
 After each pair of agents: PYTHONUTF8=1 python3 scripts/build_atlas.py en --strict; python3 scripts/check_en_release.py --strict (0 duplicate ids); if clean, `git add` only the changed page files and books/REVIEW_LOG.txt and commit locally with the trailer "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>".
+
+## Status update (2026-12-10, afternoon)
+- Task 1 (generic pages) is complete once REVIEW_LOG.txt has all 167 slugs of books/review_generic.txt.
+- Task 2 now uses books/review_queue.txt (slug|folder|batch, 1,583 pages, already excludes reviewed ones). Give each agent the next 10 unreviewed lines (skip slugs already in REVIEW_LOG.txt). Run at least one specific web search per page and open a result; log each page right after finishing it (not at the end). After each pair: build_atlas.py en --strict, check_en_release.py --strict, then `python3 -I scripts/commit_queue.py START END` for the line range just reviewed (1-based lines of review_queue.txt; ranges of both agents can be committed together, e.g. 1 20).
+- Keep going until usage reaches 85%, then schedule the next one-shot at resetsAt + 10 minutes as described above.
