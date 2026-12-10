@@ -15,8 +15,8 @@ related:
 - id: "dis-halitophobia", title: "Halitophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-chemophobia", title: "Chemophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The use of the term in the phobia literature was not verified; the headache usage was recalled from general knowledge."
-- "No source page was opened."
+- "Osmophobia as a migraine symptom and as fear of odors, and the Greek etymology, were confirmed on Wikipedia; the DSM-5-TR statements on specific phobia and treatment were not opened."
+- "The listed reference books and the Arabic source-book page were not opened."
 ---
 
 # Osmophobia

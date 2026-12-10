@@ -15,8 +15,7 @@ related:
 - id: "dis-neurocognitive-disorders", title: "Neurocognitive Disorders", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The identification with general paresis due to neurosyphilis was stated from general knowledge."
-- "No source page was opened."
+- "The identification with general paresis due to late syphilis, its main symptoms, the 1913 finding of spirochaetes in the brain and the effect of penicillin were confirmed in a public encyclopedia entry; classification details and the Atlas source book page were not examined."
 ---
 
 # Paralytic Dementia

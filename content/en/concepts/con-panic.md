@@ -15,6 +15,7 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The source dictionary's definition was not examined"
+- "The citation for Clark (1986) and the catastrophic misinterpretation model were confirmed from a university repository record; the origin of the word from the god Pan was supported by dictionary search results only, and the ten-minute peak was not checked"
 ---
 
 # Panic

@@ -15,8 +15,8 @@ related:
 - id: "dis-chronic-hallucinatory-psychosis", title: "Chronic Hallucinatory Psychosis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-climacteric-psychosis", title: "Climacteric Psychosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 block description was given in general terms and not checked against the text."
-- "No source page was opened."
+- "The ICD-10 block description was not checked against the WHO text (the online ICD-10 browser did not load); the general idea of organic mental disorders and the obsolescence of the term were confirmed on Wikipedia."
+- "The listed reference books and the Arabic source-book page were not opened."
 ---
 
 # Organic Psychosis

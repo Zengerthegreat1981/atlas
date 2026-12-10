@@ -16,8 +16,8 @@ related:
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mixed-anxiety-and-depressive-reaction", title: "Mixed Anxiety and Depressive Reaction", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The specific examples listed in the manual were described from general knowledge."
-- "No source page was opened."
+- "The examples (limited-symptom attacks, generalized anxiety not more days than not, khyal cap, ataque de nervios) were confirmed on PsychDB; the DSM-5-TR text itself was not opened."
+- "The listed reference books and the Arabic source-book page were not opened."
 ---
 
 # Other Specified Anxiety Disorder

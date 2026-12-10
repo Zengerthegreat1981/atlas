@@ -14,8 +14,8 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mild-depressive-episode", title: "Mild Depressive Episode", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The specific examples listed in the manual were described from general knowledge."
-- "No source page was opened."
+- "The examples (recurrent brief depression, short-duration depressive episode, depressive episode with insufficient symptoms) were confirmed on PsychDB; the DSM-5-TR text itself was not opened."
+- "The listed reference books and the Arabic source-book page were not opened."
 ---
 
 # Other Specified Depressive Disorder

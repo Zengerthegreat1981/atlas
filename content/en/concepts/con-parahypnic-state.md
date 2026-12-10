@@ -14,11 +14,12 @@ related:
 gaps:
 - "The source dictionary's exact definition was not examined"
 - "the term is not in current standard classifications as a diagnosis"
+- "a web search found no public source defining the word parahypnic, so its meaning here is inferred from the prefix; the description of parasomnia was confirmed in a public encyclopedia entry"
 ---
 
 # Parahypnic State
 
-Parahypnic state is a descriptive term used in some older dictionaries for a condition that accompanies or borders on sleep, in which the person is neither fully asleep nor fully awake or shows unusual behaviour related to sleep. It overlaps with what is now classed as parasomnia, the group of sleep disorders involving abnormal movements, behaviours, emotions or perceptions during sleep. The term is not a current diagnosis, but it appears in the literature and in bilingual dictionaries.
+Parahypnic state is a term whose origin and exact definition could not be confirmed in public sources. It appears to refer to a condition that accompanies or borders on sleep. If so, it overlaps with what is now classed as parasomnia, the group of sleep disorders involving abnormal movements, behaviours, emotions or perceptions during sleep. The term is not a current diagnosis and is not standard in current classifications.
 
 ## Meaning
 

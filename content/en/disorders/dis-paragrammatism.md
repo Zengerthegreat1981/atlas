@@ -16,8 +16,8 @@ related:
 - id: "dis-competence-aphasia", title: "Competence Aphasia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-expressive-language-disability", title: "Expressive Language Disability", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The classical association with fluent aphasia was stated from general knowledge."
-- "No source page was opened."
+- "The association with fluent aphasia and the contrast with agrammatism (omissions in nonfluent aphasia, substitutions in fluent aphasia) were confirmed in a public encyclopedia entry; the lesion sites, awareness of errors and assessment details were not confirmed."
+- "The Atlas source book page was not examined."
 ---
 
 # Paragrammatism

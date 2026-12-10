@@ -15,8 +15,8 @@ related:
 - id: "dis-mixed-affective-episode", title: "Mixed Affective Episode", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mania-without-psychotic-symptoms", title: "Mania without Psychotic Symptoms", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The specific examples listed in the manual were described from general knowledge."
-- "No source page was opened."
+- "The examples (short-duration hypomania, hypomania with insufficient symptoms, hypomania without prior major depressive episode, short-duration cyclothymia) were confirmed on PsychDB; the DSM-5-TR text itself was not opened."
+- "The listed reference books and the Arabic source-book page were not opened."
 ---
 
 # Other Specified Bipolar and Related Disorder

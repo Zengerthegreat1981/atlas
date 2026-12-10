@@ -1227,3 +1227,26 @@ con-optimistic-bias: kept-unverified: Weinstein 1980 confirmed via NCI fetch; Sh
 con-oral-complex: kept-unverified: oral stage confirmed via Wikipedia fetch; term 'oral complex' not found as standard; Arabic source unchecked
 con-oral-fixation: kept-unverified: oral stage/fixation confirmed via Wikipedia fetch; Abraham detail from search only; Arabic source unchecked
 con-oral-regression: kept-unverified: regression/oral stage partly confirmed from search and fetch; Anna Freud book text unopened; Arabic source unchecked
+con-negative-feedback-loop: kept-unverified: negative feedback definition, HPA axis cortisol feedback, Wiener 1948, Carver & Scheier 1998, and Bertalanffy 1968 confirmed via opened APA Dictionary, Wikipedia, and OpenLibrary; Atlas archive source uncheckable so badge stays
+con-negative-incentive: kept-unverified: negative incentive, incentive theory, avoidance/negative reinforcement vs punishment, Bolles 1975 (2nd ed.), and Skinner 1953 confirmed via opened APA Dictionary, OpenLibrary, and Wikipedia; Arabic source-book citation uncheckable so badge stays
+dis-organic-mixed-affective-disorder: kept-unverified: concept/obsolescence confirmed via Wikipedia fetch; WHO ICD-10 browser fetch-blocked; Arabic source unchecked
+dis-organic-psychosis: kept-unverified: organic term/obsolescence confirmed via Wikipedia fetch; ICD-10 text unopened; Arabic source unchecked
+con-organizational-climate: kept-unverified: definition, culture contrast, dimensions, surveys confirmed via Wikipedia fetch; Annual Reviews fetch-blocked, Lewin origin unconfirmed; Arabic source unchecked
+dis-osmophobia: kept-unverified: migraine vs phobia meaning and etymology confirmed via Wikipedia fetch; DSM text unopened; Arabic source unchecked
+dis-other-specified-anxiety-disorder: kept-unverified: examples confirmed via PsychDB fetch; DSM text unopened; Arabic source unchecked
+dis-other-specified-bipolar-and-related-disorder: kept-unverified: examples confirmed via PsychDB fetch; DSM text unopened; Arabic source unchecked
+dis-other-specified-depressive-disorder: kept-unverified: examples confirmed via PsychDB fetch; DSM text unopened; Arabic source unchecked
+con-outcome-measures: kept-unverified: Jacobson & Truax citation confirmed in search, PubMed/PDF fetch-blocked; Arabic source unchecked
+con-over-inclusion: kept-unverified: Cameron 1944 overinclusion confirmed via Cambridge fetch; other claims and Arabic source unchecked
+con-over-medicalization: kept-unverified: medicalization history and overmedicalization critique confirmed via Wikipedia fetch; books and Arabic source unchecked
+dis-negative-schizophrenia: kept-unverified: negative symptom domains, primary vs secondary symptoms, DSM-5/ICD-11 subtype removal, Andreasen & Olsen 1982, DSM-5-TR 2022, WHO ICD-10 1992, APA Dictionary 2015, and Kaplan & Sadock 2017 confirmed via opened Wikipedia, Crossref, WHO IRIS, and OpenLibrary; gaps updated and Arabic source-book citation uncheckable so badge stays
+con-overcontrol-of-mental-activity: kept-unverified: Wegner 1987 and OCCWG 2005 citations confirmed; Arabic source book unchecked
+dis-overeating-associated-with-other-psychological-disturbances: kept-unverified: ICD-10 F50.4 definition confirmed (NHS browser); gaps updated; Arabic source unchecked
+con-panic: kept-unverified: Clark 1986 confirmed; Arabic source unchecked; gaps updated
+con-paradoxical-aggression: kept-unverified: Mancuso 2004 citation confirmed via Europe PMC (pubmed fetch-blocked); Arabic source unchecked
+dis-paragrammatism: kept-unverified: fluent aphasia/agrammatism contrast confirmed; lesion details unconfirmed; gaps updated
+con-parahypnic-state: corrected: term not found in any public source, lede and gaps state origin unconfirmed
+dis-paralytic-dementia: kept-unverified: general paresis facts confirmed (encyclopedia); gaps updated; Arabic source unchecked
+con-parental-domination: kept-unverified: Barber 1996 and Baumrind 1966 citations confirmed via search, authoritarian style confirmed; Arabic source unchecked
+con-parental-emotional-deprivation: kept-unverified: Bowlby 1951 claims confirmed; Rutter 2010 unconfirmed; Arabic source unchecked
+con-parental-favoritism: kept-unverified: Trivers 1974 confirmed; Brody 1998 and Buss unconfirmed, Arabic source unchecked

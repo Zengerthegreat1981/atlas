@@ -14,7 +14,7 @@ related:
 - id: "con-career-choice", title: "Career Choice", type: "مفهوم"
 gaps:
 - "The source (a study of a health institution's climate and burnout) was not examined"
-- "definitions and measures vary between authors"
+- "The definition, climate versus culture, dimensions and survey measurement were confirmed on Wikipedia; the Lewin origin and the Schneider et al. (2013) article text could not be opened (publisher blocked), and definitions and measures vary between authors"
 ---
 
 # Organizational Climate

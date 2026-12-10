@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 gaps:
-- "The source textbook's treatment was not examined"
-- "the page describes the general concept"
+- "The Jacobson and Truax (1991) citation was confirmed in search results, but the article page and PDF could not be read; the Lambert handbook and the Arabic source book were not examined"
+- "The page describes the general concept"
 ---
 
 # Outcome Measures

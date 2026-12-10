@@ -13,8 +13,8 @@ related:
 - id: "con-positive-negative-symptoms", title: "Positive & Negative Symptoms", type: "مفهوم"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source test manual's description was not examined"
-- "the attribution to Norman Cameron follows the general literature and was not verified here"
+- "Cameron (1944) as originator of the overinclusion concept and its study in mania and schizophrenia were confirmed on a Cambridge abstract page; the Kasanin chapter details, healthy-relative findings and the Arabic source book were not examined"
+- "The Kaplan and Sadock synopsis was not opened"
 ---
 
 # Over Inclusion

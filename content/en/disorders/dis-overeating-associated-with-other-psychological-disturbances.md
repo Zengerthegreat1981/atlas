@@ -15,8 +15,8 @@ related:
 - id: "dis-childhood-eating-problems", title: "Childhood Eating Problems", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-atypical-bulimia-nervosa", title: "Atypical Bulimia Nervosa", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 category was described from general knowledge and not checked against the text."
-- "No source page was opened."
+- "The ICD-10 definition (overeating after stressful events such as bereavement, accident or childbirth; obesity coded separately) was confirmed in an online ICD-10 browser; the clinical features, diagnosis and care sections were not checked against the WHO text."
+- "The Atlas source book page was not examined."
 ---
 
 # Overeating Associated with Other Psychological Disturbances

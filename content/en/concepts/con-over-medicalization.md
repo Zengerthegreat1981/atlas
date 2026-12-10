@@ -14,8 +14,8 @@ related:
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 - id: "con-abnormal-behavior", title: "Abnormal Behavior", type: "مفهوم"
 gaps:
-- "The source book's argument was not examined"
-- "the page presents the general debate in neutral terms"
+- "The sociological origin of medicalization in the 1970s, overmedicalization critique, and Frances's concerns were confirmed on Wikipedia; the three listed books and the Arabic source book were not opened"
+- "The page presents the general debate in neutral terms"
 ---
 
 # Over-Medicalization
