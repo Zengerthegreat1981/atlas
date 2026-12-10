@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 - id: "con-authenticity", title: "Authenticity (Existentialist School View)", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed that Stone and Stone, Embracing Our Selves: The Voice Dialogue Manual (Nataraj/New World Library, 1989) and Maslow, Toward a Psychology of Being (Van Nostrand, 1962) exist. That the Stones frame being and doing as described, and the Arabic translation (p. 211), were not checked; the remaining text is general and unsourced."
 ---
 
 # Being and Doing
@@ -37,6 +38,6 @@ The terms are loose and are used with different meanings by different authors. T
 
 ## Sources
 
-- Stone, H., and Stone, S. Embracing Our Selves: The Voice Dialogue Manual. New World Library.
-- Maslow, A. H. Toward a Psychology of Being. Van Nostrand.
+- Stone, H., and Stone, S. Embracing Our Selves: The Voice Dialogue Manual. Nataraj Publishing / New World Library, 1989.
+- Maslow, A. H. Toward a Psychology of Being. Van Nostrand, 1962.
 - Term source in the Atlas book collection: فن احتواء الذات، هال ستون وسيدرا ستون (Arabic translation), p. 211.

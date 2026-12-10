@@ -13,7 +13,8 @@ active_end: "مستمر"
 edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed Berger (1929), Archiv fur Psychiatrie und Nervenkrankheiten 87, 527-570, and that Berger first described the alpha rhythm and its blocking by faster activity. Who coined the names alpha and beta is disputed in the sources found. The textbook references, frequency range, clinical and neurofeedback statements and the Arabic dictionary entry (Eissawi, p. 28) were not checked."
 ---
 
 # Beta Wave
@@ -22,7 +23,7 @@ A beta wave is a type of rhythmic electrical activity recorded from the scalp by
 
 ## Origins
 
-The first human EEG recordings were reported in the late 1920s by the German psychiatrist Hans Berger, who described a slower rhythm seen in a relaxed person with closed eyes and a faster, lower-amplitude pattern when the person opened the eyes or concentrated. The slower rhythm came to be called alpha and the faster activity beta, following the Greek alphabet. Later researchers divided the spectrum into delta, theta, alpha, beta and gamma bands, and the exact frequency limits still vary somewhat between laboratories and textbooks.
+The first human EEG recordings were reported in the late 1920s by the German psychiatrist Hans Berger, who described a slower rhythm seen in a relaxed person with closed eyes and a faster, lower-amplitude pattern when the person opened the eyes or concentrated. The slower rhythm is known as alpha and the faster activity as beta, following the Greek alphabet; accounts differ on whether Berger himself or later authors introduced these Greek-letter names. Later researchers divided the spectrum into delta, theta, alpha, beta and gamma bands, and the exact frequency limits still vary somewhat between laboratories and textbooks.
 
 ## Core Idea
 

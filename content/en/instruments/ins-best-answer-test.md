@@ -20,8 +20,8 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-memory-retrieval", title: "Memory Retrieval", type: "مفهوم"
 gaps:
-- "No single named instrument was identified."
-- "Whether the term refers to a multiple-choice format or to a separate historical test was not resolved."
+- "Confirmed that single best answer (one best answer) is a recognized multiple-choice format, used mainly in medical education, where several options may hold some truth but one is clearly superior."
+- "No single named instrument was identified. The textbook references and the Arabic dictionary entry (Zahran, p. 520) were not checked."
 ---
 
 # Best-Answer Test

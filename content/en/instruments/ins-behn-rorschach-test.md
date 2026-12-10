@@ -20,9 +20,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 gaps:
-- "The originator, years and card features were taken from general knowledge and not verified."
-- "Equivalence studies were not reviewed."
-- "Current use was not checked."
+- "Confirmed from the Bern Rorschach Archives: Behn-Eschenburg, Herisau schoolchildren, 1921 dissertation, a new series made under Rorschach's supervision. The details of the card features, equivalence studies, current use, the textbook references and the Arabic source-book entry were not verified."
 ---
 
 # Behn-Rorschach Test
@@ -31,7 +29,7 @@ The Behn-Rorschach test is a parallel series of inkblot cards, associated with t
 
 ## Purpose
 
-A frequent difficulty in repeating an inkblot test is that people remember their earlier responses. Researchers and clinicians looking for a way to measure change therefore wanted a second set of blots that would work in the same way. The Behn series was developed for this reason and is sometimes described as a parallel form of the original ten cards. Its card features were designed to resemble those of the Rorschach set.
+A frequent difficulty in repeating an inkblot test is that people remember their earlier responses. Researchers and clinicians looking for a way to measure change therefore wanted a second set of blots that would work in the same way. The Behn series was developed for this reason and is sometimes described as a parallel form of the original ten cards. According to the Rorschach Archives in Bern, Behn-Eschenburg tested schoolchildren in Herisau for his dissertation, published in 1921, and a new series was created under Rorschach's supervision because the original cards seemed unlikely to be printed soon. Its card features were designed to resemble those of the Rorschach set.
 
 ## Administration
 

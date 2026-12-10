@@ -11,7 +11,8 @@ crumb: "Psychology ← Concepts ← Behavioural Homology"
 edges: []
 related:
 - id: "con-behavioural-environment", title: "Behavioural Environment", type: "مفهوم"
-gaps: []
+gaps:
+- "Corrected the publisher of Lauder (1986) to University of Chicago Press, pages 9-40 (confirmed from a library record). The Lorenz title and the Arabic dictionary entry (Zahran, p. 71) were not checked; the description of Lorenz's argument is unconfirmed."
 ---
 
 # Behavioural Homology
@@ -37,5 +38,5 @@ Behavior leaves no fossils, and it is more variable and more shaped by learning 
 ## Sources
 
 - Lorenz, K. Evolution and Modification of Behavior. University of Chicago Press.
-- Lauder, G. V. (1986). Homology, analogy, and the evolution of behavior. In M. H. Nitecki and J. A. Kitchell (Eds.), Evolution of Animal Behavior. Oxford University Press.
+- Lauder, G. V. (1986). Homology, analogy, and the evolution of behavior. In M. H. Nitecki and J. A. Kitchell (Eds.), Evolution of Animal Behavior (pp. 9-40). University of Chicago Press.
 - Term source in the Atlas book collection: قاموس علم النفس إنجليزي عربي، حامد عبد السلام زهران, p. 71.

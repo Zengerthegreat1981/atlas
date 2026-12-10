@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed: Koffka distinguishes the behavioural and geographical environment in Principles of Gestalt Psychology (Harcourt Brace, 1935). Lewin 1936 and the Arabic dictionary entry (Zahran, p. 71) were not checked; the applications and criticism paragraphs are general and unsourced."
 ---
 
 # Behavioural Environment
@@ -37,6 +38,6 @@ Critics of this approach point out that the notion is difficult to measure direc
 
 ## Sources
 
-- Koffka, K. Principles of Gestalt Psychology. Harcourt, Brace.
-- Lewin, K. Principles of Topological Psychology. McGraw-Hill.
+- Koffka, K. Principles of Gestalt Psychology. Harcourt, Brace, 1935.
+- Lewin, K. Principles of Topological Psychology. McGraw-Hill, 1936.
 - Term source in the Atlas book collection: قاموس علم النفس إنجليزي عربي، حامد عبد السلام زهران, p. 71.

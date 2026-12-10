@@ -13,7 +13,8 @@ related:
 - id: "con-mindfulness", title: "Mindfulness", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-being-and-doing", title: "Being and Doing", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed that Segal, Williams and Teasdale wrote the Guilford Press book (first edition 2002), which has a chapter on doing and being. The Williams and Penman reference, Barnard and Teasdale background, the evidence claims and the Arabic book (Wright, p. 421) were not checked."
 ---
 
 # Being Mode
@@ -38,6 +39,6 @@ Evidence supports the benefit of mindfulness-based cognitive therapy for relapse
 
 ## Sources
 
-- Segal, Z. V., Williams, J. M. G., and Teasdale, J. D. Mindfulness-Based Cognitive Therapy for Depression. Guilford Press.
+- Segal, Z. V., Williams, J. M. G., and Teasdale, J. D. Mindfulness-Based Cognitive Therapy for Depression. Guilford Press (first edition 2002).
 - Williams, M., and Penman, D. Mindfulness: A Practical Guide to Finding Peace in a Frantic World. Piatkus.
 - Term source in the Atlas book collection: للتخلص من الاكتئاب، جيسي رايت (Arabic translation), p. 421.

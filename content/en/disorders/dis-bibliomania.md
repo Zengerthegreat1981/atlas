@@ -15,8 +15,7 @@ related:
 - id: "dis-aboulomania", title: "Aboulomania", type: "اضطراب/حالة إكلينيكية"
 - id: "con-compulsive-thoughts", title: "Compulsive Thoughts", type: "مفهوم"
 gaps:
-- "The attribution to Dibdin is general knowledge and was not verified in a source page."
-- "The Arabic gloss in the source reads as obsession with books; this was not compared with other dictionaries."
+- "Confirmed that Thomas Frognall Dibdin published Bibliomania; or Book-Madness in London in 1809 (Longman, Hurst, Rees and Orme imprint). Earlier uses of the word and the Arabic gloss (Zahran, p. 72) were not checked, nor were the DSM-5-TR and APA Dictionary statements."
 ---
 
 # Bibliomania

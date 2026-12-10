@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-behavioural-environment", title: "Behavioural Environment", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed: Hull's system includes a behavioural oscillation term (SOR) in the momentary effective reaction potential (Hull, Principles of Behavior, 1943). The exact wording of the postulate, the Hilgard and Bower reference and the Arabic dictionary entry (Zahran, p. 71) were not checked."
 ---
 
 # Behavioural Oscillation
@@ -37,6 +38,6 @@ Critics pointed out that oscillation functioned as a catch-all explanation for u
 
 ## Sources
 
-- Hull, C. L. Principles of Behavior. Appleton-Century-Crofts.
+- Hull, C. L. Principles of Behavior. Appleton-Century-Crofts, 1943.
 - Hilgard, E. R., and Bower, G. H. Theories of Learning. Appleton-Century-Crofts.
 - Term source in the Atlas book collection: قاموس علم النفس إنجليزي عربي، حامد عبد السلام زهران, p. 71.

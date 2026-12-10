@@ -14,7 +14,8 @@ related:
 - id: "con-self-actualization", title: "Self-Actualization", type: "مفهوم"
 - id: "thk-maslow", title: "Abraham Maslow", type: "مفكر"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed the Baumeister and Leary (1995) and Maslow (1943) references and the need-to-belong argument. The applications paragraph, the interpersonal theory of suicide remark and the Arabic dictionary entry (Eissawi, p. 28) were not checked."
 ---
 
 # Belongingness
