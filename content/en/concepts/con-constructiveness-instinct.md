@@ -13,8 +13,8 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "thk-adler", title: "Alfred Adler", type: "مفكر"
 gaps:
-- "Instinct theory is largely superseded; the page does not attribute the idea of a building or constructive instinct to any named theorist because that could not be confirmed."
-- "The source dictionary entry was not compared."
+- "Search results show that McDougall's 1908 Introduction to Social Psychology has a chapter on the instincts of acquisition and construction; the 1908 text itself was not opened, so the page does not describe his wording."
+- "The Arabic source dictionary entry was not compared."
 ---
 
 # Constructiveness Instinct

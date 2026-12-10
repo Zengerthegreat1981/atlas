@@ -14,8 +14,8 @@ related:
 - id: "con-experimental-design", title: "Experimental Design in Psychology", type: "مفهوم"
 - id: "con-attention-only-control-group", title: "Attention-Only Control Group", type: "مفهوم"
 gaps:
-- "Statistical issues in choosing a control condition are left out of this entry."
-- "The page does not cite particular trials."
+- "Confirmed from search results and opened pages (Wikipedia scientific control): the purpose of controls, placebo, waiting-list, randomisation and blinding. The Shadish, Cook and Campbell passages were not opened, and the ethics paragraph is general."
+- "The Arabic source entry was not compared; statistical issues in choosing a control condition are left out."
 ---
 
 # Control Group

@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "Names of individual typologists are not given because the attributions were not confirmed from opened sources."
-- "Many constitutional typologies have been criticised; the page only summarises the general critique."
+- "Confirmed from opened sources (Wikipedia somatotype page; Britannica via search): the general claim linking body build to temperament and its criticism. Names are left out on purpose; the page does not give dates for the early typologies."
+- "The Arabic source dictionary entry and the textbook reference were not compared."
 ---
 
 # Constitutional Type

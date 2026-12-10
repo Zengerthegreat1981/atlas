@@ -14,8 +14,8 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
-- "Usage differs between psychophysics and test theory; the page covers both senses in general terms without citing specific methods."
-- "The source dictionary entry was not compared."
+- "Confirmed from search results: constant error as a systematic offset (point of subjective equality versus the standard), with space and time errors. The APA Dictionary entry was not found, and the Penguin and Anastasi references were not opened."
+- "The Arabic source dictionary entry was not compared."
 ---
 
 # Constant Error

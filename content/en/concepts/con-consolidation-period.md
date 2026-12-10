@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "The source dictionary entry could not be compared, and the meaning of the Arabic phrase (a period of stabilisation) is rendered here from the general memory literature."
+- "Confirmed from opened sources: the McGaugh (2000) Science reference (volume, issue, pages), the Muller and Pilzecker origin, synaptic versus systems consolidation, sleep and reconsolidation. The Squire and Kandel citation and the remark about shock-induced amnesia were not opened, and the Arabic entry could not be compared."
 - "No time spans are given because none were verified."
 ---
 

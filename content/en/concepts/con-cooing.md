@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-stages-of-language-acquisition", title: "Stages of First Language Acquisition", type: "مفهوم"
 gaps:
-- "The usual ages for the cooing stage vary between sources and are given only roughly."
+- "Confirmed from an opened source (Wikipedia babbling): cooing at about two months before canonical babbling at about six months. The deaf-infant remark, Oller's wording and the Owens textbook were not confirmed."
 - "The Arabic term in the manifest refers to a rhythmic sound; the English entry uses the standard developmental term."
 ---
 

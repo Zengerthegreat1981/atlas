@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "The source is a text on counselling across the lifespan, which uses the term briefly; its treatment was not compared."
-- "Detailed experimental values for each constancy are not given."
+- "Confirmed from opened sources (Wikipedia perceptual constancy; MIT Open Encyclopedia of Cognitive Science via search): the kinds of constancy and the general mechanisms. Gregory's Eye and Brain and the Goldstein textbook were not opened, and the infant claim was not confirmed."
+- "The Arabic source text on counselling across the lifespan was not compared; detailed experimental values for each constancy are not given."
 ---
 
 # Constancy of Perception

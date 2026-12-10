@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
-- "Hypnosis and social influence research use related ideas under other names; the page does not link it to a specific theorist."
-- "The source dictionary entry was not compared."
+- "Confirmed from an opened source (Wikipedia psychological reactance): Brehm's 1966 book and the boomerang effect. A standard dictionary entry for contrasuggestion was not found, so the early twentieth century usage and the hypnosis examples are unconfirmed."
+- "The Arabic source dictionary entry was not compared."
 ---
 
 # Contrasuggestion

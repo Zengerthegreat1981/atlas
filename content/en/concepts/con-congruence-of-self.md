@@ -14,7 +14,7 @@ related:
 - id: "con-self-actualization", title: "Self-Actualization", type: "مفهوم"
 - id: "con-false-self-vs-true-self", title: "The False Self vs. the True Self", type: "مفهوم"
 gaps:
-- "The Arabic title in the source speaks of congruence of the self; the page follows the standard Rogerian usage and the source book's wording was not compared."
+- "Confirmed from opened secondary sources (Wikipedia person-centred therapy; search results on Rogers 1959): the 1959 Koch chapter title and the congruence/incongruence usage. The 1961 book and the Q-sort remarks were not opened, and the source book's wording was not compared."
 - "Research on measures of congruence is not reviewed here."
 ---
 

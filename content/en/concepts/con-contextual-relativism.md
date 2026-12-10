@@ -13,8 +13,8 @@ related:
 - id: "sch-culture-and-personality", title: "Culture and Personality School", type: "مدرسة"
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
-- "The source is Nisbett's The Geography of Thought, which compares Eastern and Western thinking; its specific use of the phrase was not checked, and this page does not credit the term to a particular author."
-- "Claims about cultural differences in cognition are summarised in general terms and not verified against opened studies."
+- "Confirmed from opened sources: the Nisbett (2003) Free Press reference and the holistic-analytic contrast, plus criticism of sampling. The phrase 'contextual relativism' as used by the source book was not found, the Markus and Kitayama paper was not opened, and no author is credited with the term."
+- "Claims about cultural differences in cognition are summarised in general terms."
 ---
 
 # Contextual Relativism
