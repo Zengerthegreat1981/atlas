@@ -13,7 +13,8 @@ related:
 - id: "con-nominal-scale", title: "Nominal Scale", type: "مفهوم"
 - id: "con-interval-scale", title: "Interval Scale", type: "مفهوم"
 gaps:
-- "The source book's examples were not examined"
+- "Stevens's 1946 citation (Science 103(2684), 677-680) and the ordinal-scale properties were confirmed on public pages, but the Anastasi and Urbina entry was confirmed only as a bibliographic record and the Examples and Debate statements were not checked."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Ordinal Scale

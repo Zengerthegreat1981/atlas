@@ -22,7 +22,7 @@ Onlooker behavior is a category of children's play in which a child watches othe
 
 ## Origins
 
-Mildred Parten observed nursery school children in the United States and sorted their free play into categories according to how much they took part with others. In the commonly cited summary, the categories are unoccupied behavior, onlooker behavior, solitary play, parallel play, associative play and cooperative play. Textbooks often present these as a rough progression from less to more social participation, although Parten's work was descriptive and children move among the types.
+Mildred Parten observed nursery school children in the United States and sorted their free play into categories according to how much they took part with others. In the commonly cited summary, the categories are unoccupied behavior, solitary play, onlooker behavior, parallel play, associative play and cooperative play. Textbooks often present these as a rough progression from less to more social participation, although Parten's work was descriptive and children move among the types.
 
 ## Description
 

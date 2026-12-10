@@ -15,6 +15,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
 - "Age ranges vary between authors and the source book's exact range was not checked"
+- "The Laplanche and Pontalis and Mitchell and Black entries were not opened"
 ---
 
 # Oedipal Stage
@@ -23,7 +24,7 @@ The Oedipal stage is the phase of early childhood, usually placed in the prescho
 
 ## Origins
 
-Sigmund Freud introduced the idea of the Oedipus complex in his writing around the turn of the twentieth century, drawing on the Greek tragedy of Oedipus, and he placed it within a sequence of psychosexual stages in his 1905 Three Essays on the Theory of Sexuality and later works. The stage is usually called the phallic-Oedipal phase and is placed after the oral and anal phases. Authors give somewhat different ages, often from about three to five or six years.
+Sigmund Freud first discussed the idea in The Interpretation of Dreams (published 1899), drawing on the Greek tragedy of Oedipus, and he introduced the term Oedipus complex in 1910. He set out the sequence of psychosexual stages in his 1905 Three Essays on the Theory of Sexuality, but the Oedipal material was added to that book only in later editions. The stage is usually called the phallic-Oedipal phase and is placed after the oral and anal phases. Authors give somewhat different ages, often from about three to five or six years.
 
 ## Core Idea
 

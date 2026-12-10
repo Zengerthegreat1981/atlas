@@ -16,8 +16,8 @@ related:
 - id: "dis-depressive-catatonia", title: "Depressive Catatonia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-manic-catatonia", title: "Manic Catatonia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 block description was given in general terms and not checked against the text."
-- "No source page was opened."
+- "The ICD-10 F06 subcategory titles were confirmed on public ICD-10 listings, but the clinical-feature lists and DSM-5 correspondences were not checked against opened sources."
+- "The textbook entries in Sources and the Arabic source-book citation were not checked."
 ---
 
 # Organic Catatonic Disorder

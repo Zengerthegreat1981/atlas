@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-one-one-principle-counting", title: "One-One Principle", type: "مفهوم"
 gaps:
-- "The source book's wording was not checked"
-- "the attribution to Gelman and Gallistel follows the standard literature and was not verified here"
+- "The five principles and their attribution to Gelman and Gallistel (1978) were confirmed on public pages, but the textbook entry in Sources and the Evidence and Educational Significance statements were not checked against opened sources."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Order-Irrelevant Principle

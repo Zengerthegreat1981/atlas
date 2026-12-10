@@ -1205,3 +1205,25 @@ con-obsessive-passion: kept-unverified: Vallerand 2003 JPSP 85(4) 756-767 citati
 con-occupational-adjustment: kept-unverified: Dawis & Lofquist 1984 TWA confirmed by search and JCU page opened (umn.edu fetch-blocked); 1960s-70s dating and Arabic citation unconfirmed
 con-odd-even-reliability: kept-unverified: Spearman-Brown 1910 formula and BJP citations confirmed (Wikipedia opened); Anastasi and Arabic citation uncheckable
 con-negative-cognitive-triad: kept-unverified: negative cognitive triad (self, world, future), Beck 1967 (Harper & Row), and Beck et al. 1979 (Guilford Press) confirmed via opened APA Dictionary, Wikipedia, and OpenLibrary; Arabic source-book citation uncheckable so badge stays
+con-negative-conclusions: kept-unverified: cognitive model, cognitive distortions (mind reading, overgeneralizing, personalizing, catastrophizing), A. Beck 1976, and J. Beck 2011 (2nd ed.) confirmed via opened Wikipedia and OpenLibrary; Arabic source-book citation uncheckable so badge stays
+con-order-irrelevant-principle-counting: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+con-ordinal-scale: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-anxiety-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-bipolar-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-catatonic-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-delusional-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-depressive-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-dissociative-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-emotionally-labile-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+dis-organic-manic-disorder: kept-unverified: sources/ICD-10 F06 titles, Stevens 1946, Gelman-Gallistel confirmed via opened pages; Arabic book citation uncheckable; gaps updated
+con-negative-conditioning: kept-unverified: negative reinforcement, aversion conditioning, conditioned inhibition, punishment, Pavlov 1927, Skinner 1953, and Bouton 2007 confirmed via opened APA Dictionary, Wikipedia, and OpenLibrary; Arabic source-book citation uncheckable so badge stays
+con-oedipal-stage: corrected: Oedipus complex dating fixed (1899 Dreams, term 1910, added to Three Essays later); Arabic source unchecked, badge kept
+con-one-one-principle-counting: kept-unverified: five principles and 1978 book confirmed via Stanford/PMC fetch; Arabic source unchecked
+con-onlooker-behavior: corrected: category order fixed (solitary before onlooker), Parten citation confirmed via Wikipedia fetch; Arabic source unchecked
+con-open-awareness: kept-unverified: four contexts and 1965 book confirmed via Wikipedia fetch; Kubler-Ross entry and Arabic source unchecked
+con-open-door-hospital: kept-unverified: general history partly supported (Cambridge extract fetch, partial); books and Arabic source unchecked
+con-operant-learning: kept-unverified: Skinner 1938, Thorndike, concepts confirmed via Wikipedia fetch; Arabic/zip source unchecked
+con-optimistic-bias: kept-unverified: Weinstein 1980 confirmed via NCI fetch; Sharot and Arabic source unchecked
+con-oral-complex: kept-unverified: oral stage confirmed via Wikipedia fetch; term 'oral complex' not found as standard; Arabic source unchecked
+con-oral-fixation: kept-unverified: oral stage/fixation confirmed via Wikipedia fetch; Abraham detail from search only; Arabic source unchecked
+con-oral-regression: kept-unverified: regression/oral stage partly confirmed from search and fetch; Anna Freud book text unopened; Arabic source unchecked
