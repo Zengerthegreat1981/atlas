@@ -13,7 +13,8 @@ related:
 - id: "sch-evolutionary-psychology", title: "Evolutionary Psychology", type: "school"
 - id: "con-evolutionary-ethics", title: "Evolutionary Ethics", type: "مفهوم"
 - id: "con-nature-nurture", title: "Nature and Nurture", type: "مفهوم"
-gaps: []
+gaps:
+  - "Moore's 1903 coinage and the open-question argument were confirmed in a public encyclopedia entry; the Hume, Buss and evolutionary psychology claims were not checked."
 ---
 
 # Naturalistic Fallacy

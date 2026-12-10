@@ -13,7 +13,8 @@ related:
 - id: "con-nature-nurture", title: "Nature and Nurture", type: "مفهوم"
 - id: "sch-evolutionary-psychology", title: "Evolutionary Psychology", type: "school"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
-gaps: []
+gaps:
+  - "Galton's 1874 book (Macmillan) was confirmed in a library catalogue; the other references and the behavioral genetics claims were not checked."
 ---
 
 # Nature-Nurture Issue

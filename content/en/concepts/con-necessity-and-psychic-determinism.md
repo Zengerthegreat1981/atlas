@@ -15,6 +15,7 @@ related:
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 gaps:
 - "The precise wording of the dictionary entry was not compared with other psychoanalytic dictionaries."
+- "Freud's treatment of slips as motivated, with competing intentions, was confirmed in an online text of chapter 5 of The Psychopathology of Everyday Life; the Laplanche and Pontalis and Grünbaum references were not opened."
 ---
 
 # Necessity and Psychic Determinism

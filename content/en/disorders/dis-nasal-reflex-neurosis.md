@@ -15,13 +15,13 @@ related:
 - id: "dis-hysterical-reaction", title: "Hysterical Reaction", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-failure-neurosis", title: "Failure Neurosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The association of the term with Wilhelm Fliess was recalled from general knowledge and not verified against a source."
+- "The association with Wilhelm Fliess and his 1893 monograph was confirmed in a public journal article; the dictionary entry itself and the sexual-function emphasis attributed to dictionaries were not checked."
 - "Details of the historical case were not examined."
 ---
 
 # Nasal Reflex Neurosis
 
-Nasal reflex neurosis is an obsolete medical and psychoanalytic term for a supposed disorder in which symptoms in distant parts of the body, such as pain, menstrual or sexual complaints, were attributed to a reflex relationship with the nose. The idea is generally associated in the history of psychoanalysis with Wilhelm Fliess, a physician who corresponded with Sigmund Freud, but this attribution was not verified here. It has no standing as a diagnosis today.
+Nasal reflex neurosis is an obsolete medical and psychoanalytic term for a supposed disorder in which symptoms in distant parts of the body, such as pain, menstrual or sexual complaints, were attributed to a reflex relationship with the nose. The idea is generally associated in the history of psychoanalysis with Wilhelm Fliess, a Berlin nose and throat specialist and friend of Sigmund Freud, whose 1893 monograph was titled The Nasal Reflex Neurosis. It has no standing as a diagnosis today.
 
 ## Historical Background
 

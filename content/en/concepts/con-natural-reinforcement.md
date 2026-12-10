@@ -13,7 +13,8 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-immediate-reinforcement", title: "Immediate Reinforcement", type: "مفهوم"
 - id: "con-edible-reinforcer", title: "Edible Reinforcer", type: "مفهوم"
-gaps: []
+gaps:
+  - "Fetches of public pages on natural reinforcement were blocked, so the claims and the Skinner, Cooper and Barlow references were not confirmed from an opened source."
 ---
 
 # Natural Reinforcement

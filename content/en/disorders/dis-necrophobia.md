@@ -15,7 +15,7 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-demonophobia", title: "Demonophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The coining of the term was not verified."
+- "The coining of the term was not verified; a public encyclopedia entry confirmed the definition as a specific phobia of corpses and death-related things, with Greek roots, but the DSM-5-TR and ICD-11 mapping and the textbook references were not opened."
 - "Cultural dimensions were described only in general terms."
 ---
 

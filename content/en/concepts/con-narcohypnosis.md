@@ -14,7 +14,7 @@ related:
 - id: "con-heterosuggestion", title: "Heterosuggestion", type: "مفهوم"
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 gaps:
-- "The exact historical origin and standard definition of the term were not checked against a primary source."
+- "A public medical subject entry confirmed that narcotherapy uses intravenous barbiturates and that narcosuggestion, narcosynthesis and narcoanalysis are related drug-assisted procedures; the historical origin, wartime use and the references were not checked."
 ---
 
 # Narcohypnosis

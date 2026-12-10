@@ -13,7 +13,8 @@ related:
 - id: "con-hypnonarcosis", title: "Hypnonarcosis", type: "مفهوم"
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+  - "Horsley's 1943 book Narco-Analysis (Oxford University Press) was confirmed in a library catalogue; the APA and Kaplan and Sadock references and the specific uses and limits described were not opened."
 ---
 
 # Narcodiagnosis
