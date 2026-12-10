@@ -23,6 +23,7 @@ gaps:
 - "The measure that supplies the composite was not identified."
 - "The calculation and norms were not verified."
 - "Reliability and validity were not reviewed."
+- "A web search found no published instrument with this name, so its existence outside the Arabic source book is unconfirmed."
 ---
 
 # General Pathology Composite

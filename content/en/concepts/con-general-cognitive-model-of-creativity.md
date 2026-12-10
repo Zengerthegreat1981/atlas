@@ -16,6 +16,7 @@ related:
 gaps:
 - "The originator of the model named in the Arabic source was not identified; the page describes cognitive accounts of creativity in general."
 - "No specific stages are attributed to a named theorist."
+- "The Finke, Ward and Smith book and the Cambridge Handbook chapter on creative cognition were seen in library and publisher records; the Sternberg and Lubart chapter, the page numbers and the Arabic book page were not opened."
 ---
 
 # General Cognitive Model of Creativity

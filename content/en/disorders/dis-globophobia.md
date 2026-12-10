@@ -16,8 +16,8 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Research devoted specifically to this phobia was not found or checked."
-- "No source page was opened."
+- "Research devoted specifically to this phobia is limited; a public encyclopedia page was opened, and the textbook and dictionary entries in Sources were not checked directly."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Globophobia
@@ -30,7 +30,7 @@ Affected people feel intense anxiety on seeing, touching or inflating balloons, 
 
 ## Origins and Mechanisms
 
-Specific phobias can arise from a frightening experience, from observing others, or from information, and some people have a tendency toward fear of sudden stimuli. In balloon fear, the unpredictable noise or the texture and smell of rubber is often mentioned in popular accounts, but research specific to this phobia is limited.
+Specific phobias can arise from a frightening experience, from observing others, or from information, and some people have a tendency toward fear of sudden stimuli. In balloon fear, the unpredictable noise or the texture and smell of rubber is often mentioned in popular accounts, together with negative or frightening experiences in childhood, but research specific to this phobia is limited.
 
 ## Classification
 

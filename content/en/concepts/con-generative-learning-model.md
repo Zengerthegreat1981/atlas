@@ -16,6 +16,7 @@ related:
 gaps:
 - "Names of the model's phases differ across authors; only the common outline is given."
 - "The Arabic source discusses constructivist teaching; its exact version was not checked."
+- "The 1974 Wittrock article and the 1970s origin were confirmed from a bibliographic record and a biography page; the 1983 and 1992 references and the classroom sequence were not opened."
 ---
 
 # Generative Learning Model

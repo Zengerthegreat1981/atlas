@@ -16,6 +16,7 @@ related:
 gaps:
 - "The Arabic dictionary entry is brief; the history below is a general summary."
 - "No IQ cut-off for genius is endorsed."
+- "The Latin origin, Galton 1869, Terman, the Simonton book and the mixed evidence on mental illness were confirmed from reference pages; the Arabic dictionary page was not checked."
 ---
 
 # Genius

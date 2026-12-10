@@ -16,7 +16,7 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Dates of ICD-11 adoption and guideline editions were not checked."
-- "No source page was opened."
+- "The six-month criterion, replacement of gender identity disorder, and the ICD-11 sexual health chapter placement were confirmed from APA and WHO pages; the stigma rationale, the printed DSM-5-TR and ICD-11 volumes, and the Arabic book page were not checked."
 ---
 
 # Gender Dysphoria in Adolescents and Adults

@@ -787,3 +787,23 @@ ins-full-range-picture-vocabulary-test: kept-unverified: Ammons 1948 date confir
 con-full-scale-iq: kept-unverified: Wechsler FSIQ M100 SD15 sum of scaled scores confirmed (Wikipedia, search); manuals and Arabic source unchecked
 con-function-of-the-symptom: kept-unverified: symptom-function concept seen in secondary pages (EBSCO fetched, Minuchin/Bowen only loosely); citations and Arabic source unchecked
 con-functional-age: kept-unverified: APA Dictionary definition confirmed (dictionary.apa.org); other books and Arabic source unchecked
+dis-gender-dysphoria-in-adolescents-and-adults: kept-unverified: APA/WHO pages fetched, core claims confirmed; Arabic book citation uncheckable
+dis-gender-dysphoria-in-children: kept-unverified: APA page fetched, criteria confirmed; Arabic book citation uncheckable
+con-general-cognitive-model-of-creativity: kept-unverified: Finke/Ward/Smith and Cambridge Handbook confirmed via search and publisher page; Arabic source uncheckable; Sternberg-Lubart not opened (fetch-blocked)
+ins-general-pathology-composite: kept-unverified: searched, no published instrument by this name found; generic content unchanged; no source page confirms it
+con-generative-learning-model: kept-unverified: Wittrock 1974 confirmed via Scilit/Wikipedia; 1983/1992 refs and Arabic book not opened
+con-genius: kept-unverified: etymology, Galton, Terman, Simonton, mental-illness claims confirmed from Wikipedia/search; Arabic dictionary citation uncheckable
+con-gestalt-closure: kept-unverified: Wertheimer 1923 citation and closure factor confirmed on psychclassics; Koffka/Carroll/Arabic book not opened
+dis-geumaphobia: kept-unverified: only popular phobia lists/article confirm term as fear of taste (grunge fetched); no clinical source; Arabic dictionary uncheckable
+dis-globophobia: kept-unverified: Wikipedia balloon phobia opened, popping/DSM claims fit; Arabic source uncheckable
+dis-glossomania: corrected: psicologiaymente opened; added clanging/no-communicative-value sense; badge kept (Arabic source)
+con-good-enough-relationship: kept-unverified: Winnicott 1953 citation confirmed via search, Wikipedia Winnicott opened (good-enough parent); adult extension and Arabic source unconfirmed
+con-grade-norms: kept-unverified: Pearson grade-equivalent page opened, claims fit; Arabic source uncheckable; textbook refs unopened
+con-grandiose-religious-delusion: kept-unverified: SciELO review opened (fetch-blocked on PMC); treatment claims and Arabic source unconfirmed
+con-grey-propaganda: kept-unverified: SMU propaganda page opened, definitions vary by author (noted in gaps); Arabic source uncheckable
+con-gross-motor-skills: corrected: walking window widened per WHO study (8.2-17.6 mo, seen via search; WHO page opened without values); Arabic source uncheckable
+dis-gross-motor-skills-disability: kept-unverified: fetch-blocked (PMC/southwales 403); DCD recommendations citation confirmed via search only
+ins-group-dimensions-description-questionnaire: kept-unverified: fetch-blocked (CRL/DTIC 403); Hemphill 1956 manual confirmed via search only; dimensions unconfirmed
+con-group-effect: kept-unverified: Wikipedia social facilitation opened (Triplett, Zajonc fit); Arabic source uncheckable
+con-gifted: kept-unverified: Renzulli 1978 confirmed via UConn page; Gagne 2004/Colangelo not confirmed; Arabic dictionary uncheckable
+dis-global-developmental-delay: kept-unverified: CPS statement fetched confirms age/domains/causes; DSM/ICD/Sadock/Arabic book not opened

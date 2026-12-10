@@ -20,7 +20,7 @@ related:
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 - id: "con-burnout-stagnation-stage", title: "Burnout Stagnation Stage", type: "مفهوم"
 gaps:
-- "The author and the list of dimensions were given from general knowledge and not verified."
+- "Hemphill as author of a 1956 group dimensions manual was found in a library catalogue record via search; the list of dimensions and the other claims were not verified."
 - "The version used in the Arabic study was not examined."
 - "Psychometric data were not reviewed."
 ---

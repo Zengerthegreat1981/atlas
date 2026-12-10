@@ -15,6 +15,7 @@ related:
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
 gaps:
 - "The Arabic dictionary term is general; the page covers well-known group influences rather than one defined effect."
+- "Triplett and Zajonc on social facilitation were confirmed from a public encyclopedia page; the other claims and references were not checked."
 ---
 
 # Group Effect

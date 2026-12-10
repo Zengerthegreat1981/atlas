@@ -14,7 +14,7 @@ related:
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 - id: "con-interdependence", title: "Interdependence", type: "مفهوم"
 gaps:
-- "The source is an author file in the collection; the page relies on the general good-enough idea from Winnicott and its use for adult relationships, which was not checked in the source."
+- "The source is an author file in the collection; the page relies on the general good-enough idea from Winnicott and its use for adult relationships, which was not checked in the source. The 1953 Winnicott paper reference was confirmed from public bibliographic listings, and a public encyclopedia page confirmed the good-enough parent idea; the extension to adult relationships and the other references were not confirmed."
 - "No empirical thresholds are claimed."
 ---
 

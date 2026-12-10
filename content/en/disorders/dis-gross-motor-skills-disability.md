@@ -16,7 +16,7 @@ related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "No single formal diagnostic definition of the term was confirmed."
-- "No source page was opened."
+- "The 2019 developmental coordination disorder recommendations were confirmed as a bibliographic record, but the full text and the other sources were not opened."
 ---
 
 # Gross Motor Skills Disability

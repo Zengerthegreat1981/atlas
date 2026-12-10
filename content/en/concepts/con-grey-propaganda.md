@@ -14,7 +14,7 @@ related:
 - id: "con-propaganda-stele", title: "Royal Propaganda and Stele", type: "مفهوم"
 - id: "con-in-group", title: "In-group", type: "مفهوم"
 gaps:
-- "The grey, white and black categories vary slightly between authors; no single originator is credited."
+- "The grey, white and black categories vary slightly between authors; some sources define grey as a hidden source with recognisable propaganda rather than uncertain accuracy. No single originator is credited."
 - "The source is an Arabic military psychology text and its examples are not reproduced."
 ---
 

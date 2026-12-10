@@ -16,7 +16,7 @@ related:
 - id: "dis-childhood-eating-problems", title: "Childhood Eating Problems", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Use of the name in primary clinical literature could not be confirmed."
-- "No source page was opened."
+- "Popular phobia lists and a food-phobia article give the term as fear of taste (often spelled geumophobia); no clinical source was found, and the DSM, Marks and Arabic dictionary pages were not opened."
 ---
 
 # Geumaphobia

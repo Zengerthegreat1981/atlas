@@ -17,7 +17,7 @@ related:
 - id: "dis-cluttering", title: "Cluttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The meaning intended by the source dictionary is uncertain and may vary between sources."
-- "No source page was opened."
+- "Only secondary web pages were opened; the textbook, dictionary and Arabic source entries in Sources were not checked."
 ---
 
 # Glossomania
@@ -30,7 +30,7 @@ The word is built from the Greek for tongue or language and mania. Definitions v
 
 ## Relation to Modern Concepts
 
-In modern descriptive psychopathology the nearest concepts are pressured speech, flight of ideas, logorrhea, neologisms and word salad. Each describes speech disturbance in a specific context such as bipolar mania, schizophrenia or neurological disease.
+Some online clinical sources describe it as a symptom of fluent speech without communicative value, with words joined by sound or meaning, associated with schizophrenia, and it is treated as close to clanging. In modern descriptive psychopathology the nearest concepts are clanging, pressured speech, flight of ideas, logorrhea, neologisms and word salad. Each describes speech disturbance in a specific context such as bipolar mania, schizophrenia or neurological disease.
 
 ## Classification
 

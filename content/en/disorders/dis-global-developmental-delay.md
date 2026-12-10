@@ -17,7 +17,7 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The exact age limits in ICD-11 were not checked."
-- "No source page was opened."
+- "The under-five age limit, multi-domain delay and causes were confirmed from a Canadian Paediatric Society statement and search summaries; the DSM-5-TR text, the Sadock textbook and the Arabic book page were not opened."
 ---
 
 # Global Developmental Delay

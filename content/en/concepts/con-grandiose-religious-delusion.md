@@ -15,6 +15,7 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
 - "Prevalence and cultural variation are not quantified because figures were not verified."
+- "A public review confirmed that religious delusions occur in schizophrenia and bipolar disorder and that culture matters; treatment statements and the textbook references were not checked."
 - "The source is an Arabic book on cognitive therapy for early and acute psychosis; its specific case material is not reported."
 ---
 

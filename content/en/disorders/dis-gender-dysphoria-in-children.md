@@ -16,7 +16,7 @@ related:
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Follow-up data and guidance in different countries were not checked."
-- "No source page was opened."
+- "The six-month criterion and the child criteria structure were confirmed from the APA page; the ICD-11 childhood term, the printed volumes, and the Arabic book page were not checked."
 ---
 
 # Gender Dysphoria in Children

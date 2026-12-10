@@ -15,6 +15,7 @@ related:
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 gaps:
 - "Specific tables and scores differ between tests; none are quoted."
+- "The general description of grade equivalents was confirmed from a test publisher page; the textbook references and the Arabic source book were not checked."
 ---
 
 # Grade Norms

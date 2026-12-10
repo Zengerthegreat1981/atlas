@@ -15,6 +15,7 @@ related:
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
 - "Definitions and identification cut-offs differ by country and programme; none is endorsed here."
+- "The Renzulli three-ring concept and the 1978 citation were confirmed from a university page; the Gagne 2004 article details, the Colangelo and Davis handbook, the acceleration research claim and the Arabic book page were not confirmed."
 ---
 
 # Gifted

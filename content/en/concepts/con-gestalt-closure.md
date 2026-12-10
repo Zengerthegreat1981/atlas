@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source is a psychometrics text, where the term refers to a test ability; the page describes both the principle and the test use at a general level."
 - "Specific test names and norms were not checked."
+- "The Wertheimer 1923 citation and his treatment of closure as a perceptual factor were confirmed from an online reprint; Koffka, Carroll and the Arabic book page were not opened."
 ---
 
 # Gestalt Closure

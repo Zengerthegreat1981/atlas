@@ -14,7 +14,7 @@ related:
 - id: "con-free-play", title: "Free Play", type: "مفهوم"
 - id: "con-games-with-rules", title: "Games With Rules", type: "مفهوم"
 gaps:
-- "Age ranges for milestones differ between charts and were not checked."
+- "Age ranges for milestones differ between charts; the WHO walking window was confirmed from a database summary, other ranges were not checked."
 ---
 
 # Gross Motor Skills
@@ -23,7 +23,7 @@ Gross motor skills are movements that use the large muscles of the body, such as
 
 ## Development
 
-Children typically gain head control first, then rolling, sitting, crawling, standing and walking, usually between about twelve and eighteen months for independent walking. Running, climbing, kicking and jumping follow in the preschool years, and coordination and speed improve through childhood. Development proceeds from the centre of the body outward and from head to foot, although the pace varies widely between healthy children.
+Children typically gain head control first, then rolling, sitting, crawling, standing and walking, with independent walking appearing in healthy children across a wide window, from about eight to about eighteen months in the WHO study. Running, climbing, kicking and jumping follow in the preschool years, and coordination and speed improve through childhood. Development proceeds from the centre of the body outward and from head to foot, although the pace varies widely between healthy children.
 
 ## Distinction from Fine Motor Skills
 
