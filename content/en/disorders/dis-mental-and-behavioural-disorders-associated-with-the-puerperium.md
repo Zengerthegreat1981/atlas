@@ -15,7 +15,7 @@ related:
 - id: "dis-acute-polymorphic-psychotic-disorder", title: "Acute Polymorphic Psychotic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-adjustment-disorders", title: "Adjustment Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact ICD-10 wording and code for this category were recalled from memory and not verified."
+- "The ICD-10 category title (F53, not elsewhere classified) was confirmed from public code listings, but the six-week onset window, the ICD-11 comparison and the DSM-5 peripartum specifier were not checked against an opened source."
 - "The distinction between postpartum onset specifiers in DSM-5 and the ICD-10 category was described only broadly."
 ---
 

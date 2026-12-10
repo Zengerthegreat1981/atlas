@@ -1054,3 +1054,39 @@ con-maladjustment: kept-unverified: general meaning confirmed via reference sour
 con-malingerer: corrected-none; kept-unverified: DSM malingering indicators confirmed via JAAPL; Arabic source uncheckable
 con-man-machine-system: kept-unverified: WWII origin confirmed via secondary accounts (Chapanis fetch blocked); Arabic source uncheckable
 con-mania-love-style: corrected: mania is eros+ludus not eros+storge (Wikipedia colour wheel theory); Arabic source uncheckable
+dis-mania-with-psychotic-symptoms: corrected: WHO ICD-10 F30.2 opened; Arabic source-book citation uncheckable
+con-masturbation-phantasies: corrected: narrowed psychoanalytic and clinical claims; Arabic source-book citation remains uncheckable
+con-maternal-self-efficacy: corrected: aligned findings and Teti-Gelfand attribution with opened article; Arabic source-book citation remains uncheckable
+dis-mania-without-psychotic-symptoms: corrected: WHO ICD-10 F30.1 opened; Arabic source-book citation uncheckable
+dis-math-anxiety: corrected: qualified performance claims to match opened review; Arabic source-book citation remains uncheckable
+dis-manic-catatonia: corrected: opened DSM-5 classification overview; Arabic source-book citation uncheckable
+con-maturational-spurt: kept-unverified: no reliable public standard definition located; Arabic source-book citation remains uncheckable
+con-memory-retrieval: kept-unverified: citations confirmed via search+fetch, Arabic source-book citation uncheckable so badge stays
+con-memory-storage: kept-unverified: citations confirmed via search+fetch, Arabic source-book citation uncheckable so badge stays
+con-memory-suppression-effect: kept-unverified: citations confirmed via search+fetch, Arabic source-book citation uncheckable so badge stays
+con-mendelian-law: kept-unverified: citations confirmed via search+fetch, Arabic source-book citation uncheckable so badge stays
+con-mechanical-intelligence: corrected: aligned Thorndike definition and bibliographic details with opened original; Arabic source-book citation remains uncheckable
+con-manic-reaction: rewritten: historical term checked against opened sources; Arabic source-book citation uncheckable
+con-mediating-processes: corrected: narrowed causal language and aligned CBT account with opened source; Arabic source-book citation remains uncheckable
+con-manipulative-play: rewritten: opened public curriculum source; Arabic source-book citation uncheckable; initial fetch-blocked alternative source replaced
+dis-mental-and-behavioural-disorders-associated-with-the-puerperium: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+dis-mental-and-behavioural-disorders-due-to-multiple-drug-use: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-alcohol: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-cannabinoids: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-cocaine: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-hallucinogens: kept-unverified: ICD-10 code/title confirmed via search+fetch (NHS classbrowser, gesund.bund.de); textbook and Arabic source citations uncheckable so badge stays
+con-mediational-variable: corrected: qualified causal claims and Baron-Kenny procedures; Arabic source-book citation remains uncheckable
+con-marital-dysfunction: rewritten: opened longitudinal study and review; Arabic source-book citation uncheckable
+dis-melancholic-depression: corrected: aligned classification and feature claims with opened APA source; Arabic source-book citation remains uncheckable
+con-marital-infidelity: rewritten: opened APA public source; Arabic source-book citation uncheckable
+con-melancholic-features-specifier: corrected: limited claims to the opened APA description; Arabic source-book citation remains uncheckable
+dis-mental-and-behavioural-disorders-due-to-use-of-opioids: corrected: F11 code gap resolved via NHS ICD-10 browser (opened); Arabic source-book citation uncheckable, badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-other-stimulants-including-caffeine: corrected: F15 code gap resolved via NHS ICD-10 browser (opened); Arabic source-book citation uncheckable, badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-sedatives-or-hypnotics: corrected: F13 code gap resolved via NHS ICD-10 browser (opened); Arabic source-book citation uncheckable, badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-tobacco: corrected: F17 code gap resolved via NHS ICD-10 browser (opened); Arabic source-book citation uncheckable, badge stays
+dis-mental-and-behavioural-disorders-due-to-use-of-volatile-solvents: corrected: F18 code gap resolved via NHS ICD-10 browser (opened); Arabic source-book citation uncheckable, badge stays
+con-mental-compulsions: kept-unverified: DSM/OCD claims consistent with Wikipedia OCD, Lancet 2009 citation confirmed via search; Arabic source uncheckable
+con-mental-confusion: kept-unverified: Inouye 2014 Lancet 383:911-922 confirmed (Crossref), delirium claims match Wikipedia; Arabic dictionary source uncheckable
+con-mental-disengagement: corrected: COPE (Carver 1989, confirmed) groups it with behavioral disengagement and venting not denial; Arabic source uncheckable
+dis-mental-disorder: kept-unverified: DSM-5 definition confirmed via secondary summaries only (APA page fetched lacked wording); Arabic source uncheckable
+con-mental-faculties-theory: kept-unverified: faculty psychology/phrenology confirmed via Wikipedia, Boring citation and transfer studies not opened; Arabic source uncheckable

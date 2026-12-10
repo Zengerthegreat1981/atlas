@@ -15,7 +15,7 @@ related:
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-alcohol", title: "Mental and Behavioural Disorders due to Use of Alcohol", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F16 code was recalled from memory and not checked."
+- "The F16 title and shared subdivisions were confirmed from a public ICD-10 classification browser; the clinical descriptions and the DSM-5 comparison were not checked against an opened source."
 - "Details of persisting perceptual disturbance were summarized in general terms only."
 ---
 

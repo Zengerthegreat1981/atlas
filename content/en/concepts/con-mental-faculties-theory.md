@@ -14,7 +14,7 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-  - "Individual proponents of faculty psychology are not named in this entry; the history is summarized in general terms."
+  - "Individual proponents of faculty psychology are not named in this entry; the history is summarized in general terms, and the early transfer-of-training studies were not checked against a source."
 ---
 
 # Mental Faculties Theory

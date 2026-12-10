@@ -15,7 +15,7 @@ related:
 - id: "dis-alcohol-use-disorder", title: "Alcohol Use Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-abuse-of-non-dependence-producing-substances", title: "Abuse of Non-Dependence-Producing Substances", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F19 code and exact subdivisions were recalled from memory and not checked."
+- "The F19 title, the shared .0-.9 subdivisions and the rule to use the category only when substance use is chaotic or contributions cannot be separated were confirmed from a public ICD-10 classification browser; the DSM-5 comparison and clinical statements were not checked."
 - "Rates of polysubstance use were not stated."
 ---
 

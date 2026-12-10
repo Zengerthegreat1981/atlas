@@ -14,7 +14,7 @@ related:
 - id: "dis-harmful-use-of-psychoactive-substances", title: "Harmful Use of Psychoactive Substances", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-alcohol", title: "Mental and Behavioural Disorders due to Use of Alcohol", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F17 code was recalled from memory and not checked."
+- "The F-code and the fourth-character states were confirmed against an ICD-10 online classification; clinical descriptions and DSM-5 statements were not checked against the manuals."
 - "Health statistics were omitted."
 ---
 

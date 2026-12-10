@@ -13,7 +13,8 @@ related:
 - id: "con-encoding", title: "Encoding", type: "مفهوم"
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "con-immediate-memory", title: "Immediate Memory", type: "مفهوم"
-gaps: []
+gaps:
+  - "The Atkinson and Shiffrin (1968) chapter was confirmed; the Squire and Kandel book was confirmed only from catalogue listings, and the Arabic source-book page could not be checked."
 ---
 
 # Memory Storage

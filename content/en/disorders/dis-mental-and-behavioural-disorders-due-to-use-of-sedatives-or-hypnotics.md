@@ -16,7 +16,7 @@ related:
 - id: "dis-acute-insomnia", title: "Acute Insomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F13 code was recalled from memory and not checked."
+- "The F-code and the fourth-character states were confirmed against an ICD-10 online classification; clinical descriptions and DSM-5 statements were not checked against the manuals."
 - "Specific drug names beyond the main classes were omitted."
 ---
 

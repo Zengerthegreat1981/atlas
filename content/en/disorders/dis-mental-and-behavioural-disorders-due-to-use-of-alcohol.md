@@ -15,7 +15,7 @@ related:
 - id: "dis-harmful-use-of-psychoactive-substances", title: "Harmful Use of Psychoactive Substances", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-multiple-drug-use", title: "Mental and Behavioural Disorders due to Multiple Drug Use", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F10 code and subdivision names were recalled from memory and not checked."
+- "The F10 title and the subdivision names were confirmed from a public ICD-10 classification browser; the clinical descriptions and the DSM-5 comparison were not checked against an opened source."
 - "No statistics are given."
 ---
 

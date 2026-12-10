@@ -16,7 +16,7 @@ related:
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-cocaine", title: "Mental and Behavioural Disorders due to Use of Cocaine", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The F15 code was recalled from memory and not checked."
+- "The F-code and the fourth-character states were confirmed against an ICD-10 online classification; clinical descriptions and DSM-5 statements were not checked against the manuals."
 - "Examples of stimulants other than caffeine were limited to well-known classes."
 ---
 

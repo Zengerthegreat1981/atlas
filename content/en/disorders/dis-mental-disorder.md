@@ -15,7 +15,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The definition was summarized in general terms; the exact wording of current manuals was not checked."
+- "The DSM-5 definition was checked only through secondary summaries, and the ICD-11 formulation was not checked."
 - "Debates over boundaries were described only broadly."
 ---
 

@@ -14,6 +14,7 @@ related:
 - id: "con-epigenetic-mental-illness", title: "Epigenetic Factors in Mental Illness", type: "مفهوم"
 gaps:
   - "Details of the experiments are given in general terms and were not checked against the original paper."
+  - "The Mendel (1866) reference and the general account of its rediscovery were confirmed from public sources; the Behavioral Genetics textbook and the Arabic source-book page could not be checked."
 ---
 
 # Mendelian Law

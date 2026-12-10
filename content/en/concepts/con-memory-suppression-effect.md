@@ -16,6 +16,7 @@ related:
 gaps:
   - "The reference for this entry is a mindfulness-and-acceptance workbook for depression; its specific framing of the effect was not examined."
   - "Experimental paradigms are summarized in general terms only."
+  - "The Anderson and Green (2001) and Wegner et al. (1987) references were confirmed against public records; the Arabic source-book page could not be checked."
 ---
 
 # Memory Suppression Effect

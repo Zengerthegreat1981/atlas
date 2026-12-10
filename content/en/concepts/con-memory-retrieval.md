@@ -15,6 +15,7 @@ related:
 - id: "con-forgetting", title: "Forgetting", type: "مفهوم"
 gaps:
   - "The source book is an evolutionary psychology text; the evolutionary treatment of retrieval was not examined for this entry, which gives the general cognitive account."
+  - "The Tulving and Thomson (1973) reference was confirmed against public records; the Baddeley textbook edition and the Arabic source-book page could not be checked."
 ---
 
 # Memory Retrieval
