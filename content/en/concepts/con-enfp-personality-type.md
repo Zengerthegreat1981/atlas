@@ -13,7 +13,8 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "The source is a personality-types handout that gives its own Arabic nickname for each type; the popular nicknames and trait descriptions here were not checked against it."
+- "Checked: MBTI developed by Katharine Briggs and Isabel Briggs Myers from Jung's Psychological Types, four dichotomies, ENFP letters, retest and continuous-score criticisms (Wikipedia MBTI page fetched); Pittenger (1993) exists (search; PDF fetch redirected, page range cited as 48-52 or 48-53 in different records)."
+- "The Arabic personality-types handout and its nickname for the type were not checked; the MBTI Manual (3rd ed.) details were not opened."
 - "The scientific standing of type descriptions is debated; this page describes the framework and does not endorse it."
 ---
 

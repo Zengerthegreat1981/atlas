@@ -13,8 +13,8 @@ related:
 - id: "con-leadership", title: "Leadership", type: "مفهوم"
 - id: "con-authoritarian-leadership", title: "Authoritarian Leadership", type: "مفهوم"
 gaps:
-- "The source dictionary entry was not checked; the Arabic label (centred on the worker) may correspond to a slightly different English phrase."
-- "Attribution to the Michigan leadership studies is given only in general terms and was not verified against a primary source."
+- "Checked: the Michigan leadership studies under Rensis Likert (1950s) contrasted employee and production orientation, favouring employee orientation (Wikipedia page fetched); Likert's book New Patterns of Management (McGraw-Hill, 1961) and Yukl, Leadership in Organizations, 8th ed., Pearson 2013 confirmed by search."
+- "The Ohio State parallel (consideration and initiating structure) and the claims about later contingency models and research findings were not checked against a source; the Arabic dictionary entry (p. 69) was not opened."
 ---
 
 # Employee-Centered Leadership

@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-collective-behaviour", title: "Collective Behaviour", type: "مفهوم"
 gaps:
-- "The source is a book on group therapy; the exact list of group therapist roles it uses was not checked, and the term may be specific to that author."
-- "No originator was confirmed."
+- "Checked: Yalom and Leszcz, Theory and Practice of Group Psychotherapy, 5th ed., Basic Books 2005, and Corey, Theory and Practice of Group Counseling, 9th ed., Cengage (catalogued mostly as 2016) exist, from catalogue pages (Simmons library page fetch blocked; confirmed via search results)."
+- "Neither book was opened to see whether it lists an enabler role; the term may be specific to the Arabic source (العلاج الجماعي) and no originator was confirmed."
 ---
 
 # Enabler Role

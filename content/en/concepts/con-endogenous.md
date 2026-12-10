@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-exogenous", title: "Exogenous", type: "مفهوم"
 gaps:
-- "The source label (internally developing) is a gloss; the source book was not opened to see which field's usage it describes."
+- "Checked: endogenous versus reactive depression and the later decline of that distinction (Wikipedia Endogenous depression page fetched); Kandel Principles of Neural Science 6th ed., McGraw-Hill 2021 confirmed by search."
+- "The APA Dictionary entry was not found in search, so the wording of the dictionary definition and the Arabic source (p. 40) were not checked."
 - "No originator of the term was confirmed; it is a general scientific word."
 ---
 

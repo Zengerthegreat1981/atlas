@@ -13,8 +13,8 @@ related:
 - id: "con-validity", title: "Validity", type: "مفهوم"
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 gaps:
-- "The source is a dictionary entry; its exact wording was not checked."
-- "The phrase is treated here as validity shown by data, typically against a criterion; whether the source uses it in that narrower sense was not confirmed."
+- "Checked: the phrase is treated as a synonym for statistical, predictive or criterion-related validity (Britannica via search snippet, Taylor and Francis chapter via search; Britannica fetch returned 403); criterion, concurrent and predictive validity and Cronbach and Meehl (1955) as the construct-validity source confirmed on the Wikipedia Validity page (fetched)."
+- "The AERA/APA/NCME Standards (2014) were not opened; the Arabic dictionary entry (p. 69) was not checked and no originator of the phrase was confirmed."
 ---
 
 # Empirical Validity

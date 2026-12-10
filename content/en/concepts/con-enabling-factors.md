@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The source is a health psychology text; the model in which it places enabling factors was assumed (a predisposing, enabling and reinforcing framework) and not checked."
-- "The names of the authors of that framework were not confirmed."
+- "Checked: predisposing, enabling and reinforcing factors belong to the PRECEDE-PROCEED model of Lawrence Green, and Green and Kreuter, Health Program Planning, 4th ed., McGraw-Hill 2005 is confirmed (Wikipedia PRECEDE-PROCEED page fetched)."
+- "The Taylor Health Psychology (10th ed., 2018) entry and the Arabic health psychology source (p. 200) were not checked."
 ---
 
 # Enabling Factors

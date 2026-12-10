@@ -657,3 +657,16 @@ con-elementary-hallucinations: kept-unverified; elementary vs complex and exampl
 con-emergentive-creativity: kept-unverified; Taylor 1959 chapter and 5-level scheme confirmed via search + thesecondprinciple fetch, but fifth level named imaginative there, emergentive label unconfirmed; Arabic source unchecked
 con-emic-scales: kept-unverified; Pike 1954 emic/etic confirmed via Wikipedia fetch, Berry 1989 via search; term 'emic scales' not found in sources; Arabic source unchecked
 con-emitted-response: kept-unverified; Skinner 1938 Appleton-Century confirmed via Wikipedia fetch, respondent/operant distinction confirmed, 'emitted' wording only via search; Arabic source unchecked
+con-enfp-personality-type: kept-unverified; MBTI origin (Briggs/Myers, Jung), letters, retest/continuous criticisms confirmed via Wikipedia MBTI fetch; Pittenger PDF fetch redirected; Arabic source unchecked
+con-encoding: kept-unverified; Craik & Lockhart 1972 citation and levels of processing confirmed via Simply Psychology fetch, Baddeley Memory 3rd ed. 2020 via catalogue search; Arabic source unchecked
+con-enabling-factors: kept-unverified; predisposing/enabling/reinforcing = PRECEDE-PROCEED (Green), Green & Kreuter 4th ed. 2005 McGraw-Hill confirmed via Wikipedia fetch; Taylor 10th ed. and Arabic source unchecked
+con-entp-personality-type: kept-unverified (letters/origin and McCrae-Costa 1989 confirmed via search+SimplyPsychology fetch; PubMed fetch blocked; Arabic source unchecked)
+dis-epileptic-fit: kept-unverified (WHO fact sheet fetched confirms seizure basics; ILAE PubMed fetch blocked; Arabic source unchecked)
+dis-epileptic-idiocy: kept-unverified (1876 J Psychol Med Ment Pathol article fetched confirms 'epileptic idiots' category; DSM/ICD claims and Arabic source unchecked)
+ins-enright-diagnostic-inventory-of-basic-arithmetic-skills: corrected; added author Brian E. Enright/Curriculum Associates/1983 confirmed via Buros page fetch; item structure and Arabic source unchecked
+dis-enduring-personality-change-after-catastrophic-experience: kept-unverified; ICD-10 F62.0 features, 2-year duration confirmed via NHS ICD-10 browser fetch, ICD-11 6B41 via search; survivor studies, Sadock edition, Arabic source unchecked
+con-end-state-functioning: kept-unverified; Jacobson & Truax 1991 citation confirmed via search (PubMed fetch blocked), Barlow 5th ed. 2014 via catalogue search; definition source and originator unchecked
+con-endogenous: kept-unverified; endogenous vs reactive depression confirmed via Wikipedia fetch, Kandel 6th ed. via search; APA Dictionary entry and Arabic source unchecked
+con-enabler-role-group-therapist: kept-unverified; Yalom & Leszcz 5th ed. 2005 and Corey 9th ed. confirmed via catalogue search (library fetch blocked); whether term appears in them and Arabic source unchecked
+con-employee-centered-leadership: kept-unverified; Michigan studies/Likert employee vs production orientation confirmed via Wikipedia fetch, Likert 1961 and Yukl 8th ed. via search; Ohio State link and Arabic source unchecked
+con-empirical-validity: kept-unverified; empirical validity ~ criterion/predictive validity confirmed via Britannica snippet (fetch 403) and Wikipedia Validity fetch; Standards 2014 and Arabic source unchecked

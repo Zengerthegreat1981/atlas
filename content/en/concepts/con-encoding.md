@@ -14,7 +14,8 @@ related:
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "con-acoustic-code", title: "Acoustic Code", type: "مفهوم"
 gaps:
-- "The Arabic source label (recording) was matched to the standard English term encoding; the source book was not opened."
+- "Checked: Craik and Lockhart (1972) citation and levels-of-processing idea (Simply Psychology page fetched); Baddeley, Eysenck and Anderson Memory 3rd ed., Routledge 2020 confirmed by library catalogue search results."
+- "The Arabic source book (مقدمة في علم النفس, p. 358) was not opened; the claims about the 1950s-60s information-processing origin were not traced to a primary source."
 ---
 
 # Encoding

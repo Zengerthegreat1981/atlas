@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-cbt-foundations", title: "CBT Foundations", type: "مفهوم"
 gaps:
-- "The source is a clinical handbook; the specific definition and the example criteria it gives were not checked."
+- "Checked: Jacobson and Truax (1991), Journal of Consulting and Clinical Psychology 59(1), 12-19 exists with this title (search results; PubMed fetch blocked by cookie wall) and concerns clinical significance relative to functional and dysfunctional populations."
+- "Barlow's Clinical Handbook of Psychological Disorders, 5th ed., Guilford 2014 confirmed via catalogue search; the Arabic edition page (p. 1246) and the handbook's own definition of end-state functioning were not checked."
 - "No originator of the term was confirmed."
 ---
 

@@ -16,8 +16,8 @@ related:
 - id: "dis-acute-stress-disorder", title: "Acute Stress Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bpd", title: "Borderline Personality Disorder (BPD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The studies that led to the category were not checked."
-- "No source page was opened."
+- "Checked: ICD-10 F62.0 features (hostile/distrustful attitude, withdrawal, emptiness/hopelessness, on edge, estrangement), at least two years' duration, PTSD exclusion and triggers confirmed on the NHS ICD-10 classification browser (fetched); the ICD-11 mapping to complex PTSD (6B41) came from search results only."
+- "The studies of survivors that informed the category, and the textbook edition cited (Sadock), were not checked; the Arabic source was not opened."
 ---
 
 # Enduring Personality Change after Catastrophic Experience
