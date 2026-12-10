@@ -15,7 +15,9 @@ related:
 - id: "con-eudaimonic-pleasure", title: "Eudaimonic Pleasure", type: "مفهوم"
 - id: "con-hedonic-pleasure", title: "Hedonic Pleasure", type: "مفهوم"
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
-gaps: []
+gaps:
+- "The Arabic source book (دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب - كيرك ستروساهل, 2018, p. 594) was not examined"
+- "Full article texts beyond abstracts and reference entries were not directly examined"
 ---
 
 # Positive Emotional Spirals

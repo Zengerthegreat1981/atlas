@@ -43,5 +43,6 @@ Because the term appears mostly in specialised dictionaries and has little empir
 
 - Herodotus. The Histories, Book III.
 - Freud, S. (1916). Some character-types met with in psycho-analytic work. In Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 14. Hogarth Press.
-- Gilbert, P., Gilbert, J., & Irons, C. (2004). Life events, entrapments and arrested anger in depression. Journal of Affective Disorders, 79(1-3), 149-160.
+- Gilbert, P., McEwan, K., Gibbons, L., Chotai, S., Duarte, J., & Matos, M. (2012). Fears of compassion and happiness in relation to alexithymia, mindfulness, and self-criticism. Psychology and Psychotherapy: Theory, Research and Practice, 85(4), 374-390.
+- Joshanloo, M., et al. (2014). Cross-Cultural Validation of Fear of Happiness Scale Across 14 National Groups. Journal of Cross-Cultural Psychology, 45(2), 246-264.
 - Term source in the Atlas book collection: المعجم_الموسوعي_للتحليل_النفسي_ج (1), p. 143.

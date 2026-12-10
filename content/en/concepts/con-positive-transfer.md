@@ -14,7 +14,9 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "con-learning-to-learn", title: "Learning to Learn", type: "مفهوم"
 - id: "con-instrumental-learning", title: "Instrumental Learning", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source book (الإرشاد النفسي عبر مراحل العمر, p. 615) was not examined"
+- "Full texts of Barnett and Ceci (2002) and Bransford et al. (2000) were not directly examined"
 ---
 
 # Positive Transfer

@@ -15,7 +15,9 @@ related:
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
 - id: "con-emotion-oriented-coping", title: "Emotion-Oriented Coping", type: "مفهوم"
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
-gaps: []
+gaps:
+- "The Arabic source study (ضغوط الحياة وعلاقتها بالتوافق النفسي, p. 9) was not examined"
+- "Full article and book texts beyond bibliographic entries and abstracts were not directly examined"
 ---
 
 # Positive Reinterpretation and Growth

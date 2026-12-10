@@ -14,7 +14,9 @@ related:
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 - id: "con-positive-emotional-spirals", title: "Positive Emotional Spirals", type: "مفهوم"
 - id: "con-perseverance-character-strength", title: "Perseverance (Character Strength)", type: "مفهوم"
-gaps: []
+gaps:
+- "The source collection file (drive-download-20220201T205902Z-001.zip, file 01) was not examined"
+- "Full book and article texts beyond bibliographic entries and abstracts were not directly examined"
 ---
 
 # Positive Institutions

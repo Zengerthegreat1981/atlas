@@ -15,8 +15,9 @@ related:
 - id: "dis-mental-and-behavioural-disorders-due-to-multiple-drug-use", title: "Mental and Behavioural Disorders due to Multiple Drug Use", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-opioids", title: "Mental and Behavioural Disorders due to Use of Opioids", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact historical definition of this label in DSM-III-R and DSM-IV was not checked in a source page."
-- "No epidemiological data were included."
+- "The original DSM-III-R, DSM-IV, DSM-5-TR, and Kaplan and Sadock full texts were not directly examined"
+- "The Arabic source book (خطة العلاج النفسي, p. 164) was not examined"
+- "No epidemiological data were included"
 ---
 
 # Polysubstance Dependence
