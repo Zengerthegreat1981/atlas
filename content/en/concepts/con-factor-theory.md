@@ -15,6 +15,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 - id: "con-validity", title: "Validity: Whether a Measure Measures What It Claims to Measure", type: "مفهوم"
 gaps:
+- "Spearman (1904, Am. J. Psychol. 15, 201-292/293 depending on listing) and the two-factor idea were confirmed via York Classics and JSTOR listing; Thurstone (1938) was confirmed only as a seven-primary-abilities theory on Wikipedia."
 - "The source entry may refer to a specific factor theory; this page treats the term generally as factor-analytic theory in psychological measurement."
 ---
 

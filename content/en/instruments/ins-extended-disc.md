@@ -20,8 +20,8 @@ related:
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The country of origin and developer were given from general knowledge and not verified."
-- "Validation studies were not reviewed."
+- "Origin in Finland and the 1994 start date rest on vendor statements only; no independent history was found."
+- "Validation studies were not reviewed; a Finnish media report quotes a researcher calling DISC variants unscientific."
 - "The leadership scale described in the source book was not examined in detail."
 ---
 
@@ -31,7 +31,7 @@ Extended DISC is a commercial behavioural style assessment that builds on the fo
 
 ## Background
 
-DISC is a general family of tools that describe observable behaviour in four dimensions. Extended DISC is one branded version, which is generally described as having been developed in Finland, with a questionnaire in which respondents choose the statements that fit them most and least. The ownership, history and exact methods of the brand were not verified for this page.
+DISC is a general family of tools that describe observable behaviour in four dimensions. Extended DISC is one branded version, whose vendor materials say the tool has been in use since 1994 and is validated with the University of Oulu in Finland (vendor claims; an independent history was not found), with a questionnaire in which respondents choose the statements that fit them most and least. The ownership, history and exact methods of the brand were not verified for this page.
 
 ## What the Report Contains
 

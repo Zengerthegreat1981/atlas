@@ -14,6 +14,7 @@ related:
 - id: "tec-play-therapy", title: "Play Therapy", type: "تقنية/تدخل علاجي"
 gaps:
 - "No single source was opened to confirm age norms; developmental ages are given only as broad ranges."
+- "The definition, the overlap with visual-motor integration and the Beery VMI (Beery and Beery, NCS Pearson) were confirmed from public sources; the Case-Smith and O'Brien reference was not opened."
 ---
 
 # Eye-Hand Coordination

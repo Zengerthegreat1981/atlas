@@ -16,9 +16,7 @@ related:
 - id: "dis-defence-neuropsychosis", title: "Defence Neuropsychosis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-abandonment-neurosis", title: "Abandonment Neurosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attribution of the term to Laforgue was not confirmed."
-- "Date and publication details were not checked."
-- "No source page was opened."
+- "The attribution to Laforgue and the 1931, 1936 and 1941 works were confirmed from an encyclopedia.com entry; the Laplanche and Pontalis, APA and Kaplan and Sadock references and the Arabic dictionary entry were not checked."
 ---
 
 # Failure Neurosis
@@ -31,7 +29,7 @@ In the psychoanalytic view, the person fears or feels guilty about success, whic
 
 ## Origins
 
-The notion is commonly linked to the French psychoanalyst René Laforgue, whose work on a neurosis of failure is cited in French sources, but the exact work and date were not confirmed here. Related ideas appear in Freud's essay on those wrecked by success and in later writing on masochism and the negative therapeutic reaction.
+The notion is linked to the French psychoanalyst René Laforgue, who used it in L'échec de Baudelaire (1931), presented it as a nosographic category in Clinique psychanalytique (1936) and defined it fully in Psychopathologie de l'échec (1941). Laforgue credited Freud with first describing the syndrome in his 1916 paper on character types, including those wrecked by success and in later writing on masochism and the negative therapeutic reaction.
 
 ## Clinical Picture
 

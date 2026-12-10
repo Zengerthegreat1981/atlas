@@ -14,6 +14,7 @@ related:
 - id: "con-affective-memory", title: "Affective Memory", type: "مفهوم"
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
+- "The 1997 and 2003 citations were confirmed from public listings (abstract level); the Burnett book and details of the depression finding were not checked."
 - "Effect sizes and the number of studies were not confirmed against the original papers."
 ---
 
@@ -23,7 +24,7 @@ The fading affect bias is the finding that the emotions linked to unpleasant mem
 
 ## Origins
 
-The pattern was described in research on autobiographical memory by Walker, Skowronski, and Thompson in the early 2000s, who asked people to rate the emotional intensity of events when they happened and again later. In many samples the negative ratings dropped more than the positive ones. Popular science writing has repeated the idea as one of the ways memory flatters the rememberer.
+The pattern was first reported in research on autobiographical memory by Walker, Vogl, and Thompson (1997), in which people rated the pleasantness of events when recorded and again later, and was developed further by Walker, Skowronski, and Thompson (2003). In many samples the negative ratings dropped more than the positive ones. Popular science writing has repeated the idea as one of the ways memory flatters the rememberer.
 
 ## Core Idea
 
@@ -39,6 +40,7 @@ Most findings come from self-report with students in a few countries, so general
 
 ## Sources
 
+- Walker, W. R., Vogl, R. J., & Thompson, C. P. (1997). Autobiographical memory: Unpleasantness fades faster than pleasantness over time. Applied Cognitive Psychology, 11(5), 399-413.
 - Walker, W. R., Skowronski, J. J., & Thompson, C. P. (2003). Life is pleasant, and memory helps to keep it that way! Review of General Psychology, 7(2), 203-210.
 - Burnett, D. The Idiot Brain (popular science overview in which the term was met for this collection).
 - Term source in the Atlas book collection: المخ الأبله, p. 50.

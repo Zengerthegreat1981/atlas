@@ -14,6 +14,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-trait-vs-categorical", title: "Trait vs Categorical Models", type: "مفهوم"
 gaps:
+- "Confirmed from public sources: Psychodiagnostik (1921, Ernst Bircher, Bern), the color/movement experience type and the introversive/extratensive terms; Exner and Wood et al. entries were not opened."
 - "The entry describes the Rorschach sense of the term; the source dictionary may use a broader everyday sense that was not checked in the book itself."
 ---
 

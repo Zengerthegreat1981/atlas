@@ -15,6 +15,7 @@ related:
 - id: "con-disc-steadiness-style", title: "Steadiness Style (DISC)", type: "مفهوم"
 - id: "con-disc-compliance-style", title: "Compliance Style (DISC)", type: "مفهوم"
 gaps:
+- "Marston (1928, Kegan Paul) and the natural versus adapted style distinction were confirmed from public sources; the diamond details were not."
 - "Details of how the diamond is computed are proprietary to the vendor and were not independently confirmed."
 - "No peer-reviewed validation of the diamond graphic itself was located."
 ---
@@ -25,7 +26,7 @@ The Extended DISC Diamond is the graphic used in Extended DISC reports to show a
 
 ## Origins
 
-DISC models describe observable behavior in four broad styles. The Extended DISC system is a commercial profile built on that four-style idea and sold through licensed practitioners and consultants. The diamond is the visual summary found in its reports. Accounts of its construction come mainly from vendor documentation and from practitioner guides, such as the Arabic-language explanation of leadership profile results that served as the source for this entry, so statements about internal scoring should be read with caution.
+DISC models describe observable behavior in four broad styles. The Extended DISC system is a commercial profile built on that four-style idea (vendor materials say it has existed since 1994) and sold through licensed practitioners and consultants. The diamond is the visual summary found in its reports. Accounts of its construction come mainly from vendor documentation and from practitioner guides, such as the Arabic-language explanation of leadership profile results that served as the source for this entry, so statements about internal scoring should be read with caution.
 
 ## Structure
 
@@ -41,6 +42,6 @@ Profile tools of this kind rely on self-report, so results depend on how candidl
 
 ## Sources
 
-- Marston, W. M. (1928). Emotions of Normal People. London: Kegan Paul (origin of the dominance, influence, steadiness, compliance model on which DISC systems are based).
+- Marston, W. M. (1928). Emotions of Normal People. London: Kegan Paul (Marston's original four terms were dominance, inducement, submission and compliance; later DISC systems use dominance, influence, steadiness and compliance).
 - Extended DISC International. Product documentation for Extended DISC profiles (vendor material).
 - Term source in the Atlas book collection: مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني, p. 8.

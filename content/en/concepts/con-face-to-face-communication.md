@@ -13,7 +13,8 @@ related:
 - id: "con-communication-noise", title: "Communication Noise", type: "مفهوم"
 - id: "con-circle-communication-network", title: "Circle Communication Network", type: "مفهوم"
 - id: "con-communicative-competence-hymes", title: "Communicative Competence", type: "مفهوم"
-gaps: []
+gaps:
+- "The Daft and Lengel (1986) citation and the placement of face-to-face as the richest medium were confirmed; the DeVito textbook and the specific advice in the page were not checked."
 ---
 
 # Face-to-Face Communication

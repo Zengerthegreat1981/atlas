@@ -14,7 +14,8 @@ related:
 - id: "con-empirical-validity", title: "Empirical Validity", type: "مفهوم"
 - id: "con-factor-theory", title: "Factor Theory", type: "مفهوم"
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
-gaps: []
+gaps:
+- "That factorial validity is a form of construct validity established through factor analysis was confirmed from public sources; the historical claim about older test manuals and the AERA/APA/NCME Standards wording were not checked directly."
 ---
 
 # Factorial Validity
