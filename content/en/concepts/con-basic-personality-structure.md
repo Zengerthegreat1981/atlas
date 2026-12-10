@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-socialization", title: "Socialization", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
-gaps: []
+gaps:
+- "Kardiner's basic personality structure with primary and secondary institutions, and the 1939 book The Individual and His Society (Columbia University Press, with Linton) and the 1945 Psychological Frontiers of Society were confirmed."
+- "Co-author details of the 1945 book and the Arabic dictionary entry were not checked."
 ---
 
 # Basic Personality Structure

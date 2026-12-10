@@ -19,9 +19,9 @@ related:
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 gaps:
-- "The author is understood to be Samuel J. Beck, who is not the cognitive therapist Aaron Beck; the attribution was not verified from a primary source."
-- "Scoring categories and norms were not opened."
-- "The relative use of this system today was not checked."
+- "Samuel J. Beck (1896-1980) and Rorschach's Test, Vol. I: Basic Processes (New York: Grune & Stratton, 1944) were confirmed; Beck is distinct from Aaron T. Beck."
+- "The listing of Klopfer, Hertz, Piotrowski and Rapaport-Schafer as other systems, the scoring categories and the norms were not opened."
+- "The relative use of this system today and the Arabic source-book page were not checked."
 ---
 
 # Beck Rorschach System

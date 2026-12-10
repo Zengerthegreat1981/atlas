@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
-gaps: []
+gaps:
+- "Bedtime resistance as the first of eight subscales of the Children's Sleep Habits Questionnaire (Owens, Spirito and McGuinn, Sleep 2000, 23(8)) was confirmed."
+- "The page range, the Mindell and Owens book, and the Arabic sleep-scales book were not checked."
 ---
 
 # Bedtime Resistance

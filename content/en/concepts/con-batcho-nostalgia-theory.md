@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
-gaps: []
+gaps:
+- "Batcho (1995), Perceptual and Motor Skills 80(1), 131-143, and the Nostalgia Inventory were confirmed; Hofer's 1688 Basel dissertation as the origin of the word was confirmed."
+- "That the Arabic attachment book presents Batcho's theory, and the Sedikides et al. (2008) page range, were not checked."
 ---
 
 # Batcho Nostalgia Theory
@@ -21,7 +23,7 @@ The Batcho nostalgia theory refers to the psychological approach to nostalgia as
 
 ## Origins
 
-The word nostalgia was coined in the seventeenth century in a medical thesis to describe the distress of soldiers and students far from home, and for a long time it was considered a medical condition. In the late twentieth century psychologists began to study it empirically. Batcho's research in the 1990s produced a nostalgia inventory based on what people say they miss from their past. The Arabic book on psychology of attachment cited for this entry discusses her theory in connection with attachment and longing.
+The word nostalgia was coined in the seventeenth century in a medical thesis to describe the homesickness of Swiss mercenaries and others far from home (Johannes Hofer, Basel, 1688), and for a long time it was considered a medical condition. In the late twentieth century psychologists began to study it empirically. Batcho's research in the 1990s produced a nostalgia inventory based on what people say they miss from their past. The Arabic book on psychology of attachment cited for this entry discusses her theory in connection with attachment and longing.
 
 ## Core Idea
 

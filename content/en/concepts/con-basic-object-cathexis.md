@@ -13,7 +13,9 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "con-basic-narcissistic-cathexis", title: "Basic Narcissistic Cathexis", type: "مفهوم"
-gaps: []
+gaps:
+- "Freud's 1915 essay Instincts and their vicissitudes (Standard Edition, vol. 14, pp. 117-140) was confirmed; the label basic object cathexis as used in the Arabic encyclopedia was not found in public sources."
+- "The Laplanche and Pontalis reference and the object relations attributions were not checked."
 ---
 
 # Basic Object Cathexis

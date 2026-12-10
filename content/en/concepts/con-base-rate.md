@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 - id: "thk-kahneman", title: "Daniel Kahneman", type: "مفكر"
-gaps: []
+gaps:
+- "Meehl and Rosen (1955) citation confirmed (Psychological Bulletin 52(3), 194-216, PMID 14371890); Kahneman and Tversky's finding of base-rate neglect confirmed in secondary sources."
+- "The Thinking, Fast and Slow reference and the Arabic source-book page were not checked."
 ---
 
 # Base Rate

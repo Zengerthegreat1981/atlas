@@ -13,7 +13,9 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "con-narcissistic-personality", title: "Narcissistic Personality Disorder", type: "مفهوم"
-gaps: []
+gaps:
+- "Freud's 1914 essay On Narcissism (Standard Edition, vol. 14, pp. 67-102) and the primary narcissism and ego-libido versus object-libido distinction were confirmed."
+- "The label basic narcissistic cathexis as used in the Arabic rehabilitation psychology encyclopedia and the Laplanche and Pontalis reference were not checked."
 ---
 
 # Basic Narcissistic Cathexis

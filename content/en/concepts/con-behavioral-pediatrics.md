@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
-gaps: []
+gaps:
+- "The relation of behavioral pediatrics to developmental-behavioral pediatrics and pediatric psychology was supported by general sources."
+- "The two handbook references, the historical account of the field and the Arabic source book were not checked."
 ---
 
 # Behavioral Pediatrics

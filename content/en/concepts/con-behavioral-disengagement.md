@@ -13,7 +13,9 @@ related:
 - id: "con-avoidance-oriented-coping", title: "Avoidance-Oriented Coping", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
-gaps: []
+gaps:
+- "Carver, Scheier and Weintraub (1989), J. Pers. Soc. Psychol. 56(2), 267-283, and behavioral disengagement as a COPE scale grouped with less useful responses were confirmed."
+- "The link to learned helplessness, the Seligman reference and the Arabic source book were not checked."
 ---
 
 # Behavioral Disengagement

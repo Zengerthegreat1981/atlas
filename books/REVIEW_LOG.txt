@@ -298,3 +298,16 @@ ins-ball-and-field-test: corrected
 ins-bar-on-emotional-quotient-inventory: kept-unverified
 dis-barophobia: kept-unverified
 con-bartholomew-and-horowitz-four-category-model-of-adult-attachment: kept-unverified
+con-base-rate: kept-unverified
+con-baseline-operant-level: kept-unverified
+con-basic-narcissistic-cathexis: kept-unverified
+con-basic-object-cathexis: kept-unverified
+con-basic-personality-structure: kept-unverified
+con-batcho-nostalgia-theory: corrected
+ins-beck-rorschach-system: kept-unverified
+con-bedtime-resistance: kept-unverified
+con-behavioral-disengagement: kept-unverified
+con-behavioral-pediatrics: kept-unverified
+con-behavioural-environment: corrected (dates added to Koffka 1935; Koffka distinction confirmed via encyclopedia.com fetch; Arabic dictionary unchecked, kept unverified)
+con-behavioural-homology: corrected (Lauder 1986 publisher Oxford -> Univ. Chicago Press, pp 9-40, confirmed via NHM library record fetch; rest kept unverified)
+con-behavioural-oscillation: kept-unverified (Hull oscillation term confirmed only via encyclopedia.com snippet; fetches of Hull pages did not mention it; Arabic dictionary unchecked)

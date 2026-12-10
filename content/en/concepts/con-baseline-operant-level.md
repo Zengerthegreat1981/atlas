@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-experimental-design", title: "Experimental Design in Psychology", type: "مفهوم"
-gaps: []
+gaps:
+- "The baseline as the pre-intervention rate and the operant level as the unreinforced rate were confirmed in general sources."
+- "The Kazdin and Cooper et al. references were not opened, and the Arabic source-book page was not checked."
 ---
 
 # Baseline
