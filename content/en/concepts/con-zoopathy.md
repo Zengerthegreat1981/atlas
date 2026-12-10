@@ -13,13 +13,13 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-delusion-of-control", title: "Delusion of Control", type: "مفهوم"
 gaps:
-- "No standard English term for this Arabic description was confirmed; the title zoopathy is taken from the term list and may need revision."
-- "Historical use of the word was not verified against a primary source."
+- "Zoopathy exists as a rare historical and case-report term, but it is not a standard diagnostic category; modern sources mostly say delusional infestation."
+- "The 1906 Levy citation and the case report were seen only in search results, not read in full."
 ---
 
 # Zoopathy
 
-Zoopathy is a term found in some older psychiatric glossaries for the delusional belief that an animal lives inside the body. The Arabic title in the source book describes it that way, and no widely used standard English term was confirmed, so this entry uses the term as given and notes the uncertainty. Related ideas appear in descriptions of delusional parasitosis, infestation delusions and cenesthopathic delusions.
+Zoopathy is a rare psychopathology term, found in older psychiatric glossaries and occasionally in modern case reports, for the delusional belief that an animal lives inside the body. The Arabic title in the source book describes it that way, and no widely used standard English term was confirmed, so this entry uses the term as given and notes the uncertainty. Search results show it also appears in the form delusion of internal zoopathy, with a 1906 French thesis by H. Levy cited for it in a historical symptom dictionary, and a recent case report describes delusional zoopathy as a conviction that a macroscopic animal such as a snake lives in the body, treated as distinct from classical delusional infestation (Ekbom syndrome), which involves small organisms. It should not be confused with zoanthropy, the delusion of being or becoming an animal. I could not read the historical dictionary entry itself, so these details come from search summaries. Related ideas appear in descriptions of delusional parasitosis, infestation delusions and cenesthopathic delusions.
 
 ## Meaning
 

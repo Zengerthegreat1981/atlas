@@ -13,7 +13,7 @@ related:
 - id: "con-prejudice", title: "Prejudice: Attitudes, Stereotypes, and Discrimination", type: "مفهوم"
 - id: "con-thought-reform", title: "Thought Reform", type: "مفهوم"
 gaps:
-- "Origin of the white, gray and black classification was not confirmed."
+- "The earlier origin of the white, gray and black labels (before Jowett and O'Donnell) was not confirmed; the book itself was not read."
 - "Exact definitions vary among authors and were not checked."
 ---
 
@@ -23,7 +23,7 @@ White propaganda is persuasion material that openly identifies its true source a
 
 ## Origins
 
-The three-colour scheme was developed in the context of twentieth-century information warfare and public diplomacy. The precise origin of the labels and the authors who introduced them are not confirmed here. Military psychology texts, including the Arabic source book for this term, use the scheme to classify messages.
+The three-colour scheme was developed in the context of twentieth-century information warfare and public diplomacy. In current communication textbooks the scheme is presented by Jowett and O'Donnell in Propaganda and Persuasion, who describe white propaganda as coming from a correctly identified source and not being intentionally deceptive, black propaganda as credited to a false source and deceptive, and gray propaganda as intermediate, with source or accuracy uncertain. I confirmed this only through secondary web summaries (including a Beyond Intractability essay), not the book itself, and the earlier origin of the colour labels is not confirmed here. Military psychology texts, including the Arabic source book for this term, use the scheme to classify messages.
 
 ## Core Idea
 
@@ -46,4 +46,5 @@ The colour labels are classification aids, not scientific measures, and their us
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Weiner, I. B., & Craighead, W. E. (Eds.). (2010). The Corsini Encyclopedia of Psychology (4th ed.). Wiley.
 - Jowett, G. S., & O'Donnell, V. Propaganda and Persuasion. SAGE Publications.
+- Propaganda. Beyond Intractability, https://www.beyondintractability.org/essay/propaganda (read for the white and black definitions).
 - Term source in the Atlas book collection: علم النفس العسكري د فخري الدباغ و د قيس عبدالفتاح مهدي, p. 355.

@@ -13,6 +13,7 @@ related:
 - id: "con-voluntary-commitment", title: "Voluntary Commitment", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 gaps:
+- "Voluntary ward does not appear to be a standard English term; the standard concepts are voluntary or informal patient and voluntary admission."
 - "No established English term was identified; the English title is a rendering of the Arabic phrase and may need revision."
 - "Legal categories vary by country and were not verified."
 ---
@@ -23,7 +24,7 @@ A voluntary ward is a hospital unit or arrangement in which a person seeks and a
 
 ## Meaning
 
-In psychiatric services, patients may be placed in open or voluntary units where they have chosen to be admitted and where they are generally free to come and go within agreed rules. This differs from locked or secure units used for people detained under mental health law. The word ward in this sense refers to a hospital section, not to a legal guardianship.
+In psychiatric services, patients may be placed in open or voluntary units where they have chosen to be admitted and where they are generally free to come and go within agreed rules. This differs from locked or secure units used for people detained under mental health law. Public health-service pages from several countries (found by search, pages themselves not read in full) describe the usual reality somewhat differently: voluntary, also called informal, is mainly a legal status of the patient rather than a type of ward, and an acute ward typically holds a mix of voluntary and detained patients, sometimes behind locked external doors. The word ward in this sense refers to a hospital section, not to a legal guardianship.
 
 ## Purpose
 

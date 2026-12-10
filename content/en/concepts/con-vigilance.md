@@ -13,7 +13,6 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
-- "Origin and key researchers of vigilance research are not confirmed for this entry."
 - "Specific effect sizes and the best-supported explanation of the vigilance decrement were not checked against a source page."
 ---
 
@@ -23,7 +22,7 @@ Vigilance is the capacity to stay alert to rare or unpredictable events over a l
 
 ## Origins
 
-The study of sustained attention grew in the twentieth century out of practical problems in military and industrial monitoring, where observers had to detect infrequent signals on displays or screens. Researchers noticed that detection performance tends to decline as a watch continues. The word vigilance became the standard label for this kind of prolonged, effortful monitoring. The exact history and the people involved are not traced here and are not confirmed for this entry.
+The study of sustained attention grew in the twentieth century out of practical problems in military and industrial monitoring, where observers had to detect infrequent signals on displays or screens. Norman Mackworth began the systematic study during the Second World War, and his 1948 paper on the breakdown of vigilance during prolonged visual search is regarded as the seminal work. His clock task simulated radar watching: observers watched a pointer that moved in small steps and reported the occasional larger jump. Detection fell by roughly 10 to 15 percent within the first half hour and then declined more slowly, a pattern later called the vigilance decrement. The word vigilance became the standard label for this kind of prolonged, effortful monitoring.
 
 ## Core Idea
 
@@ -35,10 +34,11 @@ Vigilance concepts are used in the design of jobs that involve monitoring, such 
 
 ## Criticism
 
-Explanations of the vigilance decrement are still discussed. Some accounts stress depletion of attentional resources, others stress boredom or a change in decision criteria. Because the word is used both for a cognitive skill and for a clinical symptom, the two senses are easy to confuse, and results from laboratory tasks do not always transfer to real settings.
+Explanations of the vigilance decrement are still discussed. One older view linked it to low demand and falling arousal; a later view holds that vigilance is demanding, stressful work that uses up cognitive resources. Signal detection analyses suggest the decrement often reflects a shift in response criterion rather than a loss of sensitivity. Because the word is used both for a cognitive skill and for a clinical symptom, the two senses are easy to confuse, and results from laboratory tasks do not always transfer to real settings.
 
 ## Sources
 
+- Vigilance (psychology). Wikipedia, https://en.wikipedia.org/wiki/Vigilance_(psychology) (accessed for the Mackworth origin and decrement description).
 - Eysenck, M. W., & Keane, M. T. Cognitive Psychology: A Student's Handbook. Psychology Press.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Atkinson, R. L., Atkinson, R. C., Smith, E. E., Bem, D. J., & Nolen-Hoeksema, S. Hilgard's Introduction to Psychology. Harcourt.

@@ -13,7 +13,7 @@ related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "con-prejudice", title: "Prejudice: Attitudes, Stereotypes, and Discrimination", type: "مفهوم"
 gaps:
-- "Original author and date of the term are not confirmed."
+- "The hyphenated label we-feeling and its use in the source dictionary were not traced; the link to Cooley (1909) rests on a reprinted excerpt and search summaries."
 ---
 
 # We-Feeling
@@ -22,7 +22,7 @@ We-feeling is the sense of belonging together and sharing a common identity with
 
 ## Origins
 
-The notion is old in social thought and appears under many names, such as group feeling, solidarity, esprit de corps and sense of community. Early sociologists and social psychologists discussed it in the context of group life. Its attribution in an Arabic psychology dictionary to a particular writer is not confirmed here.
+The notion is old in social thought and appears under many names, such as group feeling, solidarity, esprit de corps and sense of community. In sociology the best-known source is Charles Horton Cooley, who in Social Organization (1909) described the primary group, marked by intimate face-to-face association and cooperation, and said its members feel a unity for which "we" is the natural expression. Cooley added that this unity is not mere harmony and love: primary groups also contain competition and self-assertion, which sympathy and group spirit keep in check. The exact hyphenated phrase we-feeling is not in the passage I read; it is the later label for Cooley's "we". Later scholars such as Faris (1932) debated whether face-to-face contact is essential to the idea, treating the shared sense of "we" as the core.
 
 ## Core Idea
 
@@ -38,6 +38,7 @@ A strong we-feeling can have costs. It may support conformity, pressure on disse
 
 ## Sources
 
+- Cooley, C. H. (1909). Social Organization: A Study of the Larger Mind. Scribner (chapter on primary groups, read as a web excerpt at https://www.umsl.edu/~keelr/3210/resources/cooley_primary_group.html).
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Atkinson, R. L., Atkinson, R. C., Smith, E. E., Bem, D. J., & Nolen-Hoeksema, S. Hilgard's Introduction to Psychology. Harcourt.
 - Weiner, I. B., & Craighead, W. E. (Eds.). (2010). The Corsini Encyclopedia of Psychology (4th ed.). Wiley.

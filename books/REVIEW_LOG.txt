@@ -174,3 +174,7 @@ con-absolute-zero: kept-unverified
 con-abstract-thinking-disorder: kept-unverified
 ins-absurdities-test: kept-unverified
 con-academic-adjustment: corrected
+con-white-propaganda: corrected (Jowett & O'Donnell definitions via secondary page; stays unverified)
+con-xenophilia: corrected (dictionary definition confirmed; psychiatric-classification claim unverified)
+con-y-communication-network: corrected (Leavitt 1951 Y results via chapter summary; stays unverified)
+con-zoopathy: corrected (term exists as rare/historical, distinct from zoanthropy; sources seen only as search summaries, stays unverified)

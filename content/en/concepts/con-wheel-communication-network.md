@@ -14,7 +14,7 @@ related:
 - id: "con-leadership", title: "Leadership", type: "مفهوم"
 - id: "con-sociometric-analysis", title: "Sociometric Analysis", type: "مفهوم"
 gaps:
-- "Names and dates of the original network experiments were not confirmed."
+- "Details of the experiments (Bavelas, Leavitt) come from a catalogue record and secondary summaries; the original papers were not read."
 - "Findings on satisfaction and efficiency are stated generally and were not verified."
 ---
 
@@ -24,7 +24,7 @@ The wheel is a pattern of communication in a small group in which one central me
 
 ## Origins
 
-The comparison of communication networks was a topic in small-group research in the mid twentieth century, often associated with experiments by Alex Bavelas and later by Harold Leavitt. The specific details of those experiments and the dates are not confirmed in this entry. Textbooks present the wheel as a standard example in the section on communication in groups.
+The comparison of communication networks was a topic in small-group research in the mid twentieth century, associated with Alex Bavelas and his student Harold Leavitt at MIT. Leavitt's 1949 MIT doctoral thesis, supervised by Bavelas, was titled Some effects of certain communication patterns upon group performance, and a 1951 article based on this work is cited in the literature. Search summaries describe it as an experiment with groups of five people in four patterns (wheel, Y, chain, circle) solving a card puzzle by written messages, in which the wheel was organized around a leader and fast but less satisfying to members, while the circle was active but leaderless. I read only the thesis catalogue record, not the full text, so these details rest on secondary summaries. Textbooks present the wheel as a standard example in the section on communication in groups.
 
 ## Core Idea
 
@@ -44,6 +44,7 @@ The laboratory networks were artificial and used simple tasks, so how far findin
 
 ## Sources
 
+- Leavitt, H. J. (1949). Some effects of certain communication patterns upon group performance. PhD thesis, MIT, https://dspace.mit.edu/handle/1721.1/79469 (catalogue record seen).
 - Atkinson, R. L., Atkinson, R. C., Smith, E. E., Bem, D. J., & Nolen-Hoeksema, S. Hilgard's Introduction to Psychology. Harcourt.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Weiner, I. B., & Craighead, W. E. (Eds.). (2010). The Corsini Encyclopedia of Psychology (4th ed.). Wiley.

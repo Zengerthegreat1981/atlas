@@ -23,6 +23,8 @@ Xenophilia is a strong attraction to or fondness for people, customs and culture
 
 ## Meaning
 
+General dictionaries define it as a fondness for or attraction to foreign peoples, cultures or customs, built from the Greek-derived prefix xeno- (foreign, strange) and -philia (love), first recorded in English in the late 1950s. It is the antonym of xenophobia.
+
 In ordinary use, xenophilia describes a positive attitude toward foreigners and foreign things, such as enjoying other languages, foods or traditions. In a stricter sense, the word may imply an exaggerated preference for the foreign over the familiar, including undervaluing one's own culture. It is a matter of degree, and it is not a diagnosis.
 
 ## Social Psychology
@@ -39,6 +41,7 @@ Positive stereotypes about other groups, even when well meant, can still reduce 
 
 ## Sources
 
+- Xenophilia. Dictionary.com, https://www.dictionary.com/browse/xenophilia (definition and first-recorded date).
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Atkinson, R. L., Atkinson, R. C., Smith, E. E., Bem, D. J., & Nolen-Hoeksema, S. Hilgard's Introduction to Psychology. Harcourt.
 - Weiner, I. B., & Craighead, W. E. (Eds.). (2010). The Corsini Encyclopedia of Psychology (4th ed.). Wiley.
