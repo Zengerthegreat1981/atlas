@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
-gaps: []
+gaps:
+- "Who first coined the terms abient and adient was not confirmed; Schneirla is confirmed for approach/withdrawal theory, not verified for these exact words."
 ---
 
 # Abient-Adient Behavior
@@ -21,7 +22,7 @@ Abient and adient behavior are paired terms for two basic directions of action: 
 
 ## Origins
 
-The terms are generally credited to the American psychologist T. C. Schneirla, who used them in comparative studies of animal behavior to separate withdrawal from approach responses. They later passed into general psychology dictionaries and counselling texts.
+The paired approach/withdrawal framework is associated with the American comparative psychologist T. C. Schneirla, who held that low-intensity stimulation tends to evoke approach and high-intensity stimulation withdrawal. The exact origin of the words abient and adient is not confirmed here; dictionaries define them as moving away from and toward a stimulus, and some secondary sources point to Murray (1938), which was not verified. The terms later passed into general psychology dictionaries and counselling texts.
 
 ## Core Idea
 
@@ -37,6 +38,6 @@ The labels are descriptive and say little about mechanism. Modern work usually p
 
 ## Sources
 
-- Schneirla, T. C. (1959). An evolutionary and developmental theory of biphasic processes underlying approach and withdrawal. In M. R. Jones (Ed.), Nebraska Symposium on Motivation. University of Nebraska Press.
+- Schneirla, T. C. (1959). An evolutionary and developmental theory of biphasic processes underlying approach and withdrawal. In M. R. Jones (Ed.), Nebraska Symposium on Motivation (Vol. 7). University of Nebraska Press.
 - Corsini, R. J. (Ed.). The Corsini Encyclopedia of Psychology. Wiley.
 - Term source in the Atlas book collection: الإرشاد النفسي عبر مراحل العمر, p. 533.

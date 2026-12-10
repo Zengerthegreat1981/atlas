@@ -21,7 +21,7 @@ Abstract thinking disorder is a disturbance in the ability to reason with genera
 
 ## Clinical Features
 
-A patient may be unable to explain a proverb beyond its literal meaning, may fail to sort objects by category, or may answer a question about similarities with a superficial detail. Concrete responses can also appear in intellectual disability, brain injury and dementia, so the sign alone is not diagnostic.
+A patient may be unable to explain a proverb beyond its literal meaning, may fail to sort objects by category, or may answer a question about similarities with a superficial detail. Concrete responses can also appear in intellectual disability, brain injury and dementia, so the sign alone is not diagnostic. Research also finds difficulty with proverb interpretation in affective psychosis and links it to working memory, intelligence and executive function, not only to symptom measures.
 
 ## Assessment
 

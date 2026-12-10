@@ -25,7 +25,7 @@ Adjustment is usually treated as a person-environment fit. A student who adapts 
 
 ## Measurement
 
-The best-known instrument for higher education is the Student Adaptation to College Questionnaire by Baker and Siryk, which separates academic, social, personal-emotional and attachment subscales. Local questionnaires are common in Arabic-language studies.
+The best-known instrument for higher education is the Student Adaptation to College Questionnaire by Baker and Siryk, which grew out of a 52-item inventory described in their 1984 paper (the 67-item published version and manual date from the late 1980s) and separates academic, social, personal-emotional and attachment subscales. Local questionnaires are common in Arabic-language studies.
 
 ## Related Factors
 

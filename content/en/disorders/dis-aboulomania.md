@@ -15,7 +15,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Attribution of historical descriptions to Janet or others was not confirmed."
+- "Attribution of historical descriptions to Janet was not confirmed; the coinage by Hammond in 1883 is reported by Wikipedia but the original treatise was not checked."
 - "The Arabic phrasing involving mania could not be matched to English usage."
 ---
 
@@ -25,7 +25,7 @@ Aboulomania, also spelled abulomania, is an older psychiatric term for a patholo
 
 ## Origins
 
-The name comes from Greek roots meaning no will. It appears in nineteenth and early twentieth century French and German psychiatric writing on disorders of volition, and some authors attribute detailed descriptions to Pierre Janet, but this is not confirmed here. In current practice the term is considered obsolete.
+The name comes from Greek roots meaning no will. Secondary sources credit the American neurologist William A. Hammond with coining the term in 1883, in his Treatise on Insanity in its Medical Relations, where he described a form of insanity marked by inertness or paralysis of the will. The related word abulia (aboulia) was introduced earlier, in 1818, by the German physician Heinroth according to Merriam-Webster. Some authors link nineteenth century French writing on disorders of will, including Pierre Janet, to the topic, but this is not confirmed here. In current practice the term is considered obsolete.
 
 ## Clinical Features
 

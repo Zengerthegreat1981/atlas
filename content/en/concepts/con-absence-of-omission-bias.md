@@ -30,7 +30,7 @@ Cognitive accounts of obsessive-compulsive disorder emphasize an exaggerated sen
 
 ## Evidence
 
-The literature describing this link is mixed in its details, and the term is used in treatment manuals more than in general psychology. Specific claims about its size or its role in cause should be checked against primary studies.
+A 2010 study in the Journal of Anxiety Disorders found that people with elevated obsessive-compulsive symptoms showed less omission bias for harm scenarios involving washing and checking, while general omission bias was unrelated to such symptoms. The literature describing this link is mixed in its details, and the term is used in treatment manuals more than in general psychology. Specific claims about its size or its role in cause should be checked against primary studies.
 
 ## Clinical Use
 

@@ -158,3 +158,19 @@ con-symptom-tradition: kept-unverified
 con-thematic-formulation: kept-unverified
 con-toxic-masculinity: corrected
 con-tree-of-addictions: kept-unverified
+con-vigilance: corrected
+con-visceral-brain: corrected
+con-voluntary-ward: kept-unverified (non-standard term; standard concept is voluntary/informal patient status; added note, health-service pages not fully readable)
+con-warm-up-effect-learning: rewritten (warm-up decrement; citations seen only via search snippets, stays unverified)
+con-we-feeling: corrected (Cooley 1909 'we' feeling; hyphenated label untraced, stays unverified)
+con-wheel-communication-network: corrected (Bavelas/Leavitt confirmed via catalogue record and summaries; stays unverified)
+dis-abandonment-neurosis: corrected
+con-abient-adient-behavior: kept-unverified
+con-abient-behaviour: kept-unverified
+con-abnormal-behavior: kept-unverified
+dis-aboulomania: corrected
+con-absence-of-omission-bias: kept-unverified
+con-absolute-zero: kept-unverified
+con-abstract-thinking-disorder: kept-unverified
+ins-absurdities-test: kept-unverified
+con-academic-adjustment: corrected

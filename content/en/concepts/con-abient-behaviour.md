@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-abient-adient-behavior", title: "Abient-Adient Behavior", type: "مفهوم"
 - id: "con-fear", title: "Fear", type: "مفهوم"
-gaps: []
+gaps:
+- "Origin and period of the term were not confirmed; no authoritative dictionary entry was located beyond general definitions of abient as moving away from a stimulus."
 ---
 
 # Abient Behaviour

@@ -14,7 +14,7 @@ related:
 - id: "dis-bpd", title: "Borderline Personality Disorder (BPD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-attachment-anxiety", title: "Attachment Anxiety", type: "مفهوم"
 gaps:
-- "Attribution to Germaine Guex and the date of her work were not confirmed."
+- "Guex's 1950 monograph was confirmed through encyclopedia and library records, but the textbook references below were not individually checked."
 - "Not a current diagnostic category; mapping to modern conditions is approximate."
 ---
 
@@ -24,7 +24,7 @@ Abandonment neurosis is a term from psychoanalytic and psychodynamic writing for
 
 ## Origins
 
-The phrase is often linked to the work of Swiss psychoanalyst Germaine Guex, who wrote in French about the abandonic syndrome in the mid twentieth century, though that attribution and its date are not confirmed in this entry. It belongs to the psychoanalytic tradition that gave importance to early childhood separation and emotional deprivation.
+The phrase is linked to the work of the Swiss psychoanalyst Germaine Guex (1904-1984), whose monograph La névrose d'abandon was published by Presses Universitaires de France in 1950 and reissued in a revised form in 1973 as Le syndrome d'abandon. An English translation, The Abandonment Neurosis, appeared from Karnac Books in 2015. It belongs to the psychoanalytic tradition that gave importance to early childhood separation and emotional deprivation.
 
 ## Clinical Features
 
@@ -43,4 +43,5 @@ The pattern is described as long-standing but changeable. Psychodynamic therapy 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- Guex, G. (1950). La névrose d'abandon. Presses Universitaires de France. (Revised ed. 1973 as Le syndrome d'abandon; English translation 2015, The Abandonment Neurosis, Karnac.)
 - Term source in the Atlas book collection: معجم علم النفس ٤ (2), p. 137.
