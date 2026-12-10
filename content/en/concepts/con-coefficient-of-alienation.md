@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-correlation", title: "Correlation", type: "مفهوم"
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: the coefficient of alienation is the complement of the coefficient of determination; the square-root form sqrt(1 - r squared) and the 1 - r squared form are both in use, and the r = .60 example gives .80 in the square-root form. Not confirmed: the Guilford, Anastasi and Cohen et al. entries and the Arabic source-book page."
 ---
 
 # Coefficient Of Alienation
@@ -21,7 +22,7 @@ The coefficient of alienation is a statistic that expresses how much of the rela
 
 ## Definition
 
-If r is the correlation between two variables, the coefficient of determination r squared gives the proportion of variance in one variable accounted for by the other. The coefficient of alienation is the square root of (1 - r squared). It is the complement of the correlation in the sense that it equals zero when the correlation is perfect and equals one when there is no linear relationship. Its square, 1 - r squared, is sometimes called the coefficient of nondetermination and represents the proportion of unexplained variance.
+If r is the correlation between two variables, the coefficient of determination r squared gives the proportion of variance in one variable accounted for by the other. The coefficient of alienation is the square root of (1 - r squared). It is the complement of the correlation in the sense that it equals zero when the correlation is perfect and equals one when there is no linear relationship. Some modern sources define the coefficient of alienation directly as 1 - r squared. That quantity, the square of the older form, is sometimes called the coefficient of nondetermination and represents the proportion of unexplained variance.
 
 ## Relation to Prediction
 

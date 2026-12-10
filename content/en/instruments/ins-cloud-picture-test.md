@@ -20,14 +20,13 @@ related:
 - id: "ins-association-test", title: "Association Test", type: "أداة قياس"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The author, date and number of pictures were not confirmed."
-- "Scoring methods and norms were not opened."
-- "Whether the test remains in use was not checked."
+- "The author is only tentatively linked to Wilhelm Stern by one secondary source; the date and number of pictures were not confirmed."
+- "Scoring methods, norms and whether the test remains in use were not opened. No dedicated public source on the test was found."
 ---
 
 # Cloud Picture Test
 
-The Cloud Picture Test is a projective technique in which a person describes what they see in pictures of ambiguous cloud-like forms, in the way that inkblots are used in the Rorschach method. It is cited in an Arabic book on personality measurement among the projective tests. Its details are only generally known and are not confirmed here.
+The Cloud Picture Test is a projective technique in which a person describes what they see in pictures of ambiguous cloud-like forms, in the way that inkblots are used in the Rorschach method. It is cited in an Arabic book on personality measurement among the projective tests, and one secondary study guide credits an early cloud-picture test to Wilhelm Stern, which could not be checked against a primary source. Its details are only generally known and are not confirmed here.
 
 ## Projective Principle
 

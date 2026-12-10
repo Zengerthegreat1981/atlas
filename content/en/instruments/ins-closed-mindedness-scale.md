@@ -20,14 +20,13 @@ related:
 - id: "ins-anti-semitism-scale", title: "Anti-Semitism Scale", type: "أداة قياس"
 - id: "ins-mbti", title: "Myers-Briggs Type Indicator (MBTI)", type: "أداة قياس"
 gaps:
-- "The scale's author and date were not identified."
-- "Whether it derives from the research on dogmatism was not verified."
-- "No reliability or validity data were opened."
+- "The author and date of the scale named in the Arabic source were not identified; the best-known related instrument, Rokeach's Dogmatism Scale, is from the 1950s-60s research confirmed in public sources."
+- "Whether the Arabic-source scale derives from the dogmatism research was not verified. No reliability or validity data were opened."
 ---
 
 # Closed-Mindedness Scale
 
-The closed-mindedness scale is a questionnaire that measures the tendency to resist new ideas, to be rigid in belief and to reject views that differ from one's own. Closed-mindedness has been discussed in social psychology under related labels such as dogmatism and intolerance of ambiguity. The Arabic title of the scale appears in a collection of counseling books and the origin of the instrument is not established here.
+The closed-mindedness scale is a questionnaire that measures the tendency to resist new ideas, to be rigid in belief and to reject views that differ from one's own. Closed-mindedness has been discussed in social psychology under related labels such as dogmatism and intolerance of ambiguity; Milton Rokeach's The Open and Closed Mind (1960) developed the dogmatism construct, which he measured with his Dogmatism Scale. The Arabic title of the scale appears in a collection of counseling books and the origin of the instrument is not established here.
 
 ## Concept
 

@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "tec-group-therapy", title: "Group Therapy Processes", type: "تقنية/تدخل علاجي"
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed in general terms from public sources: closed groups are fixed-membership, time-limited groups, with cohesion cited as a strength (a 2024 systematic review found no overall superiority of open or closed formats). Not confirmed: the specific Yalom, Corey and Burlingame et al. citations and page-level claims, and the Arabic source-book page."
 ---
 
 # Closed Groups

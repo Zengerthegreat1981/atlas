@@ -13,7 +13,8 @@ related:
 - id: "con-collective-unconscious", title: "The Collective Unconscious", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "dis-dissociative-amnesia", title: "Dissociative Amnesia", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "Confirmed from public sources: Morton Prince was an American physician, The Dissociation of a Personality is dated 1906 (a first printing of late 1905 is also reported), and co-consciousness is discussed in it. Not confirmed: the 1914 date of The Unconscious (a source gives 1915), the Hilgard link to Prince, and the Arabic source-book page."
 ---
 
 # Co-Conscious

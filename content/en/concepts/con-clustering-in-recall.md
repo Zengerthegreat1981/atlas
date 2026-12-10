@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 - id: "con-advance-organizers", title: "Advance Organizers", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: Bousfield (1953), Journal of General Psychology 49(2), 229-240, used 60 nouns in four categories in random order and found category clustering in free recall. Not confirmed: the Tulving (1962) and Baddeley et al. entries, the clustering indices, the clinical claims, and the Arabic source-book page."
 ---
 
 # Clustering in Recall

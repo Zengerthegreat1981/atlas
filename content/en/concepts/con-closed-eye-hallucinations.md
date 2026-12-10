@@ -13,6 +13,7 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
+- "Confirmed from public sources: the Ohayon et al. (1996) citation details and the general account of hypnagogic and hypnopompic imagery. Not confirmed: the Sims and Kingdon and Turkington entries, the claims about clinical use, and the exact use of the term in the Arabic source book."
 - "The precise use of 'closed eye hallucinations' in the source book was not checked; the page describes the phenomenon generally."
 ---
 

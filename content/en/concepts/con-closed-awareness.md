@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: Glaser and Strauss, Awareness of Dying (1965), four awareness contexts (closed, suspicion, mutual pretense, open) from hospital fieldwork. Not checked: the publisher Aldine, the Kubler-Ross and Corr et al. entries, the cross-cultural and policy claims, and the Arabic source-book page."
 ---
 
 # Closed Awareness

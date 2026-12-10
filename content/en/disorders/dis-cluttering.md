@@ -15,6 +15,7 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
+- "Confirmed from public sources (ASHA, Wikipedia): cluttering is a fluency disorder with an abnormally fast or irregular rate, limited awareness and temporary improvement when slowing down; ASHA relates its signs to childhood-onset fluency disorder in DSM-5-TR. Not confirmed: the Guitar entry, the specific feature list, and the Arabic source-book page."
 - "Diagnostic boundaries with stuttering and language disorder are debated and were not checked in a source page."
 ---
 

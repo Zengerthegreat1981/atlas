@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-reliability", title: "Reliability", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
-gaps: []
+gaps:
+- "Confirmed from public sources: Psychodiagnostik appeared in 1921 from Ernst Bircher and Hans Huber bought it in 1927; Exner developed the Comprehensive System. Not confirmed: the definition of the coarctated type and its interpretation (no public page defining it was found), the Wood et al. entry, and the Arabic source-book page."
 ---
 
 # Coarctated Type
@@ -37,7 +38,7 @@ The Rorschach has been criticized for variable reliability and validity of many 
 
 ## Sources
 
-- Rorschach, H. (1921/1942). Psychodiagnostics: A Diagnostic Test Based on Perception. Hans Huber.
+- Rorschach, H. (1921). Psychodiagnostik. Bern: Ernst Bircher (taken over by Hans Huber in 1927; English translation Psychodiagnostics, 1942).
 - Exner, J. E. (2003). The Rorschach: A Comprehensive System, Vol. 1: Basic Foundations (4th ed.). Wiley.
 - Wood, J. M., Nezworski, M. T., Lilienfeld, S. O., & Garb, H. N. (2003). What's Wrong with the Rorschach? Jossey-Bass.
 - Term source in the Atlas book collection: معجم علم النفس ٦ (2), p. 99.
