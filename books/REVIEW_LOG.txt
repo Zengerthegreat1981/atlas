@@ -827,3 +827,23 @@ con-growth-potential: kept-unverified: Davidson et al 2010 Wiley-Blackwell confi
 ins-guilford-martin-gamin-inventory: kept-unverified: fetch-blocked (dtic 403); search confirmed 1943 GAMIN manual; factor names unconfirmed; gap updated
 ins-guilford-martin-stdcr-inventory: kept-unverified: fetch-blocked (dtic 403); search listed STDCR manual; factors unconfirmed; arabpsychology page opened, mentions Guilford-Martin ancestry of GZTS
 ins-guilford-personality-inventory: kept-unverified: Wikipedia GZTS opened confirms ten traits and 1948; arabpsychology page opened; mapping to Arabic entry unconfirmed
+con-harm-avoidance-dimension-ocd: kept-unverified: citation/definition partly confirmed from opened/search sources (pubmed fetch-blocked); Arabic source-book citation uncheckable
+con-harmonious-passion: kept-unverified: citation/definition partly confirmed from opened/search sources (pubmed fetch-blocked); Arabic source-book citation uncheckable
+ins-harrower-test: kept-unverified: citation/definition partly confirmed from opened/search sources (pubmed fetch-blocked); Arabic source-book citation uncheckable
+ins-hazan-shaver-attachment-scale: kept-unverified: citation/definition partly confirmed from opened/search sources (pubmed fetch-blocked); Arabic source-book citation uncheckable
+dis-harmful-use-of-psychoactive-substances: kept-unverified: citation/definition partly confirmed from opened/search sources (pubmed fetch-blocked); Arabic source-book citation uncheckable
+dis-heboidophrenia: corrected: Kahlbaum 1885/1890 attribution added from fetched review; Arabic source unchecked, badge kept
+con-hedonic-pleasure: kept-unverified: Ryan&Deci 2001 citation confirmed (PubMed search, wisebrain fetch 404, wikipedia hedonic treadmill fetched); Arabic source unchecked
+dis-hermaphroditism: kept-unverified: Hughes 2006 citation confirmed via search; psu.edu/adc fetch-blocked (403); Wikipedia intersex confirms older terms obsolete, DSD since 2006; 2005 meeting and Arabic source unchecked
+con-hero-worship: kept-unverified: Horton&Wohl 1956 and Carlyle 1841 confirmed via fetched Wikipedia pages; Arabic source unchecked
+con-health-behaviour: kept-unverified: partly confirmed via search plus fetched pages (some fetch-blocked); Arabic source-book citation uncheckable
+con-health-motivation: kept-unverified: partly confirmed via search plus fetched pages (some fetch-blocked); Arabic source-book citation uncheckable
+con-health-promotion: kept-unverified: partly confirmed via search plus fetched pages (some fetch-blocked); Arabic source-book citation uncheckable
+con-healthy-interdependence: kept-unverified: partly confirmed via search plus fetched pages (some fetch-blocked); Arabic source-book citation uncheckable
+dis-hebephrenic-schizophrenia: kept-unverified: partly confirmed via search plus fetched pages (some fetch-blocked); Arabic source-book citation uncheckable
+con-heterosexual: kept-unverified: Kinsey 1948 scale, APA 1973 and WHO 1990 confirmed via fetched Wikipedia pages; Freud and APA 2015 entries and Arabic source unchecked
+dis-heterosexual-pedophilia: kept-unverified: DSM-5-TR criteria and specifiers confirmed via fetched Merck Manual; ICD-11 wording, Seto and Arabic source unchecked
+con-heterosuggestion: kept-unverified: Coue pharmacist and Nancy study confirmed via fetched Wikipedia; Bernheim/Kirsch/Loftus entries and Arabic source unchecked; term itself not on fetched page
+dis-hexakosioihexekontahexaphobia: kept-unverified: term meaning and 616 variant (P115) confirmed via fetched Wikipedia Number of the beast; coinage and Arabic source unchecked
+con-hierarchy-of-prepotency: kept-unverified: Maslow 1943 citation, prepotency wording, five needs and non-rigid order confirmed via fetched yorku text; Tay&Diener and Arabic source unchecked
+con-high-ergic-tension: kept-unverified: Cattell erg/sentiment/ergic tension framing consistent with fetched Rummel text; Cattell books and Arabic source unchecked

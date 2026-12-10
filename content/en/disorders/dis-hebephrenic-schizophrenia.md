@@ -15,7 +15,7 @@ related:
 - id: "dis-acute-schizophrenia-like-psychotic-disorder", title: "Acute Schizophrenia-Like Psychotic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-catatonic-stupor", title: "Catatonic Stupor", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Dates and attributions are given from general knowledge and were not confirmed against a source page."
+- "Search records support Hecker's 1871 description of hebephrenia and its later incorporation into Kraepelin's dementia praecox; the ICD-10 symptom list, DSM-5 and ICD-11 status and the dates for Kraepelin and Bleuler were not confirmed from an opened page."
 - "Prognosis statements describe older classifications and were not checked."
 ---
 

@@ -20,7 +20,7 @@ related:
 - id: "ins-behn-rorschach-test", title: "Behn-Rorschach Test", type: "أداة قياس"
 - id: "ins-group-personality-projective-test", title: "Group Personality Projective Test", type: "أداة قياس"
 gaps:
-- "The details of Harrower's procedures and dates were taken from general knowledge and not verified."
+- "That Molly Harrower developed a group Rorschach and a multiple-choice version during the Second World War, giving a screening tool that could be given to groups in about 15 minutes, was confirmed from a biographical source; a 1945 manual is reported there, but exact dates, the projected-slide procedure and the French dictionary attribution were not verified."
 - "Scoring and norms were not reviewed."
 - "The version cited in the source dictionary was not identified."
 ---

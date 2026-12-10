@@ -15,8 +15,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-conduct-disorder-confined-to-the-family-context", title: "Conduct Disorder Confined to the Family Context", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The coiner and date of the term were not confirmed."
-- "No source page was opened; descriptions come from general knowledge of older psychiatry."
+- "Attribution to Kahlbaum (1885, expanded 1890) comes from one secondary review; the primary texts were not opened."
+- "The Arabic source-book entry was not checked, and the DSM and Kaplan and Sadock entries were not opened."
 ---
 
 # Heboidophrenia
@@ -29,7 +29,7 @@ In older European psychiatry, the term was applied to young people whose persona
 
 ## Origin
 
-The word is generally associated with the German psychiatric tradition of the late nineteenth century, which separated hebephrenia from related conditions. The identity of the person who coined this particular word was not confirmed, so no attribution is made here.
+The word is generally associated with the German psychiatric tradition of the late nineteenth century, which separated hebephrenia from related conditions. A secondary review states that Karl Kahlbaum described heboidophrenia in 1885 as a form of moral insanity and gave a fuller account in 1890, noting that, unlike hebephrenia, it did not progress to dementia. Primary texts were not checked.
 
 ## Clinical Picture as Described
 

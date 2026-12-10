@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source is an author file; the page uses the general psychological meaning of the term."
 - "Specific research findings are not quoted."
+- "The Markus and Kitayama (1991) citation (Psychological Review 98, 224-253) was confirmed from search records; the Bowlby and Bowen entries and the descriptions of dependence patterns were not opened."
 ---
 
 # Healthy Interdependence

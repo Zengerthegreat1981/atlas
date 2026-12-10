@@ -15,7 +15,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
 - "The Arabic source discusses obsessive-compulsive disorder from an Arab-Islamic perspective; the specific wording of the dimension was not checked."
-- "The dimension is described in general terms from the OCD literature and from Cloninger's temperament model."
+- "The Cloninger, Svrakic and Przybeck (1993) citation was confirmed from search records (Archives of General Psychiatry 50, 975-990), but the OCD-specific claims, the Lancet and DSM entries and the findings on harm avoidance in OCD were not opened."
 ---
 
 # Harm Avoidance Dimension of Obsessive-Compulsive Disorder

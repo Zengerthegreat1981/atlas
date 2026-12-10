@@ -15,6 +15,7 @@ related:
 - id: "sch-structural-violence-health", title: "Structural Violence & Health", type: "مدرسة"
 gaps:
 - "Programme effectiveness varies and no figures are quoted."
+- "The 1986 Ottawa Charter and its five action areas were confirmed from public pages; the exact wording of the definition was not read in the original WHO text, and the criticism and mental health statements were not checked."
 ---
 
 # Health Promotion

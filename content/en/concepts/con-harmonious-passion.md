@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source is a scanned Arabic document; its exact content was not checked."
 - "Effect sizes from the passion literature are not given."
+- "The 2003 Vallerand et al. citation and the definition of passion and of harmonious and obsessive passion were confirmed from search records; the applications and criticism statements were not checked."
 ---
 
 # Harmonious Passion

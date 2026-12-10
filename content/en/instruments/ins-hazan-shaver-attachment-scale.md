@@ -20,7 +20,7 @@ related:
 - id: "con-bartholomew-and-horowitz-four-category-model-of-adult-attachment", title: "Bartholomew and Horowitz Four-Category Model of Adult Attachment", type: "مفهوم"
 - id: "con-secure-attachment", title: "Secure Attachment", type: "مفهوم"
 gaps:
-- "Authors, year and the exact format were given from general knowledge and not verified."
+- "The authors, the 1987 article (Journal of Personality and Social Psychology 52, 511-524) and the three-paragraph forced-choice format were confirmed from search records; the later adjective version and the findings on type proportions were not opened."
 - "The Arabic adaptation cited in the source book was not examined."
 - "Reliability and validity figures were not reviewed."
 ---

@@ -15,6 +15,7 @@ related:
 - id: "tec-motivational-interviewing", title: "Motivational Interviewing", type: "تقنية/تدخل علاجي"
 gaps:
 - "Findings from self-determination research are summarised generally, without effect sizes."
+- "The self-determination theory description (autonomy, competence, relatedness; autonomous and controlled motivation) and the Ryan and Deci (2000) citation were confirmed from the theory's official site and search records; the Miller and Rollnick and Gollwitzer entries and the motivational interviewing and implementation intention statements were not opened."
 ---
 
 # Health Motivation

@@ -15,6 +15,7 @@ related:
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 gaps:
 - "Specific risk figures are not quoted."
+- "The Ajzen (1991) citation (volume 50, pages 179-211) was confirmed from an online catalogue record; the other models and the Conner and Norman and Taylor entries were not opened."
 ---
 
 # Health Behaviour

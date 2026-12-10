@@ -16,7 +16,7 @@ related:
 - id: "dis-cybersex-addiction", title: "Cybersex Addiction", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Exact code wording was not checked against the ICD text."
-- "No source page was opened."
+- "The ICD-10 definition of harmful use (damage to health, physical or mental), the F10-F19 substance list and the exclusion of coding alongside dependence were checked against an online copy of the ICD-10 classification; the ICD-11, DSM-5 and AUDIT statements were not checked."
 ---
 
 # Harmful Use of Psychoactive Substances
