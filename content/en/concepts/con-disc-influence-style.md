@@ -14,7 +14,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
 - "The source is a book explaining results of an Extended DISC leadership scale; the publisher's exact wording and norms were not checked."
-- "The history of DISC is described in general terms and not credited to a single author."
+- "Marston's 1928 book and the lack of demonstrated scientific validity of DISC were confirmed from an encyclopedia article; the APA Dictionary entry, the typical descriptions of the influence style and the two-dimension description of modern workplace versions were not confirmed."
 ---
 
 # Influence Style (DISC)
@@ -23,7 +23,7 @@ The influence style is one of the four behavioral styles in DISC models, a famil
 
 ## Background
 
-DISC arranges behavior on two dimensions, outgoing versus reserved and task-focused versus people-focused. Influence is outgoing and people-focused. The framework is used in training and coaching, and the questionnaires are commercial products whose items and scoring differ between publishers.
+William Moulton Marston proposed four behavior types in his 1928 book Emotions of Normal People, which he named dominance, inducement, submission and compliance, and built on two dimensions concerning how a person sees the environment and whether the person feels in control of it. Later workplace versions rename the types, and are commonly presented on two dimensions, outgoing versus reserved and task-focused versus people-focused, where influence is outgoing and people-focused. The first assessment based on Marston's theory was made by Walter Clarke in 1956. The framework is used in training and coaching, and the questionnaires are commercial products whose items and scoring differ between publishers.
 
 ## Typical Description
 
@@ -40,5 +40,6 @@ DISC labels summarize preferred behavior at work, not fixed personality, and mos
 ## Sources
 
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- DISC assessment. Wikipedia, the free encyclopedia (opened 2026).
 - Marston, W. M. (1928). Emotions of Normal People. Kegan Paul, Trench, Trubner.
 - Term source in the Atlas book collection: مقياس الشخصية القيادية شرح نتائج مقياس اكستندد ديسك_الدكتور محمد القرني, p. 12.

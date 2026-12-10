@@ -14,7 +14,8 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-cognitive-strategies", title: "Cognitive Strategies", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Thurstone's identification of an inductive factor and Klauer and Phye (2008), Review of Educational Research 78(1), 85-123, were confirmed; Carroll's placement of the ability and the Arabic dictionary's definition were not checked."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Inductive Ability

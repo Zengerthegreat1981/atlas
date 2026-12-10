@@ -13,7 +13,7 @@ related:
 - id: "thk-adler", title: "Alfred Adler", type: "مفكر"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Adler's organ inferiority study (German 1907, English translation 1917) and the 1927 English edition of Understanding Human Nature were confirmed from encyclopedia and library records; the Ansbacher entry, the publisher of the 1917 translation and the claims about contributing factors and criticism were not confirmed."
 ---
 
 # Inferiority Complex
@@ -42,7 +42,7 @@ The concept is difficult to measure and test, and it can be used to explain almo
 
 ## Sources
 
-- Adler, A. (1927). Understanding Human Nature. Greenberg.
+- Adler, A. (1927). Understanding Human Nature (W. B. Wolfe, Trans.). Allen and Unwin.
 - Ansbacher, H. L., & Ansbacher, R. R. (Eds.) (1956). The Individual Psychology of Alfred Adler. Basic Books.
-- Adler, A. (1917). Study of Organ Inferiority and Its Psychical Compensation. Nervous and Mental Disease Publishing.
+- Adler, A. (1917). Study of Organ Inferiority and Its Psychical Compensation (S. E. Jelliffe, Trans.). Nervous and Mental Disease Publishing. (German original 1907.)
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 75.

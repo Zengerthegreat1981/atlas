@@ -14,7 +14,7 @@ related:
 - id: "con-inductive-ability", title: "Inductive Ability", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Graesser, Singer and Trabasso (1994) citation was confirmed from search records, and the three kinds of inference from an encyclopedia article; the Evans and Kahneman entries and the claims about reading, development and teaching were not confirmed."
 ---
 
 # Inferential Thinking

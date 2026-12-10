@@ -14,7 +14,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-cognitive-preferences", title: "Cognitive Preferences", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The general definition of individual differences and the Plomin et al. (2013) Behavioral Genetics 6th edition entry (Worth) were confirmed from public pages; the Anastasi (1958) third-edition date and the Cooper (2015) entry were not confirmed."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Individual Differences

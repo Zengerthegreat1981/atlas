@@ -15,7 +15,7 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 - id: "con-enfp-personality-type", title: "ENFP Personality Type", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The origin of the MBTI, the four scales, the retest findings and the Big Five correlations were confirmed from an encyclopedia article; the Pittenger (1993) entry is cited with differing journal details in different sources, and the MBTI Manual and Jung entries and the popular description of INFP were not confirmed."
 ---
 
 # INFP Personality Type
@@ -36,7 +36,7 @@ The type is used for self-reflection, team workshops and career exploration. The
 
 ## Evidence and Criticism
 
-Psychologists note that the questionnaire's scales treat traits as either-or categories while measurements are normally spread continuously, and that people often get a different type when they retake the test. The Big Five model is better supported, and the Feeling and Perceiving scales correlate with some Big Five traits, notably agreeableness and openness. The test is thus not recommended for selection decisions.
+Psychologists note that the questionnaire's scales treat traits as either-or categories while measurements are normally spread continuously, and that people often get a different type when they retake the test. The Big Five model is better supported, and the four scales correlate with Big Five traits, notably extraversion, openness, agreeableness and conscientiousness. Its publisher advises against using it for hiring or screening.
 
 ## Cautions
 

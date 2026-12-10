@@ -14,7 +14,7 @@ related:
 - id: "con-horizontal-communication", title: "Horizontal Communication", type: "مفهوم"
 - id: "con-face-to-face-communication", title: "Face-to-Face Communication", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The grapevine as the name for informal networks in organizations was confirmed from an encyclopedia article; the Davis (1953) citation was confirmed only in bibliographies seen through search, and the Katz and Kahn and DiFonzo and Bordia entries and the claims about speed, clusters and management were not confirmed."
 ---
 
 # Informal Communication

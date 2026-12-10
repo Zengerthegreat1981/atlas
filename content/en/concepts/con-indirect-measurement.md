@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-direct-measurement", title: "Direct Measurement", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Stevens (1946), Science 103(2684), 677-680, was confirmed through Crossref; the term 'indirect measurement' as used on this page and the other references were not confirmed."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Indirect Measurement

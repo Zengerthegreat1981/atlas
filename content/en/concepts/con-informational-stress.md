@@ -15,7 +15,7 @@ related:
 - id: "con-working-memory-sentence-parsing", title: "Working Memory in Sentence Parsing", type: "مفهوم"
 gaps:
 - "The term seems specific to the Arabic educational psychology source; an established English equivalent is not confirmed, and information overload is used here as the closest match."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Eppler and Mengis (2004) citation was confirmed from search records and the definition of information overload and limited capacity from an encyclopedia article; the Sweller and Lazarus and Folkman entries and the claims on coping were not confirmed."
 ---
 
 # Informational Stress

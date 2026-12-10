@@ -14,7 +14,7 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-social-anxiety", title: "Social Anxiety Disorder", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The 1927 English edition of Understanding Human Nature and the Festinger (1954) citation were confirmed from encyclopedia and search records; the Ansbacher entry and the descriptions of expressions, helpful approaches and modern concepts were not confirmed."
 ---
 
 # Inferiority Feeling
@@ -43,7 +43,7 @@ Current psychology studies related states under low self-esteem, social comparis
 
 ## Sources
 
-- Adler, A. (1927). Understanding Human Nature. Greenberg.
+- Adler, A. (1927). Understanding Human Nature (W. B. Wolfe, Trans.). Allen and Unwin.
 - Ansbacher, H. L., & Ansbacher, R. R. (Eds.) (1956). The Individual Psychology of Alfred Adler. Basic Books.
 - Festinger, L. (1954). A theory of social comparison processes. Human Relations, 7(2), 117-140.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 75.

@@ -14,7 +14,7 @@ related:
 - id: "con-identity-construction", title: "Identity Construction", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The three styles were confirmed from search summaries of later reviews, but the original paper and the Springer chapter were not opened (fetch-blocked); the Marcia entry and the findings on correlates, limits and cultural differences were not confirmed."
 ---
 
 # Informational Identity Style
@@ -43,7 +43,7 @@ The inventory has shown uneven reliability for some subscales, and results diffe
 
 ## Sources
 
-- Berzonsky, M. D. (1989). Identity style: Conceptualization and measurement. Journal of Adolescent Research, 4(3), 268-282.
+- Berzonsky, M. D. (1989). Identity style: Conceptualization and measurement. Journal of Adolescent Research, 4(3), 267-281.
 - Berzonsky, M. D. (2011). A social-cognitive perspective on identity construction. In S. J. Schwartz, K. Luyckx, & V. L. Vignoles (Eds.), Handbook of Identity Theory and Research. Springer.
 - Marcia, J. E. (1966). Development and validation of ego-identity status. Journal of Personality and Social Psychology, 3(5), 551-558.
 - Term source in the Atlas book collection: الاساليب الوالديه و اساليب الهويه و التكيف الاكاديمي كمتنبئات بالكفاءه الذاتيه الاكاديميه, p. 4.

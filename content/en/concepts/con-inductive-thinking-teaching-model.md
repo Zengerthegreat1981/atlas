@@ -13,8 +13,8 @@ related:
 - id: "con-analytical-thinking", title: "Analytical Thinking", type: "مفهوم"
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 gaps:
-- "The Arabic source's own description of the model's stages was not checked, and attribution to Taba is a general-knowledge match."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Taba's inductive teaching strategy (concept formation, interpretation of data, application of principles) and the 1962 book were confirmed from public pages; the publication year of the 9th edition of Models of Teaching is listed variously (2014 to 2018) so the 2015 date is unconfirmed, and the Bruner entry was not confirmed."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Inductive Thinking

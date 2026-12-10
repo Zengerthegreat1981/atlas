@@ -15,8 +15,8 @@ related:
 - id: "dis-group-paranoia", title: "Group Paranoia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The authors and year of the French term were stated from general knowledge."
-- "No source page was opened."
+- "The ICD-10 and DSM-5 handling of the condition was confirmed on an encyclopedia page; the ICD-11 statement was not confirmed. The Lasègue and Falret (1877) journal volume and pages are supported by one biography page, while another page gives a different periodical, so the exact citation is uncertain."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Induced Delusional Disorder

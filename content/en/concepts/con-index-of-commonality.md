@@ -14,7 +14,8 @@ related:
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
 - "Whether the source author used 'index of commonality' as a distinct term or as another name for communality is not confirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Fabrigar et al. (1999) citation (Psychological Methods, 272-299) was confirmed in secondary lists; the definitions of communality and the other references were not checked against an opened source."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Index of Commonality

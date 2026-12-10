@@ -13,7 +13,7 @@ related:
 - id: "con-incongruity-of-affect", title: "Incongruity of Affect", type: "مفهوم"
 gaps:
 - "The source book was not opened, so the specific definition it gives is unconfirmed."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The De Los Reyes and Kazdin (2005) and Spitzer and Fleiss (1974) citations were confirmed from search records; no source opened here confirmed information variance as a named source of diagnostic disagreement, and the Sadock entry was not opened."
 ---
 
 # Information Variance

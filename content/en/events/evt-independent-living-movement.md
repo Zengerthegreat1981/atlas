@@ -15,8 +15,8 @@ related:
 - id: "con-rehabilitation-psychologist", title: "Rehabilitation Psychologist", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 gaps:
-- "Founding dates and the role of named individuals were stated from general knowledge and not verified."
-- "Bibliographic details were not confirmed."
+- "The founding of the first Center for Independent Living in Berkeley in 1972 under Ed Roberts was confirmed on an encyclopedia page; the Rehabilitation Act and ADA statements, the DeJong (1979) issue and page numbers and the other bibliography entries were not independently confirmed (the Shapiro 1993 Times Books entry was confirmed by catalog listings)."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Independent Living Movement

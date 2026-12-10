@@ -14,7 +14,8 @@ related:
 - id: "con-face-to-face-communication", title: "Face-to-Face Communication", type: "مفهوم"
 - id: "con-horizontal-communication", title: "Horizontal Communication", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Edward T. Hall's Beyond Culture (1976, Anchor Books) was confirmed; no source was found linking Minuchin (1974) or the other references to the term 'indirect communication', so the page's claims remain unchecked."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Indirect Communication

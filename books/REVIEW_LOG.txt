@@ -933,3 +933,4 @@ con-individual-differences: kept-unverified: searched and opened public pages (C
 dis-induced-delusional-disorder: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
 con-inductive-ability: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
 con-inductive-thinking-teaching-model: kept-unverified: searched and opened public pages (Crossref, Wikipedia, edutechwiki); partly confirmed, Arabic source-book citation uncheckable, badge stays
+con-idiosyncratic-unconscious: kept-unverified: Jung personal unconscious (APA Dict/Wikipedia), Jung 1969, Ellenberger 1970, and Freud 1915 confirmed; exact English phrase unconfirmed as standard term and Arabic source unchecked

@@ -13,7 +13,8 @@ related:
 - id: "con-full-scale-iq", title: "Full Scale IQ", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "That Wechsler index scores use a mean of 100 and SD of 15, and that the WAIS-IV has verbal comprehension, perceptual reasoning, working memory and processing speed indexes, was confirmed from secondary pages; the Wechsler manual and Groth-Marnat entries and the interpretive claims were not checked."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Index Scores

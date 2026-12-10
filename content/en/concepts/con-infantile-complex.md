@@ -15,7 +15,7 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
 - "The exact definition used by the Arabic dictionary source was not checked."
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "Only the Laplanche and Pontalis (Hogarth Press, 1973) entry was confirmed, from a library catalogue record; the Jung and APA entries and the claims about Jung's word association work were not opened."
 ---
 
 # Infantile Complex

@@ -13,7 +13,8 @@ related:
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "No external source was opened while writing this page; the references below are cited from general knowledge and need checking."
+- "The Baumrind (1966) citation details (Child Development 37(4)) were confirmed through Crossref and secondary sources; the Bowlby 1988 entry and the page's descriptive claims were not checked against a source."
+- "The Arabic source book citation could not be checked."
 ---
 
 # Inconsistent Parenting Style
