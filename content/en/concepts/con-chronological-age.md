@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
-gaps: []
+gaps:
+- "The 1905 Binet-Simon scale was confirmed; the Stern and Terman attribution comes from search-result summaries, with dates of 1912 or 1914 for Stern differing between sources."
+- "The Anastasi and Urbina entry and the Binet and Simon page numbers were not checked. The Arabic source-book citation was not checked."
 ---
 
 # Chronological Age
@@ -25,7 +27,7 @@ Unlike mental, biological or emotional age, chronological age depends only on th
 
 ## Use in Testing
 
-Early intelligence testing in the tradition of Binet compared a child's performance with the typical performance of children at each age, producing a mental age. The ratio of mental age to chronological age, multiplied by one hundred, gave the original intelligence quotient. Modern tests have moved to deviation scores computed within age groups, but the idea that scores must be interpreted relative to chronological age remains central, and test manuals publish norms in age bands.
+Early intelligence testing in the tradition of Binet compared a child's performance with the typical performance of children at each age, producing a mental age. The ratio of mental age to chronological age, proposed by William Stern and multiplied by one hundred by Lewis Terman in the Stanford-Binet, gave the original intelligence quotient. Modern tests have moved to deviation scores computed within age groups, but the idea that scores must be interpreted relative to chronological age remains central, and test manuals publish norms in age bands.
 
 ## Developmental Use
 

@@ -14,7 +14,9 @@ related:
 - id: "con-social-anxiety", title: "Social Anxiety Disorder", type: "مفهوم"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
-gaps: []
+gaps:
+- "The 1995 Guilford chapter, self-focused attention, safety behaviours and NICE recommendation were confirmed through search summaries and a public encyclopedia page; PMC fetches were blocked."
+- "The 2001 chapter and the Stangier 2003 trial were not opened. The Arabic source-book citation was not checked."
 ---
 
 # Clark and Wells Model

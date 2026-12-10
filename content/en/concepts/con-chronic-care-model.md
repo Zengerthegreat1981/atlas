@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
-gaps: []
+gaps:
+- "The 1998 Wagner article and the six components were confirmed only through search-result summaries; PubMed and PMC fetches were blocked."
+- "The WHO 2002 report was not opened. The Arabic source-book citation was not checked."
 ---
 
 # Chronic Care Model

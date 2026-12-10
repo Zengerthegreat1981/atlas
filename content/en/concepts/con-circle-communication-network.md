@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Circle Communication Network"
 edges: []
 related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
-gaps: []
+gaps:
+- "Leavitt's 1951 article (Journal of Abnormal and Social Psychology 46, 38-50), the circle, chain, Y and wheel patterns, and the satisfaction versus speed findings were confirmed via search summaries and an MIT repository record; Leavitt's 1949 doctoral thesis was supervised by Bavelas."
+- "The Shaw and Forsyth editions were not opened. The Arabic source-book citation was not checked."
 ---
 
 # Circle Communication Network

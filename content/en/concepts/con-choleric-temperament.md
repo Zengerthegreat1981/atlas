@@ -11,7 +11,9 @@ crumb: "Psychology ← Concepts ← Choleric Temperament"
 edges: []
 related:
 - id: "con-choleric", title: "Choleric", type: "مفهوم"
-gaps: []
+gaps:
+- "Choleric as yellow bile type, Kant's 1798 temperaments and the Eysenck two-dimension mapping were confirmed in a public encyclopedia entry; the Eysenck mapping is itself weakly sourced there."
+- "The four bibliography entries were not opened individually. The Arabic source-book citation was not checked."
 ---
 
 # Choleric Temperament

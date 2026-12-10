@@ -15,8 +15,8 @@ related:
 - id: "dis-acute-paranoia", title: "Acute Paranoia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-acute-polymorphic-psychotic-disorder", title: "Acute Polymorphic Psychotic Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The historical attribution was not verified."
-- "No source page was opened."
+- "Ballet's attribution was confirmed in a public encyclopedia entry; sources differ between 1911 and 1912 for the description."
+- "The DSM-5-TR and ICD-11 status was not checked, and the cited books were not opened. The Arabic source-book citation was not checked."
 ---
 
 # Chronic Hallucinatory Psychosis
@@ -25,7 +25,7 @@ Chronic hallucinatory psychosis is a term from French psychiatry for a long-last
 
 ## History
 
-The category is associated with French psychiatrists of the early twentieth century, usually named as Gilbert Ballet, who described it as a chronic delusional psychosis with hallucinations. This account is from general historical knowledge and was not confirmed against a source page. The category was gradually absorbed by schizophrenia and delusional disorder in later classifications.
+The category is associated with French psychiatrists of the early twentieth century, usually named as Gilbert Ballet, who described it around 1911 to 1912 as a chronic psychosis with hallucinations, mental automatism and secondary delusions, typically of persecution. Public encyclopedia entries place it under other nonorganic psychosis in ICD-10 and note that it has fallen out of use. The category was gradually absorbed by schizophrenia and delusional disorder in later classifications.
 
 ## Clinical Features
 

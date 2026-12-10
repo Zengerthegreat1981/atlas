@@ -13,7 +13,9 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 - id: "con-social-anxiety", title: "Social Anxiety Disorder", type: "مفهوم"
-gaps: []
+gaps:
+- "The Masi et al. 2011 meta-analysis (Personality and Social Psychology Review 15(3), 219-266) and its finding favoring social-cognition interventions were confirmed via a university news release."
+- "The Peplau and Perlman and Cacioppo and Patrick entries and the claims on cognitive features were not checked. The Arabic source-book citation was not checked."
 ---
 
 # Chronic Loneliness

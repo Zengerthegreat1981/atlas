@@ -16,7 +16,8 @@ related:
 - id: "con-anxiety-neurocircuitry", title: "Anxiety Neurocircuitry", type: "مفهوم"
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The popular source's usage was not compared with a clinical definition."
+- "The six-month DSM-5-TR criterion for generalized anxiety disorder was confirmed in the MSD Manual; the Sadock and Barlow editions and years were not checked."
+- "The popular source's usage was not compared with a clinical definition. The Arabic source-book citation was not checked."
 ---
 
 # Chronic Anxiety

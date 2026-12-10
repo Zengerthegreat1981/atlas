@@ -15,7 +15,8 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence and prognosis figures were not checked."
+- "The over-one-year duration and motor-only or vocal-only requirement were confirmed on the CDC page and in search summaries; the onset-before-18 criterion came from search summaries only."
+- "Prevalence and prognosis figures were not checked, and the Piacentini 2010 entry was not opened. The Arabic source-book citation was not checked."
 ---
 
 # Chronic Motor or Vocal Tic Disorder

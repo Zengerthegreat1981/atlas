@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "sch-positive-psychology", title: "Positive Psychology", type: "مدرسة"
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
-gaps: []
+gaps:
+- "Citizenship under the virtue of justice, the 24 strengths and the 2004 handbook were confirmed in public summaries; sources also label the strength teamwork."
+- "The VIA youth version, Seligman 2002 and Park et al. 2004 entries were not individually opened. The Arabic source-book citation was not checked."
 ---
 
 # Citizenship (Character Strength)
