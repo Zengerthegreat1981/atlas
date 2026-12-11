@@ -32,7 +32,9 @@ Searches for the exact name returned related instruments rather than one scale o
 
 ## Closest Match
 
-The Treatment Attitude Profile (TAP), by Neff and Zule (2000), was built from a pool of 41 items, tested on 535 out-of-treatment substance misusers, and reduced to 25 items for people with limited literacy. Its scales cover perceived need for treatment, motivation to quit and negative attitudes toward treatment, and the first three predicted treatment seeking over three months.
+The Treatment Attitude Profile (TAP), by Neff and Zule (2000), was built from a pool of 41 items, tested on 535 out-of-treatment substance misusers, and reduced to 25 items for people with limited literacy. Factor analysis gave four subscales: perceived need for treatment, perceived drug problem severity, motivation to quit and negative attitudes toward treatment. The first three had substantial support for reliability and construct validity and were related to treatment admission and treatment seeking over a three-month follow-up; the fourth had only marginal support.
+
+Another related measure is the Treatment Attitudes and Expectations Questionnaire, a self-report form adapted for drug-dependent people from the attitudes form of the NIMH Treatment of Depression Collaborative Research Program. It asks how well a person's expectations and beliefs about their substance use fit the treatment they receive.
 
 ## Caution
 
@@ -40,5 +42,6 @@ Whether the source book refers to the TAP or to another survey was not establish
 
 ## Sources
 
-- Neff, J. A., & Zule, W. (2000). Predicting treatment-seeking behavior: psychometric properties of a brief self-report scale. Substance Use & Misuse, 35(4), 585-599. https://www.rti.org/publication/predicting-treatment-seeking-behavior-psychometric-properties-brief-self-report-scale
+- Neff, J. A., & Zule, W. (2000). Predicting treatment-seeking behavior: psychometric properties of a brief self-report scale. *Substance Use & Misuse, 35*(4), 585-599. https://doi.org/10.3109/10826080009147473 (abstract: https://www.rti.org/publication/predicting-treatment-seeking-behavior-psychometric-properties-brief-self-report-scale)
+- NIDA Data Share. Treatment Attitudes and Expectations Questionnaire. https://datashare.nida.nih.gov/index.php/instrument/treatment-attitudes-and-expectations-questionnaire
 - Term source in the Atlas book collection: كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip, p. file 10.

@@ -3,6 +3,7 @@ slug: "ins-symbol-search"
 id: "INS-0704"
 type: "أداة قياس"
 level: "متوسط"
+quality: "unverified"
 title: "Symbol Search"
 en: "Symbol Search"
 crumb: "Psychology ← Instruments ← Symbol Search"
@@ -20,7 +21,8 @@ related:
 - id: "ins-wais", title: "Wechsler Adult Intelligence Scale", type: "أداة قياس"
 - id: "con-processing-speed-quotient", title: "Processing Speed Quotient", type: "مفهوم"
 gaps:
-- "Exact first-publication edition dates were taken from a search summary."
+- "WISC-III (1991) adding a new processing-speed subtest was confirmed, but an opened page did not name Symbol Search as that subtest."
+- "The two-minute time limit, the memory-encoding argument and the closed-head-injury use were not confirmed from an opened source."
 ---
 
 # Symbol Search
@@ -42,6 +44,6 @@ Clinicians use it in assessing attention, learning difficulties and the effects 
 ## Sources
 
 - Wechsler, D. (1991). Wechsler Intelligence Scale for Children (3rd ed.). The Psychological Corporation.
-- Sweet, L. H., et al. (2005). fMRI correlates of the WAIS-III Symbol Search subtest. Journal of the International Neuropsychological Society, 11(4), 471-476.
+- Sweet, L. H., Paskavitz, J. F., O'Connor, M. J., Browndyke, J. N., Wellen, J. W., & Cohen, R. A. (2005). FMRI correlates of the WAIS-III Symbol Search subtest. *Journal of the International Neuropsychological Society, 11*(4), 471-476. https://doi.org/10.1017/S1355617705050575
 - Millisecond Software. Symbol Search task. https://www.millisecond.com/download/library/symbolsearch
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 824.

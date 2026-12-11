@@ -20,7 +20,7 @@ related:
 gaps:
 - "No instrument with this exact name was found."
 - "The identity of the scale in the source book is uncertain."
-- "Page numbers of cited articles are from background knowledge."
+- "The Goodman et al. (1989) citation was confirmed from an encyclopedia page; the Hodgson and Rachman (1977) citation and the Y-BOCS target-symptom list procedure come from search summaries only."
 ---
 
 # Target Symptoms Rating Scale
@@ -41,6 +41,6 @@ Without a confirmed original, no psychometric claims are made for the named scal
 
 ## Sources
 
-- Hodgson, R. J., & Rachman, S. (1977). Obsessional-compulsive complaints. Behaviour Research and Therapy, 15(5), 389-395.
-- Goodman, W. K., et al. (1989). The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. Archives of General Psychiatry, 46(11), 1006-1011. https://pubmed.ncbi.nlm.nih.gov/2684084/
+- Hodgson, R. J., & Rachman, S. (1977). Obsessional-compulsive complaints. *Behaviour Research and Therapy, 15*(5), 389-395. https://doi.org/10.1016/0005-7967(77)90042-0
+- Goodman, W. K., Price, L. H., Rasmussen, S. A., Mazure, C., Fleischmann, R. L., Hill, C. L., Heninger, G. R., & Charney, D. S. (1989). The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability. *Archives of General Psychiatry, 46*(11), 1006-1011. https://doi.org/10.1001/archpsyc.1989.01810110048007 https://pubmed.ncbi.nlm.nih.gov/2684084/
 - Term source in the Atlas book collection: بطارية مودزلي لاضطراب الوسواس القهري ([MOCI])_راخمان_هودجسون, p. 8.

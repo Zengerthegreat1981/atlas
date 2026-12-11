@@ -19,7 +19,8 @@ edges: []
 related:
 - id: "ins-scid-5", title: "Structured Clinical Interview for DSM-5", type: "أداة قياس"
 gaps:
-- "The 1996 date of the clinician version was reported by a secondary source and not checked against a publisher record."
+- "The 1996 clinician version (American Psychiatric Press) was confirmed from Wikipedia's reference list; Wikipedia gives 1994 for the first DSM-IV SCID and a McGill page cites a 1995 Biometrics Research edition, so the active_start year reflects the clinician version only."
+- "The 1992 Archives of General Psychiatry article was identified from search results; its abstract page could not be opened."
 - "Reliability and validity figures were not located."
 ---
 
@@ -46,6 +47,7 @@ The DSM-IV instrument was followed by versions for DSM-5, which the Atlas descri
 ## Sources
 
 - First, M. B., Spitzer, R. L., Gibbon, M., & Williams, J. B. W. (1996). Structured Clinical Interview for DSM-IV Axis I Disorders, Clinician Version (SCID-CV). American Psychiatric Press.
-- Spitzer, R. L., Williams, J. B. W., Gibbon, M., & First, M. B. (1992). The Structured Clinical Interview for DSM-III-R (SCID). I: History, rationale, and description. Archives of General Psychiatry.
+- Spitzer, R. L., Williams, J. B. W., Gibbon, M., & First, M. B. (1992). The Structured Clinical Interview for DSM-III-R (SCID). I: History, rationale, and description. *Archives of General Psychiatry, 49*(8), 624-629.
+- First, M. B., Spitzer, R. L., Gibbon, M., & Williams, J. B. W. (2002). Structured Clinical Interview for DSM-IV-TR Axis I Disorders, Research Version, Patient Edition (SCID-I/P). New York: Biometrics Research, New York State Psychiatric Institute.
 - NIDA Data Share. Structured Clinical Interview for DSM Disorders. https://datashare.nida.nih.gov/instrument/structured-clinical-interview-for-dsm-disorders
 - Term source in the Atlas book collection: 60249564, p. 440.
