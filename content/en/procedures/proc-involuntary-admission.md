@@ -28,7 +28,7 @@ Safeguards differ between jurisdictions. Some require court hearings, legal coun
 
 ## History and Criticism
 
-Institutional commitment expanded in the 19th century, helped by laws such as the British County Asylums Act of 1808, and abuses and exposures such as Nellie Bly's 1887 account led to reform. Since the 1960s deinstitutionalization has shifted care into the community, and the United Nations now calls for the abolition of institutionalization.
+Institutional commitment expanded in the 19th century, helped by laws such as the British County Asylums Act of 1808, and abuses and exposures such as Nellie Bly's 1887 account led to reform. Since the 1960s deinstitutionalization has shifted care into the community, and in 2022 the UN Committee on the Rights of Persons with Disabilities recommended abolishing all forms of institutionalization.
 
 ## Sources
 

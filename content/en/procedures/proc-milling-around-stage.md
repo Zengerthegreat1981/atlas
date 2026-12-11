@@ -29,5 +29,5 @@ In group counseling the early stage is usually used to set rules, build trust an
 ## Sources
 
 - Group development. Wikipedia, https://en.wikipedia.org/wiki/Group_development (page opened; it does not use the phrase "milling around").
-- Tuckman, B. W. (1965). Developmental sequence in small groups. *Psychological Bulletin,* 63, 384-399 (standard citation; not opened).
+- Tuckman, B. W. (1965). Developmental sequence in small groups. *Psychological Bulletin,* 63, 384-399 (citation confirmed on the Wikipedia page https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development, which was opened).
 - Source book for this term: كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip, p. file 19.

@@ -29,5 +29,5 @@ Different methods can lead to different conclusions about the worth of jobs, so 
 ## Sources
 
 - Job analysis. Wikipedia, https://en.wikipedia.org/wiki/Job_analysis (page opened; states that job evaluation sets the pay value of jobs).
-- Job evaluation. In *The SAGE Encyclopedia of Industrial and Organizational Psychology,* https://sk.sagepub.com/ency/edvol/embed/organizationalpsychology/chpt/job-evaluation (search result only; not opened).
+- Job evaluation. In *The SAGE Encyclopedia of Industrial and Organizational Psychology,* https://sk.sagepub.com/ency/edvol/embed/organizationalpsychology/chpt/job-evaluation (page opened; confirms the definition as judging the worth of jobs, not the people in them, and use in setting pay; its methods section was cut off).
 - Source book for this term: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 141.
