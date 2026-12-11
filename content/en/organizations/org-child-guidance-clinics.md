@@ -20,7 +20,7 @@ Child guidance clinics were multidisciplinary outpatient services that assessed 
 
 ## Origins
 
-The child guidance movement is usually traced to Chicago in the early 1900s, where clinical work with young offenders grew into a model of study and treatment of problem children. In Britain the first clinic, the East London Child Guidance Clinic, opened in 1927 under Emanuel Miller, followed by the London Child Guidance Clinic in 1929 under William Moodie.
+The child guidance movement is usually dated to Chicago in 1906, where clinical work with young offenders grew into a model of study and treatment of problem children. In Britain the first clinic, the East London Child Guidance Clinic, opened in November 1927 under Emanuel Miller, followed by the London Child Guidance Clinic in Islington in 1929 under William Moodie, which became the main British training centre.
 
 ## Structure and Work
 
@@ -28,12 +28,12 @@ A clinic typically combined a physician or psychiatrist, a psychologist and psyc
 
 ## Decline and Legacy
 
-After the Second World War, professional tensions, psychoanalytic influence and the rise of family therapy strained the clinics. Over the following decades they were largely absorbed into hospital-based child and family psychiatry services. Historians still treat them as the origin of the team approach to children's mental health.
+After the Second World War, professional tensions, psychoanalytic influence and the rise of family therapy strained the clinics. Funded mainly from local education budgets and offering only outpatient care, they lost ground over the following decades to NHS hospital-based child and family psychiatry services. Historians still treat them as the origin of the team approach to children's mental health.
 
 ## Sources
 
-- Stewart, J. (2012). *The Dangerous Age of Childhood: Child Guidance in Britain c.1918-1955.*
-- Levy, D. M. (1968). Beginnings of the child guidance movement. *American Journal of Orthopsychiatry.*
-- Black, D. (1983). Are child guidance clinics an anachronism? *Archives of Disease in Childhood.*
-- Wikipedia, "Child Guidance" (page opened for the dates and clinic numbers above): https://en.wikipedia.org/wiki/Child_Guidance
+- Stewart, J. *Child Guidance in Britain, 1918-1955: The Dangerous Age of Childhood.* Studies for the Society for the Social History of Medicine. Pickering & Chatto; Routledge edition, copyright 2014.
+- Levy, D. M. (1968). Beginnings of the child guidance movement. *American Journal of Orthopsychiatry,* 38(5), 799-804.
+- Black, D. (1983). Are child guidance clinics an anachronism? *Archives of Disease in Childhood,* 58(8), 644-645.
+- Wikipedia, "Child Guidance" (page opened for the dates, clinic numbers and reference details above): https://en.wikipedia.org/wiki/Child_Guidance
 - Source book for this term: قاموس مصطلحات علم النفس, p. 26.

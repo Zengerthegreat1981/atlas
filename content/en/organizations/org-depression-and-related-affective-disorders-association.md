@@ -13,7 +13,9 @@ edges: []
 related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-bipolar-spectrum", title: "Bipolar Spectrum Disorders", type: "مفهوم"
-gaps: []
+gaps:
+- "The founding year (about 1982) rests on one 2002 local newspaper report; no primary Johns Hopkins or DRADA document was found."
+- "The organisation's later history and current status were not found."
 ---
 
 # Depression and Related Affective Disorders Association
@@ -26,7 +28,7 @@ A 2002 newspaper report states that Johns Hopkins Medical Center founded DRADA a
 
 ## Activities
 
-DRADA ran support groups in which members shared experiences in confidential discussion circles using first names. It charged no dues or fees. Local chapters, such as one in Sterling and Reston in Virginia, were started after leaders attended a one-day training in running group meetings.
+DRADA ran support groups in which members shared experiences in confidential discussion circles using first names. It charged no dues or fees. Local chapters, such as one in Sterling and Reston in Virginia, formed in May 2002, were started after leaders attended a one-day training in running group meetings.
 
 ## Sources
 

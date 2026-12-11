@@ -13,7 +13,8 @@ edges: []
 related:
 - id: "con-cbt-foundations", title: "Foundations of Cognitive Behavioral Therapy", type: "مفهوم"
 - id: "thk-beck", title: "Aaron Temkin Beck", type: "مفكر"
-gaps: []
+gaps:
+- "The founding year and founder of the association were not confirmed from an opened source."
 ---
 
 # International Association For Cognitive Psychotherapy
@@ -26,10 +27,12 @@ According to the history page of the World Confederation, the association's Worl
 
 ## Later Role
 
-The association took part in the World Congress Committee formed in July 1995. In 2013 its then president, Lata K. McGinn, raised the idea of a global organisation at a committee meeting, which led to the World Confederation of Cognitive and Behavioural Therapies, founded on 7 January 2019 with IACP as a founding member. Its journal is the *International Journal of Cognitive Therapy*; the older *Journal of Cognitive Psychotherapy* is also named in its bylaws.
+The World Congress Committee was formed on 15 July 1995 to coordinate the joint congresses. In November 2013, at a meeting of that committee in Nashville, IACP's then president, Lata K. McGinn, raised the idea of a global organisation, which led to the World Confederation of Cognitive and Behavioural Therapies, founded on 7 January 2019 with IACP as one of its six founding member associations. Its website, which now uses the name International Association of Cognitive Behavioral Therapy and says it was formerly IACP, links to the *International Journal of Cognitive Therapy*; its bylaws, still under the old name, designate the *Journal of Cognitive Psychotherapy* as the official journal in one article and refer to the *International Journal of Cognitive Therapy* in another.
 
 ## Sources
 
 - World Confederation of Cognitive and Behavioural Therapies, "History of the formation of the WCCBT," https://wccbt.org/history-of-wcc (page opened).
+- IACBT, home page, https://i-acbt.com/ (page opened).
+- IACP, "Association Bylaws," https://i-acbt.com/bylaws/ (page opened).
 - Padesky, C. A. site, "Associations and conferences," padesky.com (listed in search results, not opened).
 - Source book for this term: شارع الجبلاية بالأوبرا - الجزيرة - القاهرة. ت - ٢٧٣٥٤٥٢٦ - ٢٧٣٥٤٥٢٤ a, p. 480.

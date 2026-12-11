@@ -15,7 +15,8 @@ related:
 - id: "tec-psychological-assessment", title: "Psychological Assessment", type: "تقنية/تدخل علاجي"
 - id: "con-career-choice", title: "Career Choice", type: "مفهوم"
 - id: "con-inventoried-interests", title: "Inventoried Interests", type: "مفهوم"
-gaps: []
+gaps:
+- "The founders' names were not found."
 ---
 
 # Educational and Industrial Testing Service
@@ -24,11 +25,11 @@ The Educational and Industrial Testing Service (EdITS) is a San Diego publisher 
 
 ## Origins
 
-According to its own website, EdITS was founded in 1962 in a garage by the beach in Ocean Beach, San Diego. It began with the idea of measuring career interests, which led to the Career Occupational Preference Survey (COPS).
+According to its own website, EdITS started in 1962 in a garage by the beach, pictured as Ocean Beach, San Diego, and later moved to a larger headquarters in San Diego. The founders are not named there. It began with the idea of measuring career interests, which led to the Career Occupational Preference Survey (COPS).
 
 ## Products
 
-The firm later added the Career Ability Placement Survey (CAPS) for abilities and the Career Orientation Placement and Evaluation Survey (COPES) for work values. Together they form the COPSystem, now offered as COPSystem VIA, which measures values, interests and abilities in digital and paper formats with technical manuals and scoring aids. Archive catalogues also list earlier titles published under the name, such as the Eysenck Personality Inventory in the 1960s.
+The firm later added the Career Ability Placement Survey (CAPS) for abilities and the Career Orientation Placement and Evaluation Survey (COPES) for work values. Together they form the COPSystem, now offered as COPSystem VIA, which measures values, interests and abilities in digital and paper formats with technical manuals and scoring aids. EdITS is also the publisher of the American edition of the Eysenck Personality Inventory, which the Buros Center lists with publication dates of 1963 to 1969.
 
 ## Significance
 
@@ -37,5 +38,6 @@ EdITS is an example of a small specialist test publisher that supplied career-gu
 ## Sources
 
 - EdITS, "About us" (page opened), https://www.edits.net
-- Archive finding aid listing Educational and Industrial Testing materials (Eysenck Personality Inventory, 1963; Occupational Preference Study, 1966), via search results; not opened.
+- Buros Center for Testing, "Eysenck Personality Inventory" test review listing (publisher and dates; page opened), https://marketplace.unl.edu/buros/test-reviews/alphabetical-list/eysenck-personality-inventory.html
+- Archive finding aid listing an Occupational Preference Study by Educational and Industrial Testing, 1966, via search results; not opened.
 - Source book for this term: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 819.
