@@ -22,13 +22,14 @@ The Organization for Bipolar Affective Disorder (OBAD) is a Canadian peer-suppor
 
 ## Origins
 
-OBAD's own website states that it was founded in 1998 and began as a weekly drop-in meeting in Calgary. Search results also place its first weekly drop-in peer support meeting in that city in 1998.
+OBAD's own website states that it has provided peer support since 1998, beginning as a weekly drop-in meeting in Calgary run by trained volunteers with lived experience of mood disorders.
 
 ## Programmes
 
-The organisation offers peer support sessions for people with mood disorders and for family and friends. Since 2022 these have been led by trained, certified and paid adults with lived experience, according to the About page. It has meetings in Calgary and Edmonton, including hybrid and online ones, and its stated mission is a supportive community in which people share experiences and learn coping strategies.
+The organisation offers peer support sessions for people with mood disorders and for family and friends. Since 2022 these have been led by trained, certified and paid adults with lived experience, according to the About page. Its support page lists hybrid meetings in Calgary and Edmonton that can be attended in person or online, several online-only peer support meetings each week, and a weekly online meeting for family and friends. Meetings are open to adults aged 18 and over living with bipolar and other mood disorders and to their partners, relatives and carers, and its stated mission is a supportive community in which people share experiences and learn coping strategies.
 
 ## Sources
 
 - Organization for Bipolar Affective Disorder, "About," https://obad.squarespace.com/about (page opened).
+- Organization for Bipolar Affective Disorder, "Support," https://obad.squarespace.com/support (page opened).
 - Source book for this term: للتخلص من الإكتئاب_جيسي رايت, p. 497.

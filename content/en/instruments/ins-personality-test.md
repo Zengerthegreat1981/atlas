@@ -21,7 +21,7 @@ related:
 - id: "ins-rorschach", title: "The Rorschach Inkblot Test", type: "أداة قياس"
 gaps:
 - "This entry covers a category of tests, not one named test."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The definition and the two main types were checked against the APA Dictionary online; the textbooks and the Arabic dictionary were not opened, so the remaining general statements were not checked against a single source."
 ---
 
 # Personality Test
@@ -30,7 +30,7 @@ A personality test is any standardized procedure intended to describe a person's
 
 ## Main Kinds
 
-Self-report inventories ask people to rate statements about themselves; examples include the NEO inventory and Cattell's sixteen-factor questionnaire. Projective techniques, such as the Rorschach, ask for responses to ambiguous material that a trained examiner interprets. Behavioral and situational tests observe conduct in set tasks.
+The APA Dictionary of Psychology names two main types: self-report tests, in which people answer questions about themselves or pick descriptions that fit them, and projective tests, which aim to reach aspects of personality both within and outside awareness. Examples of self-report inventories include the NEO inventory and Cattell's sixteen-factor questionnaire. Projective techniques, such as the Rorschach, ask for responses to ambiguous material that a trained examiner interprets. Behavioral and situational tests, which observe conduct in set tasks, are often treated as a further group.
 
 ## Use
 

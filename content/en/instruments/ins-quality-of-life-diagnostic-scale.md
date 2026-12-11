@@ -20,7 +20,7 @@ related:
 - id: "con-group-morale", title: "Group Morale", type: "مفهوم"
 gaps:
 - "The scale is known from an Arabic instruction booklet by Zeinab Mahmoud Shuqair; its items and standardization were not available."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "Web searches found Egyptian studies that cite a scale with this title, but the article pages could not be opened, so the authorship, date, publisher and dimensions remain unconfirmed outside the booklet itself."
 ---
 
 # Quality of Life Diagnostic Scale

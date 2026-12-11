@@ -20,7 +20,7 @@ related:
 - id: "ins-stai", title: "State-Trait Anxiety Inventory (STAI)", type: "أداة قياس"
 gaps:
 - "The source book is a phobia manual and only names this assessment; no standard published instrument with exactly this title was identified."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "A web search for the exact title found no instrument; the Marks and Mathews (1979) phobia questionnaire is added only as an example of the genre, and the source book itself was not opened."
 - "Authorship, number of items and scoring were not confirmed."
 ---
 
@@ -34,10 +34,11 @@ In clinical self-help and treatment manuals for phobias, short self-assessment f
 
 ## Use and Limits
 
-Self-rating forms of this kind support treatment planning and tracking change, but they are not diagnostic. Readers who need a validated anxiety measure can consult established instruments such as the State-Trait Anxiety Inventory.
+Self-rating forms of this kind support treatment planning and tracking change, but they are not diagnostic. Readers who need a validated anxiety measure can consult established instruments such as the State-Trait Anxiety Inventory. For phobias specifically, a documented example of a brief self-rating form is the phobia questionnaire of Marks and Mathews (1979), in which the person rates avoidance of 15 situations on a 0 to 8 scale, giving agoraphobia, blood-injury and social phobia subscales and a total score.
 
 ## Sources
 
+- Marks, I. M., & Mathews, A. M. (1979). Brief standard self-rating for phobic patients. *Behaviour Research and Therapy, 17*, 263-267.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

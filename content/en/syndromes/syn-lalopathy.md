@@ -10,7 +10,8 @@ en: "Lalopathy"
 crumb: "Psychiatry ← Syndromes ← Lalopathy"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The Buffalo dictionary entry was opened and supports the broad definition (any form of speech disorder, citing Travis 1931). The sense used in the source book (p. 145) was not available, and the term's origin was not established."
 ---
 
 # Lalopathy
@@ -32,5 +33,5 @@ Because terminology changes, readers should translate the word cautiously when c
 ## Sources
 
 - University at Buffalo. *A History of Speech–Language Pathology: Dictionary*, “Lalopathy.” https://ubwp.buffalo.edu/history-of-cds/dictionary/
-- Travis, L. E. (1931). *Handbook of Speech Pathology*.
+- Travis, L. E. (1931). *Speech Pathology: A Dynamic Neurological Treatment of Normal Speech and Speech Deviations*. New York: Appleton (the work the Buffalo dictionary cites for this entry, at p. xxix; the title was checked at https://archive.org/details/speechpathology0000leee). An earlier version of this page gave the title as *Handbook of Speech Pathology*, which was incorrect.
 - Source book for this term: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 145.

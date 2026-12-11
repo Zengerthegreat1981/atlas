@@ -18,6 +18,7 @@ related:
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
 - id: "tec-mindfulness-practice", title: "Mindfulness-Based Approaches", type: "تقنية/تدخل علاجي"
 gaps:
+- "Hayes's 1987 work is a book chapter (Jacobson, ed.), not a Behavior Therapy article as previously stated; the claim about cognitive distancing lineage and the 2003 first-edition year were not confirmed."
 - "Guilford Press product page returned HTTP 406, so the exact chapter and exercise wording in Leahy's Cognitive Therapy Techniques (source book p. 406) could not be opened directly."
 ---
 
@@ -27,7 +28,7 @@ Acceptance of thought is a therapeutic strategy in cognitive and contextual beha
 
 ## Origins and Context
 
-Acceptance-oriented cognitive interventions grew out of both behavioral traditions and extensions of cognitive therapy in the late twentieth century. In Acceptance and Commitment Therapy (ACT), developed by Steven C. Hayes in the 1980s (formally outlined in his 1987 paper in *Behavior Therapy* and named ACT in the early 1990s), Hayes elaborated on the earlier cognitive therapy notion of cognitive distancing. He argued that struggles to eliminate or suppress private experiences often amplify psychological distress, and proposed acceptance and cognitive defusion as core processes of psychological flexibility. Within integrative cognitive behavioral practice, clinicians such as Robert L. Leahy (*Cognitive Therapy Techniques: A Practitioner's Guide*, 2003; 2nd ed., 2017) incorporated acceptance and mindfulness exercises alongside standard cognitive restructuring and Emotional Schema Therapy to address rumination, worry, and intrusive thoughts.
+Acceptance-oriented cognitive interventions grew out of both behavioral traditions and extensions of cognitive therapy in the late twentieth century. In Acceptance and Commitment Therapy (ACT), developed by Steven C. Hayes in the 1980s (an early statement appeared in his 1987 chapter on a contextual approach to therapeutic change; the ACT name came later), Hayes and colleagues worked on ideas related to cognitive distancing. He argued that struggles to eliminate or suppress private experiences often amplify psychological distress, and proposed acceptance and cognitive defusion as core processes of psychological flexibility. Within integrative cognitive behavioral practice, clinicians such as Robert L. Leahy (*Cognitive Therapy Techniques: A Practitioner's Guide*, 2003; 2nd ed., 2017) incorporated acceptance and mindfulness exercises alongside standard cognitive restructuring and Emotional Schema Therapy to address rumination, worry, and intrusive thoughts.
 
 ## Core Mechanism
 
@@ -43,6 +44,6 @@ Clients may initially confuse psychological acceptance with passive defeat or ag
 
 ## Sources
 
-- Hayes, Steven C. (1987). A contextual approach to therapeutic change: Toward a functional analysis of human language. *Behavior Therapy*, 18, 173–204. (Cited via Wikipedia, *Acceptance and commitment therapy*, https://en.wikipedia.org/wiki/Acceptance_and_commitment_therapy).
-- Leahy, Robert L. (2003; 2nd ed. 2017). *Cognitive Therapy Techniques: A Practitioner's Guide*. New York: Guilford Press. (Publication years confirmed via OpenLibrary; Wikipedia, *Robert L. Leahy*, https://en.wikipedia.org/wiki/Robert_L._Leahy).
+- Hayes, S. C. (1987). A contextual approach to therapeutic change. In N. Jacobson (Ed.), *Psychotherapists in clinical practice: Cognitive and behavioral perspectives* (pp. 327–387). New York: Guilford Press. https://contextualscience.org/node/2539
+- Leahy, Robert L. (2003; 2nd ed. 2017). *Cognitive Therapy Techniques: A Practitioner's Guide*. New York: Guilford Press. (Second edition, March 2017, confirmed at https://guilford.com/books/Cognitive-Therapy-Techniques/Robert-Leahy/9781462528226; the 2003 first edition year was not confirmed there; Wikipedia, *Robert L. Leahy*, https://en.wikipedia.org/wiki/Robert_L._Leahy).
 - Term source in the Atlas book collection: فنيات العلاج المعرفي دليل الممارسين, p. 406.

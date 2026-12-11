@@ -24,7 +24,7 @@ The Comprehensive System is a standardized method of administering, coding and i
 
 ## Origins
 
-Exner published the system in 1974 and founded the Rorschach Research Council to advance research on it. After his death the council acknowledged that the scoring needed revision, and R-PAS was developed as an empirically based revision.
+Exner first published the system in 1974. After his death in 2006, members of the Rorschach Research Council who felt the system needed updating developed R-PAS as an empirically based alternative. Exner's role in founding the council is not confirmed here.
 
 ## Criticism
 
@@ -34,6 +34,7 @@ In the 1990s critics, among them Wood, Nezworski and Stejskal (1996), argued tha
 
 - Exner, J. E. (1974). *The Rorschach: A Comprehensive System*. Wiley.
 - Wood, J. M., Nezworski, M. T., & Stejskal, W. J. (1996). The Comprehensive System for the Rorschach: A critical examination. *Psychological Science*, 7(1), 3-10.
-- Rorschach Performance Assessment System, Wikipedia, https://en.wikipedia.org/wiki/Rorschach_Performance_Assessment_System (page opened; it does not itself state 1974).
+- John E. Exner, Wikipedia, https://en.wikipedia.org/wiki/John_E._Exner (page opened; gives 1974 as first publication).
+- Rorschach test, Wikipedia, https://en.wikipedia.org/wiki/Rorschach_test (page opened; describes R-PAS creation by Research Council members).
 
 - Source book for this term: قياس الشخصيه-ج 001, p. 553.

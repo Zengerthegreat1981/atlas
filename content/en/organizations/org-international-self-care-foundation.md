@@ -4,7 +4,6 @@ id: "ORG-0020"
 type: "منظمة"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "International Self-Care Foundation"
 en: "International Self-Care Foundation"
 crumb: "Psychology ← Organizations ← International Self-Care Foundation"
@@ -22,7 +21,7 @@ The International Self-Care Foundation (ISF) is a nonprofit organisation that pr
 
 ## Mission
 
-The foundation says it aims to educate people and help them adopt self-care principles in daily life, and to support evidence-based self-care concepts and policies. The UK charity register lists the charitable company with an objective of relieving sickness by promoting health through self-care; a registration date of 2014 appears in that record, as reported in search results.
+The foundation says it aims to educate people and help them adopt self-care principles in daily life, and to support evidence-based self-care concepts and policies. It is registered in England and Wales as a charitable company, International Self-Care Foundation Ltd (charity number 1158114), registered on 5 August 2014, with objects of relieving sickness by promoting, preserving and protecting health, framed around self-care; its activities include developing evidence-based self-care concepts, practices and policies.
 
 ## Seven Pillars of Self-Care
 
@@ -31,5 +30,6 @@ The framework lists: knowledge and health literacy; mental well-being; physical 
 ## Sources
 
 - International Self-Care Foundation, home page, https://isfglobal.org/ (page opened).
-- Charity Commission for England and Wales, register entry 5045401 (listed in search results; not opened).
+- OpenCharities, "International Self-Care Foundation Ltd," charity 1158114 (page opened), https://opencharities.uk/ew/1158114
+- Charity Commission for England and Wales, Register of Charities, charity 1158114 (organisation record 5045401; listed in search results, not opened).
 - Source book for this term: دليل الدعم النفسي الاجتماعي - تقوية الصمود والسلام في سوريا (2017), p. 124.

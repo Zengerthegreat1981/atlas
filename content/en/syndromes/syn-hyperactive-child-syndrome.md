@@ -10,7 +10,9 @@ en: "Hyperactive Child Syndrome"
 crumb: "Psychiatry ← Syndromes ← Hyperactive Child Syndrome"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The APA Dictionary of Psychology entry cited below could not be opened (the page served only the dictionary home page), so its description of the term as archaic is not confirmed."
+  - "Wikipedia's history of ADHD, which was opened, does not mention this exact term; it does confirm that DSM-II (1968) used hyperkinetic reaction of childhood, DSM-III-R (1987) used ADHD, and DSM-5 (2013) replaced subtypes with presentations."
 ---
 
 # Hyperactive Child Syndrome

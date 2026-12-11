@@ -14,27 +14,30 @@ gaps: []
 
 # Coma
 
-Coma is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Coma is a deep state of unconsciousness in which a person cannot be woken or respond, even to pain or loud sounds, and the eyes stay closed. It is a medical emergency and a sign of serious brain dysfunction, not a psychiatric diagnosis. This is educational material, not medical advice.
 
-## Meaning and scope
+## Causes
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Coma must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The Cleveland Clinic explains that coma occurs when something disrupts the brainstem's reticular activating system or the cerebral hemispheres. Causes it lists include lack of oxygen or blood flow to the brain, head injury, stroke or tumour, infections such as meningitis or encephalitis, metabolic problems (abnormal blood sugar, liver or kidney failure), prolonged seizures, substance overdose, and extreme body temperature.
 
-## Assessment context
+## Assessment
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+Clinicians first check breathing, heart rate, and blood pressure and may give immediate treatment, for example sugar for low blood sugar or naloxone for suspected opioid overdose. The Glasgow Coma Scale scores eye (1 to 4), motor (1 to 6), and verbal (1 to 5) responses, giving a total from 3 to 15; a score of 8 or below usually indicates coma. Blood and spinal fluid tests, CT or MRI, and EEG may be used to find the cause.
 
-## Classification and change
+## Management and outlook
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Care supports breathing and circulation and treats the underlying cause. A coma may last minutes or up to one to two weeks; most do not last more than a few weeks, after which the person typically wakes or moves into another state of reduced consciousness. Death is a possible complication.
+
+## Related states
+
+The Cleveland Clinic distinguishes a vegetative state (awake but unaware of self and surroundings), a persistent vegetative state (more than one month), and brain death (complete, irreversible loss of all brain function). The key difference from coma is wakefulness.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+Any sudden loss of responsiveness needs emergency care.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Cleveland Clinic. Coma and persistent vegetative state. https://my.clevelandclinic.org/health/diseases/6007-coma-persistent-vegetative-state
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 6.
 

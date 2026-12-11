@@ -21,13 +21,13 @@ related:
 - id: "ins-cube-test", title: "Cube Test", type: "أداة قياس"
 - id: "con-perceptual-intelligence", title: "Perceptual Intelligence", type: "مفهوم"
 gaps:
-- "Edition-by-edition details were not checked."
+- "Edition-by-edition details for the children's scales were not checked."
 - "No psychometric figures are given."
 ---
 
 # Object Assembly
 
-Object Assembly is a performance subtest of the Wechsler intelligence scales in which the person puts together cut-up puzzles of familiar objects, such as a figure or a face, against a time limit. It was part of the Wechsler-Bellevue scale and later editions of the adult and children's scales. It assesses visual organization and the ability to see how parts form a whole.
+Object Assembly is a performance subtest of the Wechsler intelligence scales in which the person puts together cut-up puzzles of familiar objects, such as a figure or a face, against a time limit. It was part of the Wechsler-Bellevue scale (Form I kits from the Psychological Corporation, 1939, included manikin, profile and hand puzzles) and later editions of the adult and children's scales. It assesses visual organization and the ability to see how parts form a whole.
 
 ## Task
 
@@ -35,7 +35,7 @@ The examiner lays out the pieces of each puzzle in a set arrangement, and the pe
 
 ## Use
 
-The subtest was part of the Performance IQ in older editions. It has been removed from the latest editions of the adult and children's scales in favor of other visual-spatial tasks.
+The subtest was part of the Performance IQ in older editions. Pearson states that it was dropped from the WAIS-IV (2008) because it took long to give, leaned on time bonus points and motor performance, and used loose manipulatives that could be lost or damaged. The new Visual Puzzles subtest, which needs no motor skill, is described as a more reliable measure and contributes to the Perceptual Reasoning Composite. The WAIS-III version can still be given, with the caution that its norms are outdated. The children's scales are reported to have dropped it as well.
 
 ## Cautions
 
@@ -44,6 +44,8 @@ Performance depends on motor skill and speed, and it is a poorer guide to overal
 ## Sources
 
 - Wechsler, D. (1997). *WAIS-III Administration and Scoring Manual*. San Antonio, TX: Psychological Corporation.
+- Pearson Assessments. *Wechsler Adult Intelligence Scale, Fourth Edition (WAIS-IV)*, product page.
+- Science Museum Group Collection. Wechsler-Bellevue Intelligence Scale Form I test material (hand object assembly), 1939-1947.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - Source book for the term (Arabic-language reference): ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 833.

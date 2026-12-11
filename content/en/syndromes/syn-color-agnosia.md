@@ -4,6 +4,7 @@ id: "SYN-0208"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Color Agnosia"
 en: "Color Agnosia"
 crumb: "Psychiatry ← Syndromes ← Color Agnosia"
@@ -14,27 +15,26 @@ gaps: []
 
 # Color Agnosia
 
-Color Agnosia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Color agnosia is a neurological term for a disturbance of colour knowledge or recognition that is not a loss of colour vision itself. Authors use it in different ways, and no single standard definition was confirmed from an opened source, so this page is deliberately cautious. It is not a psychiatric diagnosis. This is educational material, not a diagnosis for any individual.
 
-## Meaning and scope
+## What could be confirmed
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Color Agnosia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+In a 2014 review of higher cortical visual deficits, Barton separates achromatopsia (complete loss of colour vision, with bilateral lingual gyrus lesions) and dyschromatopsia (partial colour defect), which are perceptual, from color anomia, a naming problem with normal perception. Barton's article does not discuss color agnosia, so it cannot define the term.
 
-## Assessment context
+## Usage that is not confirmed
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+Search summaries suggested that some authors use color agnosia for failure to link objects with their typical colours, and others for difficulty naming or pointing to named colours, overlapping with anomia. Because those sources could not be opened, neither usage is asserted here. A reader should check which sense a given text intends.
 
-## Classification and change
+## Practical point
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Distinguishing a perceptual loss (achromatopsia) from a naming or knowledge problem depends on perceptual testing, such as sorting coloured chips by hue, rather than on colour naming alone, as Barton notes.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+The origin and intended sense of the term in the Atlas source book are unconfirmed. New colour difficulty should be assessed by a clinician.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Barton JJS. Higher cortical visual deficits. *Continuum (Minneap Minn)*. 2014;20(4):922-941. https://pmc.ncbi.nlm.nih.gov/articles/PMC10563980
 - Atlas source term: *ت - ٤٦٤١١٤٤ كمال سالم سيسالم*, p. 58.
 

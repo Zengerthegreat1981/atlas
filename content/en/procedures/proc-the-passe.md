@@ -4,6 +4,7 @@ id: "PRC-0059"
 type: "إجراء"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 title: "The Passe"
 en: "The Passe"
 crumb: "Psychology ← Procedures ← The Passe"
@@ -34,5 +35,5 @@ Some senior members left over the 1969 vote and founded the Fourth Group. In 197
 ## Sources
 
 - The passe. Wikipedia, https://en.wikipedia.org/wiki/The_passe (page opened).
-- Lacan, J. (1968). Proposition du 9 octobre 1967 sur le psychanalyste de l'École. *Scilicet* (first publication 1968, per search results; pagination not confirmed).
+- Lacan, J. (1968). Proposition du 9 octobre 1967 sur le psychanalyste de l'École. *Scilicet* (first issue of *Scilicet*; year and pagination not confirmed from an opened page).
 - Source book for this term: كيف نقرأ لاكان, p. 188.

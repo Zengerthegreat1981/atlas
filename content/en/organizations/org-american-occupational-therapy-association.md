@@ -4,7 +4,6 @@ id: "ORG-0004"
 type: "منظمة"
 part: "psychology"
 level: "مبتدئ"
-quality: "unverified"
 title: "American Occupational Therapy Association"
 en: "American Occupational Therapy Association"
 crumb: "Psychology ← Organizations ← American Occupational Therapy Association"
@@ -30,7 +29,7 @@ Herbert Hall suggested a shorter name, and the American Occupational Therapy Ass
 
 ## Role
 
-AOTA publishes the American Journal of Occupational Therapy, which it has done since 1947, and supports practice standards and advocacy. It was reported to be one of the founder members of the World Federation of Occupational Therapists in 1952.
+AOTA publishes the American Journal of Occupational Therapy, which began in 1947, and supports practice standards and advocacy. It was reported to be one of the founder members of the World Federation of Occupational Therapists in 1952.
 
 ## Link to Mental Health
 
@@ -38,7 +37,8 @@ Occupational therapy grew from the moral treatment tradition and early work in p
 
 ## Sources
 
-- Andersen, L. T., & Reed, K. L. (2017). The History of Occupational Therapy: The First Century. SLACK.
-- Peloquin, S. M. (1991). Occupational therapy service: Individual and collective understandings of the founders. American Journal of Occupational Therapy, 45(4), 352-360.
+- Andersen, L. T., & Reed, K. L. (2017). The History of Occupational Therapy: The First Century. Thorofare, NJ: SLACK. ISBN 978-1-61711-997-2.
+- Peloquin, S. M. (1991). Occupational therapy service: Individual and collective understandings of the founders. American Journal of Occupational Therapy, 45(4), 352-360. https://doi.org/10.5014/ajot.45.4.352
 - Wikipedia. American Occupational Therapy Association. https://en.wikipedia.org/wiki/American_Occupational_Therapy_Association
+- Wikipedia. American Journal of Occupational Therapy. https://en.wikipedia.org/wiki/American_Journal_of_Occupational_Therapy
 - Term source in the Atlas book collection: العلاج الوظيفى الدليل الشامل, p. 8.

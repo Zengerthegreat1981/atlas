@@ -4,6 +4,7 @@ id: "SCH-13388"
 type: "مدرسة"
 part: "psychology"
 level: "مبتدئ"
+quality: "unverified"
 title: "Information Processing Theory"
 en: "Information Processing Theory"
 crumb: "Psychology ← Schools ← Information Processing Theory"
@@ -32,7 +33,7 @@ People actively process information rather than simply respond to stimuli. Cogni
 
 ## Criticism
 
-The computer analogy is a simplification and the model is seen as linear. Research suggests the central executive is less unified than Baddeley and Hitch proposed.
+The computer analogy is a simplification, and the input-process-output sequence it describes is a simplified, linear picture. Research suggests the central executive is less unified than Baddeley and Hitch proposed.
 
 ## Sources
 

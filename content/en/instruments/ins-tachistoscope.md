@@ -17,9 +17,7 @@ psychometric_standing: "historical apparatus"
 edges: []
 related:
 - id: "con-memory", title: "Memory", type: "مفهوم"
-gaps:
-- "The role of James McKeen Cattell in the device was not confirmed from an opened page."
-- "Benschop's pages were given from a search record."
+gaps: []
 ---
 
 # Tachistoscope
@@ -32,7 +30,7 @@ Early models used a masking screen with a moving window, later models used camer
 
 ## Uses in Psychology
 
-Researchers used it to present visual stimuli for controlled durations, to test what can be seen in a glance, to present stimuli too briefly for conscious recognition and to show different stimuli to each visual field. Educators also used tachistoscopes in the 1960s to train reading speed.
+Researchers used it to present visual stimuli for controlled durations, to study how quickly a stimulus is recognized, to present stimuli too briefly for conscious recognition and to show different stimuli to each visual field. Public schools in the United States also used tachistoscopes in the late 1960s in speed-reading training.
 
 ## Other Uses
 
@@ -45,6 +43,6 @@ Modern computer displays and presentation software perform the same function, an
 ## Sources
 
 - Wikipedia. Tachistoscope. https://en.wikipedia.org/wiki/Tachistoscope
-- Benschop, R. (1998). What is a tachistoscope? Historical explorations of an instrument. Science in Context.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Benschop, R. (1998). What is a tachistoscope? Historical explorations of an instrument. *Science in Context, 11*, 23-50.
+- American Psychological Association. Tachistoscope. *APA Dictionary of Psychology*. https://dictionary.apa.org/tachistoscope
 - Term source in the Atlas book collection: معجم علم النفس ٥ (2), p. 327.

@@ -20,7 +20,7 @@ related:
 - id: "ins-achievement-tests", title: "Achievement Tests", type: "أداة قياس"
 gaps:
 - "This entry covers a category of tests, not one named test."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The definition and the speed-test reliability caution were checked against the APA Dictionary and Cronbach and Warrington (1951); the textbook sources and the Arabic dictionary page were not reopened."
 ---
 
 # Power Tests
@@ -33,7 +33,7 @@ In a pure power test, time limits are generous, and failure comes from inability
 
 ## Use
 
-Power tests are used in ability and achievement testing, where the aim is to estimate the highest level of difficulty the examinee can handle. Reliability is often estimated by split-half or internal-consistency methods, which suit power tests but not pure speed tests.
+Power tests are used in ability and achievement testing, where the aim is to estimate the highest level of difficulty the examinee can handle. Reliability is often estimated by split-half or internal-consistency methods, which suit power tests; for speeded tests, split-half estimates from a single administration can be spuriously high, a problem analysed by Cronbach and Warrington (1951).
 
 ## Contrast
 
@@ -43,5 +43,6 @@ Speed tests use easy items under strict time pressure, so scores reflect rate of
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
+- American Psychological Association. (n.d.). Power test. In *APA Dictionary of Psychology*. https://dictionary.apa.org/power-test
+- Cronbach, L. J., & Warrington, W. G. (1951). Time-limit tests: Estimating their reliability and degree of speeding. *Psychometrika, 16*(2), 167-188. https://doi.org/10.1007/BF02289113
 - Source book for the term (Arabic-language reference): 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 191.

@@ -4,7 +4,6 @@ id: "PRC-0019"
 type: "إجراء"
 part: "psychology"
 level: "مبتدئ"
-quality: "unverified"
 title: "Cross-Sectional Method"
 en: "Cross-Sectional Method"
 crumb: "Psychology ← Procedures ← Cross-Sectional Method"
@@ -25,9 +24,10 @@ An encyclopedia article describes a cross-sectional study as a descriptive desig
 
 ## Strengths and Limits
 
-Routinely collected data can support large studies at little cost, and results can suggest hypotheses for later case-control, cohort or trial studies. The design cannot establish causation or temporal order, cannot assess interventions, is subject to recall bias, and invites ecological and atomistic fallacies. In developmental work a further risk is the cohort effect, in which differences that arise from belonging to different generations are mistaken for changes caused by ageing.
+Routinely collected data can support large studies at little cost, and results can suggest hypotheses for later case-control, cohort or trial studies. The design cannot establish causation or temporal order, cannot assess interventions, is subject to recall bias, and invites ecological and atomistic fallacies. In developmental work, where people of different ages are tested at the same time, a further risk is the cohort effect, in which differences that arise from belonging to different generations, such as education or familiarity with computers, are mistaken for changes caused by ageing. Because different people are tested at each age, the design shows age differences, not how individuals change. Lifespan textbooks note that it is quicker and cheaper than longitudinal research, which is why many developmental studies use it.
 
 ## Sources
 
 - Wikipedia, "Cross-sectional study," https://en.wikipedia.org/wiki/Cross-sectional_study (page opened).
+- Lumen Learning, *Lifespan Development,* "Developmental Research Designs," https://courses.lumenlearning.com/wm-lifespandevelopment/chapter/developmental-research-designs/ (page opened).
 - Source book for this term: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 50.

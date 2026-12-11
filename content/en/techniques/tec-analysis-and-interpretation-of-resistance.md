@@ -17,7 +17,7 @@ related:
 - id: "tec-dream-analysis", title: "Dream Analysis", type: "تقنية/تدخل علاجي"
 - id: "tec-clinical-supervision", title: "Clinical Supervision", type: "تقنية/تدخل علاجي"
 gaps:
-- "The Arabic counseling manual دليل المرشد (p. 147) and Greenson's full 1967 chapter text were not opened directly; core concepts are confirmed from APA Dictionary and Wikipedia."
+- "The Arabic counseling manual دليل المرشد (p. 147) and Greenson's full 1967 chapter text were not opened directly; core definition (APA) and Freud's neutrality and working-through approach (Wikipedia) were confirmed; the 1895 start date, the free-association origin story, \"flight into health\", and the Greenson characterization were not confirmed in opened pages."
 ---
 
 # Analysis and Interpretation of Resistance
@@ -44,5 +44,5 @@ Analyzing resistance remains central in classical psychoanalysis and contemporar
 
 - American Psychological Association. Resistance. *APA Dictionary of Psychology* (updated 2018). https://dictionary.apa.org/resistance
 - Wikipedia. Resistance (psychoanalysis). https://en.wikipedia.org/wiki/Resistance_(psychoanalysis)
-- Greenson, Ralph R. (1967). *The Technique and Practice of Psychoanalysis*. International Universities Press. (Publication year confirmed via OpenLibrary and Wikipedia, https://en.wikipedia.org/wiki/Ralph_Greenson).
+- Greenson, Ralph R. (1967). *The Technique and Practice of Psychoanalysis*, Vol. I. International Universities Press. (Publication year confirmed via OpenLibrary and Wikipedia, https://en.wikipedia.org/wiki/Ralph_Greenson).
 - Term source in the Atlas book collection: دليل المرشد, p. 147.

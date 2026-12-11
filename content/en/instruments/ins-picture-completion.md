@@ -21,7 +21,7 @@ related:
 - id: "ins-completion-tests", title: "Completion Tests", type: "أداة قياس"
 gaps:
 - "Item numbers and the current status of the subtest differ between editions and were not checked."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The WAIS-IV publisher page confirms the subtest is in the kit but not its status; the 24-item and 20-second figures come from a commercial practice-test site and should be checked against the manual. Status in the WISC-V and WAIS-5 was not confirmed."
 ---
 
 # Picture Completion
@@ -34,7 +34,7 @@ Each card shows a common object or scene with one part left out. The examinee ha
 
 ## Use
 
-In older Wechsler editions the subtest belonged to the performance section; in later editions it is usually grouped with perceptual reasoning or treated as supplementary. Clinicians view poor scores in light of visual difficulties, inattention or limited familiarity with the objects shown.
+In older Wechsler editions the subtest belonged to the performance section; in later editions it is usually grouped with perceptual reasoning or treated as supplementary. In the WAIS-IV, for instance, it is printed in a stimulus book alongside Figure Weights and is described by secondary sources as a supplemental Perceptual Reasoning subtest with 24 items and a 20-second limit per item, while the WISC-IV technical material also lists it as supplemental to Perceptual Reasoning. Clinicians view poor scores in light of visual difficulties, inattention or limited familiarity with the objects shown.
 
 ## Cautions
 

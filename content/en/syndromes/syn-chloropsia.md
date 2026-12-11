@@ -4,6 +4,7 @@ id: "SYN-0205"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Chloropsia"
 en: "Chloropsia"
 crumb: "Psychiatry ← Syndromes ← Chloropsia"
@@ -14,27 +15,26 @@ gaps: []
 
 # Chloropsia
 
-Chloropsia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Chloropsia is green-coloured vision: a form of chromatopsia, the general term for abnormal colour perception. It is a visual symptom rather than a psychiatric syndrome, and why the source book lists it among syndromes is not confirmed. This is educational material, not a diagnosis for any individual.
 
-## Meaning and scope
+## Definition
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Chloropsia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The American Academy of Ophthalmology's EyeWiki describes chloropsia as one of the variations of chromatopsia, and says chloropsia and ianthinopsia (violet vision) are rare.
 
-## Assessment context
+## Causes
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+EyeWiki's general discussion of chromatopsia covers damage to photoreceptors or retinal ganglion cells, optical causes, and cerebral origins, but it gives no cause specific to chloropsia. It links digoxin to xanthopsia (yellow vision) rather than to chloropsia, and notes that digoxin may cause yellowing of the optical media and lens. Other pages found by searching mention digoxin toxicity and green or yellow-green tinting, but they were not opened, so no drug claim about chloropsia is made here.
 
-## Classification and change
+## Management
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Per EyeWiki, management is to treat the underlying cause; stopping a causative drug may resolve drug-induced chromatopsia, and the prognosis depends on the underlying problem.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+New colour tinting of vision, especially while taking a medicine, should be assessed promptly by an eye or medical professional.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- EyeWiki, American Academy of Ophthalmology. Chromatopsia. https://eyewiki.aao.org/Chromatopsia
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤*, p. 1.
 

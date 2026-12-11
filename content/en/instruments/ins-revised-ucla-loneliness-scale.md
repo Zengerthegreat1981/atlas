@@ -20,8 +20,8 @@ related:
 - id: "con-transient-loneliness", title: "Transient Loneliness", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "Item count and authorship come from general knowledge and were not checked in the source book."
-- "The edition and publisher details were not confirmed."
+- "The 20-item count and the even split of positive and negative items for the 1980 revision were not confirmed from an opened source; the UCLA lab page reproduces a 16-item survey form."
+- "Reliability figures were not checked against the 1980 article text."
 ---
 
 # Revised UCLA Loneliness Scale
@@ -30,11 +30,11 @@ The Revised UCLA Loneliness Scale is a 20-item self-report measure of subjective
 
 ## Structure
 
-Respondents say how often they feel the way described in each statement, on a four-point frequency scale. Half the items describe loneliness and half describe connection and are reverse scored. The total score reflects overall loneliness; it is not a diagnosis.
+Respondents say how often they feel the way described in each statement, on a four-point frequency scale (never, rarely, sometimes, often). The revision added positively worded items describing connection, which are reverse scored, alongside items describing loneliness. The total score reflects overall loneliness; it is not a diagnosis.
 
 ## Versions
 
-Russell published a third version in 1996 with simplified wording, and short forms with fewer items have been developed.
+Russell published a third version in 1996 with simplified wording, and short forms have been developed, including an 8-item version (ULS-8) and a 3-item scale by Hughes and colleagues (2004) for telephone surveys.
 
 ## Use
 
@@ -43,5 +43,5 @@ The scale is used in studies of mental health, aging and social relations. Score
 ## Sources
 
 - Russell, D., Peplau, L. A., & Cutrona, C. E. (1980). The Revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence. *Journal of Personality and Social Psychology, 39*(3), 472-480.
-- Russell, D. W. (1996). UCLA Loneliness Scale (Version 3): Reliability, validity, and factor structure. *Journal of Personality Assessment, 66*(1), 20-40.
+- Russell, D. W. (1996). UCLA Loneliness Scale (Version 3): Reliability, validity, and factor structure. *Journal of Personality Assessment, 66*(1), 20-40. https://doi.org/10.1207/s15327752jpa6601_2
 - Source book for the term (Arabic-language reference): قياس الشخصية - محمد شحادة ربيع, p. 604.

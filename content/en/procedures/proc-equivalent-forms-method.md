@@ -4,6 +4,7 @@ id: "PRC-0023"
 type: "إجراء"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Equivalent Forms Method"
 en: "Equivalent Forms Method"
 crumb: "Psychology ← Procedures ← Equivalent Forms Method"
@@ -28,10 +29,11 @@ The two forms are administered, often in close succession, to the same sample. T
 
 ## Limitations
 
-Writing two good forms is costly, and reported coefficients are meaningful only if the forms really are equivalent. A published psychometric review notes that parallelism is often assumed without supporting evidence.
+Writing two good forms is costly, and reported coefficients are meaningful only if the forms really are equivalent. Wikipedia's article on reliability notes that it may be difficult or impossible to guarantee that alternate forms are truly parallel, and that taking the first form may still change responses to the second.
 
 ## Sources
 
 - Parallel forms reliability. In *The SAGE Encyclopedia of Research Design,* https://sk.sagepub.com/ency/edvol/embed/researchdesign/chpt/parallel-forms-reliability (page opened; only an excerpt visible).
-- Lord, F. M. (1964). Nominally and rigorously parallel test forms. *Psychometrika,* 29, 335-346 (listed in search results; not opened).
+- Lord, F. M. (1964). Nominally and rigorously parallel test forms. *Psychometrika,* 29, 335-345 (page range corrected from an ETS record that was opened).
+- Reliability (statistics). Wikipedia, https://en.wikipedia.org/wiki/Reliability_(statistics) (page opened).
 - Source book for this term: علم النفس التربوي علم النفس والأهداف, p. 514.

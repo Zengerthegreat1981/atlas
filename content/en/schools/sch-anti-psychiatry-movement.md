@@ -24,7 +24,7 @@ gaps: []
 
 # Anti-Psychiatry Movement
 
-Anti-psychiatry is a current of thought that challenges psychiatry's underlying theories and everyday practice. The psychiatrist David Cooper used the term in 1967 and wrote *Psychiatry and Anti-Psychiatry* in 1971. In the 1960s it grew into a national and international force that grouped diverse critics under one label.
+Anti-psychiatry is a current of thought that challenges psychiatry's underlying theories and everyday practice. The psychiatrist David Cooper used the term in 1967, the year given for his edited book *Psychiatry and Anti-Psychiatry* in his biography's list of works (the anti-psychiatry article says he wrote it in 1971, so sources disagree). Earlier uses of the word are also reported. In the 1960s it grew into a national and international force that grouped diverse critics under one label.
 
 ## Key Figures
 
@@ -41,5 +41,6 @@ The encyclopedia article consulted carries maintenance tags about weak sourcing,
 ## Sources
 
 - Anti-psychiatry. Wikipedia, https://en.wikipedia.org/wiki/Anti-psychiatry (page opened).
-- Foucault, M. (1961). *Folie et déraison: Histoire de la folie à l'âge classique.* Plon (cited in the opened page as *Madness and Civilization*).
+- Foucault, M. (1961). *Folie et déraison: Histoire de la folie à l'âge classique.* Plon (cited in the opened page as *Madness and Civilization*; French title, publisher and year confirmed at https://en.wikipedia.org/wiki/Madness_and_Civilization, page opened).
+- Cooper, David. Wikipedia, https://en.wikipedia.org/wiki/David_Cooper_(psychiatrist) (page opened).
 - Source book for this term: الطب النفسي - توم بيرنز - توم بيرنز ؛ ترجمة حسين العبري ؛ مراجعة ش (2021), p. 109.

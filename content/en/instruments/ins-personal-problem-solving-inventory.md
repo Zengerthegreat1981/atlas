@@ -9,9 +9,9 @@ en: "Personal Problem Solving Inventory"
 crumb: "Psychology ← Instruments ← Personal Problem Solving Inventory"
 active_end: "مستمر"
 part: "psychology"
-items_count: "35 items (per the published description of the problem-solving inventory)"
+items_count: "35 items"
 target_population: "Adolescents and adults, studied mainly with college students"
-reliability: "Not confirmed"
+reliability: "Cronbach alpha about .72-.90 and test-retest about .60-.80, as summarized secondarily"
 validity_note: "Developed to relate perceived problem-solving style to adjustment; evidence not reviewed here"
 psychometric_standing: "unconfirmed"
 edges: []
@@ -21,7 +21,7 @@ related:
 gaps:
 - "The identification with the Problem Solving Inventory of Heppner and Petersen rests on the title and was not checked against the source book."
 - "The edition and publisher details were not confirmed."
-- "Reliability and validity figures were not looked up."
+- "Reliability figures come from a secondary summary, not from the 1982 article itself; validity evidence was not reviewed."
 ---
 
 # Personal Problem Solving Inventory
@@ -30,11 +30,11 @@ The Personal Problem Solving Inventory, usually cited as the Problem Solving Inv
 
 ## Structure
 
-Respondents rate statements about their own behavior when they face problems. The published description reports three factors: problem-solving confidence, an approach-avoidance style, and personal control over emotions and behavior. A total score reflects how effective the person believes they are as a problem solver.
+Respondents rate 35 statements about their own behavior when they face problems on a six-point scale running from strongly agree to strongly disagree. The published description reports three factors: problem-solving confidence, an approach-avoidance style, and personal control over emotions and behavior. A total score reflects how effective the person believes they are as a problem solver.
 
 ## Psychometric Properties and Use
 
-The authors reported acceptable internal consistency and test-retest figures in the original studies, and later work related scores to depression, anxiety and help-seeking. These figures were not rechecked here. The inventory measures perception of problem solving, not actual performance, so it should not be read as a skills test.
+Secondary summaries report Cronbach's alpha of about .72 to .90 for the subscales and total score, and test-retest correlations of about .60 to .80; these were not checked against the original article. Later work related scores to depression, anxiety and help-seeking. The inventory measures perception of problem solving, not actual performance, so it should not be read as a skills test.
 
 ## Sources
 

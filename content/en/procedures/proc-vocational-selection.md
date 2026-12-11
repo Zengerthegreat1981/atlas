@@ -4,6 +4,7 @@ id: "PRC-0062"
 type: "إجراء"
 part: "psychology"
 level: "مبتدئ"
+quality: "unverified"
 title: "Vocational Selection"
 en: "Vocational Selection"
 crumb: "Psychology ← Procedures ← Vocational Selection"
@@ -35,5 +36,5 @@ During the twentieth century the field moved toward lifelong career development 
 ## Sources
 
 - Vocational guidance. Wikipedia, https://en.wikipedia.org/wiki/Vocational_guidance (page opened).
-- Parsons, F. (1909). *Choosing a Vocation.* Houghton Mifflin (cited in the opened page).
+- Parsons, F. (1909). *Choosing a Vocation.* Houghton Mifflin (cited in the opened page; publisher and year also seen at https://books.google.com/books/about/Choosing_a_Vocation.html?id=nagOAAAAYAAJ, page opened).
 - Source book for this term: قاموس مصطلحات علم النفس, p. 171.

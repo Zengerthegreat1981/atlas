@@ -4,6 +4,7 @@ id: "SCH-13355"
 type: "مدرسة"
 part: "psychology"
 level: "مبتدئ"
+quality: "unverified"
 title: "Behaviouristic Psychology"
 en: "Behaviouristic Psychology"
 crumb: "Psychology ← Schools ← Behaviouristic Psychology"
@@ -22,7 +23,7 @@ gaps: []
 
 # Behaviouristic Psychology
 
-Behaviouristic psychology is the British spelling and the older descriptive label for behaviorism, the school that defines psychology as the objective study of observable behavior and its environmental determinants rather than of consciousness. It is usually dated from John B. Watson's 1913 address "Psychology as the Behaviorist Views It", and it dominated much of experimental psychology in the early and middle twentieth century.
+Behaviouristic psychology is a variant spelling and label for behaviorism (the claim that it is specifically the British or older form was not confirmed), the school that defines psychology as the objective study of observable behavior and its environmental determinants rather than of consciousness. It is usually dated from John B. Watson's 1913 address "Psychology as the Behaviorist Views It", and it dominated much of experimental psychology in the early and middle twentieth century.
 
 ## Origins
 
@@ -34,7 +35,7 @@ Behavior is treated as adjustment to environmental stimuli, shaped by habit and 
 
 ## Development and Decline
 
-Later figures such as Clark Hull and B. F. Skinner developed the school into neobehaviorism and operant conditioning. From the 1960s the rise of cognitive psychology, which argued that mental processes can be studied objectively, reduced the standing of radical behaviorism, although behavioral methods remain in clinical and educational practice. See the main entry on Behaviorism for the full history.
+Later figures such as Clark Hull and B. F. Skinner developed the school further (Hull's theoretical behaviorism and Skinner's operant conditioning). From the 1960s the rise of cognitive psychology, which argued that mental processes can be studied objectively, reduced the standing of radical behaviorism, although behavioral methods remain in clinical and educational practice. See the main entry on Behaviorism for the full history.
 
 ## Sources
 

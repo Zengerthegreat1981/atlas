@@ -10,37 +10,37 @@ en: "Thinking and Depression"
 crumb: "Psychiatry ← Studies ← Thinking and Depression"
 edges: []
 related: []
-study_year: "Not confirmed"
-design: "Not confirmed from an opened primary record"
-main_finding: "The exact findings require the primary report."
+study_year: "1963"
+design: "Theoretical and clinical paper (not confirmed from the full text)"
+main_finding: "Proposes that distorted thinking in depression arises from idiosyncratic cognitive structures (schemas); details not confirmed from the full text."
 replication_status: "not established"
 sample_size: "Not confirmed"
-gaps: []
+gaps: ["Full text was not opened; volume and pages come from a search listing only.", "A 1964 companion article, 'Thinking and Depression: II. Theory and Therapy', may also be what the source book cites on p. 208; this is unconfirmed."]
 ---
 
 # Thinking and Depression
 
-Thinking and Depression is catalogued here as a research label in psychology or psychiatry. This entry preserves the term used by the source book while distinguishing the existence of a named study from claims about its methods, results, or later status. It is a bibliographic reference, not a basis for clinical or personal conclusions.
+"Thinking and Depression" is the short title of a pair of papers by the psychiatrist Aaron T. Beck. The first, "Thinking and Depression: Idiosyncratic Content and Cognitive Distortions", appeared in 1963 in the *Archives of General Psychiatry*. The Beck Institute describes it as widely recognized as his first publication on cognitive therapy.
 
 ## Identification
 
-The manifest attributes this term to *آرون تي بيك العلاج المعرفي والاضطرابات الانفعالية*, p. 208. Study labels can refer to a single article, a research programme, a classroom case, or a secondary summary. An exact title match alone is therefore insufficient to establish authorship, year, sample, or design. Those details are left unconfirmed here unless a primary report or unambiguous record supplies them.
+The term is listed in the Arabic edition of Beck's *Cognitive Therapy and the Emotional Disorders*, p. 208. The Beck Institute page I opened gives the 1963 title and journal but no volume or pages. A search listing gives volume 9, issue 4, pages 324-333, DOI 10.1001/archpsyc.1963.01720160014002; I did not open the paper to confirm this. A reprint copy hosted on a document-sharing site summarises its thesis as follows: idiosyncratic schemas become dominant during depression and lead to cognitive distortions. That copy is unofficial, so treat the summary as provisional.
 
-## Research context
+## Context
 
-Psychological research makes its claims through specified methods: participant selection, measures, comparison conditions, timing, and analysis. Without those details, a label cannot show whether a relationship was observational, experimental, clinical, or merely illustrative. It also cannot establish causation, generalisability, or clinical effectiveness.
+The Beck Institute places the paper within Beck's move away from psychoanalytic accounts of depression, after he found little empirical support for them, toward a cognitive account. A companion paper, "Thinking and Depression: II. Theory and Therapy", is listed for 1964 in the same journal; its details were not confirmed here.
 
 ## Interpretation
 
-Historical research terms should be read in their original scientific and ethical context. Later classification systems, measurement practices, and reviews may not use the same wording. Readers should consult the primary publication before relying on any proposed result, sample number, or attribution.
+The papers are foundational statements of the cognitive model of depression, not trials of treatment effectiveness. Use them to trace the origin of the model, and consult the full text before relying on specific claims.
 
-## Atlas use
+## Gaps
 
-This page helps locate a term in the supplied book source and records the limits of what the title itself confirms. It does not present a diagnosis, intervention recommendation, or established replicated finding.
+Sample, method, and detailed findings of the 1963 paper are unconfirmed, and it is not certain which of the two papers the source book cites.
 
 ## Sources
 
 - Atlas source term: *آرون تي بيك العلاج المعرفي والاضطرابات الانفعالية*, p. 208.
-- American Psychological Association. *Publication Manual of the American Psychological Association* (7th ed.). 2020.
-- American Psychological Association. *Ethical Principles of Psychologists and Code of Conduct*. 2017.
+- Beck Institute. Page on Beck's transition from psychoanalysis to cognitive theory. https://beckinstitute.org/?p=2227
+- Beck AT. Thinking and depression: idiosyncratic content and cognitive distortions. *Archives of General Psychiatry*. 1963 (volume and pages from a search listing only).
 

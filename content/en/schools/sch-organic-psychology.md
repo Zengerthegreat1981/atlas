@@ -36,4 +36,5 @@ The organic/functional dichotomy is regarded as outdated: all psychological proc
 
 - Zuhran, H. A. S. *Dictionary of Psychology (English-Arabic)*, p. 347 (term source per the Atlas terms manifest).
 - "Organic Disorder." Encyclopedia.com, medicine reference entries.
+- "DSM-IV: the decline of the term organic." *Tijdschrift voor Psychiatrie* (1995), 7, abstract, https://www.tijdschriftvoorpsychiatrie.nl/tijdschrift/issue/1995/7/50-986_DSM-IV-the-decline-of-the-term-organic (opened; confirms DSM-IV dropped "organic").
 - American Psychiatric Association (1994). *Diagnostic and Statistical Manual of Mental Disorders* (4th ed.). Washington, DC.

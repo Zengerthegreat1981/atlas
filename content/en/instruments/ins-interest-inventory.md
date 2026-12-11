@@ -12,7 +12,7 @@ part: "psychology"
 items_count: "Varies by inventory"
 target_population: "Adolescents and adults, typically in educational and vocational guidance"
 reliability: "Varies by inventory; reported in test manuals"
-validity_note: "Judged by stability of interests over time and by relation to later occupational choice and satisfaction"
+validity_note: "Judged by stability of interests over time and by relation to later occupational choice and persistence; prediction of job satisfaction is weaker"
 psychometric_standing: "unconfirmed"
 edges: []
 related:
@@ -35,7 +35,7 @@ Typical inventories present lists of activities or job titles and ask for respon
 
 ## Psychometric Properties
 
-Interests are usually reported to be fairly stable from late adolescence onward, but they are less stable in younger children. Reliability and validity depend on the specific inventory and its manual. Because responses are self-reported likes rather than abilities, interest scores are not measures of aptitude.
+Interests are usually reported to be fairly stable from late adolescence onward, but they are less stable in younger children. Reliability and validity depend on the specific inventory and its manual. Because responses are self-reported likes rather than abilities, interest scores are not measures of aptitude, and they correlate only weakly with ability tests. They tend to predict occupational choice and persistence better than job satisfaction.
 
 ## Use
 
@@ -45,5 +45,6 @@ Counselors use interest inventories alongside aptitude and achievement informati
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Strong, E. K., Jr. (1943). *Vocational Interests of Men and Women*. Stanford, CA: Stanford University Press.
+- Vocational interest testing. In *International Encyclopedia of the Social Sciences* (via Encyclopedia.com).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 255.

@@ -33,5 +33,5 @@ The article lists counseling, industrial and organizational, engineering, occupa
 ## Sources
 
 - Applied psychology. Wikipedia, https://en.wikipedia.org/wiki/Applied_psychology (page opened).
-- Münsterberg, H. (1908). *On the Witness Stand.* Doubleday, Page (cited in the opened page).
+- Münsterberg, H. (1908). *On the Witness Stand: Essays on Psychology and Crime.* New York: McClure (catalog record at https://archive.org/details/onwitnessstandes00mnst; a Doubleday, Page printing dated 1909 is listed in library catalogs seen in search only).
 - Source book for this term: قاموس مصطلحات علم النفس, p. 18.

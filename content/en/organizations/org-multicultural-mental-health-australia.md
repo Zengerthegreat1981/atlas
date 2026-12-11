@@ -15,7 +15,9 @@ related:
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-migration-mental-health", title: "Migration & Mental Health", type: "مفهوم"
-gaps: []
+gaps:
+- "MMHA's own founding year is not recorded; 1995 is the start date of the Australian Transcultural Mental Health Network, which the encyclopedia only suggests was an earlier name."
+- "MMHA's role in the multicultural framework for the National Mental Health Plan 2003-2008 and the 2018 start of the later Mental Health Australia project were not confirmed on an opened page."
 ---
 
 # Multicultural Mental Health Australia
@@ -28,10 +30,11 @@ The Encyclopedia of Australian Science and Innovation entry, as of early 2006, d
 
 ## Role
 
-MMHA provided leadership for the implementation of multicultural mental health frameworks, including the framework linked to the National Mental Health Plan 2003-2008. Later national work on multicultural mental health moved to other bodies, such as a project run under Mental Health Australia from 2018, according to search results.
+MMHA provided leadership for the implementation of multicultural mental health frameworks, including the framework linked to the National Mental Health Plan 2003-2008. Later national work on multicultural mental health moved to other bodies, such as the Embrace Multicultural Mental Health project delivered by Mental Health Australia, which is described as building on earlier national multicultural mental health projects; its start in 2018 is reported in search results but was not confirmed.
 
 ## Sources
 
 - Encyclopedia of Australian Science and Innovation, entry for Multicultural Mental Health Australia, https://eoas.info/biogs/A002287b.htm (page opened).
+- Life in Mind, "Embrace Multicultural Mental Health," https://lifeinmind.org.au/organisations/national-multicultural-mental-health-project (page opened).
 - Mental Health Commission of Australia, *Mental health research and evaluation in multicultural Australia: developing a culture of inclusion* (2012; listed in search results; not opened).
 - Source book for this term: ما هو الفصام, p. 6.

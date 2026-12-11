@@ -18,7 +18,7 @@ related:
 - id: "tec-trauma-informed-care", title: "Trauma-Informed Approaches", type: "تقنية/تدخل علاجي"
 - id: "tec-empty-chair", title: "Empty Chair (Gestalt)", type: "تقنية/تدخل علاجي"
 gaps:
-- "The Arabic PTSD manual دليل عملي تكاملي لعلاج ما بعد الصدمة (p. 162) was not opened directly; Guilford Press pages returned HTTP 406, and initial manual publication year relies on secondary records."
+- "The Arabic PTSD manual دليل عملي تكاملي لعلاج ما بعد الصدمة (p. 162) was not opened directly; Guilford Press pages returned HTTP 406, and manual year (2017) and earlier trials are taken from the 2024 trial report; the 2016 start date is not confirmed."
 ---
 
 # Adaptive Disclosure
@@ -28,6 +28,8 @@ Adaptive disclosure (AD) is a brief, trauma-focused psychotherapy developed by B
 ## Origins and Rationale
 
 Litz and collaborators designed adaptive disclosure after observing that combat and operational trauma frequently involve more than conditioned fear. Service members may suffer debilitating shame, guilt, anger, or alienation after perpetrating, failing to prevent, or witnessing actions that transgress personal moral standards (moral injury), or after sudden bereavement in combat (traumatic loss). The intervention integrates brief imaginal exposure and cognitive restructuring with experiential dialogue, compassionate self-repair, and structured meaning-making tailored to military culture.
+
+The treatment manual is Litz, Lebowitz, Gray, and Nash (2017), *Adaptive Disclosure: A New Treatment for Military Trauma, Loss, and Moral Injury*. Adaptive disclosure was first tested in a six-session open trial with active-duty Marines and sailors (Gray et al., 2012) and later in a noninferiority trial against cognitive processing therapy (Litz et al., 2021), as described in the 2024 trial report. The enhanced version (AD-E) adds letter writing, loving-kindness meditation, and a structured healing and repair plan.
 
 ## Clinical Structure
 
@@ -43,5 +45,5 @@ In a randomized controlled trial (NCT03056157) published in PubMed Central invol
 
 ## Sources
 
-- Litz, Brett T., et al. (2024/2025). A Controlled Trial of Adaptive Disclosure–Enhanced to Improve Functioning and Treat Posttraumatic Stress Disorder (NCT03056157). *PubMed Central*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11771448/
+- Litz, Brett T., et al. (2024). A Controlled Trial of Adaptive Disclosure–Enhanced to Improve Functioning and Treat Posttraumatic Stress Disorder (NCT03056157). *Journal of Consulting and Clinical Psychology*, 92(3), 150–164. Open-access copy on *PubMed Central*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11771448/
 - Term source in the Atlas book collection: دليل عملي تكاملي لعلاج ما بعد الصدمة - محمد نجيب أحمد الصيود, p. 162.

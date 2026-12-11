@@ -22,11 +22,12 @@ related:
 - id: "ins-achievement-tests", title: "Achievement Tests", type: "أداة قياس"
 gaps:
 - "No specific test is meant; this entry covers a format."
+- "No dictionary definition of the term was opened; the literacy and suitability limits were not confirmed from an opened source."
 ---
 
 # Paper and Pencil Tests
 
-Paper-and-pencil tests are tests in which the person reads items and answers by writing or marking on paper, instead of using apparatus, oral replies or performance tasks. The format is the most common one for group testing and covers questionnaires and ability and achievement tests. It is listed in an Arabic dictionary of modern psychology and education terms.
+Paper-and-pencil tests are tests in which the person reads items and answers by writing or marking on paper, instead of using apparatus, oral replies or performance tasks. Paper-and-pencil tests are often described as the most common type of psychological test: the behavior to be sampled is written into the items, and total performance on the items gives the score. The format covers questionnaires and ability and achievement tests, and group intelligence tests are typically booklet-based with multiple-choice items that can be machine-scored. It is listed in an Arabic dictionary of modern psychology and education terms.
 
 ## Features
 
@@ -34,7 +35,7 @@ They are cheap and easy to give to large groups, scoring can be done by hand or 
 
 ## Limits
 
-They need literacy and may not suit young children, people with visual or motor problems, or tasks that need real-life performance. Computer-based forms have largely replaced the paper format in many settings.
+They need literacy and may not suit young children, people with visual or motor problems, or tasks that need real-life performance. Many instruments now offer other modes as well; the MMPI and MCMI, for example, can be given on paper, by audio recording or by computer.
 
 ## Use
 
@@ -42,6 +43,8 @@ The format is used in education, selection and clinical screening.
 
 ## Sources
 
+- Wikipedia contributors. Psychological testing. *Wikipedia*.
+- EBSCO Research Starters. Psychological testing.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

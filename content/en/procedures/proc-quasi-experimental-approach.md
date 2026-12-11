@@ -25,7 +25,7 @@ The encyclopedia article lists difference-in-differences, nonequivalent control 
 
 ## Strengths and Threats
 
-Without randomization, unmeasured confounding variables can undermine internal validity, and threats include statistical regression, history and participant effects. External validity concerns whether results generalize across people, times and settings. Donald T. Campbell, who called such studies "queasy experiments" in jest, helped develop the field with Cook (1979).
+Without randomization, unmeasured confounding variables can undermine internal validity, and threats include statistical regression, history and participant effects. External validity concerns whether results generalize across people, times and settings. Donald T. Campbell, who coined the term "queasy experiments" for such studies, helped develop the field with Cook (1979).
 
 ## Sources
 

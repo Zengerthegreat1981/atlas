@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-community-mental-health", title: "Community Mental Health", type: "مفهوم"
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
-gaps: []
+gaps:
+- "The 2008 SAMHSA award (33 million dollars over five years to Education Development Center) is reported consistently in search results, but the archived advisory loaded empty and a trade report refused access during review."
+- "The guide's 2011 date and the centre's launch year and current status were not confirmed."
 ---
 
 # National Center for Mental Health Promotion
@@ -21,7 +23,7 @@ The National Center for Mental Health Promotion and Youth Violence Prevention is
 
 ## Funding and Operation
 
-A 2008 SAMHSA advisory, reported in search results, gave a 33 million dollar, five-year cooperative agreement to the Education Development Center, Inc. of Newton, Massachusetts. A later page on the Department of Education's resource site says the centre is maintained by Longevity Consulting in Washington, D.C., under a Department of Education contract, and provides training and technical assistance to Safe Schools/Healthy Students and Project LAUNCH grantees.
+A 2008 SAMHSA advisory, reported in search results, gave a 33 million dollar, five-year cooperative agreement to the Education Development Center, Inc. of Newton, Massachusetts. A later page on the Department of Education's resource site says the centre is maintained by Longevity Consulting in Washington, D.C., under Department of Education funding as part of the National Technical Assistance Center for the Education of Neglected or Delinquent Children and Youth (resource dated 3 September 2013), and that the centre provides training and technical assistance to Safe Schools/Healthy Students and Project LAUNCH grantees.
 
 ## Outputs
 

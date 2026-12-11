@@ -21,7 +21,7 @@ gaps: []
 
 # Animal Psychology
 
-Animal psychology is the study of the behavior and mental processes of animals, which developed into comparative psychology. It began with attempts to understand the animal mind in the light of evolution and became a laboratory science in the twentieth century.
+Animal psychology is the branch of psychology concerned with the behavior of animals, and dictionaries list comparative psychology as a synonym. Comparative psychology is described as the scientific study of the behavior and mental processes of non-human animals. Its development was shaped by evolutionary thinking, and later work was dominated by laboratory studies of a few species.
 
 ## Origins
 
@@ -29,10 +29,11 @@ An encyclopedia article treats Charles Darwin as central to the field's developm
 
 ## Laboratory Era
 
-Edward Thorndike began his studies with cats, and American researchers soon switched to rats. Behaviorism, with John B. Watson among the comparative psychologists named in the article, shaped later work.
+Edward Thorndike began his studies with cats, and American researchers soon switched to the more economical rat. By the early 1950s the field focused mainly on white laboratory rats and pigeons, studied mostly in mazes. John B. Watson is among the notable comparative psychologists the article lists.
 
 ## Sources
 
 - Comparative psychology. Wikipedia, https://en.wikipedia.org/wiki/Comparative_psychology (page opened).
-- Romanes, G. J. (1882). *Animal Intelligence.* Kegan Paul, Trench & Co. (standard citation; not opened).
+- Animal psychology. Vocabulary.com, https://www.vocabulary.com/dictionary/animal%20psychology (page opened).
+- Romanes, G. J. (1882). *Animal Intelligence.* Kegan Paul, Trench & Co. (London; publisher and year confirmed at the Internet Archive record, https://archive.org/details/animalintelligen00romauoft, page opened).
 - Source book for this term: معجم علم النفس ٤ (2), p. 285.

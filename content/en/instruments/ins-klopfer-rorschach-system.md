@@ -22,12 +22,13 @@ related:
 - id: "ins-holtzman-inkblot-technique", title: "Holtzman Inkblot Technique", type: "أداة قياس"
 gaps:
 - "Norms, scoring symbols and reliability data were not reviewed."
-- "Dates were taken from the published book and not otherwise verified."
+- "The contrast between Klopfer's emphasis on clinical judgment and Beck's stricter scoring rules was not confirmed in an opened source."
+- "Some listings give a separate 1946 World Book manual by Klopfer; its relation to the 1942 book was not checked."
 ---
 
 # Klopfer Rorschach System
 
-The Klopfer Rorschach System is one of the scoring and interpretation systems for the Rorschach inkblot test, developed by Bruno Klopfer and described with Douglas Kelley in The Rorschach Technique in 1942. It emphasizes the examiner's experience in interpreting how a person perceives the blots. It is one of the several systems that competed in the United States before standardization efforts such as the Comprehensive System.
+The Klopfer Rorschach System is one of the scoring and interpretation systems for the Rorschach inkblot test, developed by the German-born American psychologist Bruno Klopfer (1900-1971) and described with Douglas Kelley in The Rorschach Technique in 1942. It emphasizes the examiner's experience in interpreting how a person perceives the blots. It is one of the several systems that competed in the United States before standardization efforts such as the Comprehensive System.
 
 ## Approach
 
@@ -35,7 +36,7 @@ Klopfer's system codes responses for location, determinants such as form, color 
 
 ## Legacy
 
-Klopfer helped to found the Rorschach Research Exchange, later the Journal of Projective Techniques, which supported the spread of the test. The system was influential for decades and has since been displaced largely by more systematic scoring approaches, though some clinicians still draw on it.
+Klopfer was founding editor in 1936 of the Rorschach Research Exchange, renamed the Journal of Projective Techniques in 1950 and, after further changes, the Journal of Personality Assessment in 1971. He directed the Rorschach Institute from 1939 to 1947 and edited the three volumes of Developments in the Rorschach Technique (1954, 1956, 1970). Exner's area coding in the Comprehensive System settled on Beck's system, which in turn drew on Klopfer's 1942 work. The system was influential for decades and has since been displaced largely by more systematic scoring approaches, though some clinicians still draw on it.
 
 ## Debate
 

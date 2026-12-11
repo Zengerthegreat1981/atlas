@@ -22,12 +22,12 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
 - "This entry covers a category of tests, not one named test."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The definition was checked against the APA Dictionary online and the WAIS-IV change against the publisher page; the textbooks and the Arabic dictionary were not opened, and the list of typical tasks was not checked against a single source."
 ---
 
 # Performance Tests
 
-Performance tests are tests that ask the examinee to do something with materials, such as assembling blocks, completing a puzzle or arranging pictures, rather than to answer in words. The term is used in intelligence testing in contrast with verbal tests and appears in Arabic dictionaries of psychology and education. They are often used when language, hearing or education would disadvantage a person on verbal items.
+Performance tests are tests that ask the examinee to do something with materials, such as assembling blocks, completing a puzzle or arranging pictures, rather than to answer in words. The APA Dictionary of Psychology defines a performance test as one that measures ability mainly through physical actions, such as handling and arranging objects, rather than spoken or written answers. The term is used in intelligence testing in contrast with verbal tests and appears in Arabic dictionaries of psychology and education. They are often used when language, hearing or education would disadvantage a person on verbal items.
 
 ## Definition and Examples
 
@@ -39,7 +39,7 @@ Performance measures are used with children with language delay, people with hea
 
 ## Cautions
 
-Performance tasks are not free of cultural influence, and they depend on motor skill, vision and familiarity with materials. Modern editions of major scales have moved from verbal and performance totals toward index scores, so the older labels now appear mostly in historical and dictionary contexts.
+Performance tasks are not free of cultural influence, and they depend on motor skill, vision and familiarity with materials. Modern editions of major scales have moved from verbal and performance totals toward index scores; the WAIS-IV, for example, replaced Verbal IQ and Performance IQ with an index structure in which the Verbal Comprehension and Perceptual Reasoning indexes serve as their counterparts, so the older labels now appear mostly in historical and dictionary contexts.
 
 ## Sources
 

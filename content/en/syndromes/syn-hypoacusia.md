@@ -10,7 +10,8 @@ en: "Hypoacusia"
 crumb: "Psychiatry ← Syndromes ← Hypoacusia"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The MedGen record was opened and supports the definition and synonym; the NICE guideline NG98 and the types and assessment statements could not be opened (403) and remain unconfirmed."
 ---
 
 # Hypoacusia
@@ -19,7 +20,7 @@ Hypoacusia, also called hypoacusis, is decreased hearing or hearing loss. It is 
 
 ## Meaning and Classification
 
-MedGen lists hypoacusis among synonyms for decreased hearing. Hearing loss can be conductive, sensorineural, mixed, or central; it can also be congenital or acquired, sudden or gradual, and affect one or both ears. These distinctions require audiological and medical evaluation.
+The MedGen "Decreased hearing" record defines it as a decreased magnitude of the sensory perception of sound, lists hearing impairment and impaired hearing as synonyms, and gives hypoacusis only as a SNOMED CT synonym for hearing loss. Hearing loss can be conductive, sensorineural, mixed, or central; it can also be congenital or acquired, sudden or gradual, and affect one or both ears. These distinctions require audiological and medical evaluation.
 
 ## Assessment
 

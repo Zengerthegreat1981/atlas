@@ -25,7 +25,7 @@ In health psychology, fat cell theories of body weight explain weight regulation
 
 ## Development
 
-Jean Mayer (1955) paired lipostatic and glucostatic signals as long- and short-term regulators of energy. The discovery of leptin, a hormone produced by fat cells, about forty years after Kennedy's proposal, supported the feedback loop. Bennett and Gurin formalized set-point theory in 1982.
+Jean Mayer (1955) paired lipostatic and glucostatic signals as long- and short-term regulators of energy. The discovery of leptin, a hormone produced by fat cells, more than forty years after Kennedy's proposal, supported the feedback loop. Bennett and Gurin formalized set-point theory in 1982.
 
 ## Criticism
 

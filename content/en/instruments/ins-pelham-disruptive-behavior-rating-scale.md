@@ -9,10 +9,10 @@ en: "Pelham Disruptive Behavior Rating Scale"
 crumb: "Psychology ← Instruments ← Pelham Disruptive Behavior Rating Scale"
 active_end: "مستمر"
 part: "psychology"
-items_count: "Varies by version (not confirmed)"
+items_count: "45 in the widely circulated DSM-IV-based version; shorter versions exist"
 target_population: "Children, rated by parents or teachers"
-reliability: "Reported in published studies; not reviewed here"
-validity_note: "Based on DSM criteria for attention and disruptive behavior disorders; evidence not reviewed"
+reliability: "Parent and teacher ratings reported internally consistent in later studies; figures not reviewed here"
+validity_note: "Built from DSM-III-R criteria (1992), later updated to DSM-IV; factor analysis of teacher ratings gave three factors"
 psychometric_standing: "unconfirmed"
 edges: []
 related:
@@ -21,21 +21,21 @@ related:
 - id: "ins-disruptive-behavior-questionnaire", title: "Disruptive Behavior Questionnaire", type: "أداة قياس"
 - id: "ins-disruptive-behavior-diagnostic-observation-schedule", title: "Disruptive Behavior Diagnostic Observation Schedule", type: "أداة قياس"
 gaps:
-- "The item count and the figures should be checked against the original paper."
+- "Reliability figures and the exact item count of the 1992 version were not checked against the full paper."
 - "The Arabic book cited as the source was not opened."
 ---
 
 # Pelham Disruptive Behavior Rating Scale
 
-The Pelham Disruptive Behavior Rating Scale, usually called the DBD rating scale, is a checklist completed by parents or teachers that lists the symptoms of attention-deficit/hyperactivity disorder, oppositional defiant disorder and conduct disorder. It was developed by William Pelham and colleagues and described in 1992 with teacher ratings. An Arabic book on disruptive behavior disorder cites it.
+The Pelham Disruptive Behavior Rating Scale, usually called the DBD rating scale, is a checklist completed by parents or teachers that lists the symptoms of attention-deficit/hyperactivity disorder, oppositional defiant disorder and conduct disorder. It was developed by William E. Pelham Jr. and colleagues and described in 1992 in a study of teacher ratings, and it is distributed free of charge by the Center for Children and Families at Florida International University. An Arabic book on disruptive behavior disorder cites it.
 
 ## Structure
 
-Each item is a symptom taken from diagnostic criteria, such as often fails to finish tasks or often loses temper, and the rater chooses how much it applies to the child on a four-point scale. Items are summed into subscales for inattention, hyperactivity-impulsivity, oppositional defiance and conduct problems.
+Each item is a symptom taken from diagnostic criteria, such as often fails to finish tasks or often loses temper, and the rater chooses how much it applies to the child on a four-point scale: not at all (0), just a little (1), pretty much (2) and very much (3). The commonly used DSM-IV-based version has 45 items. Results can be scored in two ways: by counting symptoms rated pretty much or very much against the diagnostic thresholds (for example, four or more of the eight oppositional items), or by averaging item ratings for each scale and comparing them with the published norms. Subscales cover inattention, hyperactivity-impulsivity, oppositional defiance and conduct problems.
 
 ## Psychometric Properties
 
-The published study examined the factor structure and norms in samples of children, and later work used revised versions. The item count differs across versions and figures were not reviewed.
+In the 1992 study, teachers rated 931 boys in regular classrooms from kindergarten through grade 8 across North America. Factor analysis yielded three factors: oppositional symptoms together with several conduct symptoms, inattention, and impulsivity-overactivity. The authors reported means and standard deviations by age, symptom frequencies and suggested cutoffs, and concluded that teacher ratings are of limited use for conduct disorder symptoms at these ages. A companion study of boys in special education classes appeared in School Psychology Review the same year. Later work used revised versions, and reliability figures were not reviewed here.
 
 ## Use
 

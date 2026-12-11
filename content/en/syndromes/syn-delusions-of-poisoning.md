@@ -4,37 +4,35 @@ id: "SYN-0219"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Delusions of Poisoning"
 en: "Delusions of Poisoning"
 crumb: "Psychiatry ← Syndromes ← Delusions of Poisoning"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "No source opened gives a dedicated definition of this term; the persecutory framing is inferred from general delusion descriptions."
+  - "The context of the term in the source book (p. 10) was not available; a British Journal of Psychiatry study on poisoning delusions in schizophrenia appeared only as a search result and was not opened."
 ---
 
 # Delusions of Poisoning
 
-Delusions of Poisoning is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Delusions of poisoning are firmly held false beliefs that one is being poisoned. It is not a separate diagnosis; it is a delusional theme, usually discussed under persecutory or non-bizarre delusions. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Delusions of Poisoning must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The MSD Manual (consumer version) lists being poisoned among non-bizarre delusions, meaning beliefs about situations that could conceivably occur in real life, such as being followed, poisoned, infected, or loved from a distance. In non-bizarre delusions behaviour is not obviously odd and people usually function relatively well apart from problems caused by the belief. The same manual describes the persecutory type of delusional disorder as a belief of being plotted against, spied on, maligned, or harassed, and notes that such people may repeatedly file lawsuits or make reports to authorities and rarely retaliate violently. Poisoning themes can also occur within other psychotic conditions, which this page has not checked against an opened source.
 
-## Assessment context
+## Assessment and care
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
-
-## Classification and change
-
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The manual stresses a good doctor-patient relationship, which can help engage people who refuse treatment, and says antipsychotic medicines are sometimes used but are not always effective. Hospitalization may be needed if the person is judged dangerous, and a long-term goal is to shift attention away from the delusion toward more constructive activities.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. A person who stops eating or drinking, or who may harm themselves or others, needs prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- MSD Manual Consumer Version. Delusional Disorder. https://www.msdmanuals.com/en-au/home/mental-health-disorders/schizophrenia-and-related-disorders/delusional-disorder
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 10.
 

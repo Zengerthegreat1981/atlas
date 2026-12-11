@@ -27,7 +27,11 @@ Treatment Difficulty Composite is the English rendering of an Arabic term from a
 
 ## Related Work
 
-Beutler and colleagues describe Systematic Treatment Selection, which matches patient characteristics to treatment strategies. Their 2016 paper treats functional impairment, coping style, trait resistance and readiness for change as predictors of change, without combining them into a composite difficulty score.
+Beutler and colleagues describe Systematic Treatment Selection, which matches patient characteristics to treatment strategies. Their 2016 paper treats functional impairment (covering comorbidity, chronicity, social support and symptom intensity), coping style, trait-like resistance and readiness for change as predictors of change, without combining them into a composite difficulty score.
+
+## Closest Composite Measure
+
+A published total score for case complexity does exist under another name. The C4 Inventory (Maunder and colleagues, 2016) is a clinician-rated checklist of 33 specified items plus two write-in items, completed by a psychiatrist after an assessment interview, whose summed score of 0 to 35 reflects characteristics that complicate outpatient psychiatric care. Inter-rater reliability of the total score was 0.74. It is not known whether the Arabic source refers to this or a similar measure.
 
 ## Caution
 
@@ -35,5 +39,6 @@ Whether the source book defines a composite score or a general notion is unknown
 
 ## Sources
 
-- Beutler, L. E., Someah, K., Kimpara, S., & Miller, K. (2016). Selecting the most appropriate treatment for each patient. International Journal of Clinical and Health Psychology, 16, 99-108. https://www.elsevier.es/en-revista-international-journal-clinical-health-psychology-355-articulo-selecting-most-appropriate-treatment-for-S1697260015000794
+- Beutler, L. E., Someah, K., Kimpara, S., & Miller, K. (2016). Selecting the most appropriate treatment for each patient. International Journal of Clinical and Health Psychology, 16(1), 99-108. https://www.elsevier.es/en-revista-international-journal-clinical-health-psychology-355-articulo-selecting-most-appropriate-treatment-for-S1697260015000794
+- Maunder, R. G., Wiesenfeld, L., Rawkins, S., & Park, J. (2016). Development of the C4 inventory: A measure of common characteristics that complicate care in outpatient psychiatry. Journal of Comorbidity, 6(2), 56-64. https://doi.org/10.15256/joc.2016.6.66
 - Term source in the Atlas book collection: التخطيط للعلاج النفسي (2011), p. 388.

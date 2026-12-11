@@ -10,8 +10,8 @@ crumb: "Psychology ← Instruments ← Personal Report of Communication Apprehen
 active_end: "مستمر"
 part: "psychology"
 items_count: "24 items in the commonly used PRCA-24"
-target_population: "College students and adults in communication research"
-reliability: "Internal consistency generally reported as high; figures not rechecked"
+target_population: "College students and adults; norms from over 40,000 college students and over 3,000 non-student adults"
+reliability: "Total-score alpha regularly above .90 per the author; subscales less reliable"
 validity_note: "Scales cover four communication contexts; evidence not reviewed here"
 psychometric_standing: "unconfirmed"
 edges: []
@@ -19,7 +19,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The PRCA-24 details come from general knowledge of the scale and were not checked against the source book or the original manual."
+- "PRCA-24 details were checked against the author's own measures page; the Arabic source book and the 1970 article text were not opened, and the item count of the earliest PRCA forms was not confirmed."
 - "The edition and publisher details were not confirmed."
 ---
 
@@ -29,7 +29,7 @@ The Personal Report of Communication Apprehension (PRCA) is a self-report scale 
 
 ## Structure
 
-The widely used 24-item form (PRCA-24) asks respondents to agree or disagree with statements about communicating in four contexts: group discussions, meetings, one-to-one conversations and public speaking. Subscale scores and a total score are computed. Earlier forms used more items and slightly different wording.
+The widely used 24-item form (PRCA-24) asks respondents to rate statements on a five-point scale from strongly disagree to strongly agree, with six items for each of four contexts: group discussions, meetings, one-to-one conversations and public speaking. Some items are worded positively and some negatively, and each subscale ranges from 6 to 30, giving a total of 24 to 120. On the author's norms the total mean is about 65.6 (SD 15.3); totals above 80 are read as high and below 51 as very low apprehension. The total score is reported to have alpha regularly above .90, while subscales are less reliable, and for public speaking alone the author recommends the separate Personal Report of Public Speaking Anxiety. Earlier PRCA forms go back to McCroskey's 1970 article on measures of communication-bound anxiety.
 
 ## Use
 
@@ -41,6 +41,7 @@ The scale measures self-reported feelings, not communication skill. Cut-points f
 
 ## Sources
 
+- McCroskey, J. C. (1970). Measures of communication-bound anxiety. *Speech Monographs, 37*(4), 269-277.
 - McCroskey, J. C. (1982). *An Introduction to Rhetorical Communication* (4th ed.). Englewood Cliffs, NJ: Prentice-Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

@@ -4,6 +4,7 @@ id: "PRC-0022"
 type: "إجراء"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Equal-Appearing Intervals"
 en: "Equal-Appearing Intervals"
 crumb: "Psychology ← Procedures ← Equal-Appearing Intervals"
@@ -35,5 +36,6 @@ The scale is meant to yield interval-level measurement, but critics note that th
 ## Sources
 
 - Equal appearing intervals. In *A Dictionary of Sociology.* Encyclopedia.com, https://www.encyclopedia.com/social-sciences/dictionaries-thesauruses-pictures-and-press-releases/equal-appearing-intervals (page opened).
+- Thurstone scale. Wikipedia, https://en.wikipedia.org/wiki/Thurstone_scale (page opened; dates the method to 1928).
 - Thurstone, L. L., & Chave, E. J. (1929). *The Measurement of Attitude.* University of Chicago Press (listed in a search result at brocku.ca; bibliographic record).
 - Source book for this term: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 71.

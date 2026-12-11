@@ -21,21 +21,21 @@ related:
 - id: "dis-childhood-depression", title: "Childhood Depression", type: "اضطراب/حالة إكلينيكية"
 - id: "con-adolescent-depression", title: "Adolescent Depression", type: "مفهوم"
 gaps:
-- "Item counts and psychometric figures were not confirmed."
+- "Psychometric coefficients were not checked against the original papers."
 - "The bipolar guide cited as the source book was not opened."
 ---
 
 # Parent General Behavior Inventory
 
-The Parent General Behavior Inventory is a questionnaire in which a parent describes a child's depressive and hypomanic or manic symptoms. It was adapted for parents by Eric Youngstrom and colleagues from the General Behavior Inventory, developed by Richard Depue for adults. It is described in a guide to bipolar disorder.
+The Parent General Behavior Inventory is a questionnaire in which a parent describes a child's depressive and hypomanic or manic symptoms. It was adapted for parents by Eric Youngstrom and colleagues from the General Behavior Inventory, developed by Richard Depue and colleagues for adults and first published in 1981. The parent version was published by Youngstrom, Findling, Danielson and Calabrese in 2001. It is described in a guide to bipolar disorder.
 
 ## Structure
 
-Parents rate how often each item of mood and energy has applied to the child, using a four-point scale. The items form depressive and hypomanic-biphasic scales. Shorter forms with 10 or 7 items were developed for use in screening.
+The full form has 73 items. Parents rate how often each item of mood and energy has applied to the child on a four-point scale, now anchored from 0 (never or hardly ever) to 3 (very often or almost constantly); the original adult version used case scoring with values 1 to 4. The items form a 46-item Depression scale and a 28-item Hypomanic/Biphasic scale, with one item shared. Shorter forms followed: a 10-item mania scale (PGBI-10M; Youngstrom et al., 2008), two 10-item depression forms, a sleep scale, and the 14-item 7 Up-7 Down Inventory, whose two halves each have 7 items.
 
 ## Psychometric Properties
 
-Published studies reported good internal consistency and an ability to help separate youth with bipolar spectrum disorders from others. The coefficients were not reviewed here, and the item counts should be checked against the sources.
+The full-length scales have very high internal consistency, and meta-analyses place the parent GBI among the more accurate measures for separating youth with bipolar spectrum disorders from others. The PGBI-10M kept good reliability and correlated highly with the full mania scale. Exact coefficients were not reviewed here.
 
 ## Use
 
@@ -44,6 +44,8 @@ It is used in research and clinical screening, and results cannot by themselves 
 ## Sources
 
 - Youngstrom, E. A., Findling, R. L., Danielson, C. K., & Calabrese, J. R. (2001). Discriminative validity of parent report of hypomanic and depressive symptoms on the General Behavior Inventory. *Psychological Assessment, 13*(2), 267-276.
+- Youngstrom, E. A., Frazier, T. W., Demeter, C., Calabrese, J. R., & Findling, R. L. (2008). Developing a 10-item mania scale from the Parent General Behavior Inventory for children and adolescents. *Journal of Clinical Psychiatry, 69*(5), 831-839.
+- Wikiversity. Evidence-based assessment/Instruments/General Behavior Inventory.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): دليل النجاة لاضطراب ثنائي القطب the bipolar disorder guide, p. 393.

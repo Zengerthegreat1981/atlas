@@ -25,7 +25,7 @@ Functional approaches to family therapy explain symptoms by the function they se
 
 ## Phases
 
-Program summaries describe five phases: engagement, motivation, relational assessment, behavior change and generalization. Engagement builds trust and reduces blame; motivation interrupts negative interaction patterns by reframing behavior; relational assessment identifies the interpersonal payoffs, or functions, of each member's behavior; behavior change and generalization match skills training to those functions. A typical course is 12-14 sessions over several months.
+Program summaries describe five phases, which some summaries group into three (engagement and motivation, behavior change, generalization): engagement, motivation, relational assessment, behavior change and generalization. Engagement builds trust and reduces blame; motivation interrupts negative interaction patterns by reframing behavior; relational assessment identifies the interpersonal payoffs, or functions, of each member's behavior; behavior change and generalization match skills training to those functions. A typical course is 12-14 sessions over several months.
 
 ## Evidence
 

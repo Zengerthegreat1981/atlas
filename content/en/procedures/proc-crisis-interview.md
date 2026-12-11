@@ -31,5 +31,6 @@ The first stage includes asking about suicidal thoughts, the strength of intent,
 ## Sources
 
 - Australian Institute of Professional Counsellors, "Crisis intervention in counselling, part 2," https://www.aipc.net.au/articles/crisis-intervention-in-counselling-part-2/ (page opened; it cites Roberts and Ottens, 2005).
-- Roberts, A. R. (ed.). *Crisis Intervention Handbook,* Oxford University Press (3rd ed.; named in search results; not opened).
+- Roberts, A. R. (Ed.). (2005). *Crisis Intervention Handbook: Assessment, Treatment, and Research* (3rd ed.). Oxford University Press. ISBN 978-0-19-517991-0 (details from the Wikipedia article "Crisis intervention," https://en.wikipedia.org/wiki/Crisis_intervention, page opened; the book itself not opened).
+- Roberts, A. R., & Ottens, A. J. (2005). The seven-stage crisis intervention model: A road map to goal attainment, problem solving, and crisis resolution. *Brief Treatment and Crisis Intervention,* 5, 329-339 (details from search results; not opened).
 - Source book for this term: علم النفس الاكلينيكي د. تيموثي, p. 288.

@@ -17,11 +17,11 @@ gaps: []
 
 # Music Thanatology
 
-Music thanatology is a contemplative practice with clinical applications, described by its practitioners as a sub-specialty of palliative care. Trained musicians, usually playing harp and sometimes singing, offer live "prescriptive music" to people who are dying, in order to ease physical and spiritual suffering. The field is associated with Therese Schroeder-Sheker and the Chalice of Repose Project.
+Music thanatology is a contemplative practice with clinical applications, described by its practitioners as a sub-specialty of palliative medicine. Trained musicians, usually playing harp and sometimes singing, offer live "prescriptive music" to people who are dying, in order to ease physical and spiritual suffering. The field is associated with Therese Schroeder-Sheker and the Chalice of Repose Project.
 
 ## Origins
 
-The Chalice of Repose Project says it was founded by Schroeder-Sheker in 1972; a 2002 college announcement gives the same date. Its school of music-thanatology operated in Missoula, Montana, from 1992, with hospital-based training until 2002, and later continued as a low-residency program in Oregon. Schroeder-Sheker described the field's history and approach in *Transitus: A Blessed Death in the Modern World* (St Dunstan's Press, 2000; 2nd ed. 2005, as given on the project's own pages).
+The Chalice of Repose Project says it was founded by Schroeder-Sheker in 1972; a 2002 college announcement gives the same date. Its school of music-thanatology operated in Missoula, Montana, from 1992, with hospital-based training until 2002, and later continued as a low-residency program in Oregon. Schroeder-Sheker described the field's history and approach in *Transitus: A Blessed Death in the Modern World* (St Dunstan's Press; Wikipedia gives 2001, while the project's own pages are reported to give 2000 and a 2005 second edition, so the date is unsettled).
 
 ## Core Idea
 

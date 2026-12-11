@@ -20,7 +20,8 @@ related:
 - id: "ins-rorschach", title: "The Rorschach Inkblot Test", type: "أداة قياس"
 gaps:
 - "The entry describes the general technique; the specific form in the dictionary was not confirmed."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The use of story stems with dolls across age groups and in attachment research was confirmed from the Oxford description of Kelly (2025); the MacArthur Story Stem Battery and its coding system rest on search summaries only."
+- "The reliability of particular coding systems was not checked."
 ---
 
 # Story Completion Test
@@ -29,11 +30,11 @@ A story completion test is a projective technique in which the examinee is given
 
 ## Task
 
-The examiner reads or shows an incomplete story, such as a child who breaks something and a parent who finds out, and the child tells what happens next. With children, puppets and toys may be used.
+The examiner reads or shows an incomplete story, such as a child who breaks something and a parent who finds out, and the child tells what happens next. With children, dolls, figures and other visual materials are often used, and the child may act out the ending as well as tell it.
 
 ## Use
 
-The technique is used in clinical work and in developmental research on moral reasoning, attachment and family relations. Standardized coding systems exist for some versions.
+The technique is used across the lifespan, from young children in family clinics to adolescents and adults, and in attachment research story stems are widely treated as a leading way to assess internal representations. It is also used in developmental research on moral reasoning and family relations; the MacArthur Story Stem Battery, for example, has its own narrative coding system.
 
 ## Cautions
 
@@ -41,7 +42,5 @@ Without a coding system, interpretation depends on the clinician's judgment and 
 
 ## Sources
 
-- Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
-- Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
+- Kelly, K. (Ed.). (2025). *Narrative Story Completion Methodologies: Research Approaches across the Lifespan*. Oxford University Press. https://academic.oup.com/book/60760
 - Source book for the term (Arabic-language reference): قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 104.

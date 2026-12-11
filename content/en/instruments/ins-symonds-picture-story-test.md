@@ -23,6 +23,7 @@ gaps:
 - "Publication year of Adolescent Fantasy varies between sources (1948 or 1949) and was not settled."
 - "The test name used by the opened biography differs ('picture-study test')."
 - "Reliability and norms were not found."
+- "The 1948 test date, the twenty-picture selection and its publication by the Bureau of Publications, Teachers College, came from search summaries; library catalogue pages could not be opened."
 ---
 
 # Symonds Picture-Story Test
@@ -31,7 +32,7 @@ The Symonds Picture-Story Test is a projective test for adolescents created by P
 
 ## Origin
 
-Symonds (1893-1960) was an educational psychologist at Teachers College, Columbia University. The test was produced in a series of projective instruments developed under a Columbia research council. A selection of twenty pictures was drawn from a larger set.
+Symonds (1893-1960) was an educational psychologist who taught at Teachers College, Columbia University, from 1924 until he retired in 1958, and was president of the American Educational Research Association in 1956-1957. The test was produced in a series of projective instruments developed under a Columbia research council. A selection of twenty pictures was drawn from a larger set.
 
 ## Method
 

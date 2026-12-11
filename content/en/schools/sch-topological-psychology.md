@@ -4,6 +4,7 @@ id: "SCH-13438"
 type: "مدرسة"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 title: "Topological Psychology"
 en: "Topological Psychology"
 crumb: "Psychology ← Schools ← Topological Psychology"
@@ -24,7 +25,7 @@ Topological psychology is Kurt Lewin's attempt to represent a person's psycholog
 
 ## Origins
 
-Lewin (1890-1947) received his doctorate at the University of Berlin and taught there from 1926 to 1932, and he emigrated to the United States in 1933. *Principles of Topological Psychology* (1936, translated from German by Fritz Heider) introduced the approach, following *A Dynamic Theory of Personality* (1935). Later works include *The Conceptual Representation and Measurement of Psychological Forces* (1938), *Resolving Social Conflicts* (1948) and *Field Theory in Social Science* (1951).
+Lewin (1890-1947) received his doctorate at the University of Berlin and taught there from 1926 to 1932, and he emigrated to the United States in 1933. *Principles of Topological Psychology* (1936, translated from German by Fritz Heider and Grace Heider) introduced the approach, following *A Dynamic Theory of Personality* (1935). Later works include *The Conceptual Representation and Measurement of Psychological Forces* (1938), *Resolving Social Conflicts* (1948) and *Field Theory in Social Science* (1951).
 
 ## Core Idea
 

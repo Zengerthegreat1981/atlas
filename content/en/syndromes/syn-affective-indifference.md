@@ -15,27 +15,26 @@ gaps: []
 
 # Affective Indifference
 
-Affective Indifference is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Affective indifference is not a standard diagnostic entry that I could find in the sources I opened. It is used descriptively for a marked lack of emotional response or concern. Its precise meaning in the source book is unconfirmed, and this page offers only a related definition. This is educational material, not a diagnosis.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Affective Indifference must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The Québec terminology office (OQLF) defines the related term "belle indifférence" as emotional unresponsiveness through an inability to be moved, with detachment and unconcern about events, one's own deficits, or the future, and a lack of consideration for others. It describes this as a symptom resulting from a mainly medial frontal dysfunction. The OQLF page gives no English equivalent, so equating "affective indifference" with this term is an inference, not a source statement.
 
-## Assessment context
+## Related terms
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+Search results also describe apathy, blunted affect (reduced affect display), and emotional detachment, and sources differ on whether these refer to reduced feeling or only reduced expression. I did not open a source that settles how they relate to affective indifference.
 
-## Classification and change
+## Gaps
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+No APA dictionary or classification manual entry for the exact term was found, and the book-specific usage is unconfirmed.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+A marked or sudden loss of emotional response should be assessed by a clinician, since it can have many causes.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Office québécois de la langue française. Grand dictionnaire terminologique, "belle indifférence". https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17562970/belle-indifference
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 9.
 

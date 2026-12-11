@@ -4,6 +4,7 @@ id: "SCH-13432"
 type: "مدرسة"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 title: "Statistical Learning Theory"
 en: "Statistical Learning Theory"
 crumb: "Psychology ← Schools ← Statistical Learning Theory"
@@ -22,7 +23,7 @@ Statistical learning theory, also called stimulus sampling theory, is William K.
 
 ## Origins
 
-Estes (1919-2011) published "Toward a statistical theory of learning" in *Psychological Review* in 1950. Earlier, in 1941, he and B. F. Skinner had introduced the conditioned emotional response paradigm. Follow-up work includes Estes and Suppes (1959) on the stimulus sampling model and Atkinson and Estes (1962), "Stimulus Sampling Theory." He helped found mathematical psychology as a subfield and the Journal of Mathematical Psychology (first published 1964).
+Estes (1919-2011) published "Toward a statistical theory of learning" in *Psychological Review* in 1950. Earlier, in 1941, he and B. F. Skinner had introduced the conditioned emotional response paradigm. Follow-up work includes Estes and Suppes (1959) on the stimulus sampling model and Atkinson and Estes, "Stimulus Sampling Theory" (a 1962 technical report, then a 1963 handbook chapter). He helped found mathematical psychology as a subfield and the Journal of Mathematical Psychology (first published 1964).
 
 ## Core Idea
 

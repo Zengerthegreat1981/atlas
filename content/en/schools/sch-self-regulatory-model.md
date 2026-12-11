@@ -33,7 +33,7 @@ The model is applied to chronic illness self-management, treatment adherence and
 
 ## Criticism
 
-A 2003 meta-analysis by Hagger and Orbell tested its illness-representation predictions, and a 2022 review by the same authors critiques its scope and predictive validity and proposes an extended version.
+A 2003 meta-analysis by Hagger and Orbell tested its illness-representation predictions, and a later review by the same authors (*Health Psychology Review*, online 2021) critiques its scope and predictive validity and proposes an extended version.
 
 ## Sources
 

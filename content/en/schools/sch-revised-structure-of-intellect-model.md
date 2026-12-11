@@ -22,7 +22,7 @@ The Structure of Intellect (SI) model is J. P. Guilford's theory that performanc
 
 ## Origins
 
-Guilford (1897-1987) proposed the SI theory in 1955 and presented it in *The Nature of Human Intelligence* (1967); *The Analysis of Intelligence*, with R. Hoepfner, followed in 1971. He is also credited with a 1950 address on creativity. Mary Meeker applied the model to education.
+Guilford (1897-1987) proposed the SI theory in 1955 and presented it in *The Nature of Human Intelligence* (1967); *The Analysis of Intelligence*, with R. Hoepfner, followed in 1971. He is also credited with a 1950 paper on creativity in *American Psychologist*. Mary Meeker applied the model to education.
 
 ## Core Idea
 

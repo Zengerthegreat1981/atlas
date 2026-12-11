@@ -3,6 +3,7 @@ slug: "ins-structured-interview-for-diagnosis-of-dementia-alzheimer-type"
 id: "INS-0701"
 type: "أداة قياس"
 level: "متقدم"
+quality: "unverified"
 title: "Structured Interview for the Diagnosis of Dementia of the Alzheimer Type"
 en: "Structured Interview for the Diagnosis of Dementia of the Alzheimer Type"
 crumb: "Psychiatry ← Instruments ← Structured Interview for the Diagnosis of Dementia of the Alzheimer Type"
@@ -19,7 +20,7 @@ related:
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "Current edition and licensing details were not checked."
-- "The Kockler and Heun factor study was known from a search summary only."
+- "The Kockler and Heun factor study (1999) was known from a search summary only; its abstract page could not be opened."
 ---
 
 # Structured Interview for the Diagnosis of Dementia of the Alzheimer Type
@@ -36,7 +37,7 @@ A derived score, the SIDAM score or SISCO, is intended to measure even mild cogn
 
 ## Psychometric Properties
 
-The original report describes high test-retest reliability at the diagnosis, criterion and item levels, an average administration time of about 28 minutes, and good agreement with expert diagnoses. A later study of the cognitive battery by Kockler and Heun questioned some of the syndrome scores and proposed using the empirical factor structure in a revision.
+The original report describes high test-retest reliability at the diagnosis, criterion and item levels, an average administration time of about 28 minutes, and good agreement with corresponding ICD-9 expert diagnoses. A later study of the cognitive battery by Kockler and Heun questioned some of the syndrome scores and proposed using the empirical factor structure in a revision.
 
 ## Use
 

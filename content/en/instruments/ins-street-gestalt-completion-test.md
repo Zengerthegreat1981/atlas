@@ -19,13 +19,13 @@ related:
 - id: "con-gestalt-closure", title: "Gestalt Closure", type: "مفهوم"
 - id: "ins-completion-tests", title: "Completion Tests", type: "أداة قياس"
 gaps:
-- "Details of the form come from general knowledge and were not checked against the physiological psychology source."
-- "The edition and publisher details were not confirmed."
+- "Item content, scoring and the neuropsychological use (right-hemisphere and parietal lesion research) were not confirmed from an opened source."
+- "The 1931 monograph details (author, title, publisher, series, thesis origin) were confirmed from a library catalogue record."
 ---
 
 # Street Gestalt Completion Test
 
-The Street Gestalt Completion Test is a visual closure test in which the examinee identifies pictures of familiar objects that are drawn incompletely, with parts missing or blurred. Roy Street devised it in 1931 and published it as a study of Gestalt completion at Teachers College, Columbia University.
+The Street Gestalt Completion Test is a visual closure test in which the examinee identifies pictures of familiar objects that are drawn incompletely, with parts missing or blurred. Roy F. Street (1898-1960) published it in 1931 as *A Gestalt Completion Test: A Study of a Cross Section of Intellect* (Teachers College, Columbia University), a work also issued as his Columbia PhD thesis.
 
 ## Task
 
@@ -41,6 +41,6 @@ Performance depends on familiarity with the objects and on visual acuity.
 
 ## Sources
 
-- Street, R. F. (1931). *A Gestalt Completion Test: A Study of a Cross Section of Intellect*. Teachers College Contributions to Education, No. 481. New York: Teachers College, Columbia University.
+- Street, R. F. (1931). *A Gestalt Completion Test: A Study of a Cross Section of Intellect*. Teachers College Contributions to Education, No. 481. New York: Teachers College, Columbia University. vii + 65 pp., 15 plates.
 - Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychological Assessment* (5th ed.). New York: Oxford University Press.
 - Source book for the term (Arabic-language reference): المرجع في علم النفس الفسيولوجي (2), p. 254.

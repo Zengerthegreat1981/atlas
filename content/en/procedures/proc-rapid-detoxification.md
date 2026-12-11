@@ -20,7 +20,7 @@ Rapid opioid detoxification uses anesthesia and other medications to speed withd
 
 ## Origins
 
-An encyclopedia article dates the approach to 1977, when Richard B. Resnick published early procedures using naloxone and clonidine. Norbert Loimer later reported success with opiate detoxification under general anesthesia in the 1980s, and a 1986 study by Kleber found that clonidine combined with naltrexone was a rapid, safe and effective way to stop methadone. These studies shaped the sedation-based protocols used in some clinics.
+An encyclopedia article dates the approach to 1977, when Richard B. Resnick published early procedures using naloxone and clonidine. Norbert Loimer later reported success with opiate detoxification under general anesthesia in the 1980s, and a 1986 American Journal of Psychiatry paper found that clonidine combined with naltrexone was a rapid, safe and effective way to stop methadone. These studies shaped the sedation-based protocols used in some clinics.
 
 ## Debate
 

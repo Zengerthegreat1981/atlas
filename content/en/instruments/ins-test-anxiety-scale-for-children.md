@@ -20,8 +20,8 @@ related:
 - id: "con-anxiety", title: "Anxiety", type: "مفهوم"
 - id: "con-childhood-anxiety", title: "Childhood Anxiety", type: "مفهوم"
 gaps:
-- "Item count, norms and authorship of the scale were not confirmed on an opened page."
-- "The Springer page could not be read."
+- "Item count (30 yes/no items in search summaries), norms, Dunn's factor analysis and the full author list were not confirmed on an opened page."
+- "A 1958 Child Development article titled A test anxiety scale for children appears in search summaries but was not opened."
 ---
 
 # Test Anxiety Scale for Children
@@ -43,5 +43,6 @@ The scale was used in studies relating anxiety to school performance. Modern res
 ## Sources
 
 - Sarason, S. B., Davidson, K. S., Lighthall, F. F., Waite, R. R., & Ruebush, B. K. (1960). Anxiety in Elementary School Children. Wiley.
+- The Psychologist (BPS). Examination stress and test anxiety (cites the 1960 Wiley book). https://bps.org.uk/psychologist/examination-stress-and-test-anxiety
 - Springer record for related test anxiety article. https://link.springer.com/doi/10.1007/BF00913800
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 843.

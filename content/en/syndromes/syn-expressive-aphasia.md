@@ -10,32 +10,33 @@ en: "Expressive Aphasia"
 crumb: "Psychiatry ← Syndromes ← Expressive Aphasia"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The NIDCD page does not use the term expressive aphasia; the equivalence with Broca's aphasia is the common usage but was not stated by the opened source."
+  - "The sense used in the source book (p. 1) was not available."
 ---
 
 # Expressive Aphasia
 
-Expressive Aphasia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Expressive aphasia is a language disorder in which producing speech is mainly affected while understanding is relatively better preserved. The term is commonly used for Broca's aphasia, the nonfluent type of aphasia. It is a neurological symptom pattern, not a psychiatric diagnosis. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Expressive Aphasia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The US National Institute on Deafness and Other Communication Disorders (NIDCD) divides aphasia mainly into fluent and nonfluent types, and describes Broca's aphasia as the most recognisable nonfluent type. It says the damage primarily affects the frontal lobe. People with it frequently speak in short phrases produced with great effort and often leave out small words. They usually understand language better than people with Wernicke's aphasia, though some difficulty remains. They are typically aware of their speaking problems and can become easily frustrated.
 
-## Assessment context
+## Causes
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+NIDCD names stroke as the leading cause. Aphasia can also follow brain surgery, head injury, a brain tumour or its treatment, or a brain infection, and progressive conditions such as dementia can lead to it. Primary progressive aphasia is described as a separate form linked to progressive dementias.
 
-## Classification and change
+## Assessment and treatment context
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Many people improve considerably in the first few months, even without treatment, but some aphasia often remains. NIDCD states that speech-language therapy helps at every stage of recovery, aiming to use remaining abilities, restore language where possible, and teach other ways to communicate such as gestures, pictures, and electronic devices. Training of family communication partners is described as an essential part of a strong programme.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Sudden difficulty speaking or understanding is a medical emergency, possibly a stroke, and warrants urgent assessment.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- National Institute on Deafness and Other Communication Disorders. Aphasia (page updated 16 April 2025). https://www.nidcd.nih.gov/health/aphasia
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤*, p. 1.
 

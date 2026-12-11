@@ -31,11 +31,11 @@ A matching test is a classroom test format in which the student pairs items in o
 
 ## Format
 
-Each premise is matched to one response, and the response list may contain extra items to reduce guessing. Textbooks advise that the lists be homogeneous, short and logically ordered, with clear directions about whether a response can be used more than once.
+Each premise is matched to a response. Measurement course materials advise using unequal numbers of premises and responses to reduce guessing, keeping each set to one homogeneous topic, and keeping the premise list short, usually four to seven entries and no more than ten. Responses are arranged in a logical order, such as alphabetical or chronological, and shorter responses go in the right-hand column. The directions state the basis for matching and whether a response may be used once, more than once or not at all, and the whole set should appear on one page.
 
 ## Strengths and Limits
 
-The format allows many facts to be tested quickly and is easy to score. It tends to test recall of associations and is less suited to higher-level reasoning, and badly built lists allow answers by elimination.
+The format is compact, easy to construct and objectively scored, so many facts can be tested quickly. It is restricted mostly to simple factual learning, the lists can give clues, and it is hard to find enough homogeneous material that is not trivial. Some guides suggest starting with multiple-choice items and turning to matching when a run of multiple-choice items would repeat the same form.
 
 ## Use
 
@@ -43,6 +43,7 @@ It is used in tests of school subjects and in training assessments, and often as
 
 ## Sources
 
+- Gottfredson, University of Delaware. Overheads for Unit 5, Chapter 7: Constructing objective test items, simple forms (EDUC 451 course materials).
 - Gronlund, N. E., & Waugh, C. K. (2009). *Assessment of Student Achievement* (9th ed.). Upper Saddle River, NJ: Pearson.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.

@@ -19,7 +19,7 @@ related:
 - id: "ins-scid-5", title: "Structured Clinical Interview for DSM-5", type: "أداة قياس"
 gaps:
 - "This is a category of instruments; examples beyond the SCID were not individually verified."
-- "The Diagnostic Interview Schedule was mentioned from background knowledge and not confirmed on an opened page."
+- "The Diagnostic Interview Schedule (late 1970s, scripted questions, lay interviewers, first used in the Epidemiologic Catchment Area study) was confirmed from an encyclopedia entry; the claim that diagnostic reliability was poor before explicit criteria was not checked against an opened source."
 ---
 
 # Structured Diagnostic Interviews
@@ -41,6 +41,8 @@ Interviews take time, need training and are tied to a particular edition of the 
 ## Sources
 
 - First, M. B., Spitzer, R. L., Gibbon, M., & Williams, J. B. W. (1996). Structured Clinical Interview for DSM-IV Axis I Disorders, Clinician Version (SCID-CV). American Psychiatric Press.
-- Spitzer, R. L., Williams, J. B. W., Gibbon, M., & First, M. B. (1992). The Structured Clinical Interview for DSM-III-R (SCID). I: History, rationale, and description. Archives of General Psychiatry.
+- Spitzer, R. L., Williams, J. B. W., Gibbon, M., & First, M. B. (1992). The Structured Clinical Interview for DSM-III-R (SCID). I: History, rationale, and description. *Archives of General Psychiatry, 49*(8), 624-629.
+- American Psychological Association. Structured interview. *APA Dictionary of Psychology*. https://dictionary.apa.org/structured-interview
+- Babor, T. F. Diagnostic Interview Schedule (DIS). In *Encyclopedia of Drugs, Alcohol, and Addictive Behavior* (via Encyclopedia.com).
 - NIDA Data Share. Structured Clinical Interview for DSM Disorders. https://datashare.nida.nih.gov/instrument/structured-clinical-interview-for-dsm-disorders
 - Term source in the Atlas book collection: علم النفس الاكلينيكي د. تيموثي, p. 106.

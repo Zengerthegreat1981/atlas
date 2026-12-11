@@ -38,6 +38,6 @@ The evidence on academic well-being is largely exploratory, and no study found d
 
 ## Sources
 
-- Knepp, K. A., & Knepp, M. M. (2022). Academic entitlement decreases engagement in and out of the classroom and increases classroom incivility attitudes. *Social Psychology of Education,* 25(5), 1113-1134, https://pmc.ncbi.nlm.nih.gov/articles/PMC9289648 (page opened).
-- Chowning, K., & Campbell, N. J. (2009). Development and validation of a measure of academic entitlement. *Journal of Educational Psychology,* 101, 982-997 (cited in the opened article).
+- Knepp, K. A., & Knepp, M. M. (2022). Academic entitlement decreases engagement in and out of the classroom and increases classroom incivility attitudes. *Social Psychology of Education,* 25(5), 1113-1134, DOI 10.1007/s11218-022-09716-4, https://pmc.ncbi.nlm.nih.gov/articles/PMC9289648 (full text could not be opened; bibliographic details seen in search results only).
+- Chowning, K., & Campbell, N. J. (2009). Development and validation of a measure of academic entitlement. *Journal of Educational Psychology,* 101, 982-997 (cited in the Knepp and Knepp article; not independently opened).
 - Source book for this term: الاستحقاق الاكاديمي وعلاقته بالسعادة الدراسية لدى طلبة الجام, p. 1.

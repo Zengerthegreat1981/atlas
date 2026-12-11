@@ -4,6 +4,7 @@ id: "SYN-0200"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Agitation"
 en: "Agitation"
 crumb: "Psychiatry ← Syndromes ← Agitation"
@@ -14,27 +15,30 @@ gaps: []
 
 # Agitation
 
-Agitation is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Agitation, in psychiatry usually called psychomotor agitation, is a symptom rather than a diagnosis: purposeless movement and restlessness such as pacing, toe-tapping, or rapid talking (Healthline). The page assumes this is the sense meant by the source book, which is not confirmed. This is educational material, not a diagnosis.
 
-## Meaning and scope
+## Signs
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Agitation must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+Healthline lists restlessness, fidgeting and tapping, pacing, hand-wringing, moving objects without reason, fast speech, racing or crowded thoughts, and starting and stopping tasks abruptly. In severe cases people may pick or pull at the skin until it bleeds.
 
-## Assessment context
+## Causes
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The same page names bipolar disorder as the most common cause, especially during manic or depressive episodes. Less commonly it occurs with anxiety, panic attacks, depression, post-traumatic stress disorder, and traumatic brain injury. Other conditions include Parkinson's disease, dementia, schizophrenia, and substance use or withdrawal, and certain antipsychotic medicines can contribute.
 
-## Classification and change
+## Management
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Treatment targets the underlying cause. A doctor may change a medicine if an antidepressant or anti-anxiety drug is the trigger; for mood episodes mood stabilisers or antipsychotics may be prescribed, and benzodiazepines have been studied for psychosis-related agitation. Relaxation methods, exercise, and talk therapy can help alongside medical treatment (Healthline).
+
+## Classification
+
+The APA Dictionary of Psychology entry and formal DSM or ICD wording were not found, so no classification claim is made here. The MeSH record lists restlessness and psychomotor hyperactivity among its entry terms, as seen in search results only.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+New or changing agitation should be assessed by a doctor, since it can signal a change in an underlying condition (Healthline).
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Healthline. Psychomotor agitation. https://www.healthline.com/health/psychomotor-agitation
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 9.
 

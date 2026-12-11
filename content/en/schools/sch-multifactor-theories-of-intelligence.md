@@ -26,7 +26,7 @@ Multifactor theories hold that intelligence consists of several abilities rather
 
 ## Main Models
 
-Louis Thurstone tested 56 abilities and identified seven primary mental abilities; he later acknowledged that they correlate, which allows a general factor at a second order. J. P. Guilford's structure of intellect classified abilities along three dimensions and rejected g, though its methodology has been disputed. Raymond Cattell (1971) split g into fluid and crystallized intelligence. Godfrey Thomson (1916) argued Spearman's evidence was equally consistent with no general factor. Later hierarchical models by Vernon, Cattell and Carroll place g at the top, and the Cattell-Horn-Carroll theory builds on them.
+Louis Thurstone tested 56 abilities and identified seven primary mental abilities; he later acknowledged that they correlate, which allows a general factor at a second order. J. P. Guilford's structure of intellect classified abilities along three dimensions and rejected g, though its methodology has been disputed. Raymond Cattell introduced fluid and crystallized intelligence in 1943 and developed them in later work, including his 1971 book Abilities. Godfrey Thomson (1916) argued Spearman's evidence was equally consistent with no general factor. Later hierarchical models by Vernon, Cattell and Carroll place g at the top, and the Cattell-Horn-Carroll theory builds on them.
 
 ## Criticism
 
@@ -36,6 +36,6 @@ Reanalyses of Thurstone, Gardner and Sternberg data show positive correlations a
 
 - Spearman, C. (1904). General intelligence, objectively determined and measured. *American Journal of Psychology*, 15, 201-292.
 - Thurstone, L. L. (1938). *Primary Mental Abilities*. University of Chicago Press.
-- Two-factor theory of intelligence, Wikipedia, https://en.wikipedia.org/wiki/Two-factor_theory_of_intelligence (page opened; Guilford and Cattell details come from a search summary of Britannica and other pages).
+- Two-factor theory of intelligence, Wikipedia, https://en.wikipedia.org/wiki/Two-factor_theory_of_intelligence (page opened; confirms Spearman 1904, Thomson 1916, Thurstone's 56 abilities and seven primary abilities, and reanalyses supporting g). Fluid and crystallized intelligence, Wikipedia, https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence (page opened; Cattell 1943, 1963, 1971). Guilford, Vernon and the Thurstone second-order claim were not confirmed.
 
 - Source book for this term: الأسس المعرفية للتكوين العقلي وتجهيز المعلومات (2), p. 746.

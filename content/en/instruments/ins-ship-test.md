@@ -18,17 +18,17 @@ edges: []
 related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "The test may be the Ship Destination Test associated with Guilford's reasoning research; this was not confirmed."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "That the Ship Test in the Arabic source is the Ship Destination Test of Christensen and Guilford (1955-1956) is likely but not confirmed."
+- "No manual was opened; item format, time limit, population and norms of the Ship Destination Test were not confirmed (the Buros listing gives none of these)."
 ---
 
 # Ship Test
 
-The Ship Test is listed in the Arabic textbook on psychological measurement by Safwat Farag as a test of reasoning. It may correspond to the Ship Destination Test used in reasoning research in the United States Air Force psychology program, but this link was not confirmed.
+The Ship Test is listed in the Arabic textbook on psychological measurement by Safwat Farag as a test of reasoning. It probably corresponds to the Ship Destination Test by Paul R. Christensen and J. P. Guilford (1955-1956), which the Buros Center lists as constructed to measure "general reasoning", but this link was not confirmed.
 
-## Possible Content
+## The Ship Destination Test
 
-The Ship Destination Test is described in the literature as a problem in which the examinee works out the route or destination of ships from a set of conditions, which taps logical and numerical reasoning.
+According to the Buros Center listing, the Ship Destination Test was written by Paul R. Christensen and J. P. Guilford, carries the dates 1955-1956, and was last reviewed in the Sixth Mental Measurements Yearbook. It belongs to the family of factor-referenced tests from Guilford's research on the structure of intellect, where general reasoning is one of the factors studied. As its name suggests, the task concerns working out where ships end up from given conditions; the exact item format was not confirmed from an opened source.
 
 ## Notes
 
@@ -36,7 +36,6 @@ No manual or primary description was opened, so the task, scoring and norms shou
 
 ## Sources
 
-- Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
-- Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
+- Christensen, P. R., & Guilford, J. P. (1955-1956). *Ship Destination Test*. Listing in Buros Center for Testing, Test Reviews Online: https://marketplace.unl.edu/buros/test-reviews/alphabetical-list/ship-destination-test.html
 - Safwat Farag. *Al-qiyas al-nafsi* (Psychological Measurement) (in Arabic), cited as the source book for the term.
 - Source book for the term (Arabic-language reference): ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 816.

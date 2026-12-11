@@ -33,7 +33,7 @@ Godfrey Thomson argued in 1916 that Spearman's evidence was consistent with a ge
 
 ## Sources
 
-- Spearman, C. (1904). "'General intelligence,' objectively determined and measured." *American Journal of Psychology*, 15, 201-292.
+- Spearman, C. (1904). "'General intelligence,' objectively determined and measured." *American Journal of Psychology*, 15, 201-293.
 - Spearman, C. (1927). *The Abilities of Man*. London: Macmillan.
 - Thomson, G. H. (1916). "A hierarchy without a general factor." *British Journal of Psychology*, 8, 271-281.
 - Wikipedia, "Two-factor theory of intelligence" (consulted).

@@ -20,11 +20,11 @@ The Alleged Lunatics' Friend Society was a British advocacy group, formally foun
 
 ## Founding
 
-The core group had been campaigning since about 1838. Perceval, who had been confined for psychosis in the 1830s, served as honorary secretary. The founding resolution described the society as formed for the protection of the British subject from unjust confinement.
+Its origins lie in 1838, when Richard Paternoster was discharged after a short confinement and began publicly challenging his detention; the group that gathered around him formed the core of the society. Perceval, who had been confined for psychosis in the 1830s, served as honorary secretary, and Luke James Hansard was treasurer. An 1846 pamphlet set out the society's aim as protecting the British subject from unjust confinement on grounds of mental derangement.
 
 ## Activities
 
-The society wrote to the press, lobbied members of parliament, published pamphlets and brought court cases. It took up the cases of at least seventy patients, helped expose abuses at Bethlem Hospital, and obtained a parliamentary inquiry into the lunacy laws in 1859.
+The society wrote to the press, lobbied members of parliament, published pamphlets and brought court cases. It took up the cases of at least seventy patients, helped bring about inspections of Bethlem Hospital by the Commissioners in Lunacy, whose 1852 report led to reforms, and pressed for the parliamentary committee of inquiry into the lunacy laws that was held in 1859.
 
 ## End and Legacy
 
@@ -32,7 +32,7 @@ By 1862 Perceval described the society as disorganised, and its activity appears
 
 ## Sources
 
-- Hervey, N. (1986). Advocacy or folly: The Alleged Lunatics' Friend Society, 1845-63. Medical History, 30(3), 245-275.
+- Hervey, N. (1986). Advocacy or folly: The Alleged Lunatics' Friend Society, 1845-63. Medical History, 30(3), 245-275. https://doi.org/10.1017/s0025727300045701
 - Wikipedia. Alleged Lunatics' Friend Society. https://en.wikipedia.org/wiki/Alleged_Lunatics%27_Friend_Society
-- Wise, S. (2012). Inconvenient People: Lunacy, Liberty and the Mad-Doctors in Victorian England. Counterpoint.
+- Wise, S. (2012). Inconvenient People: Lunacy, Liberty and the Mad-Doctors in Victorian England. London: The Bodley Head.
 - Term source in the Atlas book collection: الطب النفسي - توم بيرنز - توم بيرنز ؛ ترجمة حسين العبري ؛ مراجعة ش (2021), p. 119.

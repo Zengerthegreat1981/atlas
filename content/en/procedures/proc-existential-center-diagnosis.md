@@ -31,5 +31,5 @@ Existential theorists disagree about whether psychological dysfunction exists as
 ## Sources
 
 - Existential therapy. Wikipedia, https://en.wikipedia.org/wiki/Existential_therapy (page opened).
-- Yalom, I. D. (1980). *Existential Psychotherapy.* Basic Books (standard citation; not opened).
+- Yalom, I. D. (1980). *Existential Psychotherapy.* Basic Books (title, year and publisher listed on the Wikipedia existential therapy page and confirmed in a search result for the book's Wikipedia entry).
 - Source book for this term: نظريات الشخصية زياد أمين بركات مكتبة رف 404, p. 790.

@@ -4,37 +4,40 @@ id: "SYN-0218"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Delusions of Love"
 en: "Delusions of Love"
 crumb: "Psychiatry ← Syndromes ← Delusions of Love"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The date of de Clérambault's first description is reported inconsistently across sources and is not stated here."
+  - "Current DSM-5 text and treatment evidence for erotomania were not confirmed from an opened source; the context in the source book (p. 10) was not available."
 ---
 
 # Delusions of Love
 
-Delusions of Love is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Delusions of love, usually called erotomania or de Clérambault syndrome, are firmly held false beliefs that another person is in love with the individual. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Delusions of Love must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+A 1980 review (Jordan and Howe) describes erotomania as a delusion, usually in a young woman, that a man of higher social or professional standing is in love with her, around which an elaborate delusional system is built. The MSD Manual lists the erotomanic type of delusional disorder as a belief that another person is in love with the patient, who may try to make contact through calls, letters, surveillance, or stalking, which can lead to legal problems.
 
-## Assessment context
+## Course and features
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The 1980 review reports that a recurrent form may last weeks to months and be replaced by a similar delusion about another person, while a fixed form can last years. Alongside the central delusion, the authors describe delusions of persecution, grandeur, jealousy, and self-depreciation, ideas of reference, and agitated behaviour. They note that such patients may be diagnosed with paranoid disorders or paranoid schizophrenia.
 
-## Classification and change
+## Assessment and care
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The manual advises building an effective clinician-patient relationship, notes that poor insight is a major obstacle, and says antipsychotics sometimes relieve symptoms although evidence for any specific drug is limited. Hospitalization may be needed if the person is assessed as dangerous.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Fear for the safety of the person who is the object of the belief, or of the patient, warrants prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Jordan HW, Howe G. De Clerambault syndrome (erotomania): a review and case presentation. *Journal of the National Medical Association*. 1980;72(10):979-985. https://pmc.ncbi.nlm.nih.gov/articles/PMC2552541
+- Keshavan MS. Delusional Disorder. *MSD Manual Professional Edition*. https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/delusional-disorder
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 10.
 

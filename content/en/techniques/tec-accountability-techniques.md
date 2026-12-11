@@ -4,7 +4,6 @@ id: "TEC-0395"
 type: "تقنية/تدخل علاجي"
 part: "psychology"
 level: "متوسط"
-quality: "unverified"
 title: "Accountability Techniques"
 en: "Accountability Techniques"
 crumb: "Psychology ← Techniques ← Accountability Techniques"
@@ -42,6 +41,6 @@ Accountability techniques are used in individual counseling, addictions and reco
 
 ## Sources
 
-- Glasser, William (1965). *Reality Therapy: A New Approach to Psychiatry*. (Confirmed via Wikipedia, *Reality therapy*, https://en.wikipedia.org/wiki/Reality_therapy).
-- European Association for Psychotherapy (EAP). Reality Therapy | William Glasser | EAP Modality. https://www.europsyche.org/About/Modality-Representations/Psychotherapeutic-Approaches/Reality-Therapy
+- Glasser, William (1965). *Reality Therapy: A New Approach to Psychiatry*. New York: Harper & Row (catalogued 1965; https://www.kirkusreviews.com/book-reviews/harold-schmeck-2/reality-therapy/). Origin at a Veterans Administration hospital, Harrington, "three Rs" and the 2007 EAP recognition are from Wikipedia, *Reality therapy*, https://en.wikipedia.org/wiki/Reality_therapy.
+- European Association for Psychotherapy (EAP). Reality Therapy | William Glasser | EAP Modality (states the therapy was developed in the mid-sixties by Glasser; the 2007 recognition date is not on this page). https://www.europsyche.org/About/Modality-Representations/Psychotherapeutic-Approaches/Reality-Therapy
 - Term source in the Atlas book collection: المقابلة في الارشاد و العلاج النفسي, p. 507.

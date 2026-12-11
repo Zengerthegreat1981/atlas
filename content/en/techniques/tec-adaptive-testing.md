@@ -38,7 +38,7 @@ Standard CAT systems operate through five core steps:
 
 ## Applications and Limitations
 
-Adaptive testing is widely used in educational admissions, professional licensure, cognitive testing, and clinical symptom screening because it shortens test length, reduces examinee fatigue, and improves measurement accuracy across high and low ability ranges. Its main limitations are the high cost of developing and calibrating large item banks, dependence on specialized software, and restrictions on allowing examinees to skip or revise earlier items once subsequent items have been selected.
+Adaptive testing is widely used in educational admissions, professional licensure, cognitive testing, and clinical symptom screening because it shortens test length, reduces examinee fatigue, and improves measurement accuracy across high and low ability ranges. Its main limitations are the high cost of developing and calibrating large item banks, dependence on specialized software, and restrictions on allowing examinees to review earlier items, along with concerns about item exposure and security.
 
 ## Sources
 

@@ -16,7 +16,7 @@ gaps: []
 
 # Within-Group Designs
 
-A within-group design, also called a repeated-measures or within-subjects design, measures the same participants, or matched participants, under different conditions or across several time points. A familiar example is the crossover study, in which participants receive a sequence of treatments. Its alternative is the between-group design.
+A within-group design, usually called a within-subjects or repeated-measures design in the literature, measures the same participants, or matched participants, under different conditions or across several time points. A familiar example is the crossover study, in which participants receive a sequence of treatments. Its alternative is the between-subjects (between-group) design.
 
 ## Advantages
 
@@ -33,4 +33,5 @@ Counterbalancing reverses the order of conditions for different groups, so that 
 ## Sources
 
 - Repeated measures design. Wikipedia, https://en.wikipedia.org/wiki/Repeated_measures_design (page opened).
+- Within-subjects design (experimental design chapter). Statistics LibreTexts, https://stats.libretexts.org/Courses/Kansas_State_University/EDCEP_917:_Experimental_Design_(Yang)/05:_Within-Subjects_Design/5.01:_Experimental_Design (page opened).
 - Source book for this term: علم النفس الاكلينيكي د. تيموثي, p. 196.
