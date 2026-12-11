@@ -24,7 +24,7 @@ The functional model of brain function treats mental activity as the work of coo
 
 ## Core Idea
 
-Alexander Luria (1902-1977), often called the father of modern neuropsychology, summarized a three-part global theory of the working brain in *The Working Brain* (Basic Books, 1973), a companion to *Higher Cortical Functions in Man* (1962). Its three constantly co-active systems are an attentional or sensory-processing system, a mnestic-programming system, and an energetic maintenance system with cortical and limbic levels. Luria favored Anokhin's concept of functional systems, which replaces the reflex arc with a feedback loop. Search results describe the same model as three functional blocks: arousal, sensory processing and storage, and planning and control of behavior.
+Alexander Luria (1902-1977), often credited as a founder of modern neuropsychology, summarized a three-part global theory of the working brain in *The Working Brain* (Basic Books, 1973), a companion to *Higher Cortical Functions in Man* (1962). Its three constantly co-active systems are an attentional or sensory-processing system, a mnestic-programming system, and an energetic maintenance system with cortical and limbic levels. Luria favored Anokhin's concept of functional systems, which replaces the reflex arc with a feedback loop. Search results describe the same model as three functional blocks: arousal, sensory processing and storage, and planning and control of behavior.
 
 ## Use
 
