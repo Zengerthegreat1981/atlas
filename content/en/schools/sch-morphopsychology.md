@@ -33,6 +33,7 @@ An encyclopedia article classifies physiognomy as pseudoscience, since it meets 
 ## Sources
 
 - Corman, L. (1937). *Quinze lecons de morphopsychologie*.
+- Morphopsychologie (BetterHelp France), https://www.betterhelp.com/fr/conseils/cognition/morphopsychologie-le-visage-comme-miroir-de-vos-traits-de-d%C3%A9veloppement-personnel/ (page opened; popular source describing dilatation and retraction; it describes facial zones differently from the framework sentence above).
 - Physiognomy, Wikipedia, https://en.wikipedia.org/wiki/Physiognomy (page opened).
 
 - Source book for this term: معجم علم النفس ٤ (2), p. 341.

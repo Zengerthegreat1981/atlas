@@ -20,7 +20,7 @@ gaps: []
 
 # Metapsychics
 
-Metapsychics (French metapsychique) is the term coined by the physiologist Charles Richet in 1905 for the scientific study of psychic phenomena, a forerunner of parapsychology. Richet, a Nobel laureate in Physiology or Medicine (1913), also proposed metapsychologie as an alternative name, modeled on Aristotle's *Metaphysics*.
+Metapsychics (French metapsychique) is the term the physiologist Charles Richet popularized in 1905, in his presidential address to the Society for Psychical Research, for the scientific study of psychic phenomena, a forerunner of parapsychology. Richet, a Nobel laureate in Physiology or Medicine (1913), also used metapsychologie as an alternative name (the analogy with Aristotle's *Metaphysics* is unconfirmed).
 
 ## Institution
 
@@ -33,6 +33,8 @@ The field is classed as parapsychology, which mainstream science regards as lack
 ## Sources
 
 - Richet, C. (1922). *Traite de metapsychique*. Alcan.
-- Institut Metapsychique International, Wikipedia, https://en.wikipedia.org/wiki/Institut_M%C3%A9tapsychique_International (page opened; coining of the term in 1905 comes from search results).
+- Institut Metapsychique International, Wikipedia, https://en.wikipedia.org/wiki/Institut_M%C3%A9tapsychique_International (page opened; confirms founding in 1919 and the three founders named)
+- Charles Richet, Wikipedia, https://en.wikipedia.org/wiki/Charles_Richet (page opened)
+- Charles Richet, Psi Encyclopedia, https://psi-encyclopedia.spr.ac.uk/?p=160 (page opened; says Richet popularized the term in his 1905 SPR presidential address, not that he coined it then).
 
 - Source book for this term: قاموس مصطلحات علم النفس, p. 99.
