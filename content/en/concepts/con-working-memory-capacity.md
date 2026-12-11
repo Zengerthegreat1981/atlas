@@ -14,8 +14,8 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "Attribution of working memory models to specific authors and years was not confirmed."
-- "Exact capacity limits and the status of training effects were not checked."
+- "The Baddeley and Hitch 1974 model, Cowan's estimate of about four chunks, mixed training-transfer evidence and the link to intelligence were confirmed in public sources; the other textbook sources listed were not opened."
+- "The statements on anxiety and fatigue lowering measured capacity and on the source book's use of the term were not confirmed."
 ---
 
 # Working Memory Capacity
@@ -24,7 +24,7 @@ Working memory capacity is the amount of information a person can hold and manip
 
 ## Origins
 
-The concept of a limited short-term store was discussed in mid twentieth century cognitive psychology, and the idea of working memory as an active system for holding and processing information developed from the 1970s. Well-known models are associated with Alan Baddeley and colleagues, but details and dates are not confirmed in this entry.
+The concept of a limited short-term store was discussed in mid twentieth century cognitive psychology, and the idea of working memory as an active system for holding and processing information developed from the 1970s. The best-known multicomponent model was proposed by Alan Baddeley and Graham Hitch in 1974 and later extended with an episodic buffer.
 
 ## Core Idea
 

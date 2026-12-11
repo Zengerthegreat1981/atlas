@@ -13,8 +13,8 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
-- "Specific wisdom models and authors were not confirmed."
-- "Findings on psychological distancing were not checked against a source page."
+- "Wisdom models (Baltes, Sternberg, Grossmann) and the self-distancing finding (Grossmann and Kross, 2014) were confirmed from Wikipedia and search results; the source book's own model was not confirmed."
+- "The cited print texts and the Arabic source book could not be checked."
 ---
 
 # Wise Thinking

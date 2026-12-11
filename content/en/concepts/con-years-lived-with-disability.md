@@ -13,7 +13,7 @@ related:
 - id: "con-mental-health", title: "Mental Health", type: "مفهوم"
 - id: "con-disability-or-dysfunction", title: "Disability or Dysfunction", type: "مفهوم"
 gaps:
-- "Origin, formula details and current figures were not checked against a source page."
+- "The definition, the zero-to-one weight scale, the formula and the 1990 Harvard, World Bank and WHO origin of the DALY were confirmed in a public encyclopedia source; the share of mental disorders in current figures and the Institute for Health Metrics and Evaluation role were not checked."
 ---
 
 # Years Lived with Disability

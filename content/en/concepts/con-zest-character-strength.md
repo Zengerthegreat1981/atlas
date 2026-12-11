@@ -14,7 +14,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "Size of association with life satisfaction was not verified."
-- "Grouping of zest under courage is recalled from the classification and not checked against a source page."
+- "The 2004 handbook, the 24 strengths and the grouping of zest under courage were confirmed in a public source; the Authentic Happiness page was not checked, nor the claim that zest is among the strengths most linked to life satisfaction."
 ---
 
 # Zest (Character Strength)

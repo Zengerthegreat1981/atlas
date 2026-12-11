@@ -16,7 +16,8 @@ related:
 - id: "dis-adjustment-disorder-with-anxiety", title: "Adjustment Disorder with Anxiety", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The term was not traced to a particular author or study."
+- "The term was not traced to a particular author or study, and no public source for workplace phobia as a named condition was found."
+- "The ICD-11 status of burn-out was confirmed on the WHO site; the DSM-5-TR criteria and the return-to-work claim were not checked against primary texts."
 ---
 
 # Workplace Phobia

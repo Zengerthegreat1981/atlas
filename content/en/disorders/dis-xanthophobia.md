@@ -17,6 +17,7 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The coinage of the term was not traced."
+- "The Greek roots and the lack of a separate diagnosis were confirmed in a public source; the other-category placement and the related color terms (including chrysophobia) were not confirmed."
 - "The source book's evidence for the phobia was not reviewed."
 ---
 

@@ -18,6 +18,7 @@ related:
 - id: "dis-mixed-disorder-of-scholastic-skills", title: "Mixed Disorder of Scholastic Skills", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The term's exact range in the source book was not reviewed."
+- "The three dysgraphia subtypes and the placement under specific learning disorder with impairment in written expression were confirmed in a public encyclopedia source; the DSM-5-TR timing criteria and ICD-10 reference were not checked against primary texts."
 ---
 
 # Writing Disability

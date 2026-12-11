@@ -18,6 +18,7 @@ related:
 gaps:
 - "The term xenoglossophobia was not traced to a first user."
 - "The causal direction between anxiety and achievement remains debated."
+- "The 1986 citation, the scale and the link between anxiety and achievement were confirmed in public sources; the claim that anxiety is lower in writing or small groups and the MacIntyre and Gardner reference were not confirmed."
 ---
 
 # Xenoglossophobia

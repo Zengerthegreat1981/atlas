@@ -13,8 +13,9 @@ related:
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "The source book's specific measurement context (a psychometrics text) was not examined."
-- "Strength of association between warmth and therapy outcome was not checked."
+- "Warmth and competence as two main dimensions of social perception was confirmed from search results; the Big Five and 16PF treatment of warmth was not confirmed."
+- "Therapist warmth and client satisfaction was confirmed in one simulated-session study; the strength of the link to outcome in real therapy was not checked."
+- "The cited print texts and the Arabic source book (a psychometrics text) could not be checked."
 ---
 
 # Warmth

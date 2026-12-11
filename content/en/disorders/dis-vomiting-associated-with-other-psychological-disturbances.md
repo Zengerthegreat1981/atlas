@@ -16,7 +16,8 @@ related:
 - id: "dis-atypical-bulimia-nervosa", title: "Atypical Bulimia Nervosa", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-psychosomatic-gastrointestinal-disorders", title: "Psychosomatic Gastrointestinal Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact ICD-10 wording and code were not verified from a source page."
+- "ICD-10 F50.5 wording (repeated vomiting in dissociative and hypochondriacal disorders; psychogenic vomiting) was confirmed on the NHS ICD-10 class browser."
+- "Clinical picture, differential and current-classification statements, the cited print texts and the Arabic source book could not be checked."
 ---
 
 # Vomiting Associated with Other Psychological Disturbances

@@ -13,7 +13,8 @@ related:
 - id: "con-voir-dire", title: "Voir Dire", type: "مفهوم"
 - id: "con-witness-testimony-antiquity", title: "Eyewitness Testimony in Ancient Historiography: Method and Problems", type: "concept"
 gaps:
-- "Jurisdiction-specific rules were not verified."
+- "The England and Wales distinction between permitted familiarisation and prohibited coaching was seen in search results only; the Bar Council guidance pages could not be opened (fetch-blocked or unreadable)."
+- "Jurisdiction-specific rules were not verified; the cited print texts and the Arabic source book could not be checked."
 ---
 
 # Witness Preparation

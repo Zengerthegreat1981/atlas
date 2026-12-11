@@ -13,8 +13,9 @@ related:
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
+- "The game-theory sense (timing game of outlasting rivals) was confirmed on Wikipedia; the military sense was not separately checked."
 - "Introduction of the phrase into psychological case formulation is not confirmed."
-- "The term is a metaphor and has no agreed technical definition."
+- "The term is a metaphor and has no agreed technical definition; the cited print texts and the Arabic source book could not be checked."
 ---
 
 # War of Attrition

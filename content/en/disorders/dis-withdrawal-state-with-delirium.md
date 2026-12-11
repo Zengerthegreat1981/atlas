@@ -17,7 +17,8 @@ related:
 - id: "dis-sedative-hypnotic-or-anxiolytic-intoxication", title: "Sedative, Hypnotic, or Anxiolytic Intoxication", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-alcohol", title: "Mental and Behavioural Disorders due to Use of Alcohol", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Reference details were not confirmed."
+- "Alcohol delirium tremens features, timing, risk factors and treatment were confirmed on Wikipedia, and the Schuckit 2014 NEJM reference (371(22):2109-13) was confirmed from search results."
+- "The ICD-10 fourth-character wording, the DSM-5-TR and Kaplan and Sadock entries, and the Arabic source book could not be checked."
 - "Mortality figures were not included because they were not checked."
 ---
 

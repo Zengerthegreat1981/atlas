@@ -13,7 +13,7 @@ related:
 - id: "con-time", title: "Lived Time", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "Publication details were given from memory and not verified against a source page."
+- "The 1999 article, its authors and the five time perspectives were confirmed in public sources; the link to Lewin, The Time Paradox listing and the therapy details were not checked."
 - "Cross-cultural stability and therapy outcome evidence were not checked."
 ---
 
@@ -23,7 +23,7 @@ Zimbardo's time perspective theory proposes that people differ in the way they h
 
 ## Origins
 
-Zimbardo and John Boyd presented the inventory and its five-factor structure in a 1999 article in the Journal of Personality and Social Psychology. The theory built on earlier work on time orientation, including the writings of Kurt Lewin on psychological time, though the details of those links are not examined here. The date and authors of the 1999 article are given from bibliographic memory and are listed as unverified in the gaps.
+Zimbardo and John Boyd presented the inventory and its five-factor structure in a 1999 article in the Journal of Personality and Social Psychology. The theory built on earlier work on time orientation, including the writings of Kurt Lewin on psychological time, though the details of those links are not examined here.
 
 ## Core Idea
 

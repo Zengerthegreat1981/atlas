@@ -1740,3 +1740,19 @@ con-visual-motor-coordination: kept-unverified: eye-hand coordination, visual-mo
 con-visual-spatial-memory: corrected: confirmed Baddeley and Hitch 1974 working memory model, visuospatial sketchpad, spatial memory, and Corsi block-tapping test via Wikipedia; cited textbook/dictionary metadata confirmed via OpenLibrary; full print texts and Arabic source uncheckable; gaps updated
 con-visual-thinking: corrected: confirmed visual thinking concepts, Rudolf Arnheim 1969 Visual Thinking, aphantasia, and learning-styles critique via Wikipedia; cited textbook/dictionary metadata confirmed via OpenLibrary; full print texts and Arabic source uncheckable; gaps updated
 con-voir-dire: kept-unverified: voir dire etymology, jury selection challenges, and scientific jury selection evidence confirmed via Wikipedia; VandenBos 2015, Weiner & Craighead 2010, and Costanzo & Krauss Worth Publishers metadata confirmed via OpenLibrary; full print texts and Arabic source uncheckable; gaps updated
+con-working-memory-capacity: corrected: Baddeley and Hitch 1974 attribution added; Cowan/training/intelligence confirmed via Wikipedia/Britannica search; badge stays (Arabic source book)
+dis-workplace-phobia: kept-unverified: ICD-11 burn-out confirmed via WHO; term origin not found; Arabic source book
+dis-writing-disability: kept-unverified: subtypes and SLD written expression confirmed via Wikipedia Dysgraphia; Arabic source book
+dis-xanthophobia: kept-unverified: Greek roots/no separate diagnosis confirmed via BetterHelp; chrysophobia unconfirmed; Arabic source book
+dis-xenoglossophobia: kept-unverified: Horwitz 1986 citation and FLCAS confirmed via Wikipedia FLA; writing-lower claim unconfirmed; Arabic source book
+con-years-lived-with-disability: kept-unverified: formula, 0-1 scale, 1990 origin confirmed via Wikipedia DALY; Arabic source book
+con-zest-character-strength: kept-unverified: courage grouping and 2004 handbook confirmed via Wikipedia VIA-IS; Arabic source book
+con-zimbardo-time-perspective-theory: kept-unverified: 1999 JPSP article and five factors confirmed via Stanford page; fetch-blocked for Horwitz PDF only; Arabic source book
+con-voluntary-commitment: kept-unverified: voluntary admission and discharge-request rules confirmed via Florida statute 394.4625 (Mind/LPFT fetch-blocked); print texts and Arabic source uncheckable; gaps updated
+dis-vomiting-associated-with-other-psychological-disturbances: kept-unverified: ICD-10 F50.5 wording confirmed via NHS ICD-10 class browser; clinical sections, DSM/Kaplan and Arabic source uncheckable; gaps updated
+con-war-of-attrition: kept-unverified: game-theory sense confirmed via Wikipedia; metaphor use in psychology, Gottman reference and Arabic source uncheckable; gaps updated
+con-warmth: kept-unverified: warmth/competence dimensions and therapist-warmth findings confirmed via search and Frontiers study; Big Five/16PF treatment, print texts and Arabic source uncheckable; gaps updated
+con-weight-cycling: kept-unverified: yo-yo dieting definition and mixed health evidence confirmed via Wikipedia and search results (PubMed fetch-blocked); print texts and Arabic source uncheckable; gaps updated
+con-wise-thinking: kept-unverified: wisdom models, intelligence distinction, culture and Grossmann self-distancing confirmed via Wikipedia and search; print texts and Arabic source uncheckable; gaps updated
+dis-withdrawal-state-with-delirium: kept-unverified: delirium tremens features, onset, risk, treatment confirmed via Wikipedia; Schuckit 2014 NEJM 371(22):2109-13 confirmed via search (PDF unreadable); ICD-10/DSM/Kaplan and Arabic source uncheckable; gaps updated
+con-witness-preparation: kept-unverified: familiarisation vs coaching distinction seen in search results only (Bar Council PDF unreadable, SCL fetch-blocked); print texts and Arabic source uncheckable; gaps updated

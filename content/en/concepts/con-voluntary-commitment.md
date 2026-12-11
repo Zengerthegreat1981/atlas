@@ -13,8 +13,8 @@ related:
 - id: "con-mental-health-human-rights", title: "Mental Health and Human Rights", type: "مفهوم"
 - id: "con-client-welfare", title: "Client Welfare", type: "مفهوم"
 gaps:
-- "Legal criteria differ by country and were not verified."
-- "The source book's exact wording and legal setting were not checked."
+- "Legal criteria differ by country; Florida statute 394.4625 on voluntary admission and discharge requests was checked, but other jurisdictions were not."
+- "The full print texts cited and the Arabic source book (wording and legal setting) could not be checked."
 ---
 
 # Voluntary Commitment

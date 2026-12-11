@@ -13,8 +13,9 @@ related:
 - id: "con-body-acceptance", title: "Body Acceptance", type: "مفهوم"
 - id: "con-body-dysmorphic", title: "Body Dysmorphic Disorder", type: "مفهوم"
 gaps:
-- "Effect sizes and health risks were not verified and the literature is mixed."
+- "Mixed evidence on health effects was confirmed from search results and Wikipedia; effect sizes were not verified."
 - "Diagnostic status: weight cycling is not itself a diagnosis."
+- "The cited print texts and the Arabic source book could not be checked."
 ---
 
 # Weight Cycling
