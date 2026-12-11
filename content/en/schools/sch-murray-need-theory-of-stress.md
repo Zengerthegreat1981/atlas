@@ -23,7 +23,7 @@ Henry A. Murray's need-press framework, part of his system of "personology," exp
 
 ## Origins
 
-Murray (1893-1988) led research at the Harvard Psychological Clinic, where a team studied 51 male undergraduates intensively. The results were published in *Explorations in Personality* (1938). Personology was his name for the study of the whole person over time. He treated "personality" as a convenient label for describing behavior rather than a thing in itself.
+Murray (1893-1988) led research at the Harvard Psychological Clinic, where a team studied male undergraduates intensively (EBSCO gives 51 subjects over six months, while the book's own subtitle refers to fifty men of college age). The results were published in *Explorations in Personality* (1938). Personology was his name for the study of the whole person over time. He treated "personality" as a convenient label for describing behavior rather than a thing in itself.
 
 ## Core Idea
 

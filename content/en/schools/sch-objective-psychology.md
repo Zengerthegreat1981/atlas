@@ -24,7 +24,7 @@ Objective psychology is the program of studying psychological life through obser
 
 ## Origins
 
-Bekhterev (1857-1927) founded an experimental psychology laboratory at Kazan in 1886. He advocated "objective psychology" as a separate discipline in 1904, renamed it "psychoreflexology" in 1912 and "reflexology" in 1917. His chief work, *Objective Psychology*, appeared in 1907-1910. Earlier, Ivan Sechenov had sketched a reflex-based objective psychology, and Pavlov was working on conditioned reflexes in parallel.
+Bekhterev (1857-1927) founded an experimental psychology laboratory at Kazan in 1886. He named his program "objective psychology" in the 1890s, after moving to St. Petersburg, and developed it mainly in the 1900s; he renamed it "reflexology" during the 1910s, with the change complete by about 1917 (the intermediate name "psychoreflexology" and its 1912 date were not confirmed). A journal he founded in 1904, the Bulletin of Psychology, Criminal Anthropology and Hypnotism, belongs to the same period. His chief work, *Objective Psychology*, was written in 1907-1910. Earlier, Ivan Sechenov had sketched a reflex-based objective psychology, and Pavlov was working on conditioned reflexes in parallel.
 
 ## Core Idea
 
@@ -32,7 +32,7 @@ Association was replaced by measurable responses. Pavlov paired neutral stimuli 
 
 ## Influence
 
-German and French translations of Bekhterev's work appeared around 1913, and historians argue that John B. Watson's behaviorism, announced in 1913, drew on them, using shock-based techniques while adopting Pavlov's term "conditioned reflex." In the Soviet Union reflexology dominated psychology after the 1917 Revolution, but declined from the 1930s in favor of Pavlov's "higher nervous activity" and was criticized as vulgar-mechanistic.
+A French translation of Bekhterev's *La psychologie objective* appeared in 1913 (a German translation was not confirmed), and historians argue that John B. Watson's behaviorism, announced in 1913, drew on them, using shock-based techniques while adopting Pavlov's term "conditioned reflex." In the Soviet Union reflexology dominated psychology after the 1917 Revolution, but declined from the 1930s in favor of Pavlov's "higher nervous activity" and was criticized as vulgar-mechanistic.
 
 ## Criticism
 

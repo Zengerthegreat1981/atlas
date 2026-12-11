@@ -24,7 +24,7 @@ Multitheoretical psychotherapy (MTP) is an integrative model in which the therap
 
 ## Origins
 
-According to an encyclopedia entry on the topic, the model was developed between 2000 and 2008 while its author worked at the Counseling and Student Development Center of the University of Hawaii at Manoa. The full statement appeared in *Integrative Multitheoretical Psychotherapy* (Houghton Mifflin / Lahaska Press, 2008). Library records disagree on the exact imprint and date, which is why the page carries an unverified badge.
+According to an encyclopedia entry on the topic, the model was developed between 2000 and 2008 while its author worked at the Counseling and Student Development Center of the University of Hawaii at Manoa. The full statement appeared in *Integrative Multitheoretical Psychotherapy* (Houghton Mifflin / Lahaska Press, 2008). Library records disagree on the exact imprint and date: one search result gives Lahaska Press/Houghton Mifflin, c2008, while Open Library lists Houghton Mifflin with a publication date of 30 March 2007. This is why the page carries an unverified badge.
 
 ## Core Idea
 
