@@ -17,6 +17,7 @@ related:
 gaps:
 - "The sense in which the Arabic psychometrics text uses the word could not be established; its Arabic heading suggests apprehension or foreboding."
 - "The entry describes the word's general meaning and its use in phenomenology. It does not attribute the psychometric usage to any author."
+- "Confirmed from opened pages: the retention, primal impression and protention structure in Husserl, Merleau-Ponty's use of it, and Fuchs's psychopathology work on schizophrenia and depression. Not confirmed: the 1928 first publication, the Brough translation details, the Landes 2012 edition date (a Wikipedia page gives 2012 and 2013 inconsistently), and the claim about anxiety."
 ---
 
 # Protension
