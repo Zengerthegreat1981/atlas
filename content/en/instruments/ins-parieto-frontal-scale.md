@@ -31,7 +31,7 @@ The Parieto-Frontal Scale is the English rendering of an Arabic title meaning a 
 
 ## Context
 
-Neuropsychological assessment often compares tasks linked to posterior regions, such as spatial and perceptual tasks, with those linked to frontal regions, such as planning and flexibility. The textbook entry appears to refer to such a contrast, but this was not confirmed.
+Neuropsychological assessment often compares tasks linked to posterior regions, such as spatial and perceptual tasks, with those linked to frontal regions, such as planning and flexibility. Research of this kind usually compares groups of patients with anterior (frontal) and posterior lesions on the same task; for example, Emmanouel and colleagues (2016) found that patients with anterior lesions made more perseverative and sequencing errors when describing everyday activities than patients with posterior lesions. The textbook entry appears to refer to such a contrast, but this was not confirmed, and no test, index or scale under the name parieto-frontal scale was found in searches.
 
 ## Cautions
 
@@ -44,6 +44,7 @@ The textbook page should be consulted to find the scale's author and procedure.
 ## Sources
 
 - Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychological Assessment* (5th ed.). New York: Oxford University Press.
+- Emmanouel, A., Boelen, D., Mouza, E., Allain, P., Kessels, R. P. C., & Fasotti, L. (2016). Script generation and executive dysfunction in patients with anterior and posterior brain lesions. *Brain Impairment, 17*(3), 193-208.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 816.
