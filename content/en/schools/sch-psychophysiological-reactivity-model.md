@@ -40,3 +40,4 @@ Reviews describe the hypothesis as still widely used but contested. Reported eff
 - Obrist, P. A. (1981). *Cardiovascular Psychophysiology: A Perspective*. New York: Plenum Press (from search snippets; not opened).
 - Trull, T. J., & Phares, E. J. *Clinical Psychology* (Arabic edition), p. 792, source of the term per the Atlas terms manifest.
 - Reviews of the cardiovascular reactivity hypothesis surfaced by web search (Phillips, 2009; Steptoe) could not be opened.
+- Zanstra, Y. J., & Johnston, D. W. (2010). Cardiovascular reactivity in real life settings: Measurement, mechanisms and meaning. *Biological Psychology*, 86(2), 98-105 (opened; describes the reactivity hypothesis and Obrist (1981) active versus passive coping patterns).
