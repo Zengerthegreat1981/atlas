@@ -16,7 +16,8 @@ related:
 - id: "dis-harmful-use-of-psychoactive-substances", title: "Harmful Use of Psychoactive Substances", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-other-specified-anxiety-disorder", title: "Other Specified Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of implicated substances and the one-month criterion were not verified."
+- "The general one-month timing rule for substance-induced disorders was confirmed in the Merck Manual."
+- "The list of implicated substances and medications was not confirmed against DSM-5-TR text."
 ---
 
 # Substance/Medication-Induced Obsessive-Compulsive and Related Disorder

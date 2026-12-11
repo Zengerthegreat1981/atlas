@@ -14,6 +14,7 @@ related:
 - id: "con-abnormal-behavior", title: "Abnormal Behavior", type: "مفهوم"
 - id: "con-emotionally-disturbed", title: "Emotionally Disturbed", type: "مفهوم"
 gaps:
+- "Kessler et al. (2002) and Wakefield (1992) were confirmed in volume and pages; the DSM entry and the Atlas source were not checked."
 - "Typical thresholds for clinically significant distress are not fixed and are not given here."
 ---
 

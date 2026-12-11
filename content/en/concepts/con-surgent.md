@@ -14,8 +14,8 @@ related:
 - id: "con-introvert", title: "Introvert", type: "مفهوم"
 - id: "con-expressive-trait", title: "Expressive Trait", type: "مفهوم"
 gaps:
-- "The dictionary gloss describes an open or outgoing personality, which is a loose rendering of the English adjective."
-- "The entry relies on general knowledge of the surgency dimension rather than a checked definition."
+- "The Arabic dictionary gloss (p. 159) was not examined directly and is reported as a loose rendering of the English adjective."
+- "Full texts of Cattell (1950) and Rothbart and Bates (2006) were not examined directly."
 ---
 
 # Surgent

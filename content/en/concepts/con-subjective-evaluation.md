@@ -16,6 +16,7 @@ related:
 - id: "con-scientific-evaluation", title: "Scientific Evaluation", type: "مفهوم"
 gaps:
 - "The source is an educational psychology text and the term here follows common assessment usage."
+- "The Jönsson and Svingby (2007) review was confirmed from citing papers; the other references were not checked."
 - "No reliability statistics are given."
 ---
 
@@ -43,5 +44,5 @@ Common problems include the halo effect, in which a good impression in one area 
 
 - Gronlund, N. E., & Linn, R. L. (1990). Measurement and Evaluation in Teaching (6th ed.). Macmillan.
 - Brown, G., Bull, J., & Pendlebury, M. (1997). Assessing Student Learning in Higher Education. Routledge.
-- Jonsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. Educational Research Review, 2(2), 130-144.
+- Jönsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. Educational Research Review, 2(2), 130-144.
 - Term source in the Atlas book collection: علم النفس التربوي علم النفس والأهداف, p. 492.

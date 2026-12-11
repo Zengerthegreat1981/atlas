@@ -14,8 +14,8 @@ related:
 - id: "con-id", title: "Id", type: "مفهوم"
 - id: "con-compensation", title: "Compensation", type: "مفهوم"
 gaps:
-- "The term is believed to come from the personality theory of Henry Murray, as summarised in a theories-of-personality textbook, but the attribution was not checked against his own work."
-- "The page describes the idea in general terms."
+- "Murray's use of the term subsidiation (one need serving a more powerful need) was confirmed in a public summary of his system of needs, though not in his own book."
+- "The Arabic source-book page was not checked."
 ---
 
 # Subsidiation

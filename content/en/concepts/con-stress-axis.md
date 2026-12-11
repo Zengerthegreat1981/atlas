@@ -16,6 +16,7 @@ related:
 gaps:
 - "The source book may use the term for the whole stress-response system rather than only the HPA pathway"
 - "the page describes the common usage."
+- "The HPA sequence and cortisol feedback were confirmed from a public encyclopedia page and McEwen (2007) was confirmed; the Selye and Sapolsky entries were not checked."
 - "Exact hormone timings are omitted."
 ---
 

@@ -14,9 +14,9 @@ related:
 - id: "con-repression", title: "Repression and the Primary Defense Mechanisms", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "The source is a bilingual dictionary and gives only a short entry"
-- "the page expands the general meaning."
-- "The term is used in several theories with slightly different senses."
+- "The link to frustration displacement and to displacement activity in ethology was confirmed in public summaries."
+- "The Arabic dictionary entry was not checked"
+- "the term is used in several theories with slightly different senses."
 ---
 
 # Substitute Behaviour

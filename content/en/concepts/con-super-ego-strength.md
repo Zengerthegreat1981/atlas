@@ -15,9 +15,9 @@ related:
 - id: "ins-cattell-16pf", title: "Cattell's Sixteen Personality Factor Questionnaire", type: "أداة قياس"
 - id: "con-self-regarding-sentiment", title: "Self-Regarding Sentiment", type: "مفهوم"
 gaps:
-- "The source is a psychometrics text that lists the term as a personality-scale label"
-- "the particular test and scoring were not checked."
-- "The link to Cattell's system is stated as likely, not confirmed."
+- "Cattell's 16PF Factor G (rule-consciousness) and its overlap with conscientiousness were confirmed on Simply Psychology"
+- "the older name superego strength for that factor was not confirmed in a primary source."
+- "The Arabic psychometrics source page was not checked."
 ---
 
 # Super Ego Strength

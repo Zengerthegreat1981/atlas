@@ -17,6 +17,7 @@ related:
 gaps:
 - "The source book is on group therapy and may use the stage in a therapeutic setting"
 - "this page describes the general group-development meaning."
+- "Tuckman (1965) citation and the four stages were confirmed from public records; the 1977 page range and the Yalom and Leszcz edition were not checked."
 - "Whether groups always pass through the stages in order is debated."
 ---
 

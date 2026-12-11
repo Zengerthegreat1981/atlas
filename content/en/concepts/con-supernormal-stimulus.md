@@ -14,9 +14,8 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 gaps:
-- "The source book applies the idea to online pornography"
-- "applications to media and technology are debated and are described here only in general terms."
-- "Evidence for the concept in humans is mostly analogical."
+- "Applications of the concept to modern media, online pornography, and technology are debated and rest largely on analogy rather than direct experimental evidence in humans."
+- "Full texts of the cited books and the Arabic source-book citation (p. 201) were not examined directly."
 ---
 
 # Supernormal Stimulus

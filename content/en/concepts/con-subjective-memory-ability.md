@@ -17,6 +17,7 @@ related:
 gaps:
 - "The Arabic gloss and the source book's exact use were not checked"
 - "the page follows the common research term subjective memory or perceived memory ability."
+- "Jessen et al. (2014) and Herrmann (1982) were confirmed in volume and pages; the Baddeley textbook edition was not checked."
 - "Prevalence figures are omitted."
 ---
 

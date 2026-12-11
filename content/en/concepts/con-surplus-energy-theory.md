@@ -15,8 +15,8 @@ related:
 - id: "con-games-with-rules", title: "Games With Rules", type: "مفهوم"
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 gaps:
-- "Credit is usually shared between Friedrich Schiller and Herbert Spencer, and the exact contribution of each was not checked here."
-- "Evidence summaries are general."
+- "Full texts of Schiller (1795), Spencer (1855 and later editions), Millar (1968), and the Arabic dictionary entry (p. 507) were not examined directly."
+- "Individual primary-text contributions of Schiller and Spencer and empirical evidence summaries are general."
 ---
 
 # Surplus Energy Theory

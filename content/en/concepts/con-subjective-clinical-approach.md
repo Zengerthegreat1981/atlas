@@ -14,8 +14,8 @@ related:
 - id: "con-objective-tests", title: "Objective Tests", type: "مفهوم"
 - id: "con-ideographic-approach", title: "Ideographic Approach", type: "مفهوم"
 gaps:
-- "The source treats the subjective and clinical approach as one label for a family of methods"
-- "its precise scope was not checked."
+- "The Grove et al. (2000) meta-analysis and the Meehl (1954) clinical versus statistical debate were confirmed from public summaries"
+- "The scope of the label and the Arabic source-book page were not checked."
 - "Reliability figures are not given."
 ---
 

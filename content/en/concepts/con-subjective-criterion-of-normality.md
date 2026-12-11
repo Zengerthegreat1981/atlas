@@ -17,6 +17,7 @@ related:
 gaps:
 - "Names for the criteria differ between Arabic and English textbooks."
 - "The source is a counselling book and may apply the criterion to ordinary people rather than patients"
+- "Jahoda (1958) was confirmed as published by Basic Books; the Rosenhan and Seligman edition and DSM entry were not checked."
 - "this page gives the general meaning."
 ---
 

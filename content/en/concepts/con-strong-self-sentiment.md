@@ -16,6 +16,7 @@ related:
 gaps:
 - "The term appears in a psychometrics textbook as a personality-scale label"
 - "the exact scale and scoring were not checked."
+- "The 16PF factor Q3 (perfectionism) lists self-sentimental among its high-end descriptors, per public pages; the Cattell 1950, McDougall 1908 and 1970 handbook entries were not checked."
 - "Cattell's sentiment theory is summarised in general terms only."
 ---
 

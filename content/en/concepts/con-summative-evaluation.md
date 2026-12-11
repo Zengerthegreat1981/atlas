@@ -14,8 +14,9 @@ related:
 - id: "con-objective-evaluation", title: "Objective Evaluation", type: "مفهوم"
 - id: "con-achievement-quotient", title: "Achievement Quotient", type: "مفهوم"
 gaps:
-- "Terminology differs slightly between curriculum evaluation and classroom assessment"
-- "the page follows the classroom meaning."
+- "Scriven's 1967 origin of the formative and summative terms and Bloom's later classroom use were confirmed in public summaries."
+- "Terminology differs between curriculum evaluation and classroom assessment"
+- "the Arabic source-book page was not checked."
 ---
 
 # Summative Evaluation

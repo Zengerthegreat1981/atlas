@@ -16,7 +16,7 @@ related:
 - id: "dis-delirium-superimposed-on-dementia", title: "Delirium Superimposed on Dementia", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The ICD-10 category wording was not verified from a source page."
-- "Reference details were not confirmed."
+- "The O'Brien and Thomas (2015) Lancet review was confirmed in volume, pages and subject, but author names were not seen; other references and clinical details were not confirmed."
 ---
 
 # Subcortical Vascular Dementia

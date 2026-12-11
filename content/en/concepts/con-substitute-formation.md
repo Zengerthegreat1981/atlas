@@ -15,8 +15,8 @@ related:
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 - id: "con-compensation", title: "Compensation", type: "مفهوم"
 gaps:
-- "Freud's own German term and its translations vary, and the dictionary used as a source gives a short Arabic gloss."
-- "Details of how the term is used in later schools are summarised only briefly."
+- "Freud's 1915 Repression essay and the idea of a return of the repressed were confirmed in a public dictionary summary, but the German terms and translations were not fully checked."
+- "The Arabic dictionary entry was not checked."
 ---
 
 # Substitute Formation

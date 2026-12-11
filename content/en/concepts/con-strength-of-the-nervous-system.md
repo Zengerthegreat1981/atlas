@@ -15,6 +15,7 @@ related:
 - id: "con-temperament-risk", title: "Temperament & Risk Factors", type: "مفهوم"
 gaps:
 - "Later authors modified the original Pavlovian properties, and the exact definitions differ between schools."
+- "The Strelau and Zawadzki (1995) paper exists in European Journal of Personality, vol. 9; its page range was not confirmed, and the Pavlov, Teplov and Nebylitsyn details were not checked against a source."
 - "Neurophysiological correlates are described only in general terms."
 ---
 
@@ -42,5 +43,5 @@ Western researchers have often found the original typology difficult to test, an
 
 - Pavlov, I. P. (1927). Conditioned Reflexes. Oxford University Press.
 - Strelau, J. (1998). Temperament: A Psychological Perspective. Plenum Press.
-- Strelau, J., & Zawadzki, B. (1995). The Formal Characteristics of Behaviour: Temperament Inventory. European Journal of Personality, 9(3), 207-229.
+- Strelau, J., & Zawadzki, B. (1995). The Formal Characteristics of Behaviour-Temperament Inventory (FCB-TI): Validity studies. European Journal of Personality, 9(3), 207-229.
 - Term source in the Atlas book collection: موسوعة علم النفس التأهيلى ( المنطلقات النظرية) (2), p. 114.

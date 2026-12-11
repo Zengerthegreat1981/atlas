@@ -15,8 +15,8 @@ related:
 - id: "con-standard-deviation", title: "Standard Deviation", type: "مفهوم"
 - id: "con-moron", title: "Moron", type: "مفهوم"
 gaps:
-- "Older uses of the word covered intellectual disability, and current practice has replaced it with other terms."
-- "The source is a psychometrics text, and its exact cut-offs were not checked."
+- "The British Mental Health Act 1959 definitions of subnormality and severe subnormality were confirmed on legislation.gov.uk."
+- "The Arabic psychometrics source page and its exact cut-offs were not checked."
 ---
 
 # Subnormality

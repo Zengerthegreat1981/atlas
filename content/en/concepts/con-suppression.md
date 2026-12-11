@@ -15,7 +15,8 @@ related:
 - id: "con-repressive-coping-style", title: "Repressive Coping Style", type: "مفهوم"
 - id: "con-expressive-suppression", title: "Expressive Suppression", type: "مفهوم"
 gaps:
-- "Researchers use the word in several senses (defence mechanism, emotion regulation strategy, thought suppression), and the source dictionary entry was not checked for which it intends."
+- "Researchers use the word in several senses (defence mechanism, emotion regulation strategy, thought suppression), and the Arabic dictionary entry (p. 159) was not examined to check which sense it intends."
+- "Full texts of the cited works were not examined directly."
 ---
 
 # Suppression

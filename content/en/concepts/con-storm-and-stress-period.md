@@ -15,7 +15,7 @@ related:
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 gaps:
 - "Exact ages and the degree of turmoil differ between sources and cultures."
-- "The origin is commonly linked to a German literary movement and to early adolescent psychology, but the details were not checked here."
+- "Hall (1904) and Arnett (1999) citations were confirmed from public records; the claims on psychoanalytic writers and the Steinberg textbook were not checked."
 ---
 
 # Storm-And-Stress Period

@@ -13,7 +13,9 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 gaps:
-- "Typical ages of disappearance are approximate and differ across sources."
+- "Onset near birth and its link to the rooting reflex were confirmed on Wikipedia"
+- "brainstem control and typical ages of disappearance were not confirmed and differ across sources."
+- "The Arabic source-book page was not checked."
 ---
 
 # Sucking Reflex

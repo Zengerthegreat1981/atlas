@@ -16,7 +16,7 @@ related:
 - id: "con-attention-lapses-schizophrenia", title: "Attention Lapses", type: "مفهوم"
 gaps:
 - "Later models of executive function have modified the original proposal, and the page covers only the core idea."
-- "The source book is popular science and the term may be used loosely there."
+- "Full texts of the cited works and the Arabic source-book citation (p. 199) were not examined directly; the source book is popular science and may use the term loosely."
 ---
 
 # Supervisory Attention
@@ -25,7 +25,7 @@ Supervisory attention refers to a high-level control process that oversees routi
 
 ## Origins
 
-In the mid-1980s Norman and Shallice proposed that behaviour is usually run by well-learned schemas that are triggered by cues and compete with each other through a process of contention scheduling. They added a supervisory system that can modulate this process when the situation requires planning, problem solving, correcting errors or overcoming a strong habit. Their model was influenced by observations of patients with frontal lobe damage.
+In 1980, and more widely in their 1986 chapter, Norman and Shallice proposed that behaviour is usually run by well-learned schemas that are triggered by cues and compete with each other through a process of contention scheduling. They added a supervisory system that can modulate this process when the situation requires planning, problem solving, correcting errors or overcoming a strong habit. Their model was influenced by observations of patients with frontal lobe damage.
 
 ## Core Idea
 
@@ -43,5 +43,5 @@ The model is high-level and the supervisory system itself is sometimes criticise
 
 - Norman, D. A., & Shallice, T. (1986). Attention to action: Willed and automatic control of behavior. In R. J. Davidson, G. E. Schwartz, & D. Shapiro (Eds.), Consciousness and Self-Regulation (Vol. 4, pp. 1-18). Plenum Press.
 - Shallice, T. (1988). From Neuropsychology to Mental Structure. Cambridge University Press.
-- Miyake, A., Friedman, N. P., Emerson, M. J., et al. (2000). The unity and diversity of executive functions and their contributions to complex frontal lobe tasks. Cognitive Psychology, 41(1), 49-100.
+- Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., Howerter, A., & Wager, T. D. (2000). The unity and diversity of executive functions and their contributions to complex "Frontal Lobe" tasks: A latent variable analysis. Cognitive Psychology, 41(1), 49-100.
 - Term source in the Atlas book collection: عقل منفتح على العالم - ستيفن جونسون, p. 199.

@@ -15,7 +15,7 @@ related:
 - id: "ins-cattell-16pf", title: "Cattell's Sixteen Personality Factor Questionnaire", type: "أداة قياس"
 - id: "con-expressive-trait", title: "Expressive Trait", type: "مفهوم"
 gaps:
-- "The source book is a psychometrics text, and the specific scale or test it refers to was not checked."
+- "Full texts of the cited works and the Arabic psychometrics source book (p. 843) were not examined directly, so the specific scale or test it refers to was not checked."
 - "The Arabic gloss is a loose rendering of the English term."
 ---
 

@@ -16,8 +16,9 @@ related:
 - id: "dis-somatic-obsession", title: "Somatic Obsession", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-disposophobia", title: "Disposophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The origin of the word symmetromania was not traced."
-- "Claims about onset and sex differences vary between studies and were not specified."
+- "The exact coinage and etymological history of the word symmetromania were not traced beyond dictionary glosses, and the Arabic dictionary entry (p. 508) was not examined directly."
+- "Claims about onset and sex differences vary between studies and are summarized only generally."
+- "Full texts of the cited psychiatric textbooks and manuals were not examined directly."
 ---
 
 # Symmetromania

@@ -14,7 +14,7 @@ related:
 - id: "con-evolutionary-ethics", title: "Evolutionary Ethics", type: "مفهوم"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
-- "The source is a textbook on evolutionary psychology, and the page gives a general account of selection for survival rather than the book's specific section."
+- "Full texts of the cited works and the Arabic source-book section (pp. 869-881) were not examined directly, so the page gives a general account of selection for survival."
 - "Examples of adaptations are illustrative and contested in places."
 ---
 

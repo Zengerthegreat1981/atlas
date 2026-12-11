@@ -14,8 +14,9 @@ related:
 - id: "con-adaptation", title: "Adaptation", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
-- "Ages at which the response fades are approximate and differ among sources."
+- "Ages at which the response fades are approximate (typically around 4-6 months) and differ slightly among sources."
 - "Safety guidance is general and should not replace paediatric advice."
+- "Full texts of McGraw (1939), Santrock (2017), Berk (2013), and the Arabic source book (p. 101) were not examined directly."
 ---
 
 # Swimming Reflex
@@ -40,7 +41,7 @@ Researchers point out that the reflex is not an effective survival mechanism for
 
 ## Sources
 
-- McGraw, M. B. (1939). Swimming behavior of the human infant. Journal of Pediatrics, 15(4), 485-490.
-- Santrock, J. W. (2018). Life-Span Development (16th ed.). McGraw-Hill Education.
+- McGraw, M. B. (1939). Swimming behavior of the human infant. The Journal of Pediatrics, 15(4), 485-490.
+- Santrock, J. W. (2017). Life-Span Development (16th ed.). McGraw-Hill Education.
 - Berk, L. E. (2013). Child Development (9th ed.). Pearson.
 - Term source in the Atlas book collection: مكتبة نور المعاني مصطلحات في علم النفس (2), p. 101.

@@ -15,8 +15,8 @@ related:
 - id: "con-inferiority-complex", title: "Inferiority Complex", type: "مفهوم"
 - id: "con-compensation", title: "Compensation", type: "مفهوم"
 gaps:
-- "Adler's concept is sometimes translated as superiority complex"
-- "the exact wording of the source dictionary entry was not checked."
+- "Adler's striving for superiority, inferiority feeling, compensation and split from Freud were confirmed on Wikipedia"
+- "the exact wording of the Arabic dictionary entry was not checked."
 ---
 
 # Superiority Feeling

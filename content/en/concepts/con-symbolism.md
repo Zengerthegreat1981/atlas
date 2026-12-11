@@ -16,7 +16,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "The source is a dictionary entry, and the page covers the main psychological senses of the word rather than that single entry."
+- "Full texts of the cited works and the Arabic dictionary entry (p. 160) were not examined directly, so the page covers the main psychological senses of symbolism rather than that single entry."
 - "Interpretations of particular symbols are contested and are not listed."
 ---
 
