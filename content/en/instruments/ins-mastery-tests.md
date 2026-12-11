@@ -27,11 +27,11 @@ gaps:
 
 # Mastery Tests
 
-Mastery tests, in the plural form used in an Arabic text on weighting methods, are criterion-referenced tests that classify learners as having or not having mastered stated objectives. The concept comes from mastery learning and from work on criterion-referenced measurement in the 1960s and 1970s. This entry covers the category in general and is paired with the singular entry.
+Mastery tests, in the plural form used in an Arabic text on weighting methods, are criterion-referenced tests that classify learners as having or not having mastered stated objectives. The concept comes from mastery learning, which Benjamin Bloom set out in a 1968 paper, and from work on criterion-referenced measurement in the 1960s and 1970s, including W. James Popham's book on the subject. This entry covers the category in general and is paired with the singular entry.
 
 ## Construction
 
-Items are written to cover specific objectives, and a cut-off score is chosen to separate masters from non-masters. Methods for setting cut-offs include expert judgment about how a minimally competent person would perform, and these methods are discussed in measurement textbooks.
+Items are written to cover specific objectives, and a cut-off score, a fixed point on the score scale, is chosen to separate masters from non-masters. Methods for setting cut-offs include expert judgment about how a minimally competent person would perform, and these methods are discussed in measurement textbooks.
 
 ## Psychometric Issues
 
