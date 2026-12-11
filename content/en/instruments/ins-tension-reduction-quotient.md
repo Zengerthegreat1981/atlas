@@ -19,7 +19,7 @@ related:
 - id: "dis-alcohol-use-disorder", title: "Alcohol Use Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "No instrument with this exact name was found."
-- "Page range of the 1993 article is from background knowledge."
+- "Whether the Arabic source meant a ratio score such as the discomfort-relief quotient used to measure tension in written material was not established."
 ---
 
 # Tension Reduction Quotient
@@ -32,7 +32,7 @@ The tension-reduction hypothesis proposes that people drink because alcohol lowe
 
 ## Closest Measure
 
-The Comprehensive Effects of Alcohol Questionnaire (CEOA), developed by Fromme, Stroot and Kaplan (1993), has 38 items, and its tension-reduction subscale had reliability of about .80 in one study that used it.
+The Comprehensive Effects of Alcohol Questionnaire (CEOA), developed by Fromme, Stroot and Kaplan (1993), has 38 items rated on a four-point scale across seven primary scales, including a three-item tension-reduction scale. The tension-reduction subscale had reliability of .80 in a 2018 study by Lac and Donaldson that used it.
 
 ## Caution
 

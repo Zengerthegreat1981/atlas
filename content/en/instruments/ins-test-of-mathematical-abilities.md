@@ -3,7 +3,6 @@ slug: "ins-test-of-mathematical-abilities"
 id: "INS-0713"
 type: "أداة قياس"
 level: "متوسط"
-quality: "unverified"
 title: "Test of Mathematical Abilities"
 en: "Test of Mathematical Abilities"
 crumb: "Psychology ← Instruments ← Test of Mathematical Abilities"
@@ -12,15 +11,14 @@ active_end: "مستمر"
 part: "psychology"
 items_count: "Not confirmed"
 target_population: "Students aged 8-0 to 18-11"
-reliability: "Not retrieved"
-validity_note: "Not reviewed here"
+reliability: "Content, time and scorer coefficients described as consistently high (publisher); figures not retrieved"
+validity_note: "Publisher reports content, criterion, construct, ROC and bias studies"
 psychometric_standing: "established"
 edges: []
 related:
 - id: "dis-qualitative-dyscalculia", title: "Qualitative Dyscalculia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Reliability and validity figures were not retrieved."
-- "A search listing dated the edition 2012; the publisher page says 2013."
+- "Numerical reliability and validity coefficients were not retrieved."
 ---
 
 # Test of Mathematical Abilities
@@ -29,15 +27,15 @@ The Test of Mathematical Abilities (TOMA) is a norm-referenced test that identif
 
 ## Structure
 
-Four core subtests, Mathematical Symbols and Concepts, Computation, Mathematics in Everyday Life and Word Problems, combine into a Mathematical Ability Index. A supplemental subtest, Attitude Toward Math, records students' attitudes and self-perceptions.
+Four core subtests, Mathematical Symbols and Concepts, Computation, Mathematics in Everyday Life and Word Problems, combine into a Mathematical Ability Index. A supplemental subtest, Attitude Toward Math, asks students to mark one of four response options for each statement. Compared with the second edition, Mathematics in Everyday Life replaced General Information and Mathematical Symbols and Concepts replaced Vocabulary.
 
 ## Psychometric Properties
 
-The 2013 edition was normed on 1,456 students from 21 states, drawn to represent the 2011 school-age population of the United States. Detailed reliability figures were not retrieved.
+The 2013 edition was normed on 1,456 students from 21 states, drawn to represent the 2011 school-age population of the United States. The publisher describes content, time and scorer reliability coefficients as consistently high and reports validity evidence including sensitivity, specificity and bias studies, but numerical figures were not retrieved.
 
 ## Use
 
-It identifies students well behind peers in mathematics and can be given individually or to groups, in about one to one and a half hours according to a search summary.
+It identifies students who are significantly behind their peers in mathematics and grades the size of the difficulty. It can be given individually or to groups and takes 60 to 90 minutes. Scores include the index, subtest scaled scores, percentile ranks and age and grade equivalents.
 
 ## Sources
 
