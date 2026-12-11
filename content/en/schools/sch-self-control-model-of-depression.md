@@ -21,7 +21,7 @@ gaps: []
 
 # Self-Control Model of Depression
 
-The self-control model of depression, proposed by Lynn Rehm in 1977, explains depression as a set of deficits in three self-control processes: self-monitoring, self-evaluation and self-reinforcement. It underlies self-control therapy, a group-delivered behavioral treatment developed with Carilyn Fuchs. It matters as an early behavioral and cognitive account of depression that preceded and informed later cognitive-behavioral treatment.
+The self-control model of depression, proposed by Lynn Rehm in 1977, explains depression as a set of deficits in three self-control processes: self-monitoring, self-evaluation and self-reinforcement. It underlies self-control therapy, a group-delivered behavioral treatment developed with Carilyn Fuchs. It matters as an early behavioral account of depression, adapted from Kanfer's self-control model.
 
 ## Origins
 
