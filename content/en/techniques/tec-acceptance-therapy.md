@@ -17,10 +17,13 @@ related:
 - id: "tec-acceptance-strategies", title: "Acceptance Strategies", type: "تقنية/تدخل علاجي"
 - id: "tec-mindfulness-practice", title: "Mindfulness-Based Approaches", type: "تقنية/تدخل علاجي"
 gaps:
+- "The term 'acceptance therapy' is not standard; no source found defines it as a named therapy, so the page treats it as a label for ACT or for therapist acceptance in person-centered work. The APA acceptance entry (updated 2023) confirms the therapist-attitude sense only."
 - "No standalone 'Acceptance Therapy' entry exists at dictionary.apa.org/acceptance-therapy; the Arabic dictionary entry in Zahran (p. 532) was not opened directly."
 ---
 
 # Acceptance Therapy
+
+"Acceptance therapy" is not a standard, separately defined therapy in the sources checked (APA Dictionary has entries for acceptance and for acceptance and commitment therapy, but none for this phrase); it is best read as an Arabic-dictionary label or a shorthand, and its origin is unconfirmed.
 
 Acceptance therapy is a clinical designation that refers in contemporary psychiatry and psychotherapy primarily to Acceptance and Commitment Therapy (ACT), and in broader or earlier psychotherapeutic usage to approaches centered on therapist acceptance and nonjudgmental client self-acceptance. Rather than focusing solely on eliminating or disputing symptoms, acceptance-based therapies teach patients to relate openly to distressing thoughts, feelings, and bodily sensations while pursuing valued action and adaptive functioning.
 

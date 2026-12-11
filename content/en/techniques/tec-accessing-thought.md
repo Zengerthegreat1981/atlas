@@ -17,6 +17,7 @@ related:
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
 - id: "con-cognitive-distortion", title: "Cognitive Distortions", type: "مفهوم"
 gaps:
+- "The cogbtherapy.com page was not opened; 'accessing thought' is the book's label, with eliciting automatic thoughts being the standard term."
 - "The Arabic source book فنيات العلاج السلوكي المعرفي (1) (p. 3) was not opened directly; clinical usage is corroborated via APA Dictionary ('automatic thoughts') and CBT thought-record guides."
 ---
 
@@ -26,7 +27,7 @@ Accessing thought—more commonly referred to in clinical manuals as identifying
 
 ## Theoretical Basis
 
-According to the American Psychological Association's *APA Dictionary of Psychology*, automatic thoughts are instantaneous, habitual, and nonconscious cognitions that influence a person's mood and actions. Helping clients become aware of the presence and impact of negative automatic thoughts, and then testing their validity, is a central task of cognitive therapy as formulated by Aaron T. Beck in the late 1960s and 1970s. Because automatic thoughts often feel self-evident and believable in the moment, making them explicit is a prerequisite for cognitive restructuring and behavioral testing.
+According to the American Psychological Association's *APA Dictionary of Psychology*, automatic thoughts are instantaneous, habitual, and nonconscious cognitions that influence a person's mood and actions. Helping clients become aware of the presence and impact of negative automatic thoughts, and then testing their validity, is a central task of cognitive therapy as developed by Aaron T. Beck, who began identifying automatic thoughts in the late 1950s and first published his methodology in 1967 (treatment manual 1979), according to Wikipedia. Because automatic thoughts often feel self-evident and believable in the moment, making them explicit is a prerequisite for cognitive restructuring and behavioral testing.
 
 ## Core Methods
 
@@ -45,4 +46,5 @@ Eliciting automatic thoughts is standard across cognitive behavioral protocols f
 - American Psychological Association. Automatic thoughts. *APA Dictionary of Psychology*. https://dictionary.apa.org/automatic-thoughts
 - Psychology Tools. How To Use CBT Thought Records. https://www.psychologytools.com/self-help/thought-records
 - Cognitive Behavioral Therapy Los Angeles. Automatic Negative Thoughts & the CBT Thought Record. https://cogbtherapy.com/cbt-and-automatic-thoughts
+- Wikipedia. Cognitive behavioral therapy (history of Beck's cognitive therapy). https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy
 - Term source in the Atlas book collection: فنيات العلاج السلوكي المعرفي (1), p. 3.

@@ -16,12 +16,13 @@ related:
 - id: "tec-outcome-measurement", title: "Outcome Measurement and Evaluation", type: "تقنية/تدخل علاجي"
 - id: "tec-accessing-thought", title: "Accessing Thought", type: "تقنية/تدخل علاجي"
 gaps:
+- "Space to Breathe Therapy does not say who created the ACE log or call it behavioral activation; its origin is unconfirmed and the behavioral-activation framing is the page's inference."
 - "The GetSelfHelp PDF worksheets and the Arabic mini self-help course (p. 22) were not opened directly; details are confirmed from an opened HTML clinical support-hub guide."
 ---
 
 # ACE Activity Log
 
-The ACE Activity Log is a structured self-monitoring and behavioral activation worksheet used in cognitive behavioral therapy (CBT) to help clients track daily routines and notice small sources of Achievement, Closeness, and Enjoyment (ACE). Designed particularly for periods of depression, low motivation, burnout, or emotional distress, it counters the tendency of low mood to narrow attention onto failures and unfinished tasks while helping clients rebuild balanced daily reinforcement.
+The ACE Activity Log is a structured self-monitoring worksheet, presented in self-help material as a CBT-style tool (similar in spirit to activity monitoring in behavioral activation, though the source does not use that term), to help clients track daily routines and notice small sources of Achievement, Closeness, and Enjoyment (ACE). Designed particularly for periods of depression, low motivation, burnout, or emotional distress, it counters the tendency of low mood to narrow attention onto failures and unfinished tasks while helping clients rebuild balanced daily reinforcement.
 
 ## Structure of the Log
 
@@ -37,7 +38,7 @@ Clients record their daily activities across time blocks alongside brief notes o
 
 ## Clinical Role and Limits
 
-The ACE Activity Log functions as an accessible behavioral activation tool in primary care, guided self-help, and outpatient CBT for depression and stress-related exhaustion. When perfectionistic clients treat the 0–10 ratings as a performance test, logging can unintentionally feel burdensome; clinicians therefore frame the worksheet as a gentle observation aid rather than an obligation.
+The ACE Activity Log is offered as an accessible self-help worksheet for low mood and emotional distress; its use in primary care or outpatient CBT is not documented in the source opened. When perfectionistic clients treat the 0–10 ratings as a performance test, logging can unintentionally feel burdensome; clinicians therefore frame the worksheet as a gentle observation aid rather than an obligation.
 
 ## Sources
 
