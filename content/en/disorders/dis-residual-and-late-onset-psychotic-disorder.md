@@ -15,17 +15,17 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-persistent-delusional-disorder", title: "Persistent Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 definition of this category, including which conditions it covers, was not verified."
+- "The Arabic source-book citation could not be checked from a public source in this review."
 - "Its mapping to current manuals was described only generally."
 ---
 
 # Residual and Late-Onset Psychotic Disorder
 
-Residual and late-onset psychotic disorder is a residual category of the ICD-10 chapter on substance-related disorders. It is used for psychotic or other mental conditions caused by alcohol or drug use that persist beyond the period when the substance has direct effects. The label groups conditions such as flashbacks, personality or behavior change, and persisting cognitive impairment or dementia attributed to substance use. The Arabic source lists it among the codes of an ICD-10-based textbook.
+Residual and late-onset psychotic disorder is an ICD-10 category within F10–F19, disorders due to psychoactive substance use. It covers alcohol- or substance-induced changes in cognition, affect, personality, or behavior that persist beyond the period when a direct substance effect would reasonably be expected. The category includes flashbacks, personality or behavior disorder, residual affective disorder, dementia, other persisting cognitive impairment, and late-onset psychotic disorder. The Arabic source lists it among the codes of an ICD-10-based textbook.
 
 ## Purpose of the Category
 
-Many substance-related conditions are acute, such as intoxication or withdrawal. Others persist for longer, and the manual provided a group for these. Residual disorders are those where symptoms continue after the direct effects have worn off, and late-onset ones are those that first appear well after the use of the substance. Distinguishing a persisting effect from an independent disorder is a recurrent issue.
+Many substance-related conditions are acute, such as intoxication or withdrawal. Others persist for longer, and the manual provided a group for these. Residual disorders are those where symptoms continue after the direct effects have worn off. ICD-10 reserves the late-onset psychotic subtype for a psychotic disorder beginning more than two weeks but not more than six weeks after substance use. Distinguishing a persisting effect from an independent disorder is a recurrent issue.
 
 ## Conditions Covered
 
@@ -33,7 +33,7 @@ Examples given in standard discussions include flashbacks, in which perceptual e
 
 ## Assessment
 
-Clinicians reconstruct the timeline of substance use and symptoms, check for sustained abstinence and consider medical, neurological and independent psychiatric explanations. Long-term follow-up can show whether symptoms persist when the substance is no longer used, which supports a primary psychotic disorder.
+Clinicians reconstruct the timeline of substance use and symptoms and consider medical, neurological, withdrawal-related, and independent psychiatric explanations. ICD-10 requires evidence that a late-onset presentation is attributable to a residual substance effect, and it advises considering a pre-existing disorder that re-emerges as substance effects fade.
 
 ## Current Classification
 

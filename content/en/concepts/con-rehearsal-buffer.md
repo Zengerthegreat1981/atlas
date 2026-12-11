@@ -13,8 +13,8 @@ related:
 - id: "con-rehearsal", title: "Rehearsal", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "The Arabic text's wording and page content were not checked."
-- "No source page was opened for this entry."
+- "The rehearsal buffer in the 1968 Atkinson and Shiffrin model and the Baddeley and Hitch (1974) citation were confirmed from public pages; the neuropsychological criticism claim was not opened."
+- "The Arabic text's wording and page could not be checked."
 ---
 
 # Rehearsal Buffer

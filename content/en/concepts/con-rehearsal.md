@@ -14,8 +14,8 @@ related:
 - id: "con-learning-theories", title: "Learning Theories", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "How the Arabic text frames the concept was not checked."
-- "No source page was opened for this entry."
+- "The Atkinson and Shiffrin (1968), Craik and Lockhart (1972) and Baddeley and Hitch (1974) citations and the maintenance versus elaborative distinction were confirmed from public pages; the serial position claim was not checked."
+- "How the Arabic text frames the concept could not be checked."
 ---
 
 # Rehearsal

@@ -13,7 +13,8 @@ related:
 - id: "con-social-learning", title: "Social Learning Theory (Miller-Dollard)", type: "مفهوم"
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (نظريات التعلم, 2006, p. 279) was not consulted and remains uncheckable."
+- "Bibliographic records for Rotter (1954, 1966, 1982) were confirmed via OpenLibrary and OpenAlex, and constructs via Wikipedia and Mearns's summary, but the full texts of Rotter's works were not read."
 - "The page summarizes the main constructs of the theory in general terms; later revisions and applications are not covered in detail."
 ---
 

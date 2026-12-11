@@ -13,8 +13,8 @@ related:
 - id: "con-brain-based-learning", title: "Brain-Based Learning", type: "مفهوم"
 - id: "sch-cognitive-neuroscience", title: "Cognitive Neuroscience", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page treats the popular left-brain and right-brain style idea; the source chapter's own account was not checked."
+- "The Arabic source-book citation was not publicly checkable."
+- "The page treats the popular left-brain and right-brain style claim; the source chapter's own account was not checked."
 ---
 
 # Right Versus Left Brain Style

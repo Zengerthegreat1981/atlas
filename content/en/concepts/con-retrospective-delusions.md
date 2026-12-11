@@ -14,8 +14,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "thk-jaspers", title: "Karl Jaspers", type: "مفكر"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page uses the descriptive-psychopathology term delusional memory for the same idea; the source's own wording was not checked, and the page does not claim a first author."
+- "The Arabic source-book citation was not publicly checkable."
+- "The source book's wording was not checked; public terminology lists retrospective delusions as a synonym of delusional memories."
 ---
 
 # Retrospective Delusions

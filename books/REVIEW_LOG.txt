@@ -1430,3 +1430,53 @@ con-recalibration-theory-of-anger: kept-unverified: confirmed recalibrational th
 con-recall-type: kept-unverified: confirmed free/cued/serial recall, recognition contrast, Ebbinghaus, and serial-position effect via Wikipedia (Recall_(memory), Serial-position_effect, Recognition_memory), and Tulving (1983, Oxford University Press) and Baddeley, Eysenck & Anderson (Psychology Press) via OpenLibrary; updated gaps; Arabic textbook (p. 320) uncheckable
 dis-receptive-language-disability: corrected: confirmed ICD-10 F80.2 receptive language disorder via WHO ICD-10 (icd.who.int), DSM-5/ICD-11 language disorder alignment via Wikipedia (Language_disorder, Developmental_language_disorder, Mixed_receptive-expressive_language_disorder), and Bishop et al. (2017) JCPP 58(10) 1068-1080 via Crossref and PubMed (PMID 28369935); added full title subtitle ": Terminology" and updated gaps; Arabic source (p. 66) uncheckable
 dis-recurrent-depressive-disorder: kept-unverified: confirmed ICD-10 F33 and F33.4 ("free from depressive symptoms for several months") via WHO ICD-10 (icd.who.int), DSM-5 equivalence via s10.ai and Wikipedia (Major_depressive_disorder), and recurrence risk factors via PMC (PMC2169519); updated gaps; Arabic source (p. 315) uncheckable
+con-repressive-coping-style: kept-unverified: Arabic source-book citation could not be checked publicly.
+con-rescuer-trap: kept-unverified: Arabic worksheet citation could not be checked publicly.
+con-residual-symptoms: kept-unverified: Arabic source-book citation could not be checked publicly.
+con-rejected-child: kept-unverified: Coie, Dodge & Coppotelli (1982) confirmed via Duke Scholars; Rohner, Rubin and Arabic source (p. 207) unchecked
+con-rejection: kept-unverified: Baumeister & Leary, Eisenberger confirmed via Wikipedia Social rejection; Downey & Feldman and Arabic source (p. 92) unchecked
+con-relational-self-construal: kept-unverified: Cross, Bacon & Morris (2000) confirmed via CSB/SJU repository; other refs and Arabic source (p. 234) unchecked
+dis-relative-impotence: kept-unverified: ICD-10 F52.2, ICD-11, DSM 6-month via Wikipedia ED; DSM specifiers and Arabic source (p. 318) unchecked
+con-reliability-coefficient: kept-unverified: definition, estimate types, .70 rule confirmed via Wikipedia Reliability (statistics); textbook refs and Arabic source (p. 208) unchecked
+con-religious-music: kept-unverified: only general music-therapy context confirmed via Wikipedia; refs and Arabic source (p. 26) unchecked
+con-remission: kept-unverified: general definition confirmed via Wikipedia; Frank 1991, Andreasen 2005, DSM-5 and Arabic source (p. 208) unchecked
+con-representability: kept-unverified: Freud 1900 and dream-work confirmed via Wikipedia; Laplanche/Pontalis, Hobson and Arabic source (p. 214) unchecked
+con-repressed-complex: corrected: added Ziehen origin and Jung development via Wikipedia Complex (psychology); badge stays, Jung 1910, Erdelyi and Arabic source (p. 435) unchecked
+con-repressed-homosexuality: kept-unverified: fetch-blocked (PubMed cookie wall); Adams 1996, Herek and Arabic source (p. 225) unchecked
+con-resistance-to-temptation: kept-unverified: Arabic source-book citation could not be checked publicly.
+dis-recurrent-depressive-disorder-currently-in-remission: kept-unverified: ICD-10 F33.4 meaning confirmed via gesund.bund.de; WHO/DSM/Arabic cites unchecked
+con-reduced-personal-accomplishment: kept-unverified: MBI dimensions and 1981 cite confirmed (Wikipedia); Arabic cite unchecked
+con-referral-question: kept-unverified: Groth-Marnat referral-question role seen in search only; Arabic cite unchecked
+con-regressive-longing: kept-unverified: only secondary excerpts of CW5; Arabic cite unchecked
+con-rehabilitation-psychologist: corrected: world-wars claim replaced with 1940s/50s and 1958 Div 22 (Wikipedia); Arabic cite unchecked
+con-rehearsal: kept-unverified: Atkinson-Shiffrin, Craik-Lockhart, rehearsal types confirmed; Arabic cite unchecked
+con-rehearsal-buffer: kept-unverified: buffer in 1968 model and Baddeley-Hitch cite confirmed; Arabic cite unchecked
+con-reinforcement-program: kept-unverified: schedules and Ferster-Skinner confirmed (Wikipedia); Arabic glossary unchecked
+con-reinforcement-value: kept-unverified: Rotter reinforcement value confirmed (Wikipedia); Arabic cite unchecked
+con-reinstitutionalization: kept-unverified: Priebe 2005 (PMC) and Penrose 1939 confirmed; Burns, Lamb cites and Arabic unchecked
+con-resourcefulness: kept-unverified: Arabic scale citation could not be checked publicly.
+con-responsibility-avoidance-style: kept-unverified: Arabic clinical-handbook citation could not be checked publicly.
+con-responsibility-bias: kept-unverified: Arabic handout citation could not be checked publicly.
+con-responsible-drinking: kept-unverified: Arabic clinical-handbook citation could not be checked publicly.
+con-restrained-eating: kept-unverified: Arabic source-book citation could not be checked publicly.
+con-restraint-coping: corrected: confirmed COPE definition; Arabic source-book citation uncheckable
+con-retarded-thinking: kept-unverified: public term page fetch-blocked; Arabic source-book citation uncheckable
+con-retreat-into-illness: corrected: confirmed flight-into-illness formulation; Arabic source-book citation uncheckable
+con-retroactive-amnesia: corrected: confirmed retrograde-amnesia framing; Arabic source-book citation uncheckable
+dis-retrograde-amnesia: corrected: confirmed temporal-gradient and memory-disorder claims; Arabic source-book citation uncheckable
+con-retrospective-delusions: corrected: confirmed synonym and definition; Arabic source-book citation uncheckable
+con-reversal-items: corrected: confirmed reverse-keyed-item evidence; Arabic source-book citation uncheckable
+con-reward-circuit: corrected: confirmed reward-circuit anatomy and learning claims; Arabic source-book citation uncheckable
+dis-rhinolalia: corrected: confirmed resonance-disorder forms; Arabic source-book citation uncheckable
+con-right-versus-left-brain-style: corrected: confirmed education claim; Arabic source-book citation uncheckable
+dis-residual-and-late-onset-psychotic-disorder: corrected: ICD-10 F1x.7 scope and late-onset timing corrected; Arabic source-book citation uncheckable publicly.
+con-risk-factor: kept-unverified: confirmed definition, fixed/variable/proximal/distal/protective distinctions, multifinality/equifinality, and Kraemer 1997 / Rutter 1987 / Mrazek & Haggerty 1994 records via Wikipedia, APA Dictionary, Crossref, OpenAlex, and OpenLibrary; full texts and Arabic source (p. 196) unexamined
+con-rotters-social-learning-theory: kept-unverified: confirmed expectancy-value formula, locus of control, 1954/1966/1982 works, and clinical/criticism claims via Wikipedia, Fullerton Mearns page, OpenAlex, and OpenLibrary; full texts and Arabic source (2006, p. 279) unexamined
+con-runners-high: corrected: confirmed endorphin vs endocannabinoid mechanisms, Boecker et al. 2008, Dietrich & McDaniel 2004, and Raichlen et al. 2012 via Wikipedia and Crossref; completed truncated Raichlen et al. 2012 title and updated gaps; full texts and Arabic source (p. 333) unexamined
+con-running-commentary-hallucination: kept-unverified: confirmed running commentary as Schneiderian first-rank symptom, DSM-IV vs DSM-5 weighting change, differential occurrence, Hearing Voices Movement, and Schneider 1959 / DSM-IV-TR / DSM-5 records via Wikipedia and OpenLibrary; full texts and Arabic booklet (p. 1) unexamined
+con-sadistic-rape: kept-unverified: confirmed Groth typology, DSM-5 sexual sadism disorder criteria, and Groth et al. 1977 / Groth 1979 / DSM-5 records via Wikipedia, Crossref, OpenAlex, and OpenLibrary; full texts and Arabic source (p. 244) unexamined
+con-sanguine: kept-unverified: confirmed humoral origin, traits, Eysenck/five-factor links, Kagan 1994 and Eysenck 1967 records via Wikipedia, Wiktionary, and OpenLibrary; Strelau 1998 via search only; full texts and Arabic dictionary (p. 212) unexamined
+con-sanguine-temperament: kept-unverified: confirmed humoral qualities, Kant feeling/activity framing, modern trait mappings, and Eysenck 1967 / Kagan 1994 records via Wikipedia, APA Dictionary, and OpenLibrary; Strelau 1998 via search only; full texts and Arabic dictionary (p. 91) unexamined
+dis-sanguivoriphobia: kept-unverified: confirmed catalogue-only status (absent from DSM-5-TR, ICD-11, APA Dictionary, and Wikipedia phobia list), Latin roots via Wiktionary, specific-phobia/exposure context via Wikipedia and APA Dictionary, and DSM-5-TR/Marks 1987/VandenBos 2015 via OpenLibrary; no specific clinical literature and Arabic book (p. 133) uncheckable
+con-scapegoat: kept-unverified: confirmed projection/displacement, frustration-aggression, family identified-patient/scapegoat dynamics, and Allport 1954 / Girard 1986 / Bell & Vogel 1960 records via Wikipedia and OpenLibrary; full texts and Arabic dictionary (p. 212) unexamined
+con-scarf-model: kept-unverified: confirmed five SCARF domains, reward/threat framing, neuroleadership critique, Rock 2008/2009, and Eisenberger et al. 2003 (Science 302 290-292) via Wikipedia, davidrock.net, Toolshero, OpenLibrary, and Crossref; full texts of Rock 2008/2009 and Arabic translation (p. 225) unexamined

@@ -13,8 +13,8 @@ related:
 - id: "con-self-other", title: "Self and Other", type: "مفهوم"
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "Only the main relational-interdependent construct is described; other uses of the phrase were not compared."
+- "Cross, Bacon and Morris (2000), JPSP 78(4), 791-808, and its scale findings were confirmed via the Carleton (CSB/SJU) repository record."
+- "Markus and Kitayama (1991), Cross and Madson (1997) and the criticism paragraph were not opened; the Arabic source entry (p. 234) could not be checked."
 ---
 
 # Relational Self-Construal

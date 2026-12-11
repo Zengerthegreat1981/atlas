@@ -15,8 +15,8 @@ related:
 - id: "dis-dementia-senilis", title: "Dementia Senilis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-major-neurocognitive", title: "Major Neurocognitive Disorder (Dementia)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The temporal gradient (Ribot's law) was mentioned without a citation to the original author."
-- "Details on specific causes were left general."
+- "The Arabic source-book citation was not publicly checkable."
+- "The original source for Ribot's law was not independently checked."
 ---
 
 # Retrograde Amnesia

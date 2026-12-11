@@ -15,8 +15,9 @@ related:
 - id: "dis-musophobia", title: "Musophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-necrophobia", title: "Necrophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The term appears in catalogues of named fears; clinical literature specific to it was not found or checked."
-- "The Latin elements sanguis (blood) and vorare (to devour) were stated from general knowledge."
+- "The Arabic source entry (فوبيا قراءة في سيكولوجية الخوف, p. 133) was not consulted and remains uncheckable."
+- "Sanguivoriphobia appears in popular lists of named fears rather than DSM-5-TR, ICD-11, or the APA Dictionary of Psychology, and no clinical literature specific to it was found."
+- "Bibliographic records for DSM-5-TR (2022), Marks (1987), and VandenBos (2015) were confirmed via OpenLibrary, general specific-phobia criteria and exposure treatment via Wikipedia and the APA Dictionary, and the Latin elements sanguis (blood) and vorare (to devour) via Wiktionary, without reading the cited books' full texts."
 ---
 
 # Sanguivoriphobia

@@ -14,7 +14,7 @@ related:
 - id: "dis-ocd", title: "Obsessive-Compulsive Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-bias", title: "Bias", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic handout citation could not be checked from a public source in this review."
 - "The page relies on the cognitive model of obsessive-compulsive disorder; the source handout was not checked for its own definition."
 ---
 

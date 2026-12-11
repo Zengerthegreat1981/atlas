@@ -14,8 +14,8 @@ related:
 - id: "con-homosexual-complex", title: "Homosexual Complex", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The topic is contested; the page reports the history and the research debate without endorsing the claim. No source was opened."
+- "The page's account is general; Adams, Wright and Lohr (1996), Herek (2004) and the research claims could not be confirmed from an opened page (PubMed was cookie-blocked, fetch-blocked)."
+- "Laplanche and Pontalis was not opened; the Arabic source entry (p. 225) could not be checked."
 ---
 
 # Repressed Homosexuality

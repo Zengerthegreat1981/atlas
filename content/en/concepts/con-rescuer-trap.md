@@ -13,7 +13,7 @@ related:
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 - id: "con-anger-expression-out", title: "Anger Expression-Out", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic worksheet citation could not be checked from a public source in this review."
 - "The source is an anger-management worksheet; the page describes the general idea from the drama-triangle tradition without confirming that the worksheet draws on it."
 ---
 

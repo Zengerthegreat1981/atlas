@@ -15,8 +15,8 @@ related:
 - id: "dis-lisping", title: "Lisping", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-language-delay", title: "Language Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The two forms (open and closed) were described from general knowledge and not verified in a source page."
-- "The rarity of psychological causes was stated qualitatively."
+- "The Arabic source-book citation was not publicly checkable."
+- "The term rhinolalia is used here alongside the current clinical terms hypernasality and hyponasality."
 ---
 
 # Rhinolalia

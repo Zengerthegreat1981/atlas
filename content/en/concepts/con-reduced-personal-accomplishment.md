@@ -14,8 +14,8 @@ related:
 - id: "con-burnout-stagnation-stage", title: "Burnout Stagnation Stage", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "The nursing study's own scores and methods were not checked."
-- "No source page was opened for this entry."
+- "The Maslach and Jackson (1981) citation and the three-dimension scoring were confirmed from public pages; the Maslach and Leiter (2016) article and the 1970s-1980s dating were not opened."
+- "The nursing study's own scores and methods and the Arabic source-book page were not checked."
 ---
 
 # Reduced Personal Accomplishment

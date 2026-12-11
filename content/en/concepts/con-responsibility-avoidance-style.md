@@ -13,7 +13,7 @@ related:
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 - id: "con-avoidance-oriented-coping", title: "Avoidance-Oriented Coping", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic clinical-handbook citation could not be checked from a public source in this review."
 - "The source is a clinical handbook where the term's exact use was not checked; the page offers a general reading and attributes the term to no author."
 ---
 

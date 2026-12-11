@@ -14,8 +14,8 @@ related:
 - id: "con-reliability-validity", title: "Reliability and Validity", type: "مفهوم"
 - id: "con-diagnostic-reliability", title: "Diagnostic Reliability and Validity", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page gives general psychometric definitions and does not follow a specific textbook's notation."
+- "The definition as true-score over observed-score variance, the main estimate types and the .70 convention were confirmed via Wikipedia's Reliability (statistics) article; its note that Nunnally allowed .70 for early research and asked .90 or more for important decisions matches the page."
+- "Anastasi and Urbina (1997), Cronbach (1951), Nunnally and Bernstein (1994) and the standard-error paragraph were not opened; the Arabic source entry (p. 208) could not be checked."
 ---
 
 # Reliability Coefficient

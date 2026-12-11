@@ -14,8 +14,8 @@ related:
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
 - id: "con-attachment-theory", title: "Attachment Theory & Development", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The source dictionary entry may use the phrase for parental or peer rejection; the page covers both and does not say which the book intends."
+- "Coie, Dodge and Coppotelli (1982) was confirmed from the Duke Scholars record (five sociometric groups: popular, rejected, neglected, controversial, average)."
+- "Rohner (1986), Rubin et al. (2006) and the parental-rejection claims were not opened; the Arabic source entry (p. 207) could not be checked and it is unclear which sense it intends."
 ---
 
 # Rejected Child

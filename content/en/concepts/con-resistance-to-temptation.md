@@ -13,7 +13,7 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source-book citation could not be checked from a public source in this review."
 - "The page uses the classic child-development framing; the source textbook's own wording was not checked."
 ---
 

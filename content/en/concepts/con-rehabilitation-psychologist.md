@@ -13,8 +13,8 @@ related:
 - id: "con-psychological-empowerment", title: "Psychological Empowerment", type: "مفهوم"
 - id: "con-psychological-clinic", title: "Psychological Clinic", type: "مفهوم"
 gaps:
-- "Edition details and the textbook's own description were not checked."
-- "No source page was opened for this entry."
+- "Public pages confirm the field's aims, roles and settings and the existence of the Frank, Rosenthal and Caplan handbook; the specific textbook description and training details were not checked."
+- "The Arabic source-book page could not be checked."
 ---
 
 # Rehabilitation Psychologist
@@ -23,7 +23,7 @@ A rehabilitation psychologist is a psychologist who works with people who have d
 
 ## Origins
 
-Rehabilitation psychology grew in the twentieth century, notably after the world wars, when large numbers of injured veterans needed support. It developed alongside rehabilitation medicine and vocational counselling. The clinical psychology textbook used for this entry lists the rehabilitation psychologist among the specialist roles within the field.
+Psychologists became more involved in the care of people with disabilities from the 1940s and 1950s, partly because of combat injuries, and Division 22 of the American Psychological Association was formally established in 1958. It developed alongside rehabilitation medicine and vocational counselling. The clinical psychology textbook used for this entry lists the rehabilitation psychologist among the specialist roles within the field.
 
 ## Roles
 

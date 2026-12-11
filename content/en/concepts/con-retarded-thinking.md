@@ -13,8 +13,8 @@ related:
 - id: "con-psychomotor-speed", title: "Psychomotor Speed", type: "مفهوم"
 - id: "con-major-depressive-disorder", title: "Major Depressive Disorder", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page uses the standard descriptive term for slowed thought; the source's exact wording was not checked."
+- "The Arabic source-book citation was not publicly checkable."
+- "A public page describing the term could not be fetched; the source's exact wording was not independently checked."
 ---
 
 # Retarded Thinking

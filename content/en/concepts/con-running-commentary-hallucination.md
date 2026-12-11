@@ -14,7 +14,8 @@ related:
 - id: "thk-kurt-schneider", title: "Kurt Schneider", type: "مفكر"
 - id: "con-elementary-hallucinations", title: "Elementary Hallucinations", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (ما هو الفصام؟, p. 1) was not consulted and remains uncheckable."
+- "Bibliographic records for Schneider (1959), DSM-IV-TR (2000), and DSM-5 (2013) were confirmed via OpenLibrary and symptom/diagnostic claims via Wikipedia, but the full texts of those works were not read."
 - "The page gives the standard descriptive term; the source booklet's wording was not checked."
 ---
 

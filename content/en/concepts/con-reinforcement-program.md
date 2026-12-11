@@ -14,8 +14,8 @@ related:
 - id: "con-fixed-ratio-reinforcement", title: "Fixed Ratio Reinforcement", type: "مفهوم"
 - id: "thk-fskinner", title: "B. F. Skinner", type: "مفكر"
 gaps:
-- "How the source glossary defines the term was not confirmed."
-- "No source page was opened for this entry."
+- "The Ferster and Skinner (1957) schedules of reinforcement work and the continuous versus intermittent distinction were confirmed in a public page; the Cooper, Heron and Heward edition and the Arabic glossary definition were not checked."
+- "The 'reinforcement program' sense of the term in the source glossary could not be confirmed."
 ---
 
 # Reinforcement Program

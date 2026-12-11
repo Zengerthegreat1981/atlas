@@ -14,8 +14,8 @@ related:
 - id: "con-memory-storage", title: "Memory Storage", type: "مفهوم"
 - id: "con-memory-systems", title: "Memory Systems", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page uses the standard term retrograde amnesia for the same phenomenon; the source dictionary's own wording was not checked."
+- "The Arabic source-book citation was not publicly checkable."
+- "Retroactive amnesia is not the usual current clinical label; the source dictionary's wording was not checked."
 ---
 
 # Retroactive Amnesia

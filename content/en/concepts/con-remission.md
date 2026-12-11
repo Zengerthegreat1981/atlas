@@ -13,8 +13,8 @@ related:
 - id: "con-major-depressive-disorder", title: "Major Depressive Disorder", type: "مفهوم"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "Thresholds for remission differ by disorder and by guideline version; the page gives only general principles."
+- "The general definition of remission as reduction or disappearance of signs and symptoms was confirmed via Wikipedia's Remission (medicine) article."
+- "Frank et al. (1991), Andreasen et al. (2005) and the DSM-5 remission specifiers were not opened; the Arabic source entry (p. 208) could not be checked."
 ---
 
 # Remission

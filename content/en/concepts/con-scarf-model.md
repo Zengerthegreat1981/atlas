@@ -14,7 +14,8 @@ related:
 - id: "con-rejection", title: "Rejection", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (دماغك في أثناء العمل - ديفيد روك, p. 225) was not consulted and remains uncheckable."
+- "Bibliographic records for Rock (2009) and Eisenberger et al. (2003) were confirmed via OpenLibrary and Crossref and the SCARF overview via Wikipedia, David Rock's site, and Toolshero, but the full texts of Rock (2008, 2009) were not read."
 - "The model comes from applied neuroleadership writing and its brain claims are interpretive; the page does not test them."
 ---
 

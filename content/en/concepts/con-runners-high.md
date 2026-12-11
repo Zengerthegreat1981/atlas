@@ -13,8 +13,8 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-anti-reward-system", title: "Anti-Reward System", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page reports the research debate; the source book's own explanation was not checked."
+- "The Arabic source entry (فهم الأمراض النفسية منطقيا ، دين برنيت, p. 333) was not consulted and remains uncheckable."
+- "Bibliographic details for Boecker et al. (2008), Dietrich & McDaniel (2004), and Raichlen et al. (2012) were confirmed via Crossref and physiological claims via Wikipedia, but the full texts of the three cited articles were not read."
 ---
 
 # Runner's High
@@ -41,5 +41,5 @@ The pleasant effects of moderate exercise on mood and anxiety are well supported
 
 - Boecker, H., et al. (2008). The runner's high: Opioidergic mechanisms in the human brain. Cerebral Cortex, 18(11), 2523-2531.
 - Dietrich, A., & McDaniel, W. F. (2004). Endocannabinoids and exercise. British Journal of Sports Medicine, 38(5), 536-541.
-- Raichlen, D. A., Foster, A. D., Gerdeman, G. L., Seillier, A., & Giuffrida, A. (2012). Wired to run: Exercise-induced endocannabinoid signaling in humans and cursorial mammals. Journal of Experimental Biology, 215(8), 1331-1336.
+- Raichlen, D. A., Foster, A. D., Gerdeman, G. L., Seillier, A., & Giuffrida, A. (2012). Wired to run: Exercise-induced endocannabinoid signaling in humans and cursorial mammals with implications for the 'runner's high'. Journal of Experimental Biology, 215(8), 1331-1336.
 - Term source in the Atlas book collection: فهم الأمراض النفسية منطقيا ، دين برنيت, p. 333.

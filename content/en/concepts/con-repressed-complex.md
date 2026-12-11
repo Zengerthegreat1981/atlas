@@ -14,8 +14,8 @@ related:
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The exact phrase may be a dictionary rendering; its first use and author were not identified, and the page does not attribute it."
+- "Wikipedia's Complex (psychology) article confirms the word-association origin, Jung's development of the complex and its description as partly repressed charged material; it credits the term to Ziehen."
+- "Jung (1910), Erdelyi (2006) and the combined phrase's first use were not confirmed; the Arabic source entry (p. 435) could not be checked."
 ---
 
 # Repressed Complex
@@ -24,7 +24,7 @@ A repressed complex is a group of emotionally charged ideas, memories and impuls
 
 ## Background
 
-The word complex entered psychology through early twentieth-century work on word-association tests, where delays or odd responses to certain words were taken as signs of an emotionally loaded group of ideas. The concept was developed by Carl Jung and was taken up widely in psychoanalytic writing. Freud's idea of repression as a mechanism removing painful material from consciousness provided the other half of the phrase. Which writer first used the combined expression is not clear.
+The word complex entered psychology through early twentieth-century work on word-association tests, where delays or odd responses to certain words were taken as signs of an emotionally loaded group of ideas. The term itself is traced to the psychiatrist Theodor Ziehen, and the concept was developed by Carl Jung and then taken up widely in psychoanalytic writing. Freud's idea of repression as a mechanism removing painful material from consciousness provided the other half of the phrase. Which writer first used the combined expression is not clear.
 
 ## Core Idea
 

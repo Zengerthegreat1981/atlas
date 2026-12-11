@@ -14,8 +14,8 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The counselling handbook's own definition was not checked."
-- "No source page was opened for this entry."
+- "Rotter's social learning theory, with reinforcement value and expectancy as its main variables and the 1954 Prentice-Hall book, was confirmed from a public page; the Cooper, Heron and Heward edition was not checked."
+- "The counselling handbook's own definition and page could not be checked."
 ---
 
 # Reinforcement Value

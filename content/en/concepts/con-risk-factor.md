@@ -14,7 +14,8 @@ related:
 - id: "con-temperament-risk", title: "Temperament & Risk Factors", type: "مفهوم"
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (علم النفس الاكلينيكي د. تيموثي, p. 196) was not consulted and remains uncheckable."
+- "Bibliographic details for Kraemer et al. (1997), Rutter (1987), and Mrazek & Haggerty (1994) were confirmed via Crossref/OpenAlex/OpenLibrary and definitions via Wikipedia and the APA Dictionary, but the full texts of those three works were not read."
 - "The page gives the general epidemiological sense; specific risk factors for particular disorders are not listed."
 ---
 

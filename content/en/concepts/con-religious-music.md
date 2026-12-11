@@ -13,8 +13,8 @@ related:
 - id: "con-music", title: "Music", type: "مفهوم"
 - id: "sch-comparative-religious-music-studies", title: "Comparative Study of Religious and Sacred Music", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page is a general overview and does not describe the specific therapeutic use proposed in the source book."
+- "Wikipedia's Music therapy article confirms that spiritual traditions, palliative care, bereavement and older-adult work involve music, and that evidence quality is mixed; the page's specific claims about religious music were not confirmed."
+- "Bruscia (2014), Koenig et al. (2001), Sloboda (2005) were not opened; the Arabic source entry (p. 26) could not be checked."
 ---
 
 # Religious Music

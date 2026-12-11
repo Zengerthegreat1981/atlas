@@ -13,7 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "con-risk-assessment-dangerousness", title: "Risk Assessment & Dangerousness", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Priebe et al. (2005) BMJ article and the 1939 Penrose paper details were confirmed from public pages; the Burns, Lamb and Bachrach citations were not opened."
+- "The Arabic source entry was not consulted for wording."
 - "The page describes the general debate and does not give country statistics or attribute the term to a named author."
 ---
 

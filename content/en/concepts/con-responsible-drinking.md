@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "dis-alcohol-use-disorder", title: "Alcohol Use Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic clinical-handbook citation could not be checked from a public source in this review."
 - "Official low-risk drinking limits differ between countries and are not listed on this page. Perspectives in which any alcohol use is discouraged for religious or health reasons are not covered in detail."
 ---
 

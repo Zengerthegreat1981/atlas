@@ -13,7 +13,8 @@ related:
 - id: "con-scapegoat-mechanism-mimetic-desire-girard", title: "The Scapegoat Mechanism and Mimetic Desire", type: "مفهوم"
 - id: "con-social-control", title: "Social Control", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 212) was not consulted and remains uncheckable."
+- "Bibliographic records for Allport (1954), Girard (1986), and Bell & Vogel (1960) were confirmed via OpenLibrary and psychological/family-systems claims via Wikipedia, but the full texts of the cited books were not read."
 - "This page covers the general psychological sense; Girard's theory has its own page in the collection."
 ---
 

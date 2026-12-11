@@ -14,8 +14,8 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "con-pleasure-ego", title: "Pleasure Ego", type: "مفهوم"
 gaps:
-- "The exact passage in the Arabic text and its mapping to the Collected Works were not checked."
-- "No source page was opened for this entry."
+- "Public excerpts and summaries of Symbols of Transformation (Collected Works vol. 5) were consulted, but the Collected Works volumes were not opened and the paragraph mapping is unconfirmed."
+- "The exact passage in the Arabic text could not be checked."
 ---
 
 # Regressive Longing

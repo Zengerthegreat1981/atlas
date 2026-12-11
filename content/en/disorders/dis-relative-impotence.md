@@ -15,8 +15,8 @@ related:
 - id: "dis-lack-or-loss-of-sexual-desire", title: "Lack or Loss of Sexual Desire", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-failure-of-genital-response", title: "Failure of Genital Response", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact sense of relative impotence in the source book (situational erectile failure) was inferred and not confirmed."
-- "Prevalence and causal data were omitted."
+- "ICD-10 F52.2 failure of genital response, ICD-11 male erectile dysfunction and the DSM-5 six-month duration were confirmed via Wikipedia's Erectile dysfunction article; the DSM specifiers, severity ratings and occasion-frequency criterion were not confirmed from an opened page."
+- "The exact sense of relative impotence in the Arabic source book (p. 318) could not be checked; situational erectile failure is inferred. Prevalence and causal data were omitted."
 ---
 
 # Relative Impotence

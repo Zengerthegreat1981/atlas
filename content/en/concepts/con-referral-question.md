@@ -13,8 +13,8 @@ related:
 - id: "con-outcome-measures", title: "Outcome Measures", type: "مفهوم"
 - id: "con-ethics-forensic-assessment", title: "Ethics in Forensic Assessment", type: "مفهوم"
 gaps:
-- "Editions of the cited handbooks and the Arabic text's exact wording were not checked."
-- "No source page was opened for this entry."
+- "Public search results confirm that the Groth-Marnat handbook treats the referral question as the starting point of an assessment; edition details and the Anastasi and Urbina entry were not checked."
+- "The Arabic text's exact wording and page could not be checked."
 ---
 
 # Referral Question

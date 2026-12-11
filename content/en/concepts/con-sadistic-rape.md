@@ -13,7 +13,8 @@ related:
 - id: "con-anger-rape", title: "Anger Rape", type: "مفهوم"
 - id: "con-risk-assessment-dangerousness", title: "Risk Assessment & Dangerousness", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (سيكولوجية الطفولة والمراهقة _ الاسرة و دورها فى حل مشكلات الطفل, p. 244) was not consulted and remains uncheckable."
+- "Bibliographic records for Groth, Burgess & Holmstrom (1977), Groth & Birnbaum (1979), and DSM-5 (2013) were confirmed via Crossref, OpenAlex, and OpenLibrary, and typology/diagnostic claims via Wikipedia, but the full texts were not read."
 - "The topic is sensitive and the page uses neutral clinical language; typologies of sexual offending are contested and the page reports only one widely cited scheme."
 ---
 

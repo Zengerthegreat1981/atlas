@@ -15,8 +15,9 @@ related:
 - id: "dis-bipolar-affective-disorder-currently-in-remission", title: "Bipolar Affective Disorder Currently in Remission", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 definition of remission was not quoted or checked."
+- "The WHO ICD-10 manual and the DSM-5-TR, ICD-11 and textbook citations were not opened; only a public ICD-10 code lookup (F33.4) was read."
 - "Time frames for remission versus recovery differ between manuals and were not compared."
+- "The Arabic source-book page citation could not be checked."
 ---
 
 # Recurrent Depressive Disorder Currently in Remission

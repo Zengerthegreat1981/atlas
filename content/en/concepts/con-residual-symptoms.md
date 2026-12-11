@@ -13,7 +13,7 @@ related:
 - id: "con-major-depressive-disorder", title: "Major Depressive Disorder", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source-book citation could not be checked from a public source in this review."
 - "The page describes residual symptoms mainly in depression; other disorders use the term differently."
 ---
 

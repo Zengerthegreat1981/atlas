@@ -15,7 +15,8 @@ related:
 - id: "con-phlegmatic-temperament", title: "Phlegmatic Temperament", type: "مفهوم"
 - id: "con-cycloid-temperament", title: "Cycloid Temperament", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
+- "The Arabic source entry (معجم علم النفس ٣ (2), p. 91) was not consulted and remains uncheckable."
+- "Bibliographic records for Eysenck (1967) and Kagan (1994) were confirmed via OpenLibrary and temperament/humoral claims via Wikipedia and the APA Dictionary, while Strelau (1998) and Kant's 1798 classification were checked via search listings only and the full texts of the cited books were not read."
 - "This page overlaps with the page on the sanguine type; both come from different dictionaries in the collection."
 ---
 
