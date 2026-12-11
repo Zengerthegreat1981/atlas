@@ -20,12 +20,13 @@ related:
 - id: "con-digital-drug-addiction", title: "Digital Drug Addiction", type: "مفهوم"
 gaps:
 - "The source is a popular book on pornography and the brain that names this test; no standard published instrument with this title was identified."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The Arabic translation and its page were not opened, so the content and wording of the quiz in the book were not checked."
+- "The English book was confirmed (Commonwealth Publishing, 2015); an earlier e-book release in 2014 was mentioned in a search summary only."
 ---
 
 # Standard Addiction Assessment Test
 
-The Standard Addiction Assessment Test is a questionnaire named in a popular Arabic edition of a book on pornography and the brain. It is presented there as a way for readers to look at their own habits. No standard, validated instrument with this title was identified, so the entry records the term and its context only.
+The Standard Addiction Assessment Test is a questionnaire named in the Arabic edition of Gary Wilson's popular book *Your Brain on Porn* (2015). It is presented there as a way for readers to look at their own habits. No standard, validated instrument with this title was identified, so the entry records the term and its context only.
 
 ## Context
 
@@ -41,7 +42,5 @@ A self-quiz should not be used to diagnose or to label a person.
 
 ## Sources
 
-- Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
-- Wilson, G. (2014). *Your Brain on Porn*. Margate, UK: Commonwealth Publishing.
+- Wilson, G. (2015). *Your Brain on Porn: Internet Pornography and the Emerging Science of Addiction*. Commonwealth Publishing. ISBN 978-0993161605.
 - Source book for the term (Arabic-language reference): دماغك على الإباحية - غاري ويلسون, p. 198.

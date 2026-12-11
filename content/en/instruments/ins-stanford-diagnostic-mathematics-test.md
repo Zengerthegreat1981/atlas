@@ -19,17 +19,17 @@ related:
 - id: "ins-achievement-tests", title: "Achievement Tests", type: "أداة قياس"
 - id: "con-grade-norms", title: "Grade Norms", type: "مفهوم"
 gaps:
-- "Authorship, edition dates and levels were not confirmed."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "Publication span (1976-1996), purpose, author credit, publisher and out-of-print status were confirmed from the Buros listing; levels, grade bands and content areas were not confirmed."
+- "The Buros review itself and the manual were not opened."
 ---
 
 # Stanford Diagnostic Mathematics Test
 
-The Stanford Diagnostic Mathematics Test is an achievement test used to find specific strengths and weaknesses in school mathematics. It is published by Harcourt Brace in a series of levels, and it appears in an Arabic text on gifted students and learning difficulties as a tool for assessing mathematics difficulties.
+The Stanford Diagnostic Mathematics Test is an achievement test used to find specific strengths and weaknesses in school mathematics. Its fourth edition is credited to Harcourt Brace Educational Measurement, with editions dated 1976 to 1996; Pearson later became the publisher, and the Buros Center for Testing recorded in October 2015 that the test was out of print. Buros describes its aim as measuring competence in the basic concepts and skills that are prerequisite to problem solving in mathematics. It appears in an Arabic text on gifted students and learning difficulties as a tool for assessing mathematics difficulties.
 
 ## Content
 
-Items cover number systems and numeration, computation and applications, with items grouped so that the pattern of errors can be read. Levels are matched to grade bands.
+Descriptions not confirmed here state that items cover number systems and numeration, computation and applications, grouped so that the pattern of errors can be read, at levels matched to grade bands.
 
 ## Use
 
@@ -41,7 +41,6 @@ As with all achievement tests, scores depend on the match between test content a
 
 ## Sources
 
-- Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
-- Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- Harcourt Brace Educational Measurement. *Stanford Diagnostic Mathematics Test: Directions for Administering* (various editions).
+- Harcourt Brace Educational Measurement. (1976-1996). *Stanford Diagnostic Mathematics Test* (4th ed.). Reviewed in J. C. Impara & B. S. Plake (Eds.), *The Thirteenth Mental Measurements Yearbook*. Lincoln, NE: Buros Institute.
+- Buros Center for Testing. Stanford Diagnostic Mathematics Test, Fourth Edition. https://marketplace.unl.edu/buros/stanford-diagnostic-mathematics-test-fourth-edition.html
 - Source book for the term (Arabic-language reference): ♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم, p. 612.

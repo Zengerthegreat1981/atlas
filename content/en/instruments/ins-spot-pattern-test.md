@@ -19,12 +19,12 @@ related:
 - id: "con-gestalt-closure", title: "Gestalt Closure", type: "مفهوم"
 gaps:
 - "No description beyond the dictionary entry was found; the task, authorship and purpose were not confirmed."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "Web searches in December 2026 found tachistoscopic dot-pattern studies and Whipple's range-of-attention test, but no source using the name Spot-Pattern Test; the term is not standard in English sources found."
 ---
 
 # Spot-Pattern Test
 
-The Spot-Pattern Test is listed in an English-Arabic dictionary of psychology as the name of a psychological test. No description in another source could be located, so this entry records the term and does not describe the procedure.
+The Spot-Pattern Test is listed in an English-Arabic dictionary of psychology as the name of a psychological test. The name is not standard in the English-language literature found, and its origin is unconfirmed. Searches turned up only related tachistoscopic studies with dot patterns, none using this name, so this entry records the term and does not describe a procedure.
 
 ## Status of the Term
 
@@ -36,6 +36,5 @@ Any description of the test should be treated as unconfirmed until a primary sou
 
 ## Sources
 
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Zahran, H. A. (Arabic-English psychology dictionary), cited as the source book for the term.
 - Source book for the term (Arabic-language reference): قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 527.
