@@ -10,32 +10,33 @@ en: "Emotional Incest Syndrome"
 crumb: "Psychology ← Syndromes ← Emotional Incest Syndrome"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "Emotional incest (covert incest) is a popular and contested concept, not a diagnosis in the DSM or ICD; no empirical validation was confirmed from an opened source."
+  - "The page relies on Wikipedia, a weak source; the primary books cited there were not opened. The sense used in the source book (p. 204) was not available."
 ---
 
 # Emotional Incest Syndrome
 
-Emotional Incest Syndrome is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Emotional incest, also called covert incest, is a non-standard, contested label for a parent-child relationship in which a parent who does not maintain an adult partnership treats the child as an emotional partner. It is not a recognised diagnosis. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Emotional Incest Syndrome must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+According to Wikipedia's article on covert incest, the concept was defined in the 1980s and is credited to Kenneth Adams, whose book *Silently Seduced: When Parents Make Their Children Partners* appeared in 1991. A related book listed there is Patricia Love's *The Emotional Incest Syndrome* (1991). The article describes a relationship that does not involve sexual contact but resembles the one between sexual partners, in which the parent makes the child an emotional spouse and overlooks the child's own needs. The parent may not realise the harm. Terms often used alongside it include enmeshment and surrogate spouse syndrome.
 
-## Assessment context
+## Reported effects
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The article reports that people describing such childhoods may experience anger or guilt towards parents, low self-esteem, addiction, and difficulty with sexual and emotional intimacy. These are claims attributed to Adams and are not confirmed here as research findings. The article also links the pattern with parental alcoholism and other addictions.
 
-## Classification and change
+## Criticism
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The same article records criticism that applying the word "incest" to non-sexual relationships loosens the definition and may make abuse seem more common than it is, and that the label is too broad to say when harm becomes lasting. Sources also differ on whether it counts as emotional abuse. Wikipedia itself notes that usage of the terms is inconsistent.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Distress about family relationships, or any safety concern, warrants help from a qualified professional. The label does not replace assessment of parentification, enmeshment, or abuse.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Wikipedia. Covert incest. https://en.wikipedia.org/wiki/Covert_incest (opened; lists Adams 1991 and Love 1991 among its references).
 - Atlas source term: *f22fdd01-8f76-4770-b5af-7228491faacb*, p. 204.
 

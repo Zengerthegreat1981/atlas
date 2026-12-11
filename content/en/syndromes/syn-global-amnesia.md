@@ -10,32 +10,33 @@ en: "Global Amnesia"
 crumb: "Psychiatry ← Syndromes ← Global Amnesia"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "Global amnesia is not a defined standard diagnosis; the page describes transient global amnesia, the best-documented global amnesic syndrome, which may not be the sense used in the source book (p. 157)."
+  - "Only Wikipedia (weak source) was opened; primary literature, including the Hodges and Warlow criteria, was not opened."
 ---
 
 # Global Amnesia
 
-Global Amnesia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+"Global amnesia" is a descriptive label, not a standard diagnosis, and it usually refers to a broad memory loss rather than loss limited to one kind of material. The best-documented condition under this heading is transient global amnesia (TGA). This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Global Amnesia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+Wikipedia's article on transient global amnesia describes a neurological disorder with a sudden, temporary loss of short-term memory. The person cannot form new memories or recall events of the last few minutes and may have trouble reaching older memories, yet identity, recognition of family, and learned skills such as driving usually remain, and consciousness is not lost. Repetitive questioning is described as nearly universal. The article does not define a separate condition called general global amnesia.
+
+## Course and causes
+
+Episodes usually last 2 to 8 hours and must resolve within 24 hours to count as TGA. Most people are left with no lasting effect beyond losing memory of the episode and the hour or two before it. The cause is stated to be unknown; hypotheses include epileptic activity, circulatory problems, and a migraine-like process. A trigger such as vigorous exertion, cold-water immersion, or emotional stress is identified in at least a third of cases, and a history of migraine is a risk factor. The article gives its typical age range as 56 to 75 years, with annual incidence of roughly 3 to 5 per 100,000 in the figures it cites.
 
 ## Assessment context
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
-
-## Classification and change
-
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The article lists the Hodges and Warlow (1990) criteria, which require a witnessed attack with definite loss of recent memory, no other cognitive impairment or focal neurological signs, no epilepsy features or recent head injury, and resolution within 24 hours. It reports a very good prognosis, no TGA-specific treatment, and recurrence below 6 percent a year. These are claims from a general source and were not confirmed from the original papers.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Sudden memory loss or confusion needs urgent assessment, because stroke, seizure, and head injury must be excluded.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Wikipedia. Transient global amnesia. https://en.wikipedia.org/wiki/Transient_global_amnesia (opened).
 - Atlas source term: *أساسيات علم النفس الفسيولوجي*, p. 157.
 

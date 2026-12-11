@@ -10,32 +10,34 @@ en: "Food Neophobia"
 crumb: "Psychology ← Syndromes ← Food Neophobia"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "Only Wikipedia (weak source) was opened; the primary papers (Pliner and Hobden 1992 and others) were not opened."
+  - "The sense used in the source book (p. 201) was not available."
 ---
 
 # Food Neophobia
 
-Food Neophobia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Food neophobia is reluctance to eat, or fear of eating, new or unfamiliar foods. It is a behavioural trait, not a disorder in itself. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Food Neophobia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+Wikipedia's article on food neophobia defines it as the fear of eating new or unfamiliar foods, and says it is a common symptom of avoidant/restrictive food intake disorder (ARFID) but not a disorder on its own. It is described as especially common in toddlers and young children and as tending to decline with age. The article links it with "picky" or "fussy" eating, a frequent worry for parents in paediatric psychology.
 
-## Assessment context
+## Measurement
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The article credits Pliner and Hobden (1992, *Appetite*) with the Food Neophobia Scale, a 10-item self-report questionnaire rated on a seven-point Likert scale, and notes a version for children completed by parents. These details come from the encyclopedia article and were not checked in the original paper.
 
-## Classification and change
+## Explanations and management
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The article offers an evolutionary explanation: omnivores must weigh the risk of eating something new against the chance of missing a food source, so some caution about new foods may have protected against poisons. It reports that repeated exposure helps, with children sometimes needing as many as 15 tries before accepting a new food, and that pressure or threats tend to make the problem worse. It suggests modelling enthusiasm and small non-food rewards for tasting. These are summary claims from a general source.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Very restricted eating, weight loss, or growth concerns warrant assessment by a health professional, as ARFID or other conditions may be involved.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Wikipedia. Food neophobia. https://en.wikipedia.org/wiki/Food_neophobia (opened).
+- Pliner P, Hobden K. Development of a scale to measure the trait of food neophobia in humans. *Appetite*. 1992 (as cited by Wikipedia and found in search results; not opened).
 - Atlas source term: *علم النفس الصحي هناء احمد محمد شويخ*, p. 201.
 
