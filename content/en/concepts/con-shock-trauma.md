@@ -14,8 +14,8 @@ related:
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic guide to coping with post-traumatic stress; the page treats shock trauma as a general descriptive phrase for a sudden single traumatic event and does not claim a formal definition."
+- "A WHO page on trauma guidance confirmed that CBT and EMDR are advised for PTSD; the advice against routine psychological debriefing was seen only in search results for the WHO recommendation, and the one-month diagnostic thresholds were not checked against DSM-5 text."
+- "The Arabic guide (p. 13) was not consulted; the page treats shock trauma as a general descriptive phrase, not a formal diagnosis."
 ---
 
 # Shock Trauma

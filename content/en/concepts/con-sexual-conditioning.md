@@ -14,8 +14,7 @@ related:
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic edition of a popular book on pornography and the brain; its specific claims were not consulted, and the page describes only mainstream learning principles."
+- "The two journal references (Pfaus et al. 2001; Hoffmann et al. 2004) were confirmed through Crossref; their full texts, the APA task force report and the Arabic popular book (p. 199) were not read."
 - "Claims in popular literature about neural effects of pornography are contested and are not endorsed here."
 ---
 
@@ -42,6 +41,6 @@ Some popular writers argue that heavy use of explicit material conditions arousa
 ## Sources
 
 - Pfaus, J. G., Kippin, T. E., & Centeno, S. (2001). Conditioning and sexual behavior: A review. Hormones and Behavior, 40(2), 291-321.
-- Hoffmann, H., Janssen, E., & Turner, S. L. (2004). Classical conditioning of sexual arousal in women and men. Archives of Sexual Behavior, 33(1), 43-53.
+- Hoffmann, H., Janssen, E., & Turner, S. L. (2004). Classical conditioning of sexual arousal in women and men: Effects of varying awareness and biological relevance of the conditioned stimulus. Archives of Sexual Behavior, 33(1), 43-53.
 - American Psychological Association. (2009). Report of the Task Force on Appropriate Therapeutic Responses to Sexual Orientation. APA.
 - Term source in the Atlas book collection: دماغك على الإباحية - غاري ويلسون, p. 199.

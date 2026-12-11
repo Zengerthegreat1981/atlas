@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
-gaps: []
+gaps:
+- "Ellis (1979) was confirmed; Freud (1901), Dell (1986) and the Arabic dictionary entry (p. 221) were not checked."
 ---
 
 # Slips of the Pen

@@ -16,7 +16,8 @@ related:
 - id: "dis-compulsive-sexual-behaviour", title: "Compulsive Sexual Behaviour", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-hypersexual-disorder", title: "Hypersexual Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The original source for the term and its exact scope in the source book were not confirmed."
+- "The DSM-5-TR distinction between paraphilia and paraphilic disorder (distress, impairment or harm) was confirmed from public secondary sources; the APA Dictionary entry for this term and the ICD-11 wording were not opened."
+- "The original source for the term and its exact scope in the Arabic source book (p. 535) were not confirmed."
 ---
 
 # Sexual Aberration

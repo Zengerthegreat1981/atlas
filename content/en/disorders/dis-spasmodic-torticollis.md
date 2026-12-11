@@ -17,7 +17,7 @@ related:
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The share of psychogenic cases was not confirmed."
-- "Attribution of early psychoanalytic accounts was not checked."
+- "Attribution of early psychoanalytic accounts, full texts of cited works, and the Arabic term source (2024, p. 1) were not examined."
 ---
 
 # Spasmodic Torticollis

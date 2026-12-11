@@ -14,7 +14,7 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-social-astuteness", title: "Social Astuteness", type: "مفهوم"
 gaps:
-- "Exact formula in the source textbook was not read."
+- "Full texts of cited works and the Arabic psychometrics source textbook (p. 820) were not examined."
 ---
 
 # Social Quotient
@@ -39,7 +39,7 @@ Critics note that ratio quotients behave poorly at older ages, that informant re
 
 ## Sources
 
-- Doll, E. A. (1935). A genetic scale of social maturity. American Journal of Orthopsychiatry, 5(2), 180-188.
+- Doll, E. A. (1935). A genetic scale of social maturity. American Journal of Orthopsychiatry, 5(2), 180-190.
 - Sparrow, S. S., Cicchetti, D. V., and Saulnier, C. A. (2016). Vineland Adaptive Behavior Scales (3rd ed.). San Antonio, TX: Pearson.
 - Anastasi, A., and Urbina, S. (1997). Psychological Testing (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 820.

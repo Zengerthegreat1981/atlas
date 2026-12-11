@@ -12,6 +12,7 @@ edges: []
 related:
 - id: "con-evolutionary-ethics", title: "Evolutionary Ethics", type: "مفهوم"
 gaps:
+- "Gould and Lewontin (1979) and Buss (6th ed., 2019, Routledge) were confirmed; the Arabic source book (p. 869-881) was not read."
 - "The definition and any attribution in the source glossary were not read; the page describes the general logic only."
 ---
 

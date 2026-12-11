@@ -17,7 +17,7 @@ related:
 - id: "dis-ptsd", title: "Post-Traumatic Stress Disorder (PTSD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The first use of the term in military psychology was not confirmed."
-- "Exact historical diagnostic manual wording was not checked."
+- "DSM-I and DSM-II terms (transient situational disturbance) and the DSM-III renaming to adjustment disorders were confirmed; ICD-10 and DSM-5-TR wording and the Arabic military psychology book (p. 357) were not checked."
 ---
 
 # Situational Disorders

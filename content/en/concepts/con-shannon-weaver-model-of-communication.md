@@ -14,7 +14,7 @@ related:
 - id: "con-communicative-competence-hymes", title: "Communicative Competence", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Shannon's 1948 paper, the 1949 book with Weaver, the model components and the linearity criticism were confirmed from public pages; Littlejohn and Foss and the Arabic negotiation-psychology book (p. 372) were not consulted."
 ---
 
 # Shannon-Weaver Model of Communication

@@ -14,8 +14,9 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page describes the DSM-5 classification in general terms; the source is the Arabic edition of the DSM-5, whose wording was not consulted."
+- "Confirmed from open-access sleep-medicine reviews: sexsomnia is a NREM arousal parasomnia, a subtype of confusional arousal in ICSD-3 and of sleepwalking in DSM-5, with usual amnesia; the first-third-of-night timing is described there for arousal disorders in general."
+- "Alcohol, sleep deprivation and family history are described as general triggers for arousal disorders, and the specific medication and safeguard advice was not checked against the cited books."
+- "The Arabic DSM-5 edition named in Sources (p. 145) and the printed reference books were not consulted."
 ---
 
 # Sexsomnia

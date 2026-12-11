@@ -13,8 +13,8 @@ related:
 - id: "ins-rorschach", title: "The Rorschach Inkblot Test", type: "أداة قياس"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic book on personality measurement; the page describes the term as used in Rorschach interpretation in general and does not give scoring rules."
+- "Ten inkblots, Rorschach's 1921 Psychodiagnostik and the Exner Comprehensive System were confirmed; the labels color shock and shading shock were not found in an opened public source."
+- "The Wood et al. title and publisher and the Arabic personality-measurement book (p. 567) were not checked."
 ---
 
 # Shading Shock

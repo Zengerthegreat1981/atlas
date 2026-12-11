@@ -14,7 +14,7 @@ related:
 - id: "con-defensive-aggression", title: "Defensive Aggression", type: "مفهوم"
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
 gaps:
-- "Exact definition in the source book not read; link to classification history is general."
+- "Full text of Bandura (1973) and the Arabic guidance source (file 09) were not examined."
 ---
 
 # Socialized Aggression

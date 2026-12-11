@@ -16,7 +16,7 @@ related:
 - id: "dis-separation-anxiety-disorder-of-childhood", title: "Separation Anxiety Disorder of Childhood", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-lalophobia", title: "Lalophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The precise ICD-10 wording was not verified from a source page."
+- "The DSM-5 six-month and peer-setting requirements were confirmed; the precise ICD-10 F93.2 wording and the Arabic source book (p. 373) were not verified from a source page."
 ---
 
 # Social Anxiety Disorder of Childhood

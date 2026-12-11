@@ -14,8 +14,8 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "con-self-mask", title: "Self Mask", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page links the shapeshifter to Jungian archetype writing and to screenwriting hero's-journey models from memory; the source is an Arabic book on the hero's journey, whose treatment was not consulted. Uses of the term in psychology are informal."
+- "Vogler's Writer's Journey and Campbell's monomyth were confirmed to exist, but a shapeshifter archetype in Vogler's scheme and the Jungian links were not confirmed from an opened source."
+- "The Arabic book on the hero's journey (p. 322) was not consulted. Uses of the term in psychology are informal."
 ---
 
 # Shape-Shifter

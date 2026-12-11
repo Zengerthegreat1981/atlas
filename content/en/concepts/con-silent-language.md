@@ -13,7 +13,8 @@ related:
 - id: "con-face-to-face-communication", title: "Face-to-Face Communication", type: "مفهوم"
 - id: "con-sensory-communication", title: "Sensory Communication", type: "مفهوم"
 - id: "con-indirect-communication", title: "Indirect Communication", type: "مفهوم"
-gaps: []
+gaps:
+- "Hall (1959), Doubleday and the book's argument about space and time were confirmed; the Arabic source book (p. 84), Knapp et al. (2013) and Argyle (1988) were not checked."
 ---
 
 # Silent Language

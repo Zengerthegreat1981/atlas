@@ -13,6 +13,7 @@ related:
 - id: "con-predisposing-precipitating-and-maintaining-factors", title: "Predisposing, Precipitating and Maintaining Factors", type: "مفهوم"
 - id: "con-common-thinking-errors", title: "Common Thinking Errors", type: "مفهوم"
 gaps:
+- "Nisbett (2003) and Ross (1977, chapter in Advances in Experimental Social Psychology vol. 10, pp. 173-220) and Kelley (1973) were confirmed; the Arabic source book (p. 227) was not read."
 - "The source book's own definition was not read; the page describes the general idea."
 ---
 

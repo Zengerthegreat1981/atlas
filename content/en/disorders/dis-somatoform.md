@@ -16,7 +16,7 @@ related:
 - id: "dis-psychosomatic-gastrointestinal-disorders", title: "Psychosomatic Gastrointestinal Disorders", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-psychosomatic-musculoskeletal-disorders", title: "Psychosomatic Musculoskeletal Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Arabic gloss in the source book differs from the usual diagnostic usage and was not reconciled."
+- "The Arabic gloss in the source book (p. 841) differs from the usual diagnostic usage and was not reconciled; full texts of the cited textbooks were not examined."
 ---
 
 # Somatoform

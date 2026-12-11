@@ -14,7 +14,8 @@ related:
 - id: "thk-ferdinand-de-saussure", title: "Ferdinand de Saussure", type: "مفكر"
 - id: "thk-lacan", title: "Jacques Lacan", type: "مفكر"
 - id: "wrk-cours-de-linguistique-generale", title: "Course in General Linguistics", type: "عمل / كتاب"
-gaps: []
+gaps:
+- "Saussure's signifier and signified, arbitrariness and Lacan's priority of the signifier were confirmed from a public encyclopedia page; the Lacan, Chandler and Arabic dictionary (p. 57) references were not read."
 ---
 
 # Signifier

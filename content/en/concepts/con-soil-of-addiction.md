@@ -14,7 +14,7 @@ related:
 - id: "con-incentive-sensitization-theory-of-addiction", title: "Incentive-Sensitization Theory of Addiction", type: "مفهوم"
 - id: "con-busyness-addiction", title: "Busyness Addiction", type: "مفهوم"
 gaps:
-- "Author or origin of the tree-of-addiction model not identified; source document not read in detail."
+- "Author or origin of the tree-of-addiction model not identified; full texts of cited reviews and the Arabic source document (p. 5) were not examined."
 ---
 
 # Soil of Addiction
@@ -40,5 +40,5 @@ As a teaching image the metaphor helps people see that addiction has deeper root
 ## Sources
 
 - Volkow, N. D., Koob, G. F., and McLellan, A. T. (2016). Neurobiologic advances from the brain disease model of addiction. New England Journal of Medicine, 374(4), 363-371.
-- Hawkins, J. D., Catalano, R. F., and Miller, J. Y. (1992). Risk and protective factors for alcohol and other drug problems in adolescence and early adulthood. Psychological Bulletin, 112(1), 64-105.
+- Hawkins, J. D., Catalano, R. F., and Miller, J. Y. (1992). Risk and protective factors for alcohol and other drug problems in adolescence and early adulthood: Implications for substance abuse prevention. Psychological Bulletin, 112(1), 64-105.
 - Term source in the Atlas book collection: جروب شجرة الادمان, p. 5.

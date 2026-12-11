@@ -16,8 +16,8 @@ related:
 - id: "dis-gender-dysphoria-in-children", title: "Gender Dysphoria in Children", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-disorders-of-sexual-preference", title: "Disorders of Sexual Preference", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact ICD-10 wording and code were not checked against a source page."
-- "The source book's own definition and examples were not reviewed."
+- "The ICD-10 definition (uncertainty about gender identity or sexual orientation causing anxiety or depression) and the absence of this category from ICD-11 were confirmed from public secondary sources; the WHO text itself and the DSM-5-TR statements were not opened."
+- "The Arabic source book (p. 369) was not reviewed."
 ---
 
 # Sexual Maturation Disorder
@@ -34,7 +34,7 @@ Two companion categories appear nearby in the same ICD-10 block. One is egodysto
 
 ## Current Position
 
-ICD-11 has moved conditions of this kind out of the mental disorders chapter and into a chapter on conditions related to sexual health, using gender incongruence instead. DSM-5-TR does not carry a direct equivalent, and its gender dysphoria diagnosis requires a marked incongruence with distress or impairment. Professional bodies stress that variation in orientation and gender identity is not a disorder.
+ICD-11 did not carry this category forward, and gender incongruence appears instead in a chapter on conditions related to sexual health. DSM-5-TR does not carry a direct equivalent, and its gender dysphoria diagnosis requires a marked incongruence with distress or impairment. Professional bodies stress that variation in orientation and gender identity is not a disorder.
 
 ## Clinical Considerations
 

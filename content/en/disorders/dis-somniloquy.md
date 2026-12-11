@@ -16,7 +16,7 @@ related:
 - id: "dis-menstrual-associated-sleep-disorder", title: "Menstrual-Associated Sleep Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-nonorganic-disorder-of-the-sleep-wake-schedule", title: "Nonorganic Disorder of the Sleep-Wake Schedule", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Prevalence figures were not confirmed from a source page."
+- "Prevalence figures, full texts of cited manuals/textbooks, and the Arabic term source (p. 35) were not examined."
 ---
 
 # Somniloquy

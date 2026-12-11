@@ -13,7 +13,8 @@ related:
 - id: "con-secondary-reinforcement", title: "Secondary Reinforcement", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "thk-fskinner", title: "B. F. Skinner", type: "مفكر"
-gaps: []
+gaps:
+- "Full texts of cited books and the Arabic dictionary source (p. 223) were not examined."
 ---
 
 # Social Reinforcement

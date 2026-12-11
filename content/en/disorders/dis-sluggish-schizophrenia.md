@@ -16,7 +16,7 @@ related:
 - id: "dis-negative-schizophrenia", title: "Negative Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia-spectrum-and-other-psychotic-disorders", title: "Schizophrenia Spectrum and Other Psychotic Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Attribution to specific psychiatrists and dates was not verified from a primary source."
+- "Snezhnevsky and colleagues in the 1960s and the status in the Russian ICD-10 adaptation were confirmed from a secondary page; the Bloch and Reddaway title, WPA details and the Arabic source book (p. 126) were not checked."
 - "The extent of political misuse remains debated in the literature and was not summarized in detail."
 ---
 

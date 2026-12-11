@@ -13,7 +13,8 @@ related:
 - id: "thk-abandura", title: "Albert Bandura", type: "مفكر"
 - id: "con-habit-character-formation", title: "Habit & Character Formation", type: "مفهوم"
 - id: "con-mastery-motive", title: "Mastery Motive", type: "مفهوم"
-gaps: []
+gaps:
+- "Weick (1984) was confirmed and Duhigg (2012) as Random House; the Arabic source book (p. 239) and Bandura (1997) were not checked."
 ---
 
 # Small Wins

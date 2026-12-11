@@ -14,6 +14,7 @@ related:
 - id: "thk-yalom", title: "Irvin D. Yalom", type: "مفكر"
 - id: "con-closed-groups", title: "Closed Groups", type: "مفهوم"
 gaps:
+- "Yalom and Leszcz (2005, Basic Books) was confirmed; Corey (2016) edition year varies by listing; the Arabic source book (p. 1) was not read."
 - "First authors of the single-session format were not confirmed."
 ---
 

@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "thk-vygotsky", title: "Lev Vygotsky", type: "مفكر"
 gaps:
-- "Source book's presentation was not read."
+- "Full texts of cited works and the Arabic constructivism source (2016, p. 195) were not examined."
 ---
 
 # Sociocultural Constructivism

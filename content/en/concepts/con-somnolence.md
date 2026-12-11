@@ -11,7 +11,8 @@ crumb: "Psychiatry ← Concepts ← Somnolence"
 edges: []
 related:
 - id: "con-non-rapid-eye-movement-sleep", title: "Non-Rapid Eye Movement Sleep", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of cited works and the Arabic term source (2024, p. 1) were not examined."
 ---
 
 # Somnolence

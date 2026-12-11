@@ -13,7 +13,8 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-group-membership", title: "Group Membership", type: "مفهوم"
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
-gaps: []
+gaps:
+- "The Schachter 1959 finding and McClelland's and Murray's role were confirmed from a secondary page; Baumeister and Leary (1995), McClelland (1987) and the Arabic source book (p. 340) were not checked."
 ---
 
 # Social Affiliation

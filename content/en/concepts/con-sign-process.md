@@ -14,7 +14,7 @@ related:
 - id: "thk-ferdinand-de-saussure", title: "Ferdinand de Saussure", type: "مفكر"
 - id: "con-signifier-signified", title: "Signifier and Signified", type: "مفهوم"
 gaps:
-- "The specific definition given in the source dictionary was not read; this page follows general semiotic usage."
+- "Semiosis as sign process, Peirce's triad of sign, object and interpretant, and the chain of interpretants were confirmed from public pages; the Saussure and Chandler references and the Arabic dictionary definition (p. 377) were not read."
 ---
 
 # Sign Process
