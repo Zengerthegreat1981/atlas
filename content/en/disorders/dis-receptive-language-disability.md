@@ -15,7 +15,7 @@ related:
 - id: "dis-language-delay", title: "Language Delay", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-auditory-aphasia", title: "Auditory Aphasia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The terminology differs between education, speech pathology and psychiatric manuals; the match to current DSM or ICD terms was not checked in a source page."
+- "Full texts of DSM-5-TR (2022), APA Dictionary of Psychology (2015), and the Arabic source book (p. 66) were not checked; ICD-10 (F80.2), CATALISE-2 (Bishop et al., 2017), and DSM/ICD terminology alignment were checked via WHO ICD-10, Crossref, PubMed, and Wikipedia."
 - "Prevalence figures were omitted."
 ---
 
@@ -48,5 +48,5 @@ Descriptions of support include language therapy, adapted classroom teaching, vi
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Bishop, D. V. M., Snowling, M. J., Thompson, P. A., Greenhalgh, T., & the CATALISE-2 consortium. (2017). Phase 2 of CATALISE: A multinational and multidisciplinary Delphi consensus study of problems with language development. Journal of Child Psychology and Psychiatry, 58(10), 1068-1080.
+- Bishop, D. V. M., Snowling, M. J., Thompson, P. A., Greenhalgh, T., & the CATALISE-2 consortium. (2017). Phase 2 of CATALISE: A multinational and multidisciplinary Delphi consensus study of problems with language development: Terminology. Journal of Child Psychology and Psychiatry, 58(10), 1068-1080.
 - Term source in the Atlas book collection: ت - ٤٦٤١١٤٤ كمال سالم سيسالم, p. 66.

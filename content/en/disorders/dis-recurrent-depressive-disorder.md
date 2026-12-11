@@ -15,8 +15,8 @@ related:
 - id: "dis-mild-depressive-episode", title: "Mild Depressive Episode", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-moderate-depressive-episode", title: "Moderate Depressive Episode", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 definition, including the minimum gap between episodes, was summarized in general terms and not checked."
-- "Relapse statistics were not included."
+- "The exact 1992 ICD-10 Blue Book wording for the inter-episode interval, DSM-5-TR (2022), Kaplan & Sadock (2017), APA Dictionary (2015), and the Arabic source book (p. 315) were not checked; ICD-10 F33 categories and recurrence risk factors were checked via WHO ICD-10, PMC, and Wikipedia."
+- "Relapse statistics were not included in the body text."
 ---
 
 # Recurrent Depressive Disorder

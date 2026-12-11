@@ -15,13 +15,13 @@ related:
 - id: "dis-essential-hypertension", title: "Essential Hypertension", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bronchial-asthma", title: "Bronchial Asthma", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of conditions included under this heading differs between authors and was not checked against the source book."
-- "Evidence strength for specific psychological treatments was not assessed."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The historical source book's exact grouping of conditions was not verified."
 ---
 
 # Psychosomatic Gastrointestinal Disorders
 
-Psychosomatic gastrointestinal disorders are digestive conditions in which psychological and emotional factors are thought to play a role in onset, symptoms or course. Examples that are often named include peptic ulcer, irritable bowel syndrome, functional dyspepsia, ulcerative colitis and Crohn's disease, though the last two are inflammatory diseases whose psychological component is more modest. The category comes from the psychosomatic tradition of the twentieth century and is not an official diagnosis in current manuals.
+Psychosomatic gastrointestinal disorders is a historical descriptive grouping, not a current formal diagnosis. Current clinical sources use disorders of gut-brain interaction for functional gastrointestinal disorders such as irritable bowel syndrome and functional dyspepsia. These conditions involve combinations of visceral hypersensitivity, motility disturbance, immune and mucosal function, microbiota, and central nervous-system processing.
 
 ## Origins
 
@@ -48,5 +48,5 @@ Texts describe combined medical and psychological care, which can include educat
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- Merck Manual Professional Edition. Disorders of Gut-Brain Interaction.
 - Term source in the Atlas book collection: الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا, p. 140.

@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-needs", title: "Needs", type: "مفهوم"
 gaps:
-- "The source book's claims were not evaluated line by line."
-- "No source page was opened for this entry."
+- "The Arabic translation of Gary Wilson's book (p. 198) was not checked line by line."
+- "Full texts of Kraus et al. (2016) and the official WHO ICD-11 entry were not read; claims were checked against the PubMed abstract, PMC debate literature, Wikipedia, and Crossref."
 ---
 
 # Rebooting

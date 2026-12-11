@@ -17,6 +17,7 @@ related:
 gaps:
 - "The older distinction between psychic and organic vaginismus was described in general terms and not checked in a source page."
 - "Current DSM-5-TR terminology is summarized without quoted criteria."
+- "Confirmed from an opened Wikipedia page: definition as involuntary muscle spasm, fear of pain as underlying cause, sexual assault history among risk factors, graduated exposure and pelvic floor physical therapy. Not confirmed from an opened source: the DSM-5 merger, ICD-10 and ICD-11 placement, the psychic versus organic history, and the Arabic source book."
 ---
 
 # Psychic Vaginismus

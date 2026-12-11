@@ -14,7 +14,7 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
 - "The exact definition used in the Arabic handbook was not checked."
-- "No source page was opened for this entry."
+- "Lewin (1951) was confirmed; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Situation

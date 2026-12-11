@@ -15,7 +15,7 @@ related:
 - id: "thk-bowlby", title: "John Bowlby", type: "مفكر"
 gaps:
 - "The specific definition in the Arabic source was not checked."
-- "No source page was opened for this entry."
+- "Maslow (1943) was confirmed and covers safety needs; Bowlby (1988) was not opened; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Security

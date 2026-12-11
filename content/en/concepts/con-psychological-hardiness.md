@@ -15,7 +15,7 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
 - "Reliability and validity figures for specific hardiness scales were not checked."
-- "No source page was opened for this entry."
+- "Kobasa (1979) and Maddi and Kobasa (1984, Dow Jones-Irwin) and the three components were confirmed from public sources; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Hardiness
@@ -32,7 +32,7 @@ Hardiness is commonly broken into three components. Commitment is the tendency t
 
 ## Applications
 
-Hardiness has been studied in military personnel, health workers, students and patients, and training programs aim to strengthen these attitudes. It is often discussed with resilience and self-efficacy, which overlap but are not identical to it.
+Hardiness has been studied in military personnel, teachers, firefighters, students and patients, and training programs aim to strengthen these attitudes. It is often discussed with resilience and self-efficacy, which overlap but are not identical to it.
 
 ## Criticism
 

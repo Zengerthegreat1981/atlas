@@ -15,8 +15,7 @@ related:
 - id: "dis-hypersomnia", title: "Hypersomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-sedatives-or-hypnotics", title: "Mental and Behavioural Disorders due to Use of Sedatives or Hypnotics", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Which medications most often cause rebound insomnia was not verified."
-- "Typical timeframes of the rebound were not checked in a source page."
+- "Full texts of ICSD-3 (2014), DSM-5-TR (2022), Kaplan & Sadock (2017), and the Arabic source book (p. 79) were not checked; short-acting hypnotic associations and typical 1-3 night duration were checked via PubMed (Gillin et al., 1989) and Wikipedia."
 ---
 
 # Rebound Insomnia

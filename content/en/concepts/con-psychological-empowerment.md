@@ -15,7 +15,7 @@ related:
 - id: "sch-humanistic", title: "Humanistic Psychology", type: "مدرسة"
 gaps:
 - "Page numbers and exact scope of each cited model were not checked against the sources."
-- "No source page was opened for this entry."
+- "Zimmerman (1995) citation details were confirmed from public bibliographic records; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Empowerment

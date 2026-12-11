@@ -17,6 +17,7 @@ related:
 - id: "con-anxiety", title: "Anxiety", type: "مفهوم"
 gaps:
 - "Historical attributions follow standard reviews of electrodermal research and were not checked against the original papers."
+- "Confirmed from an opened Wikipedia page: Féré 1888, skin potential work in 1889, Jung using the meter in word association studies in 1906, tonic and phasic components, 1 to 3 second delay, microsiemens, polygraph and biofeedback uses, and the confounds. Not confirmed: Riklin as co-author, the exosomatic and endosomatic terminology, the cited handbook chapters, and the Arabic source book."
 ---
 
 # Psychogalvanic Response
@@ -25,7 +26,7 @@ The psychogalvanic response, abbreviated PGR, is an older name for the change in
 
 ## Origins
 
-Observations of electrical changes in the skin were made in the late nineteenth century. Charles Féré reported in 1888 that skin resistance changed in response to sensory stimulation, and Ivane Tarchanov described changes in skin potential in 1890. Early twentieth century researchers studied the effect in relation to emotion, and Carl Jung and Franz Riklin used it in word association experiments to show that emotionally charged words produce a response, which supported Jung's idea of the complex. The device was one of the first tools of psychophysiology.
+Observations of electrical changes in the skin were made in the late nineteenth century. Charles Féré reported in 1888 that skin resistance changed in response to sensory stimulation, and Ivane Tarchanov (also spelled Tarkhnishvili) described changes in skin potential in 1889. Early twentieth century researchers studied the effect in relation to emotion, and Carl Jung and Franz Riklin used it in word association experiments to show that emotionally charged words produce a response, which supported Jung's idea of the complex. The device was one of the first tools of psychophysiology.
 
 ## Measurement
 

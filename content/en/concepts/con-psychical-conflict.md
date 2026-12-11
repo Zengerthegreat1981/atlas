@@ -17,6 +17,7 @@ related:
 - id: "con-id", title: "Id", type: "مفهوم"
 gaps:
 - "The entry overlaps with the existing entry on intrapsychic conflict and concentrates on the classical psychoanalytic account as presented in the encyclopedic dictionary."
+- "Confirmed from an opened Wikipedia page: the 1923 structural model, conflict among id, ego and superego, the ego serving three masters, and defence mechanisms such as repression. Not confirmed: the 1890s origins, compromise formation as presented by Brenner (1982), the Laplanche and Pontalis wording, and the Arabic source book."
 ---
 
 # Psychical Conflict

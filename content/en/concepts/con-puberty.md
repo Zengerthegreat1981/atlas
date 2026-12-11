@@ -13,13 +13,13 @@ related:
 - id: "con-adolescent-depression", title: "Adolescent Depression", type: "مفهوم"
 - id: "thk-erikson", title: "Erik Erikson", type: "مفكر"
 gaps:
-- "Edition and page details of the cited textbook were not checked."
-- "No source page was opened for this entry."
+- "The Arabic source-book citation could not be checked in a public source."
+- "Edition details of the cited textbook were not verified."
 ---
 
 # Puberty
 
-Puberty is the stage of development in which a child's body becomes sexually mature and capable of reproduction, through hormonal and physical changes. It marks the transition from childhood toward adolescence and has psychological and social consequences as well as biological ones. It matters in psychology because the timing and experience of puberty relate to body image, mood, relationships and risk behavior.
+Puberty is a period of hormonal and physical change through which the body matures sexually. It is part of adolescent development, although the timing and speed of changes differ among individuals. Hormonal and neurodevelopmental changes are also associated with psychosocial and emotional changes.
 
 ## Origins
 
@@ -40,5 +40,5 @@ Parents and educators may need to provide accurate information about body change
 ## Sources
 
 - Steinberg, L. Adolescence. McGraw-Hill.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- National Institutes of Health. Navigating Puberty: A Time of Changes and Challenges.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 198.

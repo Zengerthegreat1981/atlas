@@ -15,37 +15,34 @@ related:
 - id: "dis-hypersomnia", title: "Hypersomnia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-non-rapid-eye-movement-sleep-arousal-disorders", title: "Non-Rapid Eye Movement Sleep Arousal Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The link to later neurodegenerative disease was described qualitatively and no risk figures were verified."
-- "Details of the polysomnographic criteria were summarized in general terms."
+- "The Atlas source-book citation could not be checked in a public source."
 ---
 
 # Rapid Eye Movement Sleep Behavior Disorder
 
-Rapid eye movement sleep behavior disorder, usually abbreviated RBD, is a sleep disorder in which people act out their dreams because the normal muscle paralysis of REM sleep is incomplete or absent. This can lead to shouting, punching, kicking or falling out of bed, and to injury of the sleeper or bed partner. It is classed among the parasomnias in DSM-5-TR and in the sleep disorder classifications, and it is notable for its relationship with later neurodegenerative disease.
+Rapid eye movement sleep behavior disorder (RBD) is a parasomnia involving abnormal or disruptive behavior during REM sleep. It can include talking, shouting, gesturing, punching, kicking, sitting up, or leaving the bed, and it can cause sleep disruption or injury.
 
 ## Clinical Features
 
-Episodes occur during REM sleep, typically in the later part of the night. The person may report vivid, action-filled or frightening dreams that match the movements seen by a bed partner. On waking, people usually become alert quickly and can often recall a dream, unlike in sleepwalking, where awareness is clouded. Episodes can cause injury and distress, and many people first seek help after an accident.
+RBD is characterized by behavior emerging during REM sleep. The AASM practice guide notes a risk of injury to the sleeper or bed partner.
 
 ## Diagnosis
 
-Confirmation is by overnight polysomnography, a sleep study that shows REM sleep without the expected loss of muscle tone, together with complex movements or vocalizations. Clinicians also review medications, since some antidepressants can bring on or worsen the problem, and consider other sleep conditions that may look similar, including NREM arousal disorders, nightmare disorder and nocturnal seizures.
+Polysomnography can show REM sleep without normal muscle atonia. Diagnostic criteria include REM sleep without atonia plus a history of injurious or potentially injurious sleep behavior or abnormal REM behavior documented during polysomnography; other explanations must be considered.
 
 ## Associations
 
-Idiopathic RBD in middle-aged and older adults has been linked in long-term follow-up studies to later development of synucleinopathies, including Parkinson's disease, dementia with Lewy bodies and multiple system atrophy. For this reason RBD is considered a possible early marker of these conditions, and it is an active area of research. A secondary form is seen in narcolepsy, with some medications, and after brainstem lesions.
+RBD may be idiopathic or secondary. The AASM guide reports associations with synucleinopathies, including Parkinson disease, dementia with Lewy bodies, and multiple system atrophy; it also describes associations with narcolepsy, neurological disorders, and medications.
 
 ## Presentation Across Ages
 
-RBD is more commonly recognized in older men than in younger people, although this may reflect patterns of detection.
+The AASM guide states that RBD usually presents after age 50, although it can affect any age group, and reports a male predominance.
 
 ## Care in General Terms
 
-Descriptions of management emphasise protecting the sleeping environment, reviewing contributing medications and treatment under specialist guidance. Individual plans are made by clinicians.
+The AASM recommends modifying the sleep environment for people with sleep-related injury. Treatment and medication decisions require specialist clinical guidance.
 
 ## Sources
 
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- American Academy of Sleep Medicine. (2014). International Classification of Sleep Disorders (3rd ed.). American Academy of Sleep Medicine.
-- Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- American Academy of Sleep Medicine. Best Practice Guide for the Treatment of REM Sleep Behavior Disorder.
 - Term source in the Atlas book collection: Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية, p. 146.

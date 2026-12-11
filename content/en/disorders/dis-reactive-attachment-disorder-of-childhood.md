@@ -15,7 +15,7 @@ related:
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording of the category and the age at onset specified there were not checked in a source page."
+- "Full texts of DSM-5-TR, Kaplan & Sadock (2017), APA Dictionary of Psychology (2015), and the Arabic source book (p. 374) were not checked."
 - "The distinction from disinhibited social engagement disorder was summarized in general terms."
 ---
 
@@ -25,7 +25,7 @@ Reactive attachment disorder of childhood is a condition in which a young child 
 
 ## Clinical Features
 
-Descriptions mention a child who is emotionally withdrawn, rarely seeks comfort when distressed, shows limited positive emotion and may display unexplained irritability, sadness or fearfulness in ordinary interactions with caregivers. Features usually appear before five years of age. Earlier ICD-10 text described an inhibited and a disinhibited form, which DSM-5 later separated into reactive attachment disorder and disinhibited social engagement disorder.
+Descriptions mention a child who is emotionally withdrawn, rarely seeks comfort when distressed, shows limited positive emotion and may display unexplained irritability, sadness or fearfulness in ordinary interactions with caregivers. Features begin before five years of age (ICD-10 specifies onset in the first five years of life). Earlier DSM-IV text described an inhibited and a disinhibited subtype of reactive attachment disorder, which DSM-5 separated into reactive attachment disorder and disinhibited social engagement disorder; ICD-10 already listed reactive attachment disorder of childhood (F94.1) and disinhibited attachment disorder of childhood (F94.2) as distinct categories.
 
 ## Causes and Context
 

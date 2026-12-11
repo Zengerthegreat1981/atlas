@@ -14,32 +14,30 @@ related:
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 - id: "con-psychological-field", title: "Psychological Field", type: "مفهوم"
 gaps:
-- "Replication details and the dictionary's wording were not checked."
-- "No source page was opened for this entry."
+- "The Atlas source-book citation could not be checked in a public source."
 ---
 
 # Quasi-Need
 
-A quasi-need is a term from Kurt Lewin's field theory for a tension state created by an intention or commitment to do something, as distinct from a basic need such as hunger. It works like a need in producing a drive to finish an action, but it arises from the person's own decision or from a situation's demands. It matters because it helped explain motivation for everyday tasks and the memory for interrupted activities.
+A quasi-need is Kurt Lewin’s term for a tension system formed by a purpose or intention. In his field theory, it tends toward discharge through actions that execute the purpose.
 
 ## Origins
 
-Lewin and his students used the concept in the 1920s and 1930s in experiments in Berlin. Bluma Zeigarnik's work on memory for unfinished tasks is the best-known example, showing that interrupted tasks were often recalled better than completed ones, which was interpreted as a sign of lingering tension. The term appears in the Arabic psychology dictionary used here.
+Lewin’s survey of experimental investigations discusses quasi-needs in connection with interrupted activity. It also discusses Bluma Zeigarnik’s research on retention of completed and uncompleted activities.
 
 ## Core Idea
 
-When a person forms an intention, such as to mail a letter, a system of tension is set up in the person that tends toward discharge when the goal is reached. This tension is described as quasi-need to mark that it is not a biological need. Many ordinary pursuits, interests and obligations can be treated in the same way. The strength of the tension depends on the importance of the goal and on how close the person is to completing it.
+In Lewin’s account, an intention creates a quasi-need, dynamically a tension system. Experiments on interrupted activity reported a tendency to resume an interrupted task; the account interprets goal attainment as discharging the tension system.
 
 ## Applications
 
-The notion was used to understand resumption of interrupted tasks, the pull of unfinished business, substitution of one activity for another, and the influence of group goals. It has been invoked in discussions of procrastination and task persistence.
+The concept was used to interpret resumption of interrupted activities and the retention of uncompleted activities.
 
 ## Criticism
 
-Later research found that the effect on memory is not stable across conditions, and that motivation and mood matter. Cognitive theories of goals and self-regulation have since reframed the ideas without Lewin's field vocabulary.
+The term is part of Lewin’s historical field-theory vocabulary. Its explanatory status should be distinguished from a current diagnostic or clinical construct.
 
 ## Sources
 
-- Lewin, K. (1935). A Dynamic Theory of Personality. McGraw-Hill.
-- Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen. Psychologische Forschung, 9, 1-85.
+- Lewin, K. *A Dynamic Theory of Personality*, survey of experimental investigations.
 - Term source in the Atlas book collection: معجم علم النفس ٣ (2), p. 400.

@@ -14,8 +14,8 @@ related:
 - id: "con-ordinal-scale", title: "Ordinal Scale", type: "مفهوم"
 - id: "con-nominal-scale", title: "Nominal Scale", type: "مفهوم"
 gaps:
-- "The wording of the Arabic textbook was not checked."
-- "No source page was opened for this entry."
+- "The wording of the Arabic textbook (p. 793) was not checked."
+- "Full texts of Stevens (1946) and Anastasi & Urbina were not read; claims were checked against Wikipedia and bibliographic records."
 ---
 
 # Ratio Scale

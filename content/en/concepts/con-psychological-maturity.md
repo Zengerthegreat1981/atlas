@@ -15,7 +15,7 @@ related:
 - id: "thk-maslow", title: "Abraham Maslow", type: "مفكر"
 gaps:
 - "No unified definition or standard measure was confirmed."
-- "No source page was opened for this entry."
+- "Erikson (1950) Childhood and Society (Norton) was confirmed; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Maturity

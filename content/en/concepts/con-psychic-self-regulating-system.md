@@ -17,6 +17,7 @@ related:
 - id: "con-dream-material", title: "Dream Material", type: "مفهوم"
 gaps:
 - "The entry follows summaries of Jung's view and does not cite particular volumes by page."
+- "Confirmed from opened pages: compensation and self-regulation are treated in Collected Works Vol. 8 (IAAP abstracts). Not confirmed: the separation from Freud around 1913, the exact edition years of the cited works, and the Arabic source book. The 1935 London lectures are published separately from Vol. 8 according to one search result."
 ---
 
 # Psychic Self-Regulating System

@@ -17,6 +17,7 @@ related:
 gaps:
 - "Prevalence and prognosis were not reviewed."
 - "Terminology across editions of DSM and ICD was summarized without a source page."
+- "Confirmed from an opened article (PMC8996087): nonorganic hearing loss includes malingering and other motives, with ABR, OAE and ASSR used as objective tests and a non-confrontational approach advised. Not confirmed: the details on children, school stress, recovery after reassurance, ICD-10 placement, and the Arabic source book."
 ---
 
 # Psychogenic Deafness

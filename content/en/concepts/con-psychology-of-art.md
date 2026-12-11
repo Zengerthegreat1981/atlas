@@ -15,7 +15,7 @@ related:
 - id: "sch-gestalt-therapy", title: "Gestalt Therapy", type: "مدرسة"
 gaps:
 - "Scope of the source book's own treatment was not checked."
-- "No source page was opened for this entry."
+- "Arnheim (1954, University of California Press) was confirmed; the Arabic source-book citation was not checked."
 ---
 
 # Psychology of Art

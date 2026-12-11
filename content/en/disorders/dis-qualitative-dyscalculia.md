@@ -15,37 +15,36 @@ related:
 - id: "dis-math-anxiety", title: "Math Anxiety", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The qualitative versus quantitative classification is attributed to a source book; its original author was not identified here."
-- "Prevalence figures were omitted."
+- "The status and original source of the qualitative-versus-quantitative classification could not be established from public clinical sources."
+- "The Atlas source-book citation could not be checked in a public source."
 ---
 
 # Qualitative Dyscalculia
 
-Qualitative dyscalculia is a subtype label for specific difficulty with mathematics in which the person's problems lie in the processes and strategies used to solve problems, such as understanding operations, sequencing steps or recognizing the structure of a task, in contrast with problems of basic number sense. It appears in an Arabic textbook on learning disabilities, where it is paired with quantitative dyscalculia. The pair is a descriptive teaching classification and not a category in DSM-5-TR or ICD-11.
+Qualitative dyscalculia is a descriptive label for difficulty conceptualizing mathematical processes. It is not the diagnostic term used by current DSM-based public guidance, which uses specific learning disorder with impairment in mathematics.
 
 ## Place Within Dyscalculia
 
-Developmental dyscalculia is a specific learning disorder with impairment in mathematics. Its core deficits are commonly described as problems with number sense, memorizing arithmetic facts, accurate or fluent calculation and mathematical reasoning. Different authors have proposed subtypes, based on whether difficulty centers on numbers and quantities or on the procedures and reasoning that use them. The qualitative subtype refers to the second.
+The American Psychiatric Association describes dyscalculia as difficulty learning number-related concepts, processing numerical information, learning arithmetic facts, or using symbols and functions for accurate or fluent calculations. It identifies number sense, arithmetic-fact memorization, calculation, and mathematical reasoning as relevant areas.
 
 ## Described Features
 
-In general descriptions, a child with qualitative difficulties may understand what a number means yet struggle to carry out multi-step procedures, to read the wording of a problem, to select the right operation, to keep place in a calculation or to see the pattern in a sequence. Errors can reflect confusion in strategy rather than in counting. Language, working memory and attention are sometimes implicated in these problems.
+An Australian dyscalculia association uses “qualitative” for difficulty conceptualizing mathematical processes. It also notes that individuals may struggle with the mechanics of mathematics, working memory during multistep problems, mathematical language, number lines, and place value.
 
 ## Assessment
 
-A diagnosis of specific learning disorder requires that academic skills are substantially below what is expected for age, begin during school years, cause interference and are not better explained by intellectual disability, sensory problems, inadequate instruction or other conditions. Educational psychologists use standardized math tests, error analysis and observation of how the child solves problems to describe the pattern.
+The label alone does not establish a diagnosis. A formal assessment considers the person’s overall mathematical difficulties and their educational context.
 
 ## Educational Approaches
 
-Literature on mathematics learning difficulties describes explicit, structured teaching, visual and concrete materials, step-by-step strategy instruction, and attention to anxiety about math. Individual programs are developed by teachers and specialists.
+APA guidance describes effective support for specific learning disorders as systematic, intensive, and individualized instruction, with strategies to improve difficulties or compensate for them.
 
 ## Note on the Label
 
-Because the qualitative and quantitative distinction is not standardized, readers should check how a given author defines it.
+Because the qualitative-versus-quantitative distinction is not standardized in the public diagnostic guidance reviewed, readers should check how a particular author uses it.
 
 ## Sources
 
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- Butterworth, B., Varma, S., & Laurillard, D. (2011). Dyscalculia: From brain to education. Science, 332(6033), 1049-1053.
+- American Psychiatric Association. What Are Specific Learning Disorders?
+- Australian Dyslexia Association. Dyslexia, Dysgraphia and Dyscalculia.
 - Term source in the Atlas book collection: الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم, p. 581.

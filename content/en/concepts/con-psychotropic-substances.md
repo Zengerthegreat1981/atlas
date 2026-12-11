@@ -14,13 +14,13 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Edition details and the source book's own classification were not checked."
-- "No source page was opened for this entry."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The source book's own classification was not verified."
 ---
 
 # Psychotropic Substances
 
-Psychotropic substances are chemical agents that act on the central nervous system and alter mood, perception, thinking or behavior. The group includes prescribed medicines, such as antidepressants, antipsychotics, mood stabilizers, anxiolytics and stimulants, and also substances used outside medicine, such as alcohol, cannabis, opioids and hallucinogens. The term matters in psychiatry, pharmacology and drug policy because these substances can both treat illness and cause harm.
+Psychotropic substances are a legal category in the 1971 Convention on Psychotropic Substances: natural or synthetic substances, or natural material, placed in one of its four schedules. The Convention recognizes medical and scientific uses while establishing international controls. Broader clinical uses of “psychotropic” vary by context.
 
 ## Origins
 
@@ -40,6 +40,6 @@ People disagree about how widely such drugs should be prescribed, how to weigh b
 
 ## Sources
 
+- United Nations Office on Drugs and Crime. Convention on Psychotropic Substances, 1971.
 - Stahl, S. M. Stahl's Essential Psychopharmacology. Cambridge University Press.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
 - Term source in the Atlas book collection: Kotobati - فهم - الأمراض - النفسية - منطقيا - ، - دين - برنيت, p. 333.

@@ -14,7 +14,7 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
 - "No single originator is claimed; the term labels a general tradition."
-- "No source page was opened for this entry."
+- "Core definition was checked against public dictionary and encyclopedia entries (Merriam-Webster, Store norske leksikon); the Arabic source-book citation and the listed Sources entries were not checked."
 ---
 
 # Psychological Atomism

@@ -15,7 +15,7 @@ related:
 - id: "dis-dissociative-anaesthesia-and-sensory-loss", title: "Dissociative Anaesthesia and Sensory Loss", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-somatic-symptom-disorder", title: "Somatic Symptom Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Epidemiological data and treatment outcomes were not reviewed."
+- "Hoover's sign, positive-sign diagnosis, explanation and physiotherapy were confirmed from public sources (Merck Manual, a PMC review); DSM-5-TR, ICD-10 and the favorable-outcome factors were not opened, and the Arabic source-book citation was not checked."
 - "The history of the term hysterical paralysis was summarized without citing specific authors."
 ---
 

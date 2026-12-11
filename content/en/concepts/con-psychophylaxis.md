@@ -13,13 +13,13 @@ related:
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 - id: "con-psychological-security", title: "Psychological Security", type: "مفهوم"
 gaps:
-- "Etymology and first author of the term were not confirmed."
-- "No source page was opened for this entry."
+- "The term was not located in the public authoritative sources searched."
+- "The Arabic source-book citation, etymology, and first use could not be checked in a public source."
 ---
 
 # Psychophylaxis
 
-Psychophylaxis is an older term for the prevention of mental and emotional disorders, meaning the protective care of mental health before illness develops. In the Arabic dictionary used here it is rendered as psychological prevention. The idea matters because modern mental health practice puts increasing weight on prevention and early intervention.
+Psychophylaxis is not a standard current term in the public authoritative mental-health sources reviewed for this entry. The Arabic source renders it as psychological prevention. This page therefore uses it only as a historical or source-specific label for mental-disorder prevention, rather than as a defined contemporary diagnosis or method.
 
 ## Origins
 
@@ -40,5 +40,5 @@ Evidence for the effectiveness of preventive programs is uneven, and effects can
 ## Sources
 
 - Caplan, G. (1964). Principles of Preventive Psychiatry. Basic Books.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- World Health Organization. Prevention of Mental Disorders: Effective Interventions and Policy Options.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 407.

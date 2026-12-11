@@ -13,8 +13,7 @@ related:
 - id: "con-pleasure-ego", title: "Pleasure Ego", type: "مفهوم"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "The dictionary's account and exact passages in Freud were not checked."
-- "No source page was opened for this entry."
+- "The Arabic encyclopedic dictionary (p. 164) and full texts of Freud (1915) and Laplanche & Pontalis (1973) were not read; claims were checked against Wikipedia, Encyclopedia.com, and bibliographic records."
 ---
 
 # Reality Ego
@@ -23,7 +22,7 @@ Reality ego is a term from psychoanalytic theory for the stage or form of the eg
 
 ## Origins
 
-Sigmund Freud used the contrast between the pleasure ego and the reality ego in his writings of the mid 1910s. In his account, the early ego is dominated by the search for pleasure and gradually becomes capable of distinguishing inner from outer and of postponing satisfaction. The term is explained in the French psychoanalytic encyclopedic dictionary used as the source here, which traces the notion through Freud's work.
+Sigmund Freud used the contrast between the pleasure ego and the reality ego in his writings of the 1910s (introducing it in 1911 and revising it in 1915). In his account, the early ego is dominated by the search for pleasure and gradually becomes capable of distinguishing inner from outer and of postponing satisfaction. The term is explained in the French psychoanalytic encyclopedic dictionary used as the source here, which traces the notion through Freud's work.
 
 ## Core Idea
 

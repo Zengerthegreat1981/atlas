@@ -13,8 +13,8 @@ related:
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 gaps:
-- "How the source workbook defines the term and whether it coined it were not confirmed."
-- "No source page was opened for this entry."
+- "The exact wording of the Arabic workbook edition (2018, p. 167) and whether Strosahl and Robinson coined the expression were not confirmed."
+- "Full texts of Strosahl & Robinson and Segal et al. were not read; claims were checked against secondary summaries, Wikipedia, and bibliographic records."
 ---
 
 # Reactive Mind

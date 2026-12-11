@@ -13,13 +13,13 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-interval-scale", title: "Interval Scale", type: "مفهوم"
 gaps:
-- "The specific tests named in the source textbook were not checked."
-- "No source page was opened for this entry."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The source book's specific test examples were not verified."
 ---
 
 # Psychomotor Speed
 
-Psychomotor speed is the rate at which a person can perceive information, decide and carry out a motor response, such as pressing a key, tapping or writing. It is a basic component of cognitive and behavioral performance. It matters in assessment because slowing is a sensitive sign of many conditions, including fatigue, depression, medication effects, brain injury and aging.
+Psychomotor speed is a related term for processing speed in the National Library of Medicine's MeSH vocabulary. Processing speed is the time taken to understand and perform a mental task; unlike reaction time, it need not include a motor response. It is assessed by many neuropsychological tests.
 
 ## Origins
 
@@ -40,5 +40,5 @@ Performance depends on motivation, practice, motor problems, vision and test anx
 ## Sources
 
 - Salthouse, T. A. (1996). The processing-speed theory of adult age differences in cognition. Psychological Review, 103(3), 403-428.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- National Library of Medicine. Medical Subject Headings: Processing Speed.
 - Term source in the Atlas book collection: ◆. القياس النفسي لــ د. صفوت فرج ◆. مفهرس, p. 837.

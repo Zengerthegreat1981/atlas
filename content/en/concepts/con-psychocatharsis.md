@@ -17,6 +17,7 @@ related:
 - id: "con-emotional-management", title: "Emotional Management", type: "مفهوم"
 gaps:
 - "The word psychocatharsis is rare in English; the dictionary entry is treated as a name for emotional release in therapy and the entry follows the standard discussion of catharsis."
+- "Confirmed from an opened Wikipedia page: Aristotle's use and the dispute over its meaning, the Breuer and Freud method in Studies on Hysteria (1895), Freud replacing hypnosis with free association, and Moreno's psychodrama. Not confirmed from an opened source: the details of Bushman (2002) and Pennebaker (1997) as described, and the Arabic source book."
 ---
 
 # Psychocatharsis

@@ -14,7 +14,7 @@ related:
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
 - "Dates for the first clinics were not confirmed."
-- "No source page was opened for this entry."
+- "The general description of clinics was not matched to an opened public source; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Clinic

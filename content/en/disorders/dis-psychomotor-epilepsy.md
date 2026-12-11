@@ -15,13 +15,13 @@ related:
 - id: "dis-idiopathic-epilepsy", title: "Idiopathic Epilepsy", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-jacksonian-epilepsy", title: "Jacksonian Epilepsy", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The modern name is given as temporal lobe or focal impaired-awareness seizures; the exact correspondence was not checked in a source page."
-- "No treatment details were included."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The historical use of the label in the source book was not independently checked."
 ---
 
 # Psychomotor Epilepsy
 
-Psychomotor epilepsy is an older name for epilepsy with complex partial seizures, in which awareness is impaired and the person shows automatic behavior such as lip smacking, fumbling or wandering. These seizures usually arise in the temporal lobe, and the term is also often used as a synonym for temporal lobe epilepsy. The Arabic source gives it as psychomotor epilepsy. It matters to psychiatry because the seizures can include emotional, perceptual and behavioral phenomena that resemble psychiatric symptoms.
+Psychomotor epilepsy is an obsolete seizure label. In the ILAE 2017 operational classification, “psychomotor” maps to focal impaired-awareness seizures, while the earlier term “complex partial seizure” also maps to that category. It is not a synonym for temporal lobe epilepsy: focal impaired-awareness seizures and temporal-lobe seizures are not in a one-to-one correspondence.
 
 ## Terminology
 
@@ -45,7 +45,7 @@ Management is a medical matter, usually involving anti-seizure medication and, f
 
 ## Sources
 
-- Fisher, R. S., Acevedo, C., Arzimanoglou, A., et al. (2014). ILAE official report: A practical clinical definition of epilepsy. Epilepsia, 55(4), 475-482.
+- Fisher, R. S., Cross, J. H., French, J. A., et al. (2017). Operational classification of seizure types by the International League Against Epilepsy. Epilepsia, 58(4), 522-530.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 197.

@@ -15,7 +15,7 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
 - "The dictionary entry may define the term more broadly than Lewin's usage."
-- "No source page was opened for this entry."
+- "Lewin's field theory, life space and Field Theory in Social Science (1951, Harper) were confirmed from public sources; the Arabic source-book citation was not checked."
 ---
 
 # Psychological Field
@@ -24,7 +24,7 @@ The psychological field is the total set of facts that influence a person's beha
 
 ## Origins
 
-The concept is most closely associated with Kurt Lewin, who developed field theory in social and personality psychology, drawing on analogies from physics and on Gestalt psychology. In his framework the relevant field is the life space, meaning the person together with the environment as perceived by that person. Dictionaries also use the term more generally for the totality of stimuli and conditions acting at a moment.
+The concept is most closely associated with Kurt Lewin, who developed field theory in social psychology, drawing on the notion of a field from physics. In his framework the relevant field is the life space, meaning the person together with the environment as perceived by that person. Dictionaries also use the term more generally for the totality of stimuli and conditions acting at a moment.
 
 ## Core Idea
 

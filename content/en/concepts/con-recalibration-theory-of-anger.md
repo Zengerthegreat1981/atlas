@@ -14,8 +14,7 @@ related:
 - id: "con-anger-control-in", title: "Anger Control-In", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "The Arabic book's presentation and the later literature were not checked."
-- "No source page was opened for this entry."
+- "The Arabic book's presentation (p. 152) was not checked; Sell et al. (2009) and later cross-cultural work (Sell et al., 2017) were checked via PMC and PubMed."
 ---
 
 # Recalibration Theory of Anger

@@ -17,6 +17,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
 - "The entry follows the psychoanalytic use of the term; current diagnostic definitions of trauma are described in the separate trauma entry and in the diagnostic manuals."
+- "Confirmed from opened pages: deferred action (Nachtraglichkeit) and its link to the 1895 Studies on Hysteria, and the Laplanche and Pontalis dictionary. Not confirmed: the wording of their trauma entry, the Charcot and Janet attributions, Herman (1992), and the Arabic source book."
 ---
 
 # Psychic Trauma

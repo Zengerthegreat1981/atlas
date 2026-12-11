@@ -13,8 +13,7 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "The textbook's own classification and whether it uses the same types was not confirmed."
-- "No source page was opened for this entry."
+- "The Arabic cognitive psychology textbook (p. 320) and full texts of Tulving (1983) and Baddeley et al. were not read; claims were checked against Wikipedia and bibliographic records."
 ---
 
 # Recall Type

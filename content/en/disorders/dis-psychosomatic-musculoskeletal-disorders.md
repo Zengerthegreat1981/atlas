@@ -15,13 +15,13 @@ related:
 - id: "dis-psychosomatic-gastrointestinal-disorders", title: "Psychosomatic Gastrointestinal Disorders", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bruxism", title: "Bruxism", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of conditions grouped under this heading in the source book was not checked."
-- "The strength of evidence linking stress to specific muscle and joint conditions was not reviewed."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The historical source book's exact grouping of conditions was not verified."
 ---
 
 # Psychosomatic Musculoskeletal Disorders
 
-Psychosomatic musculoskeletal disorders are conditions of muscles, joints and connective tissue in which emotional stress and psychological factors are considered to influence the onset, intensity or persistence of symptoms. Chronic tension-type neck and back pain, fibromyalgia and some forms of rheumatoid arthritis are among the conditions discussed under this banner. The phrase belongs to the psychosomatic tradition and is not a formal diagnosis.
+Psychosomatic musculoskeletal disorders is a historical descriptive grouping, not a formal diagnosis. Contemporary pain classification uses a biopsychosocial framework: biological, psychological, and social factors can be relevant to chronic pain. ICD-11 includes chronic primary musculoskeletal pain within chronic primary pain.
 
 ## Concept
 
@@ -48,5 +48,5 @@ Reviews describe approaches that combine physical activity, education, cognitive
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - World Health Organization. (2019). International Classification of Diseases, 11th Revision (ICD-11). World Health Organization.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- International Association for the Study of Pain. Structure of the ICD-11 Classification.
 - Term source in the Atlas book collection: الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا, p. 142.

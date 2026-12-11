@@ -17,6 +17,7 @@ related:
 gaps:
 - "Case series and outcome statistics were not reviewed."
 - "Terminology across editions of DSM and ICD was summarized without a source page."
+- "Confirmed from opened pages (EyeWiki Functional Visual Loss, Wikipedia Functional neurological symptom disorder): pupil examination, optokinetic drum testing, onset after stress, good prognosis with reassurance, and coexisting organic disease. Not confirmed: visual evoked potentials as a test, obstacle avoidance, ICD-10 placement, age and stressor effects on outcome, and the Arabic source book."
 ---
 
 # Psychogenic Blindness
@@ -37,7 +38,7 @@ Case reports link onset to stressful or traumatic events, interpersonal conflict
 
 ## Course
 
-Accounts commonly describe a sudden onset and, in many cases, a recovery over days to months, though some people have longer courses or recurrences. Younger people and those whose symptoms follow an identifiable stressor are described as having a better outlook.
+One clinical review describes the onset as often vague and gradual over days to months, and the outlook as generally good, with the vision normalizing in most patients. Some people have longer courses or recurrences. Reassurance about a favorable outlook is described as an effective approach.
 
 ## Care in General Terms
 

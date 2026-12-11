@@ -15,37 +15,35 @@ related:
 - id: "dis-gelotophobia", title: "Gelotophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-photophobia", title: "Photophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The term appears in lists of named phobias; clinical case literature for it was not found or checked by this page's author."
-- "The Latin root pupa for doll or puppet is stated from general knowledge."
+- "Pupaphobia was not verified as a standard clinical label in the public sources reviewed."
+- "The Atlas source-book citation could not be checked in a public source."
 ---
 
 # Pupaphobia
 
-Pupaphobia is a name given in lists of specific phobias to an intense, irrational fear of puppets, and sometimes dolls. The word is built from the Latin pupa, meaning girl or doll, with the Greek suffix for fear. It is not a diagnosis in DSM-5-TR or ICD-11. It would be classified, if the criteria were met, as a specific phobia of another type.
+Pupaphobia is a nonstandard name sometimes used for fear of puppets or dolls. It was not found as a diagnostic term in the public clinical source reviewed. If a fear of such an object is marked, persistent, and impairing, clinicians assess it using the criteria for specific phobia rather than relying on an informal label.
 
 ## Meaning
 
-Many lists of phobias give a Greek or Latin name to fears of particular objects. These names are mostly coined by compilers and are rarely used in research or in clinical records. Pupaphobia belongs to this group, and the Arabic source book on the psychology of fear includes it among a long catalogue of named phobias.
+Specific phobia is an anxiety disorder characterized by marked and persistent fear of a particular object, activity, or situation. The feared object is avoided or endured with marked anxiety or distress.
 
 ## Features of Specific Phobia
 
-A specific phobia in current manuals involves marked and persistent fear or anxiety about a specific object or situation, which nearly always provokes immediate fear, is actively avoided or endured with intense distress, is out of proportion to actual danger, lasts six months or more and causes clinically significant impairment. Fear of puppets, dolls or similar figures, if it reached that level, would fall under the other type.
+APA’s dictionary notes several traditional subtypes of specific phobia. Fears that do not fit the listed animal, natural-environment, blood-injection-injury, or situational groups may be considered in an “other” category. Whether any fear meets diagnostic criteria depends on its severity, context, persistence, and impact.
 
 ## Possible Contributors
 
-Research on specific phobias describes learning through frightening experiences, observing others' fear, or hearing threatening information, and some tendency to fear stimuli that were evolutionarily relevant. Fear of lifelike human-like figures has been discussed in the context of the uncanny valley, a proposed discomfort with things that look almost, but not quite, human, though this is a separate idea from clinical phobia.
+An informal name does not establish a diagnosis or explain a person’s fear. Assessment should distinguish ordinary dislike or discomfort from a fear that causes substantial anxiety, avoidance, or interference.
 
 ## Course
 
-Specific phobias commonly start in childhood and, without treatment, can persist, but many are manageable. Most people with a fear of this kind never seek help, because avoidance is easy.
+No public clinical literature specific to this label was confirmed during this review.
 
 ## Care in General Terms
 
-Exposure-based behavioral approaches are the best studied for specific phobias in general. Individual care is a matter for qualified clinicians.
+Care is individualized and should be discussed with a qualified clinician when fear causes distress or impairment.
 
 ## Sources
 
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- Marks, I. M. (1987). Fears, Phobias, and Rituals: Panic, Anxiety, and Their Disorders. Oxford University Press.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- American Psychological Association. Specific phobia. APA Dictionary of Psychology.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 132.

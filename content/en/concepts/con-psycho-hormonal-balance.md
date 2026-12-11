@@ -16,6 +16,7 @@ related:
 - id: "con-anxiety-neurocircuitry", title: "Anxiety Neurocircuitry", type: "مفهوم"
 gaps:
 - "The Arabic physiology text could not be matched to a single formal English term. The entry describes the general idea of the interaction between hormones and psychological state."
+- "Confirmed from an opened Wikipedia page (Behavioral endocrinology): hormones as coordinators of physiology and behavior, hypothalamus and pituitary roles, thyroid links, and oxytocin and social behavior. Not confirmed: HPA axis and cortisol effects, thyroid and mood symptoms, sex hormone mood changes, the cited books, and the Arabic source book."
 ---
 
 # Psycho-Hormonal Balance

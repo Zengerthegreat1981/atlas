@@ -15,13 +15,13 @@ related:
 - id: "dis-panic-disorder", title: "Panic Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-psychosomatic-gastrointestinal-disorders", title: "Psychosomatic Gastrointestinal Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The source list of conditions was not checked."
-- "Evidence for specific psychological interventions in asthma was not appraised."
+- "The Arabic source-book citation could not be checked in a public source."
+- "The historical source book's exact grouping of conditions was not verified."
 ---
 
 # Psychosomatic Respiratory Disorders
 
-Psychosomatic respiratory disorders are breathing-related conditions in which psychological and emotional factors are thought to affect symptoms or course. Bronchial asthma is the example most often cited, along with hyperventilation, functional breathlessness and, in some descriptions, chronic obstructive disease and sighing dyspnea. The term comes from the older psychosomatic literature and does not designate an official diagnosis.
+Psychosomatic respiratory disorders is a historical descriptive grouping and not an official diagnosis. Psychological factors may affect symptoms or management in respiratory disease, but asthma is not primarily a psychosomatic disorder.
 
 ## Historical Background
 
@@ -48,5 +48,5 @@ Care described in the literature combines medical control of the lung condition 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
-- World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
+- Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention (2023).
 - Term source in the Atlas book collection: الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا, p. 142.
