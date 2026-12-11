@@ -14,27 +14,31 @@ gaps: []
 
 # Caffeine Withdrawal
 
-Caffeine Withdrawal is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Caffeine withdrawal is the set of symptoms that can follow stopping or sharply reducing regular caffeine intake. This is educational material, not a diagnosis.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Caffeine Withdrawal must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+A 2004 review in *Psychopharmacology* by Juliano and Griffiths, which analysed 66 earlier studies, is the main evidence base described in a CBS News report of the work. It reported five symptom clusters: headache (the most common, affecting at least half of people in withdrawal), fatigue or drowsiness, low mood or irritability, difficulty concentrating, and flu-like symptoms such as nausea and muscle pain.
 
-## Assessment context
+## Course
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+According to the same report, symptoms typically begin 12 to 24 hours after stopping caffeine, peak one to two days later, and last about two to nine days. A search summary of the review's abstract gave a peak of 20 to 51 hours; I could not open the abstract itself, so the timings rest on the news report.
 
-## Classification and change
+## Classification and severity
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The CBS report says the researchers proposed adding caffeine withdrawal to the next DSM edition, that it had been proposed for DSM-IV but rejected for lack of evidence of a significant effect on daily life, and that about 13 percent of people were estimated to have symptoms severe enough to impair work or normal functioning. Whether and how later editions of the DSM list it was not confirmed from an opened page.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+The details above come from a news report on one review; read the review itself for exact figures.
+
+## Limits
+
+Persistent or severe symptoms warrant a clinician's advice.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- CBS News. "Caffeine withdrawal is real." https://www.cbsnews.com/news/caffeine-withdrawal-is-real
+- Juliano LM, Griffiths RR. A critical review of caffeine withdrawal: empirical validation of symptoms and signs, incidence, severity, and associated features. *Psychopharmacology*. 2004 (as described in the CBS report; the article itself was not opened).
 - Atlas source term: *Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية*, p. 177.
 

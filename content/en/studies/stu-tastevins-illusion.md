@@ -10,37 +10,37 @@ en: "Tastevin's Illusion"
 crumb: "Psychology ← Studies ← Tastevin's Illusion"
 edges: []
 related: []
-study_year: "Not confirmed"
-design: "Not confirmed from an opened primary record"
-main_finding: "The exact findings require the primary report."
+study_year: "1937"
+design: "Not confirmed; the paper itself could not be opened"
+main_finding: "Later literature cites the paper for the idea that touch can be captured by vision, an early precursor of the rubber hand illusion; the paper's own findings were not confirmed."
 replication_status: "not established"
 sample_size: "Not confirmed"
-gaps: []
+gaps: ["Tastevin's paper itself was not opened; its methods and findings are unconfirmed.", "The exact sense in which the source dictionary uses 'Tastevin's illusion' is unconfirmed."]
 ---
 
 # Tastevin's Illusion
 
-Tastevin's Illusion is catalogued here as a research label in psychology or psychiatry. This entry preserves the term used by the source book while distinguishing the existence of a named study from claims about its methods, results, or later status. It is a bibliographic reference, not a basis for clinical or personal conclusions.
+Tastevin's Illusion is a label for work by J. Tastevin published in 1937 on the classical Aristotle (crossed-fingers) illusion, which later authors cite as an early source for visual capture of touch. The dictionary sense of the term was not confirmed, and the 1937 paper itself was not opened, so the details below rest on how later literature cites it.
 
 ## Identification
 
-The manifest attributes this term to *معجم علم النفس ٢ (2)*, p. 30. Study labels can refer to a single article, a research programme, a classroom case, or a secondary summary. An exact title match alone is therefore insufficient to establish authorship, year, sample, or design. Those details are left unconfirmed here unless a primary report or unambiguous record supplies them.
+The term is listed in the Arabic dictionary *معجم علم النفس ٢ (2)*, p. 30. A 2009 PLoS One article by Folegatti, de Vignemont, Pavani, Rossetti and Farnè lists the reference as Tastevin J., "En partant de l'experience d'Aristote" (Starting from Aristotle's experience), L'Encéphale, 1937, vol. 1, pp. 57-84. The title links the work to Aristotle's illusion, in which crossing two fingers and touching an object makes one object feel like two.
 
-## Research context
+## How later research uses it
 
-Psychological research makes its claims through specified methods: participant selection, measures, comparison conditions, timing, and analysis. Without those details, a label cannot show whether a relationship was observational, experimental, clinical, or merely illustrative. It also cannot establish causation, generalisability, or clinical effectiveness.
+In the same 2009 article Tastevin is cited once, in the introduction, for the idea of visual capture of the tactile percept, that is, vision overriding where touch is felt. That idea is central to the modern rubber hand illusion, in which a seen artificial hand being stroked leads people to feel touch at its location. The article does not describe Tastevin's methods or findings, and I did not find them elsewhere.
 
 ## Interpretation
 
-Historical research terms should be read in their original scientific and ethical context. Later classification systems, measurement practices, and reviews may not use the same wording. Readers should consult the primary publication before relying on any proposed result, sample number, or attribution.
+Treat the name as a historical attribution to a French-language paper, not as a fully described experiment. Do not assume a specific procedure, sample, or result.
 
-## Atlas use
+## Gaps
 
-This page helps locate a term in the supplied book source and records the limits of what the title itself confirms. It does not present a diagnosis, intervention recommendation, or established replicated finding.
+The paper's contents, and which effect the source dictionary calls "Tastevin's illusion", remain unconfirmed.
 
 ## Sources
 
 - Atlas source term: *معجم علم النفس ٢ (2)*, p. 30.
-- American Psychological Association. *Publication Manual of the American Psychological Association* (7th ed.). 2020.
-- American Psychological Association. *Ethical Principles of Psychologists and Code of Conduct*. 2017.
+- Folegatti A, de Vignemont F, Pavani F, Rossetti Y, Farnè A. Losing one's hand: visual-proprioceptive conflict affects touch perception. *PLoS One*. 2009;4(9):e6920. https://pmc.ncbi.nlm.nih.gov/articles/PMC2732904
+- Tastevin J. En partant de l'expérience d'Aristote. *L'Encéphale*. 1937;1:57-84 (as cited in the article above).
 

@@ -14,27 +14,31 @@ gaps: []
 
 # Acquired Aphasia with Epilepsy
 
-Acquired Aphasia with Epilepsy is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Acquired aphasia with epilepsy is a name used for Landau-Kleffner syndrome (LKS), a rare childhood nervous system disorder in which a child with previously normal language loses the ability to understand or express speech and usually has seizures or epileptic activity on EEG. The NIH Genetic and Rare Diseases Information Center lists "aphasia, acquired, with epilepsy" and "acquired epileptic aphasia" among its synonyms. This is educational material, not a diagnosis.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Acquired Aphasia with Epilepsy must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The NIH rare diseases page describes LKS as beginning in childhood, with repeated seizures and a sudden or gradual loss of language comprehension or expression. It gives the childhood range as ages 2 to 11. NORD gives a typical onset of about 3 to 7 years, rarely as early as 18 months. Seizures occur in about 70 percent of children according to NORD, most often focal, and the EEG typically shows abnormal activity during sleep.
 
-## Assessment context
+## Presentation
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+Common features are loss of speech, difficulty finding words, impaired language, and loss of previously acquired skills. Because the child may stop responding to speech, parents can suspect hearing loss. A significant minority show behavioural difficulties such as hyperactivity, temper outbursts, or withdrawal, and severe social impairment like that in autism is described as rare.
 
-## Classification and change
+## Causes and classification
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The cause is unknown and probably varies between patients. Some people carry changes in the GRIN2A gene, although not everyone with such a variant develops LKS, and some respond to immunosuppressive treatment, which raises questions about autoimmune or inflammatory mechanisms. In 2022 the International League Against Epilepsy recommended treating LKS as a subtype of developmental and epileptic encephalopathy with spike-wave activation in sleep (DEE-SWAS).
+
+## Treatment
+
+NORD lists antiseizure medicines that suppress spike activity, corticosteroid-based approaches, speech and language therapy, augmentative communication, sign language, and special education. For cases that do not respond, options such as the ketogenic diet, intravenous immunoglobulin, or surgery (multiple subpial transection) may be considered.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+Sudden loss of speech or understanding in a child needs prompt assessment by a paediatric neurologist. The date and wording of the original 1957 report were not confirmed from an opened page and are not stated here.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- NIH Genetic and Rare Diseases Information Center. Landau-Kleffner syndrome. https://rarediseases.info.nih.gov/diseases/6855/landau-kleffner-syndrome
+- National Organization for Rare Disorders. Landau-Kleffner syndrome. https://rarediseases.org/rare-diseases/landau-kleffner-syndrome/
 - Atlas source term: *علم النفس الفسيولوجى (الكتاب الازرق) ♦*, p. 371.
 
