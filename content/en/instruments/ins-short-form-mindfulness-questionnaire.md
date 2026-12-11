@@ -20,13 +20,13 @@ related:
 - id: "con-trait-mindfulness", title: "Trait Mindfulness", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "The short form is identified with the 24-item FFMQ-SF of Bohlmeijer and colleagues from general knowledge; the source book's version was not confirmed."
-- "The edition and publisher details were not confirmed."
+- "The FFMQ-SF details (24 items, five facets, development in 376 adults with depression and anxiety symptoms) were confirmed from Crossref and Wikipedia; that the source book's short form is this FFMQ-SF was not confirmed."
+- "Exact reliability values for the short form were not checked against the original article."
 ---
 
 # Short Form Mindfulness Questionnaire
 
-The Short Form Mindfulness Questionnaire is the shortened version of the Five Facet Mindfulness Questionnaire (FFMQ), a self-report measure of how mindful people are in daily life. Ruth Baer and colleagues developed the full 39-item questionnaire in 2006, and Ernst Bohlmeijer and colleagues published a 24-item short form in 2011.
+The Short Form Mindfulness Questionnaire is the shortened version of the Five Facet Mindfulness Questionnaire (FFMQ), a self-report measure of how mindful people are in daily life. Ruth Baer and colleagues developed the full 39-item questionnaire in 2006, and Ernst Bohlmeijer and colleagues published a 24-item short form (FFMQ-SF) in 2011, developed in a sample of 376 adults with clinically relevant symptoms of depression and anxiety and cross-validated in patients with fibromyalgia.
 
 ## Structure
 
@@ -42,6 +42,7 @@ The meaning of the observing facet differs between meditators and non-meditators
 
 ## Sources
 
-- Baer, R. A., Smith, G. T., Hopkins, J., Krietemeyer, J., & Toney, L. (2006). Using self-report assessment methods to explore facets of mindfulness. *Assessment, 13*(1), 27-45.
-- Bohlmeijer, E., ten Klooster, P. M., Fledderus, M., Veehof, M., & Baer, R. (2011). Psychometric properties of the Five Facet Mindfulness Questionnaire in depressed adults and development of a short form. *Assessment, 18*(3), 308-320.
+- Baer, R. A., Smith, G. T., Hopkins, J., Krietemeyer, J., & Toney, L. (2006). Using self-report assessment methods to explore facets of mindfulness. *Assessment, 13*(1), 27-45. https://doi.org/10.1177/1073191105283504
+- Bohlmeijer, E., ten Klooster, P. M., Fledderus, M., Veehof, M., & Baer, R. (2011). Psychometric properties of the Five Facet Mindfulness Questionnaire in depressed adults and development of a short form. *Assessment, 18*(3), 308-320. https://doi.org/10.1177/1073191111408231
+- Five Facet Mindfulness Questionnaire. Wikipedia: https://en.wikipedia.org/wiki/Five_Facet_Mindfulness_Questionnaire
 - Source book for the term (Arabic-language reference): دليل عمل تركيز الانتباه والقبول لعلاج الاكتئاب - كيرك ستروساهل (2018), p. 180.
