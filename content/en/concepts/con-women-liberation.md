@@ -4,6 +4,7 @@ id: "CON-18378"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Women's Liberation"
 en: "Women's Liberation"
 crumb: "Arab Thought ← Concepts ← Women's Liberation"

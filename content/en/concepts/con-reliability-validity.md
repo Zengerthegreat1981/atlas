@@ -4,6 +4,7 @@ id: "PSY-30002"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Reliability and Validity"
 en: "Reliability and Validity"
 crumb: "Psychology ← Concepts ← Reliability and Validity"

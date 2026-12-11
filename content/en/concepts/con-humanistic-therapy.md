@@ -4,6 +4,7 @@ id: "CON-18246"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Humanistic-Existential Therapy"
 en: "Humanistic-Existential Therapy"
 crumb: "Psychiatry ← Concepts ← Humanistic-Existential Therapy"
@@ -19,7 +20,7 @@ gaps: []
 
 # Humanistic-Existential Therapy
 
-A psychotherapeutic current that emerged in the United States and Europe in the middle of the twentieth century, historically known as the **"Third Force"** in psychology, in contrast to Freudian psychoanalysis (the First Force) and behaviorism (the Second Force). Its leading figures share an emphasis on **human agency**, the innate human capacity for growth and self-actualization, and a rejection of reducing the person to unconscious conflictual drives or mechanical conditioned responses.
+A psychotherapeutic current that emerged in the United States and Europe in the middle of the twentieth century, historically known as the **"Third Force"** in psychology, in contrast to behaviorism (the First Force in Maslow's usage) and Freudian psychoanalysis (the Second Force; some sources number the two in the reverse order). Its leading figures share an emphasis on **human agency**, the innate human capacity for growth and self-actualization, and a rejection of reducing the person to unconscious conflictual drives or mechanical conditioned responses.
 
 ## Rogers and Maslow
 

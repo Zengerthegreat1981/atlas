@@ -4,6 +4,7 @@ id: "ANT-13093"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "The Profane: The Ordinary and the Non-Sacred"
 en: "The Profane"
 crumb: "Anthropology ← Core Concepts ← The Profane"

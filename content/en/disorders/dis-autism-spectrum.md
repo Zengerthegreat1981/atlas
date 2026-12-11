@@ -3,6 +3,7 @@ slug: "dis-autism-spectrum"
 id: "DIS-0016"
 type: "اضطراب/حالة إكلينيكية"
 level: "متوسط"
+quality: "unverified"
 title: "Autism Spectrum Disorder"
 en: "Autism Spectrum Disorder"
 crumb: "Psychology ← Disorders ← Autism Spectrum Disorder"
@@ -71,7 +72,7 @@ DSM-IV listed several separate pervasive developmental disorders, including auti
 
 ## Cultural and Epidemiological Context
 
-Global epidemiological studies estimate the prevalence of autism spectrum disorder at approximately 1% of the population (roughly 100 per 10,000 children; Zeidan et al., 2022). In the Arab world and broader non-Western regions, epidemiological research has expanded, though reported estimates vary widely (in the Arab Gulf countries, from approximately 1.4 to 29 per 10,000; Salhia et al., 2014). This variation largely reflects methodological differences across studies, including screening instruments, diagnostic thresholds, accessibility of developmental assessment services, and variable public awareness. Cultural beliefs and stigma surrounding developmental differences may also influence the timing of parental help-seeking and initial clinical evaluation.
+A 2022 review reported a median autism prevalence of approximately 1% (100 per 10,000) across the studies it examined, with substantial variation between estimates (Zeidan et al., 2022). In the Arab world and broader non-Western regions, epidemiological research has expanded, though reported estimates vary widely (in the Arab Gulf countries, from approximately 1.4 to 29 per 10,000; Salhia et al., 2014). This variation largely reflects methodological differences across studies, including screening instruments, diagnostic thresholds, accessibility of developmental assessment services, and variable public awareness. Cultural beliefs and stigma surrounding developmental differences may also influence the timing of parental help-seeking and initial clinical evaluation.
 
 ## Sources
 

@@ -4,6 +4,7 @@ id: "CON-18374"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Confrontation with Western Thought"
 en: "Confrontation with Western Thought"
 crumb: "Arab Thought ← Concepts ← Confrontation with Western Thought"
@@ -20,7 +21,7 @@ gaps: []
 
 # Confrontation with Western Thought
 
-The modern Arab encounter with European thought began with an acute civilizational shock triggered by the French expedition to Egypt in 1798. In his chronicle *'Aja'ib al-athar fi al-tarajim wa-l-akhbar* (Marvels of Chronicles and Biographies), the Egyptian historian 'Abd al-Rahman al-Jabarti recorded Napoleon Bonaparte's invasion with a complex mixture of scholarly astonishment and moral outrage: he praised the French military laboratory, scientific academy, and printing presses, while fiercely condemning the brutality and colonial subjugation of the invaders. This foundational shock generated the central question of the nineteenth-century Arab Renaissance (*al-Nahda*): why had Islamic civilization declined while Europe advanced, and how could modern European sciences and political institutions be adopted without sacrificing cultural and religious integrity?
+The modern Arab encounter with European thought is conventionally dated to an acute civilizational shock triggered by the French expedition to Egypt in 1798, although recent scholarship (for example Jane Murphy, 2010) documents substantial scientific activity in Egypt before the expedition. In his chronicle *'Aja'ib al-athar fi al-tarajim wa-l-akhbar* (Marvels of Chronicles and Biographies), the Egyptian historian 'Abd al-Rahman al-Jabarti recorded Napoleon Bonaparte's invasion with a complex mixture of scholarly astonishment and moral outrage: he praised the French military laboratory, scientific academy, and printing presses, while fiercely condemning the brutality and colonial subjugation of the invaders. This foundational shock generated the central question of the nineteenth-century Arab Renaissance (*al-Nahda*): why had Islamic civilization declined while Europe advanced, and how could modern European sciences and political institutions be adopted without sacrificing cultural and religious integrity?
 
 ## Nahda Reformers: Selective Appropriation and Constitutionalism
 

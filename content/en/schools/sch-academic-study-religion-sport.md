@@ -4,6 +4,7 @@ id: "SCH-11970"
 type: "مدرسة"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (with a principal focus on American Protestant Christianity and civil religion)"
 study_approach: "Historical-social comparative"
 title: "The Academic Study of Religion and Sport: William J. Baker and the Field"
@@ -31,7 +32,7 @@ The academic study of sport and religion arose mainly in a Western context, but 
 
 ## The Historical Root: Muscular Christianity
 
-The field traces its roots to the British-Victorian movement of "Muscular Christianity" in the mid-to-late nineteenth century. Its pioneers included Charles Kingsley and Thomas Hughes, author of *Tom Brown's School Days* (1857), which promoted organised sport as an instrument of moral and spiritual formation for young people. From it emerged institutions such as the Young Men's Christian Association (YMCA), with which the invention of basketball (James Naismith, 1891) and volleyball (William Morgan, 1895) became associated. Baker traces an older root as well: the ancient Olympic Games at Olympia dedicated to Zeus, the attitude of early Christianity towards them and towards the gladiatorial contests of the Roman amphitheatre, and the ending of the Games in the late fourth century under Theodosius I according to the commonly accepted account. He argues that the legacy of Muscular Christianity did not end but was transformed in the twentieth century into new forms in the United States: the pre-game prayer, evangelistic "Christian athlete" movements (the Fellowship of Christian Athletes, 1954, and Athletes in Action, 1966), and the sacralisation of the rituals of major games, such as the national anthem.
+The field traces its roots to the British-Victorian movement of "Muscular Christianity" in the mid-to-late nineteenth century. Its pioneers included Charles Kingsley and Thomas Hughes, author of *Tom Brown's School Days* (1857), which promoted organised sport as an instrument of moral and spiritual formation for young people. The Young Men's Christian Association (YMCA), founded in 1844 and later associated with Muscular Christianity, was an institution with which the invention of basketball (James Naismith, 1891) and volleyball (William Morgan, 1895) became associated. Baker traces an older root as well: the ancient Olympic Games at Olympia dedicated to Zeus, the attitude of early Christianity towards them and towards the gladiatorial contests of the Roman amphitheatre, and the ending of the Games in the late fourth century under Theodosius I according to the commonly accepted account. He argues that the legacy of Muscular Christianity did not end but was transformed in the twentieth century into new forms in the United States: the pre-game prayer, evangelistic "Christian athlete" movements (the Fellowship of Christian Athletes, 1954, and Athletes in Action, 1966), and the sacralisation of the rituals of major games, such as the national anthem.
 
 ## Method
 

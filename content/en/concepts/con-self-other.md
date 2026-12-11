@@ -4,6 +4,7 @@ id: "CON-0428"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Self and Other"
 en: "Self and Other"
 crumb: "Self and Other"

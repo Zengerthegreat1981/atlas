@@ -4,6 +4,7 @@ id: "THK-13181"
 type: "مفكر"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Hind bint 'Utba"
 en: "Hind bint 'Utba"
 crumb: "Arab Thought ← Thinkers ← Hind bint 'Utba"

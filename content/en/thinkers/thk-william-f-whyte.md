@@ -4,6 +4,7 @@ id: SOC-14113
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: William F. Whyte
 en: William F. Whyte
 crumb: "Sociology ← William F. Whyte"

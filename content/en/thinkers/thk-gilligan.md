@@ -4,6 +4,7 @@ id: "THK-1092"
 type: "مفكر"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Carol Gilligan"
 en: "Carol Gilligan"
 crumb: "Psychology ← Thinkers ← Carol Gilligan"
@@ -53,7 +54,7 @@ The different voice thesis has endured as a methodological critique of Kohlberg,
 ## Sources
 
 - Gilligan, Carol. *In a Different Voice: Psychological Theory and Women's Development*. Cambridge, MA: Harvard University Press, 1982.
-- Gilligan, Carol, and Lyn Mikel Brown. *Meeting at the Crossroads: Women's Psychology and Girls' Development*. Cambridge, MA: Harvard University Press, 1992.
+- Brown, Lyn Mikel, and Carol Gilligan. *Meeting at the Crossroads: Women's Psychology and Girls' Development*. Cambridge, MA: Harvard University Press, 1992.
 - Walker, Lawrence J. "Sex Differences in the Development of Moral Reasoning: A Critical Review." *Child Development* 55 (1984).
 - Jaffee, Sara, and Janet Shibley Hyde. "Gender Differences in Moral Orientation: A Meta-Analysis." *Psychological Bulletin* 126 (2000).
 - Held, Virginia. *The Ethics of Care: Personal, Political, and Global*. Oxford: Oxford University Press, 2006.

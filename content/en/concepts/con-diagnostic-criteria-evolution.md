@@ -4,6 +4,7 @@ id: "CON-19008"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Evolution of Diagnostic Criteria"
 en: "Evolution of Diagnostic Criteria"
 crumb: "Psychiatry ← Concepts ← Evolution of Diagnostic Criteria"
@@ -23,7 +24,7 @@ This concept traces the major systematic shifts in the **classification of menta
 
 ## From Psychoanalysis to Descriptive Criteria
 
-**DSM-I** (1952) and **DSM-II** (1968) adopted loose formulations strongly influenced by **psychoanalytic theory**. They described disorders in terms such as "reaction," which reflected implicit psychodynamic causal assumptions more than an objective description of the observable symptoms. As a result, **inter-rater reliability** (the consistency of diagnosis between clinicians) was very weak: two different physicians could give the same patient entirely different diagnoses.
+**DSM-I** (1952) and **DSM-II** (1968) adopted loose formulations strongly influenced by **psychoanalytic theory**. DSM-I used the term "reaction," reflecting Adolf Meyer's psychobiological view; DSM-II dropped that term and retained psychodynamic influences. As a result, **inter-rater reliability** (the consistency of diagnosis between clinicians) was very weak: two different physicians could give the same patient entirely different diagnoses.
 
 ## DSM-III and Operational Criteria
 

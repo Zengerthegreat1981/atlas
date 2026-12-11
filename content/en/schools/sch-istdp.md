@@ -4,6 +4,7 @@ id: "SCH-0360"
 type: "مدرسة"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "Intensive Short-Term Dynamic Psychotherapy (ISTDP)"
 en: "Intensive Short-Term Dynamic Psychotherapy (ISTDP)"
 crumb: "Psychology ← Schools ← ISTDP"
@@ -73,7 +74,7 @@ ISTDP overlaps with classical psychoanalysis in its framework of unconscious con
 
 ## Sources
 
-- Davanloo, H. (1978). *Basic Principles and Techniques in Short-Term Dynamic Psychotherapy*. Spectrum.
+- Davanloo, H. (Ed.). (1978). *Basic Principles and Techniques in Short-Term Dynamic Psychotherapy*. Spectrum.
 - Davanloo, H. (Ed.). (1980). *Short-Term Dynamic Psychotherapy*. Jason Aronson.
 - Davanloo, H. (1990). *Unlocking the Unconscious: Selected Papers of Habib Davanloo*. Wiley.
 - Malan, D. H. (1979). *Individual Psychotherapy and the Science of Psychodynamics*. Butterworths.

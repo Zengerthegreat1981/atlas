@@ -4,6 +4,7 @@ id: "CON-18255"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Dissociation & Trauma"
 en: "Dissociation & Trauma"
 crumb: "Psychiatry ← Concepts ← Dissociation & Trauma"
@@ -31,7 +32,7 @@ Clinically, dissociation is often described as an automatic response when a thre
 
 ## The Dissociative Subtype of PTSD
 
-DSM-5 (2013) formally added a **dissociative symptoms specifier** to PTSD ("with dissociative symptoms"), commonly called the dissociative subtype. It applies to people who meet the full criteria for PTSD and who also have persistent or recurrent symptoms of depersonalization or derealization. Research indicates that this subtype, which represents a minority of PTSD cases, is associated with a higher rate of childhood abuse history. In the model proposed by Lanius and colleagues (2010), people with the typical form show emotional under-modulation (hyperarousal, amygdala overactivity, and reduced medial prefrontal inhibition), whereas those with the dissociative subtype show the opposite pattern of **heightened prefrontal inhibition and over-modulation** of limbic activity. This is interpreted as a more extreme defensive response than emotional flooding, though the neuroimaging evidence comes from relatively small studies.
+DSM-5 (2013) formally added a **dissociative symptoms specifier** to PTSD ("with dissociative symptoms"), commonly called the dissociative subtype. It applies to people who meet the full criteria for PTSD and who also have persistent or recurrent symptoms of depersonalization or derealization. Research indicates that this subtype, which represents a minority of PTSD cases, is associated with repeated traumatization and early adverse experiences (childhood abuse is often reported). In the model proposed by Lanius and colleagues (2010), people with the typical form show emotional under-modulation (hyperarousal, amygdala overactivity, and reduced medial prefrontal inhibition), whereas those with the dissociative subtype show the opposite pattern of **heightened prefrontal inhibition and over-modulation** of limbic activity. This is interpreted as a more extreme defensive response than emotional flooding, though the neuroimaging evidence comes from relatively small studies.
 
 ## Separate Dissociative Disorders
 

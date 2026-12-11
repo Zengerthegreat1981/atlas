@@ -3,6 +3,7 @@ slug: "stu-harlow-rhesus-monkeys"
 id: "STU-0044"
 type: "دراسة وبحث"
 level: "متقدم"
+quality: "unverified"
 title: "Harlow's Rhesus Monkey Attachment and Contact Comfort Studies"
 en: "Harlow's Rhesus Monkey Attachment and Contact Comfort Studies"
 crumb: "Psychology ← Studies ← Harlow's Studies of Attachment in Monkeys"
@@ -24,11 +25,11 @@ gaps: []
 
 # Harlow's Rhesus Monkey Attachment and Contact Comfort Studies
 
-Famous experimental studies on infant rhesus monkeys separated from their mothers, in which they were placed before a wire "surrogate mother" that supplied milk and another covered with soft, warm cloth without milk, revealing that the infants spent most of their time with the cloth mother.
+Famous experimental studies on infant rhesus monkeys separated from their mothers, in which they were placed before a wire "surrogate mother" and another covered with soft, warm cloth, with feeding assigned to either surrogate, revealing that the infants spent most of their time with the cloth mother.
 
 ## Context and Experimental Design
 
-Harlow isolated newborn rhesus monkeys and placed them in cages with two models of artificial surrogate mothers: a mother made of coarse iron wire with a milk bottle attached for feeding, and another mother made of wood and covered with soft, warm cotton cloth but without milk. In the 1958 experiment the feeding was counterbalanced: four infants received milk from the wire mother and four from the cloth mother. The hours the monkey spent with each mother were measured, along with its behavior when a frightening robot toy was introduced into the cage.
+Harlow isolated newborn rhesus monkeys and placed them in cages with two models of artificial surrogate mothers: a mother made of wire and another covered with soft cloth. In the 1958 experiment the feeding was counterbalanced: four infants received milk from the wire mother and four from the cloth mother. The hours the monkey spent with each mother were measured, along with its behavior when a frightening moving toy bear was introduced into the cage.
 
 ## Results and Conclusions
 

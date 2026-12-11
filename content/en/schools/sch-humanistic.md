@@ -4,6 +4,7 @@ id: "SCH-0139"
 type: "مدرسة"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Humanistic Psychology"
 en: "Humanistic Psychology"
 crumb: "Psychology ← Schools ← Humanistic Psychology"

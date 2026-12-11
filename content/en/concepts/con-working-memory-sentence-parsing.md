@@ -4,6 +4,7 @@ id: "CON-20684"
 type: "مفهوم"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 linguistic_level: "psycholinguistics"
 cultural_origin: "anglo-european"
 title: "Working Memory in Sentence Parsing"
@@ -21,7 +22,7 @@ Working memory in sentence parsing refers to the role of limited-capacity cognit
 
 ## Capacity and Locality Models: Dependency Locality Theory
 
-Early cognitive models attributed processing difficulty primarily to limitations in working memory storage capacity (Just & Carpenter, 1992). This framework culminated in Edward Gibson's **Dependency Locality Theory (DLT)** (1998, 2000), which quantifies the computational resource demands of sentence comprehension in terms of two distinct cost components:
+Early cognitive models attributed processing difficulty primarily to limitations in working memory storage capacity (Just & Carpenter, 1992). This framework culminated in Edward Gibson's **Dependency Locality Theory (DLT)** (Gibson, 2000), developed from his 1998 Syntactic Prediction Locality Theory (SPLT), which quantifies the computational resource demands of sentence comprehension in terms of two distinct cost components:
 
 1. **Storage Cost**: The memory resources required to maintain unfulfilled syntactic predictions (such as a subject awaiting an obligatory verb) active in memory. Each unsatisfied structural head imposes a continuous cognitive load until resolved.
 2. **Integration Cost**: The cognitive effort required to connect an incoming word to an earlier dependent element across intervening discourse referents. According to DLT, integration difficulty increases as a direct function of the number of new discourse entities introduced between the dependent elements.

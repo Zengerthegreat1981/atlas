@@ -4,6 +4,7 @@ id: "SCH-0354"
 type: "مدرسة"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Eye Movement Desensitization and Reprocessing (EMDR)"
 en: "Eye Movement Desensitization and Reprocessing (EMDR)"
 crumb: "Psychology ← Schools ← EMDR"
@@ -30,7 +31,7 @@ gaps: []
 
 # Eye Movement Desensitization and Reprocessing (EMDR)
 
-A psychotherapy developed by Francine Shapiro in 1987 that uses **guided eye movements** (or other forms of bilateral stimulation, such as auditory taps) to relieve the symptoms of post-traumatic stress disorder (PTSD) and other trauma-related disorders. It is regarded as one of the most controversial treatments in contemporary psychology.
+A psychotherapy developed by Francine Shapiro in 1987 that uses **guided eye movements** (or other forms of bilateral stimulation, such as auditory taps) to relieve the symptoms of post-traumatic stress disorder (PTSD) and other trauma-related disorders. Its use for PTSD is recommended in several clinical guidelines, while the contribution of eye movements remains debated.
 
 ## Historical context
 

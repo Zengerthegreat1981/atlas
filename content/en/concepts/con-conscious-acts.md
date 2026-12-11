@@ -4,6 +4,7 @@ id: "CON-1299"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Brentano's Conscious Acts"
 en: "Brentano's Conscious Acts"
 crumb: "Bridges ← Concepts ← Brentano's Conscious Acts"

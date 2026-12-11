@@ -4,6 +4,7 @@ id: "CON-18264"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Generalized Anxiety Disorder"
 en: "Generalized Anxiety Disorder"
 crumb: "Psychiatry ← Concepts ← Generalized Anxiety Disorder"
@@ -23,7 +24,7 @@ A chronic psychiatric disorder characterized by **excessive and disproportionate
 
 ## Diagnostic Criteria
 
-The DSM-5-TR requires, for a diagnosis of generalized anxiety disorder, **excessive anxiety and worry** about a number of activities or events, occurring more days than not for at least six months, which the person finds difficult to control. In adults it must be accompanied by at least three of six symptoms: restlessness or a constant sense of tension, easy fatigability, difficulty concentrating or mind going blank, irritability, muscle tension, and sleep disturbance. In addition, the anxiety must cause **clinically significant impairment** in social or occupational life, and must not be attributable to a substance or medical condition, or better explained by another mental disorder. ICD-11 (6B00) describes generalized anxiety disorder similarly, as general apprehension or excessive worry about multiple everyday events on more days than not for at least several months, without a fixed six-month threshold.
+The DSM-5-TR requires, for a diagnosis of generalized anxiety disorder, **excessive anxiety and worry** about a number of activities or events, occurring more days than not for at least six months, which the person finds difficult to control. In adults it must be accompanied by at least three of six symptoms: restlessness or a constant sense of tension, easy fatigability, difficulty concentrating or mind going blank, irritability, muscle tension, and sleep disturbance. In addition, the anxiety must cause **clinically significant distress or impairment** in social or occupational life, and must not be attributable to a substance or medical condition, or better explained by another mental disorder. ICD-11 (6B00) describes generalized anxiety disorder similarly, as general apprehension or excessive worry about multiple everyday events on more days than not for at least several months, without a fixed six-month threshold.
 
 ## The Distinctive Feature: Floating Anxiety
 

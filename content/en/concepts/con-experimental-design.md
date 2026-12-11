@@ -4,6 +4,7 @@ id: "PSY-30003"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Experimental Design in Psychology"
 en: "Experimental Design in Psychology"
 crumb: "Psychology ← Concepts ← Experimental Design in Psychology"

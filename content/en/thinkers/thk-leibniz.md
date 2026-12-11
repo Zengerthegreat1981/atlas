@@ -4,6 +4,7 @@ id: "THK-1448"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Gottfried Wilhelm Leibniz"
 en: "Gottfried Wilhelm Leibniz"
 crumb: "Philosophy ← Thinkers ← Leibniz"

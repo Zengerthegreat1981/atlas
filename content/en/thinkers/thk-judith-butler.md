@@ -4,6 +4,7 @@ id: SOC-14142
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Judith Butler
 en: Judith Butler
 crumb: "Sociology ← Judith Butler"

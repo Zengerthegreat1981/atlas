@@ -4,6 +4,7 @@ id: "CON-0429"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Individuation"
 en: "Individuation"
 crumb: "Individuation"

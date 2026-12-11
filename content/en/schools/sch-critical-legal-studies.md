@@ -4,6 +4,7 @@ id: "SCH-6820"
 type: "مدرسة"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Critical Legal Studies (CLS)"
 en: "Critical Legal Studies (CLS)"
 crumb: "Legal Theory ← Schools ← Critical Legal Studies"
@@ -44,7 +45,7 @@ CLS theorists employed an analytic technique that some called "Trashing": disman
 
 ## Impact and later division
 
-The movement divided in the late 1980s into branches that focused on axes adding a more specific identity dimension to the general critique: **critical race theory** (CRT), which focused on CLS's neglect of race in particular, and **feminist legal theory**, which focused on its neglect of gender. Both are regarded as critical continuations of CLS that correct what was seen as its shortcomings. The movement's influence also extended to **Third World Approaches to International Law** (TWAIL), which drew in part on CLS's critical tools to expose the colonial legacy embedded in the structure of international law itself. This showed that the method of doubting law's neutrality went beyond the bounds of domestic American law toward a wider global critique.
+Related approaches developed alongside and in dialogue with CLS. **Critical race theory** (CRT) drew on CLS while addressing its treatment of race. **Feminist legal theory** has a longer history and encompasses diverse critiques of law and gender, including scholarship in dialogue with CLS. The movement's influence also extended to **Third World Approaches to International Law** (TWAIL), which drew in part on CLS's critical tools to expose the colonial legacy embedded in the structure of international law itself. This showed that the method of doubting law's neutrality went beyond the bounds of domestic American law toward a wider global critique.
 
 The most prominent criticism of CLS from outside the movement is that, despite the power of its deconstructive tools, it did not offer a coherent institutional alternative to replace what it tore down. This prompted some of its pioneers themselves, such as Unger, to make later attempts to formulate a constructive vision rather than confining themselves to critique.
 

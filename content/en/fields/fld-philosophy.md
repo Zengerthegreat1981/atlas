@@ -4,6 +4,7 @@ id: "PHL-30001"
 type: "مجال"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Philosophy"
 en: "Philosophy"
 crumb: "Philosophy ← Fields ← Philosophy"

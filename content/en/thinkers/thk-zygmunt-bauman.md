@@ -4,6 +4,7 @@ id: SOC-14133
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Zygmunt Bauman
 en: Zygmunt Bauman
 crumb: "Sociology ← Zygmunt Bauman"

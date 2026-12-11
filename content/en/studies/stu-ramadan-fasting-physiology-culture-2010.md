@@ -4,6 +4,7 @@ id: "STU-1218"
 type: "دراسة وبحث"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 title: "A Multidisciplinary Study of Ramadan Fasting"
 dates: "2010"
 active_start: 2010

@@ -3,6 +3,7 @@ slug: "con-self-actualization"
 id: "CON-0726"
 type: "مفهوم"
 level: "مبتدئ"
+quality: "unverified"
 title: "Self-Actualization"
 en: "Self-Actualization"
 crumb: "Psychology ← Concepts ← Self-Actualization"
@@ -46,7 +47,7 @@ Through the study of "exemplary models" (Biographical Studies) of a small group 
 
 ## Its relation to other concepts
 
-Self-actualization in Maslow intersects with the "actualizing tendency" (Actualizing Tendency) formulated by Carl Rogers in his book *On Becoming a Person* (1961): Rogers assumes that this tendency is an innate force continuously present in every living organism, whereas Maslow makes self-actualization the summit of a hierarchy that is reached only after the lower needs are satisfied. The specialized branch "Psychology of Self-Actualization and Human Motivation" gathers Maslow's later works on this concept specifically, including *Farther Reaches of Human Nature* (1971).
+Self-actualization in Maslow intersects with the "actualizing tendency" (Actualizing Tendency) formulated by Carl Rogers in his book *On Becoming a Person* (1961): Rogers assumes that this tendency is an innate force continuously present in every living organism, whereas Maslow places self-actualization at the summit of a hierarchy in which lower needs generally take priority, while acknowledging exceptions and partial satisfaction. The specialized branch "Psychology of Self-Actualization and Human Motivation" gathers Maslow's later works on this concept specifically, including *Farther Reaches of Human Nature* (1971).
 
 ## Versus the lower motives
 

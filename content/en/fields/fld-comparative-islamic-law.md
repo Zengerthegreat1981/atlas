@@ -4,6 +4,7 @@ id: "LAW-30004"
 type: "مجال"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Comparative and Islamic Legal Thought"
 en: "Comparative and Islamic Legal Thought"
 crumb: "Legal Theory ← Fields ← Comparative and Islamic Legal Thought"
@@ -30,7 +31,7 @@ This field studies legal systems and legal theories side by side. Comparative la
 
 ## Comparative law
 
-Comparative law as a discipline took shape in the nineteenth and early twentieth centuries. Classifications of legal families, such as those of Rene David and Camille Jauffret-Spinosi, and Konrad Zweigert and Hein Kotz (An Introduction to Comparative Law, German original 1971), typically distinguish civil law, common law, and others such as socialist, religious and customary systems, with later writers questioning these categories as too coarse or Eurocentric. Methodologically, the functionalist approach compares how different systems solve similar social problems. Critics, including Pierre Legrand, argue that law is embedded in culture and cannot be abstracted from it, and others such as Alan Watson (Legal Transplants, 1974) emphasise borrowing across systems. Mixed jurisdictions, in which several traditions combine, and the growth of transnational and international law complicate the picture. Legal pluralism, the coexistence of more than one normative order in a social field, is an important concept in both anthropology and comparative scholarship.
+Comparative law as a discipline took shape in the nineteenth and early twentieth centuries. Classifications of legal families, such as those of Rene David and Camille Jauffret-Spinosi, and Konrad Zweigert and Hein Kotz (An Introduction to Comparative Law, German original 1969-1971), typically distinguish civil law, common law, and others such as socialist, religious and customary systems, with later writers questioning these categories as too coarse or Eurocentric. Methodologically, the functionalist approach compares how different systems solve similar social problems. Critics, including Pierre Legrand, argue that law is embedded in culture and cannot be abstracted from it, and others such as Alan Watson (Legal Transplants, 1974) emphasise borrowing across systems. Mixed jurisdictions, in which several traditions combine, and the growth of transnational and international law complicate the picture. Legal pluralism, the coexistence of more than one normative order in a social field, is an important concept in both anthropology and comparative scholarship.
 
 ## Islamic legal thought: sources and method
 
@@ -67,7 +68,7 @@ This is theory and scholarship, not legal or religious advice. Comparative gener
 
 ## Sources
 
-- Konrad Zweigert and Hein Kotz, An Introduction to Comparative Law (German original 1971)
+- Konrad Zweigert and Hein Kotz, An Introduction to Comparative Law (German original 1969-1971)
 - Joseph Schacht, An Introduction to Islamic Law (1964)
 - Wael B. Hallaq, A History of Islamic Legal Theories (1997)
 - Wael B. Hallaq, An Introduction to Islamic Law (2009)

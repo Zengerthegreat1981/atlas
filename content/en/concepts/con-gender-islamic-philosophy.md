@@ -4,6 +4,7 @@ id: "CON-18396"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Gender in Classical Islamic Philosophy"
 en: "Gender in Classical Islamic Philosophy"
 crumb: "Arab Thought ← Concepts ← Gender in Classical Islamic Philosophy"

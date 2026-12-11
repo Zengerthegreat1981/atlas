@@ -4,6 +4,7 @@ id: SOC-14424
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Sociology of Education
 en: Sociology of Education
 crumb: Sociology ← Branches ← Sociology of Education
@@ -30,7 +31,7 @@ Emile Durkheim, who taught pedagogy alongside sociology, treated education as th
 
 ## Key Theorists and Works
 
-Pierre Bourdieu and Jean-Claude Passeron, in *The Inheritors* (1964) and *Reproduction in Education, Society and Culture* (1970), argued that schools reward the cultural capital of privileged families while presenting the results as individual merit. Samuel Bowles and Herbert Gintis, in *Schooling in Capitalist America* (1976), proposed a correspondence between the social relations of schooling and those of the workplace. Basil Bernstein studied how language codes and the organisation of curriculum and pedagogy are related to class. Michael F. D. Young's edited volume *Knowledge and Control* (1971) made the curriculum itself an object of sociological inquiry. Raymond Boudon explained inequality through the choices families make at successive points in schooling. Randall Collins, in *The Credential Society* (1979), argued that rising qualification requirements reflect competition between status groups more than the technical demands of jobs.
+Pierre Bourdieu and Jean-Claude Passeron, in *Les Héritiers* (1964; English *The Inheritors*, 1979) and *La Reproduction* (1970; English *Reproduction in Education, Society and Culture*, 1977), argued that schools reward the cultural capital of privileged families while presenting the results as individual merit. Samuel Bowles and Herbert Gintis, in *Schooling in Capitalist America* (1976), proposed a correspondence between the social relations of schooling and those of the workplace. Basil Bernstein studied how language codes and the organisation of curriculum and pedagogy are related to class. Michael F. D. Young's edited volume *Knowledge and Control* (1971) made the curriculum itself an object of sociological inquiry. Raymond Boudon explained inequality through the choices families make at successive points in schooling. Randall Collins, in *The Credential Society* (1979), argued that rising qualification requirements reflect competition between status groups more than the technical demands of jobs.
 
 ## Empirical Examples
 
@@ -48,7 +49,7 @@ Debates concern how far schools reproduce inequality and how far they reduce it,
 
 - Durkheim, Emile. *Education and Sociology*. 1922.
 - Coleman, James S., et al. *Equality of Educational Opportunity*. 1966.
-- Bourdieu, Pierre, and Jean-Claude Passeron. *Reproduction in Education, Society and Culture*. 1970.
+- Bourdieu, Pierre, and Jean-Claude Passeron. *La Reproduction*. 1970 (English translation *Reproduction in Education, Society and Culture*, 1977).
 - Young, Michael F. D., ed. *Knowledge and Control*. 1971.
 - Bowles, Samuel, and Herbert Gintis. *Schooling in Capitalist America*. 1976.
 - Willis, Paul. *Learning to Labour*. 1977.

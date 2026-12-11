@@ -4,6 +4,7 @@ id: "CON-18301"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Cultural Competence in Psychiatry"
 en: "Cultural Competence in Psychiatry"
 crumb: "Psychiatry ← Concepts ← Cultural Competence in Psychiatry"
@@ -31,7 +32,7 @@ Cultural competence in psychiatry is the ability of the physician and the instit
 
 ## An Ethical Origin in the Arab Medical Heritage
 
-Medieval Arab medicine cared about the ethics of dealing with the patient. A well-known text on this is *Adab al-Tabib* (The Physician's Ethics) by Ishaq ibn Ali al-Ruhawi (ninth century), which Myron Levey translated and studied in *Transactions of the American Philosophical Society* in 1967. These works emphasize the physician's patience with the patient and attention to his condition, status, and creed. In the tenth century, Abu Bakr al-Razi wrote *Man la yahduruhu al-tabib* for travelers, the poor, and those who had no physician at hand, that is, a treatment suited to people's circumstances and the resources available to them. These are not "cultural competence" in the modern sense, but they show that sensitivity to the patient's context is an old professional value.
+Medieval Arab medicine cared about the ethics of dealing with the patient. A well-known text on this is *Adab al-Tabib* (The Physician's Ethics) by Ishaq ibn Ali al-Ruhawi (ninth century), which Martin Levey translated and studied in *Transactions of the American Philosophical Society* in 1967. These works emphasize the physician's patience with the patient and attention to his condition, status, and creed. In the tenth century, Abu Bakr al-Razi wrote *Man la yahduruhu al-tabib* for travelers, the poor, and those who had no physician at hand, that is, a treatment suited to people's circumstances and the resources available to them. These are not "cultural competence" in the modern sense, but they show that sensitivity to the patient's context is an old professional value.
 
 ## Modern Formulation
 

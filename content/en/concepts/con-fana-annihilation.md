@@ -4,6 +4,7 @@ id: "CON-18361"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Fana' & Annihilation"
 en: "Fana' & Annihilation"
 crumb: "Arab Thought ← Concepts ← Fana' & Annihilation"
@@ -50,7 +51,7 @@ The theological status of *fana'* generated intense debate. The trial and execut
 ## Sources
 
 - Qushayri, Abu al-Qasim al-. *Al-Qushayri's Epistle on Sufism: al-Risala al-Qushayriyya fi 'Ilm al-Tasawwuf*. Translated by Alexander Knysh. Reading: Garnet Publishing, 2007.
-- Hujwiri, 'Ali ibn 'Uthman al-. *The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism*. Translated by Reynold A. Nicholson. Leiden: E. J. Brill, 1911.
+- Hujwiri, 'Ali ibn 'Uthman al-. *The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism*. Translated by Reynold A. Nicholson. Leiden: E. J. Brill; London: Luzac, 1911 (E. J. W. Gibb Memorial Series).
 - Abdel-Kader, Ali Hassan. *The Life, Personality and Writings of al-Junayd*. London: Luzac, 1962.
 - Badawi, 'Abd al-Rahman. *Shatahat al-Sufiyya*. Cairo: Maktabat al-Nahda al-Misriyya, 1949.
 - Massignon, Louis. *The Passion of al-Hallaj: Mystic and Martyr of Islam*. Translated by Herbert Mason. 4 vols. Princeton: Princeton University Press, 1982.

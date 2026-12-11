@@ -4,6 +4,7 @@ id: "THK-2482"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Plato"
 en: "Plato"
 crumb: "Philosophy ← Thinkers ← Plato"
@@ -31,7 +32,7 @@ The Arab-Islamic heritage knew Plato widely, though partially. Translators of th
 
 ## Life and context
 
-Plato was born in Athens in 427 BC to an aristocratic family, and was preparing for a political life when the trial and execution of Socrates in 399 BC caused a shock that turned his course toward philosophy. Reports state that he then traveled abroad (later sources mention Egypt), visited Italy and Sicily, made contact with the Pythagoreans and with the court of Syracuse, and about 387 BC founded the Academy in Athens, where he continued to direct research until his death in 347 BC. He lived in the time of the war between Athens and Sparta, the collapse of the Athenian empire and the defeats of democracy, so the political question was the companion of the philosophical question in his writings.
+Plato was born in Athens around 428/427 BC (the exact year is uncertain) to an aristocratic family, and was preparing for a political life when the trial and execution of Socrates in 399 BC caused a shock that turned his course toward philosophy. Reports state that he then traveled abroad (later sources mention Egypt), visited Italy and Sicily, made contact with the Pythagoreans and with the court of Syracuse, and about 387 BC founded the Academy in Athens, where he continued to direct research until his death in 347 BC. He lived in the time of the war between Athens and Sparta, the collapse of the Athenian empire and the defeats of democracy, so the political question was the companion of the philosophical question in his writings.
 
 ## What he contributed
 

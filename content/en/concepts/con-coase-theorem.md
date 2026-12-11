@@ -4,6 +4,7 @@ id: "CON-10202"
 type: "مفهوم"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "The Coase Theorem"
 en: "The Coase Theorem"
 crumb: "Legal Theory ← Concepts ← The Coase Theorem"
@@ -23,7 +24,7 @@ A condensed formulation (devised by the economist George Stigler as a summary of
 
 ## The Basic Formulation
 
-The theorem states that **in the absence of transaction costs and under clearly defined property rights**, the parties concerned with an economic dispute (such as a disagreement between a polluting factory and an affected farmer) will reach, through free bargaining, the **economically most efficient allocation of resources**, regardless of **who the law initially grants the right to** (does the farmer have the right to clean air, or does the factory have the right to produce?). The final economic outcome, in terms of efficiency, is the same in both cases; only **who pays whom** in the bargaining process changes.
+The theorem states that **in the absence of transaction costs and under clearly defined property rights**, the parties concerned with an economic dispute (such as a disagreement between a polluting factory and an affected farmer) will reach, through free bargaining, the **economically most efficient allocation of resources**, regardless of **who the law initially grants the right to** (does the farmer have the right to clean air, or does the factory have the right to produce?). Under additional assumptions, including the absence of wealth effects, the final allocation is also invariant. The initial assignment affects the distribution of wealth, and wealth effects can in turn affect resource use.
 
 ## The Real Lesson: The Importance of Transaction Costs
 

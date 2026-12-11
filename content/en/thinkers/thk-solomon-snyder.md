@@ -4,6 +4,7 @@ id: "THK-13124"
 type: "مفكر"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Solomon H. Snyder"
 en: "Solomon H. Snyder"
 crumb: "Psychiatry ← Thinkers ← Solomon H. Snyder"
@@ -33,7 +34,7 @@ Snyder received his M.D. from Georgetown University in 1962. After a medical res
 - **Dopamine receptors and antipsychotics**: with Creese and Burt in 1976, he showed that the ability of schizophrenia medications to bind to dopamine receptors in the brain corresponds to their clinical effectiveness. In doing so he helped turn the dopamine hypothesis from a pharmacological observation into a measurable relationship. Philip Seeman and colleagues reported closely related findings in the same period.
 - **Identifying other neurotransmitter receptors**: he and his team developed similar methods for identifying receptors of multiple neurotransmitters and drugs. This laid the methodological foundation for modern molecular neuropharmacology and for understanding how psychiatric drugs (antipsychotics, antidepressants) act.
 - **Unconventional messengers**: with David Bredt he isolated the enzyme that synthesizes nitric oxide, reported in 1990 under the name then used, nitric oxide synthetase (now nitric oxide synthase). His laboratory later worked on D-serine and on gases such as carbon monoxide and hydrogen sulfide as candidate messengers.
-- **Institution building**: the Johns Hopkins department he directed from 1980 became a major training ground in molecular neuroscience. He also received the U.S. National Medal of Science in 2005.
+- **Institution building**: the Johns Hopkins department he directed from 1980 became a major training ground in molecular neuroscience. He also received the U.S. National Medal of Science (2003 class).
 
 ## Impact
 

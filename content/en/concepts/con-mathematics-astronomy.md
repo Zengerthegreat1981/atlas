@@ -4,6 +4,7 @@ id: "CON-18332"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Mathematics & Astronomy"
 en: "Mathematics & Astronomy"
 crumb: "Arab Thought ← Concepts ← Mathematics & Astronomy"
@@ -24,7 +25,7 @@ Arabic mathematical science began with the translation of Euclid's *Elements* an
 
 ## Algebra and Arithmetic
 
-Muhammad ibn Musa al-Khwarizmi (d. c. 232 AH/847 CE) wrote *al-Kitab al-Mukhtasar fi Hisab al-Jabr wa-l-Muqabala* (The Compendious Book on Calculation by Completion and Balancing). In it he solved quadratic equations systematically, according to their six types, with geometric proofs. The word "algebra" (*al-jabr*) derives from it. Then al-Karaji (d. c. 420 AH / 1029 CE) wrote *al-Fakhri*, which developed an algebra of polynomials. Al-Samaw'al al-Maghribi (d. c. 570–576 AH / 1175–1180 CE) carried this direction further in *al-Bahir fi al-Jabr*. 'Umar al-Khayyam (d. c. 526 AH/1131 CE) treated cubic equations by the intersection of conic sections in his treatise on algebra. As for Ghiyath al-Din al-Kashani (d. 832 AH/1429 CE), he calculated the approximate ratio of the circumference to the diameter to sixteen decimal places in *al-Risala al-Muhitiyya*.
+Muhammad ibn Musa al-Khwarizmi (d. c. 232 AH/847 CE) wrote *al-Kitab al-Mukhtasar fi Hisab al-Jabr wa-l-Muqabala* (The Compendious Book on Calculation by Completion and Balancing). In it he systematically treated six types of equations, including linear and quadratic cases, and gave geometric proofs for the three compound types. The word "algebra" (*al-jabr*) derives from it. Then al-Karaji (d. c. 420 AH / 1029 CE) wrote *al-Fakhri*, which developed an algebra of polynomials. Al-Samaw'al al-Maghribi (d. c. 570–576 AH / 1175–1180 CE) carried this direction further in *al-Bahir fi al-Jabr*. 'Umar al-Khayyam (d. c. 526 AH/1131 CE) treated cubic equations by the intersection of conic sections in his treatise on algebra. As for Ghiyath al-Din al-Kashani (d. 832 AH/1429 CE), he calculated the approximate ratio of the circumference to the diameter to sixteen decimal places in *al-Risala al-Muhitiyya*.
 
 ## Astronomy
 

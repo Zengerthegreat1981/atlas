@@ -4,6 +4,7 @@ id: SOC-14406
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "Postcolonial Sociology"
 en: Postcolonial Sociology
 crumb: Sociology ← Postcolonial Sociology

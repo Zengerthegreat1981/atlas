@@ -4,6 +4,7 @@ id: "SCH-1401"
 type: "مدرسة"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Islamic Legal Theory (Usul al-Fiqh)"
 en: "Islamic Legal Theory (Usul al-Fiqh)"
 crumb: "Legal Theory ← Schools ← Islamic Legal Theory (Usul al-Fiqh)"
@@ -43,7 +44,7 @@ This distinction is what makes usul al-fiqh a subject of the **legal theory** se
 
 ## Brief Historical Course
 
-1. **The Shafi'i foundation**: the first complete systematic codification of the field is attributed to **al-Shafi'i** (d. 204 AH) in his *al-Risala*, where he set out a hierarchy of proofs (Qur'an, then Sunna, then consensus, then analogy) and established the concept of **bayan** (explanation and clarification).
+1. **The Shafi'i foundation**: an early influential articulation of legal theory is attributed to **al-Shafi'i** (d. 204 AH) in his *al-Risala*, where he set out a hierarchy of proofs (Qur'an, then Sunna, then consensus, then analogy) and established the concept of **bayan** (explanation and clarification). The dating and extent of his role in the formation of the mature discipline are debated; Wael Hallaq argues that legal theory developed later.
 2. **Classical expansion of usul**: several schools followed (Hanafi, Maliki, Hanbali, Zahiri), differing over the status of analogy, juristic preference and unregulated public interest. They produced a vast body of usul literature (al-Juwayni, al-Ghazali, al-Amidi, Ibn al-Hajib).
 3. **The maqasidi turn**: this was developed most fully by **Abu Ishaq al-Shatibi** (d. 790 AH) in *al-Muwafaqat*, who shifted the question from "what is the particular proof for this ruling" to **"what are the overall aims for which the rulings were established" (maqasid al-shari'ah)**. Some contemporary scholars compare this move to the transition from literal to purposive (teleological) interpretation in modern legal theory.
 4. **Contemporary continuation**: contemporary thinkers (such as Taha Jabir al-Alwani and Jasser Auda) have reapplied the maqasidi framework to debates on human rights and contemporary legislation.

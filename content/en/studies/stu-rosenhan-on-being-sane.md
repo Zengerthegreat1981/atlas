@@ -3,6 +3,7 @@ slug: "stu-rosenhan-on-being-sane"
 id: "STU-0092"
 type: "دراسة وبحث"
 level: "متقدم"
+quality: "unverified"
 title: "Rosenhan's 'On Being Sane in Insane Places' Pseudo-Patient Study"
 en: "Rosenhan's 'On Being Sane in Insane Places' Pseudo-Patient Study"
 crumb: "Psychology ← Studies ← Rosenhan's Study of Psychiatric Diagnosis"
@@ -37,7 +38,7 @@ Following intense skepticism from clinicians who claimed they would never fall f
 
 ## Results and Findings
 
-In Phase 1, all 12 admissions were processed without a single pseudo-patient being detected by medical or nursing staff. Eleven admissions resulted in a primary diagnosis of schizophrenia, while one private hospital diagnosed manic-depressive psychosis. Lengths of hospitalization ranged from 7 to 52 days (averaging 19 days), and all pseudo-patients were eventually discharged with the clinical diagnosis of "schizophrenia in remission." 
+In Phase 1, all 12 admissions were processed without a single pseudo-patient being detected by medical or nursing staff. Eleven admissions resulted in a primary diagnosis of schizophrenia, while one private hospital diagnosed manic-depressive psychosis. Lengths of hospitalization ranged from 7 to 52 days (averaging 19 days), and the eleven admitted with schizophrenia were discharged with that diagnosis described as in remission; the other discharge diagnosis was not reported. 
 
 Rosenhan noted that while professional staff failed to recognize the pseudo-patients' sanity, during the first three hospitalizations, when counts were kept, 35 out of 118 patients on the admissions ward openly voiced suspicions that the pseudo-patients were journalists, researchers, or undercover investigators checking on the hospital. Furthermore, staff interpreted benign daily activities pathologically: nursing records for three pseudo-patients treated their note-writing as an aspect of pathological behavior, and a psychiatrist interpreted other patients' early waiting outside the cafeteria as reflecting an oral-acquisitive feature of their condition.
 

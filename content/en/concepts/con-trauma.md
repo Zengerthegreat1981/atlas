@@ -4,6 +4,7 @@ id: "CON-19077"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Trauma"
 en: "Trauma"
 crumb: "Trauma"

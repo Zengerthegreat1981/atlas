@@ -4,6 +4,7 @@ id: "THK-0311"
 type: "مفكر"
 part: philosophy
 level: "متوسط"
+quality: "unverified"
 title: "Paul Tillich"
 en: "Paul Tillich"
 crumb: "Existential Theology ← People ← Paul Tillich"
@@ -23,7 +24,7 @@ Paul Johannes Tillich (1886–1965) was a German-American theologian, Christian 
 
 ## Life and Career
 
-Tillich was born on August 20, 1886 in Starzeddel (now Starosiedle, Poland), in the Province of Brandenburg, Prussia, the son of a conservative Lutheran pastor. He studied theology and philosophy at the universities of Berlin, Tübingen, and Halle, earning his doctorate in philosophy at Breslau in 1911 with a dissertation on F. W. J. Schelling's philosophy of religion, followed by a licentiate in theology at Halle in 1912. 
+Tillich was born on August 20, 1886 in Starzeddel (now Starosiedle, Poland), in the Province of Brandenburg, Prussia, the son of a conservative Lutheran pastor. He studied theology and philosophy at the universities of Berlin, Tübingen, and Halle, earning his doctorate in philosophy at Breslau in 1910 (some sources give 1911) with a dissertation on F. W. J. Schelling's philosophy of religion, followed by a licentiate in theology at Halle in 1912. 
 
 During World War I, Tillich served from 1914 to 1918 as a military chaplain in the German Imperial Army on the Western Front. The slaughter he witnessed on the Western Front profoundly altered his worldview, permanently shattering his trust in nineteenth-century bourgeois cultural optimism and Hegelian historical teleology. 
 

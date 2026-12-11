@@ -4,6 +4,7 @@ id: "BRN-0102"
 type: "تيار"
 part: psychology
 level: ""
+quality: "unverified"
 title: "Logotherapy & Existential Analysis"
 en: "Logotherapy & Existential Analysis"
 crumb: "Existential Psychotherapy ← Currents ← Logotherapy & Existential Analysis"
@@ -49,7 +50,7 @@ Frankl's ideas have spread further than any other existential current into mains
 ## Sources
 
 - Viktor E. Frankl, *Man's Search for Meaning: An Introduction to Logotherapy*, German original 1946; first English edition 1959 as *From Death-Camp to Existentialism*, retitled in the 1962 edition.
-- Viktor E. Frankl, *The Doctor and the Soul: From Psychotherapy to Logotherapy*, 1955.
+- Viktor E. Frankl, *The Doctor and the Soul: An Introduction to Logotherapy*, 1955.
 - Viktor E. Frankl, *The Will to Meaning: Foundations and Applications of Logotherapy*, 1969.
 - William Breitbart et al., "Meaning-Centered Group Psychotherapy for Patients with Advanced Cancer: A Pilot Randomized Controlled Trial", *Psycho-Oncology*, 2010.
 - Paul T. P. Wong, "Meaning Therapy: An Integrative and Positive Existential Psychotherapy", *Journal of Contemporary Psychotherapy*, 2010.

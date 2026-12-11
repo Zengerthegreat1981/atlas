@@ -2,6 +2,7 @@
 slug: "sch-evolutionary-psychology"
 type: "school"
 part: psychology
+quality: "unverified"
 title: "Evolutionary Psychology"
 en: "Evolutionary Psychology"
 crumb: "Psychology ← Schools ← Evolutionary Psychology"

@@ -4,6 +4,7 @@ id: "CON-1288"
 type: "مفهوم"
 part: bridges
 level: "متوسط"
+quality: "unverified"
 title: "Praxis: Reflective Action That Transforms the World"
 en: "Praxis: Reflective Action That Transforms the World"
 crumb: "Bridges ← Concepts ← Praxis: Reflective Action That Transforms the World"
@@ -43,7 +44,7 @@ Praxis differs from **theoretical contemplation** (*theoria*), because it involv
 - Karl Marx, "Theses on Feuerbach" (1845); Karl Marx and Friedrich Engels, *The German Ideology* (written 1845-46).
 - Aristotle, *Nicomachean Ethics*, Book VI.
 - Hannah Arendt, *The Human Condition*, Chicago: University of Chicago Press, 1958.
-- Paulo Freire, *Pedagogia do oprimido* (1968); *Pedagogy of the Oppressed*, 1970.
+- Paulo Freire, *Pedagogia do oprimido* (Portuguese manuscript, 1968; Brazilian edition, 1970); *Pedagogy of the Oppressed*, 1970.
 - Ignacio Martín-Baró, *Writings for a Liberation Psychology*, Cambridge, MA: Harvard University Press, 1994.
 - "Marx, Karl" — *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/marx/>
 - "Arendt, Hannah" — *Stanford Encyclopedia of Philosophy*. <https://plato.stanford.edu/entries/arendt/>

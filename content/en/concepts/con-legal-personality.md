@@ -4,6 +4,7 @@ id: "CON-20320"
 type: "مفهوم"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Legal Personality"
 en: "Legal Personality"
 crumb: "Legal Theory ← Concepts ← Legal Personality"
@@ -54,4 +55,4 @@ The concept of legal personality faces new questions today, with proposals to gr
 - Jellinek, Georg. *Allgemeine Staatslehre*. 3rd ed. Berlin, 1914 (1st ed. 1900).
 - Salomon v. A. Salomon & Co. Ltd [1897] AC 22 (House of Lords).
 - Dewey, John. "The Historic Background of Corporate Legal Personality." *Yale Law Journal*, vol. 35, no. 6, 1926, pp. 655–673.
-- Harris, Ron. "The Transplantation of the Legal Discourse on Corporate Personality Theories." *Washington and Lee Law Review*, vol. 63, 2006, pp. 1421–.
+- Harris, Ron. "The Transplantation of the Legal Discourse on Corporate Personality Theories." *Washington and Lee Law Review*, vol. 63, 2006, pp. 1421–1478.

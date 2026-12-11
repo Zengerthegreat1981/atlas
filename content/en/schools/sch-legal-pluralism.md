@@ -4,6 +4,7 @@ id: "SCH-8902"
 type: "مدرسة"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Legal Pluralism"
 en: "Legal Pluralism"
 crumb: "Legal Theory ← Schools ← Legal Pluralism"
@@ -55,5 +56,5 @@ Legal pluralism changed the place of the question "what is law?" in the academic
 
 ## Sources
 
-- Griffiths, John. "What is Legal Pluralism?" *Journal of Legal Pluralism and Unofficial Law*, vol. 24, 1986, pp. 1–55.
+- Griffiths, John. "What is Legal Pluralism?" *Journal of Legal Pluralism and Unofficial Law*, vol. 18, no. 24, 1986, pp. 1–55.
 - Merry, Sally Engle. "Legal Pluralism." *Law & Society Review*, vol. 22, no. 5, 1988, pp. 869–896.

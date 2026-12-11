@@ -4,6 +4,7 @@ id: "THK-20112"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Alexander Bickel"
 en: "Alexander Bickel"
 crumb: "Legal Theory ← Thinkers ← Alexander Bickel"
@@ -40,7 +41,7 @@ Bickel's diagnosis of the dilemma opened a broad field of later theoretical resp
 
 ## His position on civil rights cases
 
-Bickel's position on the Supreme Court's decisions during the Warren Court era was marked by notable complexity. Most prominent among these decisions was *Brown v. Board of Education* (1954), which ended racial segregation in public schools. Bickel strongly supported the moral outcome of *Brown*, but remained methodologically cautious about some later judicial decisions that expanded the interpretation of constitutional rights more broadly. He argued that unrestrained judicial zeal, even in the service of just goals, may undermine the legitimacy of the judicial institution over the long term.
+Bickel's position on the Supreme Court's decisions during the Warren Court era was marked by notable complexity. Most prominent among these decisions was *Brown v. Board of Education* (1954), which held state-sanctioned racial segregation in public schools unconstitutional. Bickel strongly supported the moral outcome of *Brown*, but remained methodologically cautious about some later judicial decisions that expanded the interpretation of constitutional rights more broadly. He argued that unrestrained judicial zeal, even in the service of just goals, may undermine the legitimacy of the judicial institution over the long term.
 
 ## Later work
 

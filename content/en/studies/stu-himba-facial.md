@@ -4,6 +4,7 @@ id: "STU-0001"
 type: "دراسة وبحث"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "Himba Facial Expression Categorization Study"
 en: "Himba Facial Expression Categorization Study"
 crumb: "Emotion Psychology ← Studies and Research ← Himba Facial Expression Categorization Study"
@@ -29,7 +30,7 @@ This design was a deliberate response to the classic studies of Paul Ekman, who 
 
 Without emotion words as cues, the Himba sorting pattern diverged sharply from the presumed universal one. Himba participants did place smiling faces together in one pile and wide-eyed faces together in another, suggesting that some broad distinctions — a smiling face versus a startled-looking face — are shared. But they did not reliably separate scowling (anger), nose-scrunched (disgust), and pouting (sad) faces into distinct piles, as American participants did. Himba participants labelled their piles with actions — "laughing," "looking at something" — rather than emotion words.
 
-When emotion words were supplied as anchors, both groups sorted more closely to the presumed universal pattern, though substantial cultural variation remained. The contrast between the two conditions was the study's central finding: the words did real work. Perception of emotion from a face depended on having the relevant emotion concept available, suggesting the categories are learned, not read off the face by an inborn mechanism.
+When emotion words were supplied as anchors, the US sorting pattern more closely resembled the presumed universal pattern. The change in the Himba pattern was subtle and did not neatly conform to that model. The contrast between the two conditions was the study's central finding: the words did real work. The authors interpreted the results as evidence that emotion concepts contribute to perception, challenging the view that these categories are simply read off the face by an inborn mechanism.
 
 The same pattern appeared in a companion study of vocalizations published the same year. Himba listeners who heard Western nonverbal sounds — laughter, screams, sighs, growls — and were asked to label them freely did not use the expected emotion terms, except for laughter, which most listeners in both cultures identified as amusement. What crossed cultures reliably was valence: whether a sound was positive or negative, and to some extent how aroused it seemed. In a forced-choice task they beat chance only when the two sounds differed in valence. The voice, like the face, seemed to carry broad affective meaning across cultures, but not the specific discrete emotion categories of Western psychology.
 
@@ -39,7 +40,7 @@ The two 2014 papers landed in the middle of a long-running dispute between basic
 
 The response from the other side was swift. Disa Sauter and her colleagues, whose 2010 study had reported cross-cultural recognition of basic emotions from vocalizations among the Himba, published a reanalysis in 2015 arguing that Gendron's team had included positive emotions — triumph, sensory pleasure, relief — whose signals are culture-specific, and that once the analysis was restricted to basic emotions, Himba listeners did recognize specific emotions even when the competing sound matched in valence. Gendron's team replied that features of Sauter's design could have supplied cues to the expected answers. The exchange left the field split, but it changed the terms of the debate: it showed that results depend heavily on whether participants are given emotion words and on how the task is designed.
 
-For emotion science the study's lasting contribution is methodological as much as substantive. It showed that a forced-choice task can manufacture agreement, that free sorting and free labelling are stricter tests of universality, and that the boundary between perception and concept is thinner than basic-emotion theory assumed.
+For emotion science the study's lasting contribution is methodological as much as substantive. The authors argued that forced-choice tasks can influence agreement and that free sorting and free labelling offer useful tests of universality; the interpretation of these methods remains contested.
 
 ## Sources
 
@@ -49,5 +50,5 @@ For emotion science the study's lasting contribution is methodological as much a
 - Ekman, P., & Friesen, W. V. (1971). Constants Across Cultures in the Face and Emotion. Journal of Personality and Social Psychology, 17(2), 124–129.
 - Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.
 - Sauter, D. A., Eisner, F., Ekman, P., & Scott, S. K. (2015). Emotional Vocalizations Are Recognized Across Cultures Regardless of the Valence of Distractors. Psychological Science, 26(3), 354–356.
-- Gendron, M., Roberson, D., van der Vyver, J. M., & Barrett, L. F. (2015). Cultural Variation in Emotion Perception Is Real: A Response to Sauter et al. Psychological Science, 26(3), 357–359.
+- Gendron, M., Roberson, D., & Barrett, L. F. (2015). Cultural Variation in Emotion Perception Is Real: A Response to Sauter et al. Psychological Science, 26(3), 357–359.
 - Russell, J. A. (1994). Is There Universal Recognition of Emotion from Facial Expression? A Review of the Cross-Cultural Studies. Psychological Bulletin, 115(1), 102–141.

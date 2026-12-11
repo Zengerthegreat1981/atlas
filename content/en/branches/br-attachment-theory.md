@@ -4,6 +4,7 @@ id: "BRN-0229"
 type: "تيار"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Attachment Theory"
 en: "Attachment Theory"
 crumb: "Psychology ← Branches ← Attachment Theory"

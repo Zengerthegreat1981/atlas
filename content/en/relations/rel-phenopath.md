@@ -4,6 +4,7 @@ id: "REL-0121"
 type: "علاقة بين مدرستين"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Phenomenological Psychopathology"
 en: "Phenomenological psychopathology"
 crumb: "Existential Philosophy ← Relations ← Phenomenological Psychopathology"

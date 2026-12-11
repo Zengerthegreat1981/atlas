@@ -4,6 +4,7 @@ id: SOC-14213
 type: مفهوم
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Social Control
 en: Social Control
 crumb: Sociology ← Social Control

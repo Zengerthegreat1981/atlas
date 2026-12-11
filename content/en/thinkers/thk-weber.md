@@ -4,6 +4,7 @@ id: THK-2864
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Max Weber
 en: Max Weber
 crumb: "Sociology ← Max Weber"

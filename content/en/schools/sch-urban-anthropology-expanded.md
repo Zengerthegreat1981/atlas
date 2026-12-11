@@ -4,6 +4,7 @@ id: "SCH-12384"
 type: "مدرسة"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Urban Anthropology"
 en: "Urban Anthropology"
 crumb: "Anthropology ← Schools ← Urban Anthropology"

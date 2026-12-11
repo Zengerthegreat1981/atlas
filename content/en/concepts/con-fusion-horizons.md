@@ -4,6 +4,7 @@ id: "CON-1280"
 type: "مفهوم"
 part: bridges
 level: "متقدم"
+quality: "unverified"
 title: "Fusion of Horizons (Horizontverschmelzung): Understanding the Self Through the Other"
 en: "Fusion of Horizons: Understanding the Self Through the Other"
 crumb: "Bridges ← Concepts ← Fusion of Horizons: Understanding the Self Through the Other"

@@ -4,6 +4,7 @@ id: "SCH-6001"
 type: "مدرسة"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Modern Legal Positivism (Kelsen, Hart)"
 en: "Modern Legal Positivism (Kelsen, Hart)"
 crumb: "Legal Theory ← Schools ← Modern Legal Positivism"
@@ -26,7 +27,7 @@ gaps: []
 ---
 # Modern Legal Positivism (Kelsen, Hart)
 
-A current in the philosophy of law whose adherents share one central thesis despite differing formulations: **the validity of a legal rule does not depend on its conformity with morality** (the Separation Thesis). In this way, positivists are distinguished from natural law traditions that treat moral obligation as a condition for a rule to count as law at all.
+A current in the philosophy of law whose adherents share one central thesis despite differing formulations: **legal validity need not depend on conformity with morality** (the Separation Thesis). In this way, positivists are distinguished from natural law traditions that treat moral obligation as a condition for a rule to count as law at all.
 
 ## Usul al-Fiqh and the question of the source of obligation: a necessary comparison
 

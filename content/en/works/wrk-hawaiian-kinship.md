@@ -4,6 +4,7 @@ id: "ANT-13344"
 type: "عمل / كتاب"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Hawaiian Kinship Systems"
 en: "Hawaiian Kinship Systems"
 crumb: "Hawaiian and Polynesian Kinship"

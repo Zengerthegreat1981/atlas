@@ -4,6 +4,7 @@ id: "THK-1232"
 type: "مفكر"
 part: "philosophy"
 level: "متوسط"
+quality: "unverified"
 title: "John Langshaw Austin"
 en: "John Langshaw Austin"
 crumb: "Philosophy ← Thinkers ← John Langshaw Austin"
@@ -54,7 +55,7 @@ In *Sense and Sensibilia* (reconstructed from lectures delivered between 1947 an
 
 ### The Grammar of Action: "A Plea for Excuses"
 
-In his celebrated 1956 paper "A Plea for Excuses," Austin argued that linguistic nuance is essential for moral philosophy. By examining the subtle differences among ways we excuse or qualify actions—distinguishing between doing something "by mistake," "by accident," "inadvertently," or "under duress"—Austin suggested that ordinary language embodies distinctions refined through centuries of human practical experience, a resource he thought philosophy should not ignore.
+In his celebrated 1957 paper "A Plea for Excuses," Austin argued that linguistic nuance is essential for moral philosophy. By examining the subtle differences among ways we excuse or qualify actions—distinguishing between doing something "by mistake," "by accident," "inadvertently," or "under duress"—Austin suggested that ordinary language embodies distinctions refined through centuries of human practical experience, a resource he thought philosophy should not ignore.
 
 ## Influence and Reception
 
@@ -68,7 +69,7 @@ Critics have noted that Austin's criteria for felicity remain ambiguous regardin
 
 ## Major Works
 
-- "A Plea for Excuses" (1956).
+- "A Plea for Excuses" (1957).
 - *Philosophical Papers*, ed. J. O. Urmson and G. J. Warnock (Oxford: Clarendon Press, 1961).
 - *Sense and Sensibilia*, ed. G. J. Warnock (Oxford: Clarendon Press, 1962).
 - *How to Do Things with Words*, ed. J. O. Urmson (Oxford: Clarendon Press, 1962; 2nd ed., ed. J. O. Urmson and Marina Sbisà, 1975).

@@ -4,6 +4,7 @@ id: "THK-11732"
 type: "مفكر"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 title: "Rudolf Steiner"
 en: "Rudolf Steiner"
 crumb: "Religious Studies ← Thinkers ← Rudolf Steiner"
@@ -23,7 +24,7 @@ gaps: []
 
 # Rudolf Steiner
 
-Austrian philosopher and thinker (1861–1925), born in Kraljevec (present-day Croatia, then within the Austro-Hungarian Empire). He began his career as an editor of Goethe's scientific writings in Vienna and then Weimar, and as a philosopher in works including *The Philosophy of Freedom* (1894). In 1902 he joined the Theosophical Society and became General Secretary of its German section.
+Austrian philosopher and thinker (1861–1925), born in Kraljevec (present-day Croatia, then within the Austrian Empire). He began his career as an editor of Goethe's scientific writings in Vienna and then Weimar, and as a philosopher in works including *The Philosophy of Freedom* (1894). In 1902 he joined the Theosophical Society and became General Secretary of its German section.
 
 ## Definition
 

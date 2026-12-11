@@ -4,6 +4,7 @@ id: THK-6378
 type: مفكر
 part: anthropology
 level: متقدم
+quality: "unverified"
 title: "Bruno Latour: Actor-Network Theory and the Anthropology of Science and Technology"
 en: Bruno Latour
 crumb: "Anthropology ← Methods & Epistemology ← Bruno Latour"
@@ -115,7 +116,7 @@ Contemporary applications extend his framework to digital systems, artificial in
 - Latour, Bruno. *Reassembling the Social: An Introduction to Actor-Network-Theory*. Oxford University Press, 2005.
 - Latour, Bruno. *An Inquiry into Modes of Existence*. Harvard University Press, 2013.
 - Callon, Michel, John Law & Arie Rip (eds.). *Mapping the Dynamics of Science and Technology: Sociology of Science in the Real World*. Macmillan, 1986.
-- Anderson, Warwick. "Postcolonial Technoscience." *Social Studies of Science* 32, nos. 5–6. 2002.
+- Anderson, Warwick. "Introduction: Postcolonial Technoscience." *Social Studies of Science* 32, nos. 5–6. 2002.
 - de Laet, Marianne, and Annemarie Mol. "The Zimbabwe Bush Pump: Mechanics of a Fluid Technology." *Social Studies of Science* 30, no. 2. 2000.
 - Todd, Zoe. "An Indigenous Feminist's Take on the Ontological Turn: 'Ontology' Is Just Another Word for Colonialism." *Journal of Historical Sociology* 29, no. 1. 2016.
 - Verran, Helen. *Science and an African Logic*. University of Chicago Press, 2001.

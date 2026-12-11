@@ -4,6 +4,7 @@ id: "DBT-2551"
 type: "جدل"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "The Hart–Devlin Debate (Enforcing Morals as Law)"
 en: "The Hart–Devlin Debate (Legal Moralism vs. the Harm Principle)"
 crumb: "Legal Theory ← Debates ← The Hart–Devlin Debate (Enforcing Morals as Law)"
@@ -31,7 +32,7 @@ Devlin opposed this logic, arguing that every society has a **shared moral fabri
 
 ## Hart's Position: The Harm Principle (Based on Mill)
 
-Hart replied by reviving the **harm principle** formulated by John Stuart Mill in *On Liberty* (1859): an individual's liberty may be restricted legally only to prevent harm to others, not merely because the individual's conduct violates the morals of the majority. Hart accused Devlin of conflating **actual moral disintegration threatening the survival of society** (an empirical claim that Devlin did not prove) with **mere change in prevailing moral standards** (which is natural in every living society and does not necessarily call for criminalization).
+Hart replied by adapting the **harm principle** formulated by John Stuart Mill in *On Liberty* (1859). He argued against restricting liberty merely because conduct violates the morals of the majority, while modifying Mill's principle in significant respects. Hart accused Devlin of conflating **actual moral disintegration threatening the survival of society** (an empirical claim that Devlin did not prove) with **mere change in prevailing moral standards** (which is natural in every living society and does not necessarily call for criminalization).
 
 ## Impact
 

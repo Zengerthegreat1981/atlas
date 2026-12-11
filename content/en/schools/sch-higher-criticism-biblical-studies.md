@@ -4,6 +4,7 @@ id: "SCH-2001"
 type: "مدرسة"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Judaism and Christianity (Old Testament/Tanakh texts)"
 study_approach: "Critical philological-historical"
 title: "Higher Criticism and Critical Biblical Studies"
@@ -35,7 +36,7 @@ The questions then moved to the Arabic literary and religious text itself. Taha 
 
 ## The Central Thesis: Multiple Sources
 
-This current holds that the five books of the Torah are not one work written by one author at one time. They are a later compilation of several textual layers distinct in style, vocabulary and theology, composed in widely separated periods and then edited together. The thesis is most clearly formulated by Julius Wellhausen (1844–1918) through the "Documentary Hypothesis," which distinguished four main sources: the Yahwist (J), the Elohist (E), the Deuteronomist (D) and the Priestly (P), abbreviated as JEDP. It was preceded by Jean Astruc (1753), who noted the alternation of the divine name between "Yahweh" and "Elohim" in Genesis; by Eichhorn (1780–1783), who established the term "higher criticism"; by Wilhelm de Wette (1805), who linked the book of Deuteronomy to the reform of King Josiah (around 622 BCE); and by Karl Heinrich Graf (1866) and Abraham Kuenen, who presented the Priestly law as later, after the Exile. Wellhausen completed the structure in *Prolegomena to the History of Israel* (1878). He made the sequence J–E–D–P the basis for reading the development of Israel's religion from a popular cult to a centralized priesthood.
+This current holds that the five books of the Torah are not one work written by one author at one time. They are a later compilation of several textual layers distinct in style, vocabulary and theology, composed in widely separated periods and then edited together. The thesis is most clearly formulated by Julius Wellhausen (1844–1918) through the "Documentary Hypothesis," which distinguished four main sources: the Yahwist (J), the Elohist (E), the Deuteronomist (D) and the Priestly (P), abbreviated as JEDP. It was preceded by Jean Astruc (1753), who noted the alternation of the divine name between "Yahweh" and "Elohim" in Genesis; by Eichhorn (1780–1783), who established the term "higher criticism"; by Wilhelm de Wette (1805), who linked the book of Deuteronomy to the reform of King Josiah (around 622 BCE); and by Karl Heinrich Graf (1866) and Abraham Kuenen, who presented the Priestly law as later, after the Exile. Wellhausen completed the structure in *Geschichte Israels* (1878), republished as *Prolegomena zur Geschichte Israels* (1883). He made the sequence J–E–D–P the basis for reading the development of Israel's religion from a popular cult to a centralized priesthood.
 
 ## Method and Tools
 
@@ -52,7 +53,7 @@ This school created a major rupture in Western theological studies between a con
 ## Sources
 
 - Ibn Hazm (5th century AH). *Al-Fisal fi al-milal wa-al-ahwa' wa-al-nihal*. Cairo: al-Matba'a al-Adabiyya, 1899–1903.
-- Wellhausen, J. (1878/1883). *Prolegomena zur Geschichte Israels*. Georg Reimer.
+- Wellhausen, J. (1878). *Geschichte Israels*. Georg Reimer; 2nd ed. (1883), *Prolegomena zur Geschichte Israels*. Georg Reimer.
 - Friedman, R. E. (1987). *Who Wrote the Bible?*. Summit Books.
 - Nicholson, E. (1998). *The Pentateuch in the Twentieth Century: The Legacy of Julius Wellhausen*. Oxford University Press.
 - Levenson, Jon D. (1993). *The Hebrew Bible, the Old Testament, and Historical Criticism*. Westminster John Knox Press.

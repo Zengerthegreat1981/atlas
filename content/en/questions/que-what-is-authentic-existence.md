@@ -4,6 +4,7 @@ id: "QUE-0001"
 type: "سؤال مولِّد"
 part: philosophy
 level: "مبتدئ"
+quality: "unverified"
 title: "What Makes Existence Authentic?"
 en: "What Makes Existence Authentic?"
 crumb: "Existential Philosophy ← Questions ← What Makes Existence Authentic?"

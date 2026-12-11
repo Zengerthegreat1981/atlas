@@ -4,6 +4,7 @@ id: "CON-0427"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Presence and Absence"
 en: "Presence and Absence"
 crumb: "Presence and Absence"

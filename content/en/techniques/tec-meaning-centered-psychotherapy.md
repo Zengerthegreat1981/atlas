@@ -4,6 +4,7 @@ id: "TEC-0004"
 type: "تقنية/تدخل علاجي"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Meaning-Centered Psychotherapy"
 en: "Meaning-Centered Psychotherapy"
 crumb: "Existential Psychotherapy ← Techniques and Interventions ← Meaning-Centered Psychotherapy"
@@ -28,7 +29,7 @@ MCP is a brief, theme-based intervention. The group version runs for eight weekl
 
 ## History
 
-The early work was a pilot randomised trial of the group format, published by Breitbart and colleagues in *Psycho-Oncology* in 2010, followed by a pilot randomised trial of the individual format in the *Journal of Clinical Oncology* in 2012. The decisive trial was the large randomised controlled trial of the group format, published in the *Journal of Clinical Oncology* in 2015: 253 patients with advanced cancer were randomly assigned to eight sessions of meaning-centered group psychotherapy or supportive group psychotherapy, and those receiving MCP showed significantly greater improvement in spiritual well-being and quality of life and greater reductions in depression, hopelessness, desire for hastened death, and physical symptom distress at the end of treatment (changes in anxiety did not differ between groups), with benefits at longer follow-up less consistent. Breitbart and Poppito published treatment manuals for the group format (2014) and the individual format (2014), making the intervention replicable by other teams.
+The early work was a pilot randomised trial of the group format, published by Breitbart and colleagues in *Psycho-Oncology* in 2010, followed by a pilot randomised trial of the individual format in the *Journal of Clinical Oncology* in 2012. The decisive trial was the large randomised controlled trial of the group format, published in the *Journal of Clinical Oncology* in 2015: 253 patients with advanced cancer were randomly assigned to eight sessions of meaning-centered group psychotherapy or supportive group psychotherapy, and, in an analysis restricted to patients attending at least three sessions, those receiving MCP showed significantly greater improvement in spiritual well-being and quality of life and greater reductions in depression, hopelessness, desire for hastened death, and physical symptom distress at the end of treatment (changes in anxiety did not differ between groups). In an analysis including all randomized patients without covariates, significant benefits remained for quality of life, depression, and hopelessness, but not the other outcomes; benefits at longer follow-up were less consistent. Breitbart and Poppito published treatment manuals for the group format (2014) and the individual format (2014), making the intervention replicable by other teams.
 
 ## How it works
 
@@ -61,4 +62,4 @@ Breitbart and Poppito's treatment manuals (group and individual, both 2014) are 
 - Breitbart, William, et al. (2012). Pilot randomized controlled trial of individual meaning-centered psychotherapy for patients with advanced cancer. *Journal of Clinical Oncology*, 30(12), 1304–1309.
 - Breitbart, William, and Poppito, Shannon (2014). *Meaning-Centered Group Psychotherapy for Patients with Advanced Cancer: A Treatment Manual*. Oxford University Press.
 - Breitbart, William, and Poppito, Shannon (2014). *Individual Meaning-Centered Psychotherapy for Patients with Advanced Cancer: A Treatment Manual*. Oxford University Press.
-- Frankl, Viktor E. (1946). *Ein Psychologe erlebt das Konzentrationslager*. Verlag für Jugend und Volk. (English: *From Death-Camp to Existentialism*, 1959; later *Man's Search for Meaning*, 1962.)
+- Frankl, Viktor E. (1946). *Ein Psycholog erlebt das Konzentrationslager*. Verlag für Jugend und Volk. (English: *From Death-Camp to Existentialism*, 1959; later *Man's Search for Meaning*, 1962.)

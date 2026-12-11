@@ -4,6 +4,7 @@ id: THK-1970
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Herbert Spencer
 en: Herbert Spencer
 crumb: "Sociology ← Herbert Spencer"

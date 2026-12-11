@@ -4,6 +4,7 @@ id: "CON-0422"
 type: "مفهوم"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "Ontological Guilt"
 en: "Ontological Guilt"
 crumb: "Psychology ← Concepts ← Ontological Guilt"

@@ -4,6 +4,7 @@ id: "LAW-30001"
 type: "مجال"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Legal Theory"
 en: "Legal Theory"
 crumb: "Legal Theory ← Fields ← Legal Theory"
@@ -98,7 +99,7 @@ Law and economics applies economic analysis to legal rules. Ronald Coase ("The P
 
 ## Sociology of law and legal history
 
-Sociological approaches treat law as a social phenomenon. Emile Durkheim (The Division of Labour in Society, 1893), Max Weber (Economy and Society, posthumous, 1922), Eugen Ehrlich (Fundamental Principles of the Sociology of Law, 1913) and later Niklas Luhmann (Law as a Social System, 1993) each give distinct accounts of how law relates to social order, rationalisation and legitimacy. Legal history and legal anthropology supply the comparative material against which general theories are tested.
+Sociological approaches treat law as a social phenomenon. Emile Durkheim (The Division of Labour in Society, 1893), Max Weber (Economy and Society, posthumous, 1922), Eugen Ehrlich (Fundamental Principles of the Sociology of Law, 1913) and later Niklas Luhmann (Das Recht der Gesellschaft, 1993; English translation Law as a Social System, 2004) each give distinct accounts of how law relates to social order, rationalisation and legitimacy. Legal history and legal anthropology supply the comparative material against which general theories are tested.
 
 ## Comparative and Islamic legal thought
 

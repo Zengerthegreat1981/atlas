@@ -4,6 +4,7 @@ id: "CON-0409"
 type: "مفهوم"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "Lived Time"
 en: "Lived time"
 crumb: "Existential Psychotherapy ← Concepts ← Lived Time"

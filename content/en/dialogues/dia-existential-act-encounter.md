@@ -4,6 +4,7 @@ id: "DIA-0001"
 type: "حوار مع مدرسة مجاورة"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "A Point of Encounter: Existential Therapy and ACT"
 en: "A Point of Encounter: Existential Therapy and ACT"
 crumb: "Existential Therapy ← Dialogues ← A Point of Encounter: Existential Therapy and ACT"

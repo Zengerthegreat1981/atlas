@@ -4,6 +4,7 @@ id: "CON-18211"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "ICD-11 Classification"
 en: "ICD-11 Classification"
 crumb: "Psychiatry ← Concepts ← ICD-11 Classification"
@@ -46,6 +47,6 @@ Despite substantial changes in specific categories, ICD-11, like its predecessor
 
 - World Health Organization. *ICD-11: International Classification of Diseases, 11th Revision*. Geneva: WHO, 2019/2022.
 - World Health Organization. *Clinical Descriptions and Diagnostic Requirements for ICD-11 Mental, Behavioural and Neurodevelopmental Disorders*. Geneva: WHO, 2024.
-- Gaebel, Wolfgang, Jutta Stricker, and Anne Kerst. "Changes from ICD-10 to ICD-11 and Future Directions in Psychiatric Classification." *Dialogues in Clinical Neuroscience* 22, no. 1 (2020): 7–15.
+- Gaebel, Wolfgang, Johannes Stricker, and Ariane Kerst. "Changes from ICD-10 to ICD-11 and Future Directions in Psychiatric Classification." *Dialogues in Clinical Neuroscience* 22, no. 1 (2020): 7–15.
 - Reed, Geoffrey M., et al. "Innovations and Changes in the ICD-11 Classification of Mental, Behavioural and Neurodevelopmental Disorders." *World Psychiatry* 18, no. 1 (2019): 3–19.
 - Tyrer, Peter, Geoffrey M. Reed, and Mike J. Crawford. "Classification, Assessment, Prevalence, and Effect of Personality Disorder." *The Lancet* 385, no. 9969 (2015): 717–726.

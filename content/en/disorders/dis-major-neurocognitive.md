@@ -3,6 +3,7 @@ slug: "dis-major-neurocognitive"
 id: "DIS-0065"
 type: "اضطراب/حالة إكلينيكية"
 level: "متقدم"
+quality: "unverified"
 title: "Major Neurocognitive Disorder (Dementia)"
 en: "Major Neurocognitive Disorder"
 crumb: "Psychology ← Disorders ← Major Neurocognitive Disorder (Dementia)"
@@ -52,7 +53,7 @@ ICD-11 classifies major neurocognitive disorder (dementia) under the block 6D80-
 
 ## Limits and risks
 
-- **Licensed medications have limited effectiveness**: they may ease symptoms in certain types, but do not stop or reverse the underlying disease.
+- **Symptomatic medications have limited effectiveness**: cholinesterase inhibitors and memantine may ease symptoms in certain types, but do not stop or reverse the underlying disease.
 - **Antipsychotics in dementia**: linked to an increased risk of stroke and death, especially in dementia with Lewy bodies. They are used with great caution.
 - **Falls and accidents**: an increased risk due to impaired spatial cognition and memory.
 - **The burden on the caregiver**: very high, especially in the late stages. Many caregivers develop depression and anxiety.

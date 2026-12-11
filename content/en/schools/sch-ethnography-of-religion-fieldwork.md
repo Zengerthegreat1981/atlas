@@ -4,6 +4,7 @@ id: "SCH-6815"
 type: "مدرسة"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (field ethnographic method)"
 study_approach: "Field ethnography (participant observation, lived religion)"
 title: "Ethnography of Religion and Fieldwork"
@@ -49,7 +50,7 @@ In parallel with Orsi, David D. Hall developed a similar approach in *Worlds of 
 
 ## Critical Ethnography: From Participation to Ethics
 
-After the 1980s, ethnography underwent self-criticism. The book *Writing Culture* (1986) by James Clifford and George Marcus argued that ethnographic texts are products of rhetoric and authority rather than transparent copies of reality, and Johannes Fabian in *Time and the Other* (1983) showed that anthropology places its subject in a "primitive" time different from the time of the researcher. In the study of religion, Saba Mahmood embodied this critique in *Politics of Piety* (2005): she lived in Cairo among women of the mosque movement, analyzed the concept of "agency" presupposed by Western feminist criticism, and argued that submission to the standards of piety may, for these women, be a training of the self rather than passive submission. Charles Hirschkind, in *The Ethical Soundscape* (2006), examined Egyptians' listening to cassette sermons as a moral-sensory training. These works opened the question: can the liberal model accommodate notions such as agency and freedom?
+After the 1980s, ethnography underwent self-criticism. The book *Writing Culture* (1986), edited by James Clifford and George Marcus, argued that ethnographic texts are products of rhetoric and authority rather than transparent copies of reality, and Johannes Fabian in *Time and the Other* (1983) showed that anthropology places its subject in a "primitive" time different from the time of the researcher. In the study of religion, Saba Mahmood embodied this critique in *Politics of Piety* (2005): she lived in Cairo among women of the mosque movement, analyzed the concept of "agency" presupposed by Western feminist criticism, and argued that submission to the standards of piety may, for these women, be a training of the self rather than passive submission. Charles Hirschkind, in *The Ethical Soundscape* (2006), examined Egyptians' listening to cassette sermons as a moral-sensory training. These works opened the question: can the liberal model accommodate notions such as agency and freedom?
 
 ## The Generational Debate
 

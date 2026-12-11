@@ -4,6 +4,7 @@ id: "PSY-30106"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "The Replication Crisis"
 en: "The Replication Crisis"
 crumb: "Psychology ← Concepts ← The Replication Crisis"

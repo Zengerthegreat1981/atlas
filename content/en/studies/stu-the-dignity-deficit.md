@@ -4,6 +4,7 @@ id: SOC-14480
 type: دراسة
 part: sociology
 level: متوسط
+quality: "unverified"
 title: "The Dignity Deficit"
 en: The Dignity Deficit
 crumb: "Sociology ← The Dignity Deficit"

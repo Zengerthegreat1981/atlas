@@ -4,6 +4,7 @@ id: "THK-9993"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Carl Schmitt"
 en: "Carl Schmitt"
 crumb: "Legal Theory ← Thinkers ← Carl Schmitt"
@@ -61,7 +62,7 @@ Schmitt wrote his early theses on the state of exception and sovereignty in the 
 ## Sources
 
 - Schmitt, Carl. *Political Theology: Four Chapters on the Concept of Sovereignty*. Translated by George Schwab, University of Chicago Press, 2005 (German original: *Politische Theologie*, 1922).
-- Schmitt, Carl. *The Concept of the Political*. Translated by George Schwab, University of Chicago Press, 2007 (German original 1932).
+- Schmitt, Carl. *The Concept of the Political*. Translated by George Schwab, University of Chicago Press, 2007 (1932 German edition; first version 1927).
 - Schmitt, Carl. *Der Hüter der Verfassung*. Tübingen: Mohr, 1931.
 - Kelsen, Hans. "Wer soll der Hüter der Verfassung sein?" *Die Justiz*, vol. 6, 1930-31.
 - Mouffe, Chantal (ed.). *The Challenge of Carl Schmitt*. London: Verso, 1999.

@@ -4,6 +4,7 @@ id: "LAW-30003"
 type: "مجال"
 part: "legal-theory"
 level: "متوسط"
+quality: "unverified"
 title: "Legal Reasoning and Interpretation"
 en: "Legal Reasoning and Interpretation"
 crumb: "Legal Theory ← Fields ← Legal Reasoning and Interpretation"
@@ -30,7 +31,7 @@ This field studies how legal decisions are, or should be, justified. When a judg
 
 ## Formalism, realism and the middle ground
 
-Formalism, in the sense used by critics, is the view that judging is mechanical deduction from rules. Late nineteenth-century legal science in Europe and the American classical approach associated with Christopher Langdell are often cited as examples, though historians dispute how far real practitioners held such a view. Legal realists such as Oliver Wendell Holmes Jr. ("The Path of the Law", 1897), Karl Llewellyn (The Common Law Tradition, 1960) and Jerome Frank (Law and the Modern Mind, 1930) emphasised the gap between rules on paper and decisions in practice, and the role of policy, background and temperament. H. L. A. Hart (The Concept of Law, 1961) offered a middle position: rules have a core of settled meaning and a penumbra of uncertainty where judges exercise discretion. Ronald Dworkin (Law's Empire, 1986) rejected discretion, proposing that judges interpret legal practice to show it in its best light, aiming at law as integrity. Critical Legal Studies scholars argued instead that doctrine is deeply indeterminate and that apparent closure masks ideological choice.
+Formalism, in the sense used by critics, is the view that judging is mechanical deduction from rules. Late nineteenth-century legal science in Europe and the American classical approach associated with Christopher Langdell are often cited as examples, though historians dispute how far real practitioners held such a view. Legal realists such as Oliver Wendell Holmes Jr. ("The Path of the Law", 1897), Karl Llewellyn (The Common Law Tradition, 1960) and Jerome Frank (Law and the Modern Mind, 1930) emphasised the gap between rules on paper and decisions in practice, and the role of policy, background and temperament. H. L. A. Hart (The Concept of Law, 1961) offered a middle position: rules have a core of settled meaning and a penumbra of uncertainty where judges exercise discretion. Ronald Dworkin (Law's Empire, 1986) rejected the idea that judges have discretion to make new law in hard cases, proposing that judges interpret legal practice to show it in its best light, aiming at law as integrity. Critical Legal Studies scholars argued instead that doctrine is deeply indeterminate and that apparent closure masks ideological choice.
 
 ## Precedent and analogy
 

@@ -6,6 +6,7 @@ part: "religious-studies"
 religious_tradition: "Christian evangelical-Protestant (American, the subject of study)"
 study_approach: "Historical-intellectual (analysis of a theological-cultural movement from the perspective of the history of religion)"
 level: "متقدم"
+quality: "unverified"
 title: "New Evangelicalism"
 en: "New Evangelicalism"
 active_start: 1947

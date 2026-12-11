@@ -4,6 +4,7 @@ id: "CON-6803"
 type: "مفهوم"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (comparative approach)"
 study_approach: "Cognitive-evolutionary explanatory (social-functional)"
 title: "Costly Signaling Theory of Religion"
@@ -28,7 +29,7 @@ An explanatory framework from evolutionary anthropology holding that costly reli
 
 ## The Logic: Why the Cost Itself Is the Message
 
-The logic is borrowed from signaling theory in evolutionary biology (such as the peacock's costly-to-maintain tail as an honest signal of genetic fitness, following Zahavi's handicap principle). A signal that costs nothing is easy to fake (any hypocrite can claim faith for free), whereas a costly signal can only be borne by someone whose commitment is genuine, and so it becomes honest by economic necessity rather than by good intention alone. In this way religious groups solve the "free-rider problem": those who display their costly commitment are trusted more for cooperation than those who merely profess cheap verbal membership.
+The logic is borrowed from signaling theory in evolutionary biology (such as the peacock's costly-to-maintain tail as an honest signal of genetic fitness, following Zahavi's handicap principle). A signal that costs nothing is easy to fake (any hypocrite can claim faith for free), whereas costly signals can be more credible when the costs or benefits differ between genuine and deceptive participants. Cost alone does not guarantee honesty. On this account, costly signals may help groups address the "free-rider problem": those who display their costly commitment are trusted more for cooperation than those who merely profess cheap verbal membership.
 
 ## Relation to the Cognitive Science of Religion
 

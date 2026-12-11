@@ -4,6 +4,7 @@ id: "CON-1145"
 type: "مفهوم"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Repression and the Primary Defense Mechanisms"
 en: "Repression (Psychological Defense)"
 crumb: "Psychology ← Concepts ← Repression"

@@ -4,6 +4,7 @@ id: "DBT-2201"
 type: "جدل"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (comparative method)"
 study_approach: "Methodological / epistemological critique"
 title: "Is 'Religion' a Definable Analytic Category? (J. Z. Smith's Critique)"
@@ -37,7 +38,7 @@ If Smith's thesis is sound, the researcher's task changes fundamentally. Instead
 
 ## Position on the Debate over Reduction
 
-This debate intersects with the debate over reductionism and non-reductionism (`dbt-reductionism-vs-non-reductionism-religious-studies`), but it is not identical to it. That debate asks "can religion be explained by non-religious factors?", presupposing a specific "religion" already defined and in need of explanation. Smith's question is logically prior: "does a coherent category called religion actually exist at all, one that is worth asking the question of explanation about?"
+This debate intersects with the debate over reductionism and non-reductionism (`dbt-reductionism-vs-non-reductionism-religious-studies`), but it is not identical to it. That debate asks "can religion be explained by non-religious factors?", presupposing a specific "religion" already defined and in need of explanation. Smith's methodological question is prior: how can scholars construct and defend a coherent comparative category of religion?
 
 ## An Overlooked Precedent: Wilfred Cantwell Smith
 

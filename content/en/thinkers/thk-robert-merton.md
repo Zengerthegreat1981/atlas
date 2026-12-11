@@ -4,6 +4,7 @@ id: THK-8500
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Robert K. Merton
 en: Robert K. Merton
 crumb: "Sociology ← Robert K. Merton"

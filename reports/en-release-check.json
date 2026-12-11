@@ -1,10 +1,11 @@
 {
-  "total_files": 2801,
+  "total_files": 4966,
   "parse_warnings": 0,
   "parse_warning_examples": [],
   "flag_counts": {
     "edge-target-by-name": 1104,
     "declared-gaps": 39,
+    "short": 5,
     "duplicate-id-groups": 0
   },
   "flag_examples": {
@@ -41,11 +42,19 @@
       "thk-abd-al-qadir-awda",
       "thk-abd-al-razzaq-al-sanhuri",
       "thk-ainsworth"
+    ],
+    "short": [
+      "con-limen",
+      "ins-spot-pattern-test",
+      "sch-hormic-theory",
+      "sch-micropsychology",
+      "proc-criterion-analysis"
     ]
   },
   "duplicate_ids": {},
   "status_counts": {
-    "review-candidate": 2801
+    "review-candidate": 4961,
+    "draft-short": 5
   },
   "by_module": {
     "anthropology": {
@@ -76,10 +85,11 @@
       "review-candidate": 161
     },
     "psychiatry": {
-      "review-candidate": 120
+      "review-candidate": 750
     },
     "psychology": {
-      "review-candidate": 309
+      "review-candidate": 1839,
+      "draft-short": 5
     },
     "religious-studies": {
       "review-candidate": 149
@@ -89,8 +99,8 @@
     }
   },
   "output_consistency": {
-    "data-en.json nodes": 2801,
-    "source nodes": 2801,
+    "data-en.json nodes": 4966,
+    "source nodes": 4966,
     "missing from output": 0,
     "stale in output (no source)": 0,
     "html lang/dir": "<html lang=\"en\" dir=\"ltr\">"

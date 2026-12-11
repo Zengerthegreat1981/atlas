@@ -4,6 +4,7 @@ id: "CON-18261"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Geriatric Depression"
 en: "Geriatric Depression"
 crumb: "Psychiatry ← Concepts ← Geriatric Depression"
@@ -48,7 +49,7 @@ In broad terms, management of late-life depression may include antidepressant me
 
 ## Sources
 
-- Fiske, Amy, Jerri D. Wetherell, and Margaret Gatz. "Depression in Older Adults." *Annual Review of Clinical Psychology* 5 (2009): 363–389.
+- Fiske, Amy, Julie Loebach Wetherell, and Margaret Gatz. "Depression in Older Adults." *Annual Review of Clinical Psychology* 5 (2009): 363–389.
 - Blazer, Dan G. "Depression in Late Life: Review and Commentary." *Journals of Gerontology: Series A* 58, no. 3 (2003): M249–M265.
 - Alexopoulos, George S. "Depression in the Elderly." *The Lancet* 365, no. 9475 (2005): 1961–1970.
 - Yesavage, Jerome A., et al. "Development and Validation of a Geriatric Depression Screening Scale: A Preliminary Report." *Journal of Psychiatric Research* 17, no. 1 (1982–83): 37–49.

@@ -4,6 +4,7 @@ id: "THK-11907"
 type: "مفكر"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Early Christianity (New Testament)"
 study_approach: "Critical-historical and textual criticism"
 title: "Bart D. Ehrman"
@@ -31,7 +32,7 @@ Ehrman is known as a prominent figure in bringing the results of academic histor
 
 ## Historical Context
 
-Ehrman began his academic career from a conservative evangelical background (he graduated from Moody Bible Institute). He then studied theology at Wheaton College and went on to a PhD at Princeton University under the direct supervision of Bruce Metzger, where he studied thousands of Greek manuscripts of the New Testament in depth. According to his own account in the prefaces of his books, this academic journey gradually led him to give up the doctrine of literal verbal inspiration of Scripture, and later to describe himself as an "agnostic."
+Ehrman began his academic career from a conservative evangelical background (he graduated from Moody Bible Institute). He then studied theology at Wheaton College and went on to a PhD at Princeton Theological Seminary under the direct supervision of Bruce Metzger, where he studied thousands of Greek manuscripts of the New Testament in depth. According to his own account in the prefaces of his books, this academic journey gradually led him to give up the doctrine of literal verbal inspiration of Scripture, and later to describe himself as an "agnostic."
 
 ## Method and Career
 

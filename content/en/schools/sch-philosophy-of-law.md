@@ -4,6 +4,7 @@ id: "SCH-12424"
 type: "مدرسة"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Philosophy of Law"
 en: "Philosophy of Law"
 crumb: "Legal Theory ← Schools ← Philosophy of Law"
@@ -26,7 +27,7 @@ gaps: []
 
 ## Historical Context: From Plato to Analytical Positivism
 
-In the Western tradition, the roots of philosophical inquiry into law go back to Plato and Aristotle (including Aristotle's distinction between distributive and corrective justice), through Roman jurisprudence, and then to the Christian **natural law** tradition of Thomas Aquinas, which tied the legitimacy of positive law to its conformity with the demands of reason and the common good. In the nineteenth century, **legal positivism** emerged as a reaction against this blending of law and morality, beginning with John Austin, who defined law as the command of the sovereign backed by a sanction, and reaching its mature analytical formulation in the twentieth century.
+In the Western tradition, the roots of philosophical inquiry into law go back to Plato and Aristotle (including Aristotle's distinction between distributive and corrective justice), through Roman jurisprudence, and then to the Christian **natural law** tradition of Thomas Aquinas, which tied the legitimacy of positive law to its conformity with the demands of reason and the common good. In the nineteenth century, **legal positivism** emerged as a reaction against this blending of law and morality, beginning with Jeremy Bentham and continuing with John Austin, who defined law as the command of the sovereign backed by a sanction, and reaching its mature analytical formulation in the twentieth century.
 
 ## Central Ideas: Kelsen, Hart, and Dworkin
 

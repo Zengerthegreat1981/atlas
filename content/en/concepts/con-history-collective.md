@@ -4,6 +4,7 @@ id: "ANT-13247"
 type: "مفهوم"
 part: anthropology
 level: "متوسط"
+quality: "unverified"
 title: "Collective Memory"
 en: "Collective Memory"
 crumb: "Anthropology ← Collective Memory"

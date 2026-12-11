@@ -4,6 +4,7 @@ id: "CON-18336"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Intellectual Interchange"
 en: "Intellectual Interchange"
 crumb: "Arab Thought ← Concepts ← Intellectual Interchange"

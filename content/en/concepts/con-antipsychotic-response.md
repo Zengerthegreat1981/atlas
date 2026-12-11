@@ -4,6 +4,7 @@ id: "CON-18277"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Antipsychotic Response"
 en: "Antipsychotic Response"
 crumb: "Psychiatry ← Concepts ← Antipsychotic Response"
@@ -42,7 +43,7 @@ This field guides key treatment decisions. When is a treatment truly failing and
 
 ## Sources
 
-- Howes, Oliver D., et al. "Treatment-Resistant Schizophrenia: Treatment Response and Resistance in Psychosis (TRRIP) Working Group Consensus Guidelines." *American Journal of Psychiatry* 174, no. 3 (2017): 216–229.
+- Howes, Oliver D., et al. "Treatment-Resistant Schizophrenia: Treatment Response and Resistance in Psychosis (TRRIP) Working Group Consensus Guidelines on Diagnosis and Terminology." *American Journal of Psychiatry* 174, no. 3 (2017): 216–229.
 - Kane, John, et al. "Clozapine for the Treatment-Resistant Schizophrenic: A Double-Blind Comparison with Chlorpromazine." *Archives of General Psychiatry* 45, no. 9 (1988): 789–796.
 - Leucht, Stefan, et al. "Antipsychotic Drugs versus Placebo for Relapse Prevention in Schizophrenia: A Systematic Review and Meta-Analysis." *The Lancet* 379, no. 9831 (2012): 2063–2071.
 - National Institute for Health and Care Excellence (NICE). *Psychosis and Schizophrenia in Adults: Prevention and Management*, Clinical Guideline CG178, 2014.

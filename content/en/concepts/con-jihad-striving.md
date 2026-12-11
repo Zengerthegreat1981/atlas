@@ -4,6 +4,7 @@ id: "CON-18353"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Jihad & Striving"
 en: "Jihad & Striving"
 crumb: "Arab Thought ← Concepts ← Jihad & Striving"
@@ -46,5 +47,5 @@ During the nineteenth and twentieth centuries, the concept underwent significant
 - Al-Mawardi, Abu al-Hasan. *The Ordinances of Government* [*al-Ahkam al-Sultaniyya*]. Translated by Wafaa H. Wahba. Reading: Garnet Publishing, 1996.
 - Shaltut, Mahmud. *al-Qur'an wa-al-Qital* [The Qur'an and Fighting]. Cairo, 1948.
 - Bonner, Michael. *Jihad in Islamic History: Doctrines and Practice*. Princeton: Princeton University Press, 2006.
-- Cook, David. *Understanding Jihad*. 2nd ed. Berkeley: University of California Press, 2015.
+- Cook, David. *Understanding Jihad*. 2nd ed. Oakland: University of California Press, 2015.
 - Peters, Rudolph. *Jihad in Classical and Modern Islam: A Reader*. Princeton: Markus Wiener Publishers, 1996.

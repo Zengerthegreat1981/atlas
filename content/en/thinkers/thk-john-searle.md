@@ -4,6 +4,7 @@ id: "THK-2411"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "John Rogers Searle"
 en: "John Rogers Searle"
 crumb: "Philosophy ← Thinkers ← John Searle"
@@ -55,7 +56,7 @@ Searle was a professor at Berkeley and was shaped by **Austin** at Oxford. He st
 ## Sources
 
 - John R. Searle, *Speech Acts: An Essay in the Philosophy of Language*, Cambridge University Press, 1969.
-- John R. Searle, "Minds, Brains, and Programs", *Behavioral and Brain Sciences* 3(3), 1980, pp. 417–457 (with the replies published with it in the same issue).
+- John R. Searle, "Minds, Brains, and Programs", *Behavioral and Brain Sciences* 3(3), 1980, pp. 417–424 (followed by commentaries and the author’s response in the same issue).
 - John R. Searle, *The Rediscovery of the Mind*, MIT Press, 1992.
 - John R. Searle, *The Construction of Social Reality*, The Free Press, 1995.
 - David Cole, "The Chinese Room Argument", *Stanford Encyclopedia of Philosophy*: an entry devoted to Searle's argument and the replies to it.

@@ -4,6 +4,7 @@ id: "CON-0850"
 type: "مفهوم"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "Neuroplasticity"
 en: "Neuroplasticity"
 crumb: "Psychology ← Concepts ← Neuroplasticity"
@@ -37,7 +38,7 @@ Neuroplasticity is the nervous system's capacity for **functional and structural
 In *The Organization of Behavior*, Hebb postulated that when an axon of cell A repeatedly assists in firing cell B, metabolic or structural growth processes strengthen the efficiency of that connection. This foundational postulate for associative synaptic plasticity was later famously epitomized by neurobiologist Carla Shatz as "neurons that fire together wire together."
 
 ### Paul Bach-y-Rita (1960s–1970s)
-A pioneer in sensory substitution and neurorehabilitation, Bach-y-Rita demonstrated that blind patients could "see" through tactile stimulation matrices on their back or tongue, proving that the brain processes sensory information adaptively regardless of the specific peripheral receptor employed.
+A pioneer in sensory substitution and neurorehabilitation, Bach-y-Rita and colleagues built camera-driven tactile devices (in 1969, a chair with about 400 vibrating plates against the back; later, tongue-based devices) with which blind users could often recognize, for example, an approaching object. This was early evidence that sensory information can be reinterpreted through a different channel, although what users experience is limited and described as "seeing" only loosely.
 
 ### Michael Merzenich (1980s)
 Merzenich and colleagues conducted landmark experiments in adult primates demonstrating dynamic cortical remapping. Following surgical transection of peripheral nerves or digit syndactyly, the somatosensory cortex showed substantial topographical reorganization, demonstrating that cortical maps remain plastic throughout adult life.

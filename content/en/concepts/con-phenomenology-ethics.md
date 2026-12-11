@@ -4,6 +4,7 @@ id: "CON-2459"
 type: "مفهوم"
 part: "ethics"
 level: "متوسط"
+quality: "unverified"
 title: "Phenomenology of Ethics"
 en: "Phenomenology of Ethics"
 crumb: "Ethics ← Concepts ← Phenomenology of Ethics"
@@ -14,7 +15,7 @@ gaps: []
 
 # Phenomenology of Ethics
 
-"Phenomenology of ethics" (also called moral phenomenology) refers to the philosophical project that seeks to describe the living moral experience as it is actually lived in consciousness, before any theorizing or conceptual abstraction. The question is how a person perceives the other face to face, and how the sense of obligation, guilt and responsibility takes shape in the immediate moment, not as theoretical categories but as experiences actually lived. This approach stands in methodological contrast to analytic normative ethics, which begins by formulating abstract principles and standards and then applies them to cases.
+"Phenomenology of ethics" (also called moral phenomenology) refers to the philosophical project that seeks to describe the living moral experience as it is actually lived in consciousness, before any theorizing or conceptual abstraction. The question is how a person perceives the other face to face, and how the sense of obligation, guilt and responsibility takes shape in the immediate moment, not as theoretical categories but as experiences actually lived. Moral phenomenology includes both approaches rooted in the phenomenological tradition and approaches associated with analytic philosophy of mind.
 
 ## Echoes in Sufism and Islamic Thought
 
@@ -26,7 +27,7 @@ The French philosopher of Lithuanian origin, Emmanuel Levinas, is a leading figu
 
 ## Significance and Objections
 
-The value of this approach lies in correcting the tendency of analytic ethics to abstract the moral act from its living context and personal relationships. It reminds us that the origin of moral obligation may precede any explicit rule. The approach is criticized, however, for the obscurity of its method and the difficulty of converting the phenomenological "description" into practical standards that can be applied to complex ethical disputes. How can we resolve a disagreement between two parties if all we have is the description of each one's individual experience?
+The approach draws attention to the living context of moral action and personal relationships. It reminds us that the origin of moral obligation may precede any explicit rule. The approach is criticized, however, for the obscurity of its method and the difficulty of converting the phenomenological "description" into practical standards that can be applied to complex ethical disputes. How can we resolve a disagreement between two parties if all we have is the description of each one's individual experience?
 
 *Illustrative example:* the scene of a mother who immediately rises to rescue her crying child in the night, without thinking about duty or calculating consequences. This is what the phenomenologist seeks to describe precisely, as an initial moral response that precedes any formulated ethical theory.
 

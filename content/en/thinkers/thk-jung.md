@@ -3,6 +3,7 @@ slug: "thk-jung"
 id: "THK-1357"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Carl Gustav Jung"
 en: "Carl Gustav Jung"
 crumb: "Psychology ← Thinkers ← Carl Gustav Jung"
@@ -53,11 +54,11 @@ Three limitations on Jung, of varying weight:
 
 ## Selected Quotation
 
-"My life is a story of the self-realization of the unconscious. Everything in the unconscious seeks outward manifestation, and the personality too desires to evolve out of its unconscious conditions and to experience itself as a whole." — *Memories, Dreams, Reflections* (1961, Prologue)
+"My life is a story of the self-realization of the unconscious. Everything in the unconscious seeks outward manifestation, and the personality too desires to evolve out of its unconscious conditions and to experience itself as a whole." — *Memories, Dreams, Reflections* (original German edition 1962, Prologue)
 
 ## Major Works
 
-Studies in Word Association (Diagnostische Assoziationsstudien, 1906) · The Psychology of Dementia Praecox (1907) · Symbols of Transformation (Wandlungen und Symbole der Libido, 1912) — the book that ended his tie with Freud · Psychological Types (Psychologische Typen, 1921) · The Relations between the Ego and the Unconscious (1928) · Psychology and Alchemy (Psychologie und Alchemie, 1944) · Aion: Researches into the Phenomenology of the Self (Aion, 1951) · Answer to Job (Antwort auf Hiob, 1952) · Memories, Dreams, Reflections (1961, with Aniela Jaffé) · The Red Book (Liber Novus, written 1913–1930 and published posthumously in 2009).
+Studies in Word Association (Diagnostische Assoziationsstudien, 1906) · The Psychology of Dementia Praecox (1907) · Symbols of Transformation (Wandlungen und Symbole der Libido, 1912) — the book that ended his tie with Freud · Psychological Types (Psychologische Typen, 1921) · The Relations between the Ego and the Unconscious (1928) · Psychology and Alchemy (Psychologie und Alchemie, 1944) · Aion: Researches into the Phenomenology of the Self (Aion, 1951) · Answer to Job (Antwort auf Hiob, 1952) · Memories, Dreams, Reflections (original German edition 1962, recorded and edited by Aniela Jaffé) · The Red Book (Liber Novus, written 1913–1930 and published posthumously in 2009).
 
 ## Sources
 

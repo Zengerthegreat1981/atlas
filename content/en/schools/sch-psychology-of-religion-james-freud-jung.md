@@ -4,6 +4,7 @@ id: "SCH-6807"
 type: "مدرسة"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (comparative psychological method)"
 study_approach: "Empirical and analytic psychology of religious experience"
 title: "Psychology of Religion: William James, Freud and Jung"
@@ -29,7 +30,7 @@ Three founding paths for the psychological study of religion, neither theologica
 
 ## The Islamic Heritage: Analysing the Soul Before Psychology
 
-Psychoanalytic analysis of religion was not absent from the Arab-Islamic heritage, although it did not take the form of an independent science. Al-Harith al-Muhasibi (d. 857 CE), in *Al-Ri'aya li-huquq Allah*, described the subtleties of the soul: ostentation, self-admiration and the motives behind actions. He presented the method of *muhasaba*, the reckoning or review of the soul's motives, which in spirit came close to inner analysis. Al-Ghazali (d. 1111 CE), in *Ihya' Ulum al-Din*, addressed the states of the heart, the soul, the intellect and appetite. In the books *Riyadat al-nafs* and *Kasr al-shahwatayn* (books 22 and 23) he drew a conception of the soul situated between appetite, anger and reason. In *al-Munqidh min al-Dalal* he showed that the experiential states of the Sufis cannot be attained through demonstrative proof.
+Reflection on the soul and its motives has a long history in the Arab-Islamic heritage. Al-Harith al-Muhasibi (d. 857 CE), in *Al-Ri'aya li-huquq Allah*, described the subtleties of the soul: ostentation, self-admiration and the motives behind actions. He presented the method of *muhasaba*, the reckoning or review of the soul's motives, which in spirit came close to inner analysis. Al-Ghazali (d. 1111 CE), in *Ihya' Ulum al-Din*, addressed the states of the heart, the soul, the intellect and appetite. In the books *Riyadat al-nafs* and *Kasr al-shahwatayn* (books 22 and 23) he drew a conception of the soul situated between appetite, anger and reason. In *al-Munqidh min al-Dalal* he showed that the experiential states of the Sufis cannot be attained through demonstrative proof.
 
 In the twentieth century, a current established under the name "Islamic psychology" emerged. Malik Badri, in *The Dilemma of Muslim Psychologists* (1979), argued that Muslim psychologists had been uncritically adopting Western secular assumptions, and called for the discipline to be reconsidered within an Islamic framework. This presence shows that the questions raised by James, Freud and Jung, about motives, religious experience and symbols, were addressed in Arabic culture in a different vocabulary (soul, heart, state). It also shows that reading Islamic Sufism within this framework remains an open task.
 

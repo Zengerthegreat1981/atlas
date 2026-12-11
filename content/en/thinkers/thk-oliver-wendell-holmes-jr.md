@@ -4,6 +4,7 @@ id: "THK-9199"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Oliver Wendell Holmes Jr."
 en: "Oliver Wendell Holmes Jr."
 crumb: "Legal Theory ← Thinkers ← Oliver Wendell Holmes Jr."
@@ -34,7 +35,7 @@ Holmes proposed that we view the law from the standpoint of the **'bad man'**, w
 
 ## From the Civil War to the Supreme Court
 
-Holmes was born in Boston in 1841 into a prominent literary family (his father was the physician and writer Oliver Wendell Holmes Sr.). He served as a soldier in the American Civil War, where he was wounded three times. The experience is often said to have shaped his skeptical attitude toward abstract certainty. He served on the Supreme Judicial Court of Massachusetts from 1883 before his appointment to the U.S. Supreme Court in 1902, where he served until 1932. He became known as 'The Great Dissenter' for his many dissenting opinions, many of which later became the position of the majority in subsequent judicial generations, especially in cases of free speech.
+Holmes was born in Boston in 1841 into a prominent literary family (his father was the physician and writer Oliver Wendell Holmes Sr.). He served as a soldier in the American Civil War, where he was wounded three times. The experience is often said to have shaped his skeptical attitude toward abstract certainty. He served on the Supreme Judicial Court of Massachusetts from 1882 before his appointment to the U.S. Supreme Court in 1902, where he served until 1932. He became known as 'The Great Dissenter' for his many dissenting opinions, many of which later became the position of the majority in subsequent judicial generations, especially in cases of free speech.
 
 ## His early book: *The Common Law* (1881)
 

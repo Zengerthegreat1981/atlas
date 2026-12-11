@@ -4,6 +4,7 @@ id: "CON-19076"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Shame (Existential Perspective)"
 en: "Shame (Existential Perspective)"
 crumb: "Psychology ← Concepts ← Shame (Existential Perspective)"

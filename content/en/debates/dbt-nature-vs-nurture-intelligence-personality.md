@@ -3,6 +3,7 @@ slug: "dbt-nature-vs-nurture-intelligence-personality"
 id: "DBT-0337"
 type: "جدل"
 level: "متقدم"
+quality: "unverified"
 title: "The Nature vs. Nurture Debate in Intelligence and Personality"
 en: "Nature vs. Nurture Debate in Intelligence and Personality"
 crumb: "Psychology ← Debates ← The Nature vs. Nurture Debate in Intelligence and Personality"
@@ -53,7 +54,7 @@ This debate directly informs educational policy, early childhood interventions (
 - Plomin, R., & Daniels, D. (1987). Why are children in the same family so different from one another? *Behavioral and Brain Sciences*, 10(1), 1–16.
 - Turkheimer, E., Haley, A., Waldron, M., D'Onofrio, B., & Gottesman, I. I. (2003). Socioeconomic status modifies heritability of IQ in young children. *Psychological Science*, 14(6), 623–628.
 - Flynn, J. R. (1987). Massive IQ gains in 14 nations: What IQ tests really measure. *Psychological Bulletin*, 101(2), 171–191.
-- Border, R., Johnson, E. C., Evans, L. M., Smolen, A., Berley, N., Sullivan, P. F., & Keller, M. C. (2019). No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression across large samples. *American Journal of Psychiatry*, 176(5), 376–387.
+- Border, R., Johnson, E. C., Evans, L. M., Smolen, A., Berley, N., Sullivan, P. F., & Keller, M. C. (2019). No support for historical candidate gene or candidate gene-by-interaction hypotheses for major depression across multiple large samples. *American Journal of Psychiatry*, 176(5), 376–387.
 - Kong, A., Thorleifsson, G., Frigge, M. L., Vilhjalmsson, B. J., Young, A. I., Thorgeirsson, T. E., ... & Stefansson, K. (2018). The nature of nurture: Effects of parental genotypes. *Science*, 359(6374), 424–428.
 - Byrd, A. L., & Manuck, S. B. (2014). MAOA, childhood maltreatment, and antisocial behavior: Meta-analysis of a gene-environment interaction. *Biological Psychiatry*, 75(1), 9–17.
 - Rohrer, J. M., Egloff, B., & Schmukle, S. C. (2015). Examining the effects of birth order on personality. *Proceedings of the National Academy of Sciences*, 112(46), 14224–14229.

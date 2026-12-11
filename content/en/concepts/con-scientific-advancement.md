@@ -4,6 +4,7 @@ id: "CON-18331"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Scientific Advancement via Translation"
 en: "Scientific Advancement via Translation"
 crumb: "Arab Thought ← Concepts ← Scientific Advancement via Translation"
@@ -43,7 +44,7 @@ Researchers ask why the sciences in Arabic are often said to have declined after
 
 ## Sources
 
-- A. I. Sabra, "The Appropriation and Subsequent Naturalization of the Greek Sciences in Medieval Islam: A Preliminary Statement," *History of Science* 25 (1987).
+- A. I. Sabra, "The Appropriation and Subsequent Naturalization of Greek Science in Medieval Islam: A Preliminary Statement," *History of Science* 25 (1987).
 - Paul Kraus, *Jabir ibn Hayyan: Contribution à l'histoire des idées scientifiques dans l'Islam*. Cairo: Institut français d'archéologie orientale, 1942–1943.
 - A. I. Sabra (ed. and trans.), *The Optics of Ibn al-Haytham, Books I–III: On Direct Vision*. London: The Warburg Institute, 1989.
 - George Saliba, *Islamic Science and the Making of the European Renaissance*. Cambridge, MA: MIT Press, 2007.

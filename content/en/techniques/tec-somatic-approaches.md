@@ -4,6 +4,7 @@ id: "TEC-0210"
 type: "تقنية/تدخل علاجي"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Somatic and Body-Based Methods"
 en: "Somatic and Body-Based Methods"
 crumb: "Psychotherapy ← Techniques ← Somatic and Body-Based Methods"
@@ -34,7 +35,7 @@ A somatic session moves slowly. The therapist helps the client notice sensation 
 
 ## Evidence and Influence
 
-The evidence base is younger and thinner than the enthusiasm. A 2015 review by Payne, Levine and Crane-Godreau in *Frontiers in Psychology* set out the theoretical case for somatic experiencing as an approach to post-traumatic stress, while acknowledging that research on the method and its mechanisms was still needed. Randomised trial evidence for somatic experiencing and sensorimotor psychotherapy remains limited. Sensorimotor psychotherapy has a growing body of case studies and small trials, and body-based methods are now routinely integrated into trauma treatment alongside EMDR and trauma-focused cognitive therapy. The wider influence is harder to measure but unmistakable: the idea that trauma lives in the body has reshaped how therapists of every orientation listen, pace their work, and think about safety. The concept of the "window of tolerance" — the range of arousal within which a person can think and feel at the same time — has become common clinical language.
+The evidence base is younger and thinner than the enthusiasm. A 2015 theoretical ("Hypothesis and Theory") paper by Payne, Levine and Crane-Godreau in *Frontiers in Psychology* set out the theoretical case for somatic experiencing as an approach to post-traumatic stress, while acknowledging that research on the method and its mechanisms was still needed. Randomised trial evidence for somatic experiencing and sensorimotor psychotherapy remains limited. Sensorimotor psychotherapy has a growing body of case studies and small trials, and body-based methods are now routinely integrated into trauma treatment alongside EMDR and trauma-focused cognitive therapy. The wider influence is harder to measure but unmistakable: the idea that trauma lives in the body has reshaped how therapists of every orientation listen, pace their work, and think about safety. The concept of the "window of tolerance" — the range of arousal within which a person can think and feel at the same time — has become common clinical language.
 
 ## Advantages and Limitations
 

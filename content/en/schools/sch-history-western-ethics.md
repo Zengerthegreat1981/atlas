@@ -4,6 +4,7 @@ id: "SCH-12452"
 type: "مدرسة"
 part: "ethics"
 level: "متقدم"
+quality: "unverified"
 title: "History of Western Ethics"
 en: "History of Western Ethics"
 crumb: "Ethics ← Schools ← History of Western Ethics"
@@ -32,7 +33,7 @@ With the rise of Christianity, Augustine (354–430) reformulated Platonic ethic
 
 ## Early Modernity: From Contract to Duty
 
-From the seventeenth century, theories of the social contract emerged. Hobbes, in *Leviathan* (1651), saw political obligation as the product of a rational agreement to leave the "state of nature," which he regarded as a condition of war of all against all. Locke, in the *Second Treatise of Government* (1689), grounded natural rights to life, liberty and property prior to the state. In the eighteenth century, British ethics divided between the "moral sense" school (Shaftesbury and Hutcheson), which held that humans possess an intuitive faculty, akin to the aesthetic sense, that perceives the good, and David Hume. Hume reversed the traditional equation by making the passions, rather than reason, the basis of morality ("reason is the slave of the passions"). He also formulated his well-known dilemma on the impossibility of deriving "ought" from "is".
+From the seventeenth century, theories of the social contract emerged. Hobbes, in *Leviathan* (1651), saw political obligation as the product of a rational agreement to leave the "state of nature," which he regarded as a condition of war of all against all. Locke, in the *Second Treatise of Government* (1689), grounded natural rights to life, liberty and property prior to the state. In eighteenth-century British ethics, moral sense theorists such as Shaftesbury and Hutcheson emphasized a human capacity for moral perception. David Hume also connected moral distinctions with sentiment, while developing his own account. Hume reversed the traditional equation by making the passions, rather than reason, the basis of morality ("reason is the slave of the passions"). He also formulated his well-known dilemma on the impossibility of deriving "ought" from "is".
 
 The next decisive development came with Immanuel Kant (1724–1804). In the *Groundwork of the Metaphysics of Morals* (1785) and the *Critique of Practical Reason* (1788), he developed a deontological ethics, making autonomous practical reason the source of moral law through the "categorical imperative," and rejecting the grounding of ethics in consequences or feelings. In opposition, Jeremy Bentham formulated classical utilitarianism in the late eighteenth century, and John Stuart Mill developed it in the nineteenth. Both made the maximization of total pleasure and the minimization of pain the criterion of moral rightness. The tension between Kantianism and utilitarianism thus became the dominant axis of modern normative ethics, and it remains so today.
 

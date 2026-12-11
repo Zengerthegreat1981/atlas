@@ -4,6 +4,7 @@ id: "CON-19071"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Rage"
 en: "Rage"
 crumb: "Rage"

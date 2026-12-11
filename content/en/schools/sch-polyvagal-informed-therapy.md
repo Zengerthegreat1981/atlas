@@ -4,6 +4,7 @@ id: "SCH-0365"
 type: "مدرسة"
 part: psychology
 level: "متقدم"
+quality: "unverified"
 title: "Polyvagal-Informed Therapy"
 en: "Polyvagal-Informed Therapy"
 crumb: "Psychology ← Schools ← Polyvagal-Informed Therapy"

@@ -3,6 +3,7 @@ slug: "stu-bandura-bobo-doll"
 id: "STU-P0010"
 type: "دراسة وبحث"
 level: "متقدم"
+quality: "unverified"
 title: "Bandura's Bobo Doll Experiments on Observational Learning and Aggression"
 en: "Bandura's Bobo Doll Experiments on Observational Learning and Aggression"
 crumb: "Psychology ← Studies ← Bandura's Bobo Doll Experiments"
@@ -31,7 +32,7 @@ Seventy-two children (36 boys and 36 girls, aged roughly 3 to 6) from the Stanfo
 
 ## Results and Conclusions
 
-The children who had been exposed to the aggressive model showed precise and immediate imitation of the same aggressive acts and phrases, in addition to inventing new forms of aggression and using weapons the model had not used (such as toy guns). The other groups, by contrast, showed very little aggression. Boys were on average more physically aggressive than girls, and children tended to imitate same-sex models more than opposite-sex ones, with the clearest effect for male models. Bandura concluded that learning can occur through observation and modeling (Modeling) without the observer receiving direct external reinforcement.
+The children who had been exposed to the aggressive model showed precise and immediate imitation of the same aggressive acts and phrases, in addition to showing some new forms of aggression; toy-gun play, which the model had not used, did not differ significantly across conditions overall, although boys who saw the aggressive male model showed more of it than girls. The other groups rarely reproduced the modeled aggressive acts, although other forms of aggression were observed. Boys reproduced more imitative physical aggression than girls; patterns of imitation also varied with the sex of the model and the type of behavior. Bandura concluded that learning can occur through observation and modeling (Modeling) without the observer receiving direct external reinforcement.
 
 ## Criticism and Methodological Controversy
 

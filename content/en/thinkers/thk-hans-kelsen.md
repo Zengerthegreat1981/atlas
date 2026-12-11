@@ -4,6 +4,7 @@ id: "THK-9910"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Hans Kelsen"
 en: "Hans Kelsen"
 crumb: "Legal Theory ← Thinkers ← Hans Kelsen"
@@ -29,7 +30,7 @@ An Austrian jurist and philosopher of law (1881–1973), one of the leading theo
 
 ## The Project: Purifying the Science of Law of Everything Non-Legal
 
-Kelsen wanted the study of law to be a **pure science** (*Reine*) in the sense that it is separated from politics, ethics, sociology, and psychology. This was not a denial of law's connection to these fields. Rather, it was an analytical isolation of the object of legal science: **what makes a legal rule valid as law**, regardless of its justice or social effectiveness.
+Kelsen wanted the study of law to be a **pure science** (*Reine*) in the sense that it is separated from politics, ethics, sociology, and psychology. This was not a denial of law's connection to these fields. Rather, it was an analytical isolation of the object of legal science: **what makes a legal rule valid as law**, regardless of its justice, and of whether any single norm is obeyed, though a legal system as a whole must be by and large effective for its basic norm to be presupposed.
 
 ## The Hierarchy of Norms and the "Basic Norm"
 
@@ -45,7 +46,7 @@ Kelsen was born in Prague in 1881 to a Jewish family and grew up in Vienna, wher
 
 ## Legal Positivism as an Epistemological Project, Not a Moral One
 
-One must distinguish Kelsen's positivism from simpler legal positivisms, such as John Austin's theory of law as the "command of the sovereign." Kelsen does not say that law is merely an order issued by an authority capable of coercion. Instead he builds a pure **normative** system that explains how a rule acquires its **validity** as a legal rule, independent of its moral content or actual social effectiveness. This distinction later became the cornerstone of every debate on the "separation of law and morality" in contemporary analytical philosophy of law.
+One must distinguish Kelsen's positivism from simpler legal positivisms, such as John Austin's theory of law as the "command of the sovereign." Kelsen does not say that law is merely an order issued by an authority capable of coercion. Instead he builds a pure **normative** system that explains how a rule acquires its **validity** as a legal rule, independent of its moral content and of the effectiveness of any single norm, although the validity of the whole system is conditional on its being by and large effective. This distinction later became the cornerstone of every debate on the "separation of law and morality" in contemporary analytical philosophy of law.
 
 ## The Echo of the Dispute with Carl Schmitt
 

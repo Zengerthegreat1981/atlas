@@ -4,6 +4,7 @@ id: "CON-19066"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Love"
 en: "Love"
 crumb: "Love"
@@ -46,7 +47,7 @@ Yalom emphasizes that authentic love is possible only when an individual has lea
 
 - Buber, M. (1970). *I and Thou*. Trans. W. Kaufmann. Charles Scribner's Sons.
 - de Beauvoir, S. (1953). *The Second Sex*. Trans. H. M. Parshley. Alfred A. Knopf.
-- Fromm, E. (1956). *The Art of Loving*. Harper & Row.
+- Fromm, E. (1956). *The Art of Loving*. Harper & Brothers.
 - May, R. (1969). *Love and Will*. W. W. Norton & Company.
 - Yalom, I. D. (1980). *Existential Psychotherapy*. Basic Books.
 

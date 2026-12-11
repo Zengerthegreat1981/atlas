@@ -4,6 +4,7 @@ id: SOC-14147
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Gayatri Spivak
 en: Gayatri Spivak
 crumb: "Sociology ← Gayatri Spivak"

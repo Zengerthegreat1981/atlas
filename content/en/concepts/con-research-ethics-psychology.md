@@ -4,6 +4,7 @@ id: "PSY-30004"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Research Ethics in Psychology"
 en: "Research Ethics in Psychology"
 crumb: "Psychology ← Concepts ← Research Ethics in Psychology"

@@ -4,6 +4,7 @@ id: "CON-18338"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Averroism & Ibn Rushd's Philosophy"
 en: "Averroism & Ibn Rushd's Philosophy"
 crumb: "Arab Thought ← Concepts ← Averroism & Ibn Rushd's Philosophy"
@@ -27,7 +28,7 @@ In response to Abu Hamid al-Ghazali's polemic in *Tahafut al-falasifa* (The Inco
 
 ## The Latin Averroist Movement and Church Condemnations
 
-Translated into Latin and Hebrew beginning around 1230 CE through translators such as Michael Scot, Ibn Rushd's commentaries became the primary gateway to Aristotle in the emerging European universities, especially within the Faculty of Arts at the University of Paris. A prominent school of "Latin Averroists" coalesced around **Siger of Brabant** (c. 1240–c. 1284) and Boethius of Dacia. 
+Translated into Latin from around 1220 CE by translators such as Michael Scot, and also into Hebrew, Ibn Rushd's commentaries became the primary gateway to Aristotle in the emerging European universities, especially within the Faculty of Arts at the University of Paris. A prominent school of "Latin Averroists" coalesced around **Siger of Brabant** (c. 1240–c. 1284) and Boethius of Dacia. 
 
 The radical conclusions drawn by these masters alarmed ecclesiastical authorities, leading Bishop of Paris **Étienne Tempier** to condemn thirteen propositions in 1270 and an expansive list of 219 propositions in 1277. Among the condemned doctrines were:
 - **The eternity of the world**: The thesis that prime matter and the cosmos are eternal, precluding creation out of nothing at a temporal beginning point.

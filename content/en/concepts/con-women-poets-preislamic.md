@@ -4,6 +4,7 @@ id: "CON-18392"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Pre-Islamic Arabian Women Poets"
 en: "Pre-Islamic Arabian Women Poets"
 crumb: "Arab Thought ← Concepts ← Pre-Islamic Arabian Women Poets"

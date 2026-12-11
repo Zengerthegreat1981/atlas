@@ -4,6 +4,7 @@ id: "CON-18234"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Drug Side-Effects Management"
 en: "Drug Side-Effects Management"
 crumb: "Psychiatry ← Concepts ← Drug Side-Effects Management"
@@ -56,4 +57,4 @@ In practice it is difficult to distinguish a side effect from symptoms of the il
 - Correll, C. U., et al. (2009). Cardiometabolic risk of second-generation antipsychotic medications during first-time use in children and adolescents. JAMA, 302(16), 1765–1773.
 - Alvir, J. M. J., et al. (1993). Clozapine-induced agranulocytosis: incidence and risk factors in the United States. New England Journal of Medicine, 329(3), 162–167.
 - Fava, G. A., Gatti, A., Belaise, C., Guidi, J., & Offidani, E. (2015). Withdrawal symptoms after selective serotonin reuptake inhibitor discontinuation: a systematic review. Psychotherapy and Psychosomatics, 84(2), 72–81.
-- Davies, J., & Read, J. (2019). A systematic review into the incidence, severity and duration of antidepressant withdrawal effects. Addictive Behaviors, 97, 111–121.
+- Davies, J., & Read, J. (2019). A systematic review into the incidence, severity and duration of antidepressant withdrawal effects: are guidelines evidence-based? Addictive Behaviors, 97, 111–121.

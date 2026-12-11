@@ -4,6 +4,7 @@ id: SOC-14330
 type: عمل
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Modernity at Large
 en: Modernity at Large
 crumb: Sociology ← Works ← Modernity at Large

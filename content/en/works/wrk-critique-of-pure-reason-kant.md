@@ -4,6 +4,7 @@ id: "WRK-0556"
 type: "عمل / كتاب"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Critique of Pure Reason (Kritik der reinen Vernunft) by Immanuel Kant"
 en: "Critique of Pure Reason (Kritik der reinen Vernunft)"
 crumb: "Philosophy ← Works ← Critique of Pure Reason (Kritik der reinen Vernunft)"
@@ -40,7 +41,7 @@ Two great divisions: the **Transcendental Doctrine of Elements** and then the **
 
 ## Historical Context of Publication
 
-The two editions are **not a revision but a substantive difference**, which is why academic custom has settled on **double A/B pagination** in every citation. The most prominent differences: the **complete rewriting of the transcendental deduction** in B, and the **change in the place of the "Refutation of Idealism"** (Widerlegung des Idealismus), which was inserted in B in reply to the charge that Kant's critique is an idealism in the manner of Berkeley — the charge launched by the famous Garve/Feder review in 1782. Between them Kant wrote *Prolegomena to Any Future Metaphysics* (1783), a simplified presentation of the same thesis.
+The second edition is a substantive revision of the first; scholars commonly use **A/B pagination** to identify passages in the two editions. The most prominent differences: the **complete rewriting of the transcendental deduction** in B, and the **"Refutation of Idealism"** (Widerlegung des Idealismus), which was inserted in B in reply to the charge that Kant's critique is an idealism in the manner of Berkeley — the charge launched by the famous Garve/Feder review in 1782. Between them Kant wrote *Prolegomena to Any Future Metaphysics* (1783), a simplified presentation of the same thesis.
 
 ## Reception and Critique
 

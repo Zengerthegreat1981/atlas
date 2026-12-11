@@ -3,6 +3,7 @@ slug: "wrk-kuhn-structure-revolutions"
 id: "WRK-0366"
 type: "عمل / كتاب"
 level: "متوسط"
+quality: "unverified"
 title: "The Structure of Scientific Revolutions"
 en: "The Structure of Scientific Revolutions"
 crumb: "Philosophy ← Works ← The Structure of Scientific Revolutions"
@@ -28,7 +29,7 @@ gaps: []
 
 ## The Central Thesis
 
-Science does not advance by continuous accumulation or by a single logical refutation, but by the alternation of two phases: **normal science**, which is puzzle-solving within an accepted framework that is not itself tested; then **revolution**, which is the replacement of one framework by another. The driver of the transition is **anomaly**: a stubborn observation that the framework cannot absorb, and when anomalies accumulate **crisis** sets in, and only then are alternatives put forward. The heavier consequence is that two successive frameworks are **incommensurable**: their vocabularies cannot be translated into a neutral language, so there is no external arbiter that decides between them apart from the scientific community.
+Science does not advance by continuous accumulation or by a single logical refutation, but by the alternation of two phases: **normal science**, which is puzzle-solving within an accepted framework that is not itself tested; then **revolution**, which is the replacement of one framework by another. The driver of the transition is **anomaly**: a stubborn observation that the framework cannot absorb, and when anomalies accumulate **crisis** sets in, and only then are alternatives put forward. The heavier consequence is that two successive frameworks are **incommensurable**: differences in their concepts and standards complicate comparison and full translation, while scientific considerations such as puzzle-solving power remain relevant to choosing between them.
 
 ## The Structure of the Work
 

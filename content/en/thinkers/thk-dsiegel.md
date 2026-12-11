@@ -3,6 +3,7 @@ slug: "thk-dsiegel"
 id: "THK-0955"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Daniel J. Siegel"
 en: "Daniel J. Siegel"
 crumb: "Psychology ← Thinkers ← Daniel J. Siegel"
@@ -21,7 +22,7 @@ gaps: []
 
 # Daniel J. Siegel
 
-Daniel J. Siegel (born 1957) is an American psychiatrist, Clinical Professor of Psychiatry at the UCLA School of Medicine, founding co-director of the Mindful Awareness Research Center (MARC) at UCLA, and executive director of the Mindsight Institute. He is the leading developer of **interpersonal neurobiology** (IPNB), an interdisciplinary framework synthesizing clinical psychiatry, developmental psychology, neurobiology, and mindfulness practices.
+Daniel J. Siegel (born 1957) is an American psychiatrist, former Clinical Professor of Psychiatry at the UCLA School of Medicine (2009–2024), founding co-director of the Mindful Awareness Research Center (MARC) at UCLA (2005–2015), and executive director of the Center for Human Development and Mindsight Institute (since 1999). He is the leading developer of **interpersonal neurobiology** (IPNB), an interdisciplinary framework synthesizing clinical psychiatry, developmental psychology, neurobiology, and mindfulness practices.
 
 ## Core Conceptual Framework
 

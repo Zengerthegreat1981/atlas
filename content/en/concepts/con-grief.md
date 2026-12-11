@@ -4,6 +4,7 @@ id: "CON-19069"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Grief"
 en: "Grief"
 crumb: "Grief"
@@ -49,7 +50,7 @@ Bereavement is a universal human experience and should not be pathologized. Howe
 - Sigmund Freud, "Mourning and Melancholia", *The Standard Edition of the Complete Psychological Works of Sigmund Freud*, vol. 14, 1917.
 - Margaret Stroebe & Henk Schut, "The Dual Process Model of Coping with Bereavement: Rationale and Description", *Death Studies*, 1999.
 - Dennis Klass, Phyllis R. Silverman, & Steven L. Nickman (eds.), *Continuing Bonds: New Understandings of Grief*, 1996.
-- J. William Worden, *Grief Counseling and Grief Therapy: A Handbook for the Mental Health Professional*, 5th ed., 2018.
+- J. William Worden, *Grief Counseling and Grief Therapy: A Handbook for the Mental Health Practitioner*, 5th ed., 2018.
 - Irvin D. Yalom, *Staring at the Sun: Overcoming the Terror of Death*, 2008.
 
 ## Related Concepts

@@ -3,6 +3,7 @@ slug: "thk-ectolman"
 id: "THK-2177"
 type: "مفكر"
 level: "متقدم"
+quality: "unverified"
 title: "Edward C. Tolman"
 en: "Edward C. Tolman"
 crumb: "Psychology ← Thinkers ← Edward C. Tolman"
@@ -23,7 +24,7 @@ gaps: []
 
 # Edward C. Tolman
 
-Edward Chace Tolman (1886–1959) was an American psychologist and long-time professor at the University of California, Berkeley. As the developer of **purposive behaviorism** and the pioneer of the concepts of **latent learning** and **cognitive maps**, Tolman introduced cognitive constructs into experimental behaviorism, serving as a primary theoretical bridge between behaviorism and the cognitive revolution.
+Edward Chace Tolman (1886–1959) was an American psychologist and long-time professor at the University of California, Berkeley. As the developer of **purposive behaviorism** and a leading investigator of **latent learning** and a pioneer of **cognitive maps**, Tolman introduced cognitive constructs into experimental behaviorism, serving as a primary theoretical bridge between behaviorism and the cognitive revolution.
 
 ## What He Contributed
 

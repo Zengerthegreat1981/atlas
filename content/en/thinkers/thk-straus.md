@@ -4,6 +4,7 @@ id: "THK-0318"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Erwin Straus"
 en: "Erwin Straus"
 crumb: "Existentialist School ← People ← Erwin Straus"

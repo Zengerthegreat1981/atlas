@@ -3,6 +3,7 @@ slug: "dbt-psychology-replication-crisis"
 id: "DBT-0341"
 type: "جدل"
 level: "متقدم"
+quality: "unverified"
 title: "The Replication Crisis in Psychological Science"
 en: "The Replication Crisis in Psychological Science"
 crumb: "Psychology ← Debates ← The Replication Crisis in Psychological Science"
@@ -31,7 +32,7 @@ Subsequent large-scale replication efforts (such as the Many Labs projects and m
 ## Methodological Reform vs. Context Sensitivity
 
 The crisis sparked intense debate regarding the causes of replication failures:
-- **The Open Science and Reform Position**: Methodologists (e.g., Uri Simonsohn, Daniël Lakens, Simine Vazire) argue that publication bias (the "file drawer problem") and Questionable Research Practices (QRPs)—including HARKing (Hypothesizing After the Results are Known)—systematically inflated literature with false-positive findings. They advocate mandatory study preregistration, public archiving of raw data and analysis scripts (e.g., on the Open Science Framework), larger sample sizes, and the adoption of Registered Reports. In a comparative evaluation, Scheel, Schijen, and Lakens (2021) observed that Registered Reports produced positive findings in only 44% of cases, contrasted with 96% in the standard literature, demonstrating a profound mitigation of publication bias.
+- **The Open Science and Reform Position**: Methodologists (e.g., Uri Simonsohn, Daniël Lakens, Simine Vazire) argue that publication bias (the "file drawer problem") and Questionable Research Practices (QRPs)—including HARKing (Hypothesizing After the Results are Known)—systematically inflated literature with false-positive findings. They advocate mandatory study preregistration, public archiving of raw data and analysis scripts (e.g., on the Open Science Framework), larger sample sizes, and the adoption of Registered Reports. In a comparative evaluation, Scheel, Schijen, and Lakens (2021) observed that Registered Reports produced positive findings in only 44% of cases, contrasted with 96% in the standard literature, which the authors suggested could reflect reduced publication bias or inflated false-positive rates.
 - **The Context-Sensitivity Defense**: Some researchers argued that many behavioral findings are sensitive to historical, geographic, cultural, and experimental context; Van Bavel and colleagues (2016) reported that topics rated as more context-sensitive replicated less often. Daniel Gilbert, Timothy Wilson, and coauthors (2016) argued separately that departures from original protocols and statistical error meant the 2015 project underestimated reproducibility, a reading the project authors disputed. Critics of the reform climate, including Susan Fiske, also objected to the tone of some public criticism.
 
 ## Neuroimaging and Brain-Imaging (fMRI) Replication Challenges

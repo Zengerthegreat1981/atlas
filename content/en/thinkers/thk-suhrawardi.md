@@ -4,6 +4,7 @@ id: "THK-2520"
 type: "مفكر"
 part: "philosophy"
 level: "متقدم"
+quality: "unverified"
 title: "Shahab al-Din Yahya ibn Habash Suhrawardi (Shaykh al-Ishraq)"
 en: "Shahab al-Din Yahya ibn Habash Suhrawardi (Shaykh al-Ishraq)"
 dates: "Suhraward (Iran) / Aleppo (the Levant) · 1154–1191 CE"
@@ -41,7 +42,7 @@ Suhrawardi composed technical treatises and visionary narratives in both Arabic 
 
 ## What He Contributed
 
-**Metaphysics of Light and the Hierarchy of Being.** Suhrawardi replaced the Aristotelian hylomorphic ontology with an ontology of light (*nur*). Reality consists entirely of light varying in degrees of intensity and luminosity. At the pinnacle is the self-subsistent "Light of Lights" (*Nur al-Anwar*), from which emanates an order of incorporeal, dominating lights (*anwar qahira*), followed by regent lights (*anwar mudabbira* or *ispahbad*) governing celestial spheres and human souls. At the lowest level are dark, non-luminous substances (*barzakh* and *ghasaq*), which constitute physical bodies. Illumination is simultaneously being and self-luminous knowledge.
+**Metaphysics of Light and the Hierarchy of Being.** Suhrawardi replaced the Aristotelian hylomorphic ontology with an ontology of light (*nur*). Reality includes lights of varying intensity alongside dark substances and accidents whose existence depends on light. At the pinnacle is the self-subsistent "Light of Lights" (*Nur al-Anwar*), from which emanates an order of incorporeal, dominating lights (*anwar qahira*), followed by regent lights (*anwar mudabbira* or *ispahbad*) governing celestial spheres and human souls. At the lowest level are dark, non-luminous substances (*barzakh* and *ghasaq*), which constitute physical bodies. Illumination is simultaneously being and self-luminous knowledge.
 
 **Knowledge by Presence (*al-'ilm al-huduri*).** In addition to acquired, representational knowledge (*al-'ilm al-husuli*), Suhrawardi emphasized "knowledge by presence," wherein the object known is immediately and luminously present to the knower without a conceptual intermediary. He argued that primary self-awareness cannot be based on a mental representation: for a subject to recognize a representation as representing itself, it must already be immediately aware of itself. This concept became a foundation of later post-Avicennian Islamic philosophy.
 

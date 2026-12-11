@@ -4,6 +4,7 @@ id: "THK-13535"
 type: "مفكر"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Ahmad ibn Hanbal"
 en: "Ahmad ibn Hanbal"
 crumb: "Legal Theory ← Thinkers ← Ahmad ibn Hanbal"
@@ -28,7 +29,7 @@ A Baghdadi hadith scholar and jurist, eponym of the Hanbali school, one of the f
 
 Ahmad ibn Hanbal was born in Baghdad and grew up there as an orphan. He devoted his life to seeking Prophetic hadith. He travelled to the Hijaz, Yemen, Syria and Iraq to collect and hear it from dozens of teachers, and early in his scholarly life he studied for a time with al-Shafi'i in Baghdad. He was known for his great piety and asceticism, and for refusing to accept the rulers' gifts.
 
-When the caliph al-Ma'mun declared in 218 AH the imposition of the doctrine that the Qur'an was created as an official state creed (completing an official Mu'tazili orientation), and ordered the examination of jurists and hadith scholars on it, Ibn Hanbal refused to submit. He was imprisoned and flogged under the caliph al-Mu'tasim (al-Ma'mun's successor) without retracting. The inquisition continued under al-Wathiq, until the caliph al-Mutawakkil ended it (c. 234 AH) by abolishing the official creed and releasing the detainees. Ahmad ibn Hanbal died in Baghdad in 241 AH, and vast crowds attended his funeral, reflecting the popular standing that the inquisition had consolidated.
+After the caliph al-Ma'mun declared the doctrine that the Qur'an was created in 827 CE, he ordered an examination of scholars concerning it in 218 AH (833 CE); Ibn Hanbal refused to submit. He was imprisoned and flogged under the caliph al-Mu'tasim (al-Ma'mun's successor) without retracting. The inquisition continued under al-Wathiq, until the caliph al-Mutawakkil ended it (c. 234 AH) by abolishing the official creed and releasing the detainees. Ahmad ibn Hanbal died in Baghdad in 241 AH, and vast crowds attended his funeral, reflecting the popular standing that the inquisition had consolidated.
 
 ## What he gave
 

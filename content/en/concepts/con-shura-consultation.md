@@ -4,6 +4,7 @@ id: "CON-18352"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Shura & Consultation"
 en: "Shura & Consultation"
 crumb: "Arab Thought ← Concepts ← Shura & Consultation"
@@ -19,7 +20,7 @@ gaps: []
 
 # Shura and Consultation
 
-A Quranic and political principle that requires consultation among Muslims (or between the ruler and the ruled) in public affairs before a decision is made. It derives principally from two central Quranic verses.
+A Quranic and political principle concerning consultation among Muslims (or between the ruler and the ruled) in public affairs before a decision is made; jurists differ on whether consultation is obligatory or recommended. It derives principally from two central Quranic verses.
 
 ## The Textual Basis
 

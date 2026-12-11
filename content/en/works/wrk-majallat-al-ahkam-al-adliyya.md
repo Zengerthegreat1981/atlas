@@ -4,6 +4,7 @@ id: "WRK-20304"
 type: "عمل / كتاب"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Majallat al-Ahkam al-Adliyya (The Mecelle)"
 author: "A committee chaired by Ahmed Cevdet Pasha"
 publication_year: 1876

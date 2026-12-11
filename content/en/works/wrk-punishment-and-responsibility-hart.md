@@ -4,6 +4,7 @@ id: "WRK-10076"
 type: "عمل / كتاب"
 part: "legal-theory"
 level: "متقدم"
+quality: "unverified"
 title: "Punishment and Responsibility: Essays in the Philosophy of Law"
 author: "H.L.A. Hart"
 author_slug: "thk-hla-hart"
@@ -52,7 +53,7 @@ This book extends the broader philosophical project Hart began in *The Concept o
 
 ## Relation to Hart's Other Writings on Law and Morality
 
-The book's themes connect with, but should be distinguished from, Hart's separate defence of the Wolfenden Report against Lord Devlin, which appears in *Law, Liberty and Morality* (1963) and not in this collection. In both, Hart argues that the criminal law needs a justification that respects individual liberty and responsibility: in this book through the doctrines of mens rea and excuse, and in the later one through his criticism of enforcing positive morality as such.
+The book's themes connect with, but should be distinguished from, Hart's separate defence of the Wolfenden Report against Lord Devlin, which appears in *Law, Liberty and Morality* (1963) and not in this collection. In both, Hart argues that the criminal law needs a justification that respects individual liberty and responsibility: in this book through the doctrines of mens rea and excuse, and in the earlier one through his criticism of enforcing positive morality as such.
 
 ## Sources
 

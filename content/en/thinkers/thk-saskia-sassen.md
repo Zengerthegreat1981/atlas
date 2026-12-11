@@ -4,6 +4,7 @@ id: SOC-14135
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Saskia Sassen
 en: Saskia Sassen
 crumb: "Sociology ← Saskia Sassen"

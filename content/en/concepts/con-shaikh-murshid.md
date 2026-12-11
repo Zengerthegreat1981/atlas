@@ -4,6 +4,7 @@ id: "CON-18363"
 type: "مفهوم"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "The Master & Sufi Guidance"
 en: "The Master & Sufi Guidance"
 crumb: "Arab Thought ← Concepts ← The Master & Sufi Guidance"
@@ -26,7 +27,7 @@ The guiding master (*shaykh murshid*) in Sufism is the one who takes the discipl
 
 ## The Disciple Before the Master
 
-Menahem Milson translated *Adab al-Muridin* into English as *A Sufi Rule for Novices* (1975). The rule covers service, surrender of one's own preference, asking leave, keeping to litanies (*awrad*), and attending spiritual audition (*sama'*) only with the master's permission. A later and widespread saying compares the disciple before the master to the corpse in the hands of the washer. Another, widely attributed to Abu Yazid al-Bistami, says that he who has no master has Satan as his leader. Al-Qushayri quotes it from Abu Yazid in the chapter of counsel to novices in the *Risala*, where the shaykh's direction is treated as part of the novice's discipline.
+Menahem Milson translated an abridgment of *Adab al-Muridin* into English as *A Sufi Rule for Novices* (1975). The rule covers service, surrender of one's own preference, asking leave, keeping to litanies (*awrad*), and attending spiritual audition (*sama'*) only with the master's permission. A later and widespread saying compares the disciple before the master to the corpse in the hands of the washer. Another, widely attributed to Abu Yazid al-Bistami, says that he who has no master has Satan as his leader. Al-Qushayri quotes it from Abu Yazid in the chapter of counsel to novices in the *Risala*, where the shaykh's direction is treated as part of the novice's discipline.
 
 ## The Functions of the Master
 
@@ -47,7 +48,7 @@ The form of guidance varies between orders. It is stricter in some and less so i
 ## Sources
 
 - al-Qushayri, Abu al-Qasim. *al-Risala al-Qushayriyya*. Translated by Alexander Knysh. Garnet Publishing, Reading 2007.
-- Abu al-Najib al-Suhrawardi. *A Sufi Rule for Novices: Kitab Adab al-Muridin*. Translated by Menahem Milson. Harvard University Press, Cambridge, MA, 1975.
+- Abu al-Najib al-Suhrawardi. *A Sufi Rule for Novices: Kitab Adab al-Muridin*. Abridged translation by Menahem Milson. Harvard University Press, Cambridge, MA, 1975.
 - 'Umar al-Suhrawardi. *The 'Awarifu-l-Ma'arif*. Translated by H. Wilberforce Clarke from Mahmud al-Kashani's Persian version. Calcutta: Government of India Central Printing Office, 1891. Reprinted as *A Dervish Textbook*. London: Octagon Press, 1980.
 - Trimingham, J. Spencer. *The Sufi Orders in Islam*. Clarendon Press, Oxford, 1971.
 - al-Sulami, Abu Abd al-Rahman. *Kitab adab al-suhba*. Edited by M. J. Kister. Jerusalem: Israel Oriental Society, 1954.

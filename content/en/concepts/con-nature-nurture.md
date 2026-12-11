@@ -4,6 +4,7 @@ id: "PSY-30005"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Nature and Nurture"
 en: "Nature and Nurture"
 crumb: "Psychology ← Concepts ← Nature and Nurture"

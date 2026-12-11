@@ -4,6 +4,7 @@ id: "CON-18364"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Stations & States (Maqamat & Ahwal)"
 en: "Stations & States (Maqamat & Ahwal)"
 crumb: "Arab Thought ← Concepts ← Stations & States (Maqamat & Ahwal)"

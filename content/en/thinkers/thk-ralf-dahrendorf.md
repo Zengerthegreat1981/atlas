@@ -4,6 +4,7 @@ id: SOC-14124
 type: مفكر
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Ralf Dahrendorf
 en: Ralf Dahrendorf
 crumb: "Sociology ← Ralf Dahrendorf"

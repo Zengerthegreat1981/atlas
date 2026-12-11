@@ -4,6 +4,7 @@ id: "PSY-30101"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Intelligence"
 en: "Intelligence"
 crumb: "Psychology ← Concepts ← Intelligence"

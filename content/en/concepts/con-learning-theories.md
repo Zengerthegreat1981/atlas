@@ -4,6 +4,7 @@ id: "PSY-30105"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Learning Theories"
 en: "Learning Theories"
 crumb: "Psychology ← Concepts ← Learning Theories"

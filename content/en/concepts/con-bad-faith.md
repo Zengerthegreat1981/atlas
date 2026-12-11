@@ -4,6 +4,7 @@ id: "CON-0418"
 type: "مفهوم"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Bad Faith"
 en: "Bad Faith"
 crumb: "Existential Psychotherapy ← Concepts ← Bad Faith"
@@ -67,6 +68,6 @@ The existential therapist does not deny genuine external constraints—such as s
 - Beauvoir, S. de (1948). *The Ethics of Ambiguity* (B. Frechtman, Trans.). Philosophical Library. (Original French work published 1947).
 - Catalano, J. S. (1974). *A Commentary on Jean-Paul Sartre's "Being and Nothingness"*. Harper & Row.
 - Cox, G. (2009). *Sartre and Fiction*. Continuum.
-- Sartre, J.-P. (1948). *Existentialism Is a Humanism* (P. Mairet, Trans.). Methuen. (Original French work published 1946).
+- Sartre, J.-P. (1948). *Existentialism and Humanism* (P. Mairet, Trans.). Methuen. (Original French work published 1946).
 - Sartre, J.-P. (1956). *Being and Nothingness: An Essay on Phenomenological Ontology* (H. E. Barnes, Trans.). Philosophical Library. (Original French work published 1943).
 - Yalom, I. D. (1980). *Existential Psychotherapy*. Basic Books.

@@ -4,6 +4,7 @@ id: SOC-14410
 type: تيار
 part: sociology
 level: متوسط
+quality: "unverified"
 title: Urban Sociology
 en: Urban Sociology
 crumb: Sociology ← Branches ← Urban Sociology

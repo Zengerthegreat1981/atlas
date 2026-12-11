@@ -4,6 +4,7 @@ id: "THK-0313"
 type: "مفكر"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Franz Kafka"
 en: "Franz Kafka"
 crumb: "Existential Psychotherapy ← People ← Franz Kafka"
@@ -36,7 +37,7 @@ Kafka's value in this context is that he describes from the inside a structure p
 
 ## Style and Themes
 
-His prose is plain, precise and administrative. Strange events are told in the tone of a report, so Gregor Samsa's transformation into an insect in *The Metamorphosis* (1915) is recorded as a fact around which the family must organise itself. Many of his shorter texts are built on enigmatic parables that resist final interpretation, such as "Before the Law", which was published separately and later incorporated into *The Trial*. During his life he published stories and collections including *Contemplation* (1912), "The Judgment" (1913), *A Country Doctor* (1919) and *A Hunger Artist* (1924), while the three great novels, *The Trial*, *The Castle* and *Amerika*, remained unfinished manuscripts.
+His prose is plain, precise and administrative. Strange events are told in the tone of a report, so Gregor Samsa's transformation into an insect in *The Metamorphosis* (1915) is recorded as a fact around which the family must organise itself. Many of his shorter texts are built on enigmatic parables that resist final interpretation, such as "Before the Law", which was published separately and later incorporated into *The Trial*. During his life he published stories and collections including *Contemplation* (1912), "The Judgment" (1913) and *A Country Doctor* (1919 or 1920; sources differ); *A Hunger Artist* appeared posthumously in 1924, while the three great novels, *The Trial*, *The Castle* and *Amerika*, remained unfinished manuscripts.
 
 ## Reception
 

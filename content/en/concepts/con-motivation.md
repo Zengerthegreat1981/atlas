@@ -4,6 +4,7 @@ id: "PSY-30103"
 type: "مفهوم"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Motivation"
 en: "Motivation"
 crumb: "Psychology ← Concepts ← Motivation"

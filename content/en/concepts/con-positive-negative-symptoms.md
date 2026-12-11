@@ -4,6 +4,7 @@ id: "CON-18275"
 type: "مفهوم"
 part: "psychiatry"
 level: "متقدم"
+quality: "unverified"
 title: "Positive & Negative Symptoms"
 en: "Positive & Negative Symptoms"
 crumb: "Psychiatry ← Concepts ← Positive & Negative Symptoms"
@@ -29,7 +30,7 @@ A central classification in psychiatry of the symptoms of schizophrenia and psyc
 
 ## Theoretical Framework
 
-The positive/negative terminology has roots in the neurologist John Hughlings Jackson's nineteenth-century ideas about dissolution of brain function. In 1980, in the *British Medical Journal*, Timothy Crow proposed a type I syndrome (positive symptoms, more responsive to antipsychotics) and a type II syndrome (negative symptoms, more closely linked to intellectual impairment). Nancy Andreasen's work in the early 1980s was highly influential: she published a definition of negative symptoms in 1982 and developed two standard rating instruments, the **Scale for the Assessment of Negative Symptoms** (SANS, 1983) and the **Scale for the Assessment of Positive Symptoms** (SAPS, 1984). Later research showed that the symptom structure of schizophrenia is more complex than a simple dichotomy. Liddle's 1987 factor analysis of chronic schizophrenia described three syndromes: **reality distortion** (hallucinations and delusions), **disorganization** (disorganized speech, behavior, and inappropriate affect), and **psychomotor poverty** (negative symptoms). Andreasen and colleagues and others reported similar three-dimensional structures, and this model is why disorganization is often discussed separately from the classical positive-negative binary. The NIMH-MATRICS consensus (2006) identified five negative-symptom domains: blunted affect, alogia, asociality, anhedonia, and avolition.
+The positive/negative terminology has roots in the neurologist John Hughlings Jackson's nineteenth-century ideas about dissolution of brain function. In 1980, in the *British Medical Journal*, Timothy Crow proposed a type I syndrome (positive symptoms, more responsive to antipsychotics) and a type II syndrome (negative symptoms, more closely linked to intellectual impairment). Nancy Andreasen's work in the early 1980s was highly influential: she published a definition of negative symptoms in 1982 and developed two standard rating instruments, the **Scale for the Assessment of Negative Symptoms** (SANS, 1983) and the **Scale for the Assessment of Positive Symptoms** (SAPS, 1984). Later research showed that the symptom structure of schizophrenia is more complex than a simple dichotomy. Liddle's 1987 factor analysis of chronic schizophrenia described three syndromes: **reality distortion** (hallucinations and delusions), **disorganization** (inappropriate affect, poverty of speech content, and disturbed thought form), and **psychomotor poverty** (negative symptoms). Andreasen and colleagues and others reported similar three-dimensional structures, and this model is why disorganization is often discussed separately from the classical positive-negative binary. The NIMH-MATRICS consensus (2006) identified five negative-symptom domains: blunted affect, alogia, asociality, anhedonia, and avolition.
 
 ## Clinical Importance
 

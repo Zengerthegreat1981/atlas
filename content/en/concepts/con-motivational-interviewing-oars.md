@@ -4,6 +4,7 @@ id: "CON-0845"
 type: "مفهوم"
 part: psychology
 level: "مبتدئ"
+quality: "unverified"
 title: "The OARS Technique in Motivational Interviewing"
 en: "OARS (Motivational Interviewing)"
 crumb: "Psychology ← Concepts ← OARS (Motivational Interviewing)"

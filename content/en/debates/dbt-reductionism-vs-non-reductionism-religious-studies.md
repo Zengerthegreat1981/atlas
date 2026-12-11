@@ -4,6 +4,7 @@ id: "DBT-2200"
 type: "جدل"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 religious_tradition: "Multi-religious (comparative method)"
 study_approach: "Methodological / epistemological critique"
 title: "The Reductionism vs Non-Reductionism Debate in Religious Studies"
@@ -52,6 +53,6 @@ This disagreement intersects directly with the emic/etic debate. The non-reducti
 ## Sources
 
 - Segal, Robert A. *Explaining and Interpreting Religion: Essays on the Issue*. Peter Lang, 1992.
-- Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Trans. Willard R. Trask. Harcourt, Brace, 1959 (German original 1957).
+- Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Trans. Willard R. Trask. Harcourt, Brace, 1959 (first published in German translation, 1957; English translated from French).
 - Proudfoot, Wayne. *Religious Experience*. University of California Press, 1985.
 - Taves, Ann. *Religious Experience Reconsidered: A Building-Block Approach to the Study of Religion and Other Special Things*. Princeton University Press, 2009.

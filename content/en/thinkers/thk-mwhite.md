@@ -4,6 +4,7 @@ id: "THK-2248"
 type: "مفكر"
 part: "psychology"
 level: "متقدم"
+quality: "unverified"
 title: "Michael White"
 en: "Michael White"
 crumb: "Psychology ← Thinkers ← Michael White"
@@ -29,7 +30,7 @@ Michael White (1948–2008) was an Australian family therapist who, with the New
 
 ## Biography and Context
 
-White was born in Adelaide and worked early in his career in social work and psychiatric care, then trained in family therapy. He was Australian by birth, while Epston is the New Zealander. He died in San Diego, California, in April 2008 while giving a training program, of a heart attack. He directed the Dulwich Centre and issued what are called Dulwich Centre Publications from it, and his wife Cheryl White was his partner in running the centre and publishing his work.
+White was born in Adelaide and worked early in his career in social work and psychiatric care, then trained in family therapy. He was Australian by birth, while Epston is the New Zealander. He died in San Diego, California, in April 2008 while giving a training program, of a heart attack. He directed the Dulwich Centre and issued what are called Dulwich Centre Publications from it, and Cheryl White was his partner in running the centre and publishing his work.
 
 White started from the controversy that shook systemic family therapy in the 1980s: while family therapy treated the family as a cybernetic system, White saw in the style of the neutral expert who interprets the system a degree of power no less than the power of diagnosis. At this moment he became acquainted with Bateson's work on frame and knowledge, with Bruner's work on narrative, and with Foucault, and his vision took shape.
 

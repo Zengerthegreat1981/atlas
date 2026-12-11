@@ -4,6 +4,7 @@ id: "CON-12344"
 type: "مفهوم"
 part: "religious-studies"
 level: "متقدم"
+quality: "unverified"
 title: "Tibetan Dream Yoga (Milam / rmi lam)"
 en: "Tibetan Dream Yoga (Milam)"
 dates: "A Tibetan contemplative tradition; documented in English since at least 1935"
@@ -22,11 +23,11 @@ gaps: []
 
 # Tibetan Dream Yoga (Milam / rmi lam)
 
-Dream yoga (in Tibetan *rmi lam*, pronounced approximately "Milam") is a systematic contemplative practice within Tibetan Buddhist traditions. It aims to attain a clear and controlled awareness during the dream itself. It is not the request for an instructive dream from an external source (as in Greek dream incubation or the Islamic istikhara prayer; see the concept of ritual dream incubation). It is the training of awareness to remain awake within the dream state itself, as a field of spiritual contemplation.
+Dream yoga (in Tibetan *rmi lam*, pronounced approximately "Milam") is a systematic contemplative practice within Tibetan Buddhist traditions. It aims to attain a clear and controlled awareness during the dream itself. Its focus differs from seeking an instructive dream from an external source, as in Greek dream incubation (see the concept of ritual dream incubation). It is the training of awareness to remain awake within the dream state itself, as a field of spiritual contemplation.
 
 ## The Difference from Dream Incubation
 
-Whereas dream incubation rests on waiting for a message or vision given from an external sacred source (a god in a Greek temple, or divine guidance through the istikhara prayer), Tibetan dream yoga trains the practitioner himself in "lucidity": recognising that he is dreaming while he dreams. It then uses that state to train the recognition of the illusory nature of reality, in harmony with the broader Buddhist teachings on impermanence and illusion (maya).
+Whereas dream incubation may seek a message or vision from an external sacred source, Tibetan dream yoga trains the practitioner himself in "lucidity": recognising that he is dreaming while he dreams. It then uses that state to train the recognition of the illusory nature of reality, in harmony with the broader Buddhist teachings on impermanence and illusion (maya).
 
 ## Academic Documentation
 
@@ -34,7 +35,7 @@ Serinity Young treated this tradition within her broader project on dreaming in 
 
 ## Relation to Other Comparative Traditions
 
-The contrast becomes clear when dream yoga is compared with the Islamic istikhara prayer. The one seeking guidance asks God for a sign that directs his decision, through a dream given from outside himself, whereas the dream yoga practitioner asks nothing from any external source at all. Instead, he turns the dream itself into a laboratory for contemplating the nature of consciousness. This structural difference, between receiving a message and training self-directed attention, makes dream yoga methodologically closer to Buddhist mindfulness practices in general than to the traditions of prophetic guidance dreams found in the monotheistic religions.
+The contrast becomes clear when dream yoga is compared with the Islamic istikhara prayer. The person performing istikhara asks God for guidance in a decision; a dream is not required as an answer. Dream yoga, by contrast, uses the dream state to cultivate awareness and contemplate the nature of consciousness. This difference in emphasis, between seeking guidance and training attention, makes dream yoga methodologically closer to Buddhist mindfulness practices in general than to the traditions of prophetic guidance dreams found in the monotheistic religions.
 
 ## The Preparatory Structure of the Practice
 

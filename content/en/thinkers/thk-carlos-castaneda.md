@@ -4,6 +4,7 @@ id: "ANT-13258"
 type: "مفكر"
 part: psychology
 level: "متوسط"
+quality: "unverified"
 title: "Carlos Castaneda"
 en: "Carlos Castaneda"
 crumb: "Popular Psychology and Toltec Wisdom ← People ← Carlos Castaneda"

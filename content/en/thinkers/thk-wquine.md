@@ -4,6 +4,7 @@ id: "THK-2122"
 type: "مفكر"
 part: philosophy
 level: "متقدم"
+quality: "unverified"
 title: "Willard Van Orman Quine"
 en: "Willard Van Orman Quine"
 crumb: "Philosophy ← Thinkers ← Willard Van Orman Quine"

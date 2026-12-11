@@ -4,6 +4,7 @@ id: "CON-18371"
 type: "مفهوم"
 part: arab-thought
 level: "متقدم"
+quality: "unverified"
 title: "Metaphor in Language"
 en: "Metaphor in Language"
 crumb: "Arab Thought ← Concepts ← Metaphor in Language"

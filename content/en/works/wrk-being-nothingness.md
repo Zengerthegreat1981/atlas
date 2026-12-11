@@ -4,6 +4,7 @@ id: "WRK-0206"
 type: "عمل / كتاب"
 part: philosophy
 level: ""
+quality: "unverified"
 title: "Being and Nothingness: Consciousness, Freedom, and Bad Faith"
 en: "L'Être et le Néant · Being and Nothingness"
 crumb: "Existential Philosophy ← Works ← Being and Nothingness"

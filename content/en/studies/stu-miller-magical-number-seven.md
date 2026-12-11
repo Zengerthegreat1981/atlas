@@ -3,6 +3,7 @@ slug: "stu-miller-magical-number-seven"
 id: "STU-0078"
 type: "دراسة وبحث"
 level: "متوسط"
+quality: "unverified"
 title: "Miller's Magical Number Seven, Plus or Minus Two"
 en: "Miller's Magical Number Seven, Plus or Minus Two"
 crumb: "Psychology ← Studies ← Miller's Magical Number Seven, Plus or Minus Two"
@@ -38,7 +39,7 @@ Miller reviewed experiments testing observers' ability to identify unidimensiona
 Miller observed that while adding independent stimulus dimensions (e.g., combining pitch, loudness, duration, and spatial location) expands overall channel capacity, unidimensional absolute judgment is consistently bottlenecked at approximately $7 \pm 2$ discriminable categories.
 
 ### 2. Immediate Memory Span and Chunking
-In contrast to absolute judgment, which is strictly bounded by the amount of information measured in *bits*, immediate memory span is bounded by the *number of items or "chunks"*, regardless of the information content per chunk. Miller showed that whether remembering binary digits (1 bit per item), decimal digits (3.3 bits per item), letters (4.7 bits), or English words (roughly 10 bits), an individual's immediate recall span remains approximately seven items ($7 \pm 2$).
+In contrast to absolute judgment, which is strictly bounded by the amount of information measured in *bits*, immediate memory span is bounded by the *number of items or "chunks"*, regardless of the information content per chunk. Miller showed that whether remembering binary digits (1 bit per item), decimal digits (3.3 bits per item), letters (4.7 bits), or English words (roughly 10 bits), an individual's immediate recall span stays within a narrow range of items (about nine for binary digits, about seven for decimal digits, about five for monosyllabic English words), clustering around seven ($7 \pm 2$).
 
 To explain how the human mind circumvents this bottleneck, Miller introduced the concept of **recoding** or **chunking**: organizing separate, discrete bits of information into larger, semantically rich units. Citing Sidney Smith's (1954) memory experiments, Miller noted that subjects' initial span was about 9 binary digits and that recoding raised it; after drilling himself extensively on the recoding schemes, Smith could repeat back about 36 binary digits using octal (3:1) recoding and about 40 using 4:1 and 5:1 recoding, which Miller took to show that span is limited by chunks rather than bits.
 

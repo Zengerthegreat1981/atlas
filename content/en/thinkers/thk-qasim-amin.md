@@ -4,6 +4,7 @@ id: "THK-13178"
 type: "مفكر"
 part: "arab-thought"
 level: "متقدم"
+quality: "unverified"
 title: "Qasim Amin"
 en: "Qasim Amin"
 crumb: "Arab Thought ← Thinkers ← Qasim Amin"
@@ -26,7 +27,7 @@ An Egyptian jurist and essayist of the Arab Nahda. He is sometimes called the "f
 
 ## Life
 
-Qasim Amin was born in Alexandria on 1 December 1863. His father, Muhammad Bey Amin, was an Ottoman official who had served in Diyarbekir before Egypt; the Arabic biographical tradition calls him Kurdish, while some later accounts call him Turkish. Amin's mother was Egyptian, of a family linked to the household of Muhammad Ali. He studied at the School of Law and Administration in Cairo and, from 1881 to 1885, at Montpellier. After his return in 1885 he entered the legal service and later sat as a judge of the Court of Appeal. He died in Cairo in April 1908, aged forty-four. The day of his death is given differently in the notices.
+Qasim Amin was born in Alexandria on 1 December 1863. His father, Muhammad Bey Amin, was an Ottoman official who had served in Diyarbekir before Egypt; the Arabic biographical tradition calls him Kurdish, while some later accounts call him Turkish. Amin's mother came from a family linked to the household of Muhammad Ali; one biographical record calls her of Arnaut (Albanian) origin, while other accounts call her Egyptian. He studied at the School of Law and Administration in Cairo and, from 1881 to 1885, at Montpellier. After his return in 1885 he entered the legal service and later sat as a judge of the Court of Appeal. He died in Cairo in April 1908, aged forty-four. The day of his death is given differently in the notices.
 
 ## What He Gave
 
