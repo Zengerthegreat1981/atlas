@@ -1,0 +1,50 @@
+proc-dysphoric-mood-induction: written [search only; PubMed page blocked by cookie notice] | badged: original Velten citation and mechanisms not opened
+proc-equal-appearing-intervals: written [https://www.encyclopedia.com/social-sciences/dictionaries-thesauruses-pictures-and-press-releases/equal-appearing-intervals]
+proc-executive-selection: written [search; apa.org page returned empty] | badged: details from search summaries only
+proc-equivalent-forms-method: written [https://sk.sagepub.com/ency/edvol/embed/researchdesign/chpt/parallel-forms-reliability (truncated)]
+proc-euclidean-scoring-method: written [search; https://en.wikipedia.org/wiki/Guttman_scale opened] | badged: no source found describing a method with this exact name
+proc-existential-center-diagnosis: written [search; https://en.wikipedia.org/wiki/Existential_therapy opened] | badged: no source uses the term 'existential center diagnosis'
+proc-follow-up-method: written [https://www.simplypsychology.org/longitudinal-study.html]
+proc-gastric-bypass: written [https://en.wikipedia.org/wiki/Gastric_bypass_surgery (first 100,000 characters)]
+proc-genetic-method: written [search; https://en.wikipedia.org/wiki/James_Mark_Baldwin opened] | badged: no source defines 'genetic method' directly
+proc-guttman-weighting-method: written [search; https://en.wikipedia.org/wiki/Guttman_scale opened] | badged: weighting details from search summaries only
+proc-integrated-treatment-planning: written [search; https://en.wikipedia.org/wiki/Integrative_psychotherapy]
+proc-involuntary-admission: written [https://en.wikipedia.org/wiki/Involuntary_commitment (first 100,000 characters)]
+proc-job-analysis: written [https://en.wikipedia.org/wiki/Job_analysis]
+proc-job-evaluation: written [search; https://en.wikipedia.org/wiki/Job_analysis opened; shrm.org page empty; pressbooks 403] | badged: method list from search summaries only
+proc-job-simplification: written [https://en.wikipedia.org/wiki/Job_design (first 100,000 characters)]
+proc-laparoscopic-gastric-banding: written [https://en.wikipedia.org/wiki/Gastric_band]
+proc-measurement-of-attitudes: written [https://en.wikipedia.org/wiki/Attitude_(psychology)]
+proc-mental-status-examination: written [https://en.wikipedia.org/wiki/Mental_status_examination]
+proc-milling-around-stage: written [search; https://en.wikipedia.org/wiki/Group_development opened] | badged: label 'milling around' not found in any source
+proc-multiaxial-assessment: written [https://en.wikipedia.org/wiki/DSM-IV (first 100,000 characters)]
+proc-neurodiagnostic-procedures: written [https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/diagnosis-of-brain-spinal-cord-and-nerve-disorders/tests-for-brain-spinal-cord-and-nerve-disorders]
+proc-neuropsychological-assessment: written [https://en.wikipedia.org/wiki/Neuropsychological_assessment]
+proc-norm-referenced-measurement: written [https://en.wikipedia.org/wiki/Norm-referenced_test]
+proc-normal-termination: written [search; https://answers.atlassian.syr.edu/wiki/spaces/SOE/pages/663552037/Termination+of+Counseling]
+proc-personnel-selection: written [https://en.wikipedia.org/wiki/Personnel_selection]
+proc-pre-interview: written [search; https://en.wikipedia.org/wiki/Intake_interview opened] | badged: term 'pre-interview' not found as a fixed label; content from intake literature
+proc-predictive-diagnosis: written [search; https://sk.sagepub.com/ency/edvol/embed/counseling/chpt/traitfactor-counseling opened] | badged: term not found as a defined concept
+proc-psychodiagnosis: written [https://en.wikipedia.org/wiki/Rorschach_test (first 100,000 characters)]
+proc-quasi-experimental-approach: written [https://en.wikipedia.org/wiki/Quasi-experiment]
+proc-premature-termination: written [https://answers.atlassian.syr.edu/wiki/spaces/SOE/pages/663552037/Termination+of+Counseling; https://en.wikipedia.org/wiki/Psychotherapy (adherence section)]
+proc-rapid-detoxification: written [https://en.wikipedia.org/wiki/Rapid_detox]
+proc-shadowing-technique: written [search; https://en.wikipedia.org/wiki/Dichotic_listening] | badged: none
+proc-skills-acquisition-and-rehearsal-phase: written [search; https://open-exam-prep.com/study-guides/praxis-school-counseling/direct-services-group-counseling/group-stages-facilitation] | badged: no canonical stage named this; secondary source
+proc-sociometric-technique: written [https://en.wikipedia.org/wiki/Sociometry]
+proc-split-half-method: written [https://en.wikipedia.org/wiki/Spearman%E2%80%93Brown_prediction_formula]
+proc-standard-battery-approach: written [search; https://en.wikipedia.org/wiki/Halstead%E2%80%93Reitan_Neuropsychological_Battery]
+proc-structural-summary: written [https://en.wikipedia.org/wiki/Rorschach_test (first 100,000 characters)]
+proc-test-retest-method: written [https://en.wikipedia.org/wiki/Test-retest_reliability (redirects to Repeatability)]
+proc-the-passe: written [https://en.wikipedia.org/wiki/The_passe]
+proc-verbal-prompt: written [search; https://pmc.ncbi.nlm.nih.gov/articles/PMC2846579 (Libby et al., 2008)] | badged: none
+proc-verbal-report: written [https://en.wikipedia.org/wiki/Think-aloud_protocol]
+proc-vocational-selection: written [https://en.wikipedia.org/wiki/Vocational_guidance (first 100,000 characters)]
+proc-within-group-designs: written [https://en.wikipedia.org/wiki/Repeated_measures_design]
+sch-academic-well-being-theory: written [search; https://pmc.ncbi.nlm.nih.gov/articles/PMC9289648 (Knepp & Knepp 2022)] | badged: no single named 'academic well-being theory' found; active_start approximate
+sch-act-model: written [search only; no page matched] | badged: model not identified in any source
+sch-active-school: written [https://en.wikipedia.org/wiki/New_Education_Fellowship] | badged: 'active school' not named on opened page; matched to New Education movement
+sch-animal-psychology: written [https://en.wikipedia.org/wiki/Comparative_psychology (first 100,000 characters)]
+sch-anti-psychiatry-movement: written [https://en.wikipedia.org/wiki/Anti-psychiatry (first 100,000 characters)]
+sch-applied-developmental-psychology: written [https://en.wikipedia.org/wiki/Developmental_psychology (first 100,000 characters); page has no applied-branch section] | badged: applied branch not defined on opened page
+sch-applied-psychology: written [https://en.wikipedia.org/wiki/Applied_psychology (first 100,000 characters)]
