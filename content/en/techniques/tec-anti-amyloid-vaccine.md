@@ -15,7 +15,7 @@ edges:
 related:
 - id: "dis-major-or-mild-neurocognitive-disorder-due-to-alzheimers-disease", title: "Major or Mild Neurocognitive Disorder Due to Alzheimer's Disease", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Arabic source book المرجع الأساسي للذاكرة (2) (p. 280) was not opened directly; clinical trial summaries for AN1792 and later candidates rely on PMC5651432 and search summaries."
+- "The Arabic source book المرجع الأساسي للذاكرة (2) (p. 280) was not opened directly; the January 2002 suspension of the AN1792 phase 2A trial (Elan/Wyeth-Ayerst) and the roughly 6% meningoencephalitis rate were confirmed from Alzforum and search summaries of Orgogozo et al. 2003; the PMC5651432 UB-311 paper, the AN1792 composition and adjuvant, the UB-311 design, and the 1999 start date could not be opened or confirmed."
 ---
 
 # Anti-Amyloid Vaccine
@@ -28,7 +28,7 @@ Accumulation and aggregation of amyloid-beta peptides in the brain are widely in
 
 ## Historical Evolution: From AN1792 to Second-Generation Candidates
 
-Early clinical testing began with the first-generation vaccine AN1792, which used full-length synthetic Aβ1–42 peptide with a strong Th1-skewed adjuvant. Phase 2 testing of AN1792 was halted in 2002 after roughly 6% of vaccinated participants developed aseptic meningoencephalitis attributed to autoreactive T-cell inflammation, though follow-up studies stimulated ongoing efforts to retain plaque clearance while avoiding T-cell neurotoxicity. Second-generation candidates—such as UB-311, a synthetic peptide vaccine targeting the N-terminal Aβ1–14 sequence paired with a UBITh helper T-cell delivery system and evaluated in phase I and phase II clinical research—were engineered to favor humoral B-cell antibody responses over pro-inflammatory Th1 cellular responses.
+Early clinical testing began with the first-generation vaccine AN1792, which used full-length synthetic Aβ1–42 peptide with a strong Th1-skewed adjuvant. Phase 2 testing of AN1792 was suspended in January 2002 after roughly 6% of participants (about 17 to 18 of 300, depending on the source) developed meningoencephalitis, a complication whose proposed cause was T-cell-mediated inflammation, though follow-up studies stimulated ongoing efforts to retain plaque clearance while avoiding T-cell neurotoxicity. Second-generation candidates—such as UB-311, a synthetic peptide vaccine targeting the N-terminal Aβ1–14 sequence paired with a UBITh helper T-cell delivery system and evaluated in phase I and phase II clinical research—were engineered to favor humoral B-cell antibody responses over pro-inflammatory Th1 cellular responses.
 
 ## Clinical Status and Limitations
 
@@ -37,4 +37,5 @@ Despite decades of preclinical and early-phase human trials, no active anti-amyl
 ## Sources
 
 - Wang, C. Y., et al. (2017). UB-311, a novel UBITh® amyloid β peptide vaccine for mild Alzheimer's disease. *Alzheimer's & Dementia: Translational Research & Clinical Interventions* / PubMed Central. https://pmc.ncbi.nlm.nih.gov/articles/PMC5651432/
+- Alzforum. Alzheimer's Vaccine: In Some Patients, at Least, It Might Just Work. https://alzforum.org/node/37687
 - Term source in the Atlas book collection: المرجع الأساسي للذاكرة (2), p. 280.

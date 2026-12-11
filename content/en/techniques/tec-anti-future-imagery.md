@@ -15,7 +15,7 @@ related:
 - id: "tec-cognitive-reappraisal", title: "Cognitive Reappraisal", type: "تقنية/تدخل علاجي"
 - id: "con-anxiety-existential", title: "Anxiety: Existential, Psychological and Neuroscientific Accounts", type: "مفهوم"
 gaps:
-- "The Arabic counseling book الأساليب الحديثة فى الارشاد1 (2015, p. 12) was not opened directly; no standardized English clinical protocol uses the exact title 'Anti-Future Imagery', so clinical framing connects to prospective mental imagery in CBT and Alvin Toffler's concept of future shock."
+- "The Arabic counseling book الأساليب الحديثة فى الارشاد1 (2015, p. 12) was not opened directly; no standardized English clinical protocol uses the exact title 'Anti-Future Imagery', the Toffler 1970 book details and the Holmes imagery summary were confirmed from opened pages, but the Arabic term's origin and the combination of the two threads were not, so clinical framing connects to prospective mental imagery in CBT and Alvin Toffler's concept of future shock."
 ---
 
 # Anti-Future Imagery
@@ -24,7 +24,7 @@ Anti-future imagery—rendered from the Arabic counseling term *التخيل ا�
 
 ## Conceptual Background
 
-Two clinical and theoretical threads inform this approach. First, futurist Alvin Toffler introduced the term "future shock" in his 1970 book *Future Shock* (with Adelaide Farrell Toffler) to describe the psychological disorientation and stress produced by "too much change in too short a period of time." Second, imagery-based cognitive therapy research—associated with clinicians and researchers such as Emily A. Holmes—demonstrates that mental imagery allows people not only to recall past events but also to simulate possible futures, and that unwanted negative prospective imagery amplifies anxiety, mood disturbance, and avoidance more strongly than purely verbal worry.
+Two clinical and theoretical threads inform this approach. First, futurist Alvin Toffler introduced the term "future shock" in his 1970 book *Future Shock* (co-written with his wife Adelaide Elizabeth "Heidi" Farrell Toffler; the concept grew from his 1965 *Horizon* article, and Neil Postman later claimed an earlier 1963 use of the phrase) to describe the psychological disorientation and stress produced by "too much change in too short a period of time." Second, imagery-based cognitive therapy research—associated with clinicians and researchers such as Emily A. Holmes—describes mental imagery as an "emotional amplifier" with a more powerful impact on emotion than verbal processing, notes that intrusive imagery can concern the future, and credits Holmes with the term "flash-forwards" for future-oriented intrusive imagery (described there in bipolar disorder). Its description of imagery rescripting as an increasingly popular CBT technique supports the rescripting element below; the page does not itself link imagery to future shock.
 
 ## Therapeutic Procedures
 
