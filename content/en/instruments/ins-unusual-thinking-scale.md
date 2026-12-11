@@ -18,7 +18,7 @@ edges: []
 related: []
 gaps:
 - "No instrument with this exact name was found."
-- "The article page range is from background knowledge."
+- "The 30-item true-false format was seen only in a search summary of the 1983 abstract."
 ---
 
 # Unusual Thinking Scale
@@ -27,7 +27,7 @@ Unusual Thinking Scale is the English rendering of an Arabic term for a measure 
 
 ## Related Measure
 
-The Magical Ideation Scale was built on Paul Meehl's account of schizotypy and measures belief in forms of causation that are invalid by conventional standards. In follow-up studies, people scoring high on it and on the Perceptual Aberration Scale had higher rates of later psychosis.
+The Magical Ideation Scale was built on Paul Meehl's account of schizotypy and measures belief in forms of causation that are invalid by conventional standards. In a ten-year follow-up by Chapman and colleagues (1994), college students who had scored high on the Magical Ideation Scale, the Perceptual Aberration Scale or both had more psychotic diagnoses and psychotic-like experiences than controls, and those also scoring above the mean on social anhedonia stood out most.
 
 ## Caution
 
@@ -36,5 +36,6 @@ The source book's scale is not identified, so no psychometric claim is made for 
 ## Sources
 
 - Eckblad, M., & Chapman, L. J. (1983). Magical ideation as an indicator of schizotypy. Journal of Consulting and Clinical Psychology, 51(2), 215-225.
-- Search record for Eckblad and Chapman (1983). https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_80448186
+- Chapman, L. J., Chapman, J. P., Kwapil, T. R., Eckblad, M., & Zinser, M. C. (1994). Putatively psychosis-prone subjects 10 years later. Journal of Abnormal Psychology, 103(2), 171-183.
+- Europe PMC records for both articles. https://europepmc.org
 - Term source in the Atlas book collection: كتب الإرشاد  (للعاديين ولذوى الاحتياجات الخاصة)-20220201T211024Z-001.zip, p. file 10.

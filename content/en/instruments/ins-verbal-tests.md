@@ -3,6 +3,7 @@ slug: "ins-verbal-tests"
 id: "INS-0724"
 type: "أداة قياس"
 level: "متوسط"
+quality: "unverified"
 title: "Verbal Tests"
 en: "Verbal Tests"
 crumb: "Psychology ← Instruments ← Verbal Tests"
@@ -17,7 +18,9 @@ edges: []
 related:
 - id: "ins-wais", title: "Wechsler Adult Intelligence Scale", type: "أداة قياس"
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
-gaps: []
+gaps:
+- "The claim that some nonverbal tests still carry high language demands was not confirmed from an opened source."
+- "A dictionary definition of the term itself was not opened; Britannica refused access."
 ---
 
 # Verbal Tests
@@ -30,14 +33,15 @@ David Wechsler separated verbal ability from performance (nonverbal) ability. In
 
 ## Interpretation
 
-Verbal scales are described as measuring abstract thinking with words or number symbols and are the component most associated with academic success. Large gaps between verbal and performance scores can suggest specific difficulties and weaken confidence in the Full Scale score.
+Verbal scales are described as measuring abstract thinking with words or number symbols and are the component most associated with academic success. Large gaps between verbal and performance scores may point to specific problems, including some kinds of brain damage, and mean the Full Scale score should be read with caution. Subtest scores have a mean of 10 and a standard deviation of 3.
 
 ## Limits
 
-Scores depend on language background and schooling, and some tests called nonverbal still place high language demands on examinees.
+Cultural and language differences can affect performance and produce inaccurate results, and some tests called nonverbal still place high language demands on examinees.
 
 ## Sources
 
 - Encyclopedia.com. Wechsler Intelligence Test. https://www.encyclopedia.com/medicine/psychology/psychology-and-psychiatry/wechsler-intelligence-test
+- Encyclopedia.com. Psychological Tests. https://www.encyclopedia.com/medicine/psychology/psychology-and-psychiatry/psychological-tests
 - Anastasi, A., & Urbina, S. (1997). Psychological Testing (7th ed.). Prentice Hall.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 252.
