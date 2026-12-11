@@ -4,6 +4,7 @@ id: "SCH-13362"
 type: "مدرسة"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Cognitive Simulation Theory"
 en: "Cognitive Simulation Theory"
 crumb: "Psychology ← Schools ← Cognitive Simulation Theory"
@@ -24,7 +25,7 @@ Cognitive simulation is the approach of modeling human thinking by writing compu
 
 ## Origins
 
-Newell, Simon and J. C. Shaw built the Logic Theorist (1956), presented at the 1956 Dartmouth conference, and the General Problem Solver, which first ran in 1957 and implemented means-ends analysis. Their 1958 paper "Elements of a Theory of Human Problem Solving" in *Psychological Review* set out the aim of a theory that predicts performance on tasks and explains the processes producing it.
+Newell, Simon and J. C. Shaw built the Logic Theorist (1956), presented at the 1956 Dartmouth conference, and the General Problem Solver, which was created in 1957 according to the Wikipedia article (whose summary line gives 1959) and works with means-ends analysis. Their 1958 paper "Elements of a Theory of Human Problem Solving" in *Psychological Review* set out the aim of a theory that predicts performance on tasks and explains the processes producing it.
 
 ## Core Idea
 

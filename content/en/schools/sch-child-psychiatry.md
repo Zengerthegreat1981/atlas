@@ -25,7 +25,7 @@ Child psychiatry is the branch of psychiatry concerned with the diagnosis and tr
 
 ## Origins
 
-Leo Kanner is often called the father of child psychiatry in the United States. In 1930 a Children's Psychiatry Service was established at the Harriet Lane Home of the Johns Hopkins Hospital, and Kanner was appointed to develop it. His textbook *Child Psychiatry* (1935) is described as the first English-language textbook in the field and remained a standard reference for decades.
+Earlier child-focused institutions included the Juvenile Psychopathic Institute founded in Chicago in 1909, described on Wikipedia as the first child guidance clinic, and the children's department of the Maudsley Hospital in London in 1923. Leo Kanner is often called the father of child psychiatry in the United States. In 1930 a Children's Psychiatry Service was established at the Harriet Lane Home of the Johns Hopkins Hospital, and Kanner was appointed to develop it. His textbook *Child Psychiatry* (1935) is described as the first English-language textbook in the field and remained a standard reference for decades.
 
 ## Main Contributions
 
@@ -40,5 +40,6 @@ The specialty covers developmental, mood, anxiety and conduct disorders, and wor
 - Kanner, L. (1935). *Child Psychiatry*. Charles C. Thomas.
 - Kanner, L. (1943). Autistic disturbances of affective contact. *The Nervous Child*, 2, 217-250.
 - Leo Kanner, Wikipedia, https://en.wikipedia.org/wiki/Leo_Kanner (page opened).
+- Child and adolescent psychiatry, Wikipedia, https://en.wikipedia.org/wiki/Child_and_adolescent_psychiatry (page opened).
 
 - Source book for this term: معجم علم النفس ٤ (2), p. 16.

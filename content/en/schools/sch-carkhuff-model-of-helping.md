@@ -4,6 +4,7 @@ id: "SCH-13358"
 type: "مدرسة"
 part: "psychology"
 level: "مبتدئ"
+quality: "unverified"
 title: "Carkhuff Model of Helping"
 en: "Carkhuff Model of Helping"
 crumb: "Psychology ← Schools ← Carkhuff Model of Helping"
@@ -25,7 +26,7 @@ The Carkhuff model of helping is a developmental, skills-based model of counseli
 
 ## Core Idea
 
-The model rates helper functioning on dimensions such as empathy, respect, genuineness, concreteness and warmth. Carkhuff and Berenson (1967) described five levels of helper functioning, and level 3 is treated as the minimum for effective help. A summary of the model lists a first phase of building the relationship (entry, clarification, structure, relationship) and a second phase of facilitating action (exploration, consolidation, planning, termination).
+The model rates helper functioning on dimensions such as empathy, respect, genuineness, concreteness and warmth. Carkhuff and Berenson (1967) described five levels of helper functioning, and level 3 is treated as the minimum for effective help. One summary describes the levels in terms of the helper's empathy, from level 1 (none) to level 5 (consistently present). A summary of the model lists a first phase of building the relationship (entry, clarification, structure, relationship) and a second phase of facilitating action (exploration, consolidation, planning, termination).
 
 ## Applications
 

@@ -34,13 +34,14 @@ Proposed common factors include learning principles (Dollard and Miller, 1950), 
 
 ## Criticism
 
-Commentators such as Cuijpers frame the question as how specific and common factors combine, so the field is not settled on the Dodo bird conclusion.
+Commentators such as Cuijpers frame the question as how specific and common factors combine, so the field is not settled on the Dodo bird conclusion. Critics of the Dodo bird verdict argue that particular treatments work better for particular disorders, for example cognitive behavioral therapy for anxiety disorders, and many researchers now see the common-versus-specific contrast as a false dichotomy. The attribution to Cuijpers rests on search results only (a 2019 review by Cuijpers and colleagues) and was not confirmed from an opened page.
 
 ## Sources
 
 - Rosenzweig, S. (1936). Some implicit common factors in diverse methods of psychotherapy. *American Journal of Orthopsychiatry*, 6, 412-415.
 - Frank, J. D. (1961). *Persuasion and Healing*. Johns Hopkins Press.
 - Wampold, B. E., & Imel, Z. E. (2015). *The Great Psychotherapy Debate* (2nd ed.). Routledge.
+- Dodo bird verdict, Wikipedia, https://en.wikipedia.org/wiki/Dodo_bird_verdict (page opened).
 - Common factors theory, Wikipedia, https://en.wikipedia.org/wiki/Common_factors_theory (page opened).
 
 - Source book for this term: العلاج التكاملي, p. 11.

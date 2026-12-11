@@ -27,6 +27,8 @@ In the behavioral and emotional disorders literature, a biophysiological theory 
 
 Early biological accounts grew out of medicine and neurology, with the belief that mental disorders are illnesses comparable to physical diseases. Contemporary versions propose specific mechanisms, for example links between serotonergic functioning, stress regulation and antisocial behavior in children, and mediation of early adversity effects by neurobiological deficits.
 
+An encyclopedia overview of the closely related biomedical model says it holds that psychological disturbances have medical, neurological and biochemical roots, and notes that the nineteenth-century recognition of the brain as an organ subject to disease, and the link between advanced syphilis and psychological symptoms, supported the organic view.
+
 ## Applications
 
 The orientation underlies drug treatment, neuroimaging research on children with disruptive behavior, and genetic studies of conduct and attention problems.
@@ -42,6 +44,7 @@ The label "biophysiological theory" as a named school was not found in an author
 ## Sources
 
 - Chapter 2: Models of Psychopathology I: Biological, Psychodynamic, and Behavioral-Cognitive Orientations, Pressbooks, https://pressbooks.pub/psychopathology/?p=53 (found in search; page refused to open).
+- Biomedical models of abnormality. EBSCO Research Starters, https://www.ebsco.com/research-starters/psychology/biomedical-models-abnormality (page opened).
 - Search result: The evidence for a neurobiological model of childhood antisocial behavior, PubMed 17201574 (abstract seen in search only).
 
 - Source book for this term: مدخل - إلى - الإضطرابات - السلوكية - والإنفعالية - أسامة فاروق مصطفى المكتبة نت, p. 96.
