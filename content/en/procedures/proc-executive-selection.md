@@ -28,6 +28,6 @@ Hollenbeck argued in 2009 that the field had failed to separate executive select
 ## Sources
 
 - Executive selection. In *The SAGE Encyclopedia of Industrial and Organizational Psychology,* https://sk.sagepub.com/ency/edvol/embed/organizationalpsychology/chpt/executive-selection (search result summary only).
-- Hollenbeck, G. P. (2009). Executive selection: What's right and what's wrong. *Industrial and Organizational Psychology,* 2(2) (search result; not opened).
+- Hollenbeck, G. P. (2009). Executive selection: What's right and what's wrong. *Industrial and Organizational Psychology,* 2(2), 130-143, https://econpapers.repec.org/RePEc:cup:inorps:v:2:y:2009:i:02:p:130-143_00 (record and abstract opened).
 - APA Monitor feature on executive selection, https://www.apa.org/monitor/nov06/shared (page returned no text).
 - Source book for this term: معجم علم النفس ١ (2), p. 232.

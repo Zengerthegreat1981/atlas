@@ -25,9 +25,10 @@ A review in *American Family Physician* distinguishes surveillance, meaning clin
 
 ## Tools
 
-The review lists the Denver Developmental Screening Test II (125 items, birth to 6 years, sensitivity 56 to 83 percent, specificity 43 to 80 percent, not listed as validated) and the Ages and Stages Questionnaire, third edition (parent-completed, 10 to 15 minutes, sensitivity 85 percent, specificity 86 percent). Search results add that the Denver test dates from 1967 and that the Bayley Scales of Infant Development, first published by Nancy Bayley in 1969, is a more formal assessment; these were not checked on an opened page.
+The review lists the Denver Developmental Screening Test II (125 items, birth to 6 years, sensitivity 56 to 83 percent, specificity 43 to 80 percent, not listed as validated) and the Ages and Stages Questionnaire, third edition (parent-completed, 10 to 15 minutes, sensitivity 85 percent, specificity 86 percent). The original Denver test was published in 1967 by Frankenburg and Dodds (Wikipedia). The Bayley Scales of Infant Development, by Nancy Bayley, is a more formal assessment; the Wikipedia article on Bayley gives conflicting dates for its first publication (1964, 1966 and 1969), so the date is left unresolved.
 
 ## Sources
 
 - Mackrides, P. S., & Ryherd, S. J. (2011). Screening for developmental delay. *American Family Physician,* 84(5), 544-549 (page opened).
+- https://en.wikipedia.org/wiki/Denver_Developmental_Screening_Tests and https://en.wikipedia.org/wiki/Nancy_Bayley (opened).
 - Source book for this term: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 58.

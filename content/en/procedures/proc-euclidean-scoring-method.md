@@ -29,5 +29,6 @@ No opened source defines the Euclidean variant itself, so its definition should 
 ## Sources
 
 - Sočan, G. (2015). Option weighting paper discussing Guttman weighting, https://dlib.si/stream/URN:NBN:SI:DOC-0RSO545M/36982df4-9572-4b0b-8f38-8ac8bbc31cc1/TEXT (search result only; not opened).
+- Sočan, G. (2009). Scoring of multiple choice items by means of internal linear weighting. *Review of Psychology,* 16(2), 77-86, https://hrcak.srce.hr/en/70640 (abstract page opened; it compares number-right scoring, guessing correction, homogeneity analysis and correlation weighting, and does not mention Euclidean scoring).
 - Guttman scale. Wikipedia, https://en.wikipedia.org/wiki/Guttman_scale (page opened; it does not mention Euclidean scoring).
 - Source book for this term: الطرق الوزنية.
