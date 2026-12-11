@@ -15,7 +15,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-psychoanalytic-theory", title: "Psychoanalytic Theory", type: "مفهوم"
 gaps:
-- "The orientations are summarised from general knowledge of Fromm's work; later critiques are mentioned briefly."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Marketing Character
@@ -43,4 +43,5 @@ Fromm's typology was derived from clinical and social observation and not from s
 - Fromm, E. (1947). Man for Himself: An Inquiry into the Psychology of Ethics. Rinehart.
 - Fromm, E. (1964). The Heart of Man: Its Genius for Good and Evil. Harper and Row.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- Harry Ransom Center. Interview with Erich Fromm. Digital Collections.
 - Term source in the Atlas book collection: حب الحياة - إريك فروم, p. 5.

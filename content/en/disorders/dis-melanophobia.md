@@ -15,8 +15,7 @@ related:
 - id: "dis-cyanophobia", title: "Cyanophobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The coining of the term and its Greek roots were not verified beyond a general reading."
-- "The source's wording describes fear of the color black; some dictionaries use melanophobia differently."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Melanophobia
@@ -44,4 +43,5 @@ Specific phobias often start in childhood or adolescence and may persist without
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
+- National Center for Biotechnology Information. MedGen: Melanophobia (C5564609).
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 131.

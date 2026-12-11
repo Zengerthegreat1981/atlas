@@ -14,7 +14,7 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 gaps:
-- "The term is used broadly in the source and is not tied to one theorist; related theories are summarised in general terms."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Mastery Motive
@@ -42,4 +42,5 @@ Intrinsic motives interact with rewards and social comparison, and heavy use of 
 - White, R. W. (1959). Motivation reconsidered: The concept of competence. Psychological Review, 66(5), 297-333.
 - Dweck, C. S. (1986). Motivational processes affecting learning. American Psychologist, 41(10), 1040-1048.
 - VandenBos, G. R. (Ed.). APA Dictionary of Psychology. American Psychological Association.
+- White, R. W. (1959). Motivation reconsidered: The concept of competence. *Psychological Review, 66*(5), 297–333.
 - Term source in the Atlas book collection: الإرشاد النفسي عبر مراحل العمر, p. 599.

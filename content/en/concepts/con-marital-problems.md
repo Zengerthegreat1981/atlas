@@ -42,4 +42,5 @@ Help can come through premarital education, family and religious counsellors, ma
 ## Sources
 
 - Bradbury, T. N., Fincham, F. D., & Beach, S. R. H. (2000). Research on the nature and determinants of marital satisfaction: A decade in review. *Journal of Marriage and Family, 62*, 964–980.
+- Whisman, M. A., & Baucom, D. H. (2012). Intimate relationships and psychopathology. *Clinical Psychology Review, 32*, 81–93.
 - Term source in the Atlas book collection: الصحة النفسية ، سناء زهران, p. 110.
