@@ -20,8 +20,8 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "ins-plot-titles-test", title: "Plot Titles Test", type: "أداة قياس"
 gaps:
-- "The test is identified with Guilford's creativity battery from general knowledge; the source book page was not checked."
-- "The edition and publisher details were not confirmed."
+- "Searches in December 2026 found no opened source describing the Seeing Problems test itself; its link to Guilford's sensitivity-to-problems factor, the task with common objects and the scoring are not confirmed."
+- "Only the year of Guilford's The Nature of Human Intelligence (1967) was confirmed; the Arabic source book page was not checked."
 ---
 
 # Seeing Problems Test

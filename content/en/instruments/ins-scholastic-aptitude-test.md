@@ -20,25 +20,25 @@ related:
 - id: "ins-achievement-tests", title: "Achievement Tests", type: "أداة قياس"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
-- "The 1926 date and later renaming come from general knowledge and were not checked in the source book."
-- "The edition and publisher details were not confirmed."
+- "History and format details were checked against Wikipedia rather than College Board technical documents; reliability and validity figures were not rechecked."
+- "The Anastasi and Urbina and the Cohen and Swerdlik textbook entries were not checked."
 ---
 
 # Scholastic Aptitude Test
 
-The Scholastic Aptitude Test, known as the SAT, is a standardized test used for admission to colleges in the United States. The College Board first administered it in 1926, with Carl Brigham of Princeton among those who adapted it from army testing, and it has been revised many times, including a change of name in the 2000s.
+The Scholastic Aptitude Test, known as the SAT, is a standardized test used for admission to colleges in the United States. The College Board first administered it on 23 June 1926, to about 8,000 students; the Princeton psychologist Carl Brigham led the commission that produced it. It has been revised many times. In the 1990s the name was changed (to Scholastic Assessment Test, then SAT I: Reasoning Test), and in 1997 the College Board said the letters no longer stand for anything.
 
 ## Content
 
-Over time the test has covered verbal and mathematical reasoning, and later versions added a writing component and then moved toward content closer to school curricula. Scores have been reported on scales that were rescaled at several points.
+For most of its history the test had verbal and mathematical sections, each scored from 200 to 800. A writing section with an essay was added in 2005, made optional in 2016 and dropped in 2021. The 2016 redesign aimed to align the test more closely with high school curricula. The current version has Reading and Writing and Math sections, is taken on computer, and adapts the difficulty of the second module to performance on the first; the digital format began internationally in 2023 and in the United States in 2024.
 
 ## Use and Debate
 
-Admissions offices have used SAT scores along with grades. The test has been criticized for score gaps by income and group and for the effect of coaching, and many institutions have made it optional.
+Admissions offices have used SAT scores along with grades. The test has been criticized for score gaps by income and group and for the effect of coaching, and many institutions made scores optional in the late 2010s and after the COVID-19 pandemic.
 
 ## Cautions
 
-Scores predict college grades modestly and should be read with other information.
+How much the scores add to high school grades in predicting college success is disputed, so they should be read with other information.
 
 ## Sources
 

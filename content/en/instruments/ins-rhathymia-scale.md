@@ -20,8 +20,8 @@ related:
 - id: "ins-guilford-personality-inventory", title: "Guilford Personality Inventory", type: "أداة قياس"
 - id: "ins-eysenck-epq", title: "Eysenck Personality Questionnaire", type: "أداة قياس"
 gaps:
-- "The scale is placed in the Guilford temperament inventories from general knowledge; the physiological psychology source was not checked."
-- "The edition and publisher details were not confirmed."
+- "That R in the STDCR inventory stands for rhathymia, and the scale contents, were not confirmed from an opened primary source; Guilford and Guilford (1939) studied a factor R, but the article text was not seen."
+- "The 1949 GZTS manual details and the link to later Big Five and Eysenck traits were not confirmed; the physiological psychology source book was not checked."
 ---
 
 # Rhathymia Scale
@@ -30,7 +30,7 @@ The Rhathymia Scale measures rhathymia, a trait of carefree, happy-go-lucky, imp
 
 ## Trait
 
-High scorers on rhathymia describe themselves as lighthearted, carefree and impulsive, whereas low scorers describe themselves as serious and restrained. The term comes from a Greek word that means carefree.
+High scorers on rhathymia describe themselves as lighthearted, carefree and impulsive, whereas low scorers describe themselves as serious and restrained. The term comes from a Greek word glossed as easiness of temper, and dictionaries treat it as a factor combining carefreeness with extraversion.
 
 ## Place in Personality Research
 
@@ -42,6 +42,7 @@ The scale is mostly of historical and research interest today.
 
 ## Sources
 
+- Guilford, J. P., & Guilford, R. B. (1939). Personality factors D, R, T, and A. *Journal of Abnormal and Social Psychology, 34*(1), 21-36. https://doi.org/10.1037/h0056344
 - Guilford, J. P., & Zimmerman, W. S. (1949). *The Guilford-Zimmerman Temperament Survey: Manual*. Beverly Hills, CA: Sheridan Supply.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
