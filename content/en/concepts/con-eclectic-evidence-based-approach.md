@@ -15,11 +15,12 @@ related:
 gaps:
 - "The source is a popular book on understanding mental illness; the specific approach it describes was not checked."
 - "The page treats the phrase as a general description and credits no author."
+- "The closest dictionary term found is prescriptive eclectic psychotherapy in the online APA Dictionary; the exact phrase was not found as a named model."
 ---
 
 # Eclectic Evidence-Based Approach
 
-An eclectic evidence-based approach selects methods from more than one school of therapy and chooses them on the strength of research evidence. It joins two ideas that were once seen as separate: eclecticism, which draws on several traditions, and evidence-based practice, which asks that decisions rest on the best available research as well as on clinical judgment and patient values. The phrase here is used descriptively.
+An eclectic evidence-based approach selects methods from more than one school of therapy and chooses them on the strength of research evidence. It joins two ideas that were once seen as separate: eclecticism, which draws on several traditions, and evidence-based practice, which asks that decisions rest on the best available research as well as on clinical judgment and patient values. The phrase here is used descriptively. The online APA Dictionary of Psychology describes a close idea, prescriptive eclectic psychotherapy, in which methods from different schools are matched to each client using empirically supported guidelines.
 
 ## Origins
 

@@ -23,6 +23,7 @@ related:
 gaps:
 - "The exact scales covered by the source heading were not identified."
 - "No psychometric figures are given."
+- "No published instrument with this English name was found in a search; the heading may be the source book's own label."
 ---
 
 # International Scales for Hypochondria
@@ -31,7 +32,7 @@ The International Scales for Hypochondria is the Arabic title used in a clinical
 
 ## Likely Content
 
-Scales of this kind ask about worry over bodily sensations, fear of disease, conviction that illness is present, and reassurance seeking. One well-known example in the literature is the Whiteley Index, and another related measure is the Illness Attitude Scales, which has its own entry in the Atlas. Which specific scales the source book refers to was not confirmed.
+Scales of this kind ask about worry over bodily sensations, fear of disease, conviction that illness is present, and reassurance seeking. One well-known example in the literature is the Whiteley Index, which Pilowsky derived from his 1967 factor-analytic study of hypochondriacal symptoms (the 1967 paper is listed below), and another related measure is the Illness Attitude Scales, which has its own entry in the Atlas. Which specific scales the source book refers to was not confirmed, and no published test with the English name International Scales for Hypochondria was found.
 
 ## Use
 

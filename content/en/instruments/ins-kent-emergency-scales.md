@@ -9,10 +9,10 @@ en: "Kent Emergency Scales"
 crumb: "Psychology ← Instruments ← Kent Emergency Scales"
 active_end: "مستمر"
 part: "psychology"
-items_count: "Varies; a battery of short scales"
-target_population: "Patients with suspected cognitive impairment, historically in clinical settings"
+items_count: "Short oral scales; item counts of the forms were not confirmed"
+target_population: "Children and adults needing a rapid estimate of intellectual level, historically in clinics, hospitals and military screening"
 reliability: "Not confirmed"
-validity_note: "Historical scales; their current clinical standing was not reviewed"
+validity_note: "Historical scales compared in later studies with the Wechsler-Bellevue and other intelligence tests; findings not reviewed"
 psychometric_standing: "unconfirmed"
 edges: []
 related:
@@ -21,29 +21,31 @@ related:
 - id: "ins-alexander-passalong-test", title: "Alexander Passalong Test", type: "أداة قياس"
 - id: "ins-cube-test", title: "Cube Test", type: "أداة قياس"
 gaps:
-- "It is not confirmed whether the scales are the Kent Emergency Test."
-- "Authorship, date and psychometric data were not verified."
+- "The identification of the source book's heading with Grace Kent's emergency tests is very likely but was not confirmed from the Arabic text."
+- "Item content, number of forms, scoring and psychometric figures were not verified; the monograph was not opened."
 ---
 
 # Kent Emergency Scales
 
-The Kent Emergency Scales is the Arabic heading in a clinical psychology text for a set of brief mental-status and ability scales associated with the name Kent. A historical brief intelligence test known as the Kent Egy Test, or Kent Emergency Test, is described in older psychological testing literature and may be what is meant, but this was not confirmed. The entry is therefore limited.
+The Kent Emergency Scales is the Arabic heading in a clinical psychology text for the brief oral intelligence tests devised by the American clinical psychologist Grace Helen Kent (1875-1973). Kent published an *Oral Test for Emergency Use in Clinics* in 1932 as a Mental Measurement Monograph, and later research refers to these instruments as the Kent Emergency Test or Kent Emergency Scale. The scales were meant to give a quick estimate of intellectual level when a full test such as the Stanford-Binet could not be given.
 
-## Possible Identity
+## Origin
 
-Older textbooks mention a short oral test of mental functioning by Grace Kent, intended for rapid screening, with items about information, arithmetic and memory. Whether the source book's scales are the same as this test was not established.
+Kent worked in psychiatric hospitals and is best known for the Kent-Rosanoff word association test. Her 1932 monograph, published in Baltimore by Williams & Wilkins (Serial No. 9, 50 pages), was reviewed in the *Journal of Mental Science* the same year. Revised forms followed in the 1940s, and studies of the period compared the revised Kent emergency tests with longer intelligence tests.
 
-## Use
+## Structure
 
-Brief screening batteries of this sort were used where lengthy testing was impractical. Modern practice uses other short screening tools with better-documented norms.
+The test is given orally by the examiner, and the person answers short questions without reading or writing, which makes it usable at the bedside or in busy clinics. The exact items, the number of forms and the scoring rules were not confirmed for this entry.
 
-## Notes
+## Use and Evidence
 
-No scoring rules or norms are given, because they could not be confirmed.
+The scales were used for rapid screening in clinics, hospitals and military settings. Robinowitz (1956) compared the performance of hospitalized psychiatric patients on the Kent Emergency Test and the Wechsler-Bellevue Intelligence Scale, and De Castro, Vaughn and Gibson (1969) evaluated the Kent Emergency Scale as a rapid screening test in a paediatric setting. The figures from these studies were not reviewed here. Modern practice uses other brief tools with better-documented norms.
 
 ## Sources
 
+- Kent, G. H. (1932). *Oral test for emergency use in clinics* (Mental Measurement Monograph, Serial No. 9). Baltimore: Williams & Wilkins.
+- Earl, C. J. C. (1932). [Review of *Oral test for emergency use in clinics*, by G. Kent]. *Journal of Mental Science, 78*(321), 413-415.
+- Robinowitz, R. (1956). Performances of hospitalized psychiatric patients on the Kent Emergency Test and the Wechsler-Bellevue Intelligence Scale. *Journal of Clinical Psychology, 12*, 199-200.
+- De Castro, F. J., Vaughn, K. L., & Gibson, R. M. (1969). A rapid screening psychometric test: Evaluation of the Kent Emergency Scale. *Clinical Pediatrics, 8*, 258-262.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
-- Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): علم النفس العيادي - محمود ياسين, p. 705.
