@@ -25,7 +25,7 @@ A psychiatrist is a physician who specialises in the diagnosis, treatment and pr
 
 ## Training
 
-A psychiatrist first completes medical school and then a specialist residency, usually of four to five years, in which they work with patients of all ages in hospital and outpatient settings and learn psychopharmacology, psychotherapy, neurology and legal and ethical aspects of psychiatry. Further training leads to subspecialties such as child and adolescent psychiatry, geriatric psychiatry, forensic psychiatry, addiction psychiatry and consultation-liaison psychiatry. Licensing and board certification are required in many countries.
+A psychiatrist first completes medical school and then a specialist residency, usually of about four years in the United States (five in Canada, and longer in some countries), in which they work with patients of all ages in hospital and outpatient settings and learn psychopharmacology, psychotherapy, neurology and legal and ethical aspects of psychiatry. Further training leads to subspecialties such as child and adolescent psychiatry, geriatric psychiatry, forensic psychiatry, addiction psychiatry and consultation-liaison psychiatry. Licensing and board certification are required in many countries.
 
 ## What Psychiatrists Do
 

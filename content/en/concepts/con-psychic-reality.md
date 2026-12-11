@@ -16,6 +16,7 @@ related:
 - id: "con-intrapsychic-conflict", title: "Intrapsychic Conflict", type: "مفهوم"
 - id: "con-dream-material", title: "Dream Material", type: "مفهوم"
 gaps:
+- "Which edition of The Interpretation of Dreams first carried the passage on psychical reality was not confirmed."
 - "Psychoanalytic schools use the term with different emphases, and the entry follows the classical Freudian use."
 ---
 
@@ -25,7 +26,7 @@ Psychic reality is a psychoanalytic term for the reality of the inner world of w
 
 ## Origins
 
-Sigmund Freud used the term in The Interpretation of Dreams in 1900, where he wrote that psychical reality is a particular form of existence not to be confused with material reality. It took on greater significance after his abandonment, in the 1890s, of the view that neuroses always came from real childhood seduction. He came to see that patients' accounts of early events might reflect fantasies as much as memories, and that the fantasies themselves had pathogenic power. This shift is often seen as a turning point toward the psychoanalytic study of fantasy.
+Sigmund Freud used the term in The Interpretation of Dreams (first published in 1899-1900), where he wrote that psychical reality is a particular form of existence not to be confused with material reality. It took on greater significance after his abandonment, in the 1890s, of the view that neuroses always came from real childhood seduction. He came to see that patients' accounts of early events might reflect fantasies as much as memories, and that the fantasies themselves had pathogenic power. This shift is often seen as a turning point toward the psychoanalytic study of fantasy.
 
 ## Core Idea
 

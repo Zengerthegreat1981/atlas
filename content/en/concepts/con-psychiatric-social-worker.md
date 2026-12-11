@@ -24,7 +24,7 @@ A psychiatric social worker is a social worker who specialises in helping people
 
 ## Origins
 
-The profession grew in the early twentieth century in the United States, as hospitals recognised that patients needed help with life outside the institution. Social workers first took part in psychiatric clinics and in the mental hygiene movement and were trained in programs that combined social casework with psychiatric knowledge. In the 1910s, writers such as Mary Jarrett described how social work could be informed by psychiatry, and special training courses were established. Other countries adopted the role in later decades, often within community mental health teams.
+The profession grew in the early twentieth century in the United States, as hospitals recognised that patients needed help with life outside the institution. Social workers first took part in psychiatric clinics and in the mental hygiene movement and were trained in programs that combined social casework with psychiatric knowledge. Around 1919, writers such as Mary Jarrett described how social work could be informed by psychiatry, and special training courses were established. Other countries adopted the role in later decades, often within community mental health teams.
 
 ## Typical Functions
 
@@ -40,6 +40,6 @@ Training generally requires a degree in social work with supervised placement in
 
 ## Sources
 
-- Jarrett, M. C. (1918). The psychiatric thread running through all social case work. Proceedings of the National Conference of Social Work.
+- Jarrett, M. C. (1919). The psychiatric thread running through all social case work. Proceedings of the National Conference of Social Work, 46, 587-593.
 - Shorter, E. (1997). A History of Psychiatry: From the Era of the Asylum to the Age of Prozac. Wiley.
 - Term source in the Atlas book collection: قاموس مصطلحات علم النفس, p. 130.
