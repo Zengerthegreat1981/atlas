@@ -1,0 +1,36 @@
+sch-multitheoretical-psychotherapy-framework: written [sk.sagepub.com SAGE entry; websearch Brooks-Harris] | badged: publisher/imprint and date inconsistent across records
+sch-murray-need-theory-of-stress: written [ebsco.com Murray personology; websearch TAT/Murray] | badged: Morgan & Murray 1935 journal citation pages from memory; 'stress' framing from Arabic source
+sch-music-thanatology: written [chaliceofrepose.org/?p=1331] | badged: founding year and claims rest on the project's own pages; Transitus date 2000 vs 2001
+sch-naturwissenschaftliche-psychologie: written [marxists.org Politzer intro] | badged: exact Arabic source mapping; Dilthey 1894 and Wundt 1874/1879 dates from memory
+sch-neopsychoanalytic-approach: written [sk.sagepub.com neofreudian entry] | badged: book citations (1937,1953,1941) from memory; SAGE excerpt truncated
+sch-neurobiological-approach: written [simplypsychology.org/biological-psychology.html] | confirmed (textbook citations Pinel, Kandel, Polderman from memory but standard)
+sch-non-restraint-movement: written [english-heritage.org.uk Conolly page; websearch Lincoln/Hanwell] | badged: Suzuki 1995 page range, 1847 book edition date, priority dispute
+sch-objective-psychology: written [encyclopedia.com Bekhterev] | badged: Bekhterev 1907-10 publication details and English 1933 title from encyclopedia.com; Zuhran sense of term unchecked
+sch-organic-psychology: written [websearch only; no result page opened for school itself] | badged: no established English school found; DSM 1994 note from search snippet
+sch-pavlovs-types-of-nervous-system: written [en.wikipedia.org/wiki/Pavlov's_typology; PMC blocked] | badged: temperament mapping from search snippets; Strelau 1997 citation unspecified
+sch-person-centered-approach: written [simplypsychology.org/client-centred-therapy.html] | confirmed (1957 journal pages from memory but standard)
+sch-organodynamism: written [en.wikipedia.org/wiki/Henri_Ey] | badged: Ey/Rouart publisher and 1978 English translation publisher; Mizuno 2020 abstract only
+sch-premacks-theory: written [simplypsychology.org/premacks-principle.html] | confirmed (page ranges of citations from memory)
+sch-pertinence-model-attention: written [simplypsychology.org/attention-models] | badged: Norman 1968 attribution/citation not confirmed (page only cites Norman 1969)
+sch-phenomenological-psychology: written [en.wikipedia.org Descriptive_phenomenological_method_in_psychology] | confirmed (Giorgi publisher details from memory)
+sch-physiological-psychology: written [psychclassics.yorku.ca/Wundt/Physio/intro.htm] | confirmed (Titchener publisher from memory)
+sch-psychophysiological-reactivity-model: written [psychclassics not relevant; pages blocked 403/redirect] | badged: no opened source; Obrist 1981 attribution from search snippets; start year approximate
+sch-reactology: written [en.wikipedia.org/wiki/Konstantin_Kornilov] | confirmed (Russian bibliographic details of 1929 textbook imprint from memory)
+sch-restraint-theory: written [tutor2u.net/psychology/topics/boundary-model] | badged: 1975 Herman & Mack page numbers and Arabic source's intended sense (could be other restraint theory)
+sch-revised-structure-of-intellect-model: written [en.wikipedia.org/wiki/J._P._Guilford] | badged: 1988 revision paper not opened; category counts inconsistent across sources
+sch-scientist-practitioner-model: written [en.wikipedia.org Scientist-practitioner_model] | confirmed (page ranges of Baker&Benjamin/Albee from memory)
+sch-self-control-model-of-depression: written [en.wikipedia.org/wiki/Self-control_therapy] | confirmed (Kanfer chapter details from memory)
+sch-self-empowerment-approach: written [sk.sagepub.com empowerment entry intro] | badged: label not found as a named model; Rappaport/Zimmerman details from search snippets and memory
+sch-self-regulatory-model: written [cancercontrol.cancer.gov illness-representations] | badged: identification of which self-regulatory model the Arabic source means; 1980/2003 citation details partly from memory
+sch-social-cognitive-approach: written [en.wikipedia.org/wiki/Social_cognitive_theory] | confirmed
+sch-statistical-learning-theory: written [en.wikipedia.org/wiki/William_Kaye_Estes] | confirmed (Atkinson & Estes year 1962 vs 1963 handbook; Arabic source sense assumed)
+sch-somatic-weakness-theory: written [en.wikipedia.org/wiki/Alfred_Adler] | badged: no named theory found; mapped to Adler organ inferiority; 1907/1917 monograph dates unconfirmed
+sch-stimulus-response-psychology: written [en.wikipedia.org/wiki/Behaviorism (partial)] | badged: Hull 1943 and start/end years approximate; 'neobehaviorism' period from search snippet
+sch-synaptic-theory-of-learning: written [en.wikipedia.org/wiki/Hebbian_theory] | badged: mapping of the Arabic dictionary term to Hebb is an interpretation; Kandel 2001 citation from memory
+sch-systematic-counseling-model: written [websearch only; no result page opened for the specific term] | badged: term identity/author unconfirmed; related models only
+sch-therapeutic-self-help-movements: written [origins.osu.edu brief-history-alcoholics-anonymous] | confirmed
+sch-thorne-model: written [sk.sagepub.com integrative-approaches-overview; did not mention Thorne] | badged: model details, Thorne works, dates unconfirmed
+sch-topological-psychology: written [en.wikipedia.org/wiki/Kurt_Lewin] | confirmed (translator names and publishers from memory; end year approximate)
+sch-unifactor-theory-intelligence: written [en.wikipedia.org/wiki/Two-factor_theory_of_intelligence] | badged: 'unifactor' label not found as named theory; citation details of 1904/1927/1916 partly from memory
+sch-zuckerman-sensation-seeking-theory: written [en.wikipedia.org/wiki/Marvin_Zuckerman] | confirmed (1964 article journal pages from memory)
+sch-unitary-drive-theory-of-aggression: written [simplypsychology.org/frustration-aggression.html] | badged: label/attribution to Dollard et al. is an interpretation; Miller/Berkowitz page numbers from memory

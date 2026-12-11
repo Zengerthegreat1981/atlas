@@ -1,0 +1,4 @@
+syn-hyperactive-child-syndrome: written [https://www.iccpp.org/wp-content/uploads/2021/05/Cambridge-Dictionary.pdf#page=258] | badged: supplementary references not opened
+syn-hypoacusia: written [https://www.ncbi.nlm.nih.gov/medgen/235586] | badged: supplementary reference not opened
+syn-lalopathy: written [https://ubwp.buffalo.edu/history-of-cds/dictionary/] | badged: historical terminology and bibliography beyond the opened source
+syn-lethomania: written [https://upload.wikimedia.org/wikipedia/commons/4/4f/A_dictionary_of_psychological_medicine_%28electronic_resource%29_%2C_giving_the_definition%2C_etymology_and_synonyms_of_the_terms_used_in_medical_psychology_with_the_symptoms%2C_treatment_%28IA_b20413397_002%29.pdf#page=114] | badged: historical terminology and current classification link unconfirmed

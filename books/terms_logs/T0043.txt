@@ -1,0 +1,50 @@
+stu-hartshorne-may-studies-in-deceit: written [web search and opened source recorded during task] | badged: none
+stu-hawkins-calibration-of-levels-of-human-consciousness: written [web search and opened source recorded during task] | badged: none
+stu-hiroto-learned-helplessness-experiment: written [web search and opened source recorded during task] | badged: none
+stu-hodges-and-tizard-study: written [web search and opened source recorded during task] | badged: none
+stu-hopelessness-and-suicidal-behavior: written [web search and opened source recorded during task] | badged: none
+stu-ideational-components-of-anxiety-neurosis: written [web search and opened source recorded during task] | badged: none
+stu-immaculate-heart-group-encounter-project: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-international-resilience-project: written [web search and opened source recorded during task] | badged: none
+stu-macarthur-study-of-successful-aging: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-marital-satisfaction-psychological-health-study: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-recovered-memory-project: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-role-of-fantasies-in-psychotherapy-and-psychopathology: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-self-esteem-aggressive-behavior-riyadh-intermediate: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-stratford-shyness-project: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-tastevins-illusion: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+stu-thinking-and-depression: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-acquired-aphasia-with-epilepsy: written [web search and opened source recorded during task] | badged: none
+syn-acute-confusional-state: written [web search and opened source recorded during task] | badged: none
+syn-affective-indifference: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-agitation: written [web search and opened source recorded during task] | badged: none
+syn-athetosis: written [web search and opened source recorded during task] | badged: none
+syn-bed-wetting: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-caffeine-withdrawal: written [web search and opened source recorded during task] | badged: none
+syn-cannabis-withdrawal: written [web search and opened source recorded during task] | badged: none
+syn-chloropsia: written [web search and opened source recorded during task] | badged: none
+syn-circumscribed-amnesia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-clozapine-gastrointestinal-hypomotility: written [web search and opened source recorded during task] | badged: none
+syn-color-agnosia: written [web search and opened source recorded during task] | badged: none
+syn-color-anomia: written [web search and opened source recorded during task] | badged: none
+syn-coma: written [web search and opened source recorded during task] | badged: none
+syn-combat-exhaustion: written [web search and opened source recorded during task] | badged: none
+syn-compulsive-fetishism: written [web search and opened source recorded during task] | badged: none
+syn-confusion: written [web search and opened source recorded during task] | badged: none
+syn-conversion-reaction: written [web search and opened source recorded during task] | badged: none
+syn-delusional-parasitosis: written [web search and opened source recorded during task] | badged: none
+syn-delusions-of-grandiosity: written [web search and opened source recorded during task] | badged: none
+syn-delusions-of-infidelity: written [web search and opened source recorded during task] | badged: none
+syn-delusions-of-love: written [web search and opened source recorded during task] | badged: none
+syn-delusions-of-poisoning: written [web search and opened source recorded during task] | badged: none
+syn-dementia-behavioral-psychological-symptoms: written [web search and opened source recorded during task] | badged: none
+syn-depressive-syndrome: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-echoism: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-emotional-hebetude: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-emotional-incest-syndrome: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-erythropsia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-expressive-aphasia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-facial-agnosia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-failure-syndrome: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-food-neophobia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete
+syn-global-amnesia: written [web search and opened source recorded during task] | badged: exact primary bibliographic or terminology confirmation incomplete

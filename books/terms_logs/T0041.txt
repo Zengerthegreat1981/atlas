@@ -1,0 +1,50 @@
+sch-behaviouristic-psychology: written [https://psychclassics.yorku.ca/Watson/commentary.htm] | badged: none
+sch-biophysiological-theory: written [https://pressbooks.pub/psychopathology/?p=53 (403)] | badged: school label and scope not confirmed in an opened source
+sch-biotypology: written [https://www.simplypsychology.org/sheldon-constitutional-theory-somatotyping.html https://en.wikipedia.org/wiki/Nicola_Pende] | badged: Pende's biotypology content not confirmed
+sch-carkhuff-model-of-helping: written [https://currentnursing.com/nursing_theory/helping_human_relationships_theory.html] | badged: none
+sch-child-psychiatry: written [https://en.wikipedia.org/wiki/Leo_Kanner] | badged: publisher and page range of cited works come from standard citation, not an opened source
+sch-clinical-science-model: written [https://en.wikipedia.org/wiki/Scientist%E2%80%93practitioner_model] | badged: 1990s clinical science model details not confirmed in an opened source
+sch-cognitive-approach-to-intelligence: written [https://en.wikipedia.org/wiki/Triarchic_theory_of_intelligence] | badged: Hunt et al. chapter citation details from memory/search snippet
+sch-cognitive-simulation-theory: written [https://en.wikipedia.org/wiki/Allen_Newell] | badged: none
+sch-common-factors-integration: written [https://en.wikipedia.org/wiki/Common_factors_theory] | badged: journal page ranges and publishers from standard citation
+sch-comprehensive-system-rorschach: written [https://en.wikipedia.org/wiki/Rorschach_Performance_Assessment_System] | badged: 1974 date confirmed only from search snippets, not opened page
+sch-concrete-psychology: written [https://en.wikipedia.org/wiki/Georges_Politzer] | badged: none
+sch-darwinism: written [https://en.wikipedia.org/wiki/The_Expression_of_the_Emotions_in_Man_and_Animals] | badged: none
+sch-dimensions-of-learning: written [https://ascd.org/books/dimensions-of-learning-teachers-manual-2nd-edition] | badged: year and full author names rely on catalogue snippets
+sch-displacement-interference-theory: written [https://en.wikipedia.org/wiki/Interference_theory] | badged: displacement component not confirmed; page ranges from standard citation
+sch-double-aspect-theory: written [https://en.wikipedia.org/wiki/Double-aspect_theory] | badged: none
+sch-duplicity-theory: written [https://www.cambridge.org/core/books/duplicity-theory-of-vision/introduction/362C9D5A0AED6B3529AE64DEC9016251] | badged: none
+sch-dynamic-culturalism: written [https://en.wikipedia.org/wiki/Neo-Freudianism] | badged: term identification with neo-Freudian culturalism is inferred
+sch-dynamic-psychology: written [https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/woodworth-robert-s] | badged: none
+sch-dynamic-structuralism: written [https://psychclassics.yorku.ca/Titchener/structuralism.htm] | badged: term meaning in source book not confirmed
+sch-eclectic-psychology: written [https://en.wikipedia.org/wiki/Eclectic_psychotherapy] | badged: none
+sch-economic-psychology: written [https://en.wikipedia.org/wiki/George_Katona] | badged: Tarde as originator of the term not confirmed in a primary source
+sch-erlebnispsychologie: written [https://plato.stanford.edu/entries/dilthey/] | badged: school label not confirmed
+sch-fat-cell-theory: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3209643] | badged: exact meaning of 'fat cell theory' in source book not confirmed
+sch-formal-discipline-doctrine: written [https://en.wikipedia.org/wiki/Transfer_of_learning] | badged: start and end years are approximate
+sch-freudian-psychology: written [https://www.simplypsychology.org/psyche.html] | badged: none
+sch-functional-model-brain-function: written [https://en.wikipedia.org/wiki/Alexander_Luria] | badged: identification of source book term with Luria's model
+sch-functionalism-in-family-therapy: written [https://www.simplypsychology.org/functional-family-therapy.html] | badged: match between source term and FFT not confirmed
+sch-generalization-theory-of-transfer: written [https://mirjamglessmer.com/2016/12/27/refraction-of-light-in-water-looking-at-a-couple-of-examples/] | badged: Judd 1908 title and Barnett and Ceci details from standard citation, only secondary summary opened
+sch-hierarchical-teaching-model: written [https://en.wikipedia.org/wiki/Conditions_of_Learning] | badged: identification with Gagne's hierarchy not confirmed
+sch-hormic-psychology: written [https://en.wikipedia.org/wiki/William_McDougall_(psychologist)] | badged: none
+sch-hormic-theory: written [https://en.wikipedia.org/wiki/William_McDougall_(psychologist)] | badged: none
+sch-humanism: written [https://en.wikipedia.org/wiki/Humanistic_psychology] | badged: start year 1500 approximate for philosophical humanism
+sch-identical-elements-theory: written [https://psychclassics.yorku.ca/Thorndike/Transfer/transfer3.htm] | badged: none
+sch-information-processing-theory: written [https://en.wikipedia.org/wiki/Information_processing_theory] | badged: none
+sch-innatism: written [https://en.wikipedia.org/wiki/Innatism] | badged: start year 1637 chosen as Descartes' Discourse; approximate
+sch-instrumentalism: written [https://plato.stanford.edu/entries/dewey/] | badged: none
+sch-intellectualism: written [https://en.wikipedia.org/wiki/Intellectualism] | badged: start year approximate; psychological sense in source book not confirmed
+sch-intuitionism: written [https://plato.stanford.edu/entries/intuitionism-ethics/] | badged: psychological sense (Bergson) in source book not covered; end year approximate
+sch-lazarus-cognitive-appraisal-theory: written [https://www.ebsco.com/research-starters/psychology/transactional-model-stress-and-coping] | badged: none
+sch-marxist-psychology: written [https://www.marxists.org/archive/leontev/works/1979/vygotsky.htm] | badged: none
+sch-mediation-theory-transfer: written [https://en.wikipedia.org/wiki/Transfer_of_learning] | badged: mediation content from search summaries only; Osgood citation from standard record
+sch-metabolic-rate-theory: written [https://en.wikipedia.org/wiki/Basal_metabolic_rate] | badged: Mayo study and start year from search summary only
+sch-metacultural-psychiatry: written [https://en.wikipedia.org/wiki/Eric_D._Wittkower] | badged: term not found in any source; related field described instead
+sch-metapsychics: written [https://en.wikipedia.org/wiki/Institut_M%C3%A9tapsychique_International] | badged: 1905 coining and Richet dates from search summaries
+sch-micropsychology: written [https://en.wikipedia.org/wiki/Ernst_Kretschmer] | badged: term, authorship, dates and meaning all unconfirmed
+sch-mob-psychology: written [https://en.wikipedia.org/wiki/The_Crowd:_A_Study_of_the_Popular_Mind] | badged: later research on crowd rationality stated from background, not an opened source
+sch-morphopsychology: written [https://en.wikipedia.org/wiki/Physiognomy] | badged: publication details of Corman's book not confirmed
+sch-motivated-mind-theory: written [https://www.cambridge.org/core/product/C96A5B29AF085D79C5D5883AD58488B3] | badged: theory identity, author and dates unconfirmed
+sch-mowrers-learning-theory: written [https://sk.sagepub.com/ency/edvol/embed/trauma/chpt/mowrers-twofactor-theory] | badged: none
+sch-multifactor-theories-of-intelligence: written [https://en.wikipedia.org/wiki/Two-factor_theory_of_intelligence] | badged: Guilford and Cattell details from search summary only; citation details from standard record
