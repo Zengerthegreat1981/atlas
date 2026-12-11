@@ -4,37 +4,35 @@ id: "SYN-0216"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Delusions of Grandiosity"
 en: "Delusions of Grandiosity"
 crumb: "Psychiatry ← Syndromes ← Delusions of Grandiosity"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "Only one clinical manual page was opened; the context of the term in the source book (p. 10) was not available."
+  - "Grandiose delusions also occur in mania and schizophrenia; this page does not cover those settings from an opened source."
 ---
 
 # Delusions of Grandiosity
 
-Delusions of Grandiosity is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Delusions of grandiosity are firmly held false beliefs of having exceptional talent, power, knowledge, or importance. In the MSD Manual's account of delusional disorder, the grandiose type is described as a belief in having great talent or having made an important discovery. This page is a reference entry, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Delusions of Grandiosity must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The MSD Manual lists the grandiose type alongside erotomanic, jealous, persecutory, and somatic types of delusional disorder. It defines delusional disorder as firmly held false beliefs lasting at least one month without other psychotic symptoms, diagnosed by psychiatric assessment. A grandiose delusion can also be a symptom within other psychotic or mood conditions, which this page has not checked against an opened source.
 
-## Assessment context
+## Assessment and care
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
-
-## Classification and change
-
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The manual advises building an effective clinician-patient relationship and managing complications, notes that poor insight is a major obstacle, and says antipsychotics sometimes relieve symptoms although evidence for any specific drug is limited. Hospitalization may be needed if the person is assessed as dangerous.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Sudden changes in consciousness, behaviour, or safety warrant prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Keshavan MS. Delusional Disorder. *MSD Manual Professional Edition*. Reviewed July 2025. https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/delusional-disorder
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 10.
 

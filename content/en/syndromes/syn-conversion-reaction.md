@@ -4,37 +4,39 @@ id: "SYN-0214"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Conversion Reaction"
 en: "Conversion Reaction"
 crumb: "Psychiatry ← Syndromes ← Conversion Reaction"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "The sense used in the source book (p. 566) is assumed to be the historical DSM label for conversion disorder; this was not confirmed."
+  - "Current DSM-5 and ICD-11 wording was not checked on an opened page."
 ---
 
 # Conversion Reaction
 
-Conversion Reaction is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Conversion reaction is an older name for what later classifications called conversion disorder: a condition in which symptoms affecting the senses or voluntary movement suggest a neurological or medical illness, yet no medical cause fully explains them and they appear linked to psychological conflict or stress. It is a historical label and not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Conversion Reaction must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+According to an encyclopedia entry on conversion disorder, the picture is one of symptoms that look neurological, such as loss of use of a limb, numbness or lost sensation, loss of voice, visual symptoms, psychogenic movement disorders, or seizure-like episodes that are hard to tell apart from epileptic seizures. The older DSM-IV-TR grouped these presentations as motor, sensory, seizure, and mixed types.
 
-## Assessment context
+## Terminology history
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The same entry traces the idea to nineteenth-century work on hysteria by Charcot and Breuer, with Pierre Janet linking it to psychological trauma and dissociation. It also notes that study of combat neurosis in the two World Wars connected the symptoms of shell-shocked soldiers to those of hysteria. The label changed across manuals: "conversion reaction" in the first DSM (1952), "hysterical neurosis (conversion type)" in DSM-II (1968), and "conversion disorder" from DSM-III (1980). ICD-10 uses "dissociative (conversion) disorder."
 
-## Classification and change
+## Assessment and care
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Because the symptoms mimic medical illness, assessment centres on excluding neurological and other medical causes. The encyclopedia entry reports that no drug treats the condition directly, though medication may address accompanying anxiety or depression, and that psychotherapy is the main approach, with relaxation, hypnosis, and biofeedback described as complementary. Current classifications use newer terminology that this page has not checked.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Sudden changes in consciousness, movement, sensation, or behaviour warrant prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Encyclopedia.com. "Conversion Disorder." https://www.encyclopedia.com/medicine/diseases-and-conditions/pathology/conversion-disorder
 - Atlas source term: *الإرشاد النفسي عبر مراحل العمر*, p. 566.
 

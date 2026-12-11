@@ -10,32 +10,30 @@ en: "Emotional Hebetude"
 crumb: "Psychiatry ← Syndromes ← Emotional Hebetude"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "'Emotional hebetude' as a two-word phrase is not a standard English term; no source opened uses it, and its meaning in the source book (p. 128) is unconfirmed."
+  - "The English equivalence between hebetude and blunted affect is an inference; the sources opened treat them separately."
 ---
 
 # Emotional Hebetude
 
-Emotional Hebetude is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+"Emotional hebetude" is not a standard English clinical term, and its exact meaning in the source book is unconfirmed. The component word "hebetude" is an established term in French medical vocabulary for a state of dulled mental functioning, and the nearest English-language descriptions of dulled emotion are blunted or flat affect. This page is a reference entry, not a diagnosis for any individual.
 
-## Meaning and scope
+## Hebetude
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Emotional Hebetude must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+The terminology database of the Office québécois de la langue française (Grand dictionnaire terminologique) gives, from the Académie nationale de médecine (France, 2016), a definition of hébétude as a state in which mental functions such as attention, thinking, and memory are dulled while the senses still work, often regarded as the first degree of stupor. It lists "hebetude" as the English equivalent. This definition concerns cognition broadly rather than emotion alone.
 
-## Assessment context
+## Related English terms
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
-
-## Classification and change
-
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+An encyclopedia article on reduced affect display describes constricted, blunted, and flat affect as points along a scale of reduced emotional expression, with flat affect meaning almost no observable expression and the difference between flat and blunted being one of degree. It lists associated conditions including schizophrenia, depression, post-traumatic stress disorder, autism, and effects of some antipsychotics and antidepressants, and says reduced affect differs from apathy and anhedonia, which concern a lack of emotional sensation rather than expression. As a general encyclopedia article, this is a weaker source than a psychiatric dictionary.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. Marked emotional withdrawal, or a sudden change in alertness or behaviour, warrants prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Office québécois de la langue française. Hébétude. Grand dictionnaire terminologique (definition from Académie nationale de médecine, 2016). https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26554077/hebetude
+- Wikipedia. Reduced affect display. https://en.wikipedia.org/wiki/Flat_affect
 - Atlas source term: *الدليل المختصر فى الاضطرابات السيكوسوماتية_دون ا*, p. 128.
 

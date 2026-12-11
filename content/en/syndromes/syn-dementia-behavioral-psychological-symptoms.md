@@ -4,37 +4,39 @@ id: "SYN-0220"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Behavioral and Psychological Symptoms of Dementia"
 en: "Behavioral and Psychological Symptoms of Dementia"
 crumb: "Psychiatry ← Syndromes ← Behavioral and Psychological Symptoms of Dementia"
 edges: []
 related: []
-gaps: []
+gaps:
+  - "Only the first 100,000 characters of the review were read; the 1996 consensus paper itself was not opened."
+  - "The context of the term in the source book (p. 663) was not available."
 ---
 
 # Behavioral and Psychological Symptoms of Dementia
 
-Behavioral and Psychological Symptoms of Dementia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Behavioral and psychological symptoms of dementia (BPSD), also called neuropsychiatric symptoms, are a heterogeneous group of non-cognitive symptoms and behaviours occurring in people with dementia. BPSD is a descriptive umbrella, not a diagnosis for any individual.
 
 ## Meaning and scope
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Behavioral and Psychological Symptoms of Dementia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+A 2012 review (Cerejeira and colleagues) reports that the International Psychogeriatric Association adopted the term in 1996, and that "neuropsychiatric symptoms" is the term used in the United States. BPSD are not part of the core diagnostic criteria for dementia in DSM-IV-TR or ICD-10. The symptoms include agitation, aberrant motor behaviour, anxiety, elation, irritability, depression, apathy, disinhibition, delusions, hallucinations, and sleep or appetite changes. They often co-occur and can be grouped into sub-syndromes such as psychosis, mood, and agitation or aggression.
 
-## Assessment context
+## Frequency
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The review states that up to 90 percent of people with dementia experience BPSD over the course of illness, with community rates of 56 to 98 percent and hospital or long-term care rates of 91 to 96 percent. The most common symptoms are apathy, depression, irritability, agitation, and anxiety, and about half of patients have at least four symptoms at once.
 
-## Classification and change
+## Management
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The review recommends non-pharmacological interventions as first line, such as reminiscence, validation, sensory approaches, behaviour management, and exercise, while noting that the evidence for them is inconsistent. Medication should be the least harmful option for the shortest time. It reports that antipsychotics help some symptoms but carry serious risks including stroke and increased mortality, that cholinesterase inhibitors have a modest effect, and that SSRIs are effective for depression.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+This is educational material, not medical advice. A sudden change in a person with dementia can signal delirium or another medical problem and warrants prompt professional assessment. The page does not assume that a label fully explains a person’s experience.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Cerejeira J, Lagarto L, Mukaetova-Ladinska EB. Behavioral and psychological symptoms of dementia. *Frontiers in Neurology*. 2012;3:73. https://pmc.ncbi.nlm.nih.gov/articles/PMC3345875
 - Atlas source term: *المرشد العلاجي في الطب النفسي*, p. 663.
 
