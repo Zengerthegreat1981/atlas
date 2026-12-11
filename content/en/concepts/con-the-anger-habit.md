@@ -17,7 +17,7 @@ related:
 gaps:
 - "The source is a parenting book, and its specific recommendations were not reviewed here"
 - "the page describes the general idea of anger as a learned habit."
-- "Bibliographic details of the book were not confirmed."
+- "The book was identified through publisher listings as The Anger Habit in Parenting by Carl Semmelroth (Sourcebooks, 2005); the Novaco and Kazdin entries and the Arabic edition page were not checked."
 ---
 
 # The Anger Habit
@@ -44,5 +44,5 @@ Viewing anger only as a habit may underplay other causes, such as stress, depres
 
 - Novaco, R. W. (1975). Anger Control: The Development and Evaluation of an Experimental Treatment. Lexington Books.
 - Kazdin, A. E. (2005). Parent Management Training: Treatment for Oppositional, Aggressive, and Antisocial Behavior in Children and Adolescents. Oxford University Press.
-- Semmelroth, C. The Anger Habit (parenting book; full bibliographic details not confirmed).
+- Semmelroth, C. (2005). The Anger Habit in Parenting: A New Approach to Understanding and Resolving Family Conflict. Sourcebooks.
 - Term source in the Atlas book collection: عادة الغضب في تربية الأولاد د. كارل سيميلروث, p. 13.

@@ -16,7 +16,7 @@ related:
 - id: "dis-complex-phobia", title: "Complex Phobia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-pantophobia", title: "Pantophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The article's findings were summarized from memory and are not confirmed."
+- "The BMJ study (Phillips et al., 2001) was confirmed through its open full text, including the fourth-day peak in cardiac deaths and the similar sound of four and death in Mandarin, Cantonese and Japanese; critiques of the finding exist. The Korean and Vietnamese details, the DSM-5-TR text and the Arabic book page were not checked."
 - "Local variation in the number's avoidance was not documented."
 ---
 

@@ -17,7 +17,7 @@ related:
 gaps:
 - "The classification used in the source book was not identified"
 - "the page describes well-known typologies of thinking styles and does not claim they are the source's scheme."
-- "Typologies in this area are numerous and not interchangeable."
+- "Typologies in this area are numerous and not interchangeable. The Pashler et al. review in Psychological Science in the Public Interest 9(3), 105-119 and its finding of inadequate evidence for matching instruction to learning styles were confirmed through Wikipedia; the Guilford and Sternberg entries and the Arabic textbook page were not checked."
 ---
 
 # Thinker Types

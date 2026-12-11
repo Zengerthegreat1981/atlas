@@ -15,7 +15,7 @@ related:
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 gaps:
 - "The term is a rare coinage in a dictionary of psychology and is not standard in English"
-- "it appears to be a synonym for telepathy, but this was not confirmed."
+- "it appears to be a synonym for telepathy, but this was not confirmed. The 1882 coinage of telepathy by Myers and the mainstream sceptical view were confirmed through Wikipedia; the Sources entries and the Arabic dictionary page were not checked against the texts."
 - "The status of the evidence is summarised in general terms only."
 ---
 

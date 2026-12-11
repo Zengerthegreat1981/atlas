@@ -14,7 +14,7 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Wikipedia (Secret Committee) confirmed the 1912 formation, the original members, Eitingon joining in 1919, the intaglio rings and the strain around Rank and Ferenczi; the Grosskurth (1991) record was confirmed through library listings, while the Gay and Jones entries and the Arabic dictionary page were not checked against the texts."
 - "The Arabic title in the source is simply the Committee; the page uses the usual historical name of the group, and membership details are given only in general terms."
 ---
 

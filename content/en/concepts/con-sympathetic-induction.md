@@ -15,7 +15,7 @@ related:
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 - id: "con-fear", title: "Fear", type: "مفهوم"
 gaps:
-- "The term is believed to be associated with William McDougall's work on instincts and emotions, but the attribution was not checked."
+- "The term is believed to be associated with William McDougall's work on instincts and emotions, and a 1908 review and McDougall's later preface confirm that he used the phrase sympathetic induction; the Arabic source-book entry was not checked."
 - "Modern research uses the words emotional contagion and empathy for related ideas."
 ---
 

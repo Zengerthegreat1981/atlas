@@ -17,7 +17,7 @@ related:
 - id: "dis-phobic-anxiety-disorder-of-childhood", title: "Phobic Anxiety Disorder of Childhood", type: "اضطراب/حالة إكلينيكية"
 gaps:
 - "The Greek-derived name brontophobia was not traced to its first use."
-- "The reference book edition details were not confirmed."
+- "Kaplan and Sadock (2017), the APA Dictionary entry (2015), and the Arabic source collection file were not verified against full text."
 ---
 
 # Thunder Phobia

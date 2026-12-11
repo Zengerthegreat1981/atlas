@@ -15,7 +15,7 @@ related:
 - id: "con-hedonic-pleasure", title: "Hedonic Pleasure", type: "مفهوم"
 - id: "con-positive-institutions", title: "Positive Institutions", type: "مفهوم"
 gaps:
-- "The three-lives framework is summarised from general knowledge of positive psychology, and later versions add further components."
+- "Wikipedia (Positive psychology) confirmed the pleasant, engaged and meaningful lives in Authentic Happiness (2002), the link of engagement to flow, and the later PERMA model in Flourish (2011); the Sources entries were not checked against the texts."
 - "The source is a set of lecture materials whose exact wording was not checked."
 ---
 

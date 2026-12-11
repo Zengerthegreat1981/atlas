@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Time-Binding"
 edges: []
 related: []
 gaps:
-- "The page credits the term to Alfred Korzybski from general knowledge; the original wording and its later reception were not checked against the primary text."
-- "Links to modern psychology are described only in general terms."
+- "Korzybski's concept and 1921/1933 publications were confirmed, though his later reception and links to modern psychology are summarized only in outline."
+- "No entry for time-binding was found on the online APA Dictionary of Psychology (the 2015 print edition was not checked), and the Arabic source book (p. 242) was not checked."
 ---
 
 # Time-Binding
@@ -38,6 +38,6 @@ General semantics has had limited influence in mainstream academic psychology, a
 ## Sources
 
 - Korzybski, A. (1921). Manhood of Humanity: The Science and Art of Human Engineering. E. P. Dutton.
-- Korzybski, A. (1933). Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics. Institute of General Semantics.
+- Korzybski, A. (1933). Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics. International Non-Aristotelian Library Publishing Company.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 242.

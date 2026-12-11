@@ -15,7 +15,7 @@ related:
 - id: "con-institution", title: "Institution", type: "مفهوم"
 - id: "con-stigma-of-mental-illness", title: "Stigma of Mental Illness", type: "مفهوم"
 gaps:
-- "The sociological definition is attributed to Erving Goffman from general knowledge; the specific features he listed were not checked against the text."
+- "Goffman's definition and Asylums (1961) and Scull (1977) bibliographic details were confirmed from secondary/catalog sources, though the primary texts, APA Dictionary entry (2015), and the Arabic source book (p. 120) were not checked page by page."
 - "The page does not review later historical research on institutional reform."
 ---
 
@@ -42,6 +42,6 @@ Later scholars noted that institutions differ greatly and that few fit the model
 ## Sources
 
 - Goffman, E. (1961). Asylums: Essays on the Social Situation of Mental Patients and Other Inmates. Anchor Books.
-- Scull, A. (1977). Decarceration: Community Treatment and the Deviant. Prentice-Hall.
+- Scull, A. (1977). Decarceration: Community Treatment and the Deviant: A Radical View. Prentice-Hall.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: الطب النفسي - توم بيرنز - توم بيرنز ؛ ترجمة حسين العبري ؛ مراجعة ش (2021), p. 120.

@@ -16,7 +16,7 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-pantophobia", title: "Pantophobia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Reference details were entered from memory and not confirmed."
+- "Hofberg and Brockington (2000) and the 2nd edition details of the New Oxford Textbook of Psychiatry (2009) were confirmed; DSM-5-TR, Kaplan and Sadock (2017), and the Arabic source book (p. 133) were not verified against full text."
 - "Prevalence estimates differ and were not given."
 ---
 
@@ -46,8 +46,8 @@ Descriptions include listening and respectful birth planning, antenatal educatio
 
 ## Sources
 
-- Hofberg, K., & Brockington, I. (2000). Tokophobia: An unreasoning dread of childbirth. British Journal of Psychiatry, 176(1), 83-85.
+- Hofberg, K., & Brockington, I. (2000). Tokophobia: An unreasoning dread of childbirth. A series of 26 cases. British Journal of Psychiatry, 176(1), 83-85.
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
-- Gelder, M. G., Andreasen, N. C., Lopez-Ibor, J. J., & Geddes, J. R. (Eds.). (2012). New Oxford Textbook of Psychiatry (2nd ed.). Oxford University Press.
+- Gelder, M. G., Andreasen, N. C., Lopez-Ibor, J. J., & Geddes, J. R. (Eds.). (2009). New Oxford Textbook of Psychiatry (2nd ed.). Oxford University Press.
 - Term source in the Atlas book collection: فوبيا قراءة في سيكولوجية الخوف, p. 133.

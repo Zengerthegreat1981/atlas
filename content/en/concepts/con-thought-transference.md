@@ -17,7 +17,7 @@ related:
 gaps:
 - "The dictionary of psychoanalysis may cover the term in connection with Freud's interest in telepathy"
 - "the page summarises that background in general terms."
-- "Evidence on telepathy is discussed on the related page."
+- "Evidence on telepathy is discussed on the related page. Wikipedia confirmed thought-transference as the older name for telepathy, coined as such by Myers in 1882 and tied to the Society for Psychical Research; Freud's lecture Traum und Telepathie was confirmed as Imago 8 (1922), while the Standard Edition volume, Phantasms of the Living and the Arabic dictionary page were not checked."
 ---
 
 # Thought Transference

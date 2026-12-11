@@ -16,7 +16,7 @@ related:
 gaps:
 - "The Arabic gloss could refer to several expectancy theories, and the source dictionary entry was not checked"
 - "the page describes the family of theories in general."
-- "Detailed formulas are omitted."
+- "Detailed formulas are omitted. Wikipedia confirmed Vroom's 1964 model of expectancy, instrumentality and valence and the 1932 Tolman book (Century); Rotter's theory, the Vroom book entry and the Arabic page were not confirmed."
 ---
 
 # Theory Of Expectation

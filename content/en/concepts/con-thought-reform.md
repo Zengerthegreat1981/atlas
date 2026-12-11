@@ -17,7 +17,7 @@ related:
 gaps:
 - "The Arabic gloss means intellectual reform, which differs in tone from the usual English meaning of coercive belief change"
 - "the page follows the English literature."
-- "Debate on the term's scope is summarised only briefly."
+- "Debate on the term's scope is summarised only briefly. Lifton's 1961 book (W. W. Norton), its origin in interviews about the Korean War and Chinese indoctrination, and the milieu control, demand for purity, confession and sacred science themes were confirmed through Wikipedia; the Schein and Taylor entries and the Arabic dictionary page were not checked."
 ---
 
 # Thought Reform

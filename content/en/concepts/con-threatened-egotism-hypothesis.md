@@ -15,9 +15,8 @@ related:
 - id: "con-egocentric-bias", title: "Egocentric Bias", type: "مفهوم"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "The hypothesis concerns a specific pathway to aggression and does not explain all violence"
-- "findings are mixed."
-- "Only the main publication is cited for the origin."
+- "The hypothesis concerns a specific pathway to aggression and does not explain all violence; empirical findings are mixed."
+- "The Arabic source book (الذات والعدوان, p. 164) was not checked."
 ---
 
 # Threatened Egotism Hypothesis

@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 gaps:
-- "Early formulations of the construct are cited from general knowledge, and the exact measurement properties of scales were not checked."
+- "Frenkel-Brunswik (1949) and Budner (1962) citations and core definitions were confirmed, while the exact psychometric properties of scales, the APA Dictionary entry (2015), and the Arabic source book (p. 330) were not checked in full text."
 - "Cultural and developmental differences in the trait are not covered."
 ---
 

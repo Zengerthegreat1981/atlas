@@ -12,8 +12,8 @@ edges: []
 related:
 - id: "con-emotional-management", title: "Emotional Management", type: "مفهوم"
 gaps:
-- "The page describes a general approach-avoidance idea; the specific brain-model framing used by the source book was not checked."
-- "No precise origin of the phrase 'toward state' is claimed."
+- "Rock (2009) and Elliot (2008) bibliographic details and workplace 'toward/away state' usage were confirmed from secondary/catalog sources, though the Arabic translation (p. 224) was not checked page by page."
+- "Online APA Dictionary of Psychology has no standalone entry for 'toward state'; no precise origin of the phrase is claimed."
 ---
 
 # Toward State

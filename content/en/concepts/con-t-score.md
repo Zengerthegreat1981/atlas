@@ -15,7 +15,7 @@ related:
 - id: "con-standard-deviation", title: "Standard Deviation", type: "مفهوم"
 - id: "con-norm", title: "Norm", type: "مفهوم"
 gaps:
-- "The reason for the letter T in the name is given differently in some sources, and it was not checked here."
+- "An encyclopedia entry says the T honours three psychologists with surnames beginning with T; which three was not confirmed."
 - "Some tests use different mean and spread for T scores, though the common convention is described."
 ---
 
@@ -25,7 +25,7 @@ A T score is a standardised test score expressed on a scale with a mean of 50 an
 
 ## Origins
 
-The T score is generally credited to William McCall, who proposed it in the early 1920s as a way to put test results on a common scale in educational measurement. The letter is often said to honour the psychologists Edward Thorndike and Lewis Terman, though accounts differ. It built on the earlier idea of the z score, which expresses a score in standard deviation units.
+The T score is generally credited to William McCall, who proposed it in the early 1920s as a way to put test results on a common scale in educational measurement. One encyclopedia entry says the letter honours three psychologists whose surnames began with T, but the names were not confirmed here. It built on the earlier idea of the z score, which expresses a score in standard deviation units.
 
 ## Core Idea
 

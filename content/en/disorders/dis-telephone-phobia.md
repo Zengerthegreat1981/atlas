@@ -18,6 +18,7 @@ related:
 gaps:
 - "The term was not traced to a particular author or study."
 - "Prevalence data were not located."
+- "Wikipedia confirms the description as a type of social phobia or social anxiety with common symptoms and CBT or exposure approaches; the DSM-5-TR and ICD-11 statements and the textbook entries in Sources were not checked against the texts, and the Arabic book page was not examined."
 ---
 
 # Telephone Phobia
