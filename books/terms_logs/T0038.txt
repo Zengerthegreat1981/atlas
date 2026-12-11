@@ -1,0 +1,50 @@
+ins-structured-clinical-interview-for-dsm-iv: written [datashare.nida.nih.gov/instrument/structured-clinical-interview-for-dsm-disorders] | badged: 1996 date from secondary source
+ins-structured-diagnostic-interviews: written [datashare.nida.nih.gov/...structured-clinical-interview-for-dsm-disorders] | badged: category page; DIS example unconfirmed
+ins-structured-interview-for-diagnosis-of-dementia-alzheimer-type: written [cambridge.org/core/product/identifier/S0033291700014811] | badged: none for core claims
+ins-student-adaptation-to-college-questionnaire: written [en.wikipedia.org/wiki/Student_Adaptation_to_College_Questionnaire] | badged: journal page numbers of 1984 and 2012 articles unconfirmed
+ins-survey-of-treatment-attitudes: written [rti.org/publication/predicting-treatment-seeking-behavior-psychometric-properties-brief-self-report-scale] | badged: identity of instrument
+ins-symbol-search: written [millisecond.com/download/library/symbolsearch] | badged: none for core claims
+ins-symonds-picture-story-test: written [en.wikipedia.org/wiki/Percival_Symonds] | badged: publication year; norms
+ins-tachistoscope: written [en.wikipedia.org/wiki/Tachistoscope] | badged: Cattell link
+ins-test-of-early-mathematics-ability: written [proedinc.com/products-10880.html] | badged: item count unconfirmed on opened page
+ins-test-of-early-written-language: written [proedinc.com/products-13710.html] | badged: none
+ins-test-of-mathematical-abilities: written [proedinc.com/products-14210.html] | badged: reliability not found; edition date discrepancy
+ins-test-of-reading-comprehension: written [proedinc.com/products-12830.html] | badged: subtest count; reliability
+ins-test-of-written-expression: written [marketplace.unl.edu/buros/test-reviews/alphabetical-list/test-of-written-expression.html] | badged: age range, items
+ins-test-of-written-language: written [parinc.com/products/TOWL-4] | badged: edition year
+ins-tempau-autobiographical-memory-test: written [loterre.istex.fr/P66/en/page/-KN71C2N1-W] | badged: original paper; scoring
+ins-target-symptoms-rating-scale: written [core.ac.uk/download/211516779.pdf (403, unreadable); pubmed.ncbi.nlm.nih.gov/2684084 via search] | badged: instrument identity
+ins-tension-reduction-quotient: written [pmc.ncbi.nlm.nih.gov/articles/PMC5808609] | badged: identity of instrument
+ins-test-anxiety-scale-for-children: written [andrews.edu PDF (unreadable)] | badged: item count; authorship
+ins-treatment-difficulty-composite: written [elsevier.es Beutler 2016] | badged: instrument identity
+ins-trier-alcoholism-inventory: written [psychologie.uni-heidelberg.de/ae/allg_en/forschun/alkohol/trias.html] | badged: scale names
+ins-true-false-test: written [citl.illinois.edu (via search); open.byu.edu (navigation page only)] | badged: reliability thresholds
+ins-tsedek-test: written [pressto.amu.edu.pl (unreadable PDF)] | badged: identity and details
+ins-unusual-thinking-scale: written [pmc.ncbi.nlm.nih.gov/articles/PMC2632435 (blocked)] | badged: instrument identity
+ins-unusual-uses-test: written [en.wikipedia.org/wiki/Guilford%27s_Alternate_Uses] | badged: origin year
+ins-van-dream-anxiety-scale: written [dovepress.com/the-factor-structure-reliability-and-validity-of-the-chinese-version-o-peer-reviewed-article-NDT] | badged: citation volume discrepancy
+ins-visual-figural-recognition-memory-test: written [pmc.ncbi.nlm.nih.gov/articles/PMC9447442] | badged: instrument identity
+ins-wartegg-drawing-completion-test: written [fernuni-hagen.de Wartegg page] | badged: none
+ins-wechsler-memory-scale-revised: written [pmc.ncbi.nlm.nih.gov/articles/PMC9447442] | badged: manual details
+ins-weigl-color-form-sorting-test: written [cambridge.org McFie & Piercy 1952] | badged: 1927 citation details
+ins-weigl-sorting-test: written [cambridge.org McFie & Piercy 1952] | badged: 1927 citation details
+ins-wepman-auditory-discrimination: written [encyclopedia.com/.../auditory-discrimination-test] | badged: reliability
+ins-who-disability-assessment-schedule: written [who.int WHODAS page] | badged: 2010 paper details
+ins-willoughby-personality-schedule: written [digitalcommons.pcom.edu/scholarly_papers/754] | badged: items; scoring
+ins-verbal-tests: written [encyclopedia.com/medicine/psychology/psychology-and-psychiatry/wechsler-intelligence-test] | badged: none
+ins-village-test: written [ojs.uclouvain.be PDF (unreadable)] | badged: authorship; details
+ins-word-building-test: written [en.wikipedia.org/wiki/Thurstone_Word_Fluency_Test] | badged: instrument identity
+ins-work-environment-scale: written [mindgarden.com/161-work-environment-scale] | badged: reliability from search summary
+ins-youth-attitudes-toward-marriage-scale: written [pmc.ncbi.nlm.nih.gov/articles/PMC3988208] | badged: instrument identity
+ins-zoo-map-test: written [cognitiveatlas.org/task/id/trm_4da89089ce0af] | badged: publisher; reliability
+org-al-anon-and-alateen: written [al-anon.org/for-members/wso/archives/al-anon-timeline/] | badged: none
+org-alleged-lunatics-friends-society: written [en.wikipedia.org/wiki/Alleged_Lunatics%27_Friend_Society] | badged: none
+org-almawaddah-society-for-family-development: written [arabnews.com/node/2482146/...] | badged: founding year; HQ
+org-american-occupational-therapy-association: written [en.wikipedia.org/wiki/American_Occupational_Therapy_Association] | badged: founding date discrepancy
+org-antares-foundation: written [antaresfoundation.org/?p=3140] | badged: founding year
+org-australian-centre-for-addiction-research: written [unsw.edu.au NDARC (via search)] | badged: identity
+org-aware: written [en.wikipedia.org/wiki/Aware_(voluntary_organisation)] | badged: identity of match
+org-british-psychoanalytic-council: written [en.wikipedia.org/wiki/British_Psychoanalytic_Council] | badged: founding date; accreditation
+org-canadian-centre-on-substance-abuse: written [ccsa.ca/en/about-ccsa] | badged: statute details
+org-center-for-comparative-psycholinguistics: written [sites.google.com/ualberta.ca/ccp/labs-and-equipment] | badged: identity; opening year
+org-chemically-dependent-anonymous: written [addictionhelp.com/recovery/chemically-dependent-anonymous/] | badged: founders; Cochrane citation
