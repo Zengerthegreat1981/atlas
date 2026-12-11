@@ -22,7 +22,8 @@ related:
 - id: "ins-hamilton-hdrs", title: "Hamilton Depression Rating Scale (HDRS / HAM-D)", type: "أداة قياس"
 gaps:
 - "The Kuwaiti manual, its sample and its figures were not reviewed."
-- "The edition of the original inventory that was adapted was not confirmed."
+- "The edition of the original inventory that was adapted was not confirmed, and it is not established that the Kuwaiti manual is the same as Abdel-Khalek's 1998 Arabic adaptation."
+- "The age range of the target population was not confirmed."
 ---
 
 # Kuwaiti Version of the Beck Depression Inventory
@@ -35,7 +36,7 @@ The Beck Depression Inventory was first published in the early 1960s and revised
 
 ## Adaptation
 
-Arabic versions have been prepared and studied in several countries, with researchers examining internal consistency, factor structure and comparison with clinical diagnosis. The details of the Kuwaiti manual, including which edition was adapted and the sample used, were not opened.
+Arabic versions have been prepared and studied in several countries. Ahmed Abdel-Khalek (1998) translated the complete revised Beck Depression Inventory into modern standard Arabic, checked it by back-translation, reported a cross-language equivalence of .96 between the Arabic and English forms, and found alpha coefficients of .77, .82, .89 and .67 in undergraduate samples from Egypt, Saudi Arabia, Kuwait and Lebanon; the Kuwaiti sample showed the highest internal consistency. Later work with the BDI-II includes a study of 624 Kuwaiti college students by Al-Turkait and Ohaeri (2010), which found adequate internal consistency and convergent and discriminant validity, a best-fitting bifactor structure supporting use of the total score, and a mean score of 15.5, higher than reported for students elsewhere. The details of the Kuwaiti manual, including which edition was adapted and the sample used, were not opened.
 
 ## Use
 
@@ -44,6 +45,8 @@ The inventory is used for screening and for tracking change in treatment. A high
 ## Sources
 
 - Beck, A. T., Steer, R. A., & Brown, G. K. (1996). *Manual for the Beck Depression Inventory-II*. San Antonio, TX: Psychological Corporation.
+- Abdel-Khalek, A. M. (1998). Internal consistency of an Arabic adaptation of the Beck Depression Inventory in four Arab countries. *Psychological Reports*, 82(1), 264-266. https://doi.org/10.2466/pr0.1998.82.1.264
+- Al-Turkait, F. A., & Ohaeri, J. U. (2010). Dimensional and hierarchical models of depression using the Beck Depression Inventory-II in an Arab college student sample. *BMC Psychiatry*, 10, 60. https://doi.org/10.1186/1471-244X-10-60
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
 - Source book for the term (Arabic-language reference): مقياس بك للاكتئاب ( الصورة الكويتية ), p. 1.
