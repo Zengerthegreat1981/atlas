@@ -4,6 +4,7 @@ id: "SCH-13372"
 type: "مدرسة"
 part: "psychology"
 level: "متوسط"
+quality: "unverified"
 title: "Dynamic Psychology"
 en: "Dynamic Psychology"
 crumb: "Psychology ← Schools ← Dynamic Psychology"
@@ -24,7 +25,7 @@ Dynamic psychology is the name given to psychological approaches that treat moti
 
 ## Origins
 
-Robert S. Woodworth (1869-1962) was a leading functionalist. His book, based on lectures at Columbia University, argued that a mechanism, once aroused, can furnish its own drive and lend drive to connected mechanisms. He criticized both behaviorism and introspectionism and aimed to combine theories of motivation, perception, learning and thinking.
+Robert S. Woodworth (1869-1962) was a leading functionalist. His book, published by Columbia University Press, argued that a mechanism, once aroused, can furnish its own drive and lend drive to connected mechanisms. He criticized both behaviorism and introspectionism and aimed to combine theories of motivation, perception, learning and thinking.
 
 ## Legacy
 

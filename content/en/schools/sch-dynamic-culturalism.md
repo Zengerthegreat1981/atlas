@@ -40,7 +40,7 @@ The exact term "dynamic culturalism" was not found in any source; the page descr
 
 ## Sources
 
-- Thompson, C. (1950). *Psychoanalysis: Evolution and Development*. Hermitage House.
+- Thompson, C. (1950). *Psychoanalysis: Evolution and Development*. (Publisher not confirmed; the opened Wikipedia page lists Thomas Nelson & Sons.)
 - Neo-Freudianism, Wikipedia, https://en.wikipedia.org/wiki/Neo-Freudianism (page opened).
 
 - Source book for this term: المعجم_الموسوعي_للتحليل_النفسي_ج (1), p. 21.
