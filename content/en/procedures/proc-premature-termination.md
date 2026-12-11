@@ -19,7 +19,7 @@ Premature termination is the ending of counseling or therapy before the work has
 
 ## Forms
 
-Syracuse University's counseling guidance describes forced termination as ending before the work of therapy is accomplished, and says this is the most common type for master's trainees whose placements follow the academic term. Client-initiated termination can also be premature, for example when clients feel uncomfortable with the counselor or are not ready to engage.
+Syracuse University's counseling guidance describes forced termination as ending before the work of therapy is accomplished, and says this is the most common type for master's trainees whose placements follow the academic term. Client-initiated termination can also be premature, for example when clients feel uncomfortable with the counselor.
 
 ## Frequency
 

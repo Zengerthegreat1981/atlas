@@ -28,7 +28,7 @@ Structured interviews predict job performance much better than unstructured ones
 
 ## Concepts and History
 
-Key concepts are predictor validity, selection ratio, base rate, false positives and negatives, and banding. The article dates early selection tests to China's civil service examinations in AD 605 and notes the 1971 US case *Griggs v. Duke Power* as shaping how adverse-impact tests are judged.
+Key concepts are predictor validity, selection ratio, base rate, false positives and negatives, and banding. The article says China's civil service examinations in AD 605 may be the first documented modern selection tests and notes the 1971 US case *Griggs v. Duke Power* as shaping how adverse-impact tests are judged.
 
 ## Sources
 
