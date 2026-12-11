@@ -22,7 +22,7 @@ Controlled observation is the systematic observation of behaviour under conditio
 
 ## Core Idea
 
-An encyclopedia entry listed in search results defines analogue behavioural observation as a situation designed, manipulated or constrained by an assessor that elicits a measured behaviour of interest. It notes that naturalistic observation limits the inferences needed about generalisability, but that controlled experimentation often needs analogue designs.
+The *Encyclopedia of Psychological Assessment* defines analogue behavioural observation as a situation designed, manipulated or constrained by an assessor that elicits a measured behaviour of interest, verbal or non-verbal, and places such situations on a continuum from highly contrived to nearly naturalistic. Search results add, from the same entry but not seen on the opened excerpt, that naturalistic observation limits the inferences needed about generalisability, but that controlled experimentation often needs analogue designs.
 
 ## Measurement
 
@@ -31,5 +31,5 @@ Observers apply standardised coding and reliability checks. A primer on observat
 ## Sources
 
 - Girard, J. M., & Cohn, J. F. (2016). A primer on observational measurement. *Assessment,* 23(4), 404-413. https://doi.org/10.1177/1073191116635807 (page opened).
-- Analogue methods. In *Encyclopedia of Psychological Assessment* (SAGE; search result; not opened).
+- Analogue methods. In R. Fernández-Ballesteros (Ed.), *Encyclopedia of Psychological Assessment.* SAGE. https://sk.sagepub.com/ency/edvol/embed/psychassessment/chpt/analogue-methods (opening excerpt opened).
 - Source book for this term: نظريات الارشاد و العلاج النفسي, p. 644.
