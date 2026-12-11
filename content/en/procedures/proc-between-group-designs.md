@@ -4,7 +4,6 @@ id: "PRC-0003"
 type: "إجراء"
 part: "psychology"
 level: "مبتدئ"
-quality: "unverified"
 title: "Between-Group Designs"
 en: "Between-Group Designs"
 crumb: "Psychology ← Procedures ← Between-Group Designs"
@@ -16,7 +15,7 @@ gaps: []
 
 # Between-Group Designs
 
-A between-group design (also between-subjects or independent-groups design) is a research design in which each participant experiences only one level of the independent variable and the groups are then compared. It is the standard design for clinical trials and many psychological experiments. Its main alternative is the within-subjects design, in which every participant receives all conditions.
+A between-group design (also between-subjects or independent-groups design) is a research design in which each participant experiences only one level of the independent variable and the groups are then compared. It underlies many psychological experiments and parallel-group clinical trials. Its main alternative is the within-subjects design, in which every participant receives all conditions.
 
 ## Core Idea
 
@@ -32,6 +31,5 @@ Researchers may match participants on key characteristics to limit individual di
 
 ## Sources
 
-- McLeod, S. "Between-subjects design," Simply Psychology, https://www.simplypsychology.org/between-subjects-design.html (page opened; author name not checked).
-- Athabasca University, "Advantages and disadvantages of between-subjects designs," https://psyc.athabascau.ca/open/singlefactor/between-subjects.php (could not be opened).
+- Simkus, J. "Between-subjects design," Simply Psychology (reviewed by S. McLeod and O. Guy-Evans), https://www.simplypsychology.org/between-subjects-design.html
 - Source book for this term: علم النفس الاكلينيكي د. تيموثي, p. 193.
