@@ -14,7 +14,8 @@ edges: []
 related:
 - id: "con-autism-spectrum", title: "Autism Spectrum Disorder", type: "مفهوم"
 - id: "dis-autism-spectrum", title: "Autism Spectrum Disorder", type: "اضطراب/حالة إكلينيكية"
-gaps: []
+gaps:
+- "The 1995 opening year, the Rawda location, pupil numbers and the 2014 congress rest on a 2013 World Folio profile that could not be reopened during review."
 ---
 
 # Kuwait Centre for Autism
@@ -27,10 +28,11 @@ A 2013 profile reports that a building in Rawda had been converted into a specia
 
 ## Activities
 
-The 2013 profile lists a school with roughly 50 to 100 pupils, a diagnostic service that draws families from across the Gulf, workshops for parents and teachers led by visiting experts, and a bi-monthly Arabic magazine. Al-Saad founded the Gulf Autism Union in 2002, linking autism professionals and institutions across the Gulf Cooperation Council states. The centre was planned to host the World Autism Organization's International Autism Congress in 2014.
+The 2013 profile lists a school with roughly 50 to 100 pupils, a diagnostic service that draws families from across the Gulf, workshops for parents and teachers led by visiting experts, and a bi-monthly Arabic magazine. Al-Saad, who also serves as a deputy director of the World Autism Organization, pushed for a Gulf-wide autism body established in 2002, called the Gulf Autism Union in some sources and the GCC Autism Association in an Arab Times report; it links autism professionals and institutions across the Gulf Cooperation Council states. The same report credits the centre with organising the first international autism conference in the Middle East in 2000. The centre was planned to host the World Autism Organization's International Autism Congress in 2014.
 
 ## Sources
 
-- "Kuwait Center for Autism," The World Folio (2013), https://www.theworldfolio.com/news/kuwait-center-for-au/2123/ (page opened).
+- "Kuwait Center for Autism," The World Folio (2013), https://www.theworldfolio.com/news/kuwait-center-for-au/2123/ (site unreachable at review).
+- "Bid to set protocol of diagnosis in autism: Dr Saad attends WHO meet," Arab Times, https://www.arabtimesonline.com/news/bid-to-set-protocol-of-diagnosis-in-autism-dr-saad-attends-who-meet (page opened).
 - Al-Saad, S. (1998). *The design, implementation and evaluation of an educational programme for children with autism in oil-rich countries: the case of Kuwait.* PhD thesis (listed in search results; not opened).
 - Source book for this term: برنامج قراءة العقل الاصلي, p. 315.

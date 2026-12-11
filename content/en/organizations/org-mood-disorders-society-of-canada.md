@@ -15,7 +15,8 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-bipolar-spectrum", title: "Bipolar Spectrum Disorders", type: "مفهوم"
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
-gaps: []
+gaps:
+- "The 1995 origins, the 2001 incorporation and the consumer-driven, charitable status rest on quotations from the society's own materials; its site did not answer during review, and an independent profile confirms only the 2001 launch."
 ---
 
 # Mood Disorders Society of Canada
@@ -28,10 +29,11 @@ The society's "About us" page lists origins in 1995 and incorporation in 2001 am
 
 ## Aims
 
-The stated objective is a strong, cohesive voice at the national level for people affected by mood disorders and their families, with a focus on ensuring that the voices of persons affected by mental illness are heard. It works through education, advocacy and policy participation.
+The stated objective is a strong, cohesive voice at the national level for people affected by mood disorders and their families, with a focus on ensuring that the voices of persons affected by mental illness are heard. An independent directory profile confirms the 2001 launch and describes its aims as improving access to treatment, informing research and programme development, and influencing government policy for people affected by mood disorders.
 
 ## Sources
 
-- Mood Disorders Society of Canada, "About us," https://mdsc.ca/about-us/ (page opened; text truncated).
+- Mood Disorders Society of Canada, "About us," https://mdsc.ca/about-us/ (opened in an earlier review with text truncated; did not answer during this review).
+- Theravive, "Mood Disorders Society of Canada," https://www.theravive.com/therapy-resources/bio/Mood_Disorders_Society_of_Canada (page opened).
 - Mood Disorders Society of Canada, *Annual Report 2024* (listed in search results; not opened).
 - Source book for this term: للتخلص من الإكتئاب_جيسي رايت, p. 496.

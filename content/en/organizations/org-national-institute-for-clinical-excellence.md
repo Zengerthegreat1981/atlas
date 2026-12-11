@@ -4,7 +4,6 @@ id: "ORG-0030"
 type: "منظمة"
 part: "psychiatry"
 level: "متوسط"
-quality: "unverified"
 title: "National Institute for Clinical Excellence"
 en: "National Institute for Clinical Excellence"
 crumb: "Psychiatry ← Organizations ← National Institute for Clinical Excellence"
@@ -23,7 +22,7 @@ The National Institute for Clinical Excellence (NICE) was the English health bod
 
 ## Origins
 
-NICE was set up in 1999 as a special health authority under the name National Institute for Clinical Excellence. On 1 April 2005 the Health Development Agency was abolished and its public health functions passed to NICE, which was then known as the National Institute for Health and Clinical Excellence. A further renaming to National Institute for Health and Care Excellence took effect on 1 April 2013 after the Health and Social Care Act 2012, when NICE also became an executive non-departmental public body.
+NICE was set up in 1999 as a special health authority under the name National Institute for Clinical Excellence. On 1 April 2005 the Health Development Agency was abolished and its functions passed to NICE, and on the same day the National Institute for Clinical Excellence (Establishment and Constitution) Amendment Order 2005 renamed the body the National Institute for Health and Clinical Excellence. A further renaming to National Institute for Health and Care Excellence took effect on 1 April 2013 after the Health and Social Care Act 2012, when NICE also became an executive non-departmental public body.
 
 ## Role
 
@@ -32,5 +31,6 @@ NICE is England's national health technology assessment body. It judges the cost
 ## Sources
 
 - Wikipedia, "National Institute for Health and Care Excellence," https://en.wikipedia.org/wiki/National_Institute_for_Health_and_Care_Excellence (page opened).
+- The National Institute for Clinical Excellence (Establishment and Constitution) Amendment Order 2005, S.I. 2005/497, https://www.legislation.gov.uk/uksi/2005/497/made/data.html (page opened).
 - NICE, "History of NICE," https://www.nice.org.uk/about-us/history-of-nice (access refused when opened).
 - Source book for this term: العلاج المعرفي السلوكي للذهان, p. 9.

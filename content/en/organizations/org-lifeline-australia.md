@@ -4,7 +4,6 @@ id: "ORG-0023"
 type: "منظمة"
 part: "psychiatry"
 level: "متوسط"
-quality: "unverified"
 title: "Lifeline Australia"
 en: "Lifeline Australia"
 crumb: "Psychiatry ← Organizations ← Lifeline Australia"
@@ -27,10 +26,10 @@ Lifeline's own history page states that its first telephone began ringing at 5:0
 
 ## Present Scale
 
-The organisation reports more than sixty years of service, over forty centres, about 10,000 volunteers and 1,000 employees, and more than a million contacts in a year to its crisis line and online chat. The model was later copied in other countries under the Lifeline name, but the national structure of the Australian body is not covered on the page that was opened.
+The organisation reports more than sixty years of service, over forty centres, about 10,000 volunteers and 1,000 employees, and more than a million contacts in a year to its crisis line and online chat. Similar services were set up abroad, and an international convention in Sydney in August 1966 led to the formation of Lifeline International. Within Australia the centres are run by affiliate member organisations under the national body, and since 1994 the crisis line has used the single national number 13 11 14.
 
 ## Sources
 
 - Lifeline Australia, "Our history," https://www.lifeline.org.au/about-us/who-we-are/our-history (page opened).
-- Wikipedia, "Lifeline (crisis support service)" (listed in search results; not opened).
+- Wikipedia, "Lifeline (crisis support service)" https://en.wikipedia.org/wiki/Lifeline_(crisis_support_service) (page opened).
 - Source book for this term: ما هو الفصام, p. 6.
