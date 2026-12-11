@@ -14,8 +14,8 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 - id: "sch-cognitive-neuroscience", title: "Cognitive Neuroscience", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The phrase is associated with popular neuroscience writing and with research on mental training, but its exact origin was not traced, and the page does not credit it to a single author."
+- "A publisher record identifies Jeffrey M. Schwartz and Sharon Begley's 2002 book as using the phrase; a later open article uses it for self-initiated training intended to induce functional and structural changes."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self-Directed Neuroplasticity
@@ -28,7 +28,7 @@ Neuroplasticity research shows that neural connections strengthen, weaken and re
 
 ## Core Idea
 
-The self-directed version holds that attention is a means of influencing which neural circuits are used and therefore strengthened. Popular books on the brain at work, including those on leadership and well-being, use the idea to suggest that habits of thought can be changed by deliberate practice, in line with the saying that what is repeated is reinforced. Clinical writers have applied similar reasoning to obsessive-compulsive disorder and to mindfulness training.
+The phrase was used by Jeffrey M. Schwartz and Sharon Begley in their 2002 book *The Mind and the Brain*. More recent writing uses it for self-initiated training intended to influence brain function or structure. It is an applied framing of experience-dependent plasticity, rather than a guarantee that a person can precisely control particular neural circuits.
 
 ## Applications
 

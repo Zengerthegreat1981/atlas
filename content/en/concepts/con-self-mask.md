@@ -14,8 +14,8 @@ related:
 - id: "con-self-actualization", title: "Self-Actualization", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The term could not be traced to a specific theorist; the source is a popular Arabic self-help text on programmed personality. The page uses established ideas on impression management and the persona, described generally."
+- "Self mask is not a standard technical term; an open account of Jung's persona confirms that persona is distinct from the everyday idea of an authentic self hidden behind a mask."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self Mask

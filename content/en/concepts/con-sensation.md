@@ -14,7 +14,8 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 - id: "con-perceptual-span", title: "Perceptual Span", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Sensory transduction, psychophysics (Weber and Fechner), thresholds, sensory adaptation, signal detection theory, and bibliographic records for Goldstein and Brockmole, Wolfe et al., and Kandel et al. were confirmed via Wikipedia and OpenLibrary; full textbook chapters were not examined directly."
+- "The Arabic educational psychology textbook (Al-Musawi, 2015, p. 101) could not be checked publicly."
 ---
 
 # Sensation
@@ -39,7 +40,7 @@ Knowledge of sensation is used in the design of equipment and interfaces, in the
 
 ## Sources
 
-- Goldstein, E. B., & Brockmole, J. Sensation and Perception. Cengage.
+- Goldstein, E. B., & Brockmole, J. R. Sensation and Perception. Cengage.
 - Wolfe, J. M., et al. Sensation and Perception. Sinauer Associates.
 - Kandel, E. R., et al. (Eds.). Principles of Neural Science. McGraw-Hill.
 - Term source in the Atlas book collection: عباس نوح سليمان محمد الموسوي (2015).علم النفس التربوي مفاهيم و مبادئ .عمان.دار الرضوان للنشر و التوزيع (2), p. 101.

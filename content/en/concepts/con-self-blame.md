@@ -16,8 +16,8 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic scale of cognitive distortions for university students; its specific definition was not consulted."
+- "The behavioral and characterological distinction was checked in an open peer-reviewed article discussing Janoff-Bulman's 1979 formulation."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self-Blame

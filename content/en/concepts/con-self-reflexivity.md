@@ -14,8 +14,8 @@ related:
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic edition of an acceptance and commitment oriented workbook for depression; its own use of the term was not consulted. Self-reflexivity has several meanings across fields, and the page gives the general psychological sense."
+- "Self-reflexivity has several meanings across fields; an indexed record for Trapnell and Campbell's 1999 study confirms its distinction between reflection and rumination."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self-Reflexivity

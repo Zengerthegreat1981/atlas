@@ -1480,3 +1480,53 @@ con-sanguine-temperament: kept-unverified: confirmed humoral qualities, Kant fee
 dis-sanguivoriphobia: kept-unverified: confirmed catalogue-only status (absent from DSM-5-TR, ICD-11, APA Dictionary, and Wikipedia phobia list), Latin roots via Wiktionary, specific-phobia/exposure context via Wikipedia and APA Dictionary, and DSM-5-TR/Marks 1987/VandenBos 2015 via OpenLibrary; no specific clinical literature and Arabic book (p. 133) uncheckable
 con-scapegoat: kept-unverified: confirmed projection/displacement, frustration-aggression, family identified-patient/scapegoat dynamics, and Allport 1954 / Girard 1986 / Bell & Vogel 1960 records via Wikipedia and OpenLibrary; full texts and Arabic dictionary (p. 212) unexamined
 con-scarf-model: kept-unverified: confirmed five SCARF domains, reward/threat framing, neuroleadership critique, Rock 2008/2009, and Eisenberger et al. 2003 (Science 302 290-292) via Wikipedia, davidrock.net, Toolshero, OpenLibrary, and Crossref; full texts of Rock 2008/2009 and Arabic translation (p. 225) unexamined
+con-schizothymia: kept-unverified: confirmed Kretschmer, Körperbau und Charakter 1921, schizothymic-cyclothymic continuum to schizophrenia/manic-depression, weak body-type link (Wikipedia, Britannica/Encyclopedia.com via search); Sprott 1925 translation, Eysenck, Sadock, Arabic dictionary p. 148 unchecked
+con-schons-theory-of-reflective-practice: kept-unverified: confirmed Schön as American, Reflective Practitioner 1983, Educating 1987, technical rationality, knowing/reflection-in/on-action (Wikipedia, Schoen chapter via search); Moon 1999, criticism claims, Arabic source p. 101 unchecked
+con-scientific-evaluation: kept-unverified: confirmed Scriven 1967 and Bloom, Hastings & Madaus 1971 records and formative/summative distinction via search; Rossi et al. 2004, general claims, Arabic source p. 501 unchecked
+dis-scopophilia: kept-unverified: confirmed Greek roots, Freud Schaulust, voyeurism link, film-theory sense (Wikipedia), DSM-5 voyeuristic disorder 6-month/age-18 criteria (Merck/MSD summaries), ICD-10 F65.3 and ICD-11 6D31; DSM-5-TR text, Sadock, Arabic source p. 148 unchecked
+dis-scopophobia: kept-unverified: confirmed catalogue-only status, definition fear of being looked at/stared at, ophthalmophobia alias (Wikipedia list of phobias, Healthline, Well+Good); Marks 1987, Arabic source p. 133 unchecked
+con-scorer-reliability: kept-unverified: confirmed percent agreement vs chance, Cohen's kappa 1960, ICC, Shrout & Fleiss 1979 Psychol Bull 86(2) 420-428 (Wikipedia, PubMed); .80 threshold, Anastasi & Urbina, Arabic source p. 330 unchecked
+con-scribbling: kept-unverified: confirmed random/controlled/named scribbling stages and approximate ages (Wikipedia Child art, Zero to Three, search); Lowenfeld and Kellogg works exist but page-level claims, Piaget & Inhelder and Arabic source p. 95 unchecked
+con-search-for-identity: kept-unverified: confirmed Erikson identity vs role confusion, Marcia four statuses and exploration/commitment, Marcia 1966 JPSP 3(5) 551-558 (Wikipedia, search); Arnett 2000, Erikson 1968 and Arabic source p. 214 unchecked
+dis-seasonal-depression: kept-unverified: confirmed Rosenthal 1984 Arch Gen Psychiatry 41(1) 72-80 (PubMed), DSM seasonal pattern criteria, light therapy, latitude trend (Wikipedia); Sadock, DSM-5-TR text, Arabic source p. 363 unchecked
+con-seasonal-pattern-specifier: kept-unverified: confirmed Rosenthal 1984, specifier criteria, bupropion prevention, light therapy, female predominance, summer pattern, Magnusson & Boivin 2003 Chronobiol Int 20(2) 189-207 (Wikipedia, PubMed); late-1980s manual inclusion date, DSM-5 text, Arabic source p. 72 unchecked
+con-scatter: kept-unverified: gaps updated, Arabic source uncheckable
+con-scenic-hallucinations: kept-unverified: gaps updated, Arabic source uncheckable
+con-schema-driven-processing: kept-unverified: gaps updated, Arabic source uncheckable
+con-schema-models: kept-unverified: gaps updated, Arabic source uncheckable
+dis-schizoaffective-disorder-depressive-type: corrected: softened outcome/suicide claims; codes confirmed; badge kept (Arabic source)
+dis-schizoaffective-disorder-manic-type: kept-unverified: F25.0 confirmed, WHO text and Arabic source unchecked
+dis-schizoaffective-disorder-mixed-type: kept-unverified: F25.2 confirmed, two-week ICD claim unconfirmed
+dis-schizoparaphasia: corrected: lede states term is non-standard, not found in sources opened (fetched OQLF schizophasie)
+dis-schizophrenia-spectrum-and-other-psychotic-disorders: kept-unverified: DSM-5 changes confirmed via PMC; chapter list unconfirmed
+con-schizophrenia-subtypes: kept-unverified: removal and rationale confirmed via PMC; history and Arabic source unchecked
+con-selective-combination: corrected: checked Sternberg and Davidson; Arabic source-book citation remains uncheckable
+con-selective-comparison: corrected: checked Sternberg and Davidson; Arabic source-book citation remains uncheckable
+con-selective-encoding: corrected: checked Sternberg and Davidson; Arabic source-book citation remains uncheckable
+con-selective-learning: corrected: replaced overbroad definition with APA Dictionary definition; Arabic source-book citation remains uncheckable
+con-self-blame: corrected: checked Janoff-Bulman distinction; Arabic source-book citation remains uncheckable
+con-self-conflict: corrected: checked intrapersonal-conflict literature; Arabic source-book citation remains uncheckable
+con-self-directed-neuroplasticity: corrected: verified Schwartz and Begley attribution; Arabic source-book citation remains uncheckable
+con-self-mask: corrected: clarified nontechnical status against persona source; Arabic source-book citation remains uncheckable
+con-self-presentational-model: corrected: checked Schlenker and Leary bibliographic record; Arabic source-book citation remains uncheckable
+con-self-reflexivity: corrected: checked reflection-rumination source record; Arabic source-book citation remains uncheckable
+con-self-regarding-sentiment: corrected: confirmed McDougall concept and 1908/1932 works via Wikipedia, Encyclopedia.com, Gutenberg, Routledge, and OpenLibrary; added 2015 year to APA Dictionary cite and updated gaps; full texts and Arabic dictionary (p. 218) unexamined
+con-self-surrender: kept-unverified: confirmed James (1902), Pargament (1997), 12-step powerlessness, and Angyal self-surrender/homonomy via Wikipedia, Guilford, PMC, and OpenLibrary; updated gaps; full texts and Arabic edition (p. 723) unexamined
+con-selfish-lying: kept-unverified: confirmed Talwar & Lee (2008) via PMC, DePaulo et al. (1996) via Crossref, Vrij via OpenLibrary, and deception concepts via Wikipedia; updated gaps; full texts of DePaulo/Vrij and Arabic text (p. 532) unexamined
+con-seclusiveness-and-negativism: corrected: separated the nonstandard combined label and verified negativism
+con-second-messenger: corrected: rewritten to the APA Dictionary definition
+con-second-signal-system: corrected: rewritten as a historical Pavlovian concept
+con-secondary-gain-from-illness: corrected: rewritten to the verified definition and scope
+con-secondary-narcissism: corrected: rewritten to the verified psychoanalytic definition
+con-secondary-reinforcement: corrected: rewritten to the APA Dictionary definition
+con-sector-psychiatry: corrected: rewritten to the verified French sectorisation model
+con-secure-base-distortion: corrected: corrected to child-attachment classification; fetch-blocked source noted
+con-security-operations: corrected: rewritten to Sullivan’s interpersonal-theory use
+dis-sedative-hypnotic-or-anxiolytic-intoxication: corrected: rewritten to verified DSM-5 criteria
+dis-semantic-aphasia: kept-unverified: confirmed Luria semantic aphasia, temporo-parieto-occipital correlates, Head (1926) history, and modern usage via PMC, Wikipedia, Crossref, and OpenLibrary; updated gaps; full textbook sources and Arabic dictionary (p. 466) unexamined
+con-semantic-code: corrected: confirmed levels-of-processing (Craik & Lockhart, 1972) and Conrad (1964) via Wikipedia, Hanover, Crossref, and OpenLibrary; added co-authors Eysenck & Anderson and 2009 year to Baddeley Memory cite and updated gaps; full texts and Arabic text (p. 19) unexamined
+con-senility: kept-unverified: confirmed senility/senile dementia history, DSM-5/ICD-11 neurocognitive disorders, reversible causes, and Salthouse (2010) via Wikipedia, Simple Wikipedia, WHO, and OpenLibrary; updated gaps; full texts and Arabic dictionary (p. 217) unexamined
+con-sensation: kept-unverified: confirmed sensory transduction, psychophysics, thresholds, adaptation, signal detection theory, and textbook records via Wikipedia and OpenLibrary; added Brockmole middle initial and updated gaps; full textbook chapters and Arabic book (p. 101) unexamined
+con-sense-making-theory: kept-unverified: confirmed Weick and Dervin sensemaking traditions and 1993/1995/1998 bibliographic records via Wikipedia, Crossref, and OpenLibrary; updated gaps; full texts and Arabic book (p. 359) unexamined
+con-sense-of-humour: kept-unverified: confirmed humor theories, four humor styles, Martin et al. (2003), Martin & Ford (2018), and Freud (1905) via Wikipedia, PMC, Crossref, and OpenLibrary; updated Martin & Ford cite details and gaps; full texts and Arabic dictionary (p. 217) unexamined
+con-sense-of-worthlessness: kept-unverified: confirmed DSM-5 worthlessness/guilt criteria, delusional depression themes, Beck et al. (1979), compassion-focused therapy, and Gilbert (2009) via Wikipedia and OpenLibrary; updated gaps; full texts and Arabic book (p. 153) unexamined

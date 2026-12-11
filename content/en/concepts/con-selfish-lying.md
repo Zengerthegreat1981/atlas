@@ -14,8 +14,8 @@ related:
 - id: "con-shame", title: "Shame (Existential Perspective)", type: "مفهوم"
 - id: "con-self-blame", title: "Self-Blame", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic mental health text; its classification of types of lying was not consulted, and the page uses general typologies from the lying literature."
+- "Developmental correlates of children's lying (Talwar & Lee, 2008) were confirmed via PMC full text, and bibliographic records for DePaulo et al. (1996) and Vrij (2008) were confirmed via Crossref, OpenLibrary, and Wikipedia; full texts of DePaulo et al. (1996) and Vrij (2008) were not examined directly."
+- "The Arabic mental health text (p. 532) could not be checked publicly to confirm its classification of types of lying; the page uses general typologies from the lying literature."
 ---
 
 # Selfish Lying

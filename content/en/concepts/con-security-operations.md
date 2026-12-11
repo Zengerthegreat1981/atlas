@@ -13,33 +13,36 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "con-narcissistic-defences", title: "Narcissistic Defences", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page links the term to interpersonal psychiatry in general; the precise use in the source, a psychoanalytic encyclopaedic dictionary, was not consulted."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Security Operations
 
-Security operations is a term in interpersonal psychiatry for the habitual behaviors and thoughts a person uses to avoid anxiety and protect self-esteem in relationships. It is associated with the American psychiatrist Harry Stack Sullivan, who held that much of personality is shaped by the effort to avoid insecurity in dealing with others.
+Security operations are a term in Harry Stack Sullivan’s interpersonal psychiatry for the many protective performances people develop to avoid or minimize anxiety. In this theory, psychiatry concerns interpersonal relations, and security relates to self-esteem or self-respect.
 
-## Origins
+## The Interpersonal Framework
 
-Sullivan developed an interpersonal theory in the first half of the twentieth century, proposing that anxiety first arises in the infant through the disapproval or tension of the caregiver. Later the person learns to act in ways that avoid that anxiety. These learned patterns were called security operations or security measures.
+Sullivan treated anxiety as arising in relations with other people. His account focused on how a person’s experience and conduct may be organized around avoiding insecurity. Security operations therefore refer to patterns used in response to hints of anxiety, rather than to a formal diagnosis or an identified brain mechanism.
 
-## Core Idea
+## Examples and Function
 
-Security operations are similar to defense mechanisms, but the emphasis is on interaction instead of inner drives. They include behaviors such as selective inattention, in which a person fails to notice anxiety-provoking information, as well as dominance, withdrawal, charm or sarcasm used to keep others at a distance. They can keep a person comfortable at the cost of preventing new learning.
+Selective inattention is a central example in accounts of Sullivan’s theory. It concerns shifting awareness away from anxiety-laden interpersonal material. Such operations can offer short-term protection from distress, while also restricting attention to information that could otherwise be important for understanding a relationship or situation.
 
-## Clinical Use
+## Clinical Meaning
 
-Therapists in the interpersonal tradition look for these operations in how a patient relates to the therapist and others, helping the patient notice and gradually give up patterns that no longer serve them. The approach influenced later relational psychoanalysis and interpersonal psychotherapy.
+Within this historical tradition, attention to security operations helps a clinician notice how anxiety may shape a person’s interactions, including interactions in treatment. The term does not establish that a particular behavior is defensive, nor does it tell a clinician what treatment is indicated.
 
-## Criticism
+## Limits
 
-Sullivan's vocabulary is dense and his ideas are not easy to operationalize. Modern researchers often use attachment and personality-trait models in place of this terminology, though the concept of safety-seeking behaviors in anxiety disorders shows a related line of thought.
+Security operations belong to a particular twentieth-century interpersonal theory. They overlap in broad subject matter with later discussions of defenses, avoidance, and attachment, but the terms are not interchangeable. A modern clinical assessment should use observable information and current diagnostic criteria where those are relevant.
+
+## Historical Reading
+
+The plural form matters: Sullivan’s account refers to many possible operations rather than a fixed checklist. Identifying one requires interpretation within an interpersonal history. It is therefore more accurate to describe the theory than to assign an operation to a person on the basis of a single conversation or behavior.
+
+Its vocabulary is best retained for historical and theoretical discussion.
 
 ## Sources
 
-- Sullivan, H. S. (1953). The Interpersonal Theory of Psychiatry. W. W. Norton.
-- Mitchell, S. A., & Black, M. J. (1995). Freud and Beyond: A History of Modern Psychoanalytic Thought. Basic Books.
-- Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
+- Roberts, C. S. (1990). *The psychiatric system*. In *Clinical Methods* (3rd ed.). NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/sites/books/NBK456/
 - Term source in the Atlas book collection: المعجم_الموسوعي_للتحليل_النفسي_ج (1), p. 48.

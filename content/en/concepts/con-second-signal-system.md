@@ -14,33 +14,34 @@ related:
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page describes Pavlov's distinction in general terms and does not cite specific passages of his writings."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Second Signal System
 
-The second signal system is a concept from the Russian physiological school of Ivan Pavlov. It refers to words and language functioning as signals of reality, in addition to the first signal system, which consists of direct sensory stimuli. The idea was used to explain how human conditioning differs from conditioning in animals, since speech can stand in for the objects and events it names.
+The second signal system is a Pavlovian term for the human system of verbal signals. In this account, words can stand for the sensory signals of the first signal system. The term belongs to the historical vocabulary of Russian and Soviet physiology and psychology; it should not be confused with a current diagnostic category or a modern, comprehensive theory of language.
 
-## Origins
+## First and Second Signals
 
-Pavlov and his followers studied conditioned reflexes in animals and, later in life, discussed how the human case might differ. They proposed that sensations and perceptions form the first signal system, shared with animals, whereas speech forms a second, uniquely human system that signals the first. The terminology was developed further in Soviet psychology and physiology.
+The first signal system refers to conditioned-reflex connections formed in response to internal or external stimuli and represents reality through sensations and perceptions. It is described as shared by humans and animals. The second signal system is described as specifically human and as involving spoken, heard, and visible speech signals.
 
-## Core Idea
+## Language as a Signal of Signals
 
-In the first system a bell can signal food. In the second, a word such as food can produce responses similar to those caused by the thing itself. Because words can generalize and abstract, the second system was treated as the basis of thinking, planning and verbal regulation of behavior. Soviet researchers studied how verbal instructions change conditioning, and how children come to use speech to guide actions.
+In the second-system formulation, a word can represent or generalize the signals received through the first system. The concept was used to account for the distinctive role of language in human higher nervous activity. It treats the two systems as interacting levels of a unified activity rather than as isolated brain regions.
 
-## Applications
+## Historical Use
 
-The concept influenced Soviet and Eastern European work in child development, education and neuropsychology, and it appears in Arabic textbooks of general psychology that follow that tradition. Clinically it was applied to explain the effect of suggestion and of verbal therapy in the language of conditioning.
+Pavlov introduced the terminology in connection with the physiological study of speech, and later Soviet reference works developed it. It influenced teaching about conditioning, speech, and development in that tradition. The term remains useful chiefly when reading that literature or its historical descendants.
 
-## Criticism
+## Caution
 
-Modern cognitive science rarely uses the terms. The theory is difficult to test directly, it depends on reflex language that many researchers consider too narrow for human thought, and its political context in Soviet science shaped how it was taught. Its historical value lies in connecting language to learning theory.
+The framework uses the language of conditioned reflexes and does not provide a complete account of contemporary linguistics, cognition, or neuroscience. It should therefore be presented as a historically situated theoretical concept, not as an established explanation of all language or thought.
+
+## Reading the Term
+
+The phrase can be confusing because “signal system” is not a modern clinical label. In historical sources it refers to an explanatory framework for speech and conditioned activity. It should be read with its original theoretical assumptions in mind, rather than used to classify a person’s language ability or mental state.
 
 ## Sources
 
-- Pavlov, I. P. (1927). Conditioned Reflexes. Oxford University Press.
-- Luria, A. R. (1961). The Role of Speech in the Regulation of Normal and Abnormal Behavior. Pergamon Press.
-- Hothersall, D. History of Psychology. McGraw-Hill.
+- Great Soviet Encyclopedia. (1979). *First and second signal systems*. Reproduced at Classic Socionics. https://classicsocionics.wordpress.com/first-and-second-signal-systems/
 - Term source in the Atlas book collection: مدخل الى علم النفس - عماد عبد الرحيم الزغول وعلي فالح الهنداوي, p. 495.

@@ -15,8 +15,8 @@ related:
 - id: "con-self-blame", title: "Self-Blame", type: "مفهوم"
 - id: "con-guilt", title: "Guilt (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic general-audience book; its treatment of the term was not consulted."
+- "DSM-5 worthlessness/guilt criteria, delusional mood-congruent themes, Beck et al. (1979) cognitive therapy citation, compassion-focused therapy, and Gilbert (2009) record were confirmed via Wikipedia and OpenLibrary; full texts of DSM-5, Beck et al. (1979), and Gilbert (2009) were not examined directly."
+- "The Arabic general-audience book (p. 153) could not be checked publicly."
 ---
 
 # Sense of Worthlessness

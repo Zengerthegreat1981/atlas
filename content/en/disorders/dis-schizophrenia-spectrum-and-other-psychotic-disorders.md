@@ -15,8 +15,8 @@ related:
 - id: "dis-persistent-delusional-disorder", title: "Persistent Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-organic-psychosis", title: "Organic Psychosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of conditions in each edition (DSM-5 versus DSM-5-TR) was summarized in general terms and not compared in a source page."
-- "Prevalence and cause data were omitted."
+- "A PMC review of DSM-5 changes confirmed the removal of schizophrenia subtypes, the catatonia specifier and the dimensional symptom ratings; the chapter's list and ordering of conditions and the five symptom domains were not confirmed from an opened page."
+- "The ICD-11 chapter and the Arabic source (p. 1) were not checked; prevalence and cause data were omitted."
 ---
 
 # Schizophrenia Spectrum and Other Psychotic Disorders

@@ -14,8 +14,8 @@ related:
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 - id: "con-working-memory-sentence-parsing", title: "Working Memory in Sentence Parsing", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic text on cognitive learning; the page describes semantic coding as used in memory research in general and does not claim the book's own definition."
+- "Craik and Lockhart (1972), Conrad's acoustic-confusion findings, and bibliographic records for Baddeley et al. (2009) and Eysenck and Keane were confirmed via Wikipedia, Hanover College summary, Crossref, and OpenLibrary; full texts of those works were not examined directly."
+- "The Arabic text on cognitive learning (p. 19) could not be checked publicly; the page describes semantic coding as used in memory research in general and does not claim the book's own definition."
 ---
 
 # Semantic Code
@@ -41,6 +41,6 @@ Semantic coding is one of several codes, and visual, acoustic and motor informat
 ## Sources
 
 - Craik, F. I. M., & Lockhart, R. S. (1972). Levels of processing: A framework for memory research. Journal of Verbal Learning and Verbal Behavior, 11(6), 671-684.
-- Baddeley, A. Memory. Psychology Press.
+- Baddeley, A., Eysenck, M. W., & Anderson, M. C. (2009). Memory. Psychology Press.
 - Eysenck, M. W., & Keane, M. T. Cognitive Psychology: A Student's Handbook. Psychology Press.
 - Term source in the Atlas book collection: التعلم المعرفى, p. 19.

@@ -14,9 +14,8 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page credits the self-presentation theory of social anxiety to Schlenker and Leary from memory; this attribution was not confirmed against the source book."
-- "The source is the Arabic edition of a clinical handbook of psychological disorders; its precise wording was not consulted."
+- "The Schlenker and Leary article was checked in PubMed: it appeared in *Psychological Bulletin*, 92(3), 641-669, in 1982."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self-Presentational Model

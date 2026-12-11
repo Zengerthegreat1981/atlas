@@ -14,8 +14,8 @@ related:
 - id: "con-self-actualization", title: "Self-Actualization", type: "مفهوم"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The sentiment of self-regard is attributed to William McDougall from memory; the source dictionary entry was not consulted, and no page for McDougall exists in the Atlas to link."
+- "McDougall's concept of the self-regarding sentiment, its development, and its role in volition and character were confirmed via Wikipedia, Encyclopedia.com, Project Gutenberg (The Group Mind), Routledge, and OpenLibrary; full texts of An Introduction to Social Psychology (1908) and The Energies of Men (1932), and the specific APA Dictionary (2nd ed.) headword entry, were not examined directly."
+- "The Arabic source dictionary (p. 218) could not be checked publicly, and no page for McDougall exists in the Atlas to link."
 ---
 
 # Self-Regarding Sentiment
@@ -42,5 +42,5 @@ McDougall's instinct theory was criticized by behaviorists and by sociologists, 
 
 - McDougall, W. (1908). An Introduction to Social Psychology. Methuen.
 - McDougall, W. (1932). The Energies of Men. Methuen.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 218.

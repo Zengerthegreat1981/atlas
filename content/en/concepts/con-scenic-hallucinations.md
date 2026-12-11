@@ -14,8 +14,8 @@ related:
 - id: "con-closed-eye-hallucinations", title: "Closed Eye Hallucinations", type: "مفهوم"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page uses the general descriptive term; the source's definition of scenic hallucinations was not checked."
+- "The Arabic source book (p. 45) could not be checked, and no opened page used the term scenic hallucinations itself; the page uses the general descriptive sense."
+- "Reviews of complex visual hallucinations support the settings listed (Charles Bonnet syndrome, Lewy body dementia, delirium); the Collerton, Perry and McKeith (2005) citation details were confirmed from search results, but the full text was not opened."
 ---
 
 # Scenic Hallucinations

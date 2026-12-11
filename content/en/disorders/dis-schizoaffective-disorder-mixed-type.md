@@ -15,8 +15,8 @@ related:
 - id: "dis-mixed-affective-episode", title: "Mixed Affective Episode", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording of the mixed type was not checked in a source page."
-- "The way mixed episodes are specified in DSM-5-TR was summarized without quotation."
+- "The ICD-10 code (F25.2) and general description were confirmed on a public code page; the two-week duration attributed to ICD-10 and the WHO 1992 guidelines wording were not confirmed."
+- "A secondary summary supports that DSM-5 lists only bipolar and depressive types; the mixed-features specifier wording was not opened, and the Arabic source book (p. 359) could not be checked."
 ---
 
 # Schizoaffective Disorder Mixed Type

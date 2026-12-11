@@ -15,8 +15,8 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording of the depressive type and its code were not checked in a source page."
-- "Long-term outcome data were not reviewed."
+- "The ICD-10 code (F25.1) and general description were confirmed on a public code page; the WHO 1992 clinical-guidelines wording was not opened."
+- "The two-week and DSM-5-TR criteria wording was checked against a secondary summary only; long-term outcome and suicide data were not reviewed in detail, and the Arabic source book (p. 358) could not be checked."
 ---
 
 # Schizoaffective Disorder Depressive Type
@@ -37,7 +37,7 @@ The status of schizoaffective disorder has been disputed. Some researchers see i
 
 ## Course and Risk
 
-Descriptions of the course suggest a better outlook than for schizophrenia on average, although there is considerable variation. Suicide risk is notable, particularly in the depressive type.
+Outcomes vary considerably, and descriptions of the course are mixed. Suicide risk is notable in schizoaffective disorder.
 
 ## Care in General Terms
 

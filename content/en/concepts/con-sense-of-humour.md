@@ -14,8 +14,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-depression", title: "Depression", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic dictionary entry; its wording was not consulted."
+- "Incongruity, relief, and superiority theories, the four humor styles (affiliative, self-enhancing, aggressive, self-defeating), and bibliographic records for Martin et al. (2003), Martin and Ford (2018), and Freud (1905) were confirmed via Wikipedia, PMC, Crossref, and OpenLibrary; full texts of those works were not examined directly."
+- "The Arabic dictionary entry (p. 217) could not be checked publicly."
 ---
 
 # Sense of Humour
@@ -40,7 +40,7 @@ Children begin to enjoy simple incongruity in infancy and understand jokes more 
 
 ## Sources
 
-- Martin, R. A., & Ford, T. The Psychology of Humor: An Integrative Approach. Academic Press.
+- Martin, R. A., & Ford, T. E. (2018). The Psychology of Humor: An Integrative Approach (2nd ed.). Academic Press.
 - Martin, R. A., Puhlik-Doris, P., Larsen, G., Gray, J., & Weir, K. (2003). Individual differences in uses of humor and their relation to psychological well-being. Journal of Research in Personality, 37(1), 48-75.
 - Freud, S. (1905). Jokes and Their Relation to the Unconscious. Standard Edition, Vol. 8. Hogarth Press.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 217.

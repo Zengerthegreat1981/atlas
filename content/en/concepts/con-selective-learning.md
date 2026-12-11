@@ -14,32 +14,33 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page treats selective learning as a general educational term; the source, an Arabic introductory textbook, may use a narrower meaning that was not checked."
+- "The APA Dictionary entry was checked and uses a narrower definition than the earlier draft: learning one response from several alternatives, or learning about one stimulus among several."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Selective Learning
 
-Selective learning is learning in which a person attends to, takes up and retains only some of the available information, ignoring the rest. The expression is used in introductory psychology and educational texts to describe how learners choose what to learn, and it overlaps with selective attention, motivated learning and discrimination in conditioning.
+Selective learning is learning to make one response from several possible responses, or learning about one stimulus when several are available. This is the definition given in the APA Dictionary of Psychology. It is a learning-process term, not a general label for choosing which school material to study.
 
 ## Core Idea
 
-No learner can process everything in the environment. Attention filters what reaches memory, and goals, interests and prior knowledge guide the filter. A student reading a chapter before an exam will learn different material than one reading the same chapter for pleasure. In this sense all learning is selective.
+When several cues or responses are available, learning may become organized around one of them rather than the others. The selected stimulus or response can have an advantage because it is salient, because of prior experience, or because an organism is biologically prepared to learn that association. The term therefore belongs closely with conditioning and discrimination learning.
 
 ## Factors
 
-Textbooks list several influences: motivation and need, the salience or novelty of stimuli, emotional significance, expectations created by earlier experience, and the learner's strategies. In classical and operant conditioning, animals also learn selectively, responding to cues that predict outcomes while ignoring irrelevant ones. Some associations, such as taste aversion, are learned more readily than others.
+Stimuli can compete for control of learning. A cue that is more noticeable or has already become a reliable predictor may receive more learning than another cue presented at the same time. Prior learning can also affect which cue is selected. These are empirical questions about the conditions under which a response comes under the control of one stimulus rather than another.
 
 ## Educational Applications
 
-Teachers can guide selection by stating objectives, highlighting key points, using examples and questions, and reducing distractions. Students can improve selection by previewing material, asking what is important and testing themselves. Poor selection may lead to learning errors, for example when a learner focuses on surface features.
+The term should not be confused with selective attention, which concerns directing attention to part of the available input, or with an educator's decision about which content to emphasize. Those ideas can be related, but they answer different questions. In learning research, selective learning describes the outcome of choosing among available response or stimulus alternatives.
 
 ## Limits
 
-Selectivity helps efficiency but can cause bias. People may learn what confirms their beliefs and overlook contrary evidence. For this reason educators encourage broad exposure along with focused study.
+The phrase does not imply that selection is always deliberate or desirable. It is a descriptive term for how learning can be distributed across alternatives. Explaining a particular instance requires evidence about the stimuli, responses, prior experience, and task conditions involved.
 
 ## Sources
 
+- American Psychological Association. APA Dictionary of Psychology: "selective learning."
 - Schunk, D. H. Learning Theories: An Educational Perspective. Pearson.
 - Eysenck, M. W., & Keane, M. T. Cognitive Psychology: A Student's Handbook. Psychology Press.
 - Domjan, M. The Principles of Learning and Behavior. Cengage.

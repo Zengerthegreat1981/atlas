@@ -13,8 +13,8 @@ related:
 - id: "ins-wais", title: "Wechsler Adult Intelligence Scale", type: "أداة قياس"
 - id: "con-reliability-coefficient", title: "Reliability Coefficient", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page gives the two main senses, statistical dispersion and test-profile scatter; the source dictionary's sense was not checked."
+- "The Arabic source entry (dictionary p. 212) could not be checked; its wording of the term was not compared."
+- "A study of Wechsler-scale scatter in standardization and clinical samples was opened and supports that scatter is common and has poor validity; the 1958, 1994 and 1997 books in Sources were not opened."
 ---
 
 # Scatter

@@ -13,8 +13,8 @@ related:
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 - id: "sch-psychotic-schizophrenia", title: "Psychotic Disorders and Schizophrenia", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page describes the historic subtypes and the change in the latest manual; its account of other classification systems was not checked."
+- "A PMC review of DSM-5 changes confirmed that the subtypes were removed for limited stability, reliability, validity and utility and replaced by dimensional assessment; the Kraepelin and Bleuler history and the DSM-IV subtype descriptions were not checked in an opened page."
+- "The Arabic source (p. 1) could not be checked, nor the claim that other classification systems still use the older labels."
 ---
 
 # Schizophrenia Subtypes

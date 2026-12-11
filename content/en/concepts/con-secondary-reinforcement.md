@@ -15,36 +15,34 @@ related:
 - id: "thk-fskinner", title: "B. F. Skinner", type: "مفكر"
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Secondary Reinforcement
 
-Secondary reinforcement is the strengthening of behavior by a stimulus that has acquired reinforcing power through association with a primary reinforcer. Money, praise, grades and tokens are common examples. The idea is central to behavioral learning theory and to applied programs that use rewards to shape behavior.
+Secondary reinforcement, also called conditioned reinforcement, is a process in operant conditioning in which a previously neutral stimulus acquires the ability to influence the future probability of a response because it has been paired with a stimulus that naturally enhances that probability.
 
-## Core Idea
+## How It Is Established
 
-A primary reinforcer, such as food or relief from pain, satisfies a biological need without prior learning. A neutral stimulus that regularly accompanies a primary reinforcer can gradually take on reinforcing properties itself. Such a stimulus is called a secondary, or conditioned, reinforcer. Once established, it can support behavior even when the primary reinforcer is absent for a while.
+The APA Dictionary illustrates the process with a dog-learning example: a treat and a clicker sound are delivered together after the desired response. After this pairing history, the clicker can help maintain the response even when a treat is not delivered on every occasion. The acquired stimulus is the secondary or conditioned reinforcer.
 
-## Origins
+## What the Term Refers To
 
-The concept emerged from the study of conditioning in the first half of the twentieth century and was developed within operant psychology and in learning theories of drive and habit. Laboratory studies with animals showed that a stimulus paired with food could maintain lever pressing or running.
+The expression can refer either to the learning process or to the contingent occurrence of the acquired stimulus after a response. Its meaning therefore depends on whether the discussion is about how a reinforcer gained its function or about its use in a behavioral arrangement.
 
-## Types
+## Relation to Primary Reinforcement
 
-Textbooks often distinguish social reinforcers such as attention and approval, token reinforcers that can be exchanged for other rewards, and generalized reinforcers that have been paired with many primary reinforcers, with money as the usual example. Generalized reinforcers are especially durable because their value does not depend on a single need.
+Secondary reinforcement is contrasted with primary reinforcement. The key distinction is learning history: the secondary reinforcer functions through prior pairing or training. It is not defined simply by whether an item is tangible, social, monetary, or verbal; the relevant question is how it acquired its reinforcing effect.
 
-## Applications
+## Scope and Caution
 
-Token economies in classrooms and institutions, behavior contracts, parent training, and many forms of behavior therapy rely on secondary reinforcement. Counselors also use verbal praise and feedback to strengthen desired actions.
+The concept describes changes in the likelihood of a particular response under specified conditions. It does not mean that every reward works equally for every person or in every setting. In education, parenting, and therapy, claims that a consequence is reinforcing need to be checked against whether the target behavior actually increases.
 
-## Limits
+## Practical Language
 
-Conditioned reinforcers lose force if never again paired with a primary reinforcer. Extrinsic rewards may also reduce interest in an activity under some conditions, a finding discussed in research on intrinsic motivation. Cultural context affects what counts as rewarding.
+“Reward” and “reinforcer” are not synonyms in technical use. A consequence is a reinforcer only when it increases the future probability of the response under the relevant conditions. A stimulus intended as encouragement may fail to have that effect, or may function differently for different people.
 
 ## Sources
 
-- Skinner, B. F. (1953). Science and Human Behavior. Macmillan.
-- Cooper, J. O., Heron, T. E., & Heward, W. L. Applied Behavior Analysis. Pearson.
-- Domjan, M. The Principles of Learning and Behavior. Cengage.
+- American Psychological Association. (2018). *Secondary reinforcement*. APA Dictionary of Psychology. https://dictionary.apa.org/secondary-reinforcement
 - Term source in the Atlas book collection: الإرشاد النفسي عبر مراحل العمر, p. 624.

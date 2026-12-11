@@ -15,38 +15,34 @@ related:
 - id: "dis-mental-and-behavioural-disorders-due-to-use-of-sedatives-or-hypnotics", title: "Mental and Behavioural Disorders due to Use of Sedatives or Hypnotics", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-phencyclidine-intoxication", title: "Phencyclidine Intoxication", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Dose-related symptoms were described in general terms and not verified."
-- "Information on overdose management was intentionally excluded."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Sedative, Hypnotic, or Anxiolytic Intoxication
 
-Sedative, hypnotic or anxiolytic intoxication is a DSM-5 diagnosis for a reversible state of problematic behavioral or psychological change that develops shortly after use of a sedative, hypnotic or antianxiety drug. These drugs include benzodiazepines, barbiturates, and related sleep medicines. The state resembles alcohol intoxication, because the substances act on similar brain systems.
+Sedative, hypnotic, or anxiolytic intoxication is a DSM-5 condition following recent use of a sedative, hypnotic, or anxiolytic. Its essential feature is clinically significant maladaptive behavioral or psychological change developing during or shortly after use.
 
-## Clinical Features
+## Diagnostic Features
 
-DSM-5-TR describes inappropriate sexual or aggressive behavior, mood lability, impaired judgment and impaired social or occupational functioning, along with one or more signs such as slurred speech, incoordination, unsteady gait, nystagmus, impaired attention or memory, and stupor or coma. The signs develop during or shortly after use, and are not due to another medical or mental condition.
+DSM-5 describes examples of behavioral or psychological change as inappropriate sexual or aggressive behavior, mood lability, impaired judgment, or impaired social or occupational functioning. The diagnosis also requires one or more signs developing during or shortly after use: slurred speech, incoordination, unsteady gait, nystagmus, impaired attention or memory, or stupor or coma.
 
-## Substances
+## Differential Considerations
 
-The class includes benzodiazepines, such as diazepam and alprazolam, barbiturates, and the so-called Z-drugs such as zolpidem. All enhance the effect of the inhibitory neurotransmitter GABA. Combining these drugs with alcohol or opioids can intensify effects, with an increased risk of respiratory depression, which is why combined use is regarded as dangerous.
+The signs must not be attributable to another medical condition and must not be better explained by another mental disorder, including intoxication with another substance. Alcohol intoxication may look similar; distinguishing them requires evidence of recent sedative, hypnotic, or anxiolytic ingestion. Intoxication is also distinct from withdrawal, which follows reduction or cessation after prolonged use.
 
-## Course and Complications
+## Associated Information
 
-Effects depend on the dose, the particular drug and its half-life, and the person's tolerance. Mild intoxication resembles drunkenness, while higher doses can cause deep sedation, breathing problems and death. Older people are more sensitive and have an increased risk of falls and confusion. In addition, anterograde amnesia for events during intoxication is described.
+DSM-5 notes that memory impairment can be prominent and may involve anterograde amnesia. It also notes that mixing these agents with alcohol can markedly increase their effects. These statements describe clinical risk and are not instructions for self-assessment or self-treatment.
+
+## Safety
+
+Marked sedation, impaired consciousness, or suspected poisoning requires urgent medical assessment. This page does not provide treatment or dose guidance. Emergency services and local poison-information services are appropriate sources of immediate help.
 
 ## Classification
 
-DSM-5-TR lists the intoxication in the substance-related chapter, coded with or without a use disorder. ICD-10 describes acute intoxication due to use of sedatives or hypnotics. Intoxication is distinguished from withdrawal, which has its own features and risks.
-
-## Care in General Terms
-
-Intoxication with significant sedation is a medical matter that calls for emergency care, and this page gives no instructions for individuals.
+DSM-5 coding varies according to whether a sedative, hypnotic, or anxiolytic use disorder is also present. The diagnosis is based on the clinical criteria, not on the name of a medication alone. A prescribed medicine can be involved in intoxication, while prescribed use by itself does not establish a use disorder.
 
 ## Sources
 
-- American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- World Health Organization. (1992). The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines. World Health Organization.
-- Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
-- VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- American Psychiatric Association. (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.), pp. 556–557. https://psy.fi/wp-content/uploads/2024/07/DSM5.pdf
 - Term source in the Atlas book collection: Dsm 5 الدليل التشخيصي والإحصائي الخامس-باللغة العربية, p. 199.

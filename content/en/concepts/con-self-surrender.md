@@ -14,8 +14,8 @@ related:
 - id: "sch-humanistic", title: "Humanistic Psychology", type: "مدرسة"
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is the Arabic edition of a theories-of-personality textbook; which theorist's use of self-surrender it reports was not checked, so the term is not attributed here."
+- "Religious conversion (William James), 12-step powerlessness, Angyal's use of self-surrender (homonomy), and Pargament's religious coping framework were confirmed via Wikipedia, Guilford Press, and PMC (Xu, 2015); full texts of James (1902), Pargament (1997), and Hall & Lindzey were not examined directly."
+- "The Arabic edition of Hall and Lindzey's textbook (p. 723) could not be checked publicly to confirm which theorist's use of self-surrender it reports."
 - "The term is used in religious, therapeutic and psychological writing with different meanings; the page describes them generally."
 ---
 

@@ -15,8 +15,8 @@ related:
 - id: "con-self-actualization", title: "Self-Actualization", type: "مفهوم"
 - id: "sch-cognitive-behavioral", title: "Cognitive Behavioral Therapy (CBT)", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The term is used by several therapy traditions and could not be tied to one author; the page describes the idea in general terms."
+- "The term is not a single standardized construct; an open article on intrapersonal conflict confirmed the goal-conflict categories and the relevance of self-discrepancies."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Self-Conflict

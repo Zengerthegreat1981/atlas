@@ -15,17 +15,17 @@ related:
 - id: "dis-associative-aphasia", title: "Associative Aphasia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-schizophrenia", title: "Schizophrenia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact meaning of this term in older literature (paraphasia-like speech in schizophrenia) was not confirmed in a source page."
-- "Its originator was not identified."
+- "The term schizoparaphasia was not found in any source opened; it may be an unstandardized blend of schizophasia and paraphasia, and its meaning here rests on the Arabic dictionary entry, which could not be checked."
+- "Its originator was not identified. A French terminology entry on schizophasie describes a related disturbance of language production in some people with mental illness."
 ---
 
 # Schizoparaphasia
 
-Schizoparaphasia is a rare term from older psychiatric and psychology dictionaries for the disorganized, word-substituting speech seen in some people with schizophrenia, comparable to paraphasia in aphasia. The Arabic source renders it as schizophrenic paraphasia. It is not a current diagnostic term, but it points to a long-standing question in psychiatry, namely how language disturbance in psychosis differs from language disturbance caused by brain damage.
+Schizoparaphasia is a rare, non-standard term, found only in an Arabic psychology dictionary and not confirmed in other sources, for the disorganized, word-substituting speech seen in some people with schizophrenia, comparable to paraphasia in aphasia. The Arabic source renders it as schizophrenic paraphasia. It is not a current diagnostic term, but it points to a long-standing question in psychiatry, namely how language disturbance in psychosis differs from language disturbance caused by brain damage.
 
 ## Meaning
 
-Paraphasia means the unintended substitution of words or sounds in speech, as in aphasia after a stroke. Applied to schizophrenia, the term describes speech in which words are replaced or combined in unusual ways, producing fragments that are hard to follow. Related older terms include word salad and neologism. Dictionaries list the word briefly, without extended case descriptions.
+Paraphasia means the unintended substitution of words or sounds in speech, as in aphasia after a stroke. Applied to schizophrenia, the term describes speech in which words are replaced or combined in unusual ways, producing fragments that are hard to follow. Related older terms include word salad and neologism. The word is listed only briefly in the source dictionary. A related French term, schizophasie, describes deliberate, wordplay-laden speech in some people with mental illness that differs from jargon aphasia.
 
 ## Formal Thought Disorder
 

@@ -15,8 +15,8 @@ related:
 - id: "dis-auditory-aphasia", title: "Auditory Aphasia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-competence-aphasia", title: "Competence Aphasia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The term has several uses in aphasia literature; which early classification introduced the term was not confirmed."
-- "The anatomical correlates were mentioned only generally."
+- "Luria's classification of semantic aphasia, associated temporo-parieto-occipital lesions, and distinctions from transcortical sensory aphasia and semantic dementia were confirmed via PMC (Leblanc, 2024), Wikipedia, and Crossref; Head's original 1926 text, Goodglass & Kaplan (1983), Sadock et al. (2017), and the APA Dictionary entry were not examined directly."
+- "The Arabic source dictionary (Zahran, p. 466) could not be checked publicly."
 ---
 
 # Semantic Aphasia

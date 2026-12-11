@@ -13,33 +13,34 @@ related:
 - id: "con-serotonin-dysregulation", title: "Serotonin Dysregulation", type: "مفهوم"
 - id: "con-neuroplasticity", title: "Neuroplasticity", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic psychiatric pharmacology reference; its specific examples were not consulted."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Second Messenger
 
-A second messenger is a small molecule that relays and amplifies a signal inside a cell after a neurotransmitter, hormone or other first messenger binds a receptor on the cell surface. In psychiatric pharmacology the concept explains how a brief chemical signal at a synapse can change enzyme activity, ion channels and gene expression, and why many psychotropic drugs act through receptor systems whose effects unfold over days or weeks.
+A second messenger is an ion or molecule inside a cell whose concentration changes after a receptor is stimulated by a first messenger, such as a neurotransmitter, hormone, or drug. It relays and can amplify the receptor signal by initiating cellular activities. The term describes intracellular signalling; it is not itself an explanation of a psychiatric disorder.
 
-## Core Idea
+## Signalling Role
 
-The first messenger, such as a neurotransmitter, does not enter the cell. It binds a receptor, often a G protein-coupled receptor, and the receptor activates an enzyme that produces a second messenger inside the cell. Familiar examples include cyclic AMP, cyclic GMP, calcium ions, inositol trisphosphate and diacylglycerol. Each second messenger then activates protein kinases or other targets, which add phosphate groups to proteins and change their function.
+A first messenger acts at a receptor. Some receptors couple to G proteins, which can alter intracellular signalling and the opening or closing of ion channels. The important point is the sequence: receptor stimulation is followed by a change inside the cell, and that change can affect more than one downstream target. This provides a mechanism by which a signal at the cell surface can have wider cellular effects.
 
-## Why It Matters in Psychiatry
+## Common Examples
 
-Signal amplification means that one receptor activation can alter many downstream molecules. This helps explain why the effects of a drug are not simply proportional to its occupancy of receptors and why neurons can adapt to prolonged drug exposure. Textbooks on psychopharmacology describe how changes in these cascades may contribute to delayed therapeutic effects and to tolerance, although the exact links to clinical outcomes remain under study.
+The APA Dictionary identifies cyclic AMP, cyclic GMP, inositol trisphosphate (IP3), and calcium ions as second messengers. Their roles depend on cell type, receptor, and context. A list of second messengers should therefore not be read as a list of causes of symptoms or as proof that a medication has one simple mechanism.
 
-## Examples in Drug Action
+## Relevance to Psychiatry
 
-Several classes of medication influence second-messenger pathways. Some mood-related research has examined the phosphoinositide pathway and cyclic AMP signalling, and the actions of lithium have been studied in relation to inositol metabolism. These examples illustrate the idea without implying that a single pathway accounts for a clinical effect.
+Neurotransmitters and drugs can act through receptors connected to intracellular pathways, so second-messenger signalling is relevant to neuropsychopharmacology. It helps distinguish the immediate binding of a drug or transmitter from downstream cellular responses. Clinical effects, however, involve interacting neural circuits, individual differences, and many processes beyond a single signalling pathway.
 
 ## Limits
 
-The second-messenger model is a description of intracellular chemistry, not a theory of mental disorders. Findings from cell and animal studies do not translate automatically into explanations of symptoms, and many pathways interact.
+The term is biochemical and descriptive. It does not establish that a particular second messenger causes a mental disorder, predicts an individual response to treatment, or supplies a clinical diagnosis. Findings about a pathway need separate evidence before they can support a clinical claim.
+
+## Terminology
+
+“Second” indicates the signal’s position in a signalling sequence, not that it is less important than the receptor or the first messenger. The same molecule can have different effects in different cells because receptors, enzymes, channels, and downstream targets differ. For this reason, a pathway label alone cannot determine a person’s symptoms or treatment outcome.
 
 ## Sources
 
-- Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (Eds.). Principles of Neural Science (6th ed.). McGraw-Hill.
-- Stahl, S. M. Stahl's Essential Psychopharmacology: Neuroscientific Basis and Practical Applications. Cambridge University Press.
-- Alberts, B., et al. Molecular Biology of the Cell. W. W. Norton.
+- American Psychological Association. (2018). *Second messenger*. APA Dictionary of Psychology. https://dictionary.apa.org/second-messenger
 - Term source in the Atlas book collection: المرجع الدوائي فى الطب النفسي (2), p. 26.

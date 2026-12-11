@@ -15,37 +15,36 @@ related:
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 - id: "con-narcissistic-regression", title: "Narcissistic Regression", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "Later developments by other psychoanalysts (for example on pathological narcissism) are only mentioned generally."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Secondary Narcissism
 
-Secondary narcissism is a psychoanalytic term for self-love that arises when libido, once directed to other people or objects, is withdrawn and turned back toward the self. It is contrasted with primary narcissism, the early state in which the infant's libido is invested in itself. The distinction goes back to Freud's essay on narcissism and was widely discussed in later psychoanalytic theory.
+Secondary narcissism is a psychoanalytic term for the return to the ego of libido withdrawn from objects. It is part of Freud’s metapsychological vocabulary and is distinct from a diagnosis, a personality trait measure, or ordinary self-regard.
 
-## Origins
+## Psychoanalytic Meaning
 
-In his discussion of narcissism, Freud described an original libidinal investment of the ego and a later phase in which part of that energy is sent out to objects. If the objects are lost or disappoint, the libido can return to the ego. This return was called secondary narcissism.
+The term describes a proposed movement of libidinal investment: interest previously directed toward external objects is withdrawn and reinvested in the ego. Reference accounts connect Freud’s 1914 discussion of secondary narcissism with a lack of interest in the external world and with grandiose delusions in the clinical theory of his time.
 
-## Core Idea
+## Relation to Primary Narcissism
 
-Secondary narcissism is not the same as healthy self-esteem. Psychoanalytic writers used it to understand states in which the person withdraws interest from the outside world, as in severe psychosis, hypochondria, or in grandiose self-absorption after a major disappointment. The self becomes a substitute for lost relationships.
+Freud contrasted secondary narcissism with primary narcissism. The distinction depends on concepts of ego-libido and object-libido that belong to psychoanalytic theory. It should not be treated as a direct developmental finding or as a contemporary diagnostic distinction.
 
-## Later Developments
+## Historical Scope
 
-Writers such as Kernberg and Kohut proposed different accounts of pathological and healthy narcissism, and not all adopt Freud's energy language. Object-relations theorists generally place less emphasis on the idea of a primary state and more on early relationships.
+Secondary narcissism has been discussed in psychoanalytic writing on psychosis, identification, and the ego ideal. Freud returned to related issues in later work, including *Mourning and Melancholia*, *Group Psychology and the Analysis of the Ego*, and *The Ego and the Id*. These links concern the history of a theory rather than evidence that the term explains present-day symptoms.
 
-## Applications
+## Caution
 
-The concept appears in clinical formulations of narcissistic personality, in discussions of regression after trauma, and in literary and cultural criticism. It helps describe why a person who feels abandoned may become preoccupied with their own importance or suffering.
+The construct is theory-bound and its libido language is not the standard vocabulary of contemporary empirical personality research. It should not be used to label someone as selfish, to infer a diagnosis, or to replace an assessment of psychosis, mood, or personality functioning.
 
-## Criticism
+## Reading the Concept
 
-Libido theory has been criticized as hard to test, and the evidence for primary narcissism in infancy is disputed by developmental researchers. Contemporary psychology tends to study narcissism through trait measures rather than through this model.
+The word “secondary” does not mean minor or morally worse. It marks a proposed later return of investment to the ego after object investment. Keeping that technical meaning clear prevents the term from being confused with everyday uses of “narcissism.”
+
+It also avoids treating a historical theoretical concept as a direct description of observable character.
 
 ## Sources
 
-- Freud, S. (1914). On Narcissism: An Introduction. In the Standard Edition of the Complete Psychological Works of Sigmund Freud, Vol. 14. Hogarth Press.
-- Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
-- Kernberg, O. F. (1975). Borderline Conditions and Pathological Narcissism. Jason Aronson.
+- Vincent, M. (n.d.). *Narcissism, secondary*. International Dictionary of Psychoanalysis, via Encyclopedia.com. https://www.encyclopedia.com/psychology/dictionaries-thesauruses-pictures-and-press-releases/narcissism-secondary
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 315.

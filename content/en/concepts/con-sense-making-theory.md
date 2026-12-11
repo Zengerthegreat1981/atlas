@@ -14,8 +14,8 @@ related:
 - id: "con-problem-solving-learning-gagne", title: "Problem-Solving Learning", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "Sense-making is used in communication studies (often linked to Brenda Dervin) and in organizational studies (often linked to Karl Weick); which tradition the Arabic source on negotiation psychology draws on was not checked, so the page describes both generally."
+- "Weick's organizational sensemaking approach, Dervin's sense-making tradition, and bibliographic records for Weick (1993, 1995) and Dervin (1998) were confirmed via Wikipedia, Crossref, and OpenLibrary; full texts of those works were not examined directly."
+- "The Arabic source on negotiation psychology in crisis (Al-Asmi & Mukhaimer, p. 359) could not be checked publicly to confirm which tradition it draws on; the page describes both traditions generally."
 ---
 
 # Sense-Making Theory

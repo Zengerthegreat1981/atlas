@@ -13,8 +13,8 @@ related:
 - id: "con-aging", title: "Aging", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The source is an Arabic dictionary of modern psychology and education; its definition was not consulted. The page notes that the term is outdated in clinical practice."
+- "Historical usage of senility/senile dementia, DSM-5 and ICD-11 neurocognitive disorder classification, reversible mimics (delirium, depression, thyroid disease, vitamin deficiency, infection), and the Salthouse (2010) bibliographic record were confirmed via Wikipedia, Simple English Wikipedia, WHO, and OpenLibrary; full texts of DSM-5, ICD-11, and Salthouse (2010) were not examined directly."
+- "The Arabic dictionary of modern psychology and education (p. 217) could not be checked publicly; the page notes that the term is outdated in clinical practice."
 ---
 
 # Senility

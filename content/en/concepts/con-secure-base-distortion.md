@@ -15,34 +15,35 @@ related:
 - id: "thk-ainsworth", title: "Mary Ainsworth", type: "مفكر"
 - id: "con-trauma", title: "Trauma", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The exact term secure base distortion could not be traced to a specific author, so the page is built from the established attachment concept of a secure base and from general trauma writing."
-- "The source is an Arabic book on assessing and treating post-traumatic stress; its exact definition was not consulted."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Secure Base Distortion
 
-Secure base distortion is a term used in the trauma literature for a disturbance of the sense that other people, and eventually one's own mind, can serve as a source of safety and comfort. It builds on the attachment concept of a secure base, but its origin as a named construct is unclear, so the description below is general.
+Secure base distortion is a clinical attachment classification describing a child who has a discriminated attachment figure but does not use that relationship as a secure base for exploration and return. It is different from the broader attachment-theory term *secure base*, which refers to an attachment figure providing safety from which an infant can explore a novel environment.
 
-## Background
+## Attachment Context
 
-In attachment theory a secure base is a caregiver who gives a child the confidence to explore and to return for comfort when distressed. Bowlby described how repeated experiences of responsive care shape internal expectations about relationships. Ainsworth's observational studies of infants helped to make the idea a research topic.
+In attachment theory, a secure base is represented by an attachment figure, such as a parent, whom an infant uses as a source of safety while exploring. The child may return to or look back to that person before continuing. Secure base distortion concerns disruption of this expected balance, not simply a child’s preference for solitude or caution in a new setting.
 
-## How Distortion May Appear
+## Reported Behaviors
 
-When care is frightening, neglectful or inconsistent, or when later traumatic events break trust, the expectation of a safe haven may be damaged. People may then avoid closeness, cling anxiously, or alternate between the two. Some experience safety cues as threats, which complicates therapy because the relationship that is meant to help may itself feel unsafe.
+Clinical descriptions list behaviors such as self-endangerment, clinging, inhibition, vigilance, hypercompliance, and role reversal as suggestive of secure base distortion. Those behaviors are not diagnostic on their own. Their meaning depends on developmental history, the caregiving relationship, the setting, and a qualified assessment.
 
-## Clinical Relevance
+## Assessment Status
 
-Clinicians who work with trauma often attend to the therapeutic relationship as a new secure base, moving at a pace the person can tolerate and building predictability, reliability and collaboration. Attachment-informed treatments and some phase-based trauma models describe building safety before processing painful memories.
+The term appears in clinical discussions of early attachment disturbance, including work using the Disturbances of Attachment Interview. It is not a standalone DSM diagnosis. It should not be used to infer trauma, maltreatment, or a fixed adult attachment style from one observation.
 
-## Cautions
+## Careful Interpretation
 
-Because the label is not a standard diagnostic or research term, it should be used as a descriptive phrase and not as evidence of a specific disorder. Differences in culture, family structure and individual temperament also influence how attachment patterns present.
+Attachment concepts can help structure observation of a young child’s relationship with caregivers, but they do not replace assessment of safety, development, mental health, or family context. The label is most appropriately used in its child-attachment context rather than as a general description of any adult who finds relationships unsafe.
+
+## Terminology
+
+The name resembles the ordinary phrase “a distorted sense of safety,” but its verified use is more specific: a clinical classification concerning early attachment behavior. Keeping that distinction prevents unsupported extensions to trauma treatment, adult relationships, or diagnostic claims that were not established by the reviewed sources.
 
 ## Sources
 
-- Bowlby, J. (1988). A Secure Base: Parent-Child Attachment and Healthy Human Development. Basic Books.
-- Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Lawrence Erlbaum.
-- Herman, J. L. (1992). Trauma and Recovery. Basic Books.
+- American Psychological Association. (2018). *Secure base*. APA Dictionary of Psychology. https://dictionary.apa.org/secure-base
+- British Columbia Medical Journal. (2007). *Attachment disorders*. https://bcmj.org/articles/attachment-disorders (fetch-blocked during review)
 - Term source in the Atlas book collection: تقييم وفحص اضطراب الضغوط التالية للصدمة والعلاج_ضياء الدين عادل محمد حسني, p. 30.

@@ -13,8 +13,8 @@ related:
 - id: "con-cognitive-schemata", title: "Cognitive Schemata", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The page uses the standard top-down processing sense; the source chapter's own account was not checked."
+- "The Arabic source chapter (p. 304) could not be checked for its own account."
+- "The description of Bartlett's memory work was confirmed from an opened reference page; the books by Fiske and Taylor and by Beck were not opened."
 ---
 
 # Schema-Driven Processing

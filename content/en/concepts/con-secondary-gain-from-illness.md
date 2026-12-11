@@ -14,37 +14,35 @@ related:
 - id: "sch-psychoanalysis", title: "Psychoanalysis", type: "مدرسة"
 - id: "thk-freud", title: "Sigmund Freud", type: "مفكر"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page does not attribute the distinction to a specific text of Freud beyond saying it arose in psychoanalytic writing."
+- "The Arabic source-book citation was not publicly checked."
 ---
 
 # Secondary Gain From Illness
 
-Secondary gain from illness refers to the indirect benefits a person receives because of being ill, such as attention, sympathy, release from duties, financial support or influence over others. The term is used in psychoanalytic and medical literature to distinguish these benefits from the primary gain, the reduction of inner conflict or anxiety that a symptom itself may provide.
+Secondary gain is an advantage obtained as a result of illness. Dictionary definitions give examples such as increased attention, disability benefits, or release from unpleasant responsibilities. In psychoanalytic usage, it is distinguished from primary gain, which concerns relief from anxiety or internal conflict associated with a neurosis.
 
-## Origins
+## What the Term Does and Does Not Mean
 
-The distinction between primary and secondary gain grew out of early psychoanalytic work on conversion symptoms and neurosis. Primary gain was linked to the symptom keeping an unwanted conflict out of awareness. Secondary gain was the further advantage obtained from the social environment once the symptom existed.
+The term identifies possible consequences of illness in a social setting. It does not, by itself, show that symptoms are fabricated, voluntary, or less distressing. A person can experience a genuine illness while also receiving care, sympathy, practical assistance, or relief from obligations. The presence of an advantage is not proof of motive or causation.
 
-## Core Idea
+## Relation to Primary Gain
 
-Secondary gain does not mean that the person is pretending. A symptom can be genuine and distressing while the surrounding responses also reinforce it. In learning terms, attention and relief from demands can act as reinforcement that maintains illness behavior, an interpretation shared by behavioral and psychoanalytic traditions.
+The psychoanalytic distinction separates benefits arising from others’ reactions to illness from the proposed internal relief called primary gain. The APA Dictionary describes secondary gain as additional to primary gain and notes that it may include attention, sympathy, avoidance of work, or influence over others. These are theoretical and clinical concepts, not diagnostic criteria.
 
-## Distinctions
+## Clinical Caution
 
-It is different from malingering, in which symptoms are deliberately produced or exaggerated for an external goal, and from factitious disorder, in which the aim is to assume the sick role. In practice clinicians often cannot judge motives with certainty, and the term can carry a judgmental tone if used carelessly.
+Because the expression can be experienced as blaming, it requires careful and evidence-based use. A clinician should not infer intentional behavior or dismiss symptoms merely because practical consequences exist. Assessment needs to consider medical findings, distress, functioning, context, and alternative explanations.
 
-## Clinical Use
+## Scope
 
-Recognition of secondary gain matters in chronic pain, functional neurological symptoms, work injury and disability claims. Treatment plans may adjust the way family members and institutions respond, reward recovery rather than illness behavior and address the person's unmet needs without blaming them.
+Secondary gain is a descriptive concept used in some psychological and medical discussions. It is not a diagnosis and does not determine whether a person has a particular disorder. It should not be used to substitute for a full assessment of symptoms or needs.
 
-## Criticism
+## Documentation
 
-Some writers argue that the idea is overused to dismiss patients whose symptoms lack a clear medical explanation. Evidence for it is mostly clinical and observational, so it should be offered as one possible contributor, not a conclusion.
+When the concept is used in clinical discussion, the claimed benefit and the evidence for it should be specified rather than assumed. Practical support, accommodation, and care may be necessary responses to illness; their presence should not be recast as evidence against the person reporting symptoms.
 
 ## Sources
 
-- American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders (5th ed.). American Psychiatric Publishing.
-- Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psycho-Analysis. Hogarth Press.
-- VandenBos, G. R. (Ed.). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
+- American Psychological Association. (2015). *Secondary gain*. In *APA Dictionary of Psychology* (2nd ed.).
+- Dictionary.com. (2023). *Secondary gain*. https://www.dictionary.com/browse/secondary-gain
 - Term source in the Atlas book collection: معجم علم النفس ٥ (2), p. 5.

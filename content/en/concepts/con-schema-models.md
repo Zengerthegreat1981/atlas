@@ -14,8 +14,8 @@ related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 - id: "con-schema-driven-processing", title: "Schema-Driven Processing", type: "مفهوم"
 gaps:
-- "The Arabic source entry was not consulted for wording; no source page was opened while writing."
-- "The source text was not checked for which models it groups under this heading; the page names the main traditions."
+- "The Arabic source (Al-Taallum al-Maarifi) could not be checked for which models it groups; the page names the main traditions."
+- "Piaget's assimilation and accommodation, frames and scripts, Beck's negative self-schemas and Young's schema therapy were confirmed from an opened reference page; the Rumelhart and Ortony chapter and the Piaget book were not opened."
 ---
 
 # Schema Models

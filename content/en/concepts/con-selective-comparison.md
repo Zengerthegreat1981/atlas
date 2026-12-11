@@ -14,8 +14,8 @@ related:
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 - id: "con-creativity", title: "Creativity", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The three selective processes are tied to Sternberg and Davidson's insight work from memory; the exact publication details are given only generally."
+- "Sternberg and Davidson's 1983 article was checked against the publisher record; it defines selective comparison as relating new information to old information in a novel way."
+- "The Arabic source-book citation was not publicly checkable, so the page remains marked unverified."
 ---
 
 # Selective Comparison

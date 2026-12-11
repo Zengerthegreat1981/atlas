@@ -15,8 +15,8 @@ related:
 - id: "dis-bipolar-i", title: "Bipolar I Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mania-with-psychotic-symptoms", title: "Mania with Psychotic Symptoms", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording of the manic type was not checked in a source page."
-- "Differences from bipolar disorder with psychotic features were described only in general terms."
+- "The ICD-10 code (F25.0) and general description were confirmed on a public code page; the WHO 1992 clinical-guidelines wording was not opened."
+- "The DSM-5-TR bipolar type and two-week criterion were checked against a secondary summary only; differences from bipolar disorder with psychotic features were described in general terms, and the Arabic source book (p. 358) could not be checked."
 ---
 
 # Schizoaffective Disorder Manic Type
