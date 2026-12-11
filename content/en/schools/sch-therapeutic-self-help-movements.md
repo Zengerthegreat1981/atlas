@@ -4,6 +4,7 @@ id: "SCH-13436"
 type: "مدرسة"
 part: "psychology"
 level: "مبتدئ"
+quality: "unverified"
 title: "Therapeutic Self-Help Movements"
 en: "Therapeutic Self-Help Movements"
 crumb: "Psychology ← Schools ← Therapeutic Self-Help Movements"
@@ -28,7 +29,7 @@ Groups are free to participants, non-professional and run by consensus. A refere
 
 ## Scale
 
-AA estimates nearly two million active members in over 120,000 groups across 160 countries.
+AA estimates nearly two million active members in over 120,000 groups across about 180 countries.
 
 ## Evaluation and Criticism
 

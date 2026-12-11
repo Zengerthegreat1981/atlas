@@ -17,11 +17,11 @@ gaps: []
 
 # Thorne Model
 
-The Thorne model refers, in the Arabic integrative counseling and psychotherapy text this term comes from, to the eclectic or integrative approach associated with the American psychologist Frederick C. Thorne. Eclecticism in counseling means choosing methods from different theories according to the client and the problem, rather than adhering to one school. I could not open a source describing Thorne's model in detail, so everything specific here is badged unverified.
+The Thorne model refers, in the Arabic integrative counseling and psychotherapy text this term comes from, to the eclectic or integrative approach associated with the American psychologist Frederick C. Thorne. Eclecticism in counseling means choosing methods from different theories according to the client and the problem, rather than adhering to one school. A library listing and a history article I opened confirm Thorne's 1950 book on eclectic counseling; further details rest on a single secondary article, so specifics remain badged unverified.
 
 ## Origins
 
-A search result summarizing the SAGE Encyclopedia of Theory in Counseling and Psychotherapy says that Thorne's work in the late 1950s is often considered the inauguration of eclecticism in counseling and psychotherapy, and that a decade later Arnold Lazarus articulated a comprehensive technical eclecticism. The encyclopedia page I opened did not mention Thorne, so this attribution rests on the search summary only.
+Frederick Charles Thorne (1909-1978) held both a medical degree and a doctorate in psychology. A history article I opened says he founded the *Journal of Clinical Psychology* in 1945 and edited it for decades. His 1950 book *Principles of Personality Counseling: An Eclectic Viewpoint* is listed in the Online Books Page, and the same article presents it as the first serious attempt to systematize eclectic practice. The article names Alfred Adler, Prescott Lecky and D. O. Hebb as influences. Earlier text on this page, drawn from a search summary, placed Thorne's work in the late 1950s; the 1950 date replaces it. Arnold Lazarus later articulated technical eclecticism; the Wikipedia article on eclectic psychotherapy cites his 1967 paper "In support of technical eclecticism" (*Psychological Reports*).
 
 ## Core Idea
 
@@ -33,6 +33,7 @@ Eclecticism is criticized for lacking a unifying theory and for leaving selectio
 
 ## Sources
 
-- Thorne, F. C. (1950s onward). Writings on eclectic psychology and counseling (specific titles not confirmed in the sources opened).
+- Thorne, F. C. (1950). *Principles of Personality Counseling: An Eclectic Viewpoint*. Journal of Clinical Psychology (listing at https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha000426642).
+- "From Insult to Evidence: A History of Eclectic Psychotherapy" (gettherapybirmingham.com/blog/history-of-eclectic-psychotherapy/).
 - "Integrative approaches: Overview." In *The SAGE Encyclopedia of Theory in Counseling and Psychotherapy* (2017), pp. 547-552. SAGE (introductory text opened).
 - Term source: Arabic *Counseling and Psychotherapy: An Integrative Perspective*, page 10, per the Atlas terms manifest.
