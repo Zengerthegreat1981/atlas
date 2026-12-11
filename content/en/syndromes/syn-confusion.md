@@ -4,6 +4,7 @@ id: "SYN-0213"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Confusion"
 en: "Confusion"
 crumb: "Psychiatry ← Syndromes ← Confusion"
@@ -14,27 +15,26 @@ gaps: []
 
 # Confusion
 
-Confusion is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Confusion, in clinical use, is a symptom: disorientation and unclear thinking. When it comes on suddenly and severely it is usually delirium. The page assumes this sense for the source book, which was not confirmed. This is educational material, not a diagnosis for any individual.
 
-## Meaning and scope
+## Delirium as the acute form
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Confusion must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+MedlinePlus describes delirium as sudden, severe confusion caused by rapid changes in brain function, often due to physical or mental illness, usually temporary and reversible. Features include rapid shifts between mental states (for example from lethargy to agitation), changes in alertness that are often worse at night, disorientation to time or place, memory problems, disorganised thinking, emotional change, sleep disruption, and trouble concentrating.
 
-## Assessment context
+## Causes
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+MedlinePlus lists infections (urinary tract infection, pneumonia, meningitis), alcohol or drug overdose or withdrawal, electrolyte or chemical imbalance, certain medicines (pain medicines, sedatives, anticholinergics), severe sleep loss, poisons, anaesthesia and surgery, and autoimmune disease. It is common in intensive care units, especially in older adults.
 
-## Classification and change
+## Evaluation and treatment
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+Assessment includes a neurologic exam with mental status and cognitive testing, with blood and urine tests, chest X-ray, spinal tap, EEG, and head CT or MRI used as needed. Treatment aims to find and reverse the cause, for instance by changing medicines or treating infection, with supportive measures such as hearing aids, glasses, reality orientation, lighting, and clocks and calendars. Delirium often lasts about a week, and full mental recovery may take several weeks.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+MedlinePlus advises contacting a health care provider about any rapid change in mental status. Other forms of confusion, such as gradual decline in dementia, were not covered in the source opened. The page was last reviewed on 27 October 2025.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- MedlinePlus, US National Library of Medicine. Delirium. https://medlineplus.gov/ency/article/000740.htm
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤ (from docx)*, p. 6.
 

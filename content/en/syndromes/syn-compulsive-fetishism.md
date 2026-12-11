@@ -4,6 +4,7 @@ id: "SYN-0212"
 type: "متلازمة"
 part: "psychiatry"
 level: "متوسط"
+quality: "unverified"
 title: "Compulsive Fetishism"
 en: "Compulsive Fetishism"
 crumb: "Psychiatry ← Syndromes ← Compulsive Fetishism"
@@ -14,27 +15,22 @@ gaps: []
 
 # Compulsive Fetishism
 
-Compulsive Fetishism is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Compulsive fetishism is not a standard diagnostic term. The page for fetishistic disorder on Psychology Today does not mention it, and the closest current DSM-5 category is fetishistic disorder, so the origin of this label in the source book is unconfirmed. This is educational material, not a diagnosis for any individual.
 
-## Meaning and scope
+## The related DSM-5 category
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Compulsive Fetishism must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+Psychology Today summarises the DSM-5 criteria for fetishistic disorder: for at least six months, recurrent, intense, sexually arousing fantasies, urges, or behaviours involving nonliving objects or a highly specific focus on nongenital body parts, causing significant distress or impairment. The objects are not cross-dressing clothing or devices designed for genital stimulation such as a vibrator. A fetish alone is not a disorder; a diagnosis requires distress, impairment, or arousal that depends on the fetish. The older term partialism, for focus on nongenital body parts, has been folded into the disorder in DSM-5.
 
-## Assessment context
+## Causes and treatment
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
-
-## Classification and change
-
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The same page says no cause has been conclusively established. Proposed factors include childhood conditioning or learning, biological factors such as differences in brain development, and cultural influences. Treatment is usually long-term and may combine therapy and medication. It lists antiandrogens, antidepressants such as fluoxetine, and cognitive-behavioural approaches such as sensitization, aversive conditioning, and reconditioning, and says evidence for combined treatment is inconclusive. Because desire may persist, the focus is often on coping.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+Whether the source book meant a compulsive pattern of fetishistic behaviour, or used an older classification, was not determined. Psychology Today is a secondary source; the DSM-5 text itself was not consulted.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Psychology Today. Fetishistic disorder. https://www.psychologytoday.com/gb/conditions/fetishistic-disorder
 - Atlas source term: *كتاب التكيف النفسي مصطفي فهمي*, p. 299.
 

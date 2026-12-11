@@ -15,27 +15,26 @@ gaps: []
 
 # Circumscribed Amnesia
 
-Circumscribed Amnesia is a clinical or descriptive term for a pattern of symptoms, signs, behaviour, or experience. In this Atlas it is presented as a reference label, not as a diagnosis for any individual. Its value is in distinguishing the named pattern from possible causes, overlapping conditions, and the terminology of current classification systems.
+Circumscribed amnesia, also called localized amnesia, is a form of dissociative amnesia: failure to recall events during one bounded period of time. The Johns Hopkins Psychiatry Guide calls it the most common form. The APA Dictionary entry was not found, so the wording here rests on that guide. This is educational material, not a diagnosis for any individual.
 
-## Meaning and scope
+## Meaning
 
-Terms in clinical writing do not all have the same standing. Some name current diagnostic entities, some describe symptoms or neurological signs, and some are historical or informal expressions. Circumscribed Amnesia must therefore be interpreted in context. The label by itself does not determine cause, duration, severity, functional impact, or a suitable response.
+Dissociative amnesia is defined in DSM-5, as summarised by the guide, by inability to recall important autobiographical information, typically traumatic or stressful, that is inconsistent with ordinary forgetting. It involves an apparent disruption of the normal integration of consciousness, memory, identity, emotion, perception, body representation, motor control, and behaviour.
 
-## Assessment context
+## Related patterns
 
-Careful assessment considers onset, course, associated symptoms, medical and substance factors, medication effects, and functional change. Similar presentations may have different explanations. A clinician may need to distinguish a descriptive label from a formal diagnosis, or a neurological symptom from a psychiatric disorder.
+The guide lists other subtypes for contrast: selective amnesia (recall of some, but not all, of a circumscribed period or traumatic event), systematized amnesia (loss of a specific category of information), continuous amnesia (loss of memory for each new event as it occurs), and generalized amnesia (rare, complete loss of life history). It notes possible overlap with dissociative fugue and names functional neurological symptom disorder, PTSD, and acute stress disorder as related conditions.
 
-## Classification and change
+## Classification and debate
 
-Professional terminology changes with evidence and classification systems. Older labels can remain useful for locating historical literature even if current manuals use a different umbrella term or a more specific category. This entry does not equate terms unless an authoritative source makes that relationship explicit.
+The condition was formerly called psychogenic amnesia, sits under DSM-5 dissociative disorders, and is described as controversial; the concept of repressed memory remains debated. The guide gives no prevalence figures. Treatment is not covered in the part of the guide that could be read.
 
 ## Limits
 
-This is educational material, not medical advice. Sudden changes in consciousness, behaviour, neurological function, or safety warrant prompt professional assessment. The page uses neutral language and does not assume that a label fully explains a person’s experience.
+Memory loss with a physical cause (injury, seizure, intoxication, dementia) needs medical assessment before a dissociative explanation is considered. Sudden memory loss warrants prompt professional assessment.
 
 ## Sources
 
-- American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders* (5th ed., text rev.). 2022.
-- World Health Organization. *International Classification of Diseases 11th Revision (ICD-11)*. 2022.
+- Johns Hopkins Psychiatry Guide. Dissociative amnesia (excerpt available without subscription). https://www.hopkinsguides.com/hopkins/pview/Johns%20Hopkins%20Psychiatry%20Guide/787157/all/Dissociative%20Amnesia
 - Atlas source term: *(طب نفسي وعلاجي 705) ٢٠٢٤*, p. 1.
 
