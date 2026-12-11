@@ -14,7 +14,8 @@ related:
 - id: "con-multistage-testing", title: "Multistage Testing", type: "مفهوم"
 - id: "con-psychomotor-speed", title: "Psychomotor Speed", type: "مفهوم"
 gaps:
-- "Arabic title in the manifest does not match the English term; page follows the standard psychometric sense."
+- "Gulliksen's work on speeded-test reliability and the split-half caution were confirmed in public sources; the textbook editions were not opened."
+- "The Arabic title in the manifest does not match the English term; page follows the standard psychometric sense, and the Arabic source-book citation could not be checked."
 ---
 
 # Speededness

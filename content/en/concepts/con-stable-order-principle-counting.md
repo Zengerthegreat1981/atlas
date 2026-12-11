@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
-- "Source book's content not read; summary follows the general literature."
+- "The five Gelman and Gallistel principles and the stable-order definition were confirmed in public summaries; the Fuson and Wynn references were not opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Stable Order Principle

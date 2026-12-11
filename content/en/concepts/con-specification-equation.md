@@ -14,7 +14,8 @@ related:
 - id: "con-factor-theory", title: "Factor Theory", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "Exact form of the equation in the source textbook was not read."
+- "Exact form of the equation in the source textbook was not read; opened sources confirm only the Cattell 1946 book and a brief mention of specification equations."
+- "The Hall, Lindzey and Campbell and Mischel references and the Arabic source-book citation were not checked."
 ---
 
 # Specification Equation

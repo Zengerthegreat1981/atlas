@@ -16,7 +16,8 @@ related:
 - id: "dis-fine-motor-skills-disability", title: "Fine Motor Skills Disability", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mixed-disorder-of-scholastic-skills", title: "Mixed Disorder of Scholastic Skills", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The attribution of the three-subtype scheme and the bibliographic details of the Deuel reference were not confirmed."
+- "The attribution of the full three-subtype scheme to Deuel was not confirmed; opened sources credit him only with the spatial subtype."
+- "The Arabic source-book citation could not be checked."
 - "Empirical support for the spatial subtype is limited."
 ---
 
@@ -30,7 +31,7 @@ Reports describe text with uneven spacing between words, crooked lines, irregula
 
 ## Subtype Frameworks
 
-A classification attributed in the literature to Deuel divides dysgraphia into dyslexic, motor clumsy and spatial forms. The spatial form is linked to difficulty with visuospatial organization. This subtype scheme is used descriptively in educational texts, but its empirical support is limited, and the attribution was not checked here.
+Deuel (1995) is credited in later reviews with describing a spatial form of dysgraphia, thought to involve spatial perception problems that affect letter spacing and strongly affect drawing, with oral spelling and finger tapping preserved while drawing, spontaneous writing and copying are impaired. A three-way division into dyslexic, motor clumsy and spatial forms is also attributed to Deuel, but the sources opened credited him only with the spatial form. This subtype scheme is used descriptively in educational texts, but its empirical support is limited.
 
 ## Possible Contributors
 
@@ -47,7 +48,7 @@ Educational literature describes graph paper or lined guides, multisensory handw
 ## Sources
 
 - American Psychiatric Association. (2022). Diagnostic and Statistical Manual of Mental Disorders (5th ed., text rev.). American Psychiatric Association Publishing.
-- Deuel, R. K. (1994). Developmental dysgraphia and motor skill disorders. Journal of Child Neurology, 10(Suppl. 1), S6-S8.
+- Deuel, R. K. (1995). Developmental dysgraphia and motor skills disorders. Journal of Child Neurology, 10(Suppl. 1), S6-S8.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Sadock, B. J., Sadock, V. A., & Ruiz, P. (2017). Kaplan and Sadock's Comprehensive Textbook of Psychiatry (10th ed.). Wolters Kluwer.
 - Term source in the Atlas book collection: ♦الزيات المتفوقون عقليا ♦♣ذوو صعوبات التعلم, p. 539.

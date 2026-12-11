@@ -17,7 +17,7 @@ related:
 - id: "dis-math-anxiety", title: "Math Anxiety", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mixed-disorder-of-scholastic-skills", title: "Mixed Disorder of Scholastic Skills", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact ICD-10 wording was not verified from a source page."
+- "The ICD-10 definition was confirmed against an online copy of ICD-10; the DSM-5-TR criteria, the research summary and the Arabic source-book citation were not checked."
 ---
 
 # Specific Disorder of Arithmetical Skills

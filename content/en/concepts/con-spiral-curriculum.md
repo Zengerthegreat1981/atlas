@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-functional-curriculum", title: "Functional Curriculum", type: "مفهوم"
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
-gaps: []
+gaps:
+- "Harden and Stamper (1999) and the attribution of the idea to Bruner were confirmed in public sources; the 1960 conference detail and the Bruner books were not individually opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spiral Curriculum

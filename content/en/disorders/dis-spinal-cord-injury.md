@@ -16,8 +16,8 @@ related:
 - id: "dis-motor-apraxia", title: "Motor Apraxia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-adjustment-disorder-with-anxiety", title: "Adjustment Disorder with Anxiety", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Bibliographic details of the guideline reference were not confirmed."
-- "Epidemiological figures were not included because they were not checked."
+- "The guideline reference (authors, journal, volume 27(2), pages 152-224) was confirmed; the page's medical and psychological statements were not checked line by line."
+- "Epidemiological figures were not included, and the Arabic source-book citation could not be checked."
 ---
 
 # Spinal Cord Injury

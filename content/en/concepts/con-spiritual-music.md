@@ -14,7 +14,8 @@ related:
 - id: "con-music", title: "Music", type: "مفهوم"
 - id: "con-poetry-spirituality", title: "Poetry & Sufi Spirituality", type: "مفهوم"
 gaps:
-- "Source book's own definition not read."
+- "Source book's own definition not read; the Bunt and Stige, Koenig and Juslin references were not opened, and public reviews describe evidence on music and health as preliminary."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spiritual Music

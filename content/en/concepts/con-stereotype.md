@@ -13,7 +13,8 @@ related:
 - id: "con-stereotypes", title: "Stereotypes", type: "مفهوم"
 - id: "con-labeling-and-self-stereotyping", title: "Labeling and Self-Stereotyping", type: "مفهوم"
 - id: "con-out-group", title: "Out-group", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of the cited works and the Arabic military psychology textbook (p. 356) were not examined."
 ---
 
 # Stereotype

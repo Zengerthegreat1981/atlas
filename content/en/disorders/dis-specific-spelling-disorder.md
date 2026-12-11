@@ -16,7 +16,7 @@ related:
 - id: "dis-mixed-disorder-of-scholastic-skills", title: "Mixed Disorder of Scholastic Skills", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-motor-dysgraphia", title: "Motor Dysgraphia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording was not verified from a source page."
+- "The ICD-10 definition was confirmed against an online copy of ICD-10; the DSM-5-TR criteria and the Arabic source-book citation were not checked."
 ---
 
 # Specific Spelling Disorder

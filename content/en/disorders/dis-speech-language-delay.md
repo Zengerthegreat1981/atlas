@@ -16,8 +16,8 @@ related:
 - id: "dis-receptive-language-disability", title: "Receptive Language Disability", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-dyslalia", title: "Dyslalia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Bibliographic details of the Rescorla reference were not confirmed."
-- "Prognostic factors vary between studies and were not compared."
+- "The Rescorla article (journal, volume, pages) was confirmed to exist; its findings on gesture and receptive language were not read in full."
+- "The Arabic source-book citation could not be checked, and prognostic factors were not compared across studies."
 ---
 
 # Speech and Language Delay

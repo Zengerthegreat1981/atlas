@@ -13,7 +13,9 @@ related:
 - id: "con-cruelty-parenting-style", title: "Cruelty Parenting Style", type: "مفهوم"
 - id: "con-inconsistent-parenting-style", title: "Inconsistent Parenting Style", type: "مفهوم"
 - id: "con-differential-treatment-parenting-style", title: "Differential Treatment Parenting Style", type: "مفهوم"
-gaps: []
+gaps:
+- "Baumrind's permissive style was described consistently by public sources; her 1971 paper and the other references were not opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spoiling Parenting Style

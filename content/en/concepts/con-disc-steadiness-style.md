@@ -13,8 +13,8 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "con-big-five-personality-factors", title: "Big Five Personality Factors", type: "مفهوم"
 gaps:
-- "The source is a book explaining results of an Extended DISC leadership scale; the publisher's exact wording and norms were not checked."
-- "The history of DISC is described in general terms and not credited to a single author."
+- "The Arabic source book on Extended DISC leadership results (p. 15), publisher norms, and full texts of the cited works were not examined."
+- "The history of DISC is described in general terms in the body and not traced to individual test developers beyond the cited works."
 ---
 
 # Steadiness Style (DISC)

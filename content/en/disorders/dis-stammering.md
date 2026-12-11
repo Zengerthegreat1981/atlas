@@ -16,7 +16,7 @@ related:
 - id: "dis-language-delay", title: "Language Delay", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Reference details were entered from memory and not confirmed."
+- "Full texts of the cited clinical works and the Arabic dictionary entry (p. 155) were not examined."
 - "Recovery rates vary between studies and were not specified."
 ---
 

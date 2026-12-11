@@ -13,7 +13,9 @@ related:
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 - id: "con-spiritual-knowledge", title: "Spiritual Knowledge in Sufism", type: "مفهوم"
 - id: "con-spiritual-crisis", title: "Spiritual Crisis", type: "مفهوم"
-gaps: []
+gaps:
+- "The 24 strengths, six virtues, the placement of spirituality under transcendence and the 2004 handbook were confirmed; the research findings and the Seligman and Pargament references were not opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spirituality (Character Strength)

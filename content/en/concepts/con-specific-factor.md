@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-factor-theory", title: "Factor Theory", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
-gaps: []
+gaps:
+- "The Spearman and Carroll references were confirmed as existing; the Arabic dictionary entry and the Gorsuch reference were not checked."
 ---
 
 # Specific Factor

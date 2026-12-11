@@ -16,7 +16,7 @@ related:
 - id: "dis-expressive-language-disability", title: "Expressive Language Disability", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-clonic-stuttering", title: "Clonic Stuttering", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording and the pattern of later literacy risks were not verified from source pages."
+- "The ICD-10 definition was confirmed against an online copy of ICD-10; the pattern of later literacy risks, the assessment details and the Arabic source-book citation were not checked."
 ---
 
 # Specific Speech Articulation Disorder

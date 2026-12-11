@@ -16,7 +16,7 @@ related:
 - id: "dis-harmful-use-of-psychoactive-substances", title: "Harmful Use of Psychoactive Substances", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-polysubstance-dependence", title: "Polysubstance Dependence", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact criteria wording and symptom counts were not checked against DSM-5-TR."
+- "Primary DSM-5-TR criteria text, full texts of the cited works, and the Arabic DSM-5 translation (p. 204) were not examined."
 ---
 
 # Stimulant Intoxication

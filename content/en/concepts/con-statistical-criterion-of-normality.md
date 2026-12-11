@@ -14,7 +14,8 @@ related:
 - id: "con-idealistic-criterion-of-normality", title: "Idealistic Criterion of Normality", type: "مفهوم"
 - id: "con-pathological-criterion-of-normality", title: "Pathological Criterion of Normality", type: "مفهوم"
 - id: "con-abnormal-behavior", title: "Abnormal Behavior", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of the cited books and the Arabic counseling collection file (file 23) were not examined."
 ---
 
 # Statistical Criterion of Normality

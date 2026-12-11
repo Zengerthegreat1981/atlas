@@ -13,7 +13,8 @@ related:
 - id: "tec-psychodrama", title: "Psychodrama", type: "تقنية/تدخل علاجي"
 - id: "tec-group-therapy", title: "Group Therapy Processes", type: "تقنية/تدخل علاجي"
 gaps:
-- "Specific programme material in the cited manual was not read."
+- "Spect-actor, forum theatre and joker descriptions were confirmed in public sources; the Boal and Moreno book details were not individually opened."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spect-Actors

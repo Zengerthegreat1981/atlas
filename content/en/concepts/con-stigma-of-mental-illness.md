@@ -13,7 +13,8 @@ related:
 - id: "con-mental-health-stigma", title: "Mental Health Stigma Across Cultures", type: "مفهوم"
 - id: "thk-goffman", title: "Erving Goffman", type: "مفكر"
 - id: "con-social-anxiety", title: "Social Anxiety Disorder", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of the cited works and the Arabic anxiety treatment guide (p. 247) were not examined."
 ---
 
 # Stigma of Mental Illness

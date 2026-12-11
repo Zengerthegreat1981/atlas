@@ -14,7 +14,8 @@ related:
 - id: "thk-fskinner", title: "B. F. Skinner", type: "مفكر"
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of the cited works and the Arabic physiological psychology reference (p. 254) were not examined."
 ---
 
 # Stimulus-Response Model

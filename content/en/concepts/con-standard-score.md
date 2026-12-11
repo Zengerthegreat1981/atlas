@@ -14,7 +14,8 @@ related:
 - id: "con-standard-deviation", title: "Standard Deviation", type: "مفهوم"
 - id: "con-index-scores", title: "Index Scores", type: "مفهوم"
 - id: "con-cutting-score", title: "Cutting Score", type: "مفهوم"
-gaps: []
+gaps:
+- "Full texts of the cited textbooks and the Arabic dictionary source (p. 228) were not examined."
 ---
 
 # Standard Score

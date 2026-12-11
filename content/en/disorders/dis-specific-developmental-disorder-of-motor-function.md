@@ -16,7 +16,7 @@ related:
 - id: "dis-motor-apraxia", title: "Motor Apraxia", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-motor-dysgraphia", title: "Motor Dysgraphia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 definitional wording and the exact consensus recommendation were not verified from source pages."
+- "The ICD-10 definition was confirmed against an online copy of ICD-10; the exact consensus recommendation on terminology in the EACD paper and the Arabic source-book citation were not checked."
 ---
 
 # Specific Developmental Disorder of Motor Function

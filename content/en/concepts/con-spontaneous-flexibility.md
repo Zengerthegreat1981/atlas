@@ -14,7 +14,8 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 - id: "con-distinctive-thinking", title: "Distinctive Thinking", type: "مفهوم"
 gaps:
-- "Exact text of the cited reference was not read."
+- "Guilford and colleagues' 1954 factor study naming spontaneous and adaptive flexibility was confirmed; the definitions, Torrance and Runco references and brain findings were not confirmed."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Spontaneous Flexibility

@@ -15,7 +15,7 @@ related:
 - id: "con-cold-anger", title: "Cold Anger", type: "مفهوم"
 - id: "con-recalibration-theory-of-anger", title: "Recalibration Theory of Anger", type: "مفهوم"
 gaps:
-- "Source document could not be identified; content from general knowledge."
+- "Atlas source document (online_viewer_net.html) could not be identified; full texts of the cited sources were not examined."
 ---
 
 # State Anger
@@ -42,5 +42,5 @@ Cognitive behavioral anger management teaches people to notice early signs, use 
 
 - Spielberger, C. D. (1999). State-Trait Anger Expression Inventory-2: Professional Manual. Odessa, FL: Psychological Assessment Resources.
 - Novaco, R. W. (1975). Anger Control: The Development and Evaluation of an Experimental Treatment. Lexington, MA: Lexington Books.
-- Deffenbacher, J. L., et al. (1996). Cognitive-relaxation and social skills interventions in the treatment of general anger. Journal of Counseling Psychology, 43(4), 386-396.
+- Deffenbacher, J. L., Story, D. A., Stark, R. S., Hogg, J. A., & Brandon, A. D. (1987). Cognitive-relaxation and social skills interventions in the treatment of general anger. Journal of Counseling Psychology, 34(2), 171-176.
 - Term source in the Atlas book collection: online_viewer_net.html.

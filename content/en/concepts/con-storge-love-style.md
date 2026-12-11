@@ -14,8 +14,8 @@ related:
 - id: "con-attachment-love", title: "Attachment Love", type: "مفهوم"
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 gaps:
-- "The Arabic gloss supplied by the source book differs from the usual English meaning, which is friendship-based love."
-- "Prevalence figures and sex differences vary across studies and are not given here."
+- "The Arabic gloss supplied by the source book (p. 6) was not examined and differs from the usual English meaning, which is friendship-based love."
+- "Full texts of the cited works were not examined, and prevalence figures and sex differences vary across studies and are not given here."
 ---
 
 # Storge Love Style
@@ -28,7 +28,7 @@ The typology of love styles is generally credited to the Canadian sociologist Jo
 
 ## Core Idea
 
-A person high in storge tends to value commitment, trust and companionship more than intensity or excitement. The relationship often begins as a friendship and the partners know each other well before romance becomes explicit. Feelings change gradually, with little drama, and an ending is typically less turbulent than in more passionate styles. Storge is one of the secondary or companionate styles in the model, alongside others that mix it with different elements.
+A person high in storge tends to value commitment, trust and companionship more than intensity or excitement. The relationship often begins as a friendship and the partners know each other well before romance becomes explicit. Feelings change gradually, with little drama, and an ending is typically less turbulent than in more passionate styles. Storge is one of the three primary love styles in Lee's model (alongside eros and ludus), and secondary styles such as pragma and agape combine it with other primary elements.
 
 ## Measurement and Use
 
@@ -40,7 +40,7 @@ Critics point out that the styles are attitudes reported by people and not fixed
 
 ## Sources
 
-- Lee, J. A. (1973). The Colours of Love: An Exploration of the Ways of Loving. New Press.
+- Lee, J. A. (1973). Colours of Love: An Exploration of the Ways of Loving. New Press.
 - Hendrick, C., & Hendrick, S. (1986). A theory and method of love. Journal of Personality and Social Psychology, 50(2), 392-402.
 - Sternberg, R. J., & Weis, K. (Eds.). (2006). The New Psychology of Love. Yale University Press.
 - Term source in the Atlas book collection: 2025__Arabic__CamScanner ١٦-٠٢-٢٠٢٤ ١٥.٣٦_CamScanner, p. 6.
