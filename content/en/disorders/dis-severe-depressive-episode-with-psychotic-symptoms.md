@@ -15,7 +15,7 @@ related:
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-post-psychotic-depression", title: "Post-Psychotic Depression", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "ICD-10 code and the exact required symptom counts were not verified."
+- "The ICD-10 code F32.3 and the description (severe episode plus hallucinations, delusions, psychomotor retardation or stupor that make ordinary activities impossible, possibly mood-incongruent, with risk to life) were confirmed on an NHS class browser page. Exact symptom counts, DSM-5-TR wording, prognosis and risk statements were not confirmed."
 - "Relative effectiveness of treatments was not reviewed."
 ---
 

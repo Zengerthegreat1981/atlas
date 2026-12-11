@@ -15,7 +15,7 @@ related:
 - id: "dis-moderate-mental-retardation", title: "Moderate Mental Retardation", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 IQ range was recalled from general knowledge and not verified."
+- "The ICD-10 F72 band (IQ about 20 to 34, adult mental age about 3 to under 6 years, likely continuous need of support) was confirmed on an NHS class browser page. DSM-5 and ICD-11 descriptions, functioning and causes were not confirmed."
 - "Prevalence and causes were summarized generally."
 ---
 

@@ -14,7 +14,7 @@ related:
 - id: "con-introvert", title: "Introvert", type: "مفهوم"
 - id: "sch-personality-disorders", title: "Personality Disorders", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia, Springer and library records: Kretschmer's 1918 Der sensitive Beziehungswahn (Springer) and the 1925 English Physique and Character (Kegan Paul) are confirmed, and the sensitive-personality features match case literature; Berrios (1996) and the claim about modern overlaps were not opened."
 - "The term is linked from memory to the German psychiatrist Ernst Kretschmer's description of the sensitive character; the source, an Arabic psychology dictionary, was not consulted, so details are limited."
 ---
 

@@ -15,7 +15,7 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: the birth to about two years range, six substages, object permanence and Baillargeon's later findings are supported; the Piaget 1952 and 1954 book entries and the Arabic dictionary page were not opened."
 - "Piaget's age ranges are given as approximate and the source dictionary was not consulted."
 ---
 

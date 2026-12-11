@@ -14,7 +14,7 @@ related:
 - id: "con-sensation", title: "Sensation", type: "مفهوم"
 - id: "con-communicative-competence-hymes", title: "Communicative Competence", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: the weak research support for NLP representational systems and the Witkowski (2010) review are confirmed; Knapp, Mehrabian, the claim that nonverbal cues are trusted more, and the Arabic book page were not opened."
 - "The source is an Arabic communication skills book; its own scheme of sensory channels was not consulted."
 ---
 

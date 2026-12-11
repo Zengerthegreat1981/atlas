@@ -15,7 +15,7 @@ related:
 - id: "con-introvert", title: "Introvert", type: "مفهوم"
 - id: "con-anxiety", title: "Anxiety (Existentialist School View)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: Aron and Aron (1997), the 1996 book, the HSP Scale, DOES, the continuum view, extraverted sensitive people and differential susceptibility are supported; heritability, the brain imaging claim, the journal pages of the 1997 and 2019 articles and the Arabic book page were not opened."
 - "The page credits the construct to Elaine Aron and Arthur Aron's 1997 work from memory; the source, an Arabic edition of a popular book on introversion, was not consulted."
 ---
 

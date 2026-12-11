@@ -14,7 +14,7 @@ related:
 - id: "con-perceptual-intelligence", title: "Perceptual Intelligence", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: Piaget's sensorimotor and preoperational account and dual coding theory are supported; the term itself was not found as a standard technical term, the Piaget and Inhelder, Kosslyn entries and the Arabic glossary page were not opened."
 - "The source is an Arabic glossary of psychology terms; its definition was not consulted, and the page uses a general sense of thinking tied to concrete sensory experience."
 ---
 

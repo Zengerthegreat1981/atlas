@@ -14,7 +14,7 @@ related:
 - id: "con-personality-traits", title: "Personality Traits and the Big Five", type: "مفهوم"
 - id: "thk-jung", title: "Carl Gustav Jung", type: "مفكر"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked against Wikipedia's MBTI article and a bibliographic search record: Jung's 1921 Psychological Types, the sensing definition, the openness correlation, retest instability and the Pittenger (1993) citation are supported; the MBTI Manual and Jung Collected Works entries and the Arabic book page were not opened."
 - "The page describes the Myers-Briggs framework generally; the source is an Arabic MBTI test booklet whose scoring was not consulted. The MBTI's scientific standing is debated."
 ---
 

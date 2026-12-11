@@ -15,7 +15,7 @@ related:
 - id: "con-sensation", title: "Sensation", type: "مفهوم"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: the Atkinson-Shiffrin first stage, Sperling's 1960 experiment and iconic and echoic durations are supported; the 1968 and 1960 page ranges, Baddeley and the Arabic book page were not opened."
 - "The source is an Arabic text on cognitive foundations of mental formation; its terminology (translated here as sensory register) was not consulted, and the page uses the standard memory-model term."
 ---
 

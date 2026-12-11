@@ -14,7 +14,7 @@ related:
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 - id: "con-shame", title: "Shame (Existential Perspective)", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "McDougall (1908), An Introduction to Social Psychology, Methuen, London, was confirmed in a library catalogue listing. A search summary of the 1926 revised edition describes a sentiment as an organized set of emotional dispositions around an object and treats self-respect as part of the self-regarding sentiment; the pride and shame account, the mental health claims and the Rosenberg and APA Dictionary entries were not confirmed."
 - "The page links the term to William McDougall's sentiment theory from memory; the source, an Arabic textbook of mental health foundations, was not consulted."
 - "The relation of this entry to the self-regarding sentiment (a separate Atlas page) is uncertain, since they may be alternate renderings of one idea."
 ---

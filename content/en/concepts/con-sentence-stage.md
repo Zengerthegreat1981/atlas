@@ -14,7 +14,7 @@ related:
 - id: "con-stages-of-language-acquisition", title: "Stages of First Language Acquisition", type: "مفهوم"
 - id: "sch-developmental", title: "Developmental Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Brown (1973), A First Language: The Early Stages, Harvard University Press, was confirmed through search results; a review there notes Brown treated telegraphic speech as a descriptive label and set stages by utterance length, not age. The approximate ages, the overgeneralization example and the concern thresholds were not confirmed from an opened page, and the Berk and Clark entries have no edition years."
 - "The source is an Arabic cognitive psychology text; the exact stage scheme it uses was not consulted. The page describes typical milestones with approximate ages."
 ---
 

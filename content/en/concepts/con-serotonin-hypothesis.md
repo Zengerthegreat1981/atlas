@@ -15,8 +15,8 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "con-aging", title: "Aging", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
-- "The page mentions a recent umbrella review in general terms and gives no figures; the source is an Arabic acceptance and commitment workbook for depression, whose treatment was not consulted."
+- "Cowen and Browning (2015), World Psychiatry 14(2), 158-160, was confirmed, including that tryptophan depletion does not produce clinically significant mood change in healthy people without risk factors. Moncrieff et al. (2022), Molecular Psychiatry, was confirmed in search results (a review of 17 studies finding no consistent support for low serotonin causing depression), with published expert criticism. The origin history, SSRI dates and Stahl entry were not confirmed."
+- "The source is an Arabic acceptance and commitment workbook for depression, whose treatment was not consulted."
 - "Debate on the hypothesis is active, and the page may need updating."
 ---
 

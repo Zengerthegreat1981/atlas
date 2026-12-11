@@ -14,7 +14,7 @@ related:
 - id: "con-sensory-anthropology", title: "Sensory Anthropology", type: "مفهوم"
 - id: "con-perceptual-distortion", title: "Perceptual Distortion", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via Wikipedia: simultaneous and successive contrast, the lukewarm-water example and the social attractiveness contrast are supported; lateral inhibition as an explanation, the textbook entries and the Arabic book page were not opened."
 - "The source is an Arabic introductory psychology text; its examples were not consulted."
 ---
 

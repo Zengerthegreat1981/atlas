@@ -16,7 +16,7 @@ related:
 - id: "dis-severe-mental-retardation", title: "Severe Mental Retardation", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-borderline-intellectual-functioning", title: "Borderline Intellectual Functioning", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Exact IQ or adaptive-functioning cut-offs used by the source book were not checked."
+- "ICD-10 places severe mental retardation at an IQ of about 20 to 34 (confirmed on an NHS class browser page); the cut-offs used by the source book were not checked."
 - "The relation between this entry and the existing severe mental retardation entry was not reconciled."
 ---
 

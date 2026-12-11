@@ -15,7 +15,7 @@ related:
 - id: "thk-bowlby", title: "John Bowlby", type: "مفكر"
 - id: "con-attachment-styles", title: "Attachment Styles", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via bibliographic records and Wikipedia: De Wolff and van IJzendoorn (1997, Child Development 68(4), 571-591) and its moderate effect are confirmed, and Ainsworth's sensitivity work is supported; Ainsworth et al. (1978), Cassidy and Shaver, and the Arabic book page were not opened."
 - "The source is an Arabic scale of narcissistic personality; its use of the term was not consulted. The page follows attachment research."
 ---
 

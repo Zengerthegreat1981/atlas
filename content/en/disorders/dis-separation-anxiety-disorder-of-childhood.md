@@ -15,13 +15,13 @@ related:
 - id: "dis-reactive-attachment-disorder-of-childhood", title: "Reactive Attachment Disorder of Childhood", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-phobic-anxiety-disorder-of-childhood", title: "Phobic Anxiety Disorder of Childhood", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording and the age specification for onset were not checked in a source page."
+- "The ICD-10 text on an NHS class browser page confirmed that fear of separation is the main focus, onset is in the early years of childhood and the severity is statistically unusual with social impairment. A specific age cutoff, the DSM-5-TR four-week duration and the clinical features were not confirmed."
 - "Prevalence data were not verified."
 ---
 
 # Separation Anxiety Disorder of Childhood
 
-Separation anxiety disorder of childhood is the ICD-10 category for excessive and developmentally inappropriate fear or distress when a child is separated from the people to whom the child is attached, usually a parent. DSM-5-TR has a separation anxiety disorder that applies across the lifespan, while ICD-10 limited the childhood version to onset before six years. The disorder shows how normal fear of separation in early childhood can become a source of impairment.
+Separation anxiety disorder of childhood is the ICD-10 category for excessive and developmentally inappropriate fear or distress when a child is separated from the people to whom the child is attached, usually a parent. DSM-5-TR has a separation anxiety disorder that applies across the lifespan, while ICD-10 limited the childhood version to onset in the early years of childhood. The disorder shows how normal fear of separation in early childhood can become a source of impairment.
 
 ## Normal and Excessive Separation Anxiety
 

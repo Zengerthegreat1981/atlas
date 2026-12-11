@@ -14,7 +14,7 @@ related:
 - id: "sch-behaviorism", title: "Behaviorism", type: "مدرسة"
 - id: "sch-cognitive-psychology", title: "Cognitive Psychology", type: "مدرسة"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "An encyclopedia entry on serial learning confirmed the procedure (each item cues the next) and that recall is best at the start of a list, good at the end and lowest in the middle; it also credits Ebbinghaus with early serial learning studies. The comparison with paired-associate learning, the Underwood chapter and the Baddeley entry were not confirmed."
 - "The source is an Arabic dictionary of modern psychology and education; its entry was not consulted."
 ---
 

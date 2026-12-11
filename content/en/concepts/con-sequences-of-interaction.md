@@ -14,7 +14,7 @@ related:
 - id: "sch-systemic-family", title: "Systemic and Family Therapy", type: "مدرسة"
 - id: "con-communication-noise", title: "Communication Noise", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Corrected the second author of Pragmatics of Human Communication (1967, W. W. Norton) to Beavin, as listed in a reference list seen in search results. Minuchin (1974), Families and Family Therapy, Harvard University Press, was confirmed in a library catalogue listing. The Nichols and Davis entry has no year and the descriptive claims were not checked against a page."
 - "The source is an Arabic edition of a family therapy foundations text; its specific definition was not consulted."
 ---
 
@@ -42,5 +42,5 @@ Focusing on sequences should not obscure individual responsibility or the realit
 
 - Minuchin, S. (1974). Families and Family Therapy. Harvard University Press.
 - Nichols, M. P., & Davis, S. D. Family Therapy: Concepts and Methods. Pearson.
-- Watzlawick, P., Bavelas, J. B., & Jackson, D. D. (1967). Pragmatics of Human Communication. W. W. Norton.
+- Watzlawick, P., Beavin, J. H., & Jackson, D. D. (1967). Pragmatics of Human Communication. W. W. Norton.
 - Term source in the Atlas book collection: اسس العلاج الاسري-محول-1 - [Dr.Mansour] (2019), p. 21.

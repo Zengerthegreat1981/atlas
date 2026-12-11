@@ -15,7 +15,7 @@ related:
 - id: "dis-mild-depressive-episode", title: "Mild Depressive Episode", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The exact numbers of symptoms needed in ICD-10 were not verified."
+- "The ICD-10 code F32.2 and its description (marked distressing symptoms, loss of self-esteem and guilt, frequent suicidal thoughts, several somatic symptoms) were confirmed on an NHS class browser page, which gives no duration requirement; the two-week duration and symptom counts were not confirmed."
 - "Comparisons of treatment outcomes were not reviewed."
 ---
 

@@ -14,7 +14,7 @@ related:
 - id: "con-problem-solving-learning-gagne", title: "Problem-Solving Learning", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "No source page was opened while writing; the page rests on general knowledge of standard references and should be checked against them."
+- "Checked via encyclopedia and Wikipedia pages: sensitivity to problems is listed among Guilford's creativity abilities and The Nature of Human Intelligence (1967) is a listed work; Getzels and Csikszentmihalyi (1976) and Runco were not confirmed, and the Arabic book page was not opened."
 - "The page credits the factor to J. P. Guilford's research on creativity from memory; the source, an Arabic text on physiological psychology, was not consulted."
 ---
 
