@@ -17,12 +17,12 @@ related:
 - id: "tec-clinical-supervision", title: "Clinical Supervision", type: "تقنية/تدخل علاجي"
 - id: "tec-outcome-measurement", title: "Outcome Measurement and Evaluation", type: "تقنية/تدخل علاجي"
 gaps:
-- "No standalone APA Dictionary entry was found for 'ambulatory-psychotherapy' or 'outpatient-therapy', and the Arabic textbook مقدمه في علم النفس (p. 376) was not opened directly."
+- "No standalone APA Dictionary entry was found for 'ambulatory-psychotherapy' or 'outpatient-therapy', and the term's origin and the 1886 start date are unconfirmed; the Arabic textbook مقدمه في علم النفس (p. 376) was not opened directly."
 ---
 
 # Ambulatory Psychotherapy
 
-Ambulatory psychotherapy refers to outpatient psychological treatment delivered to clients who live in the community and attend scheduled therapy sessions without being admitted to a hospital or residential facility. Derived from the medical sense of "ambulatory" (able to walk and remain outside inpatient care), the term encompasses individual, couple, family, and group psychotherapy provided in private offices, outpatient hospital departments, or community mental health clinics.
+"Ambulatory psychotherapy" is not a standard named technique; it is used as a near-synonym of outpatient psychotherapy, and its origin as a term is unconfirmed. It refers to outpatient psychological treatment delivered to clients who live in the community and attend scheduled therapy sessions without being admitted to a hospital or residential facility. Derived from the medical sense of "ambulatory" (able to walk and remain outside inpatient care), the term encompasses individual, couple, family, and group psychotherapy provided in private offices, outpatient hospital departments, or community mental health clinics.
 
 ## Historical Context
 
@@ -41,4 +41,5 @@ Ambulatory care preserves personal autonomy, continuity with family and work rol
 - Wikipedia. Psychotherapy. https://en.wikipedia.org/wiki/Psychotherapy
 - Wikipedia. Outpatient department. https://en.wikipedia.org/wiki/Outpatient_clinic
 - Wikipedia. Deinstitutionalisation. https://en.wikipedia.org/wiki/Deinstitutionalisation
+- Johns Hopkins Psychiatry Guide. Outpatient Psychiatry (defines outpatient psychiatry as services in an ambulatory care setting). https://www.hopkinsguides.com/hopkins/view/Johns_Hopkins_Psychiatry_Guide/787013/1/Outpatient_Psychiatry
 - Term source in the Atlas book collection: مقدمه في علم النفس, p. 376.

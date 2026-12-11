@@ -16,7 +16,7 @@ related:
 - id: "tec-empty-chair", title: "Empty Chair (Gestalt)", type: "تقنية/تدخل علاجي"
 - id: "tec-group-therapy", title: "Group Therapy Processes", type: "تقنية/تدخل علاجي"
 gaps:
-- "The Arabic source book السيكودراما (p. 9) was not opened directly; details are confirmed from the British Psychodrama Association and Wikipedia."
+- "The Arabic source book السيكودراما (p. 9) was not opened directly; details are confirmed from the British Psychodrama Association and Wikipedia. Not confirmed in opened sources: the 1921 start date (Wikipedia gives differing dates for Moreno's early theater work), role training, and surplus reality."
 ---
 
 # Action Method
