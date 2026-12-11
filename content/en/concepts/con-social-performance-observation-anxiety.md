@@ -13,7 +13,9 @@ related:
 - id: "con-social-anxiety", title: "Social Anxiety Disorder", type: "مفهوم"
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "con-exposure-therapy", title: "Exposure Therapy", type: "مفهوم"
-gaps: []
+gaps:
+- "The DSM-5 performance-only specifier, clinical features, CBT and medication options, and bibliographic records for APA (2013), Clark and Wells (1995), and Beck (2011, 2nd ed.) were confirmed via Wikipedia, PMC, and OpenLibrary; full texts were not examined directly."
+- "The Arabic cognitive-behavioral therapy book (p. 81) could not be checked publicly to confirm its exact situational categories."
 ---
 
 # Social Performance and Observation Anxiety

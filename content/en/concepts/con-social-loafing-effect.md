@@ -13,7 +13,9 @@ related:
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 - id: "con-group", title: "Group: The Social Unit Between the Individual and Society", type: "مفهوم"
 - id: "con-group-morale", title: "Group Morale", type: "مفهوم"
-gaps: []
+gaps:
+- "Ringelmann's studies, Latané, Williams, and Harkins (1979), Karau and Williams (1993), and bibliographic records for those articles and Buss (2019, 6th ed.) were confirmed via Wikipedia, Crossref, and OpenLibrary; full texts were not examined directly."
+- "The Arabic edition of David Buss's Evolutionary Psychology (pp. 869-881) could not be checked publicly."
 ---
 
 # Social Loafing Effect

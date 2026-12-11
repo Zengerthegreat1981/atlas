@@ -12,7 +12,9 @@ edges: []
 related:
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 - id: "con-communicative-competence-hymes", title: "Communicative Competence", type: "مفهوم"
-gaps: []
+gaps:
+- "Psycholinguistics, communication accommodation theory, and bibliographic records for Clark (1996), Giles and Coupland (1991), and Holtgraves (2002) were confirmed via Wikipedia, OpenLibrary, and PMC; full texts were not examined directly."
+- "The Arabic psychology dictionary (p. 285) could not be checked publicly to confirm its wording for social psycholinguistics."
 ---
 
 # Social Psycholinguistics

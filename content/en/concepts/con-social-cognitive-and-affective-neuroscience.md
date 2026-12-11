@@ -12,7 +12,8 @@ edges: []
 related:
 - id: "con-psychic-contagion", title: "Psychic Contagion", type: "مفهوم"
 gaps:
-- "Not checked whether the source book defines the term in the same way as the journal."
+- "Ochsner and Lieberman (2001), the 2006 launch of Social Cognitive and Affective Neuroscience, and bibliographic records for Lieberman (2013) and Rock (2009) were confirmed via Crossref, PubMed, Wikipedia, and OpenLibrary; full texts were not examined directly."
+- "The Arabic edition of David Rock's Your Brain at Work (p. 223) could not be checked publicly to confirm how it defines the term."
 ---
 
 # Social Cognitive and Affective Neuroscience

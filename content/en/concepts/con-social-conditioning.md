@@ -14,7 +14,9 @@ related:
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 - id: "con-operant-conditioning", title: "Operant Conditioning (Skinnerian Conditioning)", type: "مفهوم"
 - id: "con-social-learning", title: "Social Learning Theory (Miller-Dollard)", type: "مفهوم"
-gaps: []
+gaps:
+- "Socialization concepts and bibliographic records for Bandura (1977), Berger and Luckmann (1966), and Skinner (1953) were confirmed via Wikipedia and OpenLibrary; full texts were not examined directly."
+- "The Arabic counseling textbook (p. 628) could not be checked publicly to confirm its specific usage of social conditioning."
 ---
 
 # Social Conditioning

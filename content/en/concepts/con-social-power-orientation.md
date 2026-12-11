@@ -14,7 +14,8 @@ related:
 - id: "con-social-affiliation", title: "Social Affiliation", type: "مفهوم"
 - id: "con-motivation", title: "Motivation", type: "مفهوم"
 gaps:
-- "Source book's exact definition was not read."
+- "Murray and McClelland's power motive tradition, socialized vs. personalized power, and bibliographic records for McClelland (1975), Winter (1973), and Keltner, Gruenfeld, and Anderson (2003) were confirmed via Wikipedia, OpenLibrary, and Crossref; full texts were not examined directly."
+- "The Arabic cognitive psychology book (p. 340) could not be checked publicly to confirm its exact definition of social power orientation."
 ---
 
 # Social Power Orientation

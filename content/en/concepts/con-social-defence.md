@@ -13,7 +13,8 @@ related:
 - id: "con-cognitive-defenses", title: "Cognitive Defenses", type: "مفهوم"
 - id: "con-primitive-defenses", title: "Primitive Defenses", type: "مفهوم"
 gaps:
-- "The sense intended by the source dictionary was not confirmed."
+- "Menzies's (1960) institutional social-defence study and bibliographic records for Ancel (1965) and the 1937 London Hogarth Press English edition of Anna Freud's The Ego and the Mechanisms of Defence were confirmed via Crossref, PMC, and OpenLibrary; full texts were not examined directly."
+- "The Arabic psychology dictionary (Hamed Abdel-Salam Zahran, p. 132) could not be checked publicly to confirm which sense of social defence it intends."
 ---
 
 # Social Defence
@@ -40,5 +41,5 @@ The organizational notion has been criticized for relying on interpretive case s
 
 - Menzies, I. E. P. (1960). A case-study in the functioning of social systems as a defence against anxiety. Human Relations, 13(2), 95-121.
 - Ancel, M. (1965). Social Defence: A Modern Approach to Criminal Problems. London: Routledge and Kegan Paul.
-- Freud, A. (1936). The Ego and the Mechanisms of Defence. London: Hogarth Press.
+- Freud, A. (1937). The Ego and the Mechanisms of Defence. London: Hogarth Press.
 - Term source in the Atlas book collection: قاموس علم النفس - إنجليزي عربي - حامد عبد السلام زهران, p. 132.

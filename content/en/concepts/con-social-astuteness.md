@@ -13,7 +13,8 @@ related:
 - id: "con-emotional-intelligence", title: "Emotional Intelligence: The Concept", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "Exact source definition was not read."
+- "Thorndike's (1920) definition of social intelligence and citation (Harper's Magazine, 140, 227-235), Salovey and Mayer (1990), Anastasi and Urbina (1997, 7th ed.), and the organizational use of social astuteness as a dimension of political skill (Ferris et al., 2005) were confirmed via Wikipedia, Harper's archive, PMC, Crossref, and OpenLibrary; full texts were not examined directly."
+- "The Arabic psychometrics textbook (Safwat Farag, p. 840) could not be checked publicly to confirm its exact definition or context for the term."
 ---
 
 # Social Astuteness

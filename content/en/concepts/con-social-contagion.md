@@ -13,7 +13,9 @@ related:
 - id: "con-psychic-contagion", title: "Psychic Contagion", type: "مفهوم"
 - id: "con-social-network", title: "Social Networks", type: "مفهوم"
 - id: "con-peer-group", title: "Peer Group", type: "مفهوم"
-gaps: []
+gaps:
+- "Social and emotional contagion concepts, homophily confounding, and bibliographic records for Hatfield, Cacioppo, and Rapson (1994), Le Bon (1895), and Christakis and Fowler (2013) were confirmed via Wikipedia, French Wikisource, OpenLibrary, and Crossref; full texts were not examined directly."
+- "The Arabic child guidance textbook (p. 400) could not be checked publicly to confirm its specific examples or wording."
 ---
 
 # Social Contagion

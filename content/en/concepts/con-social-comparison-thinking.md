@@ -13,7 +13,9 @@ related:
 - id: "con-selective-comparison", title: "Selective Comparison", type: "مفهوم"
 - id: "con-common-thinking-errors", title: "Common Thinking Errors", type: "مفهوم"
 - id: "con-catastrophic-thinking", title: "Catastrophic Thinking", type: "مفهوم"
-gaps: []
+gaps:
+- "Festinger's (1954) social comparison theory, upward/downward comparison concepts, and bibliographic records for Festinger (1954), Beck (2011, 2nd ed.), and Gerber, Wheeler, and Suls (2018) were confirmed via Wikipedia, Crossref, and OpenLibrary; full texts were not examined directly."
+- "The Arabic cognitive therapy manual (Abdel-Sattar Ibrahim, p. 69) could not be checked publicly to confirm its exact framing of social comparison thinking."
 ---
 
 # Social Comparison Thinking
