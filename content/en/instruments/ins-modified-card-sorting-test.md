@@ -27,11 +27,11 @@ gaps:
 
 # Modified Card Sorting Test
 
-The Modified Card Sorting Test is a shortened and simplified version of the Wisconsin Card Sorting Test that was proposed by Helen Nelson in 1976 to assess abstract reasoning and the ability to shift strategy after feedback. It uses 48 cards instead of 128 and the examiner does not announce the sorting rule changes. It is used as a measure of executive function in neuropsychology.
+The Modified Card Sorting Test is a shortened and simplified version of the Wisconsin Card Sorting Test that was proposed by Hazel E. Nelson of the National Hospital for Nervous Diseases, London, in 1976 to assess abstract reasoning and the ability to shift strategy after feedback. It was meant as a shorter, easier version for patients who might be overly stressed by the original procedure. Nelson removed every response card that shared more than one attribute with a key card, leaving two sets of 24 unambiguous cards (48 in all), and, unlike the Wisconsin test, the person is told when the sorting rule changes. It is used as a measure of executive function in neuropsychology.
 
 ## Procedure
 
-The person sorts response cards to one of four key cards and is told only whether each sort is right or wrong. After a set number of correct sorts, the rule shifts without warning, so the person must find the new rule. Scores include the number of categories achieved and errors in which the person keeps to a rule that no longer applies.
+The person sorts response cards to one of four key cards by colour, shape or number and is told whether each sort is right or wrong. The first rule is whichever category the person chooses first. After a run of correct sorts (six in the commonly described version, rather than the Wisconsin test's ten), the person is told the rule has changed and must find a new one. The test ends when the three categories have each been completed twice or all 48 cards have been used. Scores include categories completed, perseverative errors (scored against the preceding response) and total errors.
 
 ## Use
 
