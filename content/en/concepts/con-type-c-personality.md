@@ -14,7 +14,7 @@ related:
 - id: "con-coping-styles", title: "Coping Styles", type: "مفهوم"
 gaps:
 - "The evidence linking personality to cancer risk or survival is weak, and the page says so without citing specific effect sizes."
-- "Attribution to the researchers named in sources was made from general knowledge and not checked."
+- "Temoshok's authorship of the Type C concept and the 1992 book were confirmed from a publisher listing; the exact date of the first proposal was not confirmed."
 ---
 
 # Type C Personality

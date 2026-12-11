@@ -15,19 +15,20 @@ related:
 gaps:
 - "The list is described from general knowledge of addiction counselling; the exact wording and origin of the twelve functions in the source book were not checked, and no author is credited."
 - "Competency documents differ between countries and over time."
+- "The listed SAMHSA competencies publication was not opened and may not set out the twelve functions in this form; the list itself was confirmed in public course material."
 ---
 
 # Twelve Core Functions
 
-The twelve core functions are a framework used in addiction counselling to describe the main tasks a counsellor performs, from screening and intake to assessment, treatment planning, counselling, case management, crisis intervention, client education, referral, reporting and record keeping, and consultation. The framework is used in training and certification for substance use counsellors.
+The twelve core functions are a framework used in addiction counselling to describe the main tasks a counsellor performs, from screening, intake and orientation to assessment, treatment planning, counselling, case management, crisis intervention, client education, referral, reporting and record keeping, and consultation. The framework is used in training and certification for substance use counsellors.
 
 ## Context
 
-Counselling for substance use developed as a profession from many sources, including peer recovery, social work and clinical psychology. Certification boards needed a clear description of what counsellors do, and lists of core functions were drawn up to define the job and to guide exams and supervision. Different regions use versions of the list with small changes.
+Counselling for substance use developed as a profession from many sources, including peer recovery, social work and clinical psychology. Certification boards needed a clear description of what counsellors do, and lists of core functions were drawn up to define the job and to guide exams and supervision. The list is generally traced to work by a consortium of states in the 1980s, with global criteria added later; different regions use versions of the list with small changes.
 
 ## Core Idea
 
-Each function names a part of the counsellor's work with a person seeking help. Screening determines whether the person is appropriate for the service, intake completes the administrative and clinical start of care, and assessment gathers information about use, health and social circumstances. Treatment planning sets goals with the client, while counselling is the direct work in individual, group or family sessions. Case management coordinates services, crisis intervention deals with emergencies, and client education informs people about addiction and recovery. Referral links the client to other resources, reports and record keeping document the work, and consultation brings in colleagues or other professionals.
+Each function names a part of the counsellor's work with a person seeking help. Screening determines whether the person is appropriate for the service, intake completes the administrative and clinical start of care, orientation explains the program's purpose, rules and client rights, and assessment gathers information about use, health and social circumstances. Treatment planning sets goals with the client, while counselling is the direct work in individual, group or family sessions. Case management coordinates services, crisis intervention deals with emergencies, and client education informs people about addiction and recovery. Referral links the client to other resources, reports and record keeping document the work, and consultation brings in colleagues or other professionals.
 
 ## Applications
 

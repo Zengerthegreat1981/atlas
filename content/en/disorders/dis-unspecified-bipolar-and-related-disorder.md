@@ -17,7 +17,8 @@ related:
 - id: "dis-organic-bipolar-disorder", title: "Organic Bipolar Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-mdd", title: "Major Depressive Disorder (MDD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The examples under the other specified category were recalled from memory and not verified."
+- "DSM-5 criteria and emergency-setting usage via TherapyRoute, the other-specified bipolar examples via PsychDB, ICD-10 (F31.9) via WHO ICD-10, DSM-5-TR (2022) and bipolar differential/management via Wikipedia, Sadock et al. (2017) via OpenLibrary, Gelder et al. (2012) 2nd ed. via Crossref, and APA Dictionary online (bipolar disorder entry) were confirmed."
+- "DSM-5-TR, Kaplan & Sadock (2017), and New Oxford Textbook (2012) full texts, VandenBos (2015) print edition, and the Arabic source book (p. 1) were not directly read."
 ---
 
 # Unspecified Bipolar and Related Disorder

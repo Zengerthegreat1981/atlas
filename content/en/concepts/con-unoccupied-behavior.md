@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Unoccupied Behavior"
 edges: []
 related: []
 gaps:
-- "The page credits the category to Mildred Parten's study of children's play from general knowledge; the exact definition in the source book was not checked."
-- "Later revisions of play categories are noted only briefly."
+- "Parten (1932) via Crossref, Rubin, Watson, & Jambor (1978) via Crossref/OpenAlex, and Parten's play categories and critiques via Wikipedia were confirmed; APA Dictionary online had no standalone entry for unoccupied behavior/play, and VandenBos (2015) 2nd print edition and the Arabic source book (p. 369) were not checked."
+- "Later revisions of play categories (such as Rubin's combined social-cognitive schemes) are noted only briefly."
 ---
 
 # Unoccupied Behavior

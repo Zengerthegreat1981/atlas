@@ -17,7 +17,8 @@ related:
 - id: "dis-social-anxiety-disorder", title: "Social Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-chronic-anxiety", title: "Chronic Anxiety", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-11 equivalent was not compared."
+- "The ICD-11 equivalent (6B0Z, anxiety or fear-related disorder, unspecified) was not compared in detail."
+- "DSM-5 residual category usage via clinical references and WHO ICD-10 (F41.9), DSM-5-TR (2022) and anxiety assessment/care via Wikipedia, Sadock et al. (2017) via OpenLibrary, Gelder et al. (2012) 2nd ed. via Crossref, and APA Dictionary online (anxiety disorder entry) were confirmed; DSM-5-TR, Kaplan & Sadock, New Oxford Textbook full texts, VandenBos (2015) print edition, and the Arabic source book (p. 1) were not checked."
 ---
 
 # Unspecified Anxiety Disorder

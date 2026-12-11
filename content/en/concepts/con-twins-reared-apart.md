@@ -22,7 +22,7 @@ Twins reared apart are twins, usually identical, who were separated early in lif
 
 ## Origins
 
-The twin method goes back to the nineteenth century, and studies of separated twins began in the early twentieth century. The best known modern project, the Minnesota Study of Twins Reared Apart, began in the late 1970s and brought reunited twins to a laboratory for several days of tests on abilities, personality, interests, and health.
+The twin method goes back to the nineteenth century, and studies of separated twins began in the early twentieth century. The best known modern project, the Minnesota Study of Twins Reared Apart, began in the late 1970s and brought reunited twins to a laboratory for about a week of tests on abilities, personality, interests, and health.
 
 ## Core Idea
 

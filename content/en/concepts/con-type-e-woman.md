@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-emotional-management", title: "Emotional Management", type: "مفهوم"
 gaps:
-- "The term is attributed in general terms to popular self-help writing; no author is formally credited because that was not confirmed."
+- "Braiker's 1986 book bearing the label was confirmed from library records; the claimed meaning of the letter E and the wider history of the term were not checked."
 - "The concept has no standing as a diagnostic or research construct."
 ---
 

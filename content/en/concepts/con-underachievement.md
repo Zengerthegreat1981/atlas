@@ -14,7 +14,7 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
 - "Definitions differ across studies, and numerical prevalence is not given."
-- "The page uses the common ability-achievement discrepancy definition."
+- "Reis & McCoach (2000) citation via Crossref, core concepts via UConn Reis & McCoach and Wikipedia, and APA Dictionary online (underachiever and ability-achievement discrepancy entries) were confirmed; VandenBos (2015) 2nd print edition and the Arabic source book (p. 108) were not checked."
 ---
 
 # Underachievement

@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Unidimensionality"
 edges: []
 related: []
 gaps:
-- "Techniques for testing the property are mentioned generally."
-- "Different disciplines use slightly different definitions."
+- "Hattie (1985) via Crossref, Embretson & Reise (2000) via OpenLibrary/Taylor & Francis, IRT and alpha-vs-unidimensionality concepts via Wikipedia, and APA Dictionary online (unidimensionality entry) were confirmed; VandenBos (2015) 2nd print edition and the Arabic source book (p. 27) were not checked."
+- "Techniques for testing unidimensionality are mentioned only generally, and different disciplines use slightly different definitions."
 ---
 
 # Unidimensionality

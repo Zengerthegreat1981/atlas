@@ -17,7 +17,8 @@ related:
 - id: "dis-adjustment-disorder-with-disturbance-of-conduct", title: "Adjustment Disorder with Disturbance of Conduct", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-adhd", title: "Attention-Deficit/Hyperactivity Disorder (ADHD)", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The equivalence between the ICD-10 type and the DSM onset subtypes is approximate and was not verified."
+- "The equivalence between the ICD-10 type and the DSM onset subtypes is approximate; ICD-10 F91.1 and WHO (1992) via WHO ICD-10/IRIS, DSM-5-TR (2022) via Wikipedia, Rutter et al. (1998) and Sadock et al. (2017) via OpenLibrary, and core clinical features via Wikipedia were confirmed."
+- "DSM-5-TR full text (NCBI table blocked by CAPTCHA), Kaplan & Sadock (2017) full text, and the Arabic source book (p. 373) were not directly read."
 ---
 
 # Unsocialized Conduct Disorder

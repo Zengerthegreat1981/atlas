@@ -14,7 +14,7 @@ related:
 - id: "thk-frankl", title: "Viktor Frankl: Will to Meaning", type: "مفكر"
 - id: "con-unconscious", title: "The Unconscious (Psychoanalysis)", type: "مفهوم"
 gaps:
-- "The page follows the usage in the logotherapy literature from general knowledge; Frankl's exact wording and the page in the source book were not checked."
+- "Frankl's spiritual/noetic unconscious, logotherapy principles, Frankl (1975) via Wikipedia, Frankl (2006) via Beacon Press, and APA Dictionary online (logotherapy entry) were confirmed; VandenBos (2015) 2nd print edition and the Arabic source book (p. 298) were not checked."
 - "Frankl's views are summarized only in outline."
 ---
 

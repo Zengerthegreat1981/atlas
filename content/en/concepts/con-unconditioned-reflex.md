@@ -23,7 +23,7 @@ An unconditioned reflex is an inborn, automatic response to a particular stimulu
 
 ## Origins
 
-Ivan Pavlov studied digestion in dogs and noticed that the animals began to salivate to signals that preceded food. To describe this he separated reflexes into those that are innate, which he called unconditioned, and those acquired through experience, which he called conditioned. In English the terms became unconditioned response and unconditioned stimulus.
+Ivan Pavlov studied digestion in dogs and noticed that the animals began to salivate to signals that preceded food. To describe this he separated reflexes into those that are innate (inborn), later termed unconditioned, and those acquired through experience, which he called conditioned. In English the terms became unconditioned response and unconditioned stimulus.
 
 ## Core Idea
 

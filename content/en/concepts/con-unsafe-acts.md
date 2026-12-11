@@ -11,8 +11,8 @@ crumb: "Psychology ← Concepts ← Unsafe Acts"
 edges: []
 related: []
 gaps:
-- "Terms such as unsafe acts and human error are used differently across safety frameworks; only a common outline is given."
-- "The older accident-proneness literature is not discussed."
+- "Reason (1990) and Heinrich (1931) via OpenLibrary/Wikipedia, slips/lapses/mistakes/violations and safety-science critiques via Wikipedia, and APA Dictionary online (human error entry; no standalone unsafe-act entry) were confirmed; VandenBos (2015) 2nd print edition and the Arabic dictionary (p. 248) were not checked."
+- "Terms such as unsafe acts and human error are used differently across safety frameworks; only a common outline is given, and the older accident-proneness literature is not discussed."
 ---
 
 # Unsafe Acts

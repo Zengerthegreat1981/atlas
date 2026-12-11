@@ -13,7 +13,7 @@ related:
 - id: "con-depression", title: "Depression", type: "مفهوم"
 - id: "thk-jaspers", title: "Karl Jaspers", type: "مفكر"
 gaps:
-- "The page credits the concept to Hubertus Tellenbach from general knowledge; details of his argument were not checked in the original."
+- "Tellenbach's authorship and the 1980 English edition were confirmed from reviews and a library record; the terms remanence and inclusion were not confirmed."
 - "The concept has seen limited use in current diagnostic manuals."
 ---
 

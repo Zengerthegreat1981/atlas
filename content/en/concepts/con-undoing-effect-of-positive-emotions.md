@@ -14,8 +14,8 @@ related:
 - id: "con-resilience", title: "Resilience", type: "مفهوم"
 - id: "con-emotional-stability", title: "Emotional Stability", type: "مفهوم"
 gaps:
-- "The page credits the hypothesis to Barbara Fredrickson and colleagues from general knowledge; sample sizes and effect sizes were not checked."
-- "Later replication work is not described."
+- "Fredrickson & Levenson (1998) via Crossref/PMC3156608, Fredrickson (2001) and Fredrickson et al. (2000) via Crossref, and the broaden-and-build and undoing concepts via Wikipedia were confirmed; VandenBos (2015) 2nd print edition and the Arabic source book (p. 23) were not checked."
+- "Later replication work and critical reviews (such as Cavanagh & Larkin, 2018) are noted only briefly, and sample/effect sizes are not detailed."
 ---
 
 # Undoing Effect of Positive Emotions
@@ -24,7 +24,7 @@ The undoing effect of positive emotions is the hypothesis that positive feelings
 
 ## Origins
 
-Barbara Fredrickson and Robert Levenson reported laboratory studies in the late 1990s in which participants were made anxious and then shown different film clips. Those who viewed content that evoked contentment or amusement returned to baseline cardiovascular levels faster than those who viewed a neutral or sad clip. The idea was later included in the broaden-and-build theory of positive emotions.
+Barbara Fredrickson and Robert Levenson reported laboratory studies in 1998 in which participants first experienced fear or sadness and then watched different film clips, followed by work by Fredrickson and colleagues (2000) using an anxiety-inducing speech-preparation task. Those who viewed content that evoked contentment or amusement returned to baseline cardiovascular levels faster than those who viewed a neutral or sad clip. The idea was later included in the broaden-and-build theory of positive emotions.
 
 ## Core Idea
 
