@@ -20,8 +20,8 @@ related:
 - id: "ins-stanford-binet", title: "Stanford-Binet Intelligence Scales", type: "أداة قياس"
 - id: "con-intelligence-quotient", title: "Intelligence Quotient", type: "مفهوم"
 gaps:
-- "The 1915 Yerkes-Bridges point scale is cited from general knowledge; the source book page was not checked."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The 1915 Yerkes, Bridges and Hardwick monograph (Baltimore: Warwick & York, 218 pp.) is confirmed from a library catalogue record; its content and the source book page were not checked."
+- "The text of the 1915 monograph was not opened, and the adoption of the point-scale format by the Wechsler scales rests on textbook accounts that were not reopened here."
 ---
 
 # Point Scale
@@ -38,7 +38,7 @@ The point-scale format was adopted by the Wechsler scales and by later editions 
 
 ## Sources
 
-- Yerkes, R. M., Bridges, J. W., & Hardwick, R. S. (1915). *A Point Scale for Measuring Mental Ability*. Baltimore: Warwick & York.
+- Yerkes, R. M., Bridges, J. W., & Hardwick, R. S. (1915). *A Point Scale for Measuring Mental Ability*. Baltimore: Warwick & York. 218 pp.
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
 - Source book for the term (Arabic-language reference): القياس والتقويم التربوى والنفسى, p. 792.

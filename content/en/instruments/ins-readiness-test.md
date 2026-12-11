@@ -21,12 +21,12 @@ related:
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
 - "This entry covers a category of tests, not one named test."
-- "No manual or primary publication was opened, so details rest on general knowledge of the test family and should be checked."
+- "The definition and the NAEYC position were checked against the APA Dictionary and Education Week; the typical task content listed under Content rests on general textbook accounts that were not reopened."
 ---
 
 # Readiness Test
 
-A readiness test measures whether a child has the skills and maturity needed to benefit from a new stage of instruction, most often entry to school or the start of reading. The term is defined in Arabic dictionaries of psychology and education, and such tests have been published for reading, arithmetic and general school readiness.
+A readiness test estimates how well prepared a person is to benefit from instruction in a given area, most often entry to school or the start of reading, but also, for example, arithmetic, algebra, geometry or a foreign language. The term is defined in Arabic dictionaries of psychology and education, and such tests have been published for reading, arithmetic and general school readiness.
 
 ## Content
 
@@ -34,7 +34,7 @@ Tasks typically cover language, listening, visual discrimination, number concept
 
 ## Use
 
-Results can guide placement and early support, but using them to delay entry is debated, because young children develop unevenly and scores are influenced by prior experience.
+Results can guide placement and early support, but using them to delay entry is debated, because young children develop unevenly and scores are influenced by prior experience. In 1990 the National Association for the Education of Young Children (NAEYC) described existing school-readiness tests as unreliable for delaying entry or placing children in special classes, and held that legal age should be the criterion for school entry.
 
 ## Cautions
 
@@ -44,5 +44,6 @@ A readiness score describes present skills, not fixed potential.
 
 - Anastasi, A., & Urbina, S. (1997). *Psychological Testing* (7th ed.). Upper Saddle River, NJ: Prentice Hall.
 - Cohen, R. J., & Swerdlik, M. E. *Psychological Testing and Assessment: An Introduction to Tests and Measurement*. New York: McGraw-Hill (multiple editions).
-- VandenBos, G. R. (Ed.). (2015). *APA Dictionary of Psychology* (2nd ed.). Washington, DC: American Psychological Association.
+- American Psychological Association. (n.d.). Readiness test. In *APA Dictionary of Psychology*. https://dictionary.apa.org/readiness-test
+- Cohen, D. L. (1990, August 1). N.A.E.Y.C. criticizes school-"readiness" criteria. *Education Week*. https://www.edweek.org/education/n-a-e-y-c-criticizes-school-readiness-criteria/1990/08
 - Source book for the term (Arabic-language reference): 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 205.
