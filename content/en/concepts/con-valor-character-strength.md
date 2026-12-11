@@ -13,7 +13,7 @@ related:
 - id: "con-spirituality-character-strength", title: "Spirituality (Character Strength)", type: "مفهوم"
 - id: "thk-mseligman", title: "Martin Seligman", type: "مفكر"
 gaps:
-- "The grouping of valor under the virtue of courage is stated from general knowledge of the classification."
+- "The grouping of valor (bravery) under courage with persistence, integrity and vitality was confirmed from the APA book page and a summary table; the Arabic source-book page was not checked."
 - "Measures of the strength are not described."
 ---
 

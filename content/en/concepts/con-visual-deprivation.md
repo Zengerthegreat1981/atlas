@@ -14,6 +14,7 @@ related:
 - id: "con-aging", title: "Aging", type: "مفهوم"
 gaps:
 - "Specific study names, dates and effect sizes were deliberately omitted and not verified."
+- "Full print texts of the cited reference works and the Arabic source-book citation were not checked."
 ---
 
 # Visual Deprivation

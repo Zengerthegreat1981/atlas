@@ -11,6 +11,7 @@ crumb: "Psychology ← Concepts ← Urban and Ford Problem-Solving Model"
 edges: []
 related: []
 gaps:
+- "The 1963 Ford and Urban book was confirmed in catalogue records, but its handbook chapter and any problem-solving model were not found."
 - "The page could not confirm the exact model, its stages or its publication, so it is described only in general terms as a counselling problem-solving model named after two authors."
 - "No steps of the model are listed because they were not verified."
 ---

@@ -13,7 +13,7 @@ related:
 - id: "con-imagery", title: "Imagery", type: "مفهوم"
 - id: "con-intelligence", title: "Intelligence", type: "مفهوم"
 gaps:
-- "Attribution of the term to specific authors was not confirmed."
+- "Full print texts of the cited reference works were not checked."
 - "Relationship of the Arabic title to a specific English term in the source book was not checked."
 ---
 
@@ -23,7 +23,7 @@ Visual thinking is the use of images, diagrams and spatial relations as a main m
 
 ## Origins
 
-Interest in thinking with images has a long history. Early experimental psychologists debated whether thought could occur without words or images, and later cognitive work on mental imagery brought the topic into laboratories. The popular term is also associated with writers on art and education, but specific attributions are not confirmed in this entry.
+Interest in thinking with images has a long history. Early experimental psychologists debated whether thought could occur without words or images, and later cognitive work on mental imagery brought the topic into laboratories. The term was popularized in psychology and art theory by Rudolf Arnheim in his 1969 book Visual Thinking, and has also been widely discussed in education and design.
 
 ## Core Idea
 

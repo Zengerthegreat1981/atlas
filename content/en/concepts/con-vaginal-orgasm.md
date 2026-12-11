@@ -15,6 +15,7 @@ related:
 gaps:
 - "The psychoanalytic claim is described from general knowledge; the page does not state any survey figures."
 - "Research on sexual response is outlined only briefly."
+- "Sources disagree on the publisher of Notes from the Second Year, so none is given; the 1970 date and the link to Masters and Johnson (1966) were confirmed."
 ---
 
 # Vaginal Orgasm
@@ -40,6 +41,6 @@ Researchers continue to debate whether different sites of stimulation lead to su
 ## Sources
 
 - Masters, W. H., & Johnson, V. E. (1966). Human Sexual Response. Little, Brown.
-- Koedt, A. (1970). The myth of the vaginal orgasm. In Notes from the Second Year: Women's Liberation. New York Radical Feminists.
+- Koedt, A. (1970). The myth of the vaginal orgasm. In Notes from the Second Year: Women's Liberation.
 - VandenBos, G. R. (Ed.). (2015). APA Dictionary of Psychology (2nd ed.). American Psychological Association.
 - Term source in the Atlas book collection: 329630673-قاموس-مصطلحات-علم-النفس-الحديث-والتربية-عبد-الرحمن-العيسوي, p. 251.

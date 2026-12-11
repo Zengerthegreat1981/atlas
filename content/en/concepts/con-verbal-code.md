@@ -13,7 +13,7 @@ related:
 - id: "con-encoding", title: "Encoding", type: "مفهوم"
 - id: "con-memory", title: "Memory and History", type: "مفهوم"
 gaps:
-- "The page describes the verbal code of dual-coding theory from general knowledge; other uses, such as sociolinguistic codes, are not covered."
+- "The verbal and nonverbal systems of Paivio's dual-coding theory were confirmed from secondary sources; other uses, such as sociolinguistic codes, are not covered, and the Baddeley (1986) entry was not checked."
 - "Experimental evidence is described in outline."
 ---
 

@@ -14,6 +14,7 @@ related:
 - id: "con-classical-conditioning", title: "Classical Conditioning (Pavlovian Conditioning)", type: "مفهوم"
 gaps:
 - "The page credits early studies to Joel Greenspoon from general knowledge; details of later critiques are not examined."
+- "Greenspoon (1955) citation details were confirmed from a bibliographic record, and the plural-noun mm-hmm design from a secondary source; the awareness critique, Chomsky and the Arabic source page were not checked."
 - "Sample sizes and effect sizes are not stated."
 ---
 

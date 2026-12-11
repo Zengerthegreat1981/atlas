@@ -13,8 +13,8 @@ related:
 - id: "thk-abandura", title: "Albert Bandura", type: "مفكر"
 - id: "con-self-efficacy", title: "Self-Efficacy (Perceived Self-Efficacy)", type: "مفهوم"
 gaps:
-- "The page credits the theory to Albert Bandura from general knowledge and does not review later studies."
-- "The Arabic source's definition was not checked."
+- "Later empirical studies are not reviewed."
+- "VandenBos (2015) print text and the Arabic source-book definition were not checked."
 ---
 
 # Vicarious Experience

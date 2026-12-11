@@ -12,6 +12,7 @@ edges: []
 related: []
 gaps:
 - "The page covers a general account of the term; the source book's treatment in the context of problem solving was not checked."
+- "The Watzlawick, Beavin and Jackson (1967) book and its content and relationship levels were confirmed from library records and a theory outline; the Hargie handbook and the Arabic source page were not checked."
 - "Cross-cultural differences are noted only briefly."
 ---
 

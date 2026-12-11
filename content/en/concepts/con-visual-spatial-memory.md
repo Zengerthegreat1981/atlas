@@ -14,7 +14,7 @@ related:
 - id: "con-imagery", title: "Imagery", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
-- "Attribution of the working memory model and its date were not verified."
+- "Full print texts of the cited textbooks and dictionary, and the Arabic source-book citation, were not checked."
 ---
 
 # Visual-Spatial Memory
@@ -23,7 +23,7 @@ Visual-spatial memory is the capacity to hold and use information about what thi
 
 ## Origins
 
-The concept comes from models of working memory in which separate systems handle verbal material and visual or spatial material. In the well-known multi-component model of working memory, a visuospatial component is described next to a phonological one. The authors of that model and the date are not confirmed here, and the term is also used more broadly for long-term memory of places and images.
+The concept comes from models of working memory in which separate systems handle verbal material and visual or spatial material. In the multi-component model of working memory proposed by Alan Baddeley and Graham Hitch in 1974, a visuospatial sketchpad is described alongside a phonological loop; the term is also used more broadly for long-term memory of places and images.
 
 ## Core Idea
 

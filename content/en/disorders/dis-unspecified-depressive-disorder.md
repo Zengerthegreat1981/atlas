@@ -17,7 +17,7 @@ related:
 - id: "dis-other-specified-bipolar-and-related-disorder", title: "Other Specified Bipolar and Related Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-unspecified-anxiety-disorder", title: "Unspecified Anxiety Disorder", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The list of other specified examples was recalled from memory and not verified."
+- "Recurrent brief depression as an other specified example was confirmed; the other listed examples and the Arabic source-book citation were not checked against the DSM text."
 ---
 
 # Unspecified Depressive Disorder

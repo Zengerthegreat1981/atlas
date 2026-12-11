@@ -14,6 +14,7 @@ related:
 - id: "con-verbal-thinking", title: "Verbal Thinking", type: "مفهوم"
 gaps:
 - "The Arabic gloss suggests echo-like speech, but the English term verbalism has several senses; the page lists them and does not claim which one the source uses."
+- "A web search found no source defining verbalism as a psychopathology term; related terms such as empty speech were found, but the Oyebode entry was not confirmed."
 - "Psychopathology textbooks differ in how they define the word."
 ---
 

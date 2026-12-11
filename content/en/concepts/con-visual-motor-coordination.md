@@ -14,6 +14,7 @@ related:
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
 - "Normative ages and specific named tests were not verified."
+- "Full print texts of the cited reference works and the Arabic source-book citation were not checked."
 ---
 
 # Visual-Motor Coordination

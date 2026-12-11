@@ -16,6 +16,7 @@ related:
 - id: "con-verbal-intelligence", title: "Verbal Intelligence", type: "مفهوم"
 gaps:
 - "Scoring conventions differ between test versions and editions; the page gives the general idea."
+- "Replacement of verbal and performance IQ by index scores (mean 100, SD 15) in the WAIS-IV was confirmed from a search summary of a published review; the 1981 manual and the Arabic source page were not checked."
 - "Index names in recent editions are noted only generally."
 ---
 

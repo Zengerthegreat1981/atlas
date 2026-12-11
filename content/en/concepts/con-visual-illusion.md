@@ -13,8 +13,8 @@ related:
 - id: "con-sensation", title: "Sensation", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
-- "Names, dates and authors of individual illusions were not verified."
-- "Cross-cultural claims about illusion susceptibility were not checked."
+- "Names, dates and authors of individual illusions beyond Müller-Lyer (1889) were not systematically verified."
+- "Cross-cultural studies of illusion susceptibility, full print texts of the cited references, and the Arabic source-book citation were not checked."
 ---
 
 # Visual Illusion
@@ -23,7 +23,7 @@ A visual illusion is a perception that differs systematically from the physical 
 
 ## Origins
 
-Illusions have been described since antiquity, and the study of them became part of experimental psychology in the nineteenth century. Several well-known figures are named after the researchers who described them, for example the Muller-Lyer figure, but the exact dates and authors are not confirmed in this entry. Gestalt psychologists later used illusions to argue that perception organizes the whole before the parts.
+Illusions have been described since antiquity, and the study of them became part of experimental psychology in the nineteenth century. Several well-known figures are named after the researchers who described them, for example the Müller-Lyer illusion, described by Franz Carl Müller-Lyer in 1889, though dates and authors of other individual illusions are not detailed in this entry. Gestalt psychologists later used illusions to argue that perception organizes the whole before the parts.
 
 ## Core Idea
 

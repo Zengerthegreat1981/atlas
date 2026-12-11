@@ -16,8 +16,8 @@ related:
 - id: "dis-gad", title: "Generalized Anxiety Disorder (GAD)", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-psychosomatic-musculoskeletal-disorders", title: "Psychosomatic Musculoskeletal Disorders", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Reference details were entered from memory and not confirmed."
-- "The DSM wording on enuresis frequency was not checked."
+- "The enuresis criteria were checked against secondary summaries, not the DSM text itself; the Abrams et al. citation was confirmed in catalogue records but its content was not read."
+- "The Arabic source-book citation could not be checked."
 ---
 
 # Urinary Incontinence
@@ -34,7 +34,7 @@ Embarrassment and fear of leaking can lead to social withdrawal, reduced activit
 
 ## Enuresis in Children
 
-DSM-5-TR defines enuresis as repeated voiding of urine into bed or clothes, voluntary or involuntary, at least twice weekly for three months, in a child of at least five years, not due to a substance or medical condition. Nonorganic enuresis has its own page. Medical causes such as diabetes, infection and structural problems are excluded first.
+DSM-5-TR defines enuresis as repeated voiding of urine into bed or clothes, voluntary or involuntary, at least twice weekly for three consecutive months or with clinically significant distress or impairment, in a child of at least five years (or equivalent developmental level), not due to a substance or medical condition. Nonorganic enuresis has its own page. Medical causes such as diabetes, infection and structural problems are excluded first.
 
 ## Assessment
 

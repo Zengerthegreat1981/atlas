@@ -14,7 +14,7 @@ related:
 - id: "con-violence-prediction", title: "Violence Prediction", type: "مفهوم"
 gaps:
 - "Whether the Arabic rendering in the source book matches the legal meaning of voir dire was not checked."
-- "Rules differ by jurisdiction and were not verified."
+- "Rules differ by jurisdiction and were not verified, and full print texts of the cited reference works were not checked."
 ---
 
 # Voir Dire

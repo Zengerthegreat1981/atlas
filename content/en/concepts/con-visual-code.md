@@ -13,8 +13,8 @@ related:
 - id: "con-imagery", title: "Imagery", type: "مفهوم"
 - id: "con-attention", title: "Attention", type: "مفهوم"
 gaps:
-- "Attribution of dual coding to a specific author and date was not confirmed."
-- "Whether this Arabic term corresponds exactly to the English visual code in the source book was not checked."
+- "Full print texts of the cited textbooks and dictionary were not checked."
+- "Whether the Arabic term in the source book corresponds exactly to the English visual code was not checked."
 ---
 
 # Visual Code
@@ -23,7 +23,7 @@ A visual code is a mental representation of information in the form of an image,
 
 ## Origins
 
-The notion of separate coding formats developed in the study of memory and mental imagery in the second half of the twentieth century. Dual-coding ideas, which propose that verbal and imagery systems work side by side, are often associated with Allan Paivio, though the specific details of his work are not confirmed for this entry. In textbook accounts, a visual code is one of the main formats alongside acoustic and semantic codes.
+The notion of separate coding formats developed in the study of memory and mental imagery in the second half of the twentieth century. Dual-coding theory, which proposes that verbal and imagery systems work side by side, was formulated by Allan Paivio in the late 1960s and 1971. In textbook accounts, a visual code is one of the main formats alongside acoustic and semantic codes.
 
 ## Core Idea
 

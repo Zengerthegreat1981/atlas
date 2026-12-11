@@ -15,6 +15,7 @@ related:
 - id: "ins-wisc", title: "Wechsler Intelligence Scale for Children", type: "أداة قياس"
 gaps:
 - "The page describes the concept in general terms; the way the Arabic source defines it was not checked."
+- "Carroll (1993) and the link of crystallized ability to vocabulary and knowledge were confirmed from a Wikipedia article; the Wechsler 2008 entry and the Arabic source page were not checked."
 - "Factor-analytic models are mentioned only briefly."
 ---
 

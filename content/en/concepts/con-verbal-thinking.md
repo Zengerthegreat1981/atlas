@@ -14,6 +14,7 @@ related:
 - id: "con-verbal-code", title: "Verbal Code", type: "مفهوم"
 gaps:
 - "The page describes the general meaning; the source book's classification of thinking types was not checked."
+- "Alderson-Day and Fernyhough (2015) details, the Vygotsky account, Watson's view and individual differences in inner speech were confirmed from the open-access article; Piaget, the 1986 Vygotsky edition and the Arabic source page were not checked."
 - "Theories of inner speech are described only in outline."
 ---
 

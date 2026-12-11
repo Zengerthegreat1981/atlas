@@ -13,7 +13,7 @@ related:
 - id: "sch-solution-focused", title: "Solution-Focused Brief Therapy (SFBT)", type: "مدرسة"
 - id: "con-therapeutic-alliance", title: "Therapeutic Alliance", type: "مفهوم"
 gaps:
-- "Exact first publication and attribution of the visitor, complainant and customer scheme were not confirmed."
+- "Full print texts of the cited books, empirical outcome studies on the classification, and the Arabic source-book citation were not checked."
 ---
 
 # Visitor Client
@@ -22,7 +22,7 @@ In solution-focused brief therapy, a visitor client is a person who comes to a s
 
 ## Origins
 
-The classification is associated with the solution-focused approach developed at the Brief Family Therapy Center in Milwaukee, and it is commonly credited to Steve de Shazer and colleagues. The exact first publication of the three-part scheme is not confirmed in this entry. The terms were meant as descriptions of a relationship in a given moment, not as labels for a type of person.
+The classification is associated with the solution-focused approach developed at the Brief Family Therapy Center in Milwaukee by Steve de Shazer, Insoo Kim Berg, and colleagues, who described the visitor, complainant, and customer relationship patterns in the late 1980s (de Shazer, 1988; Berg, 1989). The terms were meant as descriptions of a relationship in a given moment, not as labels for a type of person.
 
 ## Core Idea
 
@@ -38,7 +38,8 @@ Critics note that the categories are simple and that real clients move between t
 
 ## Sources
 
-- Berg, I. K., & Szabo, P. Brief Coaching for Lasting Solutions. W. W. Norton.
-- De Shazer, S. Keys to Solution in Brief Therapy. W. W. Norton.
+- Berg, I. K., & Szabo, P. (2005). Brief Coaching for Lasting Solutions. W. W. Norton.
+- De Shazer, S. (1985). Keys to Solution in Brief Therapy. W. W. Norton.
+- De Shazer, S. (1988). Clues: Investigating Solutions in Brief Therapy. W. W. Norton.
 - Weiner, I. B., & Craighead, W. E. (Eds.). (2010). The Corsini Encyclopedia of Psychology (4th ed.). Wiley.
 - Term source in the Atlas book collection: العلاج المتمركز حول الحل (2), p. 14.

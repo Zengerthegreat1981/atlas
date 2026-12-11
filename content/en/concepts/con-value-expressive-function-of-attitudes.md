@@ -12,7 +12,7 @@ edges: []
 related:
 - id: "con-cognitive-dissonance", title: "Cognitive Dissonance", type: "مفهوم"
 gaps:
-- "The page credits the functional approach to Daniel Katz and colleagues from general knowledge; the exact set of functions in the source book was not checked."
+- "Katz (1960) and his four functions were confirmed from secondary sources; the Smith, Bruner and White (1956) entry and the set of functions in the Arabic source book were not checked."
 - "Empirical studies are described only in general terms."
 ---
 

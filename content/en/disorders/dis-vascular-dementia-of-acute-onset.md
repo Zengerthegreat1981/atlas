@@ -16,7 +16,7 @@ related:
 - id: "dis-dementia-senilis", title: "Dementia Senilis", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-delirium-superimposed-on-dementia", title: "Delirium Superimposed on Dementia", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 wording was not verified from a source page."
+- "The ICD-10 F01.0 wording on rapid onset after a succession of strokes or a rare single large infarction was confirmed from the NHS ICD-10 class browser; the weeks-to-months timing and the other books were not checked."
 - "Reference details were not confirmed."
 ---
 

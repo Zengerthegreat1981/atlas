@@ -14,6 +14,7 @@ related:
 - id: "con-stigma-of-mental-illness", title: "Stigma of Mental Illness", type: "مفهوم"
 gaps:
 - "Specific prevalence figures and named risk tools are intentionally not given and were not checked."
+- "Full print texts of the cited reference works and the Arabic source-book citation were not checked."
 ---
 
 # Violent Behavior
