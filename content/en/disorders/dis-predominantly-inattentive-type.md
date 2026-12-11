@@ -15,8 +15,8 @@ related:
 - id: "dis-adhd-predominantly-inattentive-type", title: "Attention Deficit Hyperactivity Disorder, Predominantly Inattentive Type", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-attention-deficit-disorder-without-hyperactivity", title: "Attention Deficit Disorder Without Hyperactivity", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "Evidence on how stable this presentation is over time was not reviewed."
-- "Differences between DSM-IV subtype and DSM-5-TR presentation wording were not checked in a source page."
+- "Longitudinal stability rates of this presentation were not reviewed."
+- "Full texts of DSM-5-TR (2022), Barkley (2015), and VandenBos (2015), as well as the Arabic source manual (p. 6), were not examined directly; DSM-IV to DSM-5 criterion changes were verified via secondary review (Epstein & Loren, 2013)."
 ---
 
 # Predominantly Inattentive Type
@@ -37,7 +37,7 @@ Older writings use attention deficit disorder without hyperactivity for a simila
 
 ## Assessment and Differential
 
-Clinicians gather developmental history and ratings from more than one informant, look for impairment in more than one setting, and consider alternatives such as anxiety, depression, learning disorders, hearing or vision problems, sleep disturbance and the effects of medical conditions or substances. Symptoms need to have started in childhood.
+Clinicians gather developmental history and ratings from more than one informant, look for symptoms in more than one setting with functional impairment, and consider alternatives such as anxiety, depression, learning disorders, hearing or vision problems, sleep disturbance and the effects of medical conditions or substances. In DSM-5, several symptoms must have started prior to age 12 (raised from age 7 in DSM-IV), and the threshold shifts from six to five symptoms for individuals aged 17 and older.
 
 ## Approaches Described
 

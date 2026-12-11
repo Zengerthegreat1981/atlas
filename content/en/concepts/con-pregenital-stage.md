@@ -18,6 +18,7 @@ related:
 gaps:
 - "This entry overlaps with the entry on the pre-genital organisations; it concentrates on the stage as a period of development and its use in psychiatric explanation."
 - "Ages are approximate and differ between textbooks."
+- "The full texts of Freud (1905) and Abraham (1927) and the Arabic source dictionary (p. 192) were not examined directly."
 ---
 
 # Pregenital Stage

@@ -15,7 +15,7 @@ related:
 - id: "con-validity", title: "Validity", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits", type: "مفهوم"
 gaps:
-- "Mathematical detail is kept light; readers who need formulas should consult a statistics text."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Principal Component Analysis
@@ -47,4 +47,5 @@ Components depend on the variables included and on their scaling, they are not n
 - Pearson, K. (1901). On lines and planes of closest fit to systems of points in space. Philosophical Magazine, 2(11), 559-572.
 - Hotelling, H. (1933). Analysis of a complex of statistical variables into principal components. Journal of Educational Psychology, 24(6), 417-441.
 - Jolliffe, I. T. (2002). Principal Component Analysis (2nd ed.). Springer.
+- National Institute of Standards and Technology. Principal Components handbook section.
 - Term source in the Atlas book collection: المرجع في علم النفس الفسيولوجي (2), p. 251.

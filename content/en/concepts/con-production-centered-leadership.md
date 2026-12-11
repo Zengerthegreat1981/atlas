@@ -16,6 +16,7 @@ related:
 - id: "con-group-effect", title: "Group Effect", type: "مفهوم"
 gaps:
 - "Later research found that the two orientations are better treated as independent dimensions; the entry mentions this but does not review the wider literature."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Production-Centered Leadership

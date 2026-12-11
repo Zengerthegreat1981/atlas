@@ -15,8 +15,8 @@ related:
 - id: "dis-persistent-delusional-disorder", title: "Persistent Delusional Disorder", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-organic-psychosis", title: "Organic Psychosis", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The terminology of prodrome versus clinical high-risk state and the predictive value of screening tools were not checked in a source page."
 - "Quoted transition rates were intentionally left out."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Prodromal Schizophrenia

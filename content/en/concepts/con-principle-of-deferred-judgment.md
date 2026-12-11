@@ -15,7 +15,7 @@ related:
 - id: "con-divergers", title: "Divergers", type: "مفهوم"
 - id: "con-ideational-fluency", title: "Ideational Fluency", type: "مفهوم"
 gaps:
-- "Research results on brainstorming are mixed, and the entry gives only a summary of the main findings."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Principle of Deferred Judgment
@@ -42,4 +42,5 @@ Experiments comparing nominal groups, in which people work alone and their ideas
 
 - Osborn, A. F. (1953). Applied Imagination: Principles and Procedures of Creative Thinking. Charles Scribner's Sons.
 - Diehl, M., & Stroebe, W. (1987). Productivity loss in brainstorming groups: Toward the solution of a riddle. Journal of Personality and Social Psychology, 53(3), 497-509.
+- Lehrer, J. (2012). Groupthink. *The New Yorker*.
 - Term source in the Atlas book collection: المرجع في علم النفس الفسيولوجي (2), p. 251.

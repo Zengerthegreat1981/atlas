@@ -16,7 +16,7 @@ related:
 - id: "con-pleasure-ego", title: "Pleasure Ego", type: "مفهوم"
 - id: "con-preconscious-system", title: "Preconscious System", type: "مفهوم"
 gaps:
-- "Contemporary cognitive psychology also uses the phrases primary and secondary process in other senses, for example in memory research; only the psychoanalytic sense is covered here."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Primary and Secondary Processes
@@ -44,4 +44,5 @@ Analysts have used the distinction to describe thought disorder, creativity and 
 - Freud, S. (1900). Die Traumdeutung. Franz Deuticke, Vienna.
 - Freud, S. (1911). Formulierungen über die zwei Prinzipien des psychischen Geschehens. Jahrbuch für psychoanalytische und psychopathologische Forschungen, 3.
 - Laplanche, J., & Pontalis, J.-B. (1973). The Language of Psychoanalysis. Hogarth Press.
+- Freud, S. (1911). Formulations regarding the two principles in mental functioning. Public online edition consulted.
 - Term source in the Atlas book collection: معجم علم النفس ٣ (2), p. 376.

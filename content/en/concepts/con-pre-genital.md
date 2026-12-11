@@ -18,6 +18,7 @@ related:
 gaps:
 - "Sources differ on whether the phallic phase counts as pregenital; the entry follows the common usage that places it before genital organisation."
 - "This entry covers the descriptive term and its organisations; the staged sequence is treated in a separate entry on the pregenital stage."
+- "Original full texts of Freud (1905) and Abraham (1927) and the Arabic source dictionary (p. 126) were not examined directly."
 ---
 
 # Pre-Genital
@@ -26,7 +27,7 @@ Pre-genital is a psychoanalytic adjective for the early phases of sexual develop
 
 ## Origins
 
-The idea appeared in Freud's Three Essays on the Theory of Sexuality of 1905, where he argued that sexuality begins in infancy and is not limited to reproduction. In later editions, especially after additions made in 1915, he introduced the term pregenital organisations to describe patterns in which the component drives are not yet subordinated to genital function. He named the oral or cannibalistic organisation, in which sexual activity is tied to feeding and incorporation, and the anal-sadistic organisation, in which activity and passivity, mastery and control are prominent.
+The foundations appeared in Freud's Three Essays on the Theory of Sexuality of 1905, where he argued that sexuality begins in infancy and is not limited to reproduction, describing non-genital component drives. Freud introduced the term pregenital and the idea of an anal pregenital organisation in his 1913 paper on obsessional neurosis, and expanded the account in the 1915 edition of Three Essays to describe pregenital organisations in which the component drives are not yet subordinated to genital function. He named the oral or cannibalistic organisation, in which sexual activity is tied to feeding and incorporation, and the anal-sadistic organisation, in which activity and passivity, mastery and control are prominent.
 
 ## Core Features
 

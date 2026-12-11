@@ -16,7 +16,7 @@ related:
 - id: "con-cognitive-defenses", title: "Cognitive Defenses", type: "مفهوم"
 - id: "con-mental-mechanisms", title: "Mental Mechanisms", type: "مفهوم"
 gaps:
-- "Classifications of defences differ among authors, and the list below follows the widely used psychoanalytic grouping."
+- "The Arabic source-book citation was not publicly checkable."
 ---
 
 # Primitive Defenses
@@ -44,4 +44,5 @@ Critics note that defense mechanisms are inferred and hard to measure, that the 
 - Freud, A. (1936). Das Ich und die Abwehrmechanismen. Internationaler Psychoanalytischer Verlag.
 - Kernberg, O. F. (1975). Borderline Conditions and Pathological Narcissism. Jason Aronson.
 - Vaillant, G. E. (1992). Ego Mechanisms of Defense: A Guide for Clinicians and Researchers. American Psychiatric Press.
+- The Role of Defense Mechanisms in Self-Injurious Behaviors: A Systematic Review. *Psycho-Oncology* (2025).
 - Term source in the Atlas book collection: قياس الشخصية الحدية (education03920), p. 14.

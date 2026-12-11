@@ -15,7 +15,8 @@ related:
 - id: "con-egocentric-bias", title: "Egocentric Bias", type: "مفهوم"
 - id: "con-concept-generalization", title: "Concept Generalization", type: "مفهوم"
 gaps:
-- "The source is a text on behavioural and emotional disorders in childhood; the entry uses the standard developmental meaning and does not depend on its wording."
+- "The Arabic source (مدخل إلى الاضطرابات السلوكية والانفعالية, p. 34) could not be checked; the entry follows the standard developmental account and does not depend on its wording."
+- "The full texts of Piaget (1951), Piaget & Inhelder (1969), and Siegler & Alibali (2005) were not examined directly."
 ---
 
 # Preconceptual Thought

@@ -16,6 +16,7 @@ related:
 - id: "tec-clinical-supervision", title: "Clinical Supervision", type: "تقنية/تدخل علاجي"
 gaps:
 - "The entry takes the psychotherapy sense of process research, which is the one used in clinical psychology texts; other fields use the phrase differently."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Process Research

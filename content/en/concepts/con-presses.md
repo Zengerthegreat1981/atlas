@@ -43,5 +43,6 @@ Critics have said that Murray's list of needs and presses is long and overlappin
 ## Sources
 
 - Murray, H. A. (1938). Explorations in Personality. Oxford University Press.
+- Murray, H. A. (1938). Explorations in Personality. Public online text consulted.
 - Stern, G. G. (1970). People in Context: Measuring Person-Environment Congruence in Education and Industry. Wiley.
 - Term source in the Atlas book collection: القياس النفسي (صفوت فرج), p. 836.

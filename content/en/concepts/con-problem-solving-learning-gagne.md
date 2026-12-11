@@ -16,6 +16,7 @@ related:
 - id: "con-creative-thinking", title: "Creative Thinking", type: "مفهوم"
 gaps:
 - "The Arabic text is an educational psychology textbook; its summary of the hierarchy was not compared with Gagné's original books, and details of his later revisions are omitted."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Problem-Solving Learning

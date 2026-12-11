@@ -16,6 +16,7 @@ related:
 - id: "con-creativity-as-a-product", title: "Creativity as a Product", type: "مفهوم"
 gaps:
 - "Level names and their order follow the most common summary of Taylor's scheme; the Arabic source was not compared with his original chapter."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Productive Creativity

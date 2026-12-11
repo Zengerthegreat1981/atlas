@@ -15,8 +15,8 @@ related:
 - id: "dis-adhd-combined-type", title: "Attention Deficit Hyperactivity Disorder, Combined Type", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-adhd-predominantly-inattentive-type", title: "Attention Deficit Hyperactivity Disorder, Predominantly Inattentive Type", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The proportion of children with this presentation and its stability over development were not checked."
-- "DSM-IV versus DSM-5-TR wording of this subtype was not compared in a source page."
+- "The proportion of children with this presentation and its exact longitudinal stability rates were not checked."
+- "Full texts of DSM-5-TR (2022), Barkley (2015), and VandenBos (2015), as well as the Arabic source manual (p. 6), were not examined directly; DSM-IV to DSM-5 criterion changes were verified via secondary review (Epstein & Loren, 2013)."
 ---
 
 # Predominantly Hyperactive-Impulsive Type
@@ -37,7 +37,7 @@ Children with marked hyperactivity and impulsivity are described as being at hig
 
 ## Assessment
 
-Assessment in standard texts combines a developmental history, parent and teacher rating scales, observation in more than one setting, and an exclusion of other explanations such as anxiety, a language problem, a sensory difficulty, sleep problems or environmental stress. Symptoms must begin in childhood and cause impairment in at least two settings.
+Assessment in standard texts combines a developmental history, parent and teacher rating scales, observation in more than one setting, and an exclusion of other explanations such as anxiety, a language problem, a sensory difficulty, sleep problems or environmental stress. In DSM-5, several symptoms must be present before age 12 (raised from age 7 in DSM-IV), symptoms must appear in two or more settings, and there must be clear evidence of interference with functioning.
 
 ## Approaches Described
 

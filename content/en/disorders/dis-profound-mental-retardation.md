@@ -15,8 +15,8 @@ related:
 - id: "dis-moderate-retardation", title: "Moderate Retardation", type: "اضطراب/حالة إكلينيكية"
 - id: "dis-global-developmental-delay", title: "Global Developmental Delay", type: "اضطراب/حالة إكلينيكية"
 gaps:
-- "The ICD-10 IQ range and the code for this category were recalled from general knowledge and not verified."
 - "Prevalence and etiology details were omitted."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Profound Mental Retardation

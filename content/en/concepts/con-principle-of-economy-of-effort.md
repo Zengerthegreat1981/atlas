@@ -16,6 +16,7 @@ related:
 - id: "thk-fskinner", title: "B. F. Skinner", type: "مفكر"
 gaps:
 - "The dictionary does not name an originator. Related ideas from Zipf and Hull are mentioned as parallels and not as the source of the dictionary entry."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Principle of Economy of Effort

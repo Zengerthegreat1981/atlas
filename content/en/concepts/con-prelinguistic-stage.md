@@ -16,6 +16,7 @@ related:
 - id: "thk-piaget", title: "Jean Piaget", type: "مفكر"
 gaps:
 - "Age ranges are approximate; individual and cultural variation is large."
+- "The full texts of Oller (2000) and Eimas et al. (1971) and the Arabic source textbook (p. 309) were not examined directly."
 ---
 
 # Prelinguistic Stage

@@ -16,7 +16,7 @@ related:
 - id: "con-pragma-love-style", title: "Pragma Love Style", type: "مفهوم"
 gaps:
 - "Interpretations of the findings are contested; the entry presents the evolutionary account as one view among others."
-- "The source pages are a long section of David Buss's textbook, rendered in Arabic; only the general framework is summarised here."
+- "The source pages are a long section of David Buss's textbook rendered in Arabic (pp. 869-881) that could not be checked; the full texts of Buss (1989, 2019) and Darwin (1871) were not examined directly."
 ---
 
 # Preferential Mate Choice

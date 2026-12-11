@@ -15,8 +15,8 @@ related:
 - id: "con-memory", title: "Memory", type: "مفهوم"
 - id: "con-personality-traits", title: "Personality Traits", type: "مفهوم"
 gaps:
-- "The Arabic heading, which suggests after-effect or reverberation, could not be tied to one theory with confidence. The entry describes the better known uses and flags the ambiguity."
-- "Statements about the origin of the pairing in the work of Otto Gross follow standard histories of analytical psychology and were not checked against his own writing."
+- "The Arabic source-book citation was not publicly checkable."
+- "Primary function has more than one historical and general use; this entry covers the Gross–Jung context and flags the ambiguity."
 ---
 
 # Primary Function
@@ -43,4 +43,5 @@ The pairing of primary and secondary function and the types derived from it were
 
 - Jung, C. G. (1971). Psychological Types. Collected Works, Vol. 6. Princeton University Press. (Original work published 1921.)
 - Shamdasani, S. (1998). Cult Fictions: C. G. Jung and the Founding of Analytical Psychology. Routledge.
+- International Association for Analytical Psychology. Psychological Types: collected-works abstracts.
 - Term source in the Atlas book collection: معجم علم النفس ١ (2), p. 385.

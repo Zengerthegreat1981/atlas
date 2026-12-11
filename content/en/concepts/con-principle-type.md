@@ -17,6 +17,7 @@ related:
 gaps:
 - "The Arabic heading (pattern of principles) could not be matched to a single named typology. The entry explains the general idea that principles and rules can be classified, and the classification described is illustrative."
 - "No originator is attributed."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Principle Type

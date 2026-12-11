@@ -17,11 +17,12 @@ related:
 gaps:
 - "The Arabic psychometrics text could not be matched to one named test battery. Different tests call the score an index or a quotient, and the entry describes the general idea."
 - "Score scales differ between test publishers."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Processing Speed Quotient
 
-A processing speed quotient is a standard score that expresses how quickly a person carries out simple cognitive tasks compared with others of the same age. The tasks usually involve scanning, comparing or copying symbols under time limits, and the score reflects speed and accuracy of performance. It is reported as part of the profile on many intelligence and cognitive batteries and matters because slowed processing is associated with a wide range of conditions and often affects everyday functioning.
+“Processing speed quotient” is not a standard label for one named assessment. It is used here for a standard score that expresses performance on timed cognitive tasks relative to age peers. On Wechsler scales, the corresponding score is called the Processing Speed Index. Its subtests can involve scanning, comparing, or copying symbols under time limits, so performance reflects both speed and accuracy as well as several other abilities.
 
 ## Meaning and Scale
 

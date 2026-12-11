@@ -16,7 +16,7 @@ related:
 - id: "con-language-acquisition", title: "Language Acquisition", type: "مفهوم"
 gaps:
 - "Age boundaries are approximate and differ between textbooks."
-- "The Arabic source is a book on play; its wording was not compared with the original Piaget texts."
+- "The Arabic source is a book on play (p. 366) and could not be checked; the full texts of Piaget (1951), Piaget & Inhelder (1969), and Flavell (1963) were not examined directly."
 ---
 
 # Preconceptual Stage
@@ -29,7 +29,7 @@ Piaget described the stage in his studies of play, imitation and the formation o
 
 ## Core Features
 
-Piaget argued that the young child's concepts are preconcepts: they are not yet fully general, and the child may treat a single object as if it were the whole class, for example treating each moon seen in the evening as a different one or a particular dog as the sole representative of dogs. Reasoning proceeds from one particular case to another without general rules. The child is largely centred on its own point of view, a feature he called egocentrism, and tends to attribute life and intentions to objects. Symbolic play, in which a block stands for a car, grows rapidly, as does speech.
+Piaget argued that the young child's concepts are preconcepts: they lie midway between an individual object and a general class, so the child does not yet clearly separate distinct members from a category—for example, referring to successive slugs encountered on walks as the slug or treating encounters with a dog or lamb as a semi-individual, semi-generic type. Reasoning proceeds from one particular case to another without general rules. The child is largely centred on its own point of view, a feature he called egocentrism, and tends to attribute life and intentions to objects. Symbolic play, in which a block stands for a car, grows rapidly, as does speech.
 
 ## Significance
 

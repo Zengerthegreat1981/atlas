@@ -16,6 +16,7 @@ related:
 - id: "con-anxiety", title: "Anxiety", type: "مفهوم"
 gaps:
 - "The term is a literal rendering from an Arabic text on social anxiety; the entry describes avoidance of problems in general terms, drawing on coping research, and does not rely on one author's definition."
+- "The Arabic source-book citation could not be checked on a public source."
 ---
 
 # Problems Avoidance

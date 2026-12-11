@@ -16,7 +16,8 @@ related:
 - id: "con-dream-censor", title: "Dream Censor", type: "مفهوم"
 - id: "con-id", title: "Id", type: "مفهوم"
 gaps:
-- "The Arabic source is a physiological psychology reference; its description of the system was not compared with Freud's original texts."
+- "The Arabic source is a physiological psychology reference (p. 251) that could not be checked; its description of the system was not compared with Freud's original texts."
+- "The full original texts of Freud (1900, 1915) were not examined directly."
 - "Neuroscientific parallels are mentioned only as loose analogies, not as established correspondences."
 ---
 

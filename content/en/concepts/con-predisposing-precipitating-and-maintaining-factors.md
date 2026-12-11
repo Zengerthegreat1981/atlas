@@ -17,6 +17,7 @@ related:
 gaps:
 - "Many clinicians add a fourth group, protective factors, and call the scheme the four Ps; wording differs between authors."
 - "No single originator is named, since the scheme appears in many clinical traditions."
+- "The Arabic source manual (p. 18) could not be checked, and the full texts of Persons (2008) and Clark & Wells (1995) were not examined directly."
 ---
 
 # Predisposing, Precipitating and Maintaining Factors
