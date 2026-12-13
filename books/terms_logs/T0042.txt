@@ -34,3 +34,17 @@ sch-topological-psychology: written [en.wikipedia.org/wiki/Kurt_Lewin] | confirm
 sch-unifactor-theory-intelligence: written [en.wikipedia.org/wiki/Two-factor_theory_of_intelligence] | badged: 'unifactor' label not found as named theory; citation details of 1904/1927/1916 partly from memory
 sch-zuckerman-sensation-seeking-theory: written [en.wikipedia.org/wiki/Marvin_Zuckerman] | confirmed (1964 article journal pages from memory)
 sch-unitary-drive-theory-of-aggression: written [simplypsychology.org/frustration-aggression.html] | badged: label/attribution to Dollard et al. is an interpretation; Miller/Berkowitz page numbers from memory
+sch-murray-system-tat-interpretation: written [https://en.wikipedia.org/wiki/Thematic_Apperception_Test] | badged: Arabic source and exact mapping not independently checked; ScienceDirect unavailable
+stu-aristotles-illusion: written [https://pubmed.ncbi.nlm.nih.gov/3161990/; https://www.illusionsindex.org/i/aristotle-s-illusion] | badged: Arabic source not independently checked
+stu-auditory-beats-in-the-brain: written [https://www.scientificamerican.com/article/auditory-beats-in-the-brain/] | badged: source book and full article not independently checked
+stu-binaural-beat-technology-pilot-study: written [https://ohsu.elsevierpure.com/en/publications/binaural-beat-technology-in-humans-a-pilot-study-to-assess-psycho-2/] | badged: source reference and identification uncertain; PubMed blocked
+stu-binaural-beats-vigilance-and-mood: written [https://scholars.duke.edu/publication/681333] | badged: source reference and article mapping uncertain
+stu-case-control-study: written [https://portugues.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html] | badged: Arabic source not independently checked
+stu-cognitive-model-of-anxiety-formation-and-resolution: written [https://beckinstitute.org/about/understanding-cbt/] | badged: exact source passage and model mapping unconfirmed
+stu-cognitive-motive-classroom-environment-creative-thinking: written [https://dspace.univ-ouargla.dz/jspui/bitstream/123456789/25893/3/Nacir_Boularbah_Doctorat.pdf] | badged: original source and conflicting secondary findings unverified
+stu-consumer-reports-study: written [https://aifs.gov.au/resources/policy-and-practice-papers/defining-and-delivering-effective-counselling-and] | badged: source identity and exact mapping unconfirmed; PubMed blocked
+stu-dreams-of-depressed-patients: written [https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488075] | badged: full article and source mapping unconfirmed
+stu-effectiveness-study: written [https://www.ncbi.nlm.nih.gov/books/NBK66083/] | badged: Arabic source not independently checked
+stu-efficacy-studies: written [https://www.ncbi.nlm.nih.gov/books/NBK66083/] | badged: Arabic source not independently checked
+stu-enriched-environment-experiments: written [https://onlinelibrary.wiley.com/doi/10.1002/neu.480030105] | badged: source book and exact experiment mapping unconfirmed
+stu-facebook-photo-activity-body-image-disturbance: written [https://journals.sagepub.com/doi/10.1089/cyber.2013.0305] | badged: source file and full paper not independently checked

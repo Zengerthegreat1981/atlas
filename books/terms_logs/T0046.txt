@@ -1,0 +1,50 @@
+tec-behavior-therapy-groups: written [https://www.gmmh.nhs.uk/talking-therapies-groups/] | badged: source page and exact group approach unconfirmed
+tec-behavior-tracking-sheet: written [https://library.sentio.org/blogs/blog/dbt-diary-card-template] | badged: source page and exact form unconfirmed
+tec-behavioral-counseling: written [https://dictionary.apa.org/behavioral-counseling] | badged: Arabic source page and child-specific method unconfirmed
+tec-behaviour-therapy: written [https://www.abuseincare.org.nz/__data/assets/pdf_file/0020/27461/apa-dictionary-of-psychology-website-behavior-therapy-american-psychological-association-2023-1.pdf] | badged: Arabic source not examined
+tec-behavioural-family-management: written [https://www.nice.org.uk/guidance/cg155/resources/treatment-manuals-for-cbt-for-children-and-young-people-with-psychosis-or-schizophrenia-pdf-244231237573] | badged: source page and exact model unconfirmed
+tec-benevolent-sabotage: written [https://www.scribd.com/document/759309151/The-Tactics-of-Change-Doing-Therapy-Briefly-Richard-FischJohn-H-WeaklandLynn-Segal-Z-Library] | badged: source mapping and efficacy unconfirmed
+tec-benzamides: written [https://pharmacomedicale.org/medicaments/par-specialites/item/benzamides?print=1&tmpl=component] | badged: Arabic source and intended compound unconfirmed
+tec-bifocal-psychodrama: written [https://psychodramacertification.org/wp-content/uploads/2024/09/Glossary-of-Terms-References-compressed.pdf] | badged: Arabic source and efficacy unverified
+tec-bikram-yoga: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC4609431/] | badged: source not examined and page absent
+tec-biographical-method: written [https://journals.sagepub.com/doi/10.1177/160940690400300401] | badged: Arabic source and counseling mapping unconfirmed
+tec-bloom-s-taxonomy-summary-cubes: written [https://educate.au.dk/en/activities/strategies-of-studying/reflection-thinking-dice] | badged: source identifier corrupt and exact activity unconfirmed
+tec-body-analogies: written [https://www.cosa.k12.or.us/sites/default/files/materials/events/oassa_oespa_2015_cultivating_personal_creativity_in_self_and_students_black_and_white_pdf_3_slide_per_page_version.pdf] | badged: source identifier corrupt and exact mapping uncertain
+tec-body-mapping: written [https://mindhealth.com.au/tools/anger-diary/] | badged: exact Arabic worksheet and body-map format unverified
+tec-body-scanning: written [https://www.guysandstthomas.nhs.uk/health-information/mindfulness-based-stress-reduction-mbsr/mbsr-exercises] | badged: archived source not examined
+tec-break-time-technique: written [https://mensline.org.au/family-violence/using-time-out/] | badged: exact source method unconfirmed
+tec-breath-counting: written [https://www.anu.edu.au/students/health-safety-wellbeing/feeling-well/mindfulness] | badged: archived source not examined
+tec-brief-behavioral-couple-therapy: written [https://www.cambridge.org/core/journals/behavioural-and-cognitive-psychotherapy/article/abs/brief-behavioural-couples-therapy-a-preliminary-evaluation/B298FFC79230EEBE6FB1F91E085BF7AD] | badged: source lecture and specific program mapping unconfirmed
+tec-brief-time-effective-therapy: written [https://dictionary.apa.org/brief-psychotherapy] | badged: Arabic source and exact model unconfirmed
+tec-british-sign-language: written [https://rnid.org.uk/information-and-support/deaf-awareness/british-sign-language/] | badged: Arabic source page not examined
+tec-buddy-system: written [https://adminpubs.tradoc.army.mil/pamphlets/TP600-4.pdf] | badged: Arabic source and specific game unconfirmed
+tec-bufotenine: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7730282/; https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1334218/full] | badged: Arabic source page not checked
+tec-burning-bridges-building-new-ones: written [https://www.guilford.com/add/linehan7_old/lin-p-4teaching.pdf?t=1] | badged: Arabic source page not checked
+tec-butyrophenones: written [https://pharmacomedicale.org/medicaments/par-specialites/item/butyrophenones] | badged: Arabic source and intended compound unconfirmed
+tec-calcium-channel-blockers: written [https://www.bhf.org.uk/informationsupport/treatments/medicine/calcium-channel-blockers] | badged: psychiatric source and indication unconfirmed
+tec-career-education: written [https://curriculum.gov.bc.ca/curriculum/career-education/introduction] | badged: Arabic source and intended context unconfirmed
+tec-carousel-brainstorming: written [https://ggie.berkeley.edu/practice/carousel-brainstorming/] | badged: source identifier corrupt and exact activity unconfirmed
+tec-categorizing-the-distortion-in-thinking: written [https://www.mirecc.va.gov/MIRECC/visn16/docs/Therapists_Guide_to_Brief_CBTManual.pdf] | badged: Arabic source and exact exercise unconfirmed
+tec-cathinone-khat: written [https://www.euda.europa.eu/publications/drug-profiles/khat_en] | badged: Arabic source page not examined
+tec-cbt-family-therapy-for-anxious-children: written [https://www.jaacap.org/article/S089085672030280X/pdf; https://www.cochrane.org/evidence/CD013162_cognitive-behavioural-therapy-anxiety-children-and-young-people] | badged: Arabic source and exact program unconfirmed
+tec-cbt-for-anxious-children: written [https://www.cochrane.org/evidence/CD013162_cognitive-behavioural-therapy-anxiety-children-and-young-people; https://www.jaacap.org/article/S089085672030280X/pdf] | badged: Arabic source page not examined
+tec-cbt-with-medication-for-depression: written [https://www.nhs.uk/mental-health/conditions/depression-in-adults/treatment/] | badged: Arabic source page not examined
+tec-chain-of-association-warm-up: written [https://www.psychodramaaustralia.edu.au/adam-blatners-chapter-psychodrama-general-text] | badged: Arabic source page not examined
+tec-challenging-guilt-about-emotions: written [https://www.cambridge.org/core/journals/the-cognitive-behaviour-therapist/article/abs/cognitive-behavioural-therapy-cbt-approach-for-working-with-strong-feelings-of-guilt-after-traumatic-events/E367C93BD0ECCA8BCA195B47DB77DCDD] | badged: Arabic source page not examined
+tec-challenging-self-criticism: written [https://swlstg.nhs.uk/overcoming-low-self-esteem] | badged: Arabic source page not examined
+tec-challenging-the-schema: written [https://www.youthaodtoolbox.org.au/node/212] | badged: Arabic source page not examined
+tec-challenging-the-should-statement: written [https://www.psychologytools.com/articles/what-are-should-statements] | badged: Arabic source page not examined
+tec-challenging-the-source-of-the-schema-through-role-play: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC5021701/] | badged: Arabic source page not examined
+tec-cheerleading-technique: written [https://theresponsivecounselor.com/video/solution-focused-strategies] | badged: Arabic source page not examined
+tec-choice-ordering-projective-methods: written [https://www.egyankosh.ac.in/bitstream/123456789/20842/1/Unit-2.pdf] | badged: Arabic source page not examined
+tec-choice-point: written [https://www.actmindfully.com.au/wp-content/uploads/2018/10/Choice-Point-2.0-An-Overview-Russ-Harris-Updated-October-2018.pdf] | badged: Arabic source page not examined
+tec-choredrama: written [https://www.psychodramajournal.com/index.php/asgppjournal/article/view/732] | badged: Arabic source page not examined
+tec-circumventing-resistance: written [https://societyforpsychotherapy.org/balancing-alliances-with-couples-and-families/] | badged: Arabic source page not examined
+tec-clinical-practicum: written [https://artsandscience.usask.ca/psychology/students/programs/clinical-sub-pages/practica-summer-clerkship.php] | badged: Arabic source page not examined
+tec-clioquinol: written [https://pubmed.ncbi.nlm.nih.gov/16437529/] | badged: Arabic source page not examined
+tec-cluster-warm-up: written [https://www.psychodramajournal.com/index.php/asgppjournal/article/download/873/848] | badged: Arabic source page not examined
+tec-cognitive-behavioral-group-therapy: written [https://www.matrix.nhs.scot/evidence-summaries/mental-health-difficulties-across-the-lifespan/generalised-anxiety-disorder-gad/] | badged: Arabic source page not examined
+tec-cognitive-continuum-technique: written [https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7A971C1933A0D26B02B9EED4EA13FABF/S205646782610262Xa.pdf/mechanisms-of-change-in-cognitive-behavioural-therapy-implications-for-clinical-practice.pdf] | badged: Arabic source page not examined
+tec-cognitive-orientation-method: written [https://www.cambridge.org/core/search?eventCode=SE-AU&filters%5BauthorTerms%5D=M.M.+Kreitler] | badged: Arabic source page not examined
+tec-cognitive-realization-strategies: written [https://www.nationalacademies.org/read/9853/chapter/7] | badged: Arabic source page not examined
+tec-combined-exposure: written [https://journals.sagepub.com/doi/10.1177/0004867418799453] | badged: Arabic source page not examined

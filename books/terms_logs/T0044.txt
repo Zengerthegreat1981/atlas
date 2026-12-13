@@ -2,3 +2,49 @@ syn-hyperactive-child-syndrome: written [https://www.iccpp.org/wp-content/upload
 syn-hypoacusia: written [https://www.ncbi.nlm.nih.gov/medgen/235586] | badged: supplementary reference not opened
 syn-lalopathy: written [https://ubwp.buffalo.edu/history-of-cds/dictionary/] | badged: historical terminology and bibliography beyond the opened source
 syn-lethomania: written [https://upload.wikimedia.org/wikipedia/commons/4/4f/A_dictionary_of_psychological_medicine_%28electronic_resource%29_%2C_giving_the_definition%2C_etymology_and_synonyms_of_the_terms_used_in_medical_psychology_with_the_symptoms%2C_treatment_%28IA_b20413397_002%29.pdf#page=114] | badged: historical terminology and current classification link unconfirmed
+syn-medication-induced-acute-akathisia: written [https://australianprescriber.tg.org.au/articles/drug-induced-movement-disorders.html] | badged: Arabic DSM source page not checked
+syn-medication-induced-acute-dystonia: written [https://www.ncbi.nlm.nih.gov/sites/books/NBK531466/?report=reader; https://australianprescriber.tg.org.au/articles/drug-induced-movement-disorders.html] | badged: Arabic DSM source page not checked
+syn-medication-induced-postural-tremor: written [https://medlineplus.gov/ency/article/000765.htm; https://australianprescriber.tg.org.au/articles/drug-induced-movement-disorders.html] | badged: Arabic DSM source page not checked
+syn-mentism: written [https://www.academie-medecine.fr/le-dictionnaire/index.php?q=mentisme] | badged: Arabic source not independently checked
+syn-minimal-brain-syndrome: written [https://dictionary.apa.org/minimal-brain-dysfunction; https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/attentiondeficit-hyperactivity-disorder-in-adults-validity-unknown1/7E7ED733F0E7C6854AC95CB6755CB3EB] | badged: source book and historical term mapping unverified
+syn-mongolism: written [https://www.cdc.gov/birth-defects/about/down-syndrome.html; https://www.globaldownsyndrome.org/about-down-syndrome/history-of-down-syndrome/research-and-medical-care-timeline/] | badged: Arabic source not checked
+syn-movement-agnosia: written [https://eyewiki.aao.org/Akinetopsia] | badged: Arabic source and mapping to akinetopsia unverified
+syn-mughal-syndrome: written [https://books.google.com/books/about/The_Mughal_Syndrome.html?id=8bzsz0y1l_0C] | badged: term definition, Arabic source, and association with Sinha unconfirmed
+syn-musical-ear-syndrome: written [https://my.clevelandclinic.org/health/diseases/musical-ear-syndrome] | badged: source book page not checked
+syn-neuroleptic-induced-parkinsonism: written [https://australianprescriber.tg.org.au/articles/drug-induced-movement-disorders.html] | badged: Arabic DSM source page not checked
+syn-obsessional-fear: written [https://www.healthhub.sg/programmes/mindsg/caring-for-ourselves/living-with-ocd-adults] | badged: Arabic dictionary source not checked
+syn-obsessive-doubt: written [https://www.camh.ca/en/professionals/treating-conditions-and-disorders/ocd/ocd---screening-and-assessment] | badged: Arabic dictionary source not checked
+syn-ocular-apraxia: written [https://disorders.eyes.arizona.edu/disorders/oculomotor-apraxia] | badged: Arabic source and term mapping unconfirmed
+syn-oneirism: written [https://www.dictionnaire-academie.fr/article/A9O0475] | badged: Arabic source and exact mapping not checked
+syn-orbital-frontal-syndrome: written [https://www.ncbi.nlm.nih.gov/sites/books/NBK532981/?report=reader] | badged: source page and anatomical-versus-syndrome mapping unconfirmed
+syn-organic-amnesic-syndrome: written [https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf] | badged: manifest source and F04 mapping unverified
+syn-parosmia: written [https://my.clevelandclinic.org/health/diseases/23986-parosmia] | badged: Arabic source page not checked
+syn-perseverative-speech: written [https://www.jstage.jst.go.jp/article/neuropsychology/41/2/41_17246/_article/-char/en] | badged: Arabic source not checked
+syn-phantosmia: written [https://my.clevelandclinic.org/health/diseases/24799-phantosmia] | badged: Arabic source page not checked
+syn-porn-induced-erectile-dysfunction: written [https://www.mdpi.com/2077-0383/8/7/914; https://link.springer.com/article/10.1007/s11930-023-00380-z] | badged: causal claim contested; Arabic source page not checked
+syn-porropsia: written [https://www.inhn.org/about/central-office-cordoba-unit/education/carlos-morra-and-ernst-franzek-psychopathological-symptoms/porropsia] | badged: source page and variation in definition
+syn-post-combat-syndrome: written [https://www.ptsd.va.gov/understand/what/history_ptsd.asp] | badged: source definition and exact mapping unconfirmed
+syn-post-traumatic-head-syndrome: written [https://www.cdc.gov/traumatic-brain-injury/response/] | badged: source and mapping to post-concussion symptoms uncertain
+syn-psychosocial-short-stature: written [https://onlinelibrary.wiley.com/doi/10.1111/j.1651-2227.2002.tb02885.x] | badged: Arabic source and exact mapping unverified
+syn-schizoparagraphia: written [https://depot-e.uqtr.ca/id/eprint/5549/1/000574363.pdf] | badged: Arabic source and original case report not examined
+syn-schizoparalexia: written [https://depot-e.uqtr.ca/id/eprint/5549/1/000574363.pdf] | badged: Arabic source and original clinical report not examined
+syn-sedative-hypnotic-or-anxiolytic-withdrawal: written [https://www.health.nsw.gov.au/aod/professionals/Publications/managing-withdrawal.pdf] | badged: Arabic DSM source page not checked
+syn-sensitive-delusion-of-reference: written [https://inhn.org/inhn-projects/books/books/default-title-22/default-title] | badged: original source and Arabic dictionary not examined
+syn-short-timers-syndrome: written [https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/dbimages/Chap6_final2.pdf] | badged: Arabic source and exact historical mapping unconfirmed
+syn-sinistrosis: written [https://academie-medecine.fr/le-dictionnaire/index.php?q=sinistrose] | badged: Arabic dictionary and original work not examined
+syn-sleep-confusion: written [https://sleepeducation.org/sleep-disorders/confusional-arousals/] | badged: Arabic source and specific mapping unconfirmed
+syn-stimulant-withdrawal: written [https://www.ncbi.nlm.nih.gov/sites/books/NBK576550/] | badged: Arabic DSM source page not checked
+syn-syntactical-aphasia: written [https://www.asha.org/Practice-Portal/Clinical-Topics/Aphasia] | badged: Arabic source and exact diagnostic meaning unconfirmed
+syn-tardive-akathisia: written [https://w1.med.cmu.ac.th/psychiatry/files/2021/12/DSM5Dx.pdf] | badged: Arabic DSM source page not checked
+syn-thought-echo: written [https://www.inhn.org/about/central-office-cordoba-unit/education/carlos-morra-and-ernst-franzek-psychopathological-symptoms/thought-echo] | badged: Arabic source not examined
+syn-thumb-sucking: written [https://www.mouthhealthy.org/all-topics-a-z/thumbsucking] | badged: Arabic dictionary page not examined
+syn-tobacco-withdrawal: written [https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/7-common-withdrawal-symptoms/index.html] | badged: Arabic DSM source page not checked
+syn-verbal-aphasia: written [https://www.asha.org/Practice-Portal/Clinical-Topics/Aphasia] | badged: original source and precise terminology unconfirmed
+syn-withdrawal-symptoms: written [https://www.healthdirect.gov.au/healthy-living/addiction/addiction-withdrawal] | badged: Arabic dictionary page not checked
+syn-withdrawal-syndrome-addiction: written [https://www.healthdirect.gov.au/healthy-living/addiction/addiction-withdrawal] | badged: abbreviated source and page unverified
+syn-xenoglossia: written [https://dictionary.apa.org/xenoglossy] | badged: paranormal ability is a claim; Arabic source not examined
+syn-xenomania: written [https://www.collinsdictionary.com/dictionary/english/xenomania] | badged: Arabic source and clinical status not established
+syn-zoanthropy: written [https://journals.sagepub.com/doi/10.1177/0957154X13512192] | badged: Arabic source not examined
+syn-zoopsia: written [https://www.larousse.fr/dictionnaires/francais/zoopsie/83228] | badged: Arabic dictionary page not examined
+tec-abc-belief-monitoring: written [https://journals.sagepub.com/doi/10.1177/2158244019850246] | badged: exact Arabic source exercise not examined
+tec-ability-grouping: written [https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/student-grouping-study] | badged: Arabic source and intended context unconfirmed
