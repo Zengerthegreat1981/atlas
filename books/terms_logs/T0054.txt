@@ -1,0 +1,50 @@
+tec-time-machine-self: written [https://cognitivetherapynyc.com/wp-content/uploads/2026/07/AICT-Worksheet-8.20-Time-Machine.pdf] | badged: original edition page and precise label relationship unverified
+tec-time-projection-imagery: written [https://nscpolteksby.ac.id/ebook/files/Ebook/Business%20Administration/101%20Coaching%20Strategies%20and%20Techniques%28Essential%20Coaching%20Skills%20and%20Knowledge%29%282010%29/39%20-%20Time%20projection%20imagery.pdf] | badged: original counseling source page not checked
+tec-toilet-training: written [https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/the-right-age-to-toilet-train.aspx] | badged: original source-book page not checked
+tec-token-rewards: written [https://pubmed.ncbi.nlm.nih.gov/21930008/; https://www.psicopolis.com/psicopedia/boxpdf/conbehter.pdf] | badged: original source-book page not checked
+tec-tongue-display-unit: written [https://www.nature.com/articles/s41598-019-57217-w] | badged: source-book page and original device version not checked
+tec-toxitherapy: skipped: searches found historical medical uses of toxins but no source sufficient to establish the intended glossary entry and context.
+tec-traditional-rules-based-summaries: written [https://bcpsctresources.pbworks.com/w/file/fetch/80224286/Traditional_Rules-Based_Summar%5B1%5D.pdf] | badged: glossary source and page not checked
+tec-training-practicum-technique: skipped: no reliable source found identifying the specific counseling interview technique intended by the source-book term.
+tec-training-psychodrama: written [https://psychodramaaustralia.edu.au/sites/default/files/psychodrama_for_training_practical_psychologists.pdf] | badged: source-book page and exact label scope unverified
+tec-tranquilizing-drugs: written [https://www.ncbi.nlm.nih.gov/mesh/68014149] | badged: dictionary page not checked
+tec-transcendence-affirming-the-schema: skipped: searches did not identify a reliable explanation of this specific cognitive technique; source-book page was not available.
+tec-transformative-imagery: skipped: guided imagery sources found, but their relationship to Marchesani's specific technique on page 270 could not be established.
+tec-traveling-to-the-future: written [https://www.bookey.app/book/cognitive-therapy-techniques] | badged: original source page not checked; secondary summary only
+tec-treatment-at-a-distance: written [https://www.nimh.nih.gov/health/publications/what-is-telemental-health; https://telehealth.hhs.gov/providers/best-practice-guides/telehealth-for-behavioral-health/preparing-patients-for-telebehavioral-health/informed-consent-for-telebehavioral-health] | badged: source-book page and precise intended scope not checked
+tec-trial-and-error-method: written [https://openstax.org/books/psychology-2e/pages/7-3-problem-solving] | badged: dictionary page not checked
+tec-turning-worries-into-predictions: written [https://www.bookey.app/book/cognitive-therapy-techniques] | badged: original page not checked; secondary summary only
+tec-turtle-technique: written [https://csefel.vanderbilt.edu/modules-archive/module2/handouts/6.html] | badged: source-book page not checked
+tec-two-party-contracts: written [https://rehabilitationpsychologist.org/resources/%5BRaymond_G._Miltenberger%5D_Behaviour_Modification_%28BookFi.org%29.pdf] | badged: source-book page not checked
+tec-using-behavior-to-address-the-negative-thought: skipped: no reliable description found for this specifically named technique; the source-book page was unavailable.
+tec-using-relapse-for-relearning: skipped: source-book page unavailable and technique details remain unclear; a review notes Leahy frames relapse as a natural experiment for learning: https://psychiatryonline.org/doi/10.1176/appi.ps.56.9.1164
+tec-values-awareness-technique: written [https://www.viktorfrankl.org/assets/pdf/hutzell_workbook_2009.pdf; https://www.tandfonline.com/doi/full/10.1080/0742-969X.1986.11882574] | badged: atlas source page not checked
+tec-ventilation: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7001359/] | badged: group-therapy source page not checked
+tec-venting-journal: skipped: no reliable source found describing the specific journal exercise in the cited borderline personality guide; source page unavailable.
+tec-verapamil: written [https://medlineplus.gov/druginfo/meds/a684030.html] | badged: psychiatric reference page and psychiatric use not checked
+tec-verbal-association: skipped: term has multiple meanings in verbal learning and word-association testing; intended dictionary definition could not be checked.
+tec-vertical-descent: written [https://i-cbt.org.ua/wp-content/uploads/2017/12/Robert-L.-Leahy-Stephen-J.-F.-Holland-Lata-K.-McGinn-Treatment-Plans-and-Interventions-for-Depression-and-Anxiety-Disorders.pdf] | badged: original source page not checked
+tec-viniyoga: written [https://viniyoga.com/about/what-is-viniyoga/] | badged: source-book page not checked
+tec-virtual-reality-technology: written [https://news.va.gov/72224/life-service-strongmind-technology-treat-veterans-ptsd/; https://pubmed.ncbi.nlm.nih.gov/28394217/] | badged: source-book page not checked
+tec-visual-schedule: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-vitamin-c: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-voting-method-attitude-measurement: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-welcoming-the-visitor: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-what-else-questions: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-what-i-can-still-do: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-winnetka-plan: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-wise-mind-diagram: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-women-and-girls-safe-spaces: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-word-splash: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-work-systems: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-worry-behavior-prevention: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-writing-letters-to-the-source: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+tec-yoga-breath-intervention: skipped: assigned manifest row missing; ID and source metadata cannot be verified from the current manifest.
+thk-adaline-starr: skipped: sources identify a Chicago psychodramatist and author but do not provide sufficient verified biographical detail for a substantive entry; https://www.blatner.com/adam/pdirec/hist/hist72.htm and https://www.adlerpedia.org/wp-content/uploads/NASAP-newsletter-1977-05.pdf.
+thk-adam-alter: written [https://www.wheelercentre.com/news-stories/2014/working-with-words-adam-alter] | badged: source-book page not checked
+thk-alan-loy-mcginnis: written [https://www.nightingale.com/pages/alan-loy-mcginnis; https://openlibrary.org/books/OL1872911M/The_power_of_optimism] | badged: source page not checked; biography relies on publisher profile
+thk-alan-watts: written [https://www.penguinrandomhouse.com/authors/61635/alan-watts/; https://cdn.alanwatts.org/biography] | badged: source-book page not checked
+thk-albert-burloud: written [https://www.persee.fr/doc/psy_0003-5033_1954_num_54_2_8754?pageId=T1_594; https://www.lp3c.fr/sites/www.lp3c.fr/files/PUBLIC/centenaire-du-laboratoire-de-psychologie-experimentale.pdf] | badged: source page not checked; exact death date differs in sources
+thk-albert-erdman: skipped: identity remains unconfirmed against source-book page; likely Albert J. Erdmann Jr., coauthor with Keeve Brodman of Cornell Medical Index paper: https://jamanetwork.com/journals/jama/article-abstract/304674?resultClick=1.
+thk-alexander-mcfarlane: written [https://rcvmhs.archive.royalcommission.vic.gov.au/McFarlane_Alexander.pdf; https://researchers.adelaide.edu.au/profile/alexander.mcfarlane] | badged: source page not checked
+thk-alfred-charles-kinsey: written [https://kinseyinstitute.org/about/alfred-kinsey.html; https://uk.sagepub.com/sites/default/files/upm-assets/143192_book_item_143192.pdf] | badged: dictionary page not checked

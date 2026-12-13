@@ -1,0 +1,53 @@
+dis-dipsomania: written; source https://centrulself.ro/InternationalDictionaryofPsychoanalysis.pdf#page=555; Atlas source page not inspected.
+dis-dipsophobia: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8443724/dipsophobie; Atlas source page not inspected.
+dis-dirt-phobia: written; source https://my.clevelandclinic.org/health/diseases/22436-mysophobia-germophobia; Atlas source page not inspected.
+dis-discouraged-borderline-subtype: written; source https://diposit.ub.edu/server/api/core/bitstreams/e144463d-a55f-4ab8-951a-2af4d5362c54/content; Atlas source page not inspected.
+dis-discourse-disorders-in-schizophrenia: written; source https://www.jneurosci.org/content/jneuro/33/39/15578.full.pdf; Atlas source page not inspected.
+dis-disease-phobia: written; source https://my.clevelandclinic.org/health/diseases/22523-nosophobia-fear-of-disease; Atlas source page not inspected.
+dis-disingenuous-histrionic-personality-millon: written; source https://morethantherapy.org/assets/files/The-PersonalityDisordersTreatmentPlanner.pdf#page=23; Atlas source page not inspected.
+dis-dishabillophobia: skipped; exact term and meaning could not be verified in a reliable independently opened source.
+dis-disinhibited-attachment-disorder: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=294; Atlas source page not inspected.
+dis-disinhibited-social-engagement-disorder: written; source https://www.infodrog.ch/files/content/refbases/DSM-5_Diagnostic-and-statistical-manual-of-mental-disorders.pdf#page=315; Atlas source page not inspected.
+dis-disintegrative-psychosis: written; source https://www.ncbi.nlm.nih.gov/medgen/472967; Atlas source page not inspected.
+dis-disorder-of-written-expression: written; source https://dictionary.apa.org/disorder-of-written-expression; Atlas source page not inspected.
+dis-disorders-of-arousal-from-non-rem-sleep: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC8116392/; Atlas source page not inspected.
+dis-disorders-of-association: written; source https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00572/full; Atlas source page not inspected.
+dis-disorders-of-emotional-range-and-stability: written; source https://www.samdia.com/wp-content/uploads/2022/04/Psychodynamic-Diagnostic-Manual-PDM-2.pdf#page=676; Atlas source page not inspected.
+dis-disorders-of-excessive-somnolence: written; source https://meshb.nlm.nih.gov/record/ui?dcmsLinks=true&ui=D006970; Atlas source page not inspected.
+dis-disorders-of-initiating-and-maintaining-sleep: written; source https://www.ncbi.nlm.nih.gov/sites/books/NBK401/?report=printable; Atlas source page not inspected.
+dis-disorganized-schizophrenia: written; source https://dictionary.apa.org/disorganized-schizophrenia; Atlas source page not inspected.
+dis-disruptive-behavior-disorder: written; source https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html; Atlas source page not inspected.
+dis-disruptive-behavior-problems: written; source https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html; Atlas source page not inspected.
+dis-disruptive-impulse-control-and-conduct-disorders: written; source https://www.psychiatry.org/patients-families/disruptive-impulse-control-and-conduct-disorders/what-are-disruptive-impulse-control-and-conduct; Atlas source page not inspected.
+dis-dissocial-personality-disorder: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=217; Atlas source page not inspected.
+dis-dissociative-anaesthesia: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=172; Atlas source page not inspected.
+dis-dissociative-and-conversion-disorders: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=172; Atlas source page not inspected.
+dis-dissociative-catatonia: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC2949936/; Atlas source page not inspected.
+dis-dissociative-convulsions: written; source https://www.epilepsy.org.uk/info/seizures/dissociative-seizures-non-epileptic-attack-disorder-nead; Atlas source page not inspected.
+dis-dissociative-disorder-not-otherwise-specified: written; source https://www.baltimorepsychologists.com/wp-content/uploads/2023/10/DSM-IV-TR.pdf#page=557; Atlas source page not inspected.
+dis-dissociative-disorder-of-childhood: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC6345132/; Atlas source page not inspected.
+dis-dissociative-disorders: written; source https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders/; Atlas source page not inspected.
+dis-dissociative-fugue: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia; Atlas source page not inspected.
+dis-dissociative-neurological-symptom-disorder: written; source https://www.findacode.com/icd-11/block-1069443471.html; Atlas source page not inspected.
+dis-dissociative-stupor: written; source https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=169; Atlas source page not inspected.
+dis-dissociative-subtype-of-posttraumatic-stress-disorder: written; source https://www.ptsd.va.gov/professional/treat/essentials/dissociative_subtype.asp; Atlas source page not inspected.
+dis-dissociative-trance-disorder: written; source https://dictionary.apa.org/dissociative-trance-disorder; Atlas source page not inspected.
+dis-dissociative-personality-disorder: skipped; exact label could not be verified as a defined diagnosis or reliable synonym; dissociative identity disorder has a different established name.
+dis-diurnal-enuresis: written; source https://www.cincinnatichildrens.org/health/d/wetting; Atlas source page not inspected.
+dis-double-consciousness: written; source https://plato.stanford.edu/entries/double-consciousness/; Atlas source page not inspected.
+dis-double-depression-dd: written; source https://www.nice.org.uk/guidance/ng222/documents/full-guideline-updated#page=506; Atlas source page not inspected.
+dis-doubting-mania: written; source https://hmk.am/wp-content/uploads/2021/09/Psychoanalytic_Diagnosis_Nancy_McWilli_3.pdf#page=268; Atlas source page not inspected.
+dis-domatophobia: skipped; exact term could not be verified in an authoritative clinical or scholarly source; search results were insufficient to establish this Atlas entry.
+dis-doorknob-phobia: skipped; exact term could not be verified in an authoritative clinical or scholarly source; search results were insufficient to establish this Atlas entry.
+dis-doraphobia: skipped; exact term could not be verified in an authoritative clinical or scholarly source; search results were insufficient to establish this Atlas entry.
+dis-dramatic-emotional-personality-disorders-cluster-b: written; source https://medlineplus.gov/personalitydisorders.html; Atlas source page not inspected.
+dis-drapetomania: written; source https://www.apaf.org/library-archives/galleries/central-state-hospital-exhibit/dr-samuel-cartwright/; Atlas source page not inspected.
+dis-dream-anxiety-disorder: written; source https://dictionary.apa.org/nightmare-disorder; Atlas source page not inspected.
+dis-dressing-apraxia: written; source https://www.strokebestpractices.ca/-/media/1-stroke-best-practices/tacls-2021/tacls-manual-final-eng.pdf?rev=b91fffa0fefa4a64b73c91326ec9c047#page=42; Atlas source page not inspected.
+dis-dromomania: written; source https://assets.cambridge.org/97805215/76710/sample/9780521576710wsc00.pdf#page=22; Atlas source page not inspected.
+dis-domatophobia: written; source https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; Atlas source page not inspected.
+dis-doraphobia: written; source https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; Atlas source page not inspected.
+dis-dromophobia: written; source https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; Atlas source page not inspected.
+dis-drug-addiction: written; source https://www.samhsa.gov/substance-use/what-is-sud; Atlas source page not inspected.
+dis-drug-dependency-insomnia: written; source https://www.onlinesleepclinic.co.uk/downloads/ICSD%20international%20classification%20of%20sleep%20disorders.pdf#page=174; Atlas source page not inspected.
+Correction: the earlier skips for dis-domatophobia and dis-doraphobia are superseded by the subsequent written outcomes after locating Dorland’s medical dictionary.

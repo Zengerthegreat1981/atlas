@@ -1,0 +1,56 @@
+dis-apraxia: written [https://www.nidcd.nih.gov/glossary/apraxia] | badged: Atlas source page not inspected
+dis-aprosexia: written [https://academie-medecine.fr/le-dictionnaire/index.php?q=aprosexie] | badged: Atlas source page not inspected
+dis-aprosodia: written [https://www.asha.org/practice-portal/clinical-topics/right-hemisphere-disorder/] | badged: Atlas source page not inspected
+dis-aquaphobia: written [https://my.clevelandclinic.org/health/diseases/22958-aquaphobia-fear-of-water; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-arachibutyrophobia: written [https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?i=&index=frr&lang=eng&srchtxt=ARACHIBUTYROPHOBIE; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-arachnophobia: written [https://my.clevelandclinic.org/health/diseases/21852-arachnophobia-fear-of-spiders; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-arithmophobia: written [https://my.clevelandclinic.org/health/diseases/22545-arithmophobia-fear-of-numbers; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-arithmomania: written [https://www.larousse.fr/dictionnaires/francais/arithmomanie/5266; https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=242] | badged: Atlas source page not inspected
+dis-arrhenophobia: skipped | cited source unavailable; exact rare spelling and meaning not verified in a reliable independent source
+dis-arsonphobia: skipped | cited source unavailable; rare term could not be independently verified with adequate reliability
+dis-asocial-personality: skipped | source page unavailable; intended historical or contemporary meaning cannot be determined reliably
+dis-asomatagnosia: written [https://padlet-uploads.storage.googleapis.com/1013466784/3aeed4ac8fcc8fb5bc901867883549ac/Oxford_Dictionary_of_Psychology__Colman__A_M____PDFDrive__.pdf#page=70] | badged: Atlas source page not inspected
+dis-associative-visual-agnosia: written [https://www.aoa.org/AOA/Documents/Practice%20Management/Specialties/SPV/AOA%20TBI%20%20Manual-%20VOL%201%20A%20final.pdf#page=84] | badged: Atlas source page not inspected
+dis-astraphobia: written [https://my.clevelandclinic.org/health/diseases/22101-astraphobia; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-asthma: written [https://www.who.int/news-room/fact-sheets/detail/asthma] | badged: Atlas source page not inspected
+dis-asthenic-personality-disorder: written [https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/critical-developments-in-the-assessment-of-personality-disorder/25E9A26757638784304AA5604A580C23] | badged: Atlas source page not inspected
+dis-asthenophobia: skipped | cited encyclopedia page unavailable; rare term lacks sufficiently reliable independent verification
+dis-atelophobia: written [https://my.clevelandclinic.org/health/diseases/21932-atelophobia-fear-of-imperfection; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-asymbolia: skipped | term has multiple historical senses; cited clinical lectures page unavailable, so intended use cannot be established
+dis-atephobia: skipped | source encyclopedia page unavailable and independent evidence insufficient to verify uncommon label reliably
+dis-ataxia: written [https://www.nhs.uk/conditions/Ataxia/] | badged: Atlas source page not inspected
+dis-asymptomatic-neurocognitive-impairment: written [https://www.nature.com/articles/s41582-023-00813-2.pdf#page=7] | badged: Atlas source page not inspected
+dis-atychiphobia: written [https://my.clevelandclinic.org/health/diseases/22555-atychiphobia-fear-of-failure; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-attachment-disorder-of-infancy: written [https://acamh.onlinelibrary.wiley.com/doi/full/10.1111/jcpp.12347] | badged: Atlas source page not inspected
+dis-attachment-disorders: written [https://acamh.onlinelibrary.wiley.com/doi/full/10.1111/jcpp.12347] | badged: Atlas source page not inspected
+dis-attachment-disorder-of-infancy: source update [https://www.aacap.org/AACAP/AACAP/Policy_Statements/2022/Policy_Statement_Coercive_Interventions_Attachment_Disorders.aspx] | policy supports caution about coercive interventions
+dis-attachment-disorders: source update [https://www.aacap.org/AACAP/AACAP/Policy_Statements/2022/Policy_Statement_Coercive_Interventions_Attachment_Disorders.aspx] | policy supports caution about coercive interventions
+dis-attentional-dyslexia: written [https://language-brain.com/dl.php?f=Friedmann_Kerbel_Shvimer_developmental_attentional_dyslexia.pdf#page=1] | badged: Atlas source page not inspected
+dis-atypical-anorexia-nervosa: written [https://my.clevelandclinic.org/health/diseases/atypical-anorexia; https://www.psychiatry.org/getmedia/6d88113a-39f6-482b-b490-ad18453a21bd/APA-DSM5TR-OtherSpecifiedFeedingDisorder.pdf] | badged: Atlas source page not inspected
+dis-atypical-depression: written [https://www.psychiatrist.com/wp-content/uploads/2021/03/14331_introduction-directions-treatment-atypical-depression.pdf; https://www.who.int/news-room/fact-sheets/detail/Depression] | badged: Atlas source page not inspected
+dis-atypical-eating-disorder: written [https://www.nice.org.uk/guidance/ng69/evidence/full-guideline-pdf-161214767896#page=828] | badged: Atlas source page not inspected
+dis-atypical-conduct-disorder: skipped | cited clinical dictionary page unavailable and intended diagnostic usage could not be verified
+dis-atypical-dissociative-disorder: skipped | cited clinical dictionary page unavailable and intended diagnostic usage could not be verified
+dis-atypical-facial-pain: written [https://www.tna.org.uk/condition/persistent-idiopathic-facial-pain/] | badged: Atlas source page not inspected
+dis-atypical-gender-identity-disorder: written [https://www.psychiatry.org/getContentAsset/bbbb42e2-bee7-4de0-86af-fb3cf916e5b6/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/Resource-Document-2018-Assessment-Treatment-Gender-Dysphoria-Gender-Variant-Patient-A-Primer-for-Psychiatrists.pdf?language=en#page=3] | badged: Atlas source page not inspected
+dis-atypical-eating-disorder: source update [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | actual Atlas dictionary entry inspected; historical usage added
+dis-atypical-gender-identity-disorder: source update [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | actual Atlas dictionary entry inspected; historical usage added
+dis-atypical-conduct-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-dissociative-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-impulse-control-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-paraphilia: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-psychosis: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-specific-developmental-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-stereotyped-movement-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-tic-disorder: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=66] | prior skip resolved where applicable; source dictionary inspected; current equivalence uncertain
+dis-atypical-paranoid-disorder: written [https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=211] | prior skip resolved where applicable; DSM-III inspected; Atlas source page unavailable and current equivalence uncertain
+dis-autassassinophilia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=112] | badged: Atlas source page not inspected
+dis-autoagonistophilia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=112] | badged: Atlas source page not inspected
+dis-autism: written [https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders; https://www.cdc.gov/autism/hcp/diagnosis/index.html] | badged: Atlas source page not inspected
+dis-autism-in-childhood: written [https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders; https://www.cdc.gov/autism/hcp/diagnosis/index.html] | badged: Atlas source page not inspected
+dis-autistic-disorder: written [https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders; https://www.cdc.gov/autism/hcp/diagnosis/index.html] | badged: Atlas source page not inspected
+dis-autistic-psychopathy: written [https://media.autism.org.uk/m/284ff8b7e289a1d8/original/Asperger-Syndrome-A-Clinical-Account-by-Lorna-Wing.pdf#page=3; https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders; https://www.cdc.gov/autism/hcp/diagnosis/index.html] | badged: Atlas source page not inspected
+dis-aulophobia: written [https://files.acearchive.lgbt/artifacts/bullough-human-sexuality/human-sexuality-an-encyclopedia.pdf#page=468; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-autohypnotic-amnesia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=113] | badged: Atlas source page not inspected
+dis-autodysomophobia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=747] | badged: Atlas source page not inspected
+dis-autoimmune-disease: written [https://medlineplus.gov/autoimmunediseases.html] | badged: Atlas source page not inspected

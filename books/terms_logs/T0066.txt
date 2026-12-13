@@ -1,0 +1,59 @@
+dis-central-alveolar-hypoventilation: written [https://medlineplus.gov/ency/article/000078.htm] | badged: Atlas source page not inspected
+dis-central-sleep-apnea: written [https://medlineplus.gov/ency/article/003997.htm] | badged: Atlas source page not inspected
+dis-central-aphasia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=185; https://www.nhs.uk/conditions/aphasia/] | badged: Atlas source page not inspected
+dis-central-dyslexia: written [https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=185] | badged: Atlas source page not inspected
+dis-central-sleep-apnea: update | clarified collateral history
+dis-cerebral-embolism: written [https://www.merckmanuals.com/en-ca/professional/neurologic-disorders/stroke/ischemic-stroke] | badged: Atlas source page not inspected
+dis-cerebral-thrombosis: written [https://www.merckmanuals.com/en-ca/professional/neurologic-disorders/stroke/ischemic-stroke] | badged: Atlas source page not inspected
+dis-cerebral-palsy: written [https://www.cdc.gov/cerebral-palsy/about/] | badged: Atlas source page not inspected
+dis-cerebrocardiac-neurosis: written [https://www.bmj.com/content/bmj/2/4669/33.full.pdf#page=1] | badged: Atlas source page not inspected
+dis-ceraunophobia: skipped | cited encyclopedia page unavailable; exact spelling not verified from an accessible reliable source
+dis-cerebral-palsy: update | clarified changing support needs
+dis-chaetophobia: written [https://catalogimages.wiley.com/images/db/pdf/hansell_c04_002-049v1.1.pdf#page=10; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-cheimaphobia: written [https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-chagas-disease: written [https://www.who.int/en/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29] | badged: Atlas source page not inspected
+dis-checking-ocd: written [https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/; https://www.nice.org.uk/guidance/cg31/resources/treating-obsessivecompulsive-disorder-ocd-and-body-dysmorphic-disorder-bdd-in-adults-children-and-young-people-194882077#page=15] | badged: Atlas source page not inspected
+dis-character-spectrum-dysphoria: skipped | Atlas source unavailable and intended historical concept cannot be reliably verified
+dis-characterological-depression: written [https://ndl.ethernet.edu.et/bitstream/123456789/18341/1/Benjamin%20J.%20Sadock.pdf#page=2765; https://www.who.int/news-room/fact-sheets/detail/Depression] | badged: Atlas source page not inspected
+dis-chagas-disease: update | clarified individualized follow-up
+dis-child-or-adolescent-antisocial-behavior: written [https://medialook.al/wp-content/uploads/2020/03/DSM-5-By-American-Psychiatric-Association.pdf#page=422; https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html] | badged: Atlas source page not inspected
+dis-childhood-disintegrative-disorder: written [https://portal.ct.gov/dph/-/media/dph/cyshcn/connecticut-guidelines-for-a-clinical-diagnosis-of-autism-spectrum-disorder.pdf?hash=B0FEDB071159B93CA57610E2B134D8DB&rev=6f1451f5c47b4032ae928d2cdd51b57e#page=12] | badged: Atlas source page not inspected
+dis-childhood-onset-conduct-disorder: written [https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html; https://www.ncbi.nlm.nih.gov/books/NBK519712/] | badged: Atlas source page not inspected
+dis-cherophobia: skipped | cited encyclopedia page unavailable; independent review cautions against treating rare label as established clinical term
+dis-childhood-onset-conduct-disorder: source update [https://psy.fi/wp-content/uploads/2024/07/DSM5.pdf#page=504] | inspected DSM-5 primary text for onset definition
+dis-childhood-obsessive-compulsive-disorder: written [https://www.cdc.gov/children-mental-health/about/obsessive-compulsive-disorder-in-children.html] | badged: Atlas source page not inspected
+dis-childhood-onset-fluency-disorder: written [https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/] | badged: Atlas source page not inspected
+dis-childhood-onset-schizophrenia: written [https://www.mayoclinic.org/diseases-conditions/childhood-schizophrenia/symptoms-causes/syc-20354483] | badged: Atlas source page not inspected
+dis-childhood-phobias: written [https://www.healthychildren.org/english/health-issues/conditions/emotional-problems/pages/understanding-childhood-fears-and-anxieties.aspx] | badged: Atlas source page not inspected
+dis-childhood-psychosomatic-disorders: written [https://www.rch.org.au/clinicalguide/guideline_index/Functional_somatic_symptoms/] | badged: Atlas source page not inspected
+dis-childhood-obsessive-compulsive-disorder: update | clarified child and family participation
+dis-childhood-onset-fluency-disorder: update | clarified child and family participation
+dis-childhood-onset-schizophrenia: update | clarified child and family participation
+dis-chionophobia: written [https://my.clevelandclinic.org/health/diseases/22592-chionophobia-fear-of-snow; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-chrematophobia: skipped | cited source unavailable and exact uncommon label not independently verified in an accessible reliable source
+dis-childhood-stealing: written [https://aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-Who-Steal-012.aspx] | badged: Atlas source page not inspected
+dis-chorea: written [https://my.clevelandclinic.org/health/symptoms/21192-chorea] | badged: Atlas source page not inspected
+dis-choromania: written [https://psychclassics.yorku.ca/Baldwin/Dictionary/defs/D1defs.htm] | badged: Atlas source page not inspected
+dis-chorea: update | added interpretive context
+dis-choromania: update | added interpretive context
+dis-chronic-alcoholic-intoxication: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC5092111/pdf/#page=5; Atlas source page not inspected.
+dis-chronic-depression: written; source https://medlineplus.gov/ency/article/000918.htm; Atlas source page not inspected.
+dis-chronic-epileptic-psychosis: written; source https://iacapap.org/_Resources/Persistent/f282b9135a6b9d6ffdd1aedd83b2d44a4e599baa/I.2-EPILEPSY-072012.pdf#page=4; Atlas source page not inspected.
+dis-chronic-insomnia: written; source https://sleepeducation.org/sleep-disorders/insomnia/; Atlas source page not inspected.
+dis-chronic-obstructive-pulmonary-disease-copd: written; source https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(COPD); Atlas source page not inspected.
+dis-chronic-pain-complications-disorder: skipped; exact diagnostic term could not be independently verified, and chronic pain alone does not establish this label.
+dis-chronic-traumatic-encephalopathy-cte: written; source https://www.cdc.gov/traumatic-brain-injury/about/repeated-head-impacts.html; Atlas source page not inspected.
+dis-chronophobia: written; source https://my.clevelandclinic.org/health/diseases/22579-chronophobia-fear-of-time; Atlas source page not inspected.
+dis-cibophobia: written; source https://nnc.gov.ph/mindanao-region/cibophobia-fear-of-food/; Atlas source page not inspected.
+dis-circadian-rhythm-sleep-wake-disorders: written; source https://aasm.org/resources/factsheets/crsd.pdf; Atlas source page not inspected.
+dis-circular-manic-depressive-illness: written; source https://www.mdpi.com/2076-328X/6/3/14; Atlas source page not inspected.
+dis-circular-psychosis: written; source https://api.pageplace.de/preview/DT0400.9780199727681_A23608956/preview-9780199727681_A23608956.pdf#page=34; Atlas source page not inspected.
+dis-circumscribed-social-phobia: written; source https://www.psychiatrist.com/wp-content/uploads/2021/03/17794_social-anxiety-disorder-comorbidity-implications.pdf#page=2; Atlas source page not inspected.
+dis-cirrhosis: written; source https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment; Atlas source page not inspected.
+dis-civilization-disorders: skipped; exact category and its intended meaning could not be verified independently.
+dis-classroom-hyperactivity: written; source https://www.cdc.gov/adhd/treatment/classroom.html; Atlas source page not inspected.
+dis-claustrophobia: written; source https://my.clevelandclinic.org/health/diseases/21746-claustrophobia; Atlas source page not inspected.
+dis-climacophobia: written; source https://my.clevelandclinic.org/health/diseases/22576-bathmophobia-fear-of-stairs; Atlas source page not inspected.
+dis-clinophobia: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17013154/clinophobie; Atlas source page not inspected.
+dis-cleptophobia: written; source https://www.mu-pleven.bg/forms/SbornikXXIIIsession2025.pdf#page=271; source uses broad fear-of-theft definition; Atlas source page not inspected.
+dis-clinical-oppression-disorder: skipped; exact diagnosis and meaning could not be independently verified.

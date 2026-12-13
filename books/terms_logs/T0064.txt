@@ -1,0 +1,54 @@
+dis-autonecrophilia: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=70] | cited dictionary inspected; diagnosis and prevalence cannot be inferred from label
+dis-autoneprophilia: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=70] | cited dictionary inspected; diagnosis and prevalence cannot be inferred from label
+dis-autopedophilia: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=70] | cited dictionary inspected; diagnosis and prevalence cannot be inferred from label
+dis-automysophobia: written [https://api.pageplace.de/preview/DT0400.9780736932776_A23631311/preview-9780736932776_A23631311.pdf#page=22; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-autonomous-depression: written [https://dictionary.apa.org/autonomous-depression; https://www.who.int/news-room/fact-sheets/detail/Depression] | badged: Atlas source page not inspected
+dis-autophobia: written [https://my.clevelandclinic.org/health/diseases/22578-autophobia-monophobia-fear-of-being-alone; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-autopsychosis: written [https://dictionary.apa.org/autopsychosis] | badged: Atlas source page not inspected
+dis-autoscopic-phenomena: written [https://link.springer.com/article/10.1186/1744-9081-7-2] | badged: Atlas source page not inspected
+dis-autoscopophilia: written [https://ndl.ethernet.edu.et/bitstream/123456789/54830/1/3886.pdf#page=70] | cited dictionary inspected; diagnosis and prevalence cannot be inferred from label
+dis-bacillophobia: written [https://my.clevelandclinic.org/health/diseases/22436-mysophobia-germophobia; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-ballistophobia: written [https://www.behavenet.com/ballistophobia; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-aviatophobia: skipped | Atlas encyclopedia page unavailable; independent sources for this exact rare spelling are insufficiently reliable
+dis-avoidant-disorder-of-childhood-or-adolescence: written [https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=68] | badged: Atlas source page not inspected
+dis-axis-i-disorders: written [https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Personality-Disorder.pdf] | badged: Atlas source page not inspected
+dis-bacteremia: written [https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/bacteremia] | badged: Atlas source page not inspected
+dis-baltic-myoclonus: written [https://medlineplus.gov/genetics/condition/progressive-myoclonic-epilepsy-type-1/] | badged: Atlas source page not inspected
+dis-barylalia: written [https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-fra.html?i=&index=enr&lang=fra&srchtxt=BARYLALIA] | badged: Atlas source page not inspected
+dis-barbaralalia: skipped | no reliable independent definition found and cited source page unavailable
+dis-basedowian-pseudo-neurosis: skipped | historical term and intended source usage could not be verified
+dis-basistasiphobia: skipped | exact spelling and scope vary among weak lists; cited source unavailable
+dis-battle-fatigue: written [https://www.ptsd.va.gov/understand/what/history_ptsd.asp?os=shmmfp; https://publications.gc.ca/collections/collection_2023/mdn-dnd/D2-251-1-2010-eng.pdf#page=14] | badged: Atlas source page not inspected
+dis-battle-shock: written [https://www.ptsd.va.gov/understand/what/history_ptsd.asp?os=shmmfp; https://publications.gc.ca/collections/collection_2023/mdn-dnd/D2-251-1-2010-eng.pdf#page=14] | badged: Atlas source page not inspected
+dis-batophobia: written [https://www.ahdictionary.com/word/search.html?q=batophobia; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-batrachophobia: written [https://ipsraj.com/wp-content/uploads/2022/05/G02-Phobic-anxiety-disorders.pdf#page=38; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-bathroom-phobia: written [https://www.anxietyuk.org.uk/anxiety-type/toilet-anxiety/; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-bebainan: written [https://jurnalp4i.com/index.php/healthy/article/view/3436] | badged: Atlas source page not inspected
+dis-bedeviled-obsessive-compulsive-personality-millon: written [https://morethantherapy.org/assets/files/The-PersonalityDisordersTreatmentPlanner.pdf#page=279] | historical usage or Atlas source gap documented
+dis-behavior-disorders-of-childhood-and-adolescence: written [https://www.tccparatodos.com/_files/ugd/2dfb33_cee306c052e063dd954c775f8b000903.pdf#page=66] | historical usage or Atlas source gap documented
+dis-behavioral-addiction: written [https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder; https://www.who.int/news-room/fact-sheets/detail/gambling] | historical usage or Atlas source gap documented
+dis-behavioral-disorders: written [https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html] | historical usage or Atlas source gap documented
+dis-behavior-disorders-of-childhood-and-adolescence: update | clarified collaborative assessment
+dis-behavioral-variant-frontotemporal-dementia: written [https://order.nia.nih.gov/sites/default/files/2024-05/frontotemporal-disorders.pdf#page=8] | badged: Atlas source page not inspected
+dis-benign-epilepsy-with-centrotemporal-spikes: written [https://www.schn.health.nsw.gov.au/epilepsy-clinician-handbook/syndromes/self-limited-epilepsy-centrotemporal-spikes-epilepsy] | badged: Atlas source page not inspected
+dis-benign-ethnic-neutropenia: written [https://www.aafp.org/afp/2025/1200/neutropenia] | badged: Atlas source page not inspected
+dis-benign-familial-chorea: written [https://www.orpha.net/en/disease/detail/1429?mode=name&name=BHC] | badged: Atlas source page not inspected
+dis-beriberi: written [https://medlineplus.gov/ency/article/000339.htm] | badged: Atlas source page not inspected
+dis-belonophobia: skipped | cited source unavailable; exact spelling could not be verified independently against the related belonephobia
+dis-beriberi: update | added practical nutritional support context
+dis-bibliophobia: written [https://www.idea.org/words/bibliophobia; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-bibliophobia: source update [https://www.lawfulpath.com/ref/webstersUnabridged_1913_gutenberg%282014%29.pdf#page=1337] | historic dictionary inspected; replaces inaccessible source
+dis-bestiality: written [https://www.aspca.org/about-us/aspca-policy-and-position-statements/bestiality] | badged: Atlas source page not inspected
+dis-binge-eating-purging-subtype: written [https://library.samhsa.gov/sites/default/files/advisory-eating-disorders-sud-pep25-02-010.pdf#page=4; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-binswanger-disease: written [https://www.brainfacts.org/Diseases-and-Disorders/Neurological-Disorders-AZ/Diseases-A-to-Z-from-NINDS/Binswanger-s-Disease] | badged: Atlas source page not inspected
+dis-binge-eating-purging-type-anorexia-nervosa: written [https://library.samhsa.gov/sites/default/files/advisory-eating-disorders-sud-pep25-02-010.pdf#page=4; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-bipolar-affective-disorder-bpad: written [https://www.nimh.nih.gov/health/publications/bipolar-disorder; https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder/] | badged: Atlas source page not inspected
+dis-bipolar-and-related-disorders: written [https://www.nimh.nih.gov/health/publications/bipolar-disorder; https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder/] | badged: Atlas source page not inspected
+dis-bipolar-disorder: written [https://www.nimh.nih.gov/health/publications/bipolar-disorder; https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder/] | badged: Atlas source page not inspected
+dis-bipolar-depression: written [https://www.nimh.nih.gov/health/publications/bipolar-disorder] | badged: Atlas source page not inspected
+dis-bipolar-and-related-disorder-due-to-another-medical-condition: written [https://learn-namica.org/wp-content/uploads/2025/03/Diagnostic-and-statistical-manual-of-mental-disorders-_-DSM-5.pdf#page=191] | badged: Atlas source page not inspected
+dis-bipolar-iii-disorder: written [https://onlinelibrary.wiley.com/doi/10.1111/bdi.70031] | badged: Atlas source page not inspected
+dis-blank-psychosis: written [https://centrulself.ro/InternationalDictionaryofPsychoanalysis.pdf#page=326] | badged: Atlas source page not inspected
+dis-bipolar-iii-disorder: update | clarified early symptom monitoring
+dis-blennophobia: written [https://www.medindia.net/glossary/blennophobia.htm; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-blood-injection-injury-phobia: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC4867871/pdf/#page=7] | badged: Atlas source page not inspected

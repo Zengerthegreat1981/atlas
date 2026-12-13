@@ -1,0 +1,50 @@
+dis-drug-induced-psychosis: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/substance-or-medication-induced-psychotic-disorder; Atlas source page not inspected.
+dis-dual-role-transvestism: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=228; Atlas source page not inspected.
+dis-dwarfism: written; source https://medlineplus.gov/dwarfism.html; Atlas source page not inspected.
+dis-dying-phobia: written; source https://my.clevelandclinic.org/health/diseases/22830-thanatophobia-fear-of-death; Atlas source page not inspected.
+dis-dyscalculia: written; source https://www.psychiatry.org/patients-families/specific-learning-disorder/what-is-specific-learning-disorder/; Atlas source page not inspected.
+dis-dysgraphia: written; source https://www.psychiatry.org/patients-families/specific-learning-disorder/what-is-specific-learning-disorder/; Atlas source page not inspected.
+dis-dyslexia: written; source https://www.nichd.nih.gov/health/topics/reading/conditioninfo/Pages/disorders.aspx; Atlas source page not inspected.
+dis-dyslexia-acquired: written; source https://www.nichd.nih.gov/health/topics/reading/conditioninfo/Pages/disorders.aspx; Atlas source page not inspected.
+dis-dyslexia-developmental: written; source https://medlineplus.gov/ency/article/001406.htm; Atlas source page not inspected.
+dis-dyslexia-phonological-processing-in: written; source https://dyslexiaida.org/oral-language-impairments-and-dyslexia/; Atlas source page not inspected.
+dis-dyslexia-types-of: written; source https://files.eric.ed.gov/fulltext/ED450491.pdf#page=37; Atlas source page not inspected.
+dis-dysmenorrhea: written; source https://www.rch.org.au/clinicalguide/guideline_index/Dysmenorrhoea/; Atlas source page not inspected.
+dis-dysnomia-auditory-retrieval-disorder: skipped; dysnomia can mean word-finding difficulty, but the exact equivalence to auditory retrieval disorder could not be verified in an authoritative source.
+dis-dyspareunia: written; source https://www.yourpelvicfloor.org/media/painful-sex-dyspareunia-V1-1.pdf#page=1; Atlas source page not inspected.
+dis-dysphasia: written; source https://www.nhs.uk/conditions/aphasia/; Atlas source page not inspected.
+dis-dysphoric-mania: written; source https://mdsc.ca/wp-content/uploads/2024/01/What-is-Bipolar-Disorder-2024.pdf#page=5; Atlas source page not inspected.
+dis-dysrhythmia: skipped; unqualified dysrhythmia can refer to cardiac, brain or other rhythms; Atlas source not inspected to resolve intended sense.
+dis-dyspraxia: written; source https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia-in-adults/; Atlas source page not inspected.
+dis-dyssocial-personality: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=362; Atlas source page not inspected.
+dis-dyssocial-reaction: written; source https://www.madinamerica.com/wp-content/uploads/2015/08/dsm-1952.pdf#page=52; Atlas source page not inspected.
+dis-dyssocial-reaction-personality-disorder-historical-category: written; source https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-9566.2011.01404.x#page=4; Atlas source page not inspected.
+dis-dysthymia: written; source https://medlineplus.gov/ency/article/000918.htm; Atlas source page not inspected.
+dis-dysthymic-disorder: written; source https://medlineplus.gov/ency/article/000918.htm; Atlas source page not inspected.
+dis-early-atypical-autism-spectrum-disorder: skipped; exact combined label not verifiable as an established category; early childhood autism and atypical autism are distinct historical terms.
+dis-dystychiphobia: written; source https://my.clevelandclinic.org/health/diseases/22604-dystychiphobia-fear-of-accidents; Atlas source page not inspected.
+dis-early-infantile-autism: written; source https://link.springer.com/article/10.1007/s10803-021-04904-1; Atlas source page not inspected.
+dis-early-onset-dementia: written; source https://www.alzheimersresearchuk.org/wp-content/uploads/2024/06/YOD_0324_0326_WEB.pdf#page=2; Atlas source page not inspected.
+dis-eating-disorder-nos: written; source https://www.nice.org.uk/guidance/ng69/evidence/full-guideline-pdf-161214767896#page=828; Atlas source page not inspected.
+dis-eating-disorder-not-otherwise-specified: written; source https://www.nice.org.uk/guidance/ng69/evidence/full-guideline-pdf-161214767896#page=828; Atlas source page not inspected.
+dis-eating-disorders: written; source https://www.nimh.nih.gov/health/publications/eating-disorders; Atlas source page not inspected.
+dis-eating-phobias: written; source https://link.springer.com/article/10.1007/s44337-025-00469-5; Atlas source page not inspected.
+dis-eating-problems-in-children: written; source https://my.clevelandclinic.org/pediatrics/departments/feeding-disorders; Atlas source page not inspected.
+dis-ecclesiaphobia: written; source https://media.lanecc.edu/users/kime/Psy203psydisordersBB.pdf#page=18; Atlas source page not inspected.
+dis-ecdemomania: written; source https://psiquiatria.com/glosario/index.php?gc=E&register_vars%5Bbusqglosario%5D=; Atlas source page not inspected.
+dis-ecomania: written; source https://dictionary.apa.org/ecomania; Atlas source page not inspected.
+dis-ect-induced-amnesia: written; source https://www.nice.org.uk/guidance/ta59/resources/guidance-on-the-use-of-electroconvulsive-therapy-pdf-2294645984197#page=9; Atlas source page not inspected.
+dis-effort-phobia: skipped; exact term could not be verified in a reliable clinical source.
+dis-ego-state-disorder: skipped; exact term could not be verified as a defined diagnosis; ego-state therapy does not establish a matching disorder.
+dis-ego-dystonic-homosexuality: written; source https://pdfs.semanticscholar.org/3b6b/e0b20e2ce53b380006a54518a90e7d46a7ef.pdf#page=4; Atlas source page not inspected.
+dis-egomania: written; source https://dictionary.apa.org/egomania; Atlas source page not inspected.
+dis-eisoptrophobia: written; source https://my.clevelandclinic.org/health/diseases/22603-eisoptrophobia-fear-of-mirrors; Atlas source page not inspected.
+dis-ejaculatory-dysfunctions: written; source https://www.nhs.uk/conditions/ejaculation-problems/; Atlas source page not inspected.
+dis-elder-neglect: written; source https://www.hhs.gov/answers/programs-for-families-and-children/how-can-i-recognize-elder-abuse/index.html; Atlas source page not inspected.
+dis-electrophobia: written; source https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; Atlas source page not inspected.
+dis-elementary-traumatic-neurosis: written; source https://www.academia.edu/23424745/Trauma_and_traumatic_neurosis_Freud_s_concepts_revisited_1; Atlas source page not inspected.
+dis-eleutherophobia: written; source https://www.collinsdictionary.com/dictionary/english/eleutherophobia; Atlas source page not inspected.
+dis-elevator-phobia: written; source https://dictionary.apa.org/elevator-phobia; Atlas source page not inspected.
+dis-elimination-disorders: written; source https://www.findacode.com/icd-11/block-1884115764.html; Atlas source page not inspected.
+dis-elitist-narcissistic-personality-millon: written; source https://flora.insead.edu/fichiersti_wp/InseadEMCCCtheseswave13/80371.pdf#page=11; Atlas source page not inspected.
+dis-elurophobia: written; source https://www.pearson.com/en-au/media/a54dxpay/9781488618222.pdf#page=9; Atlas source page not inspected.

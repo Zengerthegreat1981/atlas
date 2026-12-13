@@ -1,0 +1,57 @@
+dis-bodily-distress-disorder: written [https://www.drugsandalcohol.ie/41519/1/WHO_Clinical_descriptions_and_diagnostic_requirements_ICD-11.pdf#page=448] | badged: Atlas source page not inspected
+dis-body-focused-repetitive-behavior-disorders: written [https://www.nhs.uk/mental-health/conditions/skin-picking-disorder/; https://www.ocduk.org/bfrb/] | badged: Atlas source page not inspected
+dis-blood-pressure-phobia: written [https://www.researchgate.net/publication/274728740_Could_Blood_Pressure_Phobia_Go_Beyond_the_White_Coat_Effect] | badged: Atlas source page not inspected; qualitative study limits noted
+dis-bogyphobia: skipped | cited source unavailable; exact rare term and intended scope are not adequately verified
+dis-borderline-mental-retardation: written [https://cpcglobal.org/publications/DSM-II.pdf#page=31] | badged: Atlas source page not inspected; historical usage
+dis-borderline-psychosis: written [https://dictionary.apa.org/borderline-state; https://cpcglobal.org/publications/DSM-II.pdf#page=31] | badged: Atlas source page not inspected; historical usage
+dis-borderline-schizophrenia: written [https://dictionary.apa.org/borderline-state; https://cpcglobal.org/publications/DSM-II.pdf#page=31] | badged: Atlas source page not inspected; historical usage
+dis-borderline-state: written [https://dictionary.apa.org/borderline-state; https://cpcglobal.org/publications/DSM-II.pdf#page=31] | badged: Atlas source page not inspected; historical usage
+dis-borderline-mental-retardation: update | clarified person-centered support
+dis-botonophobia: skipped | exact spelling has inconsistent definitions; cited source page unavailable and intended meaning not verified
+dis-bouffees-delirantes-des-degeneres: written [https://journals.sagepub.com/doi/pdf/10.1177/070674377401900306] | badged: Atlas source page not inspected
+dis-bovine-spongiform-encephalopathy: written [https://www.cdc.gov/mad-cow/php/animal-health/index.html] | badged: Atlas source page not inspected
+dis-bradylogia: written [https://dictionary.apa.org/bradylalia] | badged: Atlas source page not inspected
+dis-brain-abscess: written [https://www.nhs.uk/conditions/brain-abscess/] | badged: Atlas source page not inspected
+dis-brain-tumor: written [https://www.nhs.uk/conditions/brain-tumours/] | badged: Atlas source page not inspected
+dis-breath-holding-spells: written [https://www.schn.health.nsw.gov.au/factsheets/breath-holding-spells] | badged: Atlas source page not inspected
+dis-bovine-spongiform-encephalopathy: update | clarified support context
+dis-bradylogia: update | clarified support context
+dis-brain-abscess: update | clarified support context
+dis-brief-illness-anxiety-disorder: written [https://itedu.mx/wp-content/uploads/2022/03/DSM-5-TR.pdf#page=541] | badged: Atlas source page not inspected
+dis-brief-somatic-symptom-disorder: written [https://itedu.mx/wp-content/uploads/2022/03/DSM-5-TR.pdf#page=541] | badged: Atlas source page not inspected
+dis-bronchitis: written [https://www.nhs.uk/conditions/bronchitis/] | badged: Atlas source page not inspected
+dis-buccal-lingual-apraxia: written [https://pn.bmj.com/content/practneurol/16/4/317.full.pdf#page=3] | badged: Atlas source page not inspected
+dis-buccofacial-apraxia-bfa: written [https://pn.bmj.com/content/practneurol/16/4/317.full.pdf#page=3] | badged: Atlas source page not inspected
+dis-bromidrophobia: skipped | Atlas source page unavailable; exact rare spelling not reliably verified independently
+dis-bulimarexia: written [https://ndl.ethernet.edu.et/bitstream/123456789/50574/1/Christopher%20G.%20Fairburn.pdf#page=174; https://garfield.library.upenn.edu/classics1993/A1993KG24500001.pdf#page=1; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-bulimia: written [https://ndl.ethernet.edu.et/bitstream/123456789/50574/1/Christopher%20G.%20Fairburn.pdf#page=174; https://garfield.library.upenn.edu/classics1993/A1993KG24500001.pdf#page=1; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-bulimiarexia: written [https://ndl.ethernet.edu.et/bitstream/123456789/50574/1/Christopher%20G.%20Fairburn.pdf#page=174; https://garfield.library.upenn.edu/classics1993/A1993KG24500001.pdf#page=1; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-cades-disease: written [https://journals.sagepub.com/doi/pdf/10.1177/070674370204700202#page=2; https://www.nimh.nih.gov/health/publications/eating-disorders] | badged: Atlas source page not inspected
+dis-cacedemonomania: skipped | exact spelling and cited dictionary definition could not be verified; related cacodemonomania may differ
+dis-caffeine-intoxication: written [https://dictionary.apa.org/caffeine-intoxication; https://medlineplus.gov/ency/article/002579.htm?type=click; https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Substance-Use-Disorder.pdf] | badged: Atlas source page not inspected
+dis-caffeine-related-disorders: written [https://dictionary.apa.org/caffeine-intoxication; https://medlineplus.gov/ency/article/002579.htm?type=click; https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Substance-Use-Disorder.pdf] | badged: Atlas source page not inspected
+dis-callosal-agenesis: written [https://www.childneurologyfoundation.org/disorder/agenesis-of-the-corpus-callosum/] | badged: Atlas source page not inspected
+dis-callosal-apraxia: written [https://infoscience.epfl.ch/server/api/core/bitstreams/1238353c-843a-490f-8225-694480ac7db5/content#page=1] | badged: Atlas source page not inspected
+dis-cainophobia-cainotophobia: skipped | Atlas page unavailable; exact paired spelling not reliably verified in an accessible authoritative source
+dis-caligynephobia: skipped | Atlas page unavailable; independent evidence for the rare label insufficient for verification
+dis-callosal-agenesis: update | clarified ongoing support review
+dis-cancer: written [https://www.who.int/en/news-room/fact-sheets/detail/cancer] | badged: Atlas source page not inspected
+dis-cannabis-dependence: written [https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html] | badged: Atlas source page not inspected
+dis-capgras-delusion: written [https://my.clevelandclinic.org/health/diseases/capgras-syndrome] | badged: Atlas source page not inspected
+dis-cardiac-arrhythmia: written [https://www.nhs.uk/conditions/arrhythmia/] | badged: Atlas source page not inspected
+dis-capgras-delusion: update | clarified practical follow-up
+dis-cardiac-arrhythmia: update | clarified practical follow-up
+dis-carnophobia: written [https://assets.cambridge.org/97811086/04734/excerpt/9781108604734_excerpt.pdf#page=5; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-catagelophobia: written [https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-cardiovascular-accident-cva: skipped | manifest title says cardiovascular accident while CVA conventionally means cerebrovascular accident; source page unavailable to resolve intended meaning
+dis-cardiac-neurosis: written [https://dictionary.apa.org/cardiophobia; https://www.bmj.com/content/bmj/2/4669/33.full.pdf#page=1; https://www.nhs.uk/conditions/arrhythmia/] | badged: Atlas source page not inspected
+dis-cardiac-phobia: written [https://dictionary.apa.org/cardiophobia; https://www.bmj.com/content/bmj/2/4669/33.full.pdf#page=1; https://www.nhs.uk/conditions/arrhythmia/] | badged: Atlas source page not inspected
+dis-cardiophobia: written [https://dictionary.apa.org/cardiophobia; https://www.bmj.com/content/bmj/2/4669/33.full.pdf#page=1; https://www.nhs.uk/conditions/arrhythmia/] | badged: Atlas source page not inspected
+dis-cathisophobia: written [https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-catoptrophobia: written [https://my.clevelandclinic.org/health/diseases/22603-eisoptrophobia-fear-of-mirrors; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-cenophobia: written [https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders/] | badged: Atlas source page not inspected
+dis-catapedaphobia: skipped | cited encyclopedia unavailable; exact rare label not independently verified in a reliable source
+dis-centophobia: skipped | cited encyclopedia unavailable; exact rare spelling and meaning insufficiently verified
+dis-catatonic-disorders: written [https://onlinelibrary.wiley.com/doi/full/10.1002/wps.21119] | badged: Atlas source page not inspected
+dis-catatonic-schizophrenia: written [https://onlinelibrary.wiley.com/doi/full/10.1002/wps.21119] | badged: Atlas source page not inspected
+dis-celiac-disease: written [https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis; https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition] | badged: Atlas source page not inspected

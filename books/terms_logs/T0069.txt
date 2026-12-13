@@ -1,0 +1,52 @@
+dis-dementia-paralytica: written; source https://nah.sen.es/vmfiles/abstract/NAHV3N42015147_153EN.pdf; Atlas source page not inspected.
+dis-dementia-pugilistica: written; source https://www.cdc.gov/traumatic-brain-injury/about/repeated-head-impacts.html; Atlas source page not inspected.
+dis-dementia-with-lewy-bodies: written; source https://www.nhs.uk/conditions/dementia-with-lewy-bodies/; Atlas source page not inspected.
+dis-dementia-pugilistica: written; additional historical source https://link.springer.com/article/10.1186/s13195-014-0068-z; Atlas source page not inspected.
+dis-demonomania: written; source https://psychclassics.yorku.ca/Baldwin/Dictionary/defs/D1defs.htm; Atlas source page not inspected.
+dis-demophobia: written; source https://www.rimed.org/medhealthri/2010-05/2010-05.pdf#page=37; Atlas source page not inspected.
+dis-dendrophobia: written; source https://my.clevelandclinic.org/health/diseases/22587-dendrophobia-fear-of-trees; Atlas source page not inspected.
+dis-dental-phobia: written; source https://www.england.nhs.uk/long-read/clinical-guide-for-dental-anxiety-management/; Atlas source page not inspected.
+dis-dentophobia: written; source https://www.england.nhs.uk/long-read/clinical-guide-for-dental-anxiety-management/; Atlas source page not inspected.
+dis-dentophobia: written; additional exact-term source https://my.clevelandclinic.org/health/diseases/22594-dentophobia-fear-of-dentists; Atlas source page not inspected.
+dis-dependent-victimized-personality: skipped; exact category and intended source meaning could not be independently verified.
+dis-depletion-depression: skipped; exact category and intended source meaning could not be independently verified.
+dis-depression-after-delivery: written; source https://www.nimh.nih.gov/health/publications/perinatal-depression; Atlas source page not inspected.
+dis-depression-spectrum-disease: written; source https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/abs/depression-spectrum-disease-versus-pure-depressive-disease-some-further-data/F97B002332EED491BFF1383DDCA0E3DC; Atlas source page not inspected.
+dis-depressive-disorder-with-mixed-features: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders; Atlas source page not inspected.
+dis-depressive-disorders: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders; Atlas source page not inspected.
+dis-depressive-masochistic-personality: skipped; exact combined category could not be verified in a reliable independently opened source.
+dis-depressive-mixed-state: written; source https://www.dovepress.com/article/download/968; Atlas source page not inspected.
+dis-depressive-neurosis: written; source https://cpcglobal.org/publications/DSM-II.pdf; Atlas source page not inspected.
+dis-depressive-pseudodementia: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC10445398/pdf/; Atlas source page not inspected.
+dis-depressive-psychopathy: written; source https://psychiatryonline.org/doi/pdf/10.1176/ajp.154.7.1041?download=true#page=3; Atlas source page not inspected.
+dis-depressive-reaction: written; source https://cpcglobal.org/publications/DSM-II.pdf; Atlas source page not inspected.
+dis-dermatopathophobia: skipped; reliable independently opened source for exact term and meaning not verified.
+dis-dermatophobia: skipped; authoritative terminology result could not be opened, and intended meaning remains unverified.
+dis-dermatological-disorders: written; source https://medlineplus.gov/skinconditions.html; Atlas source page not inspected.
+dis-desnos: written; source https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp; Atlas source page not inspected.
+dis-deuteranopia: written; source https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency; Atlas source page not inspected.
+dis-developmental-amnesia: written; source https://researchportal.lsbu.ac.uk/ws/portalfiles/portal/6493588/1c87ea0b_2018_SemanticMemoryInDevelopmentalAmnesia.pdf; Atlas source page not inspected.
+dis-developmental-articulation-disorder: written; source https://www.nidcd.nih.gov/glossary/articulation-disorder; Atlas source page not inspected.
+dis-developmental-delay: written; source https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html; Atlas source page not inspected.
+dis-developmental-language-disorder: written; source https://www.nidcd.nih.gov/health/developmental-language-disorder; Atlas source page not inspected.
+dis-developmental-learning-disabilities: written; source https://www.nichd.nih.gov/health/topics/factsheets/learningdisabilities; Atlas source page not inspected.
+dis-developmental-learning-disorder: written; source https://www.nichd.nih.gov/health/topics/factsheets/learningdisabilities; Atlas source page not inspected.
+dis-developmentally-acquired-sociopathy: skipped; exact category and intended meaning could not be independently verified in a reliable opened source.
+dis-developmental-stuttering: written; source https://www.nidcd.nih.gov/health/stuttering; Atlas source page not inspected.
+dis-developmental-trauma-disorder: written; source https://www.nctsn.org/sites/default/files/resources/glossary_of_terms_related_to_trauma-Informed_integrated_healthcare.pdf; Atlas source page not inspected.
+dis-dextrophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-diabetophobia: skipped; exact term and intended meaning could not be independently verified in a reliable opened source.
+dis-didaskaleinophobia: skipped; exact term could not be independently verified in a reliable opened terminology source.
+dis-diabetes-mellitus: written; source https://www.niddk.nih.gov/health-information/diabetes/overview; Atlas source page not inspected.
+dis-diabetic-neuropathic-pain: written; source https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/what-is-diabetic-neuropathy; Atlas source page not inspected.
+dis-dialysis-dementia: written; source https://www.kidney.org/sites/default/files/docs/boneguidelines.pdf; Atlas source page not inspected.
+dis-dialysis-encephalopathy: written; source https://www.kidney.org/sites/default/files/docs/boneguidelines.pdf; Atlas source page not inspected.
+dis-diencephalic-amnesia: written; source https://jnnp.bmj.com/content/jnnp/39/5/436.full.pdf; Atlas source page not inspected.
+dis-dietary-neophobia: written; source https://www.mdpi.com/2304-8158/14/1/69; Atlas source page not inspected.
+dis-diffuse-axonal-injury: written; source https://www.naems.org/images/pdf/guidelines-docs/trauma-guideline-manual-6th-edition.pdf; Atlas source page not inspected.
+dis-digital-anxiety: written; source https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1780814/full; Atlas source page not inspected.
+dis-dionysian-alcoholism: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC6876530/pdf/; Atlas source page not inspected.
+dis-dikephobia: skipped; exact term and intended meaning could not be verified in a reliable independently opened source.
+dis-dinophobia: skipped; exact term has conflicting meanings and could not be verified in a reliable independently opened source.
+dis-diplopiaphobia: skipped; exact term could not be independently verified in a reliable opened source.
+dis-digital-depression: written; source https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1613251/full; Atlas source page not inspected.

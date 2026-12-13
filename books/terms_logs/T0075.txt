@@ -1,0 +1,31 @@
+dis-haphephobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-harpaxophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-hartnup-disease: written; source https://medlineplus.gov/genetics/condition/hartnup-disease/; Atlas source page not inspected.
+dis-hashimotos-thyroiditis: written; source https://medlineplus.gov/genetics/condition/hashimotos-disease/; Atlas source page not inspected.
+dis-head-trauma: written; source https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html; Atlas source page not inspected.
+dis-health-anxiety-disorder: written; source https://www.nhs.uk/mental-health/conditions/health-anxiety/; Atlas source page not inspected.
+dis-heart-disease-and-panic-disorder: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder; Atlas source page not inspected.
+dis-heart-focused-anxiety-hfa: written; source https://pubmed.ncbi.nlm.nih.gov/34225289/; Atlas source page not inspected.
+dis-heart-neurosis: written; source https://academic.oup.com/eurheartj/article-pdf/41/11/1152/32906561/ehaa101.pdf#page=4; Atlas source page not inspected.
+dis-heavy-metal-toxicity: written; source https://medlineplus.gov/lab-tests/heavy-metal-testing/; Atlas source page not inspected.
+dis-hebephilia: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC10906971/; Atlas source page not inspected.
+dis-hebephrenia: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D428ACA258C88D643936BB4FE491460E/S2056467819000240a.pdf/div-class-title-hebephrenia-is-dead-long-live-hebephrenia-or-why-hecker-and-chaslin-were-on-to-something-div.pdf; Atlas source page not inspected.
+dis-hedonophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-height-phobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-heliophobia: written; source https://upload.wikimedia.org/wikipedia/commons/e/e5/A_pocket_medical_dictionary%2C_giving_the_pronunciation_and_definition_of_the_principal_words_used_in_medicine_and_collateral_sciences_.._%28IA_pocketmedicaldic00goul_0%29.pdf#page=199; Atlas source page not inspected.
+dis-hellenologophobia: written; source https://www.hellenicalliancescotland.org/post/hellenologophobia; Atlas source page not inspected.
+dis-helminthophobia: written; source https://www.wordnik.com/words/helminthophobia; Atlas source page not inspected.
+dis-hematoma: written; source https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/PathologyServices/Haematology/6785-1-What-is-haematoma.pdf; Atlas source page not inspected.
+dis-hemineglect: written; source https://www.strokeguideline.org/chapter/psychological-effects-of-stroke/?id=386; Atlas source page not inspected.
+dis-hemophobia: written; source https://www.uwa.edu.au/-/media/documents/schools/psychology/biip_group_2025.pdf; Atlas source page not inspected.
+dis-hepatic-encephalopathy: written; source https://medlineplus.gov/ency/article/000302.htm; Atlas source page not inspected.
+dis-hepatic-failure: written; source https://guidelines.fhft.nhs.uk/Gastroenterology-Patients_with_Acute_Liver_Failure_or_Decompensation_of_Known_Liver_Disease; Atlas source page not inspected.
+dis-hepatitis: written; source https://medlineplus.gov/hepatitis.html; Atlas source page not inspected.
+dis-hepatolenticular-degeneration: written; source https://medlineplus.gov/genetics/condition/wilson-disease/; Atlas source page not inspected.
+dis-heresyphobia: skipped; exact term found only in unreferenced word lists, insufficient reliable clinical or lexicographic verification; consulted https://www.islandnet.com/~egbird/dict/h.htm; Atlas source page not inspected.
+dis-heroin-dependence: written; source https://medlineplus.gov/heroin.html; Atlas source page not inspected.
+dis-herpes-encephalitis: written; source https://www.cdc.gov/std/treatment-guidelines/herpes.htm; Atlas source page not inspected.
+dis-herpetophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-heterophobia: written; source https://www.dictionary.com/browse/heterophobia; Atlas source page not inspected.
+dis-hierophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
+dis-hierarchy-of-anxiety-levels: skipped; exact intended concept could not be verified from source; graded exposure hierarchies are documented but cannot safely be assumed to match this title; consulted https://www.apa.org/ptsd-guideline/patients-and-families/exposure-therapy; Atlas source page not inspected.

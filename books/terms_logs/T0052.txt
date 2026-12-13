@@ -1,0 +1,50 @@
+tec-prompting: written [https://autismhub.education.qld.gov.au/resources/functional-behaviour-assessment-tool/prompting; https://vcuautismcenter.org/resources/factsheets/content.cfm/936] | badged: original source page not checked
+tec-project-method: written [https://eric.ed.gov/?id=EJ1254408; https://files.eric.ed.gov/fulltext/ED454520.pdf] | badged: original source page not checked
+tec-psychoanalytic-group-psychotherapy: written [https://cpcglobal.org/publications/Psychotherapy-guidebook.pdf; https://agpa.org/guidelines-ethics/practice-guidelines-for-group-psychotherapy-2/] | badged: original source page not checked
+tec-psychiatric-casework: skipped: dictionary source page unavailable and the intended historical casework model could not be reliably established
+tec-psychoanalgesia: skipped: original source page unavailable and the intended technique and context could not be reliably distinguished among uses of the term
+tec-protective-use-of-force: written [https://commons.princeton.edu/eng574-s23/wp-content/uploads/sites/348/2023/04/Nonviolent-Communication-Guides-Marshall-B.-Rosenberg-Nonviolent-Communication-Puddledancer-Press-2015.pdf; https://www.gov.uk/government/publications/mental-health-units-use-of-force-act-2018/mental-health-units-use-of-force-act-2018-statutory-guidance-for-nhs-organisations-in-england-and-police-forces-in-england-and-wales] | badged: original source page not checked
+tec-psycholeptic-drug: written [https://atcddd.fhi.no/atc_ddd_index/?code=N05&showdescription=yes; https://atcddd.fhi.no/filearchive/publications/1_2026_guidelines_for_atc_classification_and_ddd_assignment.pdf] | badged: original source page not checked
+tec-psychodynamic-imaginative-trauma-therapy: skipped: listed source page unavailable and the precise intended model and protocol could not be sufficiently verified from accessible sources
+tec-raft-writing-strategy: written [https://www.readingrockets.org/classroom/classroom-strategies/raft; https://www.michigan.gov/-/media/Project/Websites/mde/2008/05/02/SSWAC.pdf?rev=27fece9d36354963b4a9f142dc3b34e9] | badged: original source page not checked
+tec-rating-the-degree-of-emotion-and-degree-of-belief-in-the-thought: written [https://www.cci.health.wa.gov.au/~/media/CCI/Treatment-worksheets/Mood-Management-Course/MMC---Thought-Diary.pdf; https://www.cci.health.wa.gov.au/-/media/CCI/Mental-Health-Professionals/Depression/Depression-Worksheets/Depression-Worksheet---09---Thought-Diary-Tri-fold.pdf] | badged: original source page not checked
+tec-psychological-intervention: skipped: original clinical psychology page unavailable and the broad term does not identify its intended intervention
+tec-psychosocial-therapy: skipped: listed group-therapy source page unavailable and the broad title does not identify the intended model or population
+tec-ptsd-recovery-program: skipped: original PTSD source page unavailable and the specific named program and protocol could not be reliably identified
+tec-qigong-sensory-training: skipped: original book page unavailable and the English program title could not be reliably reconciled with the Arabic energy-massage label
+tec-rank-order-attitude-measurement: skipped: original social psychology page unavailable and the specific intended ranking procedure could not be reliably verified
+tec-rankian-psychoanalysis: skipped: original dictionary page unavailable and the intended version and context of Rank's approach could not be reliably established
+tec-rating-method-attitude-measurement: skipped: original social psychology page unavailable and the specific intended rating procedure could not be reliably established
+tec-rational-emotive-role-play: written [https://us.sagepub.com/sites/default/files/upm-binaries/68308_Tinsley_Chapter_9.pdf; https://files.eric.ed.gov/fulltext/ED436712.pdf] | badged: original source page not checked
+tec-reassurance: written [https://www.cci.health.wa.gov.au/~/media/CCI/Mental-Health-Professionals/Anxiety/Anxiety---Information-Sheets/Anxiety-Information-Sheet---20---Reducing-Reassurance-Seeking.pdf; https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/excessive-reassuranceseeking/9B5208DB11EA7907CB95D93727DC86DF] | badged: original source page not checked
+tec-real-time-exposure: skipped: source page unavailable and the intended exposure procedure cannot be reliably distinguished from other in-vivo or real-time methods
+tec-reality-counseling: skipped: source archive unavailable and the exact counseling model and source-specific procedure could not be verified
+tec-reconditioning: skipped: original source page unavailable and the broad conditioning term does not identify the intended procedure
+tec-reconditioning-the-emission-reflex: skipped: original source page unavailable and the specific historical sexual-health procedure could not be reliably established
+tec-reduction-ad-absurdum: skipped: original CBT source page unavailable and the precise therapeutic exercise and context could not be reliably verified
+tec-reframing-change-as-gain-rather-than-loss: skipped: original CBT source page unavailable and the exact named exercise could not be reliably verified
+tec-relaxation-exercise: written [https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know; https://leedscommunityhealthcare.nhs.uk/our-services-a-z/stroke-rehabilitation-team/fatigue-management/stress-and-relaxation/] | badged: original source page not checked
+tec-reframing-skills: written [https://learn.beckinstitute.org/s/sfsites/c/cms/delivery/media/MCPNPP5FFGJVDJ7C74SMXCMM5CWY?buyerId=3K04M0000000001&recordId=01t4M000004NMqn; https://www.cci.health.wa.gov.au/~/media/CCI/Treatment-worksheets/Mood-Management-Course/MMC---Thought-Diary.pdf] | badged: original source page not checked
+tec-rehearsal-technique: skipped: psychodrama source page unavailable and the English rehearsal title cannot be confidently reconciled with the Arabic delivery/recitation label
+tec-relaxation-by-recall: skipped: original clinical page unavailable and the exact recall-based relaxation procedure could not be reliably verified
+tec-relaxed-alertness: skipped: original learning-theory page unavailable and its intended model and procedure could not be reliably determined
+tec-religious-counseling: skipped: original counselor guide page unavailable and the specific religious tradition and counseling approach are not identifiable
+tec-relinquishing-control-of-thoughts: skipped: original CBT source page unavailable and the exact intended exercise could not be reliably verified
+tec-remedial-education: skipped: original dictionary page unavailable and the intended historical or educational meaning could not be established sufficiently
+tec-response-substitution: skipped: original source page unavailable and the specific child-counseling procedure could not be reliably distinguished among uses
+tec-reviewing-how-you-coped-with-past-negative-events: skipped: original CBT source page unavailable and the exact intended exercise could not be reliably verified
+tec-rhythm-buddies: skipped: original music-therapy book page unavailable; exact named exercise could not be identified in accessible sources
+tec-role-play-exposure: written [https://i-cbt.org.ua/wp-content/uploads/2017/12/Robert-L.-Leahy-Stephen-J.-F.-Holland-Lata-K.-McGinn-Treatment-Plans-and-Interventions-for-Depression-and-Anxiety-Disorders.pdf] | badged: original source-book page not checked
+tec-role-playing-both-sides-of-the-thought: written [https://cdn.clinicaltrials.gov/large-docs/43/NCT02358343/Prot_SAP_000.pdf; https://cognitivetherapynyc.com/resources/free-cbt-worksheets/] | badged: source-book page not checked directly
+tec-safe-place-exercise: written [https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1453957/full; https://www.calm.org.uk/practices/safe-place-visualisation/] | badged: source-book page and origin not checked
+tec-sail-memory-strategy: skipped: original counseling source page unavailable and the acronym and intended memory procedure could not be identified reliably
+tec-save-the-last-word-for-me: written [https://www.theteachertoolkit.com/index.php/tool/save-the-last-word-for-me] | badged: corrupted source-book title and original page unavailable
+tec-schema-focused-emotive-behavior-therapy: skipped: original integrative therapy source unavailable and the exact named model could not be verified
+tec-school-wide-enrichment-model: written [https://gifted.uconn.edu/schoolwide-enrichment-model/about_sem/; https://gifted.media.uconn.edu/wp-content/uploads/sites/961/2024/02/The-Schoolwide-Enrichment-Model_A-Focus-on-Student-Strengths-and-Interests.pdf] | badged: listed source-book page not checked
+tec-secca-grid: skipped: original source page unavailable and the grid and acronym could not be reliably distinguished in accessible material
+tec-secretase-inhibitors: written [https://pubmed.ncbi.nlm.nih.gov/33049114/; https://pubs.rsc.org/en/content/articlepdf/2025/md/d4md00630e] | badged: original source-book page unavailable
+tec-self-control-behavior-therapy-with-medication: skipped: listed source page unavailable and the specific combined treatment protocol could not be verified
+tec-self-control-strategies: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7571594/] | badged: source-book page and intended scope not checked
+tec-self-directed-counselling: skipped: source-book page unavailable and intended meaning could not be reliably distinguished from other self-help or client-directed approaches
+tec-self-modeling: written [https://ies.ed.gov/ncee/WWC/Study/94806; https://assets.gemiini.org/marketing/documents/Evidence-downloads/Video-Self-Modeling-Intervention-in-School-Based-Settings-A-Review.pdf] | badged: source-book scope and page not checked
+tec-self-monitoring-and-recording: written [https://camh.ca/-/media/health-info-files/publications/cognitive-behvaviour-therapy-info-guide.pdf; https://www.psychologytools.com/professional/techniques/self-monitoring] | badged: source-book page not checked

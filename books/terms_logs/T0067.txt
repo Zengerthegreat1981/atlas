@@ -1,0 +1,50 @@
+dis-clitorodynia: written; source https://my.clevelandclinic.org/health/symptoms/23487-clitoris-pain-clitorodynia; Atlas source page not inspected.
+dis-closet-narcissistic-personality-disorder: written; source https://api.pageplace.de/preview/DT0400.9781134849109_A23785663/preview-9781134849109_A23785663.pdf#page=27; Atlas source page not inspected.
+dis-cluster-a-personality-disorders: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders; Atlas source page not inspected.
+dis-cluster-b-personality-disorders: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders; Atlas source page not inspected.
+dis-cluster-c-personality-disorders: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders; Atlas source page not inspected.
+dis-cnidophobia: skipped; reliable independent clinical or terminology source for the exact entry was not verified.
+dis-cocaine-addiction: written; source https://medlineplus.gov/cocaine.html; Atlas source page not inspected.
+dis-cocaine-dependence: written; source https://www.rcpsych.ac.uk/patients-and-carers/mental-illnesses-and-mental-health-problems/cocaine-dependence; Atlas source page not inspected.
+dis-cocaine-use-disorder: written; source https://medlineplus.gov/cocaine.html; Atlas source page not inspected.
+dis-coercive-sexual-sadism-disorder: written; source https://www.psychiatryai.com/wp-content/uploads/2024/05/ICD11.pdf#page=599; Atlas source page not inspected.
+dis-cogniform-disorder: written; source https://academic.oup.com/acn/article-abstract/22/5/589/2878; Atlas source page not inspected.
+dis-cognitive-disorder-not-otherwise-specified: written; source https://img3.reoveme.com/m/2ab8dabd068b16a5.pdf#page=192; Atlas source page not inspected.
+dis-coitophobia: written; source https://www.ncbi.nlm.nih.gov/medgen/548659; Atlas source page not inspected.
+dis-combat-neurosis: written; source https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/dbimages/Chap6_final2.pdf#page=24; Atlas source page not inspected.
+dis-combat-stress-reaction: written; source https://www.ptsd.va.gov/understand/what/history_ptsd.asp; Atlas source page not inspected.
+dis-combat-stress-response: written; source https://www.ptsd.va.gov/understand/what/history_ptsd.asp; Atlas source page not inspected.
+dis-commitment-phobia: written; source https://my.clevelandclinic.org/health/diseases/22570-gamophobia-fear-of-commitment; Atlas source page not inspected.
+dis-communication-disorders: written; source https://www.nidcd.nih.gov/about/nearly-1-12-children-ages-3-17-has-disorder-related-voice-speech-language-or-swallowing-text-version; Atlas source page not inspected.
+dis-compensation-neurosis: written; source https://pubmed.ncbi.nlm.nih.gov/9889693/; Atlas source page not inspected.
+dis-compensatory-narcissistic-personality-millon: written; source https://levylab.la.psu.edu/wp-content/uploads/sites/9/2022/01/Subtypesdimensionslevelsandmentalstatesinnarcissismandnarcissisticpersonalitydisorder-1.pdf#page=2; Atlas source page not inspected.
+dis-complex-ptsd: written; source https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp; Atlas source page not inspected.
+dis-complex-somatic-symptom-disorder: skipped; exact diagnostic category could not be independently verified, and somatic symptom disorder alone does not establish the intended meaning.
+dis-complicated-grief: written; source https://www.mnmed.org/application/files/3716/6913/9438/Jan-Feb-2021.pdf#page=25; Atlas source page not inspected.
+dis-compulsion-neurosis: written; source https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/visible-compulsions-ocd-and-the-politics-of-science-in-british-clinical-psychology-19481975/D431B7D6003860F9E6ABE50476BA46A4; Atlas source page not inspected.
+dis-compulsive-buying: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC10562810/pdf/; Atlas source page not inspected.
+dis-compulsive-buying-disorder: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC10562810/pdf/; Atlas source page not inspected.
+dis-compulsive-masturbation: written; source https://me.health.gov.il/en/mental-health/information-and-updates/addictions/compulsive-sexual-behavior/; Atlas source page not inspected.
+dis-compulsive-personality-disorder-historical-category: written; source https://uhra.herts.ac.uk/id/eprint/14201/1/History_and_Epidemiology_of_OCPD_002_.pdf#page=6; Atlas source page not inspected.
+dis-compulsive-sexual-behavior-disorder: written; source https://www.psychiatryai.com/wp-content/uploads/2024/05/ICD11.pdf; Atlas source page not inspected.
+dis-computer-addiction: written; source https://www.psychiatry.org/patients-families/technology-addictions-social-media-and-more/what-is-technology-addiction; Atlas source page not inspected.
+dis-concussion: written; source https://www.cdc.gov/heads-up/signs-symptoms/; Atlas source page not inspected.
+dis-conduct-dissocial-disorder: written; source https://www.psychiatryai.com/wp-content/uploads/2024/05/ICD11.pdf; Atlas source page not inspected.
+dis-conflicted-avoidant-personality-millon: written; source https://morethantherapy.org/assets/files/The-PersonalityDisordersTreatmentPlanner.pdf#page=23; Atlas source page not inspected.
+dis-confident-narcissistic-personality-millon: skipped; opened Millon scale distinguishes the normal confident style from clinical narcissistic disorder, and the exact combined category was not verified.
+dis-confused-mania: skipped; exact historical source appeared in search, but the full page could not be opened for verification.
+dis-congenital-disorders: written; source https://www.who.int/news-room/fact-sheets/detail/birth-defects; Atlas source page not inspected.
+dis-congestive-heart-failure: written; source https://medlineplus.gov/heartfailure.html; Atlas source page not inspected.
+dis-constitutional-personality-disorders: skipped; historical constitutional concepts vary and the precise intended category could not be verified.
+dis-constructional-apraxia: written; source https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia; Atlas source page not inspected.
+dis-contamination-ocd: written; source https://iocdf.org/expert-opinions/expert-opinion-contamination/; Atlas source page not inspected.
+dis-contreltophobia: skipped; exact term not verified in a reliable independently opened source; fear in the context of real risk must not be pathologized.
+dis-conversion-complications-disorder: skipped; exact diagnostic category and intended meaning could not be independently verified.
+dis-conversion-disorder: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder; Atlas source page not inspected.
+dis-conversion-hysteria: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=267; Atlas source page not inspected.
+dis-coprophobia: written; source https://biblioteca-digital.universidadcolumbia.edu.mx/acervo/CONSULTA/Galimberti_Umberto-Diccionario_De_Psicologia.pdf#page=271; Atlas source page not inspected.
+dis-cornelia-de-lange-syndrome: written; source https://medlineplus.gov/genetics/condition/cornelia-de-lange-syndrome/; Atlas source page not inspected.
+dis-cortical-blindness: written; source https://www.aoa.org/AOA/Documents/Practice%20Management/Specialties/SPV/AOA%20TBI%20%20Manual-%20VOL%201%20A%20final.pdf#page=81; Atlas source page not inspected.
+dis-cortical-deafness: written; source https://kclpure.kcl.ac.uk/ws/portalfiles/portal/80807578/Pure_word_deafness_following_MAFFEI_Firstonline23October2017_GREEN_AAM_CC_BY_NC_ND_.pdf#page=6; Atlas source page not inspected.
+dis-cortical-dementia: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8391276/demence-corticale; Atlas source page not inspected.
+dis-cotard-delusion: written; source https://www.cambridge.org/core/journals/european-psychiatry/article/cotard-syndrome-pathology-review/9724EA7A2CA2EAB52A7770F4EF468563; Atlas source page not inspected.

@@ -1,0 +1,50 @@
+tec-ignoring-base-rates: written [https://www.columbia.edu/itc/hs/medical/cognitive_biases/; https://www.rcpe.ac.uk/sites/default/files/jrcpe_48_3_osullivan.pdf] | badged: original source page not checked
+tec-imagery-rehearsal-for-nightmares: written [https://aasm.org/resources/practiceparameters/nightmaredisorder.pdf; https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Full-CPG-Edited-111624-V5-81825.pdf] | badged: original source page not checked
+tec-imaginative-modeling: skipped: source page on ADHD unavailable and the specific intended version of imaginative modeling could not be verified from opened sources
+tec-imagining-better-outcomes: skipped: original source page unavailable and the exact exercise could not be established reliably from accessible sources
+tec-imitation-training: written [https://esp.mirrormeonline.org/wp-content/uploads/2016/11/Ingersoll-2010-RCT.pdf; https://bmcpediatr.biomedcentral.com/counter/pdf/10.1186/s12887-025-05587-8.pdf] | badged: original source page not checked
+tec-insight-psychotherapy: written [https://www.apa.org/ed/precollege/topss/lessons/treatment.pdf; https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp.2018.17080847] | badged: original source page not checked
+tec-improvisation-strategy: skipped: listed archive file and its context unavailable, and the intended type of improvisation could not be reliably established
+tec-incidental-counseling: skipped: listed guidance source page unavailable and the exact intended counseling practice could not be reliably established
+tec-integrative-treatment-for-adhd: written [https://www.cdc.gov/adhd/hcp/clinical-care/; https://www.nhs.uk/conditions/adhd-adults/] | badged: original source page not checked
+tec-interpretation: written [https://cpcglobal.org/publications/Introduction%20to%20Psychotherapy.pdf; https://www.cambridge.org/core/journals/psychiatric-bulletin/article/starting-out-in-psychodynamic-psychotherapy/D7E7DC7FA4FEABB368EFFD141474352A] | badged: original source page not checked
+tec-interaction-techniques: skipped: source page unavailable and the broad term does not identify a specific counseling procedure
+tec-intimate-self-disclosure: skipped: source page unavailable and the intended technique and therapeutic context could not be reliably established
+tec-iyengar-yoga: written [https://www.iyengaryoga.co.in/use-of-props.html; https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety] | badged: original source page not checked
+tec-judgmental-thoughts-tracking-sheet: written [https://www.guilford.com/add/linehan7_old/lin-p-1.pdf?t=1; https://www.guilford.com/add/linehan7_old/lin-p-1teaching.pdf?t=1] | badged: original source page not checked
+tec-kwl-strategy: written [https://www.qcaa.qld.edu.au/downloads/aciq/general-resources/ac_gc_lit_texts_kwl.pdf; https://asc.tamu.edu/tutoring/kwl.html] | badged: original source page not checked
+tec-learning-logs-and-journals: written [https://teaching.uoregon.edu/sites/default/files/2022-02/metacognitive-teaching-and-learning-activities.pdf; https://www.niu.edu/citl/resources/guides/instructional-guide/reflective-journals-and-learning-logs.shtml] | badged: original source page not checked
+tec-latent-structure-scaling: skipped: source page unavailable and the intended scaling method could not be distinguished reliably among latent-structure approaches
+tec-leap-program: skipped: source page unavailable and several unrelated LEAP programs prevent reliable identification of the intended intervention
+tec-lecithin: written [https://www.cochrane.org/evidence/CD001015_doubtful-effect-lecithin-treatment-dementia; https://www.alzdiscovery.org/cognitive-vitality/ratings/phosphatidylcholine] | badged: original source page not checked
+tec-levothyroxine: written [https://medlineplus.gov/druginfo/meds/a682461.html; https://www.nhs.uk/medicines/levothyroxine/] | badged: original source page not checked
+tec-let-it-out-list: skipped: listed workbook page unavailable and the named list's specific content and purpose could not be verified
+tec-liberating-psychotherapy: skipped: source dictionary page unavailable and the intended therapy cannot be reliably distinguished from multiple uses of liberation-oriented psychotherapy
+tec-limited-search: skipped: original CBT source page unavailable and the specific intended procedure or cognitive bias could not be reliably determined
+tec-live-modeling: written [https://www.nationalautismcenter.org/wp-content/uploads/2015/04/NSP2.pdf; https://asatonline.org/for-parents/learn-more-about-specific-treatments/applied-behavior-analysis-aba/aba-techniques/treatment-summary-of-modeling/] | badged: original source page not checked
+tec-lives-listen-enquire-validate-enhance-safety-support: written [https://www.who.int/news-room/commentaries/detail/health-workers-listening-when-women-need-it-most; https://iris.who.int/bitstream/handle/10665/366517/9789240064638-eng.pdf] | badged: original source page not checked
+tec-linking-unrelated-events-and-seeing-patterns-that-are-not-there: skipped: source page unavailable and exact intended CBT exercise or reasoning pattern could not be reliably identified
+tec-lobectomy: skipped: psychiatric dictionary page unavailable and organ and intended historical or clinical context cannot be reliably determined
+tec-logochart: skipped: logotherapy source page unavailable and the specific named chart could not be verified from sufficient accessible sources
+tec-logotherapeutic-dream-analysis: skipped: logotherapy source page unavailable and the specific approach to dream analysis could not be established reliably
+tec-look-say-method: skipped: source page unavailable and the intended reading or study method cannot be distinguished reliably from several uses of the term
+tec-look-snap-connect: skipped: source memory-book page unavailable and the specific named procedure could not be verified from sufficient accessible sources
+tec-magic-mushrooms: written [https://www.nccih.nih.gov/health/psilocybin-for-mental-health-and-addiction-what-you-need-to-know; https://www.canada.ca/en/health-canada/services/substance-use/controlled-illegal-drugs/magic-mushrooms.html] | badged: original source page not checked
+tec-makaton-sign-language: written [https://makaton.org/TMC/TMC/About_Makaton/What_is_Makaton.aspx; https://leedscommunityhealthcare.nhs.uk/our-services-a-z/child-speech-and-language-therapy/speech-and-language-therapy-toolkit/early-communication/] | badged: original source page not checked
+tec-massed-exposure: written [https://www.ptsd.va.gov/publications/rq_docs/V35N3.pdf; https://www.ptsd.va.gov/professional/articles/article-pdf/id1614713.pdf] | badged: original source page not checked
+tec-looking-at-how-others-cope: skipped: original CBT source page unavailable and the specific intended method could not be reliably verified
+tec-looking-down-from-the-balcony: skipped: original CBT source page unavailable and the precise metaphor-based exercise could not be reliably verified
+tec-looking-for-variations-in-a-specific-belief: skipped: original CBT source page unavailable and the specific exercise could not be reliably established
+tec-magic-shop-technique: skipped: source page unavailable and intended variant and procedural details could not be reliably established
+tec-making-definitions-clear-and-fair: skipped: original CBT source page unavailable and specific intended exercise could not be reliably established
+tec-mantle-of-the-expert: written [https://mantleoftheexpert.co.nz/about-mantle-of-the-expert/; https://mantleoftheexpert.co.nz/wp-content/uploads/2013/07/MOTE-Chapter-3_Aitken_Pages-from-Connecting-Curriculum-Fraser-v3-220213-1.pdf] | badged: original source page not checked
+tec-metacognitive-strategies: written [https://d10a08pz293654.cloudfront.net/production/documents/Central-files-No-not-delete/EEF-guidance-report-Metacognition-and-self-regulated-learning.pdf; https://learning.uiowa.edu/sites/learning.uiowa.edu/files/2026-03/Metacognition-Made-Easy.pdf] | badged: original source page not checked
+tec-method-of-keywords: written [https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_224.pdf; https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/3/112775/files/2019/11/DeGroot-VanHell-2005.pdf] | badged: original source page not checked
+tec-medication-therapy: skipped: group therapy source page unavailable and the broad term does not identify the intended medication, condition or group-treatment context
+tec-method-of-common-denominators: skipped: logotherapy source page unavailable and the specific named exercise could not be reliably verified
+tec-methylpentynol-oblivon: skipped: source archive unavailable and the historical drug identity, intended context and reliable evidence could not be sufficiently verified
+tec-mindfulness-based-eating-awareness-training: written [https://www.mb-eat.com/wp-content/uploads/2018/08/kristeller-wolever-sheets-bed-in-mindfulness-2013.pdf; https://www.awaremeditationapp.com/assets/kristeller---wolever---bed---mb-eat---conceptual-paper.pdf] | badged: original source page not checked
+tec-mindfulness-of-current-thoughts: written [https://www.guilford.com/add/linehan6_old/lin-c-4.pdf?t=1; https://www.guilford.com/add/linehan7_old/lin-p-4teaching.pdf?t=1] | badged: original source page not checked
+tec-mirror-box: written [https://www.healthquality.va.gov/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf; https://healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/ULA/VADoDULACPG_Final_508.pdf] | badged: original source page not checked
+tec-mindfulness-tracking-sheet: skipped: original page unavailable and English mindfulness-tracking title could not be reliably reconciled with the Arabic mental-gratification wording
+tec-mnemonic-techniques: written [https://www.cmu.edu/student-success/other-resources/need-advice/identify-problem/trouble-remembering.html; https://iris.peabody.vanderbilt.edu/activity/mnemonic-strategies-keyword-method/] | badged: original source page not checked

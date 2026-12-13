@@ -1,0 +1,50 @@
+tec-self-recording: written [https://www.psicopolis.com/psicopedia/boxpdf/conbehter.pdf; https://camh.ca/-/media/health-info-files/publications/cognitive-behvaviour-therapy-info-guide.pdf] | badged: source-book page not checked
+tec-self-talk-skills: written [https://weiszlab.fas.harvard.edu/sites/g/files/omnuum9551/files/jweisz/files/weisz_hawley_jenson_2004_ch_adol_psychia_clinics_of_na.pdf; https://pubmed.ncbi.nlm.nih.gov/21440852/] | badged: source-book page and exact protocol not checked
+tec-self-transcendent-questions: written [https://ignaciodarnaude.es/wp-content/uploads/2025/08/FranklLogotherapyprism-of-meaning.pdf] | badged: original source page and direct outcome evidence unverified
+tec-setting-a-zero-point-for-evaluation: skipped: source-book page unavailable; accessible summary does not establish the original procedure sufficiently
+tec-shadow-integration: written [https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001380539; https://www.machipedia.org/modalities/shadow-work] | badged: source-book page and named protocol outcomes unverified
+tec-silent-auxiliary-ego: written [https://www.academia.edu/15377512/Acting_in_Practical_Applications_of_Psychodramatic_Methods] | badged: listed page and technique-specific outcomes unverified
+tec-simulated-exposure-to-feared-situations: written [https://www.philabta.org/EBP/12902299; https://i-cbt.org.ua/wp-content/uploads/2017/12/Robert-L.-Leahy-Stephen-J.-F.-Holland-Lata-K.-McGinn-Treatment-Plans-and-Interventions-for-Depression-and-Anxiety-Disorders.pdf] | badged: original source-book page not checked
+tec-soap-method: written [https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/soap-case-notes-guide.pdf; https://www.naswoh.org/resource/resmgr/Private_Practice/Clinical_Documentation_NASW_.pdf] | badged: listed source page not checked
+tec-social-group-work: written [https://www.iaswg.org/standards; https://socialwelfare.library.vcu.edu/social-work/social-group-work/] | badged: listed source page and intended scope unverified
+tec-social-learning-procedures: skipped: original source page unavailable; social-learning procedures cover multiple techniques and the intended procedure could not be identified
+tec-social-support-group-sessions: written [https://library.samhsa.gov/sites/default/files/sma13-4152.pdf] | badged: specific Atlas source page not checked
+tec-social-treatment: skipped: listed source page unavailable and the broad term has multiple distinct social-work and group-treatment meanings
+tec-socratic-questioning-and-guided-discovery: written [https://www.cambridge.org/core/journals/the-cognitive-behaviour-therapist/article/it-was-like-the-unicorn-of-the-therapeutic-world-cbt-trainee-experiences-of-acquiring-skills-in-guided-discovery/F72CB32059E4A8F5677C285923F9A9FE; https://www.padesky.com/wp-content/uploads/2015/02/Unresolved-Issues-Socratic-Questioning_authors_version.pdf] | badged: source-book page not checked
+tec-sophrology: written [https://www.inserm.fr/rapport/evaluation-de-lefficacite-et-de-la-securite-de-la-sophrologie-2020/] | badged: original source page not checked; evidence summary dated 2020
+tec-sorting-cards: skipped: source title corrupted; card sorting refers to multiple educational and assessment activities and the intended procedure cannot be identified
+tec-spaced-exposure: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC11770545/] | badged: original source-book page not checked and optimal scheduling uncertain
+tec-staged-sociodrama: skipped: source-book page unavailable and the intended staged form could not be distinguished from sociodrama generally
+tec-stepping-out-music-group: skipped: original music therapy source page unavailable and the named group could not be verified
+tec-story-telling-strategy: skipped: source-book page unavailable; educational and counseling storytelling procedures cannot be distinguished from the listing
+tec-strategic-silence: skipped: original counseling source unavailable and the specific intended use of silence could not be reliably established; later source for reassessment: https://education.utsa.edu/_documents/counseling/student-resources/cmhc-handbook.pdf (intentional silence, p. 48)
+tec-structural-psychotherapy: skipped: original depression source unavailable and the specific meaning of structural psychotherapy could not be identified reliably
+tec-stylistic-strategies: written [https://pcsp.nationalregister.org/index.php/pcsp/article/download/2102/version/2052/3502/9131; https://www.guilford.com/excerpts/safer.pdf] | badged: source-book page not checked
+tec-subshock-therapy: skipped: source dictionary page unavailable and subshock has been used for different historical interventions; the intended one is not established
+tec-substitution-technique: skipped: source page unavailable and several different techniques use this name; intended counseling method is unclear
+tec-suggestion-controlled-relaxation: skipped: original source page unavailable and the exact procedure could not be verified
+tec-summarization: written [https://socialsci.libretexts.org/Bookshelves/Counseling_and_Guidance/Addictions_Counseling_Essentials_(Polites_Sewick_Florin_and_Trytek)/02:_Unit_Two-_Core_Skills/2.05:_Individual_and_Group_Counseling_Skills; https://education.utsa.edu/_documents/counseling/student-resources/cmhc-handbook.pdf] | badged: source-book page and intended scope not checked
+tec-summarization-pyramids: written [https://old.collierschools.com/cms/lib/FL01903251/Centricity/Domain/220/Literacy%20Tips/Summarization%20Pyramids.pdf] | badged: corrupted source-book title and original page unavailable
+tec-superficial-therapy: skipped: original child counseling source page unavailable and the intended method could not be identified reliably
+tec-support-understanding-techniques: skipped: source page unavailable and the listed phrase does not uniquely identify the intended clinical procedures
+tec-supportive-communication: written [https://www.redcross.org.au/globalassets/cms/emergency-services/cald-resilience/english/introduction_to_psychosocial_support_a4_eng.pdf; https://www.who.int/news-room/feature-stories/detail/scicom-compilation-psychosocial] | badged: listed source page not checked
+tec-survey-question-read-recite-review: written [https://success.unl.edu/resources/sq3r-handout/] | badged: corrupted source-book title and original page unavailable
+tec-suzuki-method: skipped: original counseling source unavailable and the intended Suzuki method could not be distinguished from music education and other uses
+tec-symbolic-modeling: written [https://dictionary.apa.org/participant-modeling; https://files.eric.ed.gov/fulltext/ED059624.pdf] | badged: source-book page and intended meaning not checked
+tec-sympathomimetics: written [https://pubmed.ncbi.nlm.nih.gov/38177400/; https://pubmed.ncbi.nlm.nih.gov/34053702/] | badged: source-book page not checked and overview is non-exhaustive
+tec-synectics: written [https://files.eric.ed.gov/fulltext/ED061140.pdf] | badged: dictionary source page and intervention effectiveness not verified
+tec-t-chart: written [https://www.readwritethink.org/classroom-resources/printouts/chart; https://learn.k20center.ou.edu/strategy/86] | badged: corrupted source-book title and original page unavailable
+tec-taking-it-all-away: skipped: source-book page unavailable and the exact cognitive therapy exercise could not be verified
+tec-taking-off-the-mask: skipped: source-book page unavailable; several different therapeutic uses of the metaphor could not be reconciled
+tec-taking-yourself-out-of-it-disappear: skipped: source-book page unavailable and the exact cognitive technique could not be reliably identified
+tec-talking-out: skipped: original psychology dictionary page unavailable and the meaning could not be distinguished from several uses of verbal expression
+tec-talking-therapies: written [https://www.nhs.uk/tests-and-treatments/talking-therapies/; https://www.mentalhealth.org.uk/explore-mental-health/a-z-topics/talking-therapies] | badged: original source-book page not checked
+tec-taxometric-methods: written [https://pubmed.ncbi.nlm.nih.gov/22251269/] | badged: source-book page not checked
+tec-technique-of-feedback: skipped: original interviewing source page unavailable and the intended direction and form of feedback are not clear
+tec-technique-of-interpretation: written [https://psychology.iresearchnet.com/counseling-psychology/counseling-therapy/therapist-interpretation/; https://education.utsa.edu/_documents/counseling/student-resources/cmhc-handbook.pdf] | badged: source-book page not checked
+tec-testing-negative-predictions: written [https://www.cci.health.wa.gov.au/Training/Demonstration-Videos; https://i-cbt.org.ua/wp-content/uploads/2020/07/The-Oxford-guide-to-behavioural-experiments-in-cognitive-therapy.pdf] | badged: listed source-book page not checked
+tec-the-thought-clown: written [https://cognitivetherapynyc.com/wp-content/uploads/2026/07/AICT-Worksheet-7.7-The-Thought-Clown.pdf] | badged: original edition page not checked and independent effectiveness not established
+tec-think-pair-share: written [https://bokcenter.harvard.edu/think-pair-share; https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/group-work-classroom-types-small-groups] | badged: corrupted source-book title and original page unavailable
+tec-thought-balloon: written [https://cognitivetherapynyc.com/wp-content/uploads/2026/07/AICT-Worksheet-7.3-Thought-Balloon.pdf] | badged: original edition page and independent effectiveness not checked
+tec-time-limited-group-therapy: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC9543503/pdf/] | badged: source-book page not checked; example is one group-analytic approach
+tec-time-machine-others: skipped: original source page unavailable and the exact other-focused version of the time-machine exercise could not be verified

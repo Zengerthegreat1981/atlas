@@ -1,0 +1,50 @@
+dis-expectation-neurosis: written; source https://pdfs.semanticscholar.org/2cef/c99a563f6de03ad66d578060c6807b09efd6.pdf#page=29; Atlas source page not inspected.
+dis-explosive-personality: written; source https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=309; Atlas source page not inspected.
+dis-exotic-psychosis: skipped; Exact standalone term could not be verified; the review discusses historical exotic syndromes but does not establish an exact diagnosis. Source: https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/culturebound-syndromes-the-story-of-dhat-syndrome/7D005EAC8CC6F21EC09C74D9D60C0812
+dis-explosive-asthenic-personality-disorder-historical-category: skipped; No reliable evidence found for this combined historical category; sources treat explosive and asthenic personalities as separate categories. Source: https://historical_psychiatry.en-academic.com/204/Personality_Disorders
+dis-expressive-language-disorder: written; source https://medlineplus.gov/ency/article/001545.htm; Atlas source page not inspected.
+dis-externalizing-disorders: written; source https://developmental-psychopathology.lab.uiowa.edu/sites/developmental-psychopathology.lab.uiowa.edu/files/2024-01/Petersen%2C%202024%2C%20Scanlan%20Center%20Practice%20Briefs.pdf#page=1; Atlas source page not inspected.
+dis-factitious-disorder-imposed-on-another: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/factitious-disorder-imposed-on-another; Atlas source page not inspected.
+dis-factitious-disorder-by-proxy: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/factitious-disorder-imposed-on-another; Atlas source page not inspected.
+dis-extensive-personality-disorder: skipped; exact term could not be verified in reliable clinical or historical sources; meaning and intended category are unclear.
+dis-fahrs-disease: written; source https://www.ncbi.nlm.nih.gov/sites/books/NBK1421/; Atlas source page not inspected.
+dis-fainting-and-panic-disorder: written; source https://www.aafp.org/afp/2023/1100/syncope; Atlas source page not inspected.
+dis-fear-of-flying: written; source https://www.nhs.uk/mental-health/conditions/phobias/; Atlas source page not inspected.
+dis-false-dementia: written; source https://www.cambridge.org/core/journals/bjpsych-advances/article/functional-cognitive-disorders-identification-and-management/C439CDBA1850E6D1AF8962509D409223; Atlas source page not inspected.
+dis-feeding-disorders-in-children: written; source https://www.feedingmatters.org/wp-content/uploads/2020/09/2019-01-JPGN-PFD-Consensus-Definition-and-Framework.pdf#page=1; Atlas source page not inspected.
+dis-feeding-disorder-of-infancy-or-early-childhood: written; source https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F95; Atlas source page not inspected.
+dis-fanatic-paranoid-personality-millon: written; source https://www.researchgate.net/publication/318236128_Paranoid_Personality_Disorder; Atlas source page not inspected.
+dis-febriphobia: written; source https://purercm.ae/coding-references/dorlands-illustrated-medical-dictionary/; Atlas source page not inspected.
+dis-feigned-mental-disorder: written; source https://www.cambridge.org/core/journals/bjpsych-advances/article/malingering-mental-disorders-clinical-assessment/8AACFE2F200E95F161B77CB9FF90F9C5; Atlas source page not inspected.
+dis-felinophobia: written; source https://my.clevelandclinic.org/health/diseases/22083-ailurophobia-fear-of-cats; Atlas source page not inspected.
+dis-female-dyspareunia: written; source https://www.mayoclinic.org/diseases-conditions/painful-intercourse/diagnosis-treatment/drc-20375973; Atlas source page not inspected.
+dis-female-hypoactive-sexual-desire-disorder: written; source https://dha.mil/Offices-and-Programs/Womens-Health/Womens-Hormone-Health/Hypoactive-Sexual-Desire-Disorder; Atlas source page not inspected.
+dis-feminophobia: written; source https://device.report/m/1871e0d8739ea8670b9aaf4b3f5336d0dcec935770d29e66d81bcc39c1084d6e.pdf#page=1472; Atlas source page not inspected.
+dis-fetal-alcohol-spectrum-disorders: written; source https://www.cdc.gov/fasd/about/index.html; Atlas source page not inspected.
+dis-fetal-alcohol-syndrome: written; source https://medlineplus.gov/ency/article/000911.htm; Atlas source page not inspected.
+dis-fetishism: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/paraphilias-and-paraphilic-disorders/fetishistic-disorder; Atlas source page not inspected.
+dis-fetishistic-transvestism: written; source https://icd.who.int/browse10/2016/en/GetConcept?ConceptId=F61; Atlas source page not inspected.
+dis-fibromyalgia: written; source https://www.niams.nih.gov/health-topics/fibromyalgia/diagnosis-treatment-and-steps-to-take; Atlas source page not inspected.
+dis-finger-agnosia: written; source https://teikyo-neurol.com/wp-content/uploads/2025/07/Gerstmann_ZGesNeurolPsychiat_1927_Eng.pdf#page=1; Atlas source page not inspected.
+dis-floppy-infant-syndrome: written; source https://medlineplus.gov/ency/article/003298.htm; Atlas source page not inspected.
+dis-fluency-disorder: written; source https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/; Atlas source page not inspected.
+dis-fixation-phobia: skipped; no reliable exact definition found; gaze avoidance in social anxiety does not establish the intended term.
+dis-folie-maniaco-melancolique: written; source https://sifp.psico.edu.uy/sites/default/files/trabajos_finales/archivos/tfg-hacia_una_elucidacion_del_tlp-_melania_presa.pdf#page=13; Atlas source page not inspected.
+dis-folie-raisonnante: written; source https://journals.sagepub.com/doi/pdf/10.1177/070674376601100413#page=1; Atlas source page not inspected.
+dis-food-avoidance-emotional-disorder: written; source https://www.infodrog.ch/files/content/refbases/DSM-5_Diagnostic-and-statistical-manual-of-mental-disorders.pdf#page=380; Atlas source page not inspected.
+dis-forme-fruste-of-bipolar-disorder: written; source https://www.mja.com.au/journal/2010/193/4/comorbidities-bipolar-disorder-models-and-management; Atlas source page not inspected.
+dis-formicophilia: written; source https://www.pa.gov/content/dam/copapwp-pagov/en/soab/documents/aboutsoab/resourcesandstatistics/sex-offender-containment-model/documents/pa%20sex%20offender%20containment%20model.pdf#page=191; Atlas source page not inspected.
+dis-francophobia: written; source https://www.larousse.fr/dictionnaires/francais-anglais/francophobie/35033; Atlas source page not inspected.
+dis-fregoli-delusion: written; source https://onlinelibrary.wiley.com/doi/full/10.1111/tops.12108; Atlas source page not inspected.
+dis-frigidity: written; source https://www.ncbi.nlm.nih.gov/sites/books/NBK329/?report=classic; Atlas source page not inspected.
+dis-frigophobia: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/grnbook.pdf#page=219; Atlas source page not inspected.
+dis-frontal-lobe-epilepsy: written; source https://www.mayoclinic.org/diseases-conditions/frontal-lobe-seizures/symptoms-causes/syc-20353958; Atlas source page not inspected.
+dis-frontotemporal-dementia: written; source https://www.nhs.uk/conditions/frontotemporal-dementia/; Atlas source page not inspected.
+dis-frontotemporal-lobar-degeneration: written; source https://www.govinfo.gov/content/pkg/GOVPUB-HE20-PURL-gpo92259/pdf/GOVPUB-HE20-PURL-gpo92259.pdf#page=7; Atlas source page not inspected.
+dis-frontotemporal-neurocognitive-disorder: written; source https://psy.fi/wp-content/uploads/2024/07/DSM5.pdf#page=648; Atlas source page not inspected.
+dis-frotteurism: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/paraphilias-and-paraphilic-disorders/frotteuristic-disorder; Atlas source page not inspected.
+dis-functional-amnesia: written; source https://www.cns.nyu.edu/~wendy/class/2006sp/reading13/Kritchevsky_et_2004.pdf#page=1; Atlas source page not inspected.
+dis-functional-disorder: written; source https://jnnp.bmj.com/content/jnnp/83/3/248.full.pdf#page=1; Atlas source page not inspected.
+dis-functional-enuresis: written; source https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F95; Atlas source page not inspected.
+dis-functional-neurological-symptom-disorder-with-attacks-or-seizures: written; source https://aanfiles.blob.core.windows.net/guidelines/2cceae40-edcf-484d-9054-bbdf76206bca/25_FunctionalSeizure-ClinGL_v03b.pdf#page=2; Atlas source page not inspected.
+dis-functional-psychosis: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC7338913/pdf/#page=3; Atlas source page not inspected.

@@ -1,0 +1,50 @@
+dis-coulrophobia: written; source https://my.clevelandclinic.org/health/diseases/21835-coulrophobia-fear-of-clowns; Atlas source page not inspected.
+dis-counterphobia: written; source https://smhp.psych.ucla.edu/pdfdocs/mhsbhc/glossary.pdf#page=6; Atlas source page not inspected.
+dis-counterphobic-personality-disorder: written; source https://yusufbayalan.com/wp-content/uploads/2025/04/PSYCHOANALYTIC-TERMS-AND-CONCEPTS.pdf#page=47; Atlas source page not inspected.
+dis-counterdependent-personality-disorder: skipped; exact disorder category and its intended meaning could not be independently verified.
+dis-courtship-disorders: written; source https://uppolice.gov.in/writereaddata/uploaded-content/Web_Page/18_11_2013_16_48_45_HB_Sexual_disorder.pdf#page=531; Atlas source page not inspected.
+dis-cretinism: written; source https://medlineplus.gov/ency/article/001193.htm; Atlas source page not inspected.
+dis-creutzfeldt-jakob-disease: written; source https://www.cdc.gov/creutzfeldt-jakob/hcp/clinical-overview/; Atlas source page not inspected.
+dis-criminophobia: skipped; exact term could not be verified in a reliable independently opened clinical or terminology source.
+dis-cruelty-to-animals: written; source https://cquin.icap.columbia.edu/wp-content/uploads/2023/06/WHO-mhGAP-Guide.pdf#page=84; Atlas source page not inspected.
+dis-cryptococcosis: written; source https://www.cdc.gov/cryptococcosis/hcp/clinical-overview/index.html; Atlas source page not inspected.
+dis-crystallophobia: written; source https://emed.library.gov.ua/wp-content/uploads/tainacan-items/50160/166265/Medychnyy-latynsko-ukrainskyy-slovnyk.pdf#page=69; Atlas source page not inspected.
+dis-cumulative-trauma-disorder: written; source https://stacks.cdc.gov/view/cdc/195766/cdc_195766_DS1.pdf#page=17; Atlas source page not inspected.
+dis-cushings-disease: written; source https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome; Atlas source page not inspected.
+dis-cyber-relationship-addiction: written; source https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00842/full; Atlas source page not inspected.
+dis-cyberphobia: written; source https://my.clevelandclinic.org/health/diseases/22543-cyberphobia-fear-of-computers; Atlas source page not inspected.
+dis-cycloid-psychosis: written; source https://www.cambridge.org/core/journals/european-psychiatry/article/cycloid-psychosis-from-kleist-until-our-days/DDBFF74AF21BF679EDD6610B71841643; Atlas source page not inspected.
+dis-cyclophobia: skipped; reliable government terminology record appeared in search but could not be opened; exact meaning remains unverified.
+dis-cyclothymia-wolberg: skipped; Wolberg-specific use could not be independently verified.
+dis-cyclothymic-personality-disorder: written; source https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-cymophobia: written; source https://smv.org/learn/blog/ocean-depths-and-shark-tales-diving-fear/; Atlas source page not inspected.
+dis-cyprianophobia: skipped; exact term and intended fear could not be verified in a reliable independently opened source.
+dis-cypridophobia: skipped; sources use conflicting meanings and the exact intended meaning could not be established from an independently opened reliable source.
+dis-cynophobia: written; source https://my.clevelandclinic.org/health/diseases/22082-cynophobia-fear-of-dogs; Atlas source page not inspected.
+dis-cysticercosis: written; source https://www.cdc.gov/cysticercosis/hcp/clinical-overview/index.html; Atlas source page not inspected.
+dis-dacrystic-seizures: written; source https://www.epilepsy.com/what-is-epilepsy/seizure-types/gelastic-and-dacrystic-seizures; Atlas source page not inspected.
+dis-daltonism: written; source https://vision.psychol.cam.ac.uk/jdmollon/papers/DaltonsEye.pdf#page=1; Atlas source page not inspected.
+dis-damp-syndrome: written; source https://adc.bmj.com/content/archdischild/88/10/904.full.pdf#page=1; Atlas source page not inspected.
+dis-dancing-mania: written; source https://www.thelancet.com/article/S014067360960386X/pdf; Atlas source page not inspected.
+dis-dangerous-and-severe-personality-disorder: written; source https://www.york.ac.uk/research/themes/dspd/; Atlas source page not inspected.
+dis-de-clerambault-delusion: written; source https://www.tijdschriftvoorpsychiatrie.nl/en/artikelen/article/50-1694_Het-syndroom-van-De-Clerambault-Een-gevalsbeschrijving-en-literatuuronderzoek-naar-het-onderscheid-tussen-primaire-en-secundaire-erotomanie; Atlas source page not inspected.
+dis-deafness: written; source https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss; Atlas source page not inspected.
+dis-deafness-and-hearing-loss: written; source https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss; Atlas source page not inspected.
+dis-death-phobia: written; source https://my.clevelandclinic.org/health/diseases/22830-thanatophobia-fear-of-death; Atlas source page not inspected.
+dis-deep-vein-thrombosis-dvt: written; source https://www.cdc.gov/blood-clots/about/; Atlas source page not inspected.
+dis-deipnophobia: written; source https://www.jstage.jst.go.jp/article/jjbct/advpub/0/advpub_25-005/_pdf; Atlas source page not inspected.
+dis-delayed-onset-post-traumatic-stress-disorder: written; source https://ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp; Atlas source page not inspected.
+dis-defecalgesiophobia: skipped; exact spelling and intended meaning could not be independently verified in a reliable opened source.
+dis-deep-dyslexia: written; source https://pubmed.ncbi.nlm.nih.gov/14607140/; Atlas source page not inspected.
+dis-delayed-sleep-wake-phase-disorder: written; source https://aasm.org/wp-content/uploads/2022/05/ICSD-3-TR-CRSWD-Draft.pdf; Atlas source page not inspected.
+dis-delire-chronique: written; source https://collegedepsychiatrie.com/garrabe-jean-le-delire-une-approche-historique/; Atlas source page not inspected.
+dis-delusional-psychosis: written; source https://pubmed.ncbi.nlm.nih.gov/39113445/; Atlas source page not inspected.
+dis-delusions: written; source https://www.merckmanuals.com/home/mental-health-disorders/overview-of-mental-health-care/personality-and-behavior-changes; Atlas source page not inspected.
+dis-delusional-mania: skipped; exact historical term could not be verified in an independently opened reliable source; delirious mania is not assumed equivalent.
+dis-dementia: written; source https://www.who.int/news-room/fact-sheets/detail/dementia; Atlas source page not inspected.
+dis-dementia-in-alzheimers-disease: written; source https://medlineplus.gov/ency/article/000760.htm; Atlas source page not inspected.
+dis-dementia-in-creutzfeldt-jakob-disease: written; source https://www.cdc.gov/creutzfeldt-jakob/hcp/clinical-overview/; Atlas source page not inspected.
+dis-dementia-in-huntingtons-disease: written; source https://medlineplus.gov/genetics/condition/huntingtons-disease/; Atlas source page not inspected.
+dis-dementia-in-parkinsons-disease: written; source https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/dementia; Atlas source page not inspected.
+dis-dementia-in-picks-disease: written; source https://medlineplus.gov/ency/article/000744.htm; Atlas source page not inspected.
+dis-dementia-of-the-alzheimer-s-type: written; source https://medlineplus.gov/ency/article/000760.htm; Atlas source page not inspected.
