@@ -1,0 +1,50 @@
+dis-maries-disease: written; source https://www.cms.gov/files/document/2016-code-tables-and-index-icd-10-cm-index-diseases-and-injuries.pdf; Atlas source page not inspected.
+dis-masked-depression: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC5914271/; Atlas source page not inspected.
+dis-masked-epilepsy: written; source https://jamanetwork.com/journals/archneurpsyc/article-abstract/652401; Atlas source page not inspected.
+dis-masochistic-personality-disorder: written; source https://jdc.jefferson.edu/jeffjpsychiatry/vol4/iss2/4/; Atlas source page not inspected.
+dis-mastigophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-mathematics-disorder: written; source https://www.medlineplus.gov/ency/article/001534.htm; Atlas source page not inspected.
+dis-mechanophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-medomalacophobia: skipped; insufficient reliable evidence for this exact rare term and intended meaning beyond unreferenced lists; Atlas source page not inspected.
+dis-medorthophobia: skipped; insufficient reliable evidence for this exact rare term and intended meaning beyond unreferenced lists; Atlas source page not inspected.
+dis-megalomania: written; source https://www.ncbi.nlm.nih.gov/medgen/535476; Atlas source page not inspected.
+dis-megalophobia: written; source https://my.clevelandclinic.org/health/diseases/21742-megalophobia; Atlas source page not inspected.
+dis-melissophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-melophobia: skipped; insufficient reliable evidence for the intended clinical meaning beyond unreferenced phobia lists; Atlas source page not inspected.
+dis-memory-disorder: written; source https://www.medlineplus.gov/ency/article/003257.htm; Atlas source page not inspected.
+dis-meningitis: written; source https://www.who.int/news-room/fact-sheets/detail/meningitis; Atlas source page not inspected.
+dis-meningitophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-menopausal-depression: written; source https://www.nhs.uk/conditions/menopause-and-perimenopause/treatment/; Atlas source page not inspected.
+dis-menophobia: skipped; insufficient directly verifiable clinical context for the exact rare term; Atlas source page not inspected.
+dis-mental-deficiency: written; source https://www.rcpsych.ac.uk/docs/default-source/members/faculties/intellectual-disability/id-assessment-guidance.pdf; Atlas source page not inspected.
+dis-mental-retardation: written; source https://www.rcpsych.ac.uk/docs/default-source/members/faculties/intellectual-disability/id-assessment-guidance.pdf; Atlas source page not inspected.
+dis-mercury-toxicity: written; source https://www.who.int/news-room/fact-sheets/detail/mercury-and-health; Atlas source page not inspected.
+dis-merinthophobia: skipped; no sufficiently reliable clinical source for this exact rare term located; Atlas source page not inspected.
+dis-metathesiophobia: skipped; no sufficiently reliable clinical source for this exact rare term located; Atlas source page not inspected.
+dis-metachromatic-leukodystrophy: written; source https://medlineplus.gov/genetics/condition/metachromatic-leukodystrophy/; Atlas source page not inspected.
+dis-methyphobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond phobia lists; Atlas source page not inspected.
+dis-micropsychosis: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-mild-cognitive-impairment-mci: written; source https://medlineplus.gov/mildcognitiveimpairment.html; Atlas source page not inspected.
+dis-mild-depression: written; source https://www.who.int/news-room/fact-sheets/detail/depression; Atlas source page not inspected.
+dis-mild-mental-retardation: written; source https://www.rcpsych.ac.uk/docs/default-source/members/faculties/intellectual-disability/id-assessment-guidance.pdf; Atlas source page not inspected.
+dis-minimal-brain-dysfunction: written; source https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/attentiondeficit-hyperactivity-disorder-in-adults-validity-unknown1/7E7ED733F0E7C6854AC95CB6755CB3EB; Atlas source page not inspected.
+dis-minor-depression: written; source https://www.ahrq.gov/downloads/pub/prevent/pdfser/depser.pdf; Atlas source page not inspected.
+dis-minor-depressive-disorder: written; source https://www.ahrq.gov/downloads/pub/prevent/pdfser/depser.pdf; Atlas source page not inspected.
+dis-mirror-agnosia: written; source https://www.allpsych.uni-giessen.de/neuroact/literatur/Binkofski.MirrorAgnosia.pdf; Atlas source page not inspected.
+dis-misophobia: written; source https://dictionary.cambridge.org/us/dictionary/english/mysophobia; Atlas source page not inspected.
+dis-mitral-valve-prolapse: written; source https://www.medlineplus.gov/mitralvalveprolapse.html; Atlas source page not inspected.
+dis-mixed-anxiety-depression-disorder: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-mixed-depressive-and-anxiety-disorder: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-mixed-receptive-expressive-language-disorder: written; source https://medlineplus.gov/ency/article/001545.htm; Atlas source page not inspected.
+dis-mnemophobia: skipped; insufficient reliable clinical evidence for this exact rare term; Atlas source page not inspected.
+dis-moderate-depression: written; source https://www.who.int/news-room/fact-sheets/detail/depression; Atlas source page not inspected.
+dis-monomania: written; source https://era.ed.ac.uk/bitstream/handle/1842/11685/Merkin2014.pdf?sequence=2; Atlas source page not inspected.
+dis-monopathophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-monopediomania: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-monophobia: written; source https://my.clevelandclinic.org/health/diseases/22578-autophobia-monophobia-fear-of-being-alone; Atlas source page not inspected.
+dis-monosymptomatic-hypochondriacal-psychosis: written; source https://journals.sagepub.com/doi/pdf/10.1177/0035915777070S1008; Atlas source page not inspected.
+dis-monosymptomatic-hypochondriasis: written; source https://journals.sagepub.com/doi/pdf/10.1177/0035915777070S1008; Atlas source page not inspected.
+dis-mood-affective-disorder-mad: written; source https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=F30-F39; Atlas source page not inspected.
+dis-mood-disorder-due-to-general-medical-condition: written; source https://www.psychiatry.org/getmedia/e631c985-ee68-4be3-9941-0eb3b5b4d75d/APA-DSM5TR-DepressiveDisorderduetoAnotherMedicalCondition.pdf; Atlas source page not inspected.
+dis-moral-imbecile: written; source https://historicengland.org.uk/research/inclusive-heritage/disability-history/about-the-project/the-shifting-borderlands-of-disability/; Atlas source page not inspected.
+dis-moral-insanity: written; source https://psychiatryonline.org/doi/full/10.1176%2Fpn.36.10.0021; Atlas source page not inspected.

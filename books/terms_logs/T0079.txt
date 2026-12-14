@@ -1,0 +1,50 @@
+dis-learning-disorder: written; source https://medlineplus.gov/learningdisabilities.html; Atlas source page not inspected.
+dis-leukophobia: written; source https://www.ncbi.nlm.nih.gov/medgen/1796031; Atlas source page not inspected.
+dis-lewy-body-dementia: written; source https://www.nia.nih.gov/sites/default/files/2025-03/what-is-lewy-body.pdf; Atlas source page not inspected.
+dis-lewy-body-disease: written; source https://medlineplus.gov/lewybodydementia.html; Atlas source page not inspected.
+dis-lilapsophobia: written; source https://my.clevelandclinic.org/health/diseases/22375-lilapsophobia; Atlas source page not inspected.
+dis-ligyrophobia: written; source https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1425872/pdf; Atlas source page not inspected.
+dis-limb-kinetic-apraxia: written; source https://medlineplus.gov/ency/article/007472.htm; Atlas source page not inspected.
+dis-limbic-encephalitis: written; source https://my.clevelandclinic.org/departments/neurological/depts/multiple-sclerosis/ms-approaches/diagnosis-and-management-of-autoimmune-encephalitis; Atlas source page not inspected.
+dis-limit-setting-sleep-disorder: written; source https://www.aafp.org/afp/2022/0200/p168; Atlas source page not inspected.
+dis-levophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-limnophobia: skipped; available mentions are unreferenced phobia lists without sufficient clinical context; Atlas source page not inspected.
+dis-linonophobia: skipped; available mentions are unreferenced phobia lists without sufficient clinical context; Atlas source page not inspected.
+dis-litigaphobia: written; source https://journals.sagepub.com/doi/10.1177/009318530803600402; Atlas source page not inspected.
+dis-litigious-paranoia: written; source https://staff.germanistik.rub.de/gaderer/wp-content/uploads/sites/118/2019/04/Gaderer_Litigious-Paranoia_Sense-of-Justice-Bureaucracy-and-Media.pdf; Atlas source page not inspected.
+dis-lockiophobia: skipped; search found insufficient reliable evidence for this spelling and meaning; Atlas source page not inspected.
+dis-logopenic-phonological-variant: written; source https://n.neurology.org/content/neurology/71/16/1227.full.pdf; Atlas source page not inspected.
+dis-logophobia: skipped; dictionary meanings vary and reliable clinical context for the intended sense was not established; Atlas source page not inspected.
+dis-loss-of-control-and-panic-disorder: written; source https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms; Atlas source page not inspected.
+dis-loss-of-sexual-desire: written; source https://www.nhs.uk/symptoms/loss-of-libido/; Atlas source page not inspected.
+dis-love-addiction: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC12284683/pdf/; Atlas source page not inspected.
+dis-low-back-pain: written; source https://www.who.int/news-room/fact-sheets/detail/low-back-pain; Atlas source page not inspected.
+dis-low-functioning-autism: written; source https://autismnz.org.nz/wp-content/uploads/2023/12/Autism-Terminology-Resource-April-2022.pdf; Atlas source page not inspected.
+dis-luiphobia: skipped; insufficient reliable clinical evidence for this rare term beyond unreferenced phobia lists; Atlas source page not inspected.
+dis-lunaphobia: skipped; insufficient reliable clinical evidence for this rare term beyond unreferenced phobia lists; Atlas source page not inspected.
+dis-lutraphobia: skipped; insufficient reliable clinical evidence for this rare term beyond unreferenced phobia lists; Atlas source page not inspected.
+dis-lycanthropy: written; source https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2021.718101/full; Atlas source page not inspected.
+dis-lygophilia: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-lyme-disease: written; source https://www.cdc.gov/lyme/signs-symptoms/; Atlas source page not inspected.
+dis-lypemania: written; source https://www.cambridge.org/core/journals/european-psychiatry/article/melancholia-historical-evolution-through-a-case-report/1E07A362E8B9BDA1242008E9F9682535; Atlas source page not inspected.
+dis-lyssophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-mageirocophobia: written; source https://my.clevelandclinic.org/health/diseases/22370-mageirocophobia; Atlas source page not inspected.
+dis-maieusiophobia: written; source https://journals.sagepub.com/doi/10.1177/17455057251349628; Atlas source page not inspected.
+dis-major-depression: written; source https://www.who.int/news-room/fact-sheets/detail/Depression; Atlas source page not inspected.
+dis-malaria: written; source https://www.who.int/news-room/fact-sheets/detail/malaria; Atlas source page not inspected.
+dis-malaxophobia: skipped; insufficient reliable clinical context for this rare term beyond unreferenced phobia lists; Atlas source page not inspected.
+dis-male-early-ejaculation: written; source https://www.nhs.uk/conditions/ejaculation-problems/; Atlas source page not inspected.
+dis-male-hysteria: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FEDF5C72D8A43B44CA5A76349DA1268C/S0025727300052777a.pdf/charcot_and_the_idea_of_hysteria_in_the_male_gender_mental_science_and_medical_diagnosis_in_late_nineteenthcentury_france.pdf; Atlas source page not inspected.
+dis-male-orgasmic-disorder: written; source https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/disorders-of-ejaculation; Atlas source page not inspected.
+dis-male-sexual-disorder: written; source https://my.clevelandclinic.org/health/articles/9121-sexual-dysfunction; Atlas source page not inspected.
+dis-malevolent-antisocial-personality-millon: written; source https://morethantherapy.org/assets/files/The-PersonalityDisordersTreatmentPlanner.pdf; Atlas source page not inspected.
+dis-malignant-hypertension: written; source https://www.medlineplus.gov/ency/article/000491.htm; Atlas source page not inspected.
+dis-malignant-paranoid-personality-millon: skipped; evidence found only in a time-limited document link; no stable, directly accessible source for the specific subtype located; Atlas source page not inspected.
+dis-maniaphobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-manic-depressive-illness: written; source https://www.nimh.nih.gov/health/publications/bipolar-disorder; Atlas source page not inspected.
+dis-manic-depressive-psychosis: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-manie-sans-delire: written; source https://catalogimages.wiley.com/images/db/pdf/9780470011850.excerpt.pdf; Atlas source page not inspected.
+dis-manipulatory-narcissistic-disorder: skipped; no reliable source establishing the intended term as a distinct disorder was located; Atlas source page not inspected.
+dis-marasmus: written; source https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/afg-mn-62-01-operationalguidance-2018-eng-integrated-management-acute-malnutrition-operational-guide.pdf; Atlas source page not inspected.
+dis-marchiafava-bignami-disease: written; source https://rarediseases.info.nih.gov/diseases/6971/marchiafava-bignami-disease; Atlas source page not inspected.
+dis-lygophobia: written; source https://my.clevelandclinic.org/health/diseases/22785-nyctophobia-fear-of-the-dark; Atlas source page not inspected.

@@ -1,0 +1,50 @@
+dis-irregular-sleep-wake-rhythm-disorder: written; source https://medlineplus.gov/ency/article/000806.htm; Atlas source page not inspected.
+dis-isolophobia: skipped; exact term found only in unreferenced or insufficiently reliable word lists; intended meaning not independently verified; Atlas source page not inspected.
+dis-isopterophobia: skipped; exact term found only in unreferenced or insufficiently reliable word lists; intended meaning not independently verified; Atlas source page not inspected.
+dis-ithyphallophobia: skipped; exact term found only in unreferenced or insufficiently reliable word lists; intended meaning not independently verified; Atlas source page not inspected.
+dis-isolated-explosive-disorder: written; source https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=310; Atlas source page not inspected.
+dis-isophilia: written; source https://dictionary.apa.org/isophilia; Atlas source page not inspected.
+dis-japanophobia: skipped; exact term found only in sources insufficient to establish intended clinical or social meaning; Atlas source page not inspected.
+dis-jargon-aphasia: written; source https://openaccess.city.ac.uk/id/eprint/14455/1/Therapy%20for%20people%20with%20jargon%20aphasia%20final%20author%20copy.pdf; Atlas source page not inspected.
+dis-judeophobia: written; source https://eprints.whiterose.ac.uk/169282/1/6-rollens_vandeneykel_warren-judeophobia.pdf.pdf; Atlas source page not inspected.
+dis-juvenile-myoclonic-epilepsy: written; source https://medlineplus.gov/genetics/condition/juvenile-myoclonic-epilepsy/; Atlas source page not inspected.
+dis-kakorrhaphiophobia: skipped; exact term found only in unreviewed or insufficiently reliable word lists; source-book meaning not verified; Atlas source page not inspected.
+dis-juvenile-paresis: written; source https://sti.bmj.com/content/sextrans/35/4/231.full.pdf; Atlas source page not inspected.
+dis-kallmann-syndrome: written; source https://medlineplus.gov/genetics/condition/kallmann-syndrome/; Atlas source page not inspected.
+dis-kanners-autism: written; source https://tidsskriftet.no/en/2024/09/bygone-days/autism-or-sukharevas-syndrome; Atlas source page not inspected.
+dis-katagelophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-kathisophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-kenophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-keraunophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-kidney-failure: written; source https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/what-is-kidney-failure; Atlas source page not inspected.
+dis-klazomania: written; source https://www.ncbi.nlm.nih.gov/medgen/1863439; Atlas source page not inspected.
+dis-klismaphilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=597; Atlas source page not inspected.
+dis-koinoniphobia: written; source https://my.clevelandclinic.org/health/diseases/22395-koinoniphobia; Atlas source page not inspected.
+dis-kolpophobia: skipped; exact term found only in unreferenced or insufficiently reliable word lists; source-book definition not verified; Atlas source page not inspected.
+dis-koniophobia: skipped; exact term found only in unreferenced or insufficiently reliable word lists; source-book definition not verified; Atlas source page not inspected.
+dis-korsakoff-s-psychosis: written; source https://medlineplus.gov/ency/article/000771.htm; Atlas source page not inspected.
+dis-korsakoffs-syndrome: written; source https://medlineplus.gov/ency/article/000771.htm; Atlas source page not inspected.
+dis-kosmikophobia: skipped; exact spelling and intended meaning found only in unreferenced or insufficiently reliable word lists; Atlas source page not inspected.
+dis-kuru: written; source https://medlineplus.gov/ency/article/001379.htm; Atlas source page not inspected.
+dis-kwashiorkor: written; source https://www.who.int/tools/elena/interventions/oedema-sam; Atlas source page not inspected.
+dis-kymophobia: written; source https://www.zetatalk3.com/docs/Weather/Weather_Glossary_2004.pdf#page=131; Atlas source page not inspected.
+dis-kyphophobia: skipped; exact term found only in insufficiently reliable word lists, and intended sense was not verified; Atlas source page not inspected.
+dis-kynophobia: written; source https://www.upjs.sk/app/uploads/sites/7/2018/09/Cvicebnica-pre-psychologov-2023.pdf#page=51; Atlas source page not inspected.
+dis-la-folie-circulaire: written; source https://www.academie-medecine.fr/150eme-anniversaire-de-la-folie-circulaire/; Atlas source page not inspected.
+dis-lachanophobia: written; source https://www.dictionary.com/browse/lachanophobia; Atlas source page not inspected.
+dis-lacunar-amnesia: written; source https://sde.uoc.ac.in/sites/default/files/sde_videos/CP1%20B01%20Basic%20Psychological%20Processes%20I%20Sem.%20Core%20course%20-%20B%20Sc.%20Counselling%20Psychology.pdf#page=207; Atlas source page not inspected.
+dis-lafora-disease: written; source https://medlineplus.gov/genetics/condition/lafora-progressive-myoclonus-epilepsy/; Atlas source page not inspected.
+dis-lalling: written; source https://www.who.int/docs/default-source/classification/other-classifications/bluebook.pdf#page=185; Atlas source page not inspected.
+dis-lalorrhea: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8876721/verbomanie; Atlas source page not inspected.
+dis-language-disorder: written; source https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/; Atlas source page not inspected.
+dis-language-disorders-in-schizophrenia: written; source https://pubmed.ncbi.nlm.nih.gov/11596849/; Atlas source page not inspected.
+dis-late-life-depression: written; source https://order.nia.nih.gov/sites/default/files/2023-05/older-adults-depression.pdf; Atlas source page not inspected.
+dis-late-luteal-phase-dysphoric-disorder: written; source https://www.psychiatrist.com/wp-content/uploads/2021/02/24797_history-evolution-diagnosis-premenstrual-dysphoric.pdf; Atlas source page not inspected.
+dis-late-life-paraphrenia: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BC73EA2F4B7278DAE9A33634C13261E1/S0007125000259849a.pdf/late_paraphrenia_revisited.pdf; Atlas source page not inspected.
+dis-late-onset-delusional-disorder: written; source https://www.cambridge.org/core/journals/international-psychogeriatrics/article/an-australian-study-of-delusional-disorder-in-late-life/FA62626DD6025988ED207EF71CC07DA4/share/3477bfeaa9708774ce1fafd9036e4397683c72a3; Atlas source page not inspected.
+dis-late-onset-psychosis: written; source https://www.cambridge.org/core/books/abs/handbook-of-old-age-liaison-psychiatry/lateonset-psychosis-and-related-disorders/64D0CCDC5DFD0D7977B830D939B27C6C; Atlas source page not inspected.
+dis-late-onset-schizophrenia: written; source https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp.157.2.172; Atlas source page not inspected.
+dis-latent-schizophrenia: written; source https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=109; Atlas source page not inspected.
+dis-laxative-addiction: written; source https://www.nationaleatingdisorders.org/laxative-misuse/; Atlas source page not inspected.
+dis-lead-toxicity: written; source https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health; Atlas source page not inspected.
+dis-learning-disability: written; source https://www.nhs.uk/conditions/learning-disabilities/; Atlas source page not inspected.

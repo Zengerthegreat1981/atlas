@@ -1,0 +1,50 @@
+dis-hospital-phobia: written; source https://my.clevelandclinic.org/health/diseases/22389-nosocomephobia-fear-of-hospitals; Atlas source page not inspected.
+dis-huntingtons-chorea: written; source https://medlineplus.gov/genetics/condition/huntingtons-disease/; Atlas source page not inspected.
+dis-huntingtons-disease: written; source https://medlineplus.gov/genetics/condition/huntingtons-disease/; Atlas source page not inspected.
+dis-hyalophagia: written; source https://neuropedia.net/wp-content/uploads/2024/10/Neuropedia-Book-Omar-F.-Jbarah-2024.pdf#page=1043; Atlas source page not inspected.
+dis-hybristophilia: written; source https://dictionary.apa.org/hybristophilia; Atlas source page not inspected.
+dis-hydrargyrophobia: skipped; exact spelling found in unreferenced phobia lists only, with no reliable lexicographic source located; Atlas source page not inspected.
+dis-hydrocephalus: written; source https://medlineplus.gov/ency/article/001571.htm; Atlas source page not inspected.
+dis-hydromania: skipped; authoritative dictionaries and historical sources describe distinct meanings, and intended sense in source book could not be verified; consulted https://www.collinsdictionary.com/dictionary/english/hydromania and https://michaelis.uol.com.br/moderno-portugues/busca/portugues-brasileiro/hidromania; Atlas source page not inspected.
+dis-hydrophobia: written; source https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html; Atlas source page not inspected.
+dis-hydrophobophobia: written; source https://en.wiktionary.org/wiki/hydrophobophobia; Atlas source page not inspected.
+dis-hygrophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-hylophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-hylephobia: skipped; conflicting word-list meanings include materialism and epilepsy, and intended sense could not be verified in a reliable source; Atlas source page not inspected.
+dis-hypengyophobia: written; source https://en.wiktionary.org/wiki/hypengyophobia; Atlas source page not inspected.
+dis-hyperkinetic-child-syndrome: skipped; exact label could not be verified; related historical hyperactive child syndrome cannot be assumed identical; Atlas source page not inspected.
+dis-hyperkinetic-heart-syndrome: skipped; a historical publication title was found but an accessible definition sufficient for a reliable page was not located; Atlas source page not inspected.
+dis-hyperkinetic-impulse-disorder: written; source https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1938091/full; Atlas source page not inspected.
+dis-hyperkinetic-motility-psychosis: written; source https://inhn.org/inhn-projects/books/books/default-title-36; Atlas source page not inspected.
+dis-hyperkinetic-reaction-of-childhood: written; source https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1938091/full; Atlas source page not inspected.
+dis-hypermania: written; source https://dictionary.apa.org/hypermania; Atlas source page not inspected.
+dis-hyperparathyroidism: written; source https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism; Atlas source page not inspected.
+dis-hyperphilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=528; Atlas source page not inspected.
+dis-hypersensitive-avoidant-personality-millon: written; source https://morethantherapy.org/assets/files/The-PersonalityDisordersTreatmentPlanner.pdf#page=23; Atlas source page not inspected.
+dis-hypersensitive-or-overresponsive-disorder: written; source https://static1.squarespace.com/static/5d4ae1056a02d00001cbc927/t/5ff8fb0f7f5beb333be6a83d/1610152722116/PDM-2.pdf#page=705; Atlas source page not inspected.
+dis-hypersexual-behavior: written; source https://www.drugsandalcohol.ie/41519/1/WHO_Clinical_descriptions_and_diagnostic_requirements_ICD-11.pdf#page=545; Atlas source page not inspected.
+dis-hypertensive-encephalopathy: written; source https://www.merckmanuals.com/en-ca/professional/cardiovascular-disorders/hypertension/hypertensive-emergencies; Atlas source page not inspected.
+dis-hyperthyroidism: written; source https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism; Atlas source page not inspected.
+dis-hyphenophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=529; Atlas source page not inspected.
+dis-hypnophobia: written; source https://my.clevelandclinic.org/health/diseases/22645-somniphobia; Atlas source page not inspected.
+dis-hypocalcemia: written; source https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia; Atlas source page not inspected.
+dis-hypochondriacal-disorder: written; source https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf#page=179; Atlas source page not inspected.
+dis-hypochondriacal-neurosis: written; source https://www.bmj.com/content/294/6576/856.full.pdf#page=2; Atlas source page not inspected.
+dis-hypochondriacal-personality-disorder: written; source https://pubmed.ncbi.nlm.nih.gov/2290136/; Atlas source page not inspected.
+dis-hypochondriasis: written; source https://tidsskriftet.no/en/2024/12/essay/hypochondria-gut-brain; Atlas source page not inspected.
+dis-hypochondriacal-reflex-psychosis: skipped; searches did not verify the exact term or its intended meaning in a reliable source; Atlas source page not inspected.
+dis-hypoglycemia: written; source https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia; Atlas source page not inspected.
+dis-hypomanic-personality-disorder: written; source https://api.pageplace.de/preview/DT0400.9781800131576_A47717823/preview-9781800131576_A47717823.pdf#page=52; Atlas source page not inspected.
+dis-hypoparathyroidism: written; source https://medlineplus.gov/ency/article/000385.htm; Atlas source page not inspected.
+dis-hypophrenia: skipped; historical and current informal uses differ and the intended sense from the source book could not be established; consulted https://api.pageplace.de/preview/DT0400.9781317705710_A30905621/preview-9781317705710_A30905621.pdf; Atlas source page not inspected.
+dis-hyposensitive-or-underresponsive-disorder: written; source https://static1.squarespace.com/static/5d4ae1056a02d00001cbc927/t/5ff8fb0f7f5beb333be6a83d/1610152722116/PDM-2.pdf#page=705; Atlas source page not inspected.
+dis-hypothermia: written; source https://www.cdc.gov/winter-weather/prevention/index.html; Atlas source page not inspected.
+dis-hypothyroidism: written; source https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism; Atlas source page not inspected.
+dis-hypoxyphilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=533; Atlas source page not inspected.
+dis-hypsiphobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-hyprophobia: skipped; exact spelling and meaning could not be verified in reliable sources; no assumed correction to another term; Atlas source page not inspected.
+dis-hysteria: written; source https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2019.150111; Atlas source page not inspected.
+dis-hysteria-of-delusional-beliefs: skipped; exact term and intended definition could not be verified in reliable sources; Atlas source page not inspected.
+dis-hysterical-absence: skipped; exact term and intended definition could not be verified in reliable sources; Atlas source page not inspected.
+dis-hysterical-amnesia: written; source https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/psychogenic-amnesia-when-memory-complaints-are-medically-unexplained/46631D288D8093EF119EA6FC243B701E; Atlas source page not inspected.
+dis-hysterical-anorexia: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B3CFA333F4D833DD328A58A0A9F36372/S0007125000047437a.pdf/a-tribute-to-lasegues-description-of-anorexia-nervosa-1873-with-completion-of-its-english-translation.pdf; Atlas source page not inspected.

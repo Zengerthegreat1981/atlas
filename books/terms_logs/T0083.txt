@@ -1,0 +1,50 @@
+dis-nucleomitophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-nudophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-nyctophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-nyctophobia: written; source https://my.clevelandclinic.org/health/diseases/22785-nyctophobia-fear-of-the-dark; Atlas source page not inspected.
+dis-obsessional-anorexia: skipped; insufficient reliable source establishing intended historical meaning of this exact term; Atlas source page not inspected.
+dis-nymphomania: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-objective-binge-eating: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/62B6F2B4BB5E8BFD9D2C9CB391BCDD0E/S1355514600016175a.pdf/div-class-title-eating-disorders-clinical-features-and-the-role-of-the-general-psychiatrist-div.pdf; Atlas source page not inspected.
+dis-obsessive-hysteria: skipped; insufficient reliable evidence establishing this exact historical term and intended meaning; Atlas source page not inspected.
+dis-obsessional-neurosis: written; source https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/visible-compulsions-ocd-and-the-politics-of-science-in-british-clinical-psychology-19481975/D431B7D6003860F9E6ABE50476BA46A4; Atlas source page not inspected.
+dis-obsessive-compulsive-neurosis: written; source https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-obsessive-compulsive-and-related-disorder-due-to-another-medical-condition: written; source https://www.infodrog.ch/files/content/refbases/DSM-5_Diagnostic-and-statistical-manual-of-mental-disorders.pdf; Atlas source page not inspected.
+dis-obstructive-sleep-apnea-hypopnea: written; source https://www.nhlbi.nih.gov/health/sleep-apnea; Atlas source page not inspected.
+dis-obstructive-sleep-apnea-osa: written; source https://www.nhlbi.nih.gov/health/sleep-apnea; Atlas source page not inspected.
+dis-octophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-ochlophobia: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17013150/ochlophobie; Atlas source page not inspected.
+dis-odonophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-odynesphobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-oenophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-odd-eccentric-personality-disorders-cluster-a: written; source https://my.clevelandclinic.org/health/diseases/cluster-a-personality-disorders; Atlas source page not inspected.
+dis-oikomania: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-oikophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-olfactophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-olfactophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-olfactory-reference-syndrome: written; source https://www.merckmanuals.com/professional/psychiatric-disorders/obsessive-compulsive-and-related-disorders/olfactory-reference-disorder; Atlas source page not inspected.
+dis-ommatophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-oneirogmophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-ophthalmophobia: skipped; insufficient reliable clinical evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-ombrophobia: written; source https://my.clevelandclinic.org/health/diseases/22534-ombrophobia-fear-of-rain; Atlas source page not inspected.
+dis-oniomania: written; source https://www.cambridge.org/core/journals/advances-in-psychiatric-treatment/article/shopping-addiction/F10AD81750294E96D87E771DD6248812; Atlas source page not inspected.
+dis-onychophagia: written; source https://dermnetnz.org/topics/onychophagia; Atlas source page not inspected.
+dis-onomatomania: written; source https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8446940/onomatomanie; Atlas source page not inspected.
+dis-operational-stress-injury: written; source https://www.veterans.gc.ca/en/mental-and-physical-health/mental-health-and-wellness/understanding-mental-health; Atlas source page not inspected.
+dis-ophidiophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-ophidiophobia: written; source https://my.clevelandclinic.org/health/diseases/22519-ophidiophobia-fear-of-snakes; Atlas source page not inspected.
+dis-opportunistic-hypochondriasis: skipped; insufficient reliable clinical evidence establishing the exact historical term and intended meaning; Atlas source page not inspected.
+dis-optophobia: skipped; insufficient reliable clinical evidence establishing the exact historical term and intended meaning; Atlas source page not inspected.
+dis-oral-neurosis: skipped; insufficient reliable clinical evidence establishing the exact historical term and intended meaning; Atlas source page not inspected.
+dis-opiate-dependence: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-opiate-use-disorders: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-opioid-abuse: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-opioid-related-disorders: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-opioid-withdrawal-disorder: written; source https://medlineplus.gov/ency/article/000949.htm; Atlas source page not inspected.
+dis-organic-amnesia: written; source https://www.mayoclinic.org/diseases-conditions/amnesia/symptoms-causes/syc-20353360; Atlas source page not inspected.
+dis-organic-dementia: written; source https://www.cdc.gov/nchs/nvss/manuals/2025/2e-vol1-2025.html; Atlas source page not inspected.
+dis-organic-depression: written; source https://www.psychiatry.org/getmedia/e631c985-ee68-4be3-9941-0eb3b5b4d75d/APA-DSM5TR-DepressiveDisorderduetoAnotherMedicalCondition.pdf; Atlas source page not inspected.
+dis-organic-mental-disorders: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-organ-neurosis: written; source https://api.pageplace.de/preview/DT0400.9780429899522_A35832643/preview-9780429899522_A35832643.pdf; Atlas source page not inspected.
+dis-opiumism: written; source https://www.collinsdictionary.com/dictionary/english/opiumism; Atlas source page not inspected.
+dis-ochophobia: written; source https://klinikpsikiyatri.org/jvi.aspx?pdir=kpd&plng=tur&un=KPD-46855; Atlas source page not inspected.
+dis-obsessive-compulsive-psychosis: written; source https://pubmed.ncbi.nlm.nih.gov/3789205/; Atlas source page not inspected.

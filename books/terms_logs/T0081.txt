@@ -1,0 +1,50 @@
+dis-morgellons-disease: written; source https://stacks.cdc.gov/view/cdc/4362/cdc_4362_DS1.pdf; Atlas source page not inspected.
+dis-morphine-addiction: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-morphinism: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-morphophilia: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-motility-psychosis: written; source https://inhn.org/inhn-projects/books/books/default-title-36; Atlas source page not inspected.
+dis-motor-aphasia: written; source https://www.ncbi.nlm.nih.gov/mesh/68001039; Atlas source page not inspected.
+dis-motor-disorders: written; source https://medlineplus.gov/movementdisorders.html; Atlas source page not inspected.
+dis-motor-speech-disorder: written; source https://www.asha.org/Practice-Portal/Clinical-Topics/Acquired-Apraxia-of-Speech/; Atlas source page not inspected.
+dis-motorphobia: skipped; insufficient reliable clinical evidence for the exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-mottephobia: skipped; insufficient reliable clinical evidence for the exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-multiphilia: written; source https://www.iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-multiple-personality-disorder: written; source https://www.nhs.uk/mental-health/conditions/dissociative-disorders/; Atlas source page not inspected.
+dis-multiple-sclerosis: written; source https://medlineplus.gov/multiplesclerosis.html; Atlas source page not inspected.
+dis-multiple-system-atrophy: written; source https://www.ninds.nih.gov/health-information/disorders/multiple-system-atrophy; Atlas source page not inspected.
+dis-muscle-dysmorphia: written; source https://bdd.iocdf.org/expert-opinions/muscle-dysmorphia/; Atlas source page not inspected.
+dis-muscle-dysmorphic-disorder: written; source https://bdd.iocdf.org/expert-opinions/muscle-dysmorphia/; Atlas source page not inspected.
+dis-mutism: written; source https://www.asha.org/Practice-Portal/Clinical-Topics/Selective-Mutism/; Atlas source page not inspected.
+dis-myalgic-encephalomyelitis: written; source https://www.cdc.gov/me-cfs/hcp/diagnosis/; Atlas source page not inspected.
+dis-myasthenia-gravis: written; source https://medlineplus.gov/myastheniagravis.html; Atlas source page not inspected.
+dis-mycophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-mycrophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-myctophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-myrmecophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-mysophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-mysophobia: written; source https://my.clevelandclinic.org/health/diseases/22436-mysophobia-germophobia; Atlas source page not inspected.
+dis-mythophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-myxophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-mythomania: written; source https://www.apa.org/pubs/books/pathological-lying-sample-chapter.pdf; Atlas source page not inspected.
+dis-myxedema: written; source https://www.medlineplus.gov/ency/article/000353.htm; Atlas source page not inspected.
+dis-nail-biting: written; source https://www.aad.org/public/everyday-care/nail-care-secrets/basics/stop-biting-nails; Atlas source page not inspected.
+dis-narcissistic-behavior-disorder: skipped; no reliable evidence establishing this exact label as a distinct disorder was located; Atlas source page not inspected.
+dis-narcissistic-neurosis: written; source https://centrulself.ro/InternationalDictionaryofPsychoanalysis.pdf; Atlas source page not inspected.
+dis-narcomania: written; source https://kclpure.kcl.ac.uk/portal/en/publications/from-inebriety-to-addiction-terminology-and-concepts-in-the-uk-18/; Atlas source page not inspected.
+dis-narcotic-addiction: written; source https://www.cdc.gov/overdose-prevention/hcp/clinical-care/opioid-use-disorder-treating.html; Atlas source page not inspected.
+dis-narrotophilia: skipped; insufficient reliable evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-nebulaphobia: skipped; insufficient reliable evidence for this exact rare term and intended meaning; Atlas source page not inspected.
+dis-natural-environment-phobias: written; source https://www.mayoclinic.org/diseases-conditions/specific-phobias/symptoms-causes/syc-20355156; Atlas source page not inspected.
+dis-necromania: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-necrophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-needy-clinging-narcissistic-disorder: skipped; no reliable evidence establishing this exact label as a distinct disorder was located; Atlas source page not inspected.
+dis-negative-exercise-addiction: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC4849493/pdf/; Atlas source page not inspected.
+dis-negativistic-personality-disorder: written; source https://guilfordjournals.com/doi/pdf/10.1521/pedi.2007.21.1.28; Atlas source page not inspected.
+dis-negativistic-depressive-personality-disorder-historical-category: skipped; sources describe separate historical proposed categories; combined label not verified; Atlas source page not inspected.
+dis-nelophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-neonatal-adaptation-syndrome: written; source https://cps.ca/en/documents/position/selective-serotonin; Atlas source page not inspected.
+dis-neopharmaphobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-nephophobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-nepiophilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-neurasthenia: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-neurasthenic-neurosis: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.

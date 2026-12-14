@@ -1,0 +1,50 @@
+dis-neuroacanthocytosis: written; source https://link.springer.com/article/10.1186/1750-1172-6-68; Atlas source page not inspected.
+dis-neurocirculatory-asthenia: written; source https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/539576; Atlas source page not inspected.
+dis-neurocognitive-disorder-due-to-hiv-infection: written; source https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/virologic-failure; Atlas source page not inspected.
+dis-neurocognitive-disorder-due-to-prion-disease: written; source https://www.cdc.gov/prions/about/index.html; Atlas source page not inspected.
+dis-neurocognitive-disorder-due-to-traumatic-brain-injury: written; source https://www.cdc.gov/traumatic-brain-injury/about/potential-effects.html; Atlas source page not inspected.
+dis-neurocognitive-disorder-with-lewy-bodies: written; source https://medlineplus.gov/lewybodydementia.html; Atlas source page not inspected.
+dis-neurocognitive-hypochondriasis: skipped; no reliable source establishing the intended meaning of this exact label was located; Atlas source page not inspected.
+dis-neurocutaneous-disorders: written; source https://www.ncbi.nlm.nih.gov/mesh/68020752; Atlas source page not inspected.
+dis-neurocysticercosis-ncc: written; source https://www.cdc.gov/cysticercosis/hcp/clinical-overview/index.html; Atlas source page not inspected.
+dis-neurodevelopmental-disorders-of-relating-and-communicating: skipped; source found describes a model-specific grouping, but insufficient independent clinical context for the intended classification was verified; Atlas source page not inspected.
+dis-neurofibromatosis: written; source https://www.medlineplus.gov/neurofibromatosis.html; Atlas source page not inspected.
+dis-neurogenic-communication-disorder: written; source https://www.asha.org/practice-portal/clinical-topics/aphasia/; Atlas source page not inspected.
+dis-neurological-amnesia: written; source https://www.mayoclinic.org/diseases-conditions/amnesia/symptoms-causes/syc-20353360; Atlas source page not inspected.
+dis-neurologically-acquired-sociopathy: written; source https://homepage.villanova.edu/diego.fernandezduque/Teaching/PSY8900_CogNeuropsych/7_emotion/zzzBlairReversalLearnSociopath.pdf; Atlas source page not inspected.
+dis-neurosyphilis: written; source https://www.cdc.gov/syphilis/hcp/neurosyphilis-ocular-syphilis-otosyphilis/; Atlas source page not inspected.
+dis-neurotic-depression: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B3263002ACB707082F0F1F7707FA5E02/9780511841262c1_p3-21_CBO.pdf/depression.pdf; Atlas source page not inspected.
+dis-neurotic-disorder: written; source https://cdn.who.int/media/docs/default-source/classification/other-classifications/9241544228_eng.pdf; Atlas source page not inspected.
+dis-niacin-deficiency: written; source https://www.medlineplus.gov/ency/article/000342.htm; Atlas source page not inspected.
+dis-nicotine-addiction: written; source https://www.medlineplus.gov/quittingsmoking.html; Atlas source page not inspected.
+dis-nicotine-dependence: written; source https://www.medlineplus.gov/quittingsmoking.html; Atlas source page not inspected.
+dis-nicotine-related-disorders: written; source https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults; Atlas source page not inspected.
+dis-niemann-pick-disease: written; source https://medlineplus.gov/genetics/condition/niemann-pick-disease/; Atlas source page not inspected.
+dis-night-terror-disorder: written; source https://www.medlineplus.gov/ency/article/000809.htm; Atlas source page not inspected.
+dis-nmda-receptor-encephalitis: written; source https://my.clevelandclinic.org/departments/neurological/depts/multiple-sclerosis/ms-approaches/adult-onset-anti-nmda-receptor-encephalitis; Atlas source page not inspected.
+dis-nobel-prize-narcissistic-disorder: skipped; no reliable clinical source establishing this exact label was found; Atlas source page not inspected.
+dis-noctiphilia: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf; Atlas source page not inspected.
+dis-noctiphobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.
+dis-nocturnal-enuresis: written; source https://www.nhs.uk/symptoms/bedwetting/; Atlas source page not inspected.
+dis-nominal-aphasia: written; source https://www.ncbi.nlm.nih.gov/medgen/312; Atlas source page not inspected.
+dis-non-24-hour-sleep-wake-rhythm-disorder: written; source https://rarediseases.info.nih.gov/diseases/10949/non-24-hour-sleep-wake-syndrome/; Atlas source page not inspected.
+dis-non-affective-remitting-psychosis: written; source https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp.160.12.2108?download=true; Atlas source page not inspected.
+dis-non-epileptic-seizure: written; source https://www.epilepsy.org.uk/info/seizures/dissociative-seizures-non-epileptic-attack-disorder-nead; Atlas source page not inspected.
+dis-non-psychotic-organic-brain-syndrome: skipped; historical mention found but insufficient accessible detail to verify intended clinical meaning; Atlas source page not inspected.
+dis-non-seasonal-depression: written; source https://www.nice.org.uk/guidance/ng222/evidence/full-guideline-pdf-11131008301; Atlas source page not inspected.
+dis-nondependent-drug-abuse: written; source https://www.cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r1770cp.pdf; Atlas source page not inspected.
+dis-nongeneralized-social-anxiety-disorder: written; source https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness; Atlas source page not inspected.
+dis-nongeneralized-social-phobia: written; source https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness; Atlas source page not inspected.
+dis-nonmelancholic-depression: skipped; accessible evidence insufficient to establish the intended definition of this variable research term; Atlas source page not inspected.
+dis-nonorganic-sleep-disorders: written; source https://www.who.int/docs/default-source/classification/other-classifications/bluebook.pdf; Atlas source page not inspected.
+dis-nonretentive-encopresis: written; source https://www.ics.org/Wasabi/Documents/DocumentsDownload.aspx?DocumentID=5218; Atlas source page not inspected.
+dis-nontropical-sprue: written; source https://medlineplus.gov/celiacdisease.html; Atlas source page not inspected.
+dis-nonverbal-learning-disability: written; source https://www.jaacap.org/article/S0890-8567%2825%2900014-0/pdf; Atlas source page not inspected.
+dis-noogenic-depression: skipped; insufficient reliable clinical evidence for the exact term and intended meaning; Atlas source page not inspected.
+dis-nosemaphobia: skipped; insufficient reliable clinical evidence for the exact term and intended meaning; Atlas source page not inspected.
+dis-normotic-personality: written; source https://apsa.org/event/the-pseudo-self/; Atlas source page not inspected.
+dis-nosocomephobia: written; source https://my.clevelandclinic.org/health/diseases/22389-nosocomephobia-fear-of-hospitals; Atlas source page not inspected.
+dis-novercaphobia: skipped; insufficient reliable clinical evidence for this exact rare term beyond unreferenced lists; Atlas source page not inspected.
+dis-nosomania: written; source https://temporalraeweb.rae.es/dhle/nosoman%C3%ADa; Atlas source page not inspected.
+dis-nosophobia: written; source https://my.clevelandclinic.org/health/diseases/22523-nosophobia-fear-of-disease; Atlas source page not inspected.
+dis-nrem-sleep-arousal-disorders: written; source https://pmc.ncbi.nlm.nih.gov/articles/PMC8116392/; Atlas source page not inspected.

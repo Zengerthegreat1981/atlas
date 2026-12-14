@@ -29,3 +29,22 @@ dis-herpetophobia: written; source https://www.dorlandsonline.com/dorland/refere
 dis-heterophobia: written; source https://www.dictionary.com/browse/heterophobia; Atlas source page not inspected.
 dis-hierophobia: written; source https://www.dorlandsonline.com/dorland/references/Phobias.pdf#page=2; Atlas source page not inspected.
 dis-hierarchy-of-anxiety-levels: skipped; exact intended concept could not be verified from source; graded exposure hierarchies are documented but cannot safely be assumed to match this title; consulted https://www.apa.org/ptsd-guideline/patients-and-families/exposure-therapy; Atlas source page not inspected.
+dis-high-functioning-autism: written; source https://childmind.org/article/what-is-high-functioning-autism/; Atlas source page not inspected.
+dis-higher-functioning-autism-spectrum-disorder: written; source https://www.cpdconnect.nhs.scot/media/2461/autism-in-adults-1st-page-20-sz-corrections-aug-21.pdf; Atlas source page not inspected.
+dis-hikikomori: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6853F26FF14159B1986F5680E210B6E4/S2056474020000203a.pdf/div-class-title-international-experience-of-hikikomori-prolonged-social-withdrawal-and-its-relevance-to-psychiatric-research-div.pdf; Atlas source page not inspected.
+dis-hippophobia: written; source https://my.clevelandclinic.org/health/diseases/22568-equinophobia-fear-of-horses; Atlas source page not inspected.
+dis-hippopotomonstrosesquippedaliophobia: written; source https://www.sciencefocus.com/science/what-is-hippopotomonstrosesquippedaliophobia; Atlas source page not inspected.
+dis-histrionic-personality-disorder-hpd: written; source https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/histrionic-personality-disorder-hpd; Atlas source page not inspected.
+dis-hiv: written; source https://www.who.int/news-room/questions-and-answers/item/hiv-aids; Atlas source page not inspected.
+dis-hiv-associated-dementia: written; source https://stacks.cdc.gov/view/cdc/20848/cdc_20848_DS1.pdf; Atlas source page not inspected.
+dis-hiv-associated-neurocognitive-disorder: written; source https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/special-populations-hiv-and-older-person; Atlas source page not inspected.
+dis-hobophobia: skipped; no reliable clinical or lexicographic source found for exact term; a slang site alone is insufficient; Atlas source page not inspected.
+dis-hodophobia: written; source https://www.dictionary.com/browse/hodophobia; Atlas source page not inspected.
+dis-homichlophobia: written; source https://www.dictionary.com/browse/homichlophobia; Atlas source page not inspected.
+dis-homicidomania: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=517; Atlas source page not inspected.
+dis-homicidophilia: written; source https://dictionary.apa.org/homicidophilia; Atlas source page not inspected.
+dis-homocystinuria: written; source https://medlineplus.gov/genetics/condition/homocystinuria/; Atlas source page not inspected.
+dis-hopelessness-depression-hd: written; source https://kleimanlab.org/wp-content/uploads/2019/02/Liu_et_al-2015-Clinical_Psychology__Science_and_Practice.pdf; Atlas source page not inspected.
+dis-hoplophobia: written; source https://mu-plovdiv.bg/wp-content/uploads/2016/12/Psychopathology-Madjirova.pdf#page=268; Atlas source page not inspected.
+dis-hormonal-depression-in-women: written; source https://www.nimh.nih.gov/health/publications/depression-in-women; Atlas source page not inspected.
+dis-hormephobia: skipped; exact spelling found only in unreferenced word lists; Dorland records a different spelling, so equivalence cannot be established reliably; consulted https://www.dorlandsonline.com/dorland/references/Phobias.pdf; Atlas source page not inspected.

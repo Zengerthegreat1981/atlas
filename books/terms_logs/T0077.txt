@@ -1,0 +1,50 @@
+dis-hysterical-dementia: skipped; reliable source establishing exact term and intended sense not located; related conditions cannot be assumed equivalent; Atlas source page not inspected.
+dis-hysterical-mutism: skipped; reliable source establishing exact term and intended sense not located; related conditions cannot be assumed equivalent; Atlas source page not inspected.
+dis-hysterical-neurosis: written; source https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73F77976DFC9802B4C0E3EC7CA88F1A9/S1355514600002923a.pdf/div-class-title-conversion-disorder-the-modern-hysteria-div.pdf; Atlas source page not inspected.
+dis-hysterical-personality-disorder: written; source https://dictionary.apa.org/histrionic-personality-disorder; Atlas source page not inspected.
+dis-hysterical-psychosis: written; source https://research-portal.uu.nl/files/235529121/Psychosis_Trauma_and_Dissociation_-_2018_-_Moskowitz_-_Hysterical_Psychosis.pdf; Atlas source page not inspected.
+dis-hysteroid-dysphoria: written; source https://www.psychiatrist.com/wp-content/uploads/2021/02/23940_atypical-depression-valid-subtype.pdf; Atlas source page not inspected.
+dis-hysteroneurasthenia: written; source https://sovietmedicalencyclopedia.com/article/hysteroneurasthenia/; Atlas source page not inspected.
+dis-iatrogenic-neurosis: written; source https://www.cambridge.org/core/books/abs/medical-harm/medical-harms-and-patients-rights-the-democratization-of-medical-morality/01F2ECF20DF57D18AF07EFE6FBCA3CCE; Atlas source page not inspected.
+dis-iconomania: written; source https://iccpp.org/wp-content/uploads/2020/06/APA-Dictionary-of-Psychology-by-American-Psychological-Association-z-lib.org_-2.pdf#page=535; Atlas source page not inspected.
+dis-ideaphobia: skipped; exact term found only in unreferenced word lists, with insufficient reliable verification; Atlas source page not inspected.
+dis-icthyophobia: written; source https://files.eric.ed.gov/fulltext/ED103766.pdf#page=122; Atlas source page not inspected.
+dis-ideational-apraxia: written; source https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2025.1723964/full; Atlas source page not inspected.
+dis-idiopathic-hypersomnia: written; source https://medlineplus.gov/ency/article/000803.htm; Atlas source page not inspected.
+dis-idiopathic-insomnia: written; source https://aasm.org/wp-content/uploads/2022/05/ICSD-3-TR-Insomnia-Draft.pdf#page=7; Atlas source page not inspected.
+dis-idiopathic-narcolepsy: written; source https://eprints.whiterose.ac.uk/170057/3/Paediatric%20Narcolepsy_archive_disease_childhood_05.01.21%20%281%29.pdf; Atlas source page not inspected.
+dis-idiopathic-recurrent-stupor: written; source https://jnnp.bmj.com/content/jnnp/75/3/368.full.pdf; Atlas source page not inspected.
+dis-illness-anxiety-disorder-without-excessive-health-related-behaviors: written; source https://www.choa.org/-/media/Files/Childrens/medical-professionals/clinical-practice-guidelines/somatic-symptom--related-disorders-ip.pdf; Atlas source page not inspected.
+dis-illness-phobia: written; source https://www.hogrefe.com/eu/shop/media/downloads/sample-reports/9780889373259_lese.pdf; Atlas source page not inspected.
+dis-illness-preoccupation-disorder: skipped; exact diagnostic term not verified; illness preoccupation is a feature in several conditions; Atlas source page not inspected.
+dis-illyngophobia: skipped; exact term found only in unreferenced word lists; reliable definition not located; Atlas source page not inspected.
+dis-impotence: written; source https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/; Atlas source page not inspected.
+dis-impulse-control-disorder-not-otherwise-specified: written; source https://www.baltimorepsychologists.com/wp-content/uploads/2023/10/DSM-IV-TR.pdf#page=701; Atlas source page not inspected.
+dis-impulse-control-disorders: written; source https://www.baltimorepsychologists.com/wp-content/uploads/2023/10/DSM-IV-TR.pdf#page=701; Atlas source page not inspected.
+dis-impulse-control-disorders-not-elsewhere-classified: written; source https://www.baltimorepsychologists.com/wp-content/uploads/2023/10/DSM-IV-TR.pdf#page=701; Atlas source page not inspected.
+dis-impulse-neurosis: written; source https://cris.unibo.it/retrieve/1ad0bad2-969b-49a3-b81a-60cf351e6fa4/Behavioral%20excess%20and%20disruptive%20conduct%20A%20historical%20and%20taxonomic%20approach%20to%20the%20origin%20of%20the%20%27impulse%20control%20disorders%27%20diagnostic%20construct.pdf; Atlas source page not inspected.
+dis-impulsive-borderline-subtype: written; source https://www.helpguide.org/mental-health/personality-disorders/impulsive-bpd; Atlas source page not inspected.
+dis-impulsive-personality-disorder: written; source https://icd.who.int/browse10/2016/en/GetConcept?ConceptId=F61; Atlas source page not inspected.
+dis-infantile-personality-disorder: skipped; exact historical category and intended definition could not be verified sufficiently in accessible reliable sources; Atlas source page not inspected.
+dis-inadequate-personality-disorder-historical-category: written; source https://psychiatryonline.org/doi/pdf/10.1176/foc.3.3.372; Atlas source page not inspected.
+dis-inhalant-abuse: written; source https://medlineplus.gov/ency/patientinstructions/000794.htm; Atlas source page not inspected.
+dis-inhalant-related-disorders: written; source https://medlineplus.gov/inhalants.html; Atlas source page not inspected.
+dis-inhalation-psychosis: written; source https://www.gov.uk/government/publications/nitrous-oxide-updated-harms-assessment/nitrous-oxide-updated-harms-assessment-accessible; Atlas source page not inspected.
+dis-inhibited-female-orgasm: written; source https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=293; Atlas source page not inspected.
+dis-inhibited-male-orgasm: written; source https://www.terapiacognitiva.eu/dwl/dsm5/DSM-III.pdf#page=293; Atlas source page not inspected.
+dis-inhibited-sexual-desire: written; source https://www.psychiatrictimes.com/view/toward-improved-nosology-sexual-dysfunctions-dsm-v; Atlas source page not inspected.
+dis-injection-phobias: written; source https://my.clevelandclinic.org/health/symptoms/22731-trypanophobia-fear-of-needles; Atlas source page not inspected.
+dis-insect-phobia: written; source https://my.clevelandclinic.org/health/diseases/22551-entomophobia-fear-of-insects; Atlas source page not inspected.
+dis-insufficient-sleep-syndrome: written; source https://sleepconsortium.org/insufficient-sleep-syndrome/; Atlas source page not inspected.
+dis-intellectual-developmental-disorder: written; source https://medlineplus.gov/ency/article/001523.htm; Atlas source page not inspected.
+dis-intermittent-personality-disorder: skipped; exact diagnostic term could not be verified in reliable sources; no assumed equivalence to intermittent explosive disorder; Atlas source page not inspected.
+dis-internalizing-disorders: written; source https://dictionary.apa.org/externalizing-internalizing; Atlas source page not inspected.
+dis-internet-addiction-disorder: written; source https://www.clinicbarcelona.org/en/assistance/be-healthy/addiction-to-the-internet/diagnostico; Atlas source page not inspected.
+dis-internet-gaming-disorder: written; source https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Internet-Gaming-Disorder.pdf; Atlas source page not inspected.
+dis-interpersonal-fear-disorder: written; source https://www.psychiatry.ru/siteconst/userfiles/file/book/%D0%90%D0%BD%D0%B3%D0%BB%D0%BE%D1%8F%D0%B7%D1%8B%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0%20%D0%BF%D0%BE%20%D0%BF%D1%81%D0%B8%D1%85%D0%B8%D0%B0%D1%82%D1%80%D0%B8%D0%B8/DSM%205%20TR-APA%20%282022%29.pdf#page=1144; Atlas source page not inspected.
+dis-interval-psychosis: skipped; exact term and intended context could not be verified; interictal psychosis cannot safely be assumed equivalent; Atlas source page not inspected.
+dis-interstitial-cystitis: written; source https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/definition-facts; Atlas source page not inspected.
+dis-introjective-depression: written; source https://ctp.net/PDFs/depressionbb.pdf; Atlas source page not inspected.
+dis-involutional-depression: written; source https://www.bmj.com/content/bmj/2/4882/274.full.pdf; Atlas source page not inspected.
+dis-involutional-melancholia: written; source https://www.bmj.com/content/bmj/2/4882/274.full.pdf; Atlas source page not inspected.
+dis-involutional-paranoid-state: written; source https://assets.cambridge.org/97805215/81806/sample/9780521581806web.pdf#page=35; Atlas source page not inspected.
