@@ -15,10 +15,10 @@ def folder(p):
 done=[r for r in rows if r[6]=='done']; skip=[r for r in rows if r[6]=='skipped']; pend=[r for r in rows if r[6]=='pending']
 def grp(o):
     o=int(o)
-    return 'final' if o<2000 else '2022/other/unrenamed/need renaming/OCTOBER' if o<6000 else 'NOV 26' if o<8000 else 'psych encyclopedia'
+    return 'final' if o<2000 else '2022/other/unrenamed/need renaming/OCTOBER' if o<6000 else 'NOV 26' if o<8000 else 'new folders Gottman/IO (2026-12-15)' if o>=9829 else 'telegram NOV 26 (2026-12-15)' if o>=9363 else 'psych encyclopedia'
 c=collections.Counter(grp(r[0]) for r in done)
 out=[f"# Atlas books log: every book scanned for new terms\n\nSingle master record of the book-scanning project. Source of truth for status is `FINAL_BOOKS_QUEUE.csv`; this file is the readable list (generated {datetime.date.today()}).\n\n## Totals\n\n",
-f"- Books in queue: {len(rows)} (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)\n",
+f"- Books in queue: {len(rows)} (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`; 9363-9828 `telegram NOV 26` batch of 2026-12-15, sorted into Arabic/English/French; 9829+ Gottman/marriage and IO folders of 2026-12-15)\n",
 f"- Done (scanned, terms written): {len(done)} ("+', '.join(f'{k}: {v}' for k,v in c.items())+")\n",f"- Skipped: {len(skip)}\n- Pending: {len(pend)}\n",
 "- Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.\n",
 f"- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` ({int(mm.group(2)):,} terms, {int(mm.group(1)):,} files, 0 duplicates at last merge)\n\n",howto,
