@@ -1,0 +1,50 @@
+dis-dipsomania: written [https://www.encyclopedia.com/medicine/psychology/psychology-and-psychiatry/dipsomania] | badged: modern diagnostic equivalence not fully confirmed, Arabic source page not examined
+dis-dipsophobia: written [https://www.medicalvocabulary.org/term/dipsophobia] | badged: sources are low-authority non-clinical sites, Arabic source page not examined
+dis-dirt-phobia: written [https://dictionary.apa.org/dirt-phobia] | badged: Arabic source page not examined
+dis-disease-phobia: written [https://dictionary.apa.org/disease-phobia] | badged: Arabic source page not examined
+dis-discouraged-borderline-subtype: written [https://www.healthyplace.com/comment/53137] | badged: original Millon text not opened, source is a non-peer-reviewed blog comment, Arabic source page not examined
+dis-discourse-disorders-in-schizophrenia: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3573805] | badged: Arabic source's specific framework not examined, Arabic source page not examined
+dis-dishabillophobia: written [https://www.mentesabiertaspsicologia.com/blog-psicologia/deshabiliophobia-fear-of-undressing-causes-and-treatment] | badged: not a formal DSM/ICD diagnosis, sources are popular sites, Arabic source page not examined
+dis-disinhibited-social-engagement-disorder: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7227130] | badged: general population prevalence not located, Arabic source page not examined
+dis-disingenuous-histrionic-personality-millon: written [https://www.encyclopedia.com/medicine/psychology/psychology-and-psychiatry/histrionic-personality-disorder] | badged: original Millon text not opened, Arabic source page not examined
+dis-disinhibited-attachment-disorder: written [https://en.wikipedia.org/wiki/Disinhibited_attachment_disorder] | badged: full ICD-10 exclusion list not located, Arabic source page not examined
+dis-disintegrative-psychosis: written [https://patient.info/doctor/childhood-disintegrative-disorder-hellers-syndrome] | badged: Arabic source page not examined
+dis-disorder-of-written-expression: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7082241] | badged: original DSM-IV-TR standalone criteria not confirmed from primary source, Arabic source page not examined
+dis-disorders-of-arousal-from-non-rem-sleep: written [https://en.wikipedia.org/wiki/Parasomnia] | badged: exact ICD-11 code/criteria text not opened directly, Arabic source page not examined
+dis-disorders-of-association: written [https://en.wikipedia.org/wiki/Thought_disorder] | badged: Bleuler's exact original phrasing not independently confirmed, Arabic source page not examined
+dis-disorders-of-emotional-range-and-stability: written [https://www.guilford.com/books/Psychodynamic-Diagnostic-Manual/Lingiardi-McWilliams/9781462558711] | badged: exact PDM-3 phrase not opened directly, Arabic source page not examined
+dis-disorders-of-excessive-somnolence: written [https://www.hopkinsguides.com/hopkins/view/Johns_Hopkins_Psychiatry_Guide/787084/all/Hypersomnolence_Disorder] | badged: detailed DSM-5 criteria/treatment behind paywall, Arabic source page not examined
+dis-disorders-of-initiating-and-maintaining-sleep: written [https://meshb.nlm.nih.gov/record/ui?ui=D007319] | badged: no single official DIMS definition located, Arabic source page not examined
+dis-disorganized-schizophrenia: written [https://en.wikipedia.org/wiki/Disorganized_schizophrenia] | badged: Arabic source page not examined
+dis-disruptive-behavior-disorder: written [https://www.cdc.gov/children-mental-health/about/about-behavior-or-conduct-problems-in-children.html] | badged: exact DSM-IV vs DSM-5 chapter history not confirmed from primary DSM text, Arabic source page not examined
+dis-disruptive-impulse-control-and-conduct-disorders: written [https://www.psychiatry.org/Patients-Families/Disruptive-Impulse-Control-and-Conduct-Disorders/What-are-Disruptive-Impulse-Control-and-Conduct] | badged: Arabic source page not examined
+dis-disruptive-behavior-problems: written [https://www.psychiatry.org/Patients-Families/Disruptive-Impulse-Control-and-Conduct-Disorders/What-are-Disruptive-Impulse-Control-and-Conduct] | badged: Arabic source page not examined
+dis-dissocial-personality-disorder: written [https://patient.info/doctor/dissocial-personality-disorder] | badged: Arabic source page not examined
+dis-dissociative-anaesthesia: written [https://www.nami.org/panic-disorder/the-scariest-panic-symptoms-people-dont-talk-about/] | badged: which sense (pharmacological vs symptom) the Arabic source intends not confirmed, Arabic source page not examined
+dis-dissociative-and-conversion-disorders: written [https://gesund.bund.de/en/icd-code-suche/f44] | badged: authoritative WHO description/exclusion notes not opened, Arabic source page not examined
+dis-dissociative-catatonia: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7349713] | badged: term not formally defined, dissociation-specific mechanism not established, Arabic source page not examined
+dis-dissociative-subtype-of-posttraumatic-stress-disorder: written [https://www.ptsd.va.gov/professional/treat/essentials/dissociative_subtype.asp] | badged: exact DSM-5 wording not reproduced from primary source, Arabic source page not examined
+dis-dissociative-trance-disorder: written [https://www.cambridge.org/core/product/993D146C6FFC7E0FEFF23109830F22DD/core-reader] | badged: current ICD-11 criteria not confirmed from WHO source, culture-bound syndrome examples not independently verified, Arabic source page not examined
+dis-dissociative-convulsions: written [https://gesund.bund.de/en/icd-code-suche/f44] | badged: full WHO wording not opened directly, Arabic source page not examined
+dis-dissociative-stupor: written [https://gesund.bund.de/en/icd-code-suche/f44] | badged: full WHO wording not opened directly, Arabic source page not examined
+dis-dissociative-fugue: written [https://en.wikipedia.org/wiki/Dissociative_fugue] | badged: course info from DSM-IV-TR-era sources, Arabic source page not examined
+dis-dissociative-personality-disorder: written [https://www.msdmanuals.com/en-au/professional/psychiatric-disorders/dissociative-disorders/dissociative-identity-disorder] | badged: alternate name usage found in secondary list only, Arabic source page not examined
+dis-dissociative-neurological-symptom-disorder: written [https://www.cismef.org/page/detail/en/ICD11_CA_1069443471] | badged: exact ICD-11 chapter placement unresolved across secondary sources, Arabic source page not examined
+dis-dissociative-disorder-of-childhood: written [https://childmind.org/article/dissociation-signs-and-causes-in-children/] | badged: no single dedicated DSM/ICD category of this exact name located, Arabic source page not examined
+dis-dissociative-disorders: written [https://www.psychiatry.org/Patients-Families/Dissociative-Disorders/What-Are-Dissociative-Disorders] | badged: Arabic source page not examined
+dis-dissociative-disorder-not-otherwise-specified: written [https://en.wikipedia.org/wiki/Other_and_unspecified_dissociative_disorders] | badged: verbatim DSM-IV example list and informal subtype numbering not confirmed from primary source, Arabic source page not examined
+dis-diurnal-enuresis: written [https://en.wikipedia.org/wiki/Diurnal_enuresis] | badged: precise DSM-5 wording not from primary source, Arabic source page not examined
+dis-drapetomania: written [https://en.wikipedia.org/wiki/Drapetomania] | badged: fully confirmed historical term
+dis-double-consciousness: written [https://www.ocf.berkeley.edu/~jfkihlstrom/Sutker_2001.htm] | badged: exact Jung source passage not opened directly, Arabic source page not examined
+dis-doraphobia: written [https://www.rxlist.com/fear_of_fur/definition.htm] | badged: not an officially recognized diagnosis, Arabic source page not examined
+dis-dromophobia: written [https://en.wikipedia.org/wiki/Agyrophobia] | badged: exact relationship to agyrophobia not confirmed from primary source, Arabic source page not examined
+dis-domatophobia: written [https://en.wikipedia.org/wiki/Oikophobia] | badged: no dedicated clinical research source, Arabic source page not examined
+dis-double-depression-dd: written [https://en.wikipedia.org/wiki/Double_depression] | badged: not a formal DSM-5 diagnosis, exact DSM-5 timing criteria not from primary source, Arabic source page not examined
+dis-dramatic-emotional-personality-disorders-cluster-b: written [https://my.clevelandclinic.org/health/diseases/cluster-b-personality-disorders] | badged: Arabic source page not examined
+dis-dromomania: written [https://en.wikipedia.org/wiki/Dromomania] | badged: relationship to dissociative fugue debated among scholars, Arabic source page not examined
+dis-dressing-apraxia: written [https://www.msdmanuals.com/professional/neurologic-disorders/function-and-dysfunction-of-the-cerebral-lobes/apraxia] | badged: right-hemisphere specificity not confirmed from primary source, Arabic source page not examined
+dis-dream-anxiety-disorder: written [https://www.healthline.com/health/nightmare-disorder] | badged: exact DSM-5-TR wording from secondary summary, Arabic source page not examined
+dis-doorknob-phobia: written [https://www.treatmyocd.com/blog/fear-of-doors] | badged: no dedicated clinical term specifically confirmed, Arabic source page not examined
+dis-doubting-mania: written [https://scienceinsights.org/why-is-ocd-called-the-doubting-disease/] | badged: exact original French publication details from secondary source, Arabic source page not examined
+dis-drug-addiction: written [https://www.psychiatry.org/patients-families/addiction-substance-use-disorders/what-is-a-substance-use-disorder] | badged: exact verbatim DSM-5 criteria text not opened directly, Arabic source page not examined
+dis-drug-dependency-insomnia: written [https://www.healthline.com/health/what-is-rebound-insomnia] | badged: dependency mechanism vs short-term discontinuation not fully distinguished in source, Arabic source page not examined
