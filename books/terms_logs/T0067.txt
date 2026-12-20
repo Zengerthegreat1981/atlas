@@ -26,3 +26,25 @@ dis-compulsive-buying: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC8996806
 dis-compulsive-buying-disorder: written [https://www.cambridge.org/core/journals/cns-spectrums/article/buyingshopping-disorderis-there-enough-evidence-to-support-its-inclusion-in-icd11/5ABDCCC3ABBDE71F44394A8D8A7F7DD3] | badged: Arabic source page not examined
 dis-compulsive-masturbation: written [https://www.drugsandalcohol.ie/41519/1/WHO_Clinical_descriptions_and_diagnostic_requirements_ICD-11.pdf] | badged: Arabic source page not examined
 dis-compulsive-personality-disorder-historical-category: written [https://uhra.herts.ac.uk/id/eprint/14201/1/History_and_Epidemiology_of_OCPD_002_.pdf] | badged: Arabic source page not examined
+dis-compulsive-sexual-behavior-disorder: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC9295232] | badged: exact ICD-11 code and Arabic source page not examined
+dis-computer-addiction: written [https://en.wikipedia.org/wiki/Computer_addiction] | badged: APA source not opened directly, Arabic source page not examined
+dis-concussion: written [https://www.cdc.gov/traumaticbraininjury/concussion/] | badged: no single universal MTBI definition across systems, Arabic source page not examined
+dis-conduct-dissocial-disorder: written [https://www.cismef.org/page/detail/en/ICD11_CA_719572464] | badged: WHO ICD-11 browser/CDDR not reached, Arabic source page not examined
+dis-confident-narcissistic-personality-millon: written [https://uspp.csbsju.edu/Research/Pattern-Characteristics.html] | badged: original Millon text not opened directly, Arabic source page not examined
+dis-conflicted-avoidant-personality-millon: written [https://website-personalitycouch-com.pages.dev/blog/avoidant-personality-subtypes] | badged: original Millon text not opened directly, Arabic source page not examined
+dis-confused-mania: written [https://www.chestofbooks.com/health/psychiatry/Manual/Confused-Mania.html] | badged: original Rosanoff edition not opened, Arabic source page not examined
+dis-congenital-disorders: written [https://www.who.int/news-room/fact-sheets/detail/birth-defects] | badged: Arabic source page not examined
+dis-congestive-heart-failure: written [https://www.ummhealth.org/health-library/heart-failure-and-depression] | badged: exact prevalence figures not confirmed from primary source, Arabic source page not examined
+dis-constitutional-personality-disorders: written [https://en.wikipedia.org/wiki/Ernst_Kretschmer] | badged: exact phrase not located verbatim in primary source, Arabic source page not examined
+dis-constructional-apraxia: written [https://en.wikipedia.org/wiki/Constructional_apraxia] | badged: Arabic source page not examined
+dis-contamination-ocd: written [https://health.clevelandclinic.org/contamination-ocd] | badged: not a separate DSM category, Arabic source page not examined
+dis-contreltophobia: written [https://biologyinsights.com/what-is-the-fear-of-being-sexually-assaulted-called/] | badged: informal term not in DSM/ICD, Arabic source page not examined
+dis-conversion-complications-disorder: written [https://journalofethics.ama-assn.org/article/recognizing-and-treating-conversion-disorder/2008-03] | badged: term not confirmed as a standalone diagnosis, source page not opened, Arabic source page not examined
+dis-conversion-disorder: written [https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder] | badged: detailed mechanism not confirmed from primary review, Arabic source page not examined
+dis-conversion-hysteria: written [https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/hysteria] | badged: source is mid-century encyclopedia entry, Arabic source page not examined
+dis-coprophobia: written [https://en.wikipedia.org/wiki/Coprophobia] | badged: specific clinical symptoms/treatment not confirmed from primary source, Arabic source page not examined
+dis-cornelia-de-lange-syndrome: written [https://medlineplus.gov/genetics/condition/cornelia-de-lange-syndrome] | badged: eponym history not verified, Arabic source page not examined
+dis-cortical-blindness: written [https://en.wikipedia.org/wiki/Cortical_blindness] | badged: pupillary reflex claim unreferenced on source, Arabic source page not examined
+dis-cortical-deafness: written [https://en.wikipedia.org/wiki/Cortical_deafness] | badged: prevalence figures not located, Arabic source page not examined
+dis-cortical-dementia: written [https://www.healthline.com/health/dementia/subcortical-dementia] | badged: Arabic source page not examined
+dis-cotard-delusion: written [https://en.wikipedia.org/wiki/Cotard_delusion] | badged: exact original Cotard publication dates not verified from primary source, Arabic source page not examined

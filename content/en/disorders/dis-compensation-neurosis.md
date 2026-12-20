@@ -33,7 +33,7 @@ Clinical diagnosis and legal decisions serve different purposes. A health profes
 
 ## Care
 
-Treatment should address the person's actual symptoms and needs, whether or not a claim is pending. Rehabilitation, medical treatment, psychological support and practical accommodations may be appropriate depending on the assessment. A respectful explanation and a clear plan can support engagement and recovery.
+Treatment should address the person's actual symptoms and needs, regardless of the claim's status. Rehabilitation, medical treatment, psychological support and practical accommodations may be appropriate depending on the assessment. A respectful explanation and a clear plan can support engagement and recovery.
 
 This entry provides historical context, not a diagnosis or legal opinion. New severe symptoms or immediate safety concerns require appropriate medical attention. Using current descriptive language helps avoid turning an uncertain historical concept into an unsupported judgment about a person.
 
