@@ -1,0 +1,50 @@
+dis-exotic-psychosis: written [https://en.wikipedia.org/wiki/Cultural_syndrome] | badged: primary sources (Devereux, Arieti/Meth) known only via secondary summary, Arabic source page not examined
+dis-expectation-neurosis: written [https://archive.org/stream/textbookofpsychi00bleu/textbookofpsychi00bleu_djvu.txt] | badged: exact Bleuler body-text definition not retrieved, Arabic source page not examined
+dis-explosive-asthenic-personality-disorder-historical-category: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3811086] | badged: combined title not confirmed as single historical category vs two adjacent Schneider types, Arabic source page not examined
+dis-explosive-personality: written [https://encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/intermittent-explosive-disorder] | badged: DSM-I/DSM-II terminology history from secondary summary, Arabic source page not examined
+dis-expressive-language-disorder: written [https://en.wikipedia.org/wiki/Expressive_language_disorder] | badged: DSM-5 merger into language disorder not confirmed from primary source, Arabic source page not examined
+dis-externalizing-disorders: written [https://en.wikipedia.org/wiki/Externalizing_disorder] | badged: HiTOP superspectrum not confirmed in detail, Arabic source page not examined
+dis-factitious-disorder-by-proxy: written [https://my.clevelandclinic.org/health/diseases/9834-factitious-disorder-imposed-on-another-fdia] | badged: exact DSM-5-TR criteria not opened directly, Arabic source page not examined
+dis-factitious-disorder-imposed-on-another: written [https://my.clevelandclinic.org/health/diseases/9834-factitious-disorder-imposed-on-another-fdia] | badged: exact DSM-5-TR criteria not opened directly, Arabic source page not examined
+dis-fahrs-disease: written [https://en.wikipedia.org/wiki/Fahr_disease] | badged: epidemiological figures from secondary source not confirmed, Arabic source page not examined
+dis-extensive-personality-disorder: written [https://guides.hostos.cuny.edu/psy142/12-4] | badged: no dedicated diagnostic category of this exact name located, Arabic source page not examined
+dis-fainting-and-panic-disorder: written [https://www.mdedge.com/psychiatry/article/64403/psychiatric-approach-vasovagal-syncope] | badged: evidence from small case series/pilot studies, source book title garbled in manifest, Arabic source page not examined
+dis-false-dementia: written [https://en.wikipedia.org/wiki/Pseudodementia] | badged: lacks single precise diagnostic criteria, Arabic source page not examined
+dis-fanatic-paranoid-personality-millon: written [https://handwiki.org/wiki/Medicine:Paranoid_personality_disorder] | badged: exact Millon primary-source wording not directly opened, Arabic source page not examined
+dis-fear-of-flying: written [https://en.wikipedia.org/wiki/Fear_of_flying] | badged: Arabic source page not examined
+dis-febriphobia: written [https://sciencebasedmedicine.org/fever-phobia/] | badged: febriphobia-specific definitions from informal sources, Arabic source page not examined
+dis-feeding-disorder-of-infancy-or-early-childhood: written [https://encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/feeding-disorder-infancy-or-early-childhood] | badged: DSM-5 renaming not confirmed from primary source, Arabic source page not examined
+dis-feeding-disorders-in-children: written [https://en.wikipedia.org/wiki/Feeding_disorder] | badged: Arabic source page not examined
+dis-feigned-mental-disorder: written [https://encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/malingering] | badged: DSM-5 V code classification not confirmed from primary source, Arabic source page not examined (garbled filename in manifest)
+dis-felinophobia: written [https://en.wikipedia.org/wiki/Ailurophobia] | badged: specific prevalence statistics not available, Arabic source page not examined
+dis-female-dyspareunia: written [https://www.aafp.org/afp/2021/0515/p597] | badged: Arabic source page not examined
+dis-female-hypoactive-sexual-desire-disorder: written [https://www.merckmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/female-sexual-interest-arousal-disorder] | badged: merge rationale from secondary summary, Arabic source page not examined
+dis-feminophobia: written [https://en.wikipedia.org/wiki/Gynophobia] | badged: listed as hyponym not confirmed synonym, Arabic source page not examined
+dis-fetal-alcohol-spectrum-disorders: written [https://www.cdc.gov/fasd/about/index.html] | badged: Arabic source page not examined
+dis-fetal-alcohol-syndrome: written [https://www.cdc.gov/fasd/about/index.html] | badged: Arabic source page not examined
+dis-fetishism: written [https://www.merckmanuals.com/professional/psychiatric-disorders/paraphilic-disorders/overview-of-paraphilias-and-paraphilic-disorders] | badged: exact DSM-5-TR criteria text not opened directly, Arabic source page not examined
+dis-fetishistic-transvestism: written [https://en.wikipedia.org/wiki/Transvestic_disorder] | badged: Arabic source page not examined
+dis-fibromyalgia: written [https://www.cdc.gov/chronic-disease/fibromyalgia/index.html] | badged: Arabic source page not examined
+dis-finger-agnosia: written [https://en.wikipedia.org/wiki/Finger_agnosia] | badged: finger anomia distinction not confirmed from primary source, Arabic source page not examined
+dis-fixation-phobia: written [https://en.wikipedia.org/wiki/Scopophobia] | badged: no dedicated term located, treated as likely related to scopophobia, Arabic source page not examined
+dis-floppy-infant-syndrome: written [https://my.clevelandclinic.org/health/diseases/22223-hypotonia-in-babies] | badged: relevance to a depression/anxiety handbook source not clarified, Arabic source page not examined
+dis-fluency-disorder: written [https://psychdb.com/child/communication/childhood-onset-fluency-disorder] | badged: Arabic source page not examined
+dis-folie-maniaco-melancolique: written [https://www.academie-medecine.fr/150eme-anniversaire-de-la-folie-circulaire/?lang=en] | badged: exact phrase not located verbatim, relied on closely related Falret/Baillarger terms, Arabic source page not examined
+dis-folie-raisonnante: written [https://www.universalis.fr/encyclopedie/paranoia-histoire-du-concept/] | badged: two distinct historical usages identified, exact intended usage unconfirmed, Arabic source page not examined
+dis-food-avoidance-emotional-disorder: written [https://childmind.org/article/what-is-arfid/] | badged: original criteria not located, relied on ARFID as closest modern equivalent, Arabic source page not examined
+dis-forme-fruste-of-bipolar-disorder: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3397420] | badged: exact phrase not located verbatim, relied on subthreshold bipolarity concept, Arabic source page not examined
+dis-formicophilia: written [https://en.wikipedia.org/wiki/Formicophilia] | badged: primary source not located, relies on 1986 case report by now-discredited author, Arabic source page not examined
+dis-francophobia: written [https://en.wikipedia.org/wiki/Anti-French_sentiment] | badged: documented as sociopolitical prejudice not clinical phobia, Arabic source page not examined
+dis-fregoli-delusion: written [https://my.clevelandclinic.org/health/diseases/fregoli-syndrome] | badged: 1927 Courbon/Fail attribution and Capgras comparison from secondary summary, Arabic source page not examined
+dis-frigidity: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3549574] | badged: Arabic source page not examined
+dis-frigophobia: written [https://en.wikipedia.org/wiki/Frigophobia] | badged: pa-leng alternate name not confirmed in direct source, hypochondriasis/OCD link flagged as needing citation, Arabic source page not examined
+dis-frontal-lobe-epilepsy: written [https://en.wikipedia.org/wiki/Frontal_lobe_epilepsy] | badged: Arabic source page not examined
+dis-frontotemporal-dementia: written [https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/frontotemporal-dementia] | badged: Arabic source page not examined
+dis-frontotemporal-lobar-degeneration: written [https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/frontotemporal-dementia] | badged: Arabic source page not examined
+dis-frotteurism: written [https://www.merckmanuals.com/professional/psychiatric-disorders/paraphilias-and-paraphilic-disorders/frotteuristic-disorder] | badged: manifest source predates DSM-5 terminology, Arabic source page not examined
+dis-frontotemporal-neurocognitive-disorder: written [https://www.psychdb.com/geri/dementia/frontotemporal] | badged: Arabic source page not examined
+dis-functional-amnesia: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3485580] | badged: Arabic source page not examined
+dis-functional-disorder: written [https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder] | badged: Arabic source page not examined
+dis-functional-enuresis: written [https://childmind.org/guide/guide-to-enuresis/] | badged: exact historical 1966-era criteria not located, relied on modern enuresis description, Arabic source page not examined
+dis-functional-neurological-symptom-disorder-with-attacks-or-seizures: written [https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder] | badged: exact DSM-5-TR specifier wording not located, NINDS page 403 forbidden, Arabic source page not examined
+dis-functional-psychosis: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC7338913] | badged: Arabic source page not examined
