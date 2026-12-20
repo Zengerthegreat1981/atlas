@@ -1,0 +1,50 @@
+dis-hospital-phobia: written [https://my.clevelandclinic.org/health/diseases/22389-nosocomephobia-fear-of-hospitals] | badged: Arabic source page not examined
+dis-huntingtons-chorea: written [https://medlineplus.gov/genetics/condition/huntington-disease/] | badged: manifest source chapter contents not examined, Arabic source page not examined
+dis-huntingtons-disease: written [https://medlineplus.gov/genetics/condition/huntington-disease/] | badged: Arabic source page not examined
+dis-hyalophagia: written [https://www.merckmanuals.com/home/mental-health-disorders/eating-disorders/pica] | badged: subtype listing from secondary summary, Arabic source page not examined
+dis-hybristophilia: written [https://en.wikipedia.org/wiki/Hybristophilia] | badged: passive/aggressive distinction not confirmed, lack of agreed definition noted, Arabic source page not examined
+dis-hydrargyrophobia: written [https://en.wikipedia.org/wiki/Hydrargyria] | badged: no dedicated source located, meaning inferred from word components, Arabic source page not examined
+dis-hydrocephalus: written [https://medlineplus.gov/ency/article/001571.htm] | badged: Arabic source page not examined
+dis-hydromania: written [https://en.wikipedia.org/wiki/Polydipsia] | badged: hydromania as alternate term not confirmed in primary source, Arabic source page not examined
+dis-hydrophobia: written [https://en.wikipedia.org/wiki/Aquaphobia] | badged: Arabic source page not examined
+dis-hydrophobophobia: written [https://en.wikipedia.org/wiki/Aquaphobia] | badged: no dedicated source located, meaning inferred from word components, Arabic source page not examined
+dis-hygrophobia: written [https://wordinfo.info/unit/1013/page:3/s:hygroscopic%20coefficient] | badged: no clinical source located, Arabic source page not examined
+dis-hylephobia: written [https://wordinfo.info/unit/2723/page:21/s:more%20hygrophobic] | badged: two unrelated senses from single dictionary source, not clinically corroborated, Arabic source page not examined
+dis-hylophobia: written [https://my.klarity.health/what-is-hylophobia/] | badged: general health site not peer-reviewed, Arabic source page not examined
+dis-hypengyophobia: written [https://wordinfo.info/unit/2723/page:21/s:more%20hygrophobic] | badged: no clinical source located, variant spelling noted, Arabic source page not examined
+dis-hyperkinetic-child-syndrome: written [https://en.wikipedia.org/wiki/History_of_attention_deficit_hyperactivity_disorder, https://en.wikipedia.org/wiki/Hyperkinetic_disorder] | badged: Stella Chess attribution from secondary source not confirmed in primary source, Arabic source page not examined
+dis-hyperkinetic-heart-syndrome: written [https://wikidoc.org/index.php/Hyperkinetic_heart_syndrome] | badged: modern status and neurocirculatory asthenia link from secondary summary, Arabic source page not examined
+dis-hyperkinetic-impulse-disorder: written [https://en.wikipedia.org/wiki/History_of_attention_deficit_hyperactivity_disorder] | badged: Arabic source page not examined
+dis-hyperkinetic-motility-psychosis: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC5581892] | badged: hyperkinetic/akinetic subdivision link from secondary summary, Arabic source page not examined
+dis-hyperkinetic-reaction-of-childhood: written [https://en.wikipedia.org/wiki/History_of_attention_deficit_hyperactivity_disorder] | badged: Arabic source page not examined
+dis-hypermania: written [https://en.wikipedia.org/wiki/Mania] | badged: term not found in formal diagnostic literature, Arabic source page not examined
+dis-hyperparathyroidism: written [https://www.cambridge.org/core/journals/bjpsych-advances/article/primary-hyperparathyroidism-and-psychiatry-manifestations-causes-and-management/244AE2F2C49F37C671A725650E8BD8BF] | badged: Arabic source page not examined
+dis-hyperphilia: written [https://en.wikipedia.org/wiki/Limerence] | badged: no clinical source for hyperphilia itself located/directly opened, Arabic source page not examined
+dis-hypersensitive-avoidant-personality-millon: written [https://www.idrlabs.com/avoidant-personality-style.php] | badged: Millon's own original text not directly opened, Arabic source page not examined
+dis-hypersensitive-or-overresponsive-disorder: written [https://childmind.org/article/sensory-processing-issues-explained/] | badged: PDM-3 specific framing not directly examined, Arabic source page not examined
+dis-hypersexual-behavior: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3836191] | badged: final DSM-5 adoption outcome not confirmed from primary source, Arabic source page not examined
+dis-hypertensive-encephalopathy: written [https://my.clevelandclinic.org/health/diseases/hypertensive-encephalopathy] | badged: psychiatric angle not addressed by source, Arabic source page not examined
+dis-hyperthyroidism: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3019023] | badged: Arabic source page not examined
+dis-hyphenophilia: written [https://en.wikipedia.org/wiki/Aphephobia] | badged: no dedicated source located for the term itself, only related fear term confirmed, Arabic source page not examined
+dis-hypnophobia: written [https://my.clevelandclinic.org/health/diseases/22645-somniphobia] | badged: name equivalence drawn from dictionary sources not single combined source, Arabic source page not examined
+dis-hypocalcemia: written [https://my.clevelandclinic.org/health/diseases/23143-hypocalcemia] | badged: Arabic source page not examined
+dis-hypochondriacal-disorder: written [https://en.wikipedia.org/wiki/Hypochondria] | badged: Arabic source page not examined
+dis-hypochondriacal-neurosis: written [https://en.wikipedia.org/wiki/Hypochondria] | badged: Arabic source page not examined
+dis-hypochondriacal-personality-disorder: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC3449016] | badged: not a formally recognized standalone diagnosis, Arabic source page not examined
+dis-hypochondriacal-reflex-psychosis: written [https://en.wikipedia.org/wiki/Wilhelm_Griesinger] | badged: exact term not located, underlying detail source 403 forbidden, Arabic source page not examined
+dis-hypochondriasis: written [https://en.wikipedia.org/wiki/Hypochondria, https://pmc.ncbi.nlm.nih.gov/articles/PMC3449016] | badged: Arabic source page not examined
+dis-hypoglycemia: written [https://www.harvardhealth.org/a-to-z/hypoglycemia-a-to-z] | badged: Arabic source page not examined
+dis-hypomanic-personality-disorder: written [https://www.idrlabs.com/hypomanic-personality-style.php] | badged: Klein's original definition not directly confirmed, Arabic source page not examined
+dis-hypoparathyroidism: written [https://medlineplus.gov/ency/article/000385.htm] | badged: psychiatric manifestations not confirmed in directly opened primary source, Arabic source page not examined
+dis-hypophrenia: written [https://en.wiktionary.org/wiki/hypophrenia] | badged: Drever dictionary entry not directly examined, Arabic source page not examined
+dis-hyposensitive-or-underresponsive-disorder: written [https://childmind.org/article/sensory-processing-issues/] | badged: PDM-3 specific framing not directly examined, Arabic source page not examined
+dis-hypothermia: written [https://en.wikipedia.org/wiki/Hypothermia] | badged: Arabic source page not examined
+dis-hypothyroidism: written [https://medlineplus.gov/hypothyroidism.html] | badged: secondary-source psychiatric details not confirmed in primary source, Arabic source page not examined
+dis-hypoxyphilia: written [https://en.wikipedia.org/wiki/Erotic_asphyxiation] | badged: Arabic source page not examined
+dis-hyprophobia: written [https://wordinfo.info/unit/2723/page:21] | badged: no source located defining term, confirmed absence from phobia-term listing, Arabic source page not examined
+dis-hypsiphobia: written [https://en.wiktionary.org/wiki/hypsophobia, https://wordinfo.info/unit/2723/page:21] | badged: Arabic source page not examined
+dis-hysteria: written [https://en.wikipedia.org/wiki/Conversion_disorder] | badged: DSM edition detail inconsistent in source, Arabic source page not examined
+dis-hysteria-of-delusional-beliefs: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC9479780/] | badged: exact term not located, closest related concept (hysterical psychosis) used instead, Arabic source page not examined
+dis-hysterical-absence: written [https://www.aafp.org/pubs/afp/issues/2005/0901/p849.html] | badged: exact term not located, related concept described instead, Arabic source page not examined
+dis-hysterical-amnesia: written [https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia] | badged: historical naming link not directly confirmed, Arabic source page not examined
+dis-hysterical-anorexia: written [https://en.wikipedia.org/wiki/History_of_anorexia_nervosa] | badged: Lawrence source framing not directly examined, Arabic source page not examined
