@@ -1,0 +1,50 @@
+tec-comparing-risk-versus-risk: written [google.com/goto Bookey summary; https://www.studocu.com/in/document/savitribai-phule-pune-university/clinical-psychology/cognitive-therapy-techniques-a-comprehensive-guide-2nd-ed/159556371] | badged: Leahy chapter text (p. 288) not opened directly
+tec-completion-projective-methods: written [https://psychology.jrank.org/pages/506/Projective-Techniques.html] | badged: Arabic source قياس الشخصيه (p. 549) not opened directly
+tec-construction-projective-methods: written [https://psychology.jrank.org/pages/506/Projective-Techniques.html] | badged: Arabic source قياس الشخصيه (p. 549) not opened directly
+tec-concept-identification-tasks: written [https://quizlet.com/454772915/concept-formation-coglab-flash-cards/] | badged: Arabic source الأسس المعرفية للتكوين العقلي (p. 739) not opened directly
+tec-concrete-spellings: written [https://www.readingrockets.org/topics/learning-disabilities/articles/spelling-and-students-learning-disabilities] | badged: term could not be confirmed as a named technique; source title OCR-corrupted
+tec-concurrent-family-therapy: written [https://dictionary.apa.org/concurrent-therapy] | badged: Arabic source علم النفس الاكلينيكي د. تيموثي (p. 704) not opened directly
+tec-confidant-technique: written [https://blatner.com/adam/pdntbk/revisioningpd408.html] | badged: term could not be confirmed as a distinct named psychodrama technique; Arabic source السيكودراما (p. 37) not opened directly
+tec-confirmation-reinforcement: written [https://onlinelibrary.wiley.com/doi/10.1002/jeab.70073] | badged: Arabic source علم النفس التربوي نشواتي (p. 574) not opened directly
+tec-confirmatory-feedback: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC4483520/] | badged: Arabic source دليل المرشد (p. 428) not opened directly
+tec-confrontation: written [https://quizlet.com/78249603/chapter-8-challenging-skills-flash-cards/] | badged: Arabic source دليل المرشد (p. 422) not opened directly
+tec-corrective-feedback: written [https://www.praxisnotes.com/learn/glossary/corrective-feedback] | badged: Arabic source دليل المرشد (p. 428) not opened directly
+tec-constricting-alternatives: written [general Leahy CBT research, book existence confirmed; term itself not confirmed] | badged: term could not be confirmed as a distinct named technique; Arabic source (p. 446) not opened directly
+tec-content-to-process-shift: written [https://www.linkedin.com/pulse/20141003203500-35949249-content-vs-process] | badged: Arabic source سلسلة الممارس النفسى (p. 92) not opened directly
+tec-contingent-electric-shock: written [https://ilaba.org/contingent-electric-skin-shock/] | badged: Arabic source التوجيه والأرشاد النفسي للأطفال الصغار (p. 390) not opened directly
+tec-continuous-exposure: written [https://my.clevelandclinic.org/health/treatments/25067-exposure-therapy] | badged: Arabic source (p. 372) not opened directly
+tec-controlled-therapeutic-discussions: written [https://www.ncbi.nlm.nih.gov/books/NBK64211/] | badged: Arabic source العلاج الجماعي (p. 1) not opened directly
+tec-convulsive-shock-therapy: written [https://medicine.jrank.org/pages/550/Electroconvulsive-Therapy-Historical-origins.html] | badged: Arabic dictionary زهران (p. 533) not opened directly
+tec-cooling-down-behaviors: written [https://cristinaschmidt.com/blog-post/a-glossary-of-terms-in-psychodrama-and-sociometry/] | badged: Arabic source الصيود (p. 241) not opened directly
+tec-coping-desensitization: written [Goldfried & Trier 1974, via scholar.google.com] | badged: exact labeled term not directly confirmed; Arabic source بارلو (PDF p. 1243) not opened directly
+tec-cost-benefit-analysis-of-a-thought: written [https://www.therapistaid.com/therapy-worksheet/cost-benefit-analysis] | badged: Arabic source ليهي (p. 96) not opened directly
+tec-cost-benefit-analysis-of-behavior-or-habits: written [https://smartrecovery.org/cost-benefit-analysis] | badged: Arabic source (p. 181) not opened directly
+tec-cost-benefit-analysis-worksheet: written [https://behavioraltherapytechniques.com/worksheets/pros-and-cons.pdf] | badged: Arabic DBT source (p. 94) not opened directly
+tec-counselling-relationship: written [https://www.studocu.com/in/document/mahatma-gandhi-university/bsc-psychology/core-conditions-of-counselling/70744684] | badged: Arabic source (p. 1) not opened directly
+tec-covert-self-reinforcement: written [https://verhaltenstherapeut.wien/en/self-reinforcement-self-control/; https://pubmed.ncbi.nlm.nih.gov/7410571/] | badged: Arabic source (p. 1) not opened directly
+tec-cox-ii-inhibitors: written [https://www.ajgponline.org/article/S1064-7481(12)62064-8/abstract] | badged: Arabic drug reference (p. 94) not opened directly
+tec-creating-false-dichotomies: written [https://www.medicalnewstoday.com/articles/cognitive-distortions] | badged: Arabic source ليهي (p. 97) not opened directly
+tec-cue-extinction: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC2990695/; https://behavehealth.com/glossary/extinction-psychology] | badged: Arabic source (p. 1) not opened directly
+tec-cumulative-scaling-guttman: written [https://www.scribd.com/presentation/131148874/Attitude-Scales] | badged: Arabic source (p. 1) not opened directly
+tec-dalton-plan: written [https://academickids.com/encyclopedia/index.php/Dalton_Plan] | badged: Arabic source (p. 1) not opened directly
+tec-decatastrophizing: written [https://www.markzausstherapy.com/uploads/2/5/7/4/25743729/decatastrophizing.pdf] | badged: Arabic source ليهي (p. 98) not opened directly
+tec-decatastrophizing-continuum: written [https://www.markzausstherapy.com/uploads/2/5/7/4/25743729/decatastrophizing.pdf] | badged: Arabic source ليهي (p. 99) not opened directly
+tec-decentralization-of-treatment: written [https://www.hifa.org/dgroups-rss/who-guidance-supporting-transition-community-based-mental-health-and-social-care] | badged: Arabic source (p. 1) not opened directly
+tec-decision-for-a-future-self: written [https://www.autonotes.ai/interventions/future-self-visualization-in-session/] | badged: Arabic source ليهي (p. 100) not opened directly
+tec-deepening-relaxation-techniques: written [https://www.hypnosis.org/hypnosis-news-and-research/a-great-induction-script-and-deepening-technique/] | badged: Arabic source (p. 1) not opened directly
+tec-defense-attorney: written [https://greaterchangehealth.com/therapies/trial-based-cognitive-therapy] | badged: Arabic source ليهي (p. 101) not opened directly
+tec-demographic-self-disclosure: written [https://files.eric.ed.gov/fulltext/ED268411.pdf] | badged: Arabic source (p. 2) not opened directly
+tec-depolarizing-comparisons: written [https://www.bookey.app/book/cognitive-therapy-techniques] | badged: Arabic source ليهي (p. 102) not opened directly
+tec-depot-antipsychotics: written [https://www.myschizophreniateam.com/resources/long-acting-injectable-antipsychotics-for-schizophrenia-what-to-know] | badged: Arabic drug reference (p. 95) not opened directly
+tec-describing-emotional-schemas: written [https://i-cbt.org.ua/wp-content/uploads/2017/11/Leahy_2002_A-model_of_emotional_schemas.pdf] | badged: Arabic source ليهي (p. 103) not opened directly
+tec-deserted-island-technique: written [https://www.scribd.com/document/970103132/Dynamics-of-the-deserted-island] | badged: Arabic source (p. 2) not opened directly
+tec-detective-technique: written [https://www.emorahealth.com/activities/socratic-questioning] | badged: Arabic source ليهي (p. 104) not opened directly
+tec-developing-a-more-positive-schema: written [https://www.studocu.com schema modes & worksheets] | badged: Arabic source (p. 1) not opened directly
+tec-dibenzoxazepines: written [Wikipedia Loxapine; https://pmc.ncbi.nlm.nih.gov Popovic et al. 2015] | badged: Arabic drug reference not opened directly
+tec-diagnostic-and-therapeutic-interview: written [https://www.psychiatryonline.org/doi/10.1176/appi.books.9781615378746.lg01] | exact term confirmed verbatim in source | badged: Arabic source (p. 2) not opened directly
+tec-developing-motivation-to-modify-the-schema: written [https://www.cognitivetherapyandtrainingcenter.com/cognitive-therapy-of-schema-change, https://harleytherapy.com/blog/posts/what-is-schema-therapy] | badged: Arabic source فنيات العلاج المعرفي دليل الممارسين (p. 505) not opened directly
+tec-developing-new-adaptive-rules-standards-and-assumptions: written [https://www.shortform.com/blog/cognitive-behavior-therapy-basics-and-beyond/] | badged: Arabic source فنيات العلاج المعرفي دليل الممارسين (p. 179) not opened directly
+tec-direct-dialogue-technique: written [https://albertellis.org/wp-content/uploads/2021/09/Techniques-for-Disputing-Irrational-Beliefs-5.pdf, https://www.simplypsychology.org/rational-emotive-behavior-therapy.html] | badged: Arabic source فنيات العلاج المعرفي السلوكي (p. 1) not opened directly
+tec-direct-retraining: written [https://www.hogrefe.com/de/shop/media/downloads/sample-reports/9780889373341_lese.pdf] | heavily hedged, term not directly confirmed | badged: Arabic source التوجيه والارشاد النفسي للأطفال الصغار (p. 375) not opened directly
+tec-directed-warm-up: written [https://psychodrama.org.nz/wp-content/uploads/resources/training-manual-psychodrama-trainees.pdf] | exact term "director-directed warm up" confirmed verbatim in source | badged: Arabic source السيكودراما (p. 17) not opened directly
+tec-directing-skills: written [https://www.apa.org/education/ce/beyond-microskills.pdf] | "Directives" microskill (Ivey & Ivey 2007) confirmed | badged: Arabic source كتاب الارشاد النفسي د. صفاء (p. 182) not opened directly
