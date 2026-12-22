@@ -824,6 +824,14 @@ html[data-theme=dark] :is(.tbtn.on,.pvfoot .tbtn.pri,.pinbtn.on,.studybar .sbtn.
  #savedPrint article>p{overflow-wrap:anywhere;font-size:9pt}
  #savedPrint .node{overflow:visible;break-inside:auto}
 }
+.searchbox #q{padding-inline:36px 46px}
+.searchbox .ic{inset-inline-start:12px;inset-inline-end:auto;pointer-events:none}
+#qClear{position:absolute;inset-inline-end:0;top:0;width:44px;height:44px;background:none;color:var(--accent);font-size:22px;border:none;cursor:pointer}
+.qempty,.mineempty,#tiList>.lede,.pvlede[role],#app .lede:is([role=status],[role=alert]){background:var(--soft);border-inline-start:3px solid var(--accent);color:var(--ink);border-radius:8px;padding:12px 16px;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+#app .lede[role=alert],.pvlede[role=alert],.qempty[role=alert]{border-color:var(--warn);background:var(--warnsoft)}
+#partAgain,#pvAgain{min-height:44px;border-color:var(--accent);font-weight:700}
+.cardTitle{display:block;width:100%;text-align:start;font:inherit;color:var(--accent);border:0;padding:0;min-height:44px;background:transparent;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+[data-card]:focus-within{border-color:var(--accent)}
 </style>
 </head>
 <body>

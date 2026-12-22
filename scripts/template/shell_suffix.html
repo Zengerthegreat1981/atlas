@@ -1525,10 +1525,10 @@ function renderNode(key,forPrint=false){
   main+='<div class="node" id="rn-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:10px">اقرأ بعد كذلك</div>'+
    '<div class="rnext">'+rn.map(r=>{
     const rc=typeClass(r.type);
-    return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-go="'+escHTML(r.id)+'">'+
+    return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-card="'+escHTML(r.id)+'">'+
      (r.reason?'<span class="rnrel">'+escHTML(r.reason)+'</span>':'')+
      '<div style="margin-bottom:6px">'+typeBadge({type:r.type,id:''},false)+'</div>'+
-     '<h6>'+escHTML(r.title)+'</h6>'+
+     '<h6><button class="cardTitle" type="button" data-go="'+escHTML(r.id)+'">'+escHTML(r.title)+'</button></h6>'+
      (r.tgtLede?'<div class="mdbody">'+md(r.tgtLede)+'</div>':'')+
      '</div>';
    }).join('')+'</div></div>';
@@ -2336,6 +2336,8 @@ function renderCompareEntries(a,b){
 window.renderCompareEntries=renderCompareEntries;
 
 document.addEventListener('click',ev=>{
+ const card=ev.target.closest('[data-card]');
+ if(card&&!ev.target.closest('a,button,[data-go],[role=button]')&&!String(getSelection())){go(card.dataset.card);return;}
  const g=ev.target.closest('[data-go]'); if(g){ev.stopPropagation();go(g.dataset.go);}
 });
 document.getElementById('homeBtn').onclick=()=>{
@@ -2674,6 +2676,7 @@ function qSay(t) {
   el.textContent = t;
 }
 function qClose() {
+  const clear=document.getElementById('qClear');if(clear)clear.hidden=true;
   const box = document.getElementById('qres');
   box.classList.remove('on'); box.innerHTML = '';
   document.getElementById('q').setAttribute('aria-expanded', 'false'); document.getElementById('q').removeAttribute('aria-activedescendant');
@@ -2697,7 +2700,14 @@ function qOpen(it) {
 }
 function initSearch() {
   const inp = document.getElementById('q');
+  const clear=document.createElement('button');
+  clear.id='qClear';clear.type='button';clear.hidden=true;
+  clear.textContent='×';clear.setAttribute('aria-label',IS_EN?'Clear search':'مسح البحث');
+  inp.after(clear);
+  clear.onclick=()=>{inp.value='';qClose();inp.focus();};
+  inp.addEventListener('focus',()=>{if(inp.value.trim())inp.dispatchEvent(new Event('input'));});
   inp.addEventListener('input', () => {
+    clear.hidden=!inp.value;
     const v = inp.value.trim();
     if (v.length < 1) { qClose(); return; }
     inp.setAttribute('aria-expanded', 'true');
@@ -2974,7 +2984,7 @@ function tplDrawer() {
 /* ---------- 9. الإتاحة ---------- */
 function a11yPass(root) {
   root.querySelectorAll('h6:not([aria-level])').forEach(h => h.setAttribute('aria-level', root.id === 'pv' ? '2' : '3'));
-  root.querySelectorAll('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl')
+  root.querySelectorAll('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind]')
     .forEach(el => {
       if (!el.hasAttribute('tabindex')) el.tabIndex = 0;
       if (!el.hasAttribute('role')) el.setAttribute('role', 'button');
@@ -2984,7 +2994,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key !== 'Enter' && ev.key !== ' ') return;
   const t = ev.target;
   if (!t || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.tagName === 'BUTTON') return;
-  if (t.matches('#brandBtn, [data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl, .gloss')) {
+  if (t.matches('#brandBtn, [data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind], .gloss')) {
     ev.preventDefault(); t.click();
   }
   if (ev.key === 'Escape') { drawerClose(); hideGlossPop(); }
@@ -3088,7 +3098,7 @@ function crossSchoolHTML() {
     '<div style="font-size:12.5px;color:var(--muted)">أربعة عناصر مكتوبة تصف أين تلتقي هذه المدرسة بغيرها وأين تفترق. ' +
     'وهي الخانة التي سيتوسّع منها الأطلس إلى بقية المدارس.</div>' +
     '<div class="relgrid">' + rels.map(([k, n]) =>
-      '<div class="relcard" data-go="' + escHTML(k) + '"><h5>' + escHTML(n.title) + '</h5><p>' + plain(n.lede) + '</p></div>').join('') +
+      '<div class="relcard" data-card="' + escHTML(k) + '"><h5><button class="cardTitle" type="button" data-go="' + escHTML(k) + '">' + escHTML(n.title) + '</button></h5><p>' + plain(n.lede) + '</p></div>').join('') +
     '</div></div>';
 }
 

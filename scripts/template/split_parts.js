@@ -68,7 +68,19 @@
   let textFailed = false;
   const refresh = () => { const q = document.getElementById('q'), c = document.getElementById('cmpQ');
     if (q === document.activeElement && q.value.trim()) q.dispatchEvent(new Event('input')); if (c && c.value.trim()) c.dispatchEvent(new Event('input')); };
-  const askText = () => { const asking = asked.has(TEXT), w = text(); if (!w || asking) return; textFailed = false; w.then(refresh, () => { textFailed = true; }); };
+  const askText = () => { const asking = asked.has(TEXT), w = text(); if (!w || asking) return; textFailed = false; w.then(refresh, () => {
+    textFailed = true;
+    const q=document.getElementById('q');
+    if(q.value.trim()&&document.getElementById('qres').classList.contains('on')){
+      const hits=_searchIdx(q.value.trim());
+      if(hits.length&&!hits.fuzzy)_qRender(hits,q.value.trim());
+      else{
+        const error=L('تعذّر تحميل الفهرس الكامل. أعد الكتابة للمحاولة مجدداً.','Full index unavailable. Type again to retry.');
+        document.getElementById('qres').innerHTML='<div class="qempty" role="alert">'+error+'</div>';
+        QCUR=-1;QLIST=[];qSay(error);
+      }
+    }
+  }); };
   document.getElementById('q').addEventListener('focus', askText);
   const _searchIdx = searchIdx; searchIdx = function (qs) { askText(); return _searchIdx(qs); };
   const _qRender = qRender;
