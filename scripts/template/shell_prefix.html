@@ -785,6 +785,18 @@ h1 bdi,.cnow bdi{display:inline-block}
 .qitem .qk{grid-column:2;grid-row:1}
 .qitem.cur{outline:2px solid var(--accent);outline-offset:-2px}
 .qres{max-height:min(62dvh,32rem);overscroll-behavior:contain}
+@media(max-width:760px),(hover:none){
+ #schoolsFlyout,.hasflyout .flyarrow{display:none}
+ .moremenu.on{overflow:auto;max-height:calc(100dvh - 76px)}
+}
+.moremenu button,#tiClear,.tifilters select,.tifilters input,#tiList .chip.link{min-height:44px}
+#tiClear{color:var(--accent);border-color:currentColor}
+#tiList .chip.link{display:inline-flex;align-items:center}
+@media(max-width:640px){
+ .tifilters{display:grid;grid-template-columns:minmax(0,1fr)}
+ .tifl{display:grid;grid-template-columns:5em minmax(0,1fr);align-items:center}
+ .tifilters :is(input,select){width:100%;min-width:0}
+}
 </style>
 </head>
 <body>

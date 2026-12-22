@@ -2205,22 +2205,31 @@ function renderTypeIndex(type){
    '<a onclick="goAtlasHome()">الأطلس</a> ← '+
    '<span class="cnow">'+escHTML(title)+'</span></div>'+
   '<div class="node"><div class="nodetop"><h1>'+escHTML(title)+'</h1></div>'+
-  '<div class="meta"><span class="tag">النوع: <b>'+escHTML(type)+'</b></span><span class="tag">العدد: <b id="tiCount">'+items.length+'</b></span></div>'+
+  '<div class="meta"><span class="tag">النوع: <b>'+escHTML(type)+'</b></span><span class="tag">العدد: <b id="tiCount" dir="ltr" role="status">'+items.length+'</b></span></div>'+
   (items.length>30?'<div class="tifilters"><input id="tiQ" type="search" placeholder="'+L('صفِّ هذه القائمة…','Filter this list…')+'" aria-label="'+L('صفِّ هذه القائمة','Filter this list')+'">'+
    (Object.keys(cc).length?sel('tiCountry',L('البلد','Country'),opt('',L('كل البلدان','All countries'))+Object.entries(cc).sort((a,b)=>b[1]-a[1]).map(([c,k])=>opt(c,c+' ('+k+')')).join('')):'')+
    (Object.keys(cs).some(Boolean)?sel('tiCent',L('الفترة','Period'),opt('',L('كل الفترات','All periods'))+Object.keys(cs).filter(Boolean).sort((a,b)=>a-b).map(c=>opt(c,centLabel(c)+' ('+cs[c]+')')).join('')+(cs['']?opt('none',L('بلا تاريخ','Undated')+' ('+cs['']+')'):'')):'')+
-   sel('tiSort',L('الترتيب','Sort'),opt('az',L('أبجدياً','A–Z'))+opt('links',L('الأكثر ارتباطاً','Most linked')))+'</div>':'')+
+   sel('tiSort',L('الترتيب','Sort'),opt('az',L('أبجدياً','A–Z'))+opt('links',L('الأكثر ارتباطاً','Most linked')))+
+   '<button type="button" class="tbtn" id="tiClear" hidden>'+L('إعادة ضبط','Reset filters')+'</button></div>':'')+
   '<div class="chips" id="tiList" style="margin-top:14px"></div>'+
   (items.length?'':'<p class="lede">لا عناصر من هذا النوع بعد.</p>')+
   '</div>'+footer();
+ const reset=document.getElementById('tiClear');
+ if(reset)reset.onclick=()=>{
+  Object.assign(f,{q:'',country:'',cent:'',sort:'az',shown:300});
+  app.querySelectorAll('.tifilters select').forEach(el=>el.selectedIndex=0);
+  const q=document.getElementById('tiQ');q.value='';q.focus();draw();
+ };
  const draw=()=>{ const qn=norm(f.q);
+  if(reset)reset.hidden=!(f.q||f.country||f.cent||f.sort!=='az');
   const list=items.filter(([,n])=>(!f.country||(n.country&&facetParts(n.country,'country').includes(f.country)))&&(!f.cent||(f.cent==='none'?cent(n)==='':cent(n)===f.cent))&&(!qn||norm(n.title+' '+(n.en||'')).indexOf(qn)>=0));
   list.sort(f.sort==='links'?((a,b)=>(deg.get(b[0])||0)-(deg.get(a[0])||0)):((a,b)=>coll.compare(String(a[1].title),String(b[1].title))));
   document.getElementById('tiList').innerHTML=list.slice(0,f.shown).map(([id,n])=>'<span class="chip link" style="border-inline-start:3px solid var(--type-'+tc+')" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</span>').join('')+
    (list.length>f.shown?'<button class="chip link" type="button" id="tiMore">'+L('اعرض المزيد','Show more')+' ('+(list.length-f.shown)+')</button>':'')+
    (list.length||!items.length?'':'<p class="lede">'+L('لا عنصر يطابق هذا الاختيار.','Nothing matches this choice.')+'</p>');
   document.getElementById('tiCount').textContent=list.length===items.length?items.length:list.length+' / '+items.length;
-  const m=document.getElementById('tiMore'); if(m) m.onclick=()=>{ f.shown+=600; draw(); };
+  a11yPass(document.getElementById('tiList'));
+  const m=document.getElementById('tiMore'); if(m) m.onclick=()=>{ const first=f.shown; f.shown+=600; draw(); document.querySelectorAll('#tiList [data-go]')[first]?.focus(); };
  };
  const on=(id,ev,key)=>{ const el=document.getElementById(id); if(el) el.addEventListener(ev,()=>{ f[key]=el.value; f.shown=300; draw(); }); };
  on('tiQ','input','q'); on('tiCountry','change','country'); on('tiCent','change','cent'); on('tiSort','change','sort');
@@ -2844,6 +2853,7 @@ function schoolsDrawer() {
   const body = '<p class="pvlede">الأطلس مبنيّ ليضمّ عدة مدارس. هذه الوحدة هي الأولى، والخانات الأخرى مفتوحة في البنية ولم يُكتب محتواها بعد.</p>' +
     '<div class="schoolgrid">' + SCHOOLS.map(s =>
       '<div class="schoolcard ' + s.st + '"><b>' + escHTML(s.t) + '</b>' +
+      (s.st==='ready'&&!IS_EN?'<button type="button" class="tbtn" data-go="'+HOME+'">'+(IS_EN?'Open school':'افتح المدرسة')+'</button>':'')+
       '<span class="st">' + (s.st === 'ready' ? 'جاهزة · ' : 'لا وحدةَ طبقاتٍ لها بعد · ') + escHTML(s.note) + '</span></div>').join('') + '</div>' +
     '<h6 aria-level="2">ما الذي يربطها الآن</h6>' +
     '<div class="chips">' + Object.entries(DATA.nodes).filter(([k, n]) => n.type === 'علاقة بين مدرستين')
@@ -3363,7 +3373,7 @@ function initV2() {
   document.getElementById('typesBtn').onclick = () => typesDrawer();
   document.getElementById('countriesBtn').onclick = () => countriesDrawer();
   document.getElementById('languagesBtn').onclick = () => languagesDrawer();
-  document.getElementById('timelineBtn').onclick = () => goTimeline();
+  document.getElementById('timelineBtn').onclick = () => goGlobalTimeline();
 
   /* تعبئة القائمة الفرعية للمدارس — تظهر عند مرور الفأرة أو التركيز */
   const flyout = document.getElementById('schoolsFlyout');
