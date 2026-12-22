@@ -1,0 +1,74 @@
+{
+"root": "fld-arab-thought",
+"root_folder": "fields",
+"paths": [
+[
+"Start Here: Fields",
+[
+"fld-critique-of-arab-reason",
+"fld-nahda-modern-arab-thought"
+]
+],
+[
+"Schools and Approaches",
+[
+"sch-contemporary-arab-movements",
+"sch-islamic-ethics-political",
+"sch-nahda-modernization",
+"sch-arabic-linguistic-literary",
+"sch-medieval-islamic-philosophy",
+"sch-early-islamic-classical",
+"sch-pre-islamic-arabian",
+"sch-womens-intellectual-traditions",
+"sch-bayt-al-hikma-translation"
+]
+],
+[
+"Key Figures",
+[
+"thk-abu-hanifa",
+"thk-zuhayr-abi-sulma",
+"thk-imru-qais",
+"thk-hafiz",
+"thk-qasim-amin",
+"thk-hind-utba",
+"thk-rabia-adawiyyah",
+"thk-thabit-qurra",
+"thk-nawal-el-saadawi",
+"thk-rumi",
+"thk-sibawayhi"
+]
+],
+[
+"Core Concepts",
+[
+"con-political-authority-islam",
+"con-rationalism-early-islam",
+"con-postcolonial-feminism",
+"con-pre-islamic-metaphysics",
+"con-oral-tradition-arabian",
+"con-jahiliyyah-cosmology",
+"con-nationalism-identity",
+"con-poetry-spirituality",
+"con-confrontation-western",
+"con-democratization-movements",
+"con-european-engagement",
+"con-kalam-theology"
+]
+],
+[
+"Landmark Works",
+[
+"wrk-governance-mawardi",
+"wrk-ihya-ulum-al-din",
+"wrk-metaphysics-ibn-sina",
+"wrk-canon-ibn-sina",
+"wrk-diwan-rumi",
+"wrk-liberation-women",
+"wrk-womens-liberation-saadawi",
+"wrk-incoherence-incoherence",
+"wrk-kitab-sibawayhi"
+]
+]
+]
+}

@@ -1,0 +1,10 @@
+content
+/index*.html
+/data*.json
+/split/
+__pycache__/
+._*
+.DS_Store
+/reports/
+/reference/
+/reference
