@@ -255,6 +255,25 @@ EN_CHROME_SUFFIX = [
 
 UI_STRINGS_EN = os.path.join(TEMPLATE_DIR, "ui_strings_en.json")
 
+# Content writes one type several ways (43 spellings in content/ar). The page matches types by exact text,
+# so each spelling became its own type with no colour and no place in "browse by type". The HTML shows one
+# spelling per type; the original stays in `type_raw`. data.json is written raw. See CONTENT-ISSUES.md §2.
+TYPE_CANON = {
+    "مفكّر": "مفكر", "thinker": "مفكر", "concept": "مفهوم", "school": "مدرسة", "جدال": "جدل",
+    "work": "عمل", "أثر": "عمل", "دراسة": "دراسة وبحث", "instrument": "أداة قياس", "branch": "فرع",
+    "organization": "مؤسسة", "منظمة": "مؤسسة", "technique": "تقنية/تدخل علاجي", "procedure": "إجراء",
+    "سؤال توليدي": "سؤال مولِّد",
+}
+
+
+def canon_types(nodes):
+    out = {}
+    for k, n in nodes.items():
+        t = n.get("type")
+        c = TYPE_CANON.get(t.strip() if isinstance(t, str) else t)
+        out[k] = dict(n, type=c, type_raw=t) if c else n
+    return out
+
 
 TYPE_EN = {
     "دراسة": "Study", "عمل": "Work", "عمل / كتاب": "Work / Book", "عمل / مقالة": "Work / Article", "تقنية/تدخل علاجي": "Technique / therapeutic intervention",
@@ -263,7 +282,7 @@ TYPE_EN = {
     "دراسة وبحث": "Study and research", "بديهية/مبدأ تأسيسي": "Axiom / founding principle",
     "نقد خارجي موثَّق": "Documented external critique", "حوار مع مدرسة مجاورة": "Dialogue with a neighbouring school",
     "حدث تاريخي": "Historical event", "خبرة معيشة": "Lived experience", "استعارة/مجاز مؤسِّس": "Founding metaphor",
-    "سؤال مولِّد": "Generative question", "مجال": "Field", "نظام تصنيف تشخيصي": "Diagnostic classification system", "مفكرون": "Thinkers", "مفكرة": "Thinker", "منهج": "Method", "فرع": "Branch", "حقل": "Field", "تدخّل": "Intervention", "متلازمة": "Syndrome", "مصطلح لغوي متنازع عليه": "Contested linguistic term",
+    "سؤال مولِّد": "Generative question", "مجال": "Field", "مؤسسة": "Organization", "إجراء": "Procedure", "نظام تصنيف تشخيصي": "Diagnostic classification system", "مفكرون": "Thinkers", "مفكرة": "Thinker", "منهج": "Method", "فرع": "Branch", "حقل": "Field", "تدخّل": "Intervention", "متلازمة": "Syndrome", "مصطلح لغوي متنازع عليه": "Contested linguistic term",
 }
 
 
@@ -297,6 +316,12 @@ def localize_nodes_en(nodes, pairs):
     return nodes
 
 
+def mirror_arrows_en(text):
+    """English interface reads left to right: swap the literal arrows of the Arabic interface (← ↔ →).
+    Code that must keep a literal arrow (e.g. splitting data crumbs) writes it as a \\u escape instead."""
+    return text.translate({0x2190: 0x2192, 0x2192: 0x2190})
+
+
 def localize_suffix_en(suffix):
     out = suffix
     # footer(): replace the whole function body with an English one
@@ -305,6 +330,16 @@ def localize_suffix_en(suffix):
                  out, count=1, flags=re.S)
     for a, b in EN_CHROME_SUFFIX:
         out = out.replace(a, b)
+    return out
+
+
+def other_language_slugs():
+    """Slugs that exist in the other language edition — lets the language switch keep the same entry."""
+    base = os.path.join(ATLAS_ROOT, "content", "en" if LANG == "ar" else "ar")
+    out = set()
+    for root, dirs, files in os.walk(base):
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("drafts", "_merged")]
+        out.update(f[:-3] for f in files if f.endswith(".md") and not f.startswith("._") and f.upper() != "README.MD")
     return out
 
 
@@ -339,7 +374,8 @@ def build():
 
     extras = json.load(open(extras_path, encoding="utf-8"))
     full_data = dict(extras)
-    full_data["nodes"] = nodes
+    full_data["nodes"] = canon_types(nodes)
+    full_data["alt"] = sorted(set(nodes) & other_language_slugs())
 
     prefix = open(prefix_path, encoding="utf-8").read()
     suffix = open(suffix_path, encoding="utf-8").read()
@@ -347,7 +383,7 @@ def build():
     if LANG == "en":
         import copy
         pairs = load_ui_strings()
-        full_data["nodes"] = localize_nodes_en(copy.deepcopy(nodes), pairs)
+        full_data["nodes"] = localize_nodes_en(copy.deepcopy(canon_types(nodes)), pairs)
         prefix = localize_prefix_en(prefix)
         suffix = localize_suffix_en(suffix)
         # the in-page home is the module home, not the legacy existential-school landing page
@@ -355,11 +391,21 @@ def build():
         prefix = prefix.replace("const HOME='sch-existential';", "const HOME='atlas-root';")
         if pairs:
             head, sep, tail = prefix.partition("<body>")
-            prefix = head + sep + apply_ui_strings(tail, pairs)
-            suffix = apply_ui_strings(suffix, pairs)
+            prefix = head + sep + mirror_arrows_en(apply_ui_strings(tail, pairs))
+            suffix = mirror_arrows_en(apply_ui_strings(suffix, pairs))
     data_js = json.dumps(full_data, ensure_ascii=False, separators=(",", ":"))
 
-    html = prefix + "const DATA=" + data_js + suffix
+    # The data goes in a JSON block read once with JSON.parse (measured 30% faster to first screen than a
+    # 110 MB JavaScript object literal: 776 -> 541 ms desktop, 3.3 -> 2.3 s phone), and the block is removed
+    # after reading so its text is not kept in memory. "</" and "<!" inside strings are written as \u003c so
+    # the block cannot end early. The page still gets the same global `DATA` object.
+    data_js = re.sub(r"<(?=[/!])", r"\\u003c", data_js)
+    head_html = prefix.rstrip()
+    if not head_html.endswith("<script>"):
+        raise SystemExit("shell_prefix.html must end with <script>")
+    html = (head_html[:-len("<script>")] + '<script type="application/json" id="atlas-data">' + data_js
+            + "</script>\n<script>\nconst DATA=(()=>{const el=document.getElementById('atlas-data');"
+            + "const d=JSON.parse(el.textContent);el.remove();return d;})()" + suffix)
     with open(OUTPUT_HTML, "w", encoding="utf-8") as out:
         out.write(html)
     print(f"✅ [{LANG}] {os.path.basename(OUTPUT_HTML)}: {len(html):,} حرف، {len(nodes)} عنصر مضمّن.")
