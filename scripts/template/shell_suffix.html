@@ -1391,11 +1391,11 @@ function factsHTML(n,key,localAlias){
 function redirectHTML(n){
  const t=n.redirect_to; if(!t||!DATA.nodes[t]) return '';
  return '<div class="node redirectbox">'+
-  '<div class="rdxhead">↪ هذا المدخلُ محالٌ إلى مدخلٍ آخر</div>'+
+  '<div class="rdxhead">↪ هذا العنصرُ محالٌ إلى عنصرٍ آخر</div>'+
   '<div class="rdxbody">المتنُ القانونيُّ الكاملُ لهذا الموضوع في '+
    '<a class="autolink" data-go="'+t+'">«'+DATA.nodes[t].title+'»</a>. '+
    'ما دونَه هنا مُبقًى للسجلّ وللإحالات القديمة.</div>'+
-  '<button type="button" class="rdxgo" data-go="'+t+'">انتقل إلى المدخل القانوني ←</button></div>';
+  '<button type="button" class="rdxgo" data-go="'+t+'">انتقل إلى العنصر الأصلي ←</button></div>';
 }
 
 /* ===== حالُ التوثيق =====
@@ -1425,7 +1425,7 @@ function qualityBadge(n){
  if(!n.quality)return '';
  const en=document.documentElement.lang==='en';
  const L={unverified:en?['Unverified by a specialist','Some statements on this page could not be confirmed and no specialist has reviewed it.']:['غير مؤكد من متخصص','بعض ما في الصفحة لم يتأكد ولم يراجعه متخصص.'],
-  incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['مدخل غير مكتمل','المدخل ضعيف أو فيه نواقص معروفة.']};
+  incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['عنصر غير مكتمل','هذا العنصر موجز أو فيه نواقص معروفة.']};
  return String(n.quality).split(/\s+/).filter(q=>L[q]).map(q=>'<span class="tag qbadge" title="'+L[q][1]+'">⚠ '+L[q][0]+'</span>').join('');
 }
 function renderNode(key,forPrint=false){
@@ -1445,19 +1445,19 @@ function renderNode(key,forPrint=false){
 
  h+='<div id="hero-'+key+'" class="node hero"><div class="tbar t-'+tc+'"></div><div class="heromain">'+
  '<div class="nodetop">'+typeBadge(n)+'</div>'+
- '<div class="nodetop" style="margin-top:8px"><h1>'+bidiT(n.title)+levelBadge(n)+'</h1><div class="en" dir="auto">'+escHTML(n.en||'')+'</div></div>'+
+ '<div class="nodetop" style="margin-top:8px"><h1>'+bidiT(n.title)+levelBadge(n)+'</h1>'+(n.en&&String(n.en).trim()!==String(n.title).trim()?'<div class="en" dir="auto">'+escHTML(n.en)+'</div>':'')+'</div>'+
  '<div class="meta">'+
    (n.dates?'<span class="tag">'+escHTML(n.dates)+'</span>':'')+
    (n.country?'<span class="tag link" data-v="'+escHTML(n.country)+'" onclick="goFacetIndex(\'country\',this.dataset.v)" title="تصفّح كل عناصر هذا البلد">🌍 '+escHTML(n.country)+'</span>':'')+
    (n.language?'<span class="tag link" data-v="'+escHTML(n.language)+'" onclick="goFacetIndex(\'language\',this.dataset.v)" title="تصفّح كل عناصر هذه اللغة">🗣 '+escHTML(n.language)+'</span>':'')+
-   '<span class="tag draft">الحالة: مسودة تحريرية</span>'+qualityBadge(n)+(n.title_missing?'<span class="tag draft">لا عنوانَ عربياً مكتوباً لهذا المدخل بعد</span>':'')+'</div>'+
+   '<span class="tag draft">الحالة: مسودة تحريرية</span>'+qualityBadge(n)+(n.title_missing?'<span class="tag draft">لا عنوانَ عربياً مكتوباً لهذا العنصر بعد</span>':'')+'</div>'+
  '<div class="lede">'+autoLink(md(n.lede),key,localAlias)+'</div>'+
  '<div class="herometa">'+
   '<span class="hm">⏱ وقت قراءة تقديري: <b>'+mins+'</b> د <span class="est">(تقدير آلي بمعدل ٢٠٠ كلمة/د)</span></span>'+
   '<span class="hm">⇄ علاقات مسجّلة: <b>'+relCount+'</b></span>'+
   (gapCount?'<span class="hm">▢ فجوات معرفية: <b>'+gapCount+'</b></span>':'')+
   (sourceState(n)==='none'
-    ? '<span class="hm nosrc" title="لا قسمَ مصادرَ خارجيةً موثَّقةً في هذا المدخل بعد — ما فيه مكتوبٌ من معرفةٍ عامةٍ لم تُراجَع على مرجعٍ مُسمّى">⚠ بلا مصادرَ موثَّقة</span>'
+    ? '<span class="hm nosrc" title="لا قسمَ مصادرَ خارجيةً موثَّقةً في هذا العنصر بعد — ما فيه مكتوبٌ من معرفةٍ عامةٍ لم تُراجَع على مرجعٍ مُسمّى">⚠ بلا مصادرَ موثَّقة</span>'
     : '<span class="hm hassrc">✓ له قسمُ مصادر</span>')+
  '</div></div></div>';
 
@@ -1618,7 +1618,7 @@ function wireStudyControls(n,key){
  };
 }
 
-function footer(){return '<footer><b>نقطة البداية:</b> لا يوجد مدخل واحد صحيح للأطلس. زرّ «نقطة بداية» في الأعلى يعيدك إلى الصفحة الأم، والقائمة المنسدلة تنقلك إلى أي طبقة أو عنصر مباشرةً — من الفلسفة، أو من التيار، أو من المفهوم، أو من الاسم، أو من الكتاب.'+
+function footer(){return '<footer><b>نقطة البداية:</b> اضغط اسم الأطلس للعودة إلى الرئيسية، أو افتح قائمة ⋯ للتصفّح حسب النوع أو البلد أو اللغة أو الزمن.'+
  '<div style="margin-top:10px">أطلس النفس البشرية · مسودة تحريرية لم تمرّ بمراجعة مختص · لا تُستخدم للتشخيص ولا للاستشارة.</div></footer>';}
 /* ---------- TOC تفاعلي بالتمرير ---------- */
 let __tocObserver=null;
@@ -2899,7 +2899,7 @@ function mineDrawer() {
   const foot = ST.pins.length || ST.hist.length
     ? (ST.pins.length ? '<button type="button" id="savedPrintBtn" class="tbtn">'+(IS_EN?'Print saved entries':'طباعة المحفوظات')+'</button><button class="tbtn" data-share="saved:' + ST.pins.map(encodeURIComponent).join(',') + '" title="رابطٌ يحمل قائمة محفوظاتك: افتحه أو أضِفه إلى المفضّلة لتعود إليها في أي وقت">⧉ انسخ رابط محفوظاتك</button>' : '') +
       '<button class="tbtn" id="mineClear">امسح رحلتي</button>' : '';
-  drawerOpen('<div class="sessnote" role="note">هذه الصفحة لا تخزّن شيئاً على جهازك. ما تحفظه وتظلّله، وحجمُ الخط والوضعُ الليلي ووضعُ القراءة، يبقى ما دامت الصفحة مفتوحة، ويُمسح عند إعادة تحميلها أو إغلاقها. لتعود إلى مدخلٍ لاحقاً انسخ رابطه أو أضِفه إلى مفضّلة المتصفح، ولتعود إلى كل محفوظاتك انسخ «رابط محفوظاتك» أسفل هذه اللوحة.</div>' + body, foot, 'رحلتي', 'ما حفظته وما زرته — لهذه الجلسة فقط');
+  drawerOpen('<div class="sessnote" role="note">هذه الصفحة لا تخزّن شيئاً على جهازك. ما تحفظه وتظلّله، وحجمُ الخط والوضعُ الليلي ووضعُ القراءة، يبقى ما دامت الصفحة مفتوحة، ويُمسح عند إعادة تحميلها أو إغلاقها. لتعود إلى عنصرٍ لاحقاً انسخ رابطه أو أضِفه إلى مفضّلة المتصفح، ولتعود إلى كل محفوظاتك انسخ «رابط محفوظاتك» أسفل هذه اللوحة.</div>' + body, foot, 'رحلتي', 'ما حفظته وما زرته — لهذه الجلسة فقط');
   const print=document.getElementById('savedPrintBtn');
   if(print) print.onclick=()=>printSaved(print);
 }
