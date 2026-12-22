@@ -779,6 +779,12 @@ h1 bdi,.cnow bdi{display:inline-block}
 .starthere .launch:first-child small{color:var(--accent);font-weight:bold}
 #app>.hero:first-child{margin-top:16px}
 @media(max-width:760px){.moremenu.on{max-height:calc(100dvh - 72px);overflow-y:auto}}
+.qcount{font-size:14px;font-weight:700;color:var(--accent);background:var(--soft);padding:8px 12px;border-radius:6px}
+.qitem{min-height:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-content:center;overflow-wrap:anywhere}
+.qitem .qs{grid-row:2;font-size:13px;text-align:match-parent}
+.qitem .qk{grid-column:2;grid-row:1}
+.qitem.cur{outline:2px solid var(--accent);outline-offset:-2px}
+.qres{max-height:min(62dvh,32rem);overscroll-behavior:contain}
 </style>
 </head>
 <body>

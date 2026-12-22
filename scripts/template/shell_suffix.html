@@ -2599,7 +2599,7 @@ function searchIdx(qs) {
     if (v.join(' ') !== toks.join(' ')) pass(v, 60, new Set(out.map(x => x.it)), v.join(' ')); });
   out.sort((a, b) => b.sc - a.sc);
   if (!out.length) { const fz = fuzzyIdx(toks); fz.fuzzy = fz.length > 0; return fz; }
-  return out.slice(0, 26).map(x => x.it);
+  return Object.assign(out.slice(0, 26).map(x => x.it), {total:out.length});
 }
 function hl(text, qs) {
   const q = norm(qs).split(' ').filter(Boolean);
@@ -2616,22 +2616,29 @@ function hl(text, qs) {
 /* ---------- 6. لوحة البحث ---------- */
 let QCUR = -1, QLIST = [];
 function qRender(items, qs) {
+  document.getElementById('q').removeAttribute('aria-activedescendant');
+  document.getElementById('qres').scrollTop=0;
   const box = document.getElementById('qres');
   if (!items.length) {
     box.innerHTML = '<div class="qempty">لا نتيجة لـ«' + escHTML(qs) + '». جرّب اسماً، أو مفهوماً، أو مصطلحاً من المعجم.</div>';
     box.classList.add('on'); QLIST = []; QCUR = -1; qSay(IS_EN ? 'No results' : 'لا نتيجة'); return;
   }
   let h = items.fuzzy ? '<div class="qempty">' + (IS_EN ? 'No exact match for “' + escHTML(qs) + '”. Closest spellings:' : 'لا تطابقَ تامّاً لـ«' + escHTML(qs) + '». أقربُ الكتابات:') + '</div>' : '', last = '';
+  const total=items.total||items.length;
+  const count=(IS_EN?'Matches':'النتائج')+' '+total+(total>items.length?' · '+(IS_EN?'Shown':'المعروض')+' '+items.length:'');
+  const partial=window.__parts&&!window.__parts.textReady();
+  const status=(partial?(IS_EN?'Partial index':'الفهرس غير مكتمل')+' · ':'')+count;
+  if(!items.fuzzy) h='<div class="qcount" aria-hidden="true">'+status+'</div>';
   items.forEach((it, i) => {
     if (it.grp !== last) { h += '<div class="qgrouphead">' + escHTML(it.grp) + '</div>'; last = it.grp; }
     h += '<div class="qitem" role="option" aria-selected="false" id="qopt-' + i + '" data-i="' + i + '">' +
       '<span class="qt">' + hl(it.t, qs) + '</span>' +
-      '<span class="qs">' + hl(it.sub || '', qs) + '</span>' +
+      (it.sub&&it.sub!==it.t?'<span class="qs" dir="auto">' + hl(it.sub, qs) + '</span>':'') +
       '<span class="qk">' + (it.kind === 'layer' ? 'طبقة' : it.kind === 'gloss' ? 'مصطلح' : 'عنصر') + '</span></div>';
   });
   h += '<div class="qhint">↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق</div>';
   box.innerHTML = h; box.classList.add('on'); QLIST = items; QCUR = -1;
-  qSay(items.fuzzy ? (IS_EN ? items.length + ' close spellings' : items.length + ' كتابات قريبة') : (IS_EN ? items.length + (items.length >= 26 ? '+' : '') + ' results' : items.length + (items.length >= 26 ? '+' : '') + ' نتيجة'));
+  qSay(items.fuzzy ? (IS_EN ? items.length + ' close spellings' : items.length + ' كتابات قريبة') : status);
 }
 function qSay(t) {
   let el = document.getElementById('qlive');
@@ -2646,7 +2653,7 @@ function qClose() {
 }
 function qMove(d) {
   if (!QLIST.length) return;
-  QCUR = (QCUR + d + QLIST.length) % QLIST.length;
+  QCUR = QCUR<0 && d<0 ? QLIST.length-1 : (QCUR + d + QLIST.length) % QLIST.length;
   const box = document.getElementById('qres');
   box.querySelectorAll('.qitem').forEach(e => { const on = +e.dataset.i === QCUR; e.classList.toggle('cur', on); e.setAttribute('aria-selected', on ? 'true' : 'false'); });
   const cur = box.querySelector('.qitem.cur'); if (cur) cur.scrollIntoView({ block: 'nearest' });
