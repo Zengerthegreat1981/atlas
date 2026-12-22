@@ -626,9 +626,9 @@ select{font-family:inherit;font-size:13px;border:1px solid var(--line);backgroun
 .tlitem.selhit{background:var(--soft);border-radius:8px}
 
 /* --- وضع القراءة المبسّط --- */
-body.simple .warnbox,body.simple .note,body.simple .dnote,body.simple .unknown,
-body.simple .v2-src,body.simple .lstate,body.simple .tag.draft,body.simple .ph,
-body.simple .protobar,body.simple .srcline{display:none!important}
+body.simple .herometa .est,body.simple .rncard .mdbody{display:none}
+body.simple #studyBody .mdbody{max-width:35em;margin-inline:auto}
+body.simple .node{box-shadow:none}
 body.simple .v2-simplehint{display:block}
 .v2-simplehint{display:none;background:var(--soft);border:1px solid var(--accent);border-radius:var(--r);
  padding:9px 13px;font-size:12.5px;color:var(--accent);margin:14px 0}
@@ -803,6 +803,14 @@ h1 bdi,.cnow bdi{display:inline-block}
 .toc li a.on{border-inline-start-width:4px;text-decoration:underline;text-underline-offset:4px}
 .hero .herometa .nosrc,.hero .herometa .hassrc{font-weight:700;font-size:14px}
 @media(max-width:640px){.hero .herometa{gap:8px 12px}.hero .herometa .est{font-size:12px}}
+#studyBody .mdbody,#studyBody .mdbody .mdh{font-size:inherit}
+#studyBody .mdbody,.hero .lede{line-height:1.8;overflow-wrap:anywhere}
+html[lang=ar] :is(#studyBody .mdbody,.hero .lede){line-height:2}
+#studyBody .mdbody>:is(p,ul,ol,blockquote){max-width:40em}
+#studyBody .mdbody .mdp:not(:last-child){margin-bottom:.85em}
+.thryr,.thrcard .thryr{color:var(--ink);font-size:12px;opacity:1}
+html[data-theme=dark] :is(.tbtn.on,.pvfoot .tbtn.pri,.pinbtn.on,.studybar .sbtn.on){color:var(--bg);background:var(--accent)}
+.studybar button:disabled{border-style:dashed;color:var(--muted);cursor:default}
 </style>
 </head>
 <body>
