@@ -1673,7 +1673,7 @@ function renderAtlasHome(){
  const relCount=Object.entries(DATA.nodes).filter(([,n])=>n.type==='علاقة بين مدرستين');
  const partCounts={}; Object.values(DATA.nodes).forEach(n=>{ if(n.part) partCounts[n.part]=(partCounts[n.part]||0)+1; });
  const body=
-  '<div class="crumbs2"><span class="cnow">أطلس النفس البشرية</span></div>'+
+  ''+
   '<div class="node hero"><div class="heromain">'+
   '<div class="nodetop"><h1>أطلس النفس البشرية</h1></div>'+
   '<p class="lede">مرجعٌ منظَّم للمفكّرين والمدارس والمفاهيم والدراسات والصلات بينها، في علم النفس والفلسفة والعلوم الإنسانية. عدد العناصر المنشورة: '+Object.keys(DATA.nodes).length+'.</p>'+
@@ -1690,7 +1690,7 @@ function renderAtlasHome(){
       (ready?'<span class="chip link" data-go="'+HOME+'">ادخل ←</span>':'')+
       '</div>';
   }).join('')+'</div>'+
-  (relCount.length?('<h6>ما الذي يربطها الآن</h6><div class="chips">'+
+  (relCount.length?('<h6 aria-level="2">ما الذي يربطها الآن</h6><div class="chips">'+
     relCount.slice(0,12).map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+
     (relCount.length>12?'<span class="chip link" onclick="goTypeIndex(\'علاقة بين مدرستين\')">كل العلاقات بين المدارس ('+relCount.length+') ←</span>':'')+'</div>'):'')+
   '</div>'+
@@ -1753,7 +1753,7 @@ function renderEnHome(){
    (c?'<span class="chip link" data-go="module:'+key+'">Browse \u2192</span>':'')+'</div>';
  }).join('');
  app.innerHTML=
-  '<div class="crumbs2"><span class="cnow">Atlas of the Human Mind</span></div>'+
+  ''+
   '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>Atlas of the Human Mind</h1></div>'+
   '<p class="lede">A structured reference to thinkers, schools, concepts, studies and the connections between them across psychology, philosophy and the human sciences. '+total+' published entries.</p></div></div>'+startHereHTML()+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">Browse by discipline</div><div class="schoolgrid">'+cards+'</div></div>'+
@@ -1798,7 +1798,12 @@ function renderNotFound(k,why){
 }
 
 let ROUTED_HASH=null;
-function route(){ ROUTED_HASH=location.hash; const k=(location.hash||'#'+ATLAS_HOME).slice(1);
+function updateStart(id){
+ const b=document.getElementById('homeBtn'),last=ST.lastNode&&DATA.nodes[ST.lastNode];
+ b.textContent=!last?(IS_EN?'Home':'الرئيسية'):id===ST.lastNode?(IS_EN?'Page top':'أعلى الصفحة'):(IS_EN?'Last entry':'آخر عنصر');
+ b.title=last?b.textContent+' · '+last.title:b.textContent;
+}
+function route(){ updateStart(safeDecode(location.hash.slice(1))); ROUTED_HASH=location.hash; const k=(location.hash||'#'+ATLAS_HOME).slice(1);
  if(k===ATLAS_HOME||k===''){ if(IS_EN) renderEnHome(); else renderAtlasHome(); return; }
  if(IS_EN && k.indexOf('module:')===0){ const m=k.slice(7); if(EN_MODULES.some(x=>x[0]===m)||m==='unclassified') renderEnModule(m); else renderNotFound(k); return; }
  if(k.indexOf('type:')===0){ const t=safeDecode(k.slice(5)); if(t&&Object.values(DATA.nodes).some(n=>n.type===t)) renderTypeIndex(t); else renderNotFound(t||k); return; }
@@ -2349,7 +2354,7 @@ function todayKey() { const d = new Date(); return d.getFullYear() + '-' + (d.ge
 function recordVisit(k) {
   if (!k) return;
   ST.visits[k] = Date.now();
-  ST.lastNode = k;
+  ST.lastNode = k; updateStart(k);
   stSave();
 }
 /* هل تمت قراءة هذا العنصر فعلاً اليوم؟ — فحص حقيقي مقابل طابع زمني مخزَّن لا ادّعاء ثابت */
@@ -2361,7 +2366,7 @@ function readToday(k) {
 }
 /* مسح كامل لسجل القراءة والتقدّم */
 function clearReadingHistory() {
-  ST.pins = []; ST.hist = []; ST.opened = []; ST.visits = {}; ST.lastNode = null; ST.seen = 0;
+  ST.pins = []; ST.hist = []; ST.opened = []; ST.visits = {}; ST.lastNode = null; updateStart(); ST.seen = 0;
   stSave();
   try { renderPinBadge(); renderProg(); } catch (e) { }
 }
@@ -2524,9 +2529,9 @@ function inDegree() {
 /* «ابدأ من هنا»: العناصر التي يشير إليها أكبر عددٍ من العناصر الأخرى — معيارٌ يُحسب من البيانات لا اختيارٌ تحريري */
 function startHereHTML() {
   const top = [...inDegree().entries()].filter(([k]) => DATA.nodes[k] && !DATA.nodes[k].redirect_to).sort((a, b) => b[1] - a[1]).slice(0, 10);
-  return '<div class="node starthere"><div style="font-weight:700;font-size:16px;margin-bottom:6px">ابدأ من هنا</div>' +
+  return '<section class="node starthere"><h2>ابدأ من هنا</h2>' +
     '<p class="pvlede" style="margin:0 0 10px">أكثرُ العناصر ارتباطاً ببقية الأطلس؛ كلٌّ منها يقود إلى عشرات العناصر الأخرى.</p><div class="chips">' +
-    top.map(([k]) => '<span class="chip link" data-go="' + escHTML(k) + '" data-start="1">' + escHTML(DATA.nodes[k].title) + ' <span class="lat">· ' + escHTML(DATA.nodes[k].type) + '</span></span>').join('') + '</div></div>';
+    top.map(([k],i) => '<button type="button" class="schoolcard ready launch" data-go="' + escHTML(k) + '" data-start="1"><bdi>' + escHTML(DATA.nodes[k].title) + '</bdi><small>' + escHTML(DATA.nodes[k].type) + (i?'':' · '+(IS_EN?'Read now':'اقرأ الآن')) + '</small></button>').join('') + '</div></section>';
 }
 function nameMap() {
   if (NAMEMAP) return NAMEMAP; NAMEMAP = new Map(); inDegree();
@@ -2833,7 +2838,7 @@ function schoolsDrawer() {
     '<div class="schoolgrid">' + SCHOOLS.map(s =>
       '<div class="schoolcard ' + s.st + '"><b>' + escHTML(s.t) + '</b>' +
       '<span class="st">' + (s.st === 'ready' ? 'جاهزة · ' : 'لا وحدةَ طبقاتٍ لها بعد · ') + escHTML(s.note) + '</span></div>').join('') + '</div>' +
-    '<h6>ما الذي يربطها الآن</h6>' +
+    '<h6 aria-level="2">ما الذي يربطها الآن</h6>' +
     '<div class="chips">' + Object.entries(DATA.nodes).filter(([k, n]) => n.type === 'علاقة بين مدرستين')
       .map(([k, n]) => '<span class="chip link" data-go="' + escHTML(k) + '">' + escHTML(n.title) + '</span>').join('') + '</div>';
   drawerOpen(body, '', 'المدارس', 'حالة الأطلس متعدد المدارس');
@@ -2916,7 +2921,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key !== 'Enter' && ev.key !== ' ') return;
   const t = ev.target;
   if (!t || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.tagName === 'BUTTON') return;
-  if (t.matches('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl, .gloss')) {
+  if (t.matches('#brandBtn, [data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl, .gloss')) {
     ev.preventDefault(); t.click();
   }
   if (ev.key === 'Escape') { drawerClose(); hideGlossPop(); }
@@ -3398,6 +3403,15 @@ function initV2() {
     ev.stopPropagation(); mm.classList.toggle('on');
     mb.setAttribute('aria-expanded', mm.classList.contains('on') ? 'true' : 'false');
   };
+  document.addEventListener('keydown',e=>{
+    if(!mm.classList.contains('on'))return;
+    if(e.key==='Escape'){mm.classList.remove('on');mb.setAttribute('aria-expanded','false');mb.focus();return;}
+    if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;
+    const items=[...mm.querySelectorAll('[role=menuitem]')].filter(b=>b.offsetWidth);
+    const i=items.indexOf(document.activeElement),n=items.length;
+    e.preventDefault();
+    items[e.key==='Home'?0:e.key==='End'?n-1:e.key==='ArrowUp'?(i<0?n-1:(i+n-1)%n):(i+1)%n]?.focus();
+  });
   mm.addEventListener('click', ev => { if (ev.target.closest('[role=menuitem]')) { mm.classList.remove('on'); mb.setAttribute('aria-expanded', 'false'); } });
 
   /* وضع القراءة المبسّط — زرّ مستقل بجانب مشغّل القائمة، لا داخلها */

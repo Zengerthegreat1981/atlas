@@ -771,6 +771,14 @@ h1 bdi,.cnow bdi{display:inline-block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .srlive{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sessnote{font-size:12.5px;line-height:1.7;color:var(--warn);background:var(--warnsoft);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:12px}
+.starthere h2{font-size:1.15rem;margin:0 0 6px}
+.starthere .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:8px}
+.starthere .launch{font:inherit;font-size:14px;text-align:start;min-height:48px;padding:10px 14px;cursor:pointer;color:var(--ink);background:var(--panel);border:1px solid var(--line)}
+.launch bdi{font-weight:700}.launch small{display:block;font-size:13px;color:var(--muted)}
+.starthere .launch:is(:first-child,:hover,:focus-visible){background:var(--soft);border-color:var(--accent)}
+.starthere .launch:first-child small{color:var(--accent);font-weight:bold}
+#app>.hero:first-child{margin-top:16px}
+@media(max-width:760px){.moremenu.on{max-height:calc(100dvh - 72px);overflow-y:auto}}
 </style>
 </head>
 <body>
