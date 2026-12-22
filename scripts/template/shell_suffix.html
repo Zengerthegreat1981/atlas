@@ -1428,7 +1428,7 @@ function qualityBadge(n){
   incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['مدخل غير مكتمل','المدخل ضعيف أو فيه نواقص معروفة.']};
  return String(n.quality).split(/\s+/).filter(q=>L[q]).map(q=>'<span class="tag qbadge" title="'+L[q][1]+'">⚠ '+L[q][0]+'</span>').join('');
 }
-function renderNode(key){
+function renderNode(key,forPrint=false){
  const n=DATA.nodes[key];
  const tc=typeClass(n.type);
  /* related[] العنصر ده بيدّينا سياق موثوق لحل تصادم اسم مشترك (زي "كوبر") داخل نص نفس الصفحة —
@@ -1543,6 +1543,7 @@ function renderNode(key){
  h+='<button class="tocToggle" id="tocToggleBtn" aria-controls="tocNav" aria-expanded="false">☰ محتويات الصفحة</button>'+
     '<div class="pagegrid"><div>'+tocHTML+'</div><div>'+main+'</div></div>';
 
+ if(forPrint)return h+footer();
  app.innerHTML=h+footer();
  setupToc(tocItems);
  applyFontScale();
@@ -2840,6 +2841,31 @@ function preview(key) {
 }
 
 /* رحلتي */
+async function printSaved(button){
+ const ids=ST.pins.filter(k=>DATA.nodes[k]);
+ if(!ids.length||button.disabled)return;
+ const label=button.textContent;
+ button.disabled=true;
+ button.textContent=IS_EN?'Preparing pages…':'جارٍ تجهيز الصفحات…';
+ const pages=document.createElement('div');pages.id='savedPrint';
+ try{
+  if(window.__parts)for(let i=0;i<ids.length;i+=6)await Promise.all(ids.slice(i,i+6).map(window.__parts.entry));
+  if(!button.isConnected||!document.getElementById('pv').classList.contains('on'))return;
+  for(const key of ids){
+   const item=document.createElement('article');
+   item.innerHTML=_renderNode(key,true);
+   item.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+   const url=document.createElement('p');url.dir='ltr';
+   url.textContent=location.href.split('#')[0]+'#'+encodeURIComponent(key)+' · '+new Date().toISOString().slice(0,10);
+   item.append(url);pages.append(item);
+  }
+  document.body.append(pages);
+  document.body.classList.add('printSaved');
+  window.print();
+  button.textContent=label;
+ }catch(e){button.textContent=IS_EN?'Could not prepare pages. Try again':'تعذّر التجهيز. أعد المحاولة';}
+ finally{document.body.classList.remove('printSaved');pages.remove();button.disabled=false;}
+}
 function mineDrawer() {
   const row = (k, kind) => {
     const n = DATA.nodes[k];
@@ -2861,9 +2887,11 @@ function mineDrawer() {
     (ST.hist.length ? '<div class="minelist">' + ST.hist.slice(0, 8).map(k => row(k, 'h')).join('') + '</div>'
       : '<div class="mineempty">لا تاريخ بعد.</div>') + '</div>';
   const foot = ST.pins.length || ST.hist.length
-    ? (ST.pins.length ? '<button class="tbtn" data-share="saved:' + ST.pins.map(encodeURIComponent).join(',') + '" title="رابطٌ يحمل قائمة محفوظاتك: افتحه أو أضِفه إلى المفضّلة لتعود إليها في أي وقت">⧉ انسخ رابط محفوظاتك</button>' : '') +
+    ? (ST.pins.length ? '<button type="button" id="savedPrintBtn" class="tbtn">'+(IS_EN?'Print saved entries':'طباعة المحفوظات')+'</button><button class="tbtn" data-share="saved:' + ST.pins.map(encodeURIComponent).join(',') + '" title="رابطٌ يحمل قائمة محفوظاتك: افتحه أو أضِفه إلى المفضّلة لتعود إليها في أي وقت">⧉ انسخ رابط محفوظاتك</button>' : '') +
       '<button class="tbtn" id="mineClear">امسح رحلتي</button>' : '';
   drawerOpen('<div class="sessnote" role="note">هذه الصفحة لا تخزّن شيئاً على جهازك. ما تحفظه وتظلّله، وحجمُ الخط والوضعُ الليلي ووضعُ القراءة، يبقى ما دامت الصفحة مفتوحة، ويُمسح عند إعادة تحميلها أو إغلاقها. لتعود إلى مدخلٍ لاحقاً انسخ رابطه أو أضِفه إلى مفضّلة المتصفح، ولتعود إلى كل محفوظاتك انسخ «رابط محفوظاتك» أسفل هذه اللوحة.</div>' + body, foot, 'رحلتي', 'ما حفظته وما زرته — لهذه الجلسة فقط');
+  const print=document.getElementById('savedPrintBtn');
+  if(print) print.onclick=()=>printSaved(print);
 }
 
 /* المدارس */
@@ -2967,13 +2995,19 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { drawerCl
 function renderProg() {
   const s = document.getElementById('progstrip'); if (!s) return;
   const curKey = (location.hash || '#' + ATLAS_HOME).slice(1);
-  const home = curKey === HOME;
+  const home = !IS_EN && curKey === HOME;
   s.style.display = home ? '' : 'none';
   if (!home) return;
+  const label=IS_EN?'Choose a layer':'اختر طبقة';
   s.innerHTML = '<div class="wrap"><span class="plabel">قرأت ' + ST.opened.length + ' من ' + DATA.layers.length + ' طبقة</span>' +
     '<span class="pbar">' + DATA.layers.map(l =>
       '<button class="pseg' + (ST.opened.indexOf(l.k) >= 0 ? ' done' : '') + '" data-layer="' + l.k +
-      '" title="' + escHTML(l.n + '. ' + l.t) + '" aria-label="' + escHTML(l.n + '. ' + l.t) + '"></button>').join('') + '</span></div>';
+      '" title="' + escHTML(l.n + '. ' + l.t) + '" aria-label="' + escHTML(l.n + '. ' + l.t) + '"></button>').join('') + '</span>'+
+    '<select id="layerPick" aria-label="'+label+'"><option value="">'+label+'</option>'+
+    DATA.layers.map(l=>'<option value="'+escHTML(l.k)+'">'+(ST.opened.includes(l.k)?'✓ ':'')+escHTML(l.n+'. '+l.t)+'</option>').join('')+'</select></div>';
+  const pick=document.getElementById('layerPick');
+  pick.onchange=()=>{const k=pick.value;if(!k)return;pick.value='';openLayer(k);
+    const head=document.querySelector('#layer-'+layerOf(k).n+' .lhead');head?.focus({preventScroll:true});};
 }
 function markOpened(k) {
   if (!k || ST.opened.indexOf(k) >= 0) return;

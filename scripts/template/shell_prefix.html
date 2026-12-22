@@ -811,6 +811,19 @@ html[lang=ar] :is(#studyBody .mdbody,.hero .lede){line-height:2}
 .thryr,.thrcard .thryr{color:var(--ink);font-size:12px;opacity:1}
 html[data-theme=dark] :is(.tbtn.on,.pvfoot .tbtn.pri,.pinbtn.on,.studybar .sbtn.on){color:var(--bg);background:var(--accent)}
 .studybar button:disabled{border-style:dashed;color:var(--muted);cursor:default}
+#layerPick{display:none;min-height:44px;min-width:0;font:inherit;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--muted);border-radius:8px}
+@media(max-width:900px){.progstrip .pbar{display:none}#layerPick{display:block;flex:1;width:0}}
+@media(min-width:901px){.progstrip .pseg{height:44px;padding-block:16px}.progstrip .pseg.done{border-bottom:3px solid var(--accent)}}
+#savedPrintBtn{color:var(--accent);border-color:currentColor;min-height:44px}
+#savedPrint{display:none}
+@media print{
+ body.printSaved{overflow:visible!important;height:auto!important}
+ .printSaved #app,.printSaved .progstrip,#savedPrint .crumbs2{display:none!important}
+ #savedPrint,#savedPrint footer,#savedPrint .pagegrid,.shortmode .fullonly{display:block!important}
+ #savedPrint article+article{break-before:page}
+ #savedPrint article>p{overflow-wrap:anywhere;font-size:9pt}
+ #savedPrint .node{overflow:visible;break-inside:auto}
+}
 </style>
 </head>
 <body>

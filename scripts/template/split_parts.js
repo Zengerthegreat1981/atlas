@@ -83,6 +83,6 @@
   openLayer = function (k) { const w = IS_EN ? null : text(); if (!w) return _openLayer(k); w.then(() => setTimeout(() => _openLayer(k), 0), () => {}); };
   goTimeline = function () { const w = IS_EN ? null : text(); if (!w) return _goTimeline(); go(HOME); w.then(() => { if (location.hash === '#' + HOME) _goTimeline(); }, () => {}); };
 
-  window.__parts = { busy: () => drawing || asked.size > 0, textReady: () => got.has(TEXT),
+  window.__parts = { entry, busy: () => drawing || asked.size > 0, textReady: () => got.has(TEXT),
     all: async () => { await text(); for (let i = 0; i < keys.length; i += PER * 24) await Promise.all(Array.from({ length: 24 }, (_, j) => entry(keys[i + j * PER]))); } };
 })();
