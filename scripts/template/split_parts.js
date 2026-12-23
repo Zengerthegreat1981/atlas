@@ -50,6 +50,7 @@
   renderCompareEntries = gate(renderCompareEntries, (a, b) => [entry(a), entry(b)]);
   renderSchool = gate(renderSchool, () => [text()]);
   renderNotFound = gate(renderNotFound, () => [text()]);
+  renderSearchResults = gate(renderSearchResults, () => [text()]);
   renderGapsIndex = gate(renderGapsIndex, () => [gaps()]);
 
   /* المعاينة في الدرج الجانبي */
@@ -82,7 +83,7 @@
     }
   }); };
   document.getElementById('q').addEventListener('focus', askText);
-  const _searchIdx = searchIdx; searchIdx = function (qs) { askText(); return _searchIdx(qs); };
+  const _searchIdx = searchIdx; searchIdx = function (qs,limit) { askText(); return _searchIdx(qs,limit); };
   const _qRender = qRender;
   qRender = function (items, qs) {
     if (got.has(TEXT) || textFailed || (items.length && !items.fuzzy)) return _qRender(items, qs);

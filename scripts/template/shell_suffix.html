@@ -517,6 +517,7 @@ function openLayer(k){
 /* ============ الصفحة الرئيسية ============ */
 function schoolBranchNodes(){ return Object.entries(DATA.nodes).filter(([,n])=>n.type==='تيار'); }
 function renderSchool(){
+ const neighbors=neighborRows(DATA.edges,HOME);
  const isSchoolEntry=(activeEntry==='school');
  const isConceptEntry=(activeEntry==='concept');
  const e=(isSchoolEntry||isConceptEntry)?null:DATA.entries[activeEntry];
@@ -562,12 +563,11 @@ function renderSchool(){
  '<div class="unknown"><h3>ما لا نعرفه بعد</h3>'+
  '<ul>'+DATA.unknowns.map(u=>'<li>'+autoLink(u,HOME)+'</li>').join('')+'</ul></div>'+
 
- '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">العناصر المجاورة</div>'+
- DATA.edges.map(x=>'<div class="edge"><span class="rel">'+x[0]+'</span><span class="to">'+edgeTargetHTML(x[1],HOME)+'</span>'+
-   '<span style="color:var(--muted);font-size:12px">· '+x[2]+'</span></div>').join('')+'</div>'+
+ (neighbors.length?inlineBlock(HOME,neighbors,false,NEIGHBORS):'')+
 
  '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">سجل المصادر</div>'+srcHTML(null)+'</div>'+ footer();
 
+ mountInline(neighbors,NEIGHBORS);
  const L=document.getElementById('layers');
  DATA.layers.forEach(l=>{
   const d=document.createElement('div');
@@ -740,7 +740,7 @@ function renderGraphHost(){
  /* البديل النصي: كل اسم، تياره، وعلاقاته المسجّلة بكلمتها (لا باللون وحده) — يُبنى عند الفتح */
  document.getElementById('gListBox').addEventListener('toggle',function(){ const box=document.getElementById('gList'); if(!this.open||box.childElementCount) return;
   const by={}; DATA.gnodes.forEach(n=>by[n.id]=n); const grp=g=>(DATA.groups.find(x=>x.g===g)||{}).t||'';
-  const name=n=>n.k&&DATA.nodes[n.k]?'<a class="chip link" data-go="'+escHTML(n.k)+'">'+escHTML(n.l)+'</a>':'<span>'+escHTML(n.l)+'</span>';
+  const name=n=>n.k&&DATA.nodes[n.k]?'<a class="chip link" href="#'+encodeURIComponent(n.k)+'" data-go="'+escHTML(n.k)+'">'+escHTML(n.l)+'</a>':'<span>'+escHTML(n.l)+'</span>';
   box.innerHTML='<ul class="glul">'+DATA.gnodes.slice().sort((a,b)=>String(a.l).localeCompare(String(b.l),'ar')).map(n=>{
    const rel=DATA.glinks.filter(l=>l.s===n.id||l.t===n.id&&by[l.s]).map(l=>l.s===n.id?(by[l.t]?escHTML(l.r)+' ← '+escHTML(by[l.t].l):''):escHTML(by[l.s].l)+' — '+escHTML(l.r)+' — '+escHTML(n.l)).filter(Boolean);
    return '<li><b>'+name(n)+'</b> <span class="lat">· '+escHTML(grp(n.g))+'</span>'+(rel.length?'<div class="lat">'+rel.join(' · ')+'</div>':'')+'</li>'; }).join('')+'</ul>'; });
@@ -828,6 +828,58 @@ function drawGraph(){
   nodes.forEach((n,i)=>{const d=(n.x-p.x)**2+(n.y-p.y)**2; if(d<bd){bd=d;best=i;}});
   return bd<520?best:-1;}
  const tip=document.getElementById('gtip');
+ const L=(a,e)=>IS_EN?e:a;
+ let controls=document.getElementById('gNav');
+ if(!controls){
+  controls=document.createElement('div');controls.id='gNav';wrap.before(controls);
+  const label=L('اختر اسماً في الشبكة','Select a name in the network');
+  controls.innerHTML='<select aria-label="'+label+'"><option value="">'+label+'</option>'+
+   nodes.map((n,i)=>'<option value="'+i+'">'+escHTML(n.l)+'</option>').join('')+'</select>'+
+   '<button class="tbtn" disabled>'+L('افتح العنصر','Open entry')+'</button>'+
+   '<button class="tbtn" aria-label="'+L('تكبير','Zoom in')+'">+</button>'+
+   '<button class="tbtn" aria-label="'+L('تصغير','Zoom out')+'">−</button>'+
+   '<small>'+L('اسحب للتحريك وقرّب بإصبعين','Drag to move and pinch to zoom')+'</small>';
+ }
+ const [select,open,plus,minus]=controls.children;
+ select.value='';open.disabled=true;
+ select.onchange=()=>{
+  G.hover=select.value===''?-1:Number(select.value);const n=nodes[G.hover];
+  open.disabled=!n?.k||!DATA.nodes[n.k];
+  if(n){G.ox=W/2-n.x*G.scale;G.oy=H/2-n.y*G.scale;}
+  else{G.scale=1;G.ox=G.oy=0;}
+  G.draw();
+ };
+ open.onclick=()=>{if(!open.disabled)go(nodes[Number(select.value)].k);};
+ function zoom(f,x,y){
+  const scale=Math.max(.5,Math.min(5,G.scale*f));f=scale/G.scale;
+  G.ox=x-(x-G.ox)*f;G.oy=y-(y-G.oy)*f;G.scale=scale;G.draw();
+ }
+ plus.onclick=()=>zoom(1.25,W/2,H/2);minus.onclick=()=>zoom(.8,W/2,H/2);
+ let fingers=new Map(),drag=-1,moved=false;
+ const gap=()=>{const [a,b]=fingers.values();return Math.hypot(a.x-b.x,a.y-b.y)||1;};
+ cv.onpointerdown=e=>{
+  if(e.pointerType==='mouse')return;
+  e.preventDefault();cv.setPointerCapture(e.pointerId);
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  moved=fingers.size>1;drag=moved?-1:pick(pos(e));
+ };
+ cv.onpointermove=e=>{
+  const prev=fingers.get(e.pointerId);if(!prev)return;
+  const dx=e.clientX-prev.x,dy=e.clientY-prev.y;
+  if(!moved&&Math.hypot(dx,dy)<5)return;
+  moved=true;const old=fingers.size===2?gap():0;
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(old){
+   const [a,b]=fingers.values(),r=cv.getBoundingClientRect();
+   zoom(gap()/old,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);
+  }else if(drag>=0){Object.assign(nodes[drag],pos(e));G.draw();}
+  else{G.ox+=dx;G.oy+=dy;G.draw();}
+ };
+ cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=e=>{
+  if(!fingers.delete(e.pointerId))return;
+  if(e.type==='pointerup'&&!moved&&nodes[drag]?.k)go(nodes[drag].k);
+  drag=-1;
+ };
  cv.onmousemove=ev=>{
   const p=pos(ev);
   if(G.drag>=0){nodes[G.drag].x=p.x;nodes[G.drag].y=p.y;nodes[G.drag].vx=0;nodes[G.drag].vy=0;draw();return;}
@@ -846,11 +898,11 @@ function drawGraph(){
  cv.onmousedown=ev=>{const p=pos(ev);const h=pick(p); if(h>=0)G.drag=h;};
  window.addEventListener('mouseup',()=>{G&&(G.drag=-1);});
  cv.onmouseleave=()=>{G.hover=-1;tip.style.display='none';draw();};
- cv.onclick=ev=>{const h=pick(pos(ev)); if(h>=0&&nodes[h].k)go(nodes[h].k);};
+ cv.onclick=ev=>{if(ev.pointerType&&ev.pointerType!=="mouse")return;const h=pick(pos(ev)); if(h>=0&&nodes[h].k)go(nodes[h].k);};
  cv.onwheel=ev=>{ev.preventDefault();
   const f=ev.deltaY<0?1.12:0.89; const r=cv.getBoundingClientRect();
   const mx=ev.clientX-r.left,my=ev.clientY-r.top;
-  G.ox=mx-(mx-G.ox)*f; G.oy=my-(my-G.oy)*f; G.scale*=f; draw();};
+  zoom(f,mx,my);};
 }
 
 /* ============ خط الزمن مع الخيوط ============ */
@@ -1428,6 +1480,68 @@ function qualityBadge(n){
   incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['عنصر غير مكتمل','هذا العنصر موجز أو فيه نواقص معروفة.']};
  return String(n.quality).split(/\s+/).filter(q=>L[q]).map(q=>'<span class="tag qbadge" title="'+L[q][1]+'">⚠ '+L[q][0]+'</span>').join('');
 }
+// Keep each recorded link and its local caption. The target's indexed type is
+// consistent across aliases, locales and the single-file and split builds.
+function relatedRows(n){
+ return n.related.map(([id,label,type])=>[id,{
+  title:label||DATA.nodes[id]?.title||id,
+  type:DATA.nodes[id]?.type||type||(IS_EN?'Other':'أخرى')
+ }]);
+}
+// An edge can point to a slug, a plain caption or several inline links.
+// Keep each relationship intact, and sort by what the reader sees.
+function neighborRows(edges,key){
+ return edges.map(([relation,target,label])=>{
+  const node=DATA.nodes[target.trim()];
+  return [target,{title:node?.title||target,type:node?.type||label,
+   relation,label,html:edgeTargetHTML(target,key)}];
+ });
+}
+function relationLabel(code){
+ const names={
+  evolved_from:['تطوّر من','evolved from'], founded_by:['أسّسه','founded by'],
+  related:['مرتبط بـ','related'], related_to:['مرتبط بـ','related to'], relates_to:['يرتبط بـ','relates to'],
+  part_of_section:['ضمن قسم','part of section'], formulated_by:['صاغه','formulated by'],
+  connects:['يربط','connects'], developed:['طوّر','developed'], founded:['أسّس','founded'],
+  founder_of:['مؤسّس','founder of'], developed_method:['طوّر منهجًا','developed method']
+ };
+ return names[code]?.[IS_EN?1:0]||relAr(code);
+}
+function neighborCard([,row]){
+ const raw=escHTML(row.relation),relation=relationLabel(row.relation);
+ return '<div class="edge"><div class="edgeMeta"><span class="rel" data-done="1" data-raw="'+raw+'" title="'+raw+'">'+
+  escHTML(relation)+'</span><bdi>'+escHTML(row.label)+'</bdi></div><div class="to" dir="auto">'+row.html+'</div></div>';
+}
+function readNextCard([id,r]){
+ const rc=typeClass(r.type),raw=escHTML(r.reason);
+ return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-card="'+escHTML(id)+'">'+
+  '<div class="rnhead"><h4><button class="cardTitle" type="button" data-go="'+escHTML(id)+'">'+escHTML(r.title)+'</button></h4>'+
+  typeBadge(r,false)+'</div>'+
+  (r.reason?'<span class="rnrel" data-raw="'+raw+'" title="'+raw+'">'+escHTML(relationLabel(r.reason))+'</span>':'')+
+  (r.tgtLede?'<div class="mdbody">'+md(r.tgtLede)+'</div>':'')+'</div>';
+}
+function inlineBlock(key,rows,forPrint,{name,prefix,title,card}){
+ const heading='<div class="relatedTitle"><strong>'+title+'</strong><span>'+entryCount(rows.length)+'</span></div>';
+ if(forPrint){
+  const groups=facetGroups(rows).map(([type,items])=>{
+   const letters=directoryLetters(items,row=>row[1].title,type==='مفكر');
+   return '<h3>'+escHTML(facetTypeName(type))+'</h3>'+Array.from(letters,([letter,links])=>{
+    if(!links.length)return '';
+    if(card)return '<h4>'+letter+'</h4>'+links.map(card).join('');
+    return '<p><b>'+letter+'</b> · '+links.map(([,n])=>'<bdi>'+escHTML(n.title)+'</bdi>').join(' · ')+'</p>';
+   }).join('');
+  }).join('');
+  return '<section class="node '+name+'Print">'+heading+groups+'</section>';
+ }
+ const id=(prefix||'related-')+escHTML(key);
+ const size=rows.length===1?' single compact':rows.length<=5?' compact':'';
+ return '<section class="inlineDirectory '+name+'Entries'+size+'" id="'+id+'" aria-label="'+title+'">'+heading+
+  directoryFrame(prefix)+'<div id="'+prefix+'tiList"></div></div></div></section>';
+}
+function mountInline(rows,view){
+ if(rows.length)mountGroupedResults(rows,new Map(),view);
+}
+
 function renderNode(key,forPrint=false){
  const n=DATA.nodes[key];
  const tc=typeClass(n.type);
@@ -1461,12 +1575,16 @@ function renderNode(key,forPrint=false){
     : '<span class="hm hassrc">✓ له قسمُ مصادر</span>')+
  '</div></div></div>';
 
+ const linked=relatedRows(n),neighbors=neighborRows(n.edges,key);
+ // Select recommendations before grouping. Never replace them with the full related list.
+ const recommendations=readNextFor(key).map(r=>[r.id,r]);
  const secToc=n.sections.map((s,i)=>({id:'sec-'+key+'-'+i,t:s[0]}));
  const tocItems=[{id:'hero-'+key,t:'مقدّمة'}].concat(secToc)
    .concat(n.table?[{id:'tbl-'+key,t:'الجدول المقارن'}]:[])
    .concat((n.edges&&n.edges.length)?[{id:'edg-'+key,t:'العناصر المجاورة'}]:[])
+   .concat(linked.length?[{id:'related-'+key,t:IS_EN?'Related entries':'العناصر المرتبطة'}]:[])
    .concat(gapCount?[{id:'gap-'+key,t:'ما ينقص'}]:[])
-   .concat(readNextFor(key).length?[{id:'rn-'+key,t:'اقرأ بعد كذلك'}]:[]);
+   .concat(recommendations.length?[{id:'rn-'+key,t:READ_NEXT.title}]:[]);
 
  const isConcept=n.type==='مفهوم';
  const studybarHTML='<div class="studybar">'+
@@ -1509,30 +1627,13 @@ function renderNode(key,forPrint=false){
      '<td>'+r.row[1]+'</td><td>'+r.row[2]+'</td><td>'+r.row[3]+'</td></tr>').join('')+
    '</table></div>';
  }
- if(n.edges&&n.edges.length)
-  main+='<div class="node" id="edg-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:10px">العناصر المجاورة</div>'+
-   n.edges.map(x=>'<div class="edge"><span class="rel">'+x[0]+'</span><span class="to">'+edgeTargetHTML(x[1],key)+'</span>'+
-   '<span style="color:var(--muted);font-size:12px">· '+x[2]+'</span></div>').join('')+
-   '<div style="font-weight:700;font-size:14px;margin:16px 0 8px">انتقل إلى</div><div class="chips">'+
-   (n.related||[]).map(r=>'<span class="chip link" data-go="'+escHTML(r[0])+'">'+escHTML(r[1])+' <span class="lat">· '+escHTML(r[2])+'</span></span>').join('')+
-   '</div></div>';
+ if(neighbors.length)main+=inlineBlock(key,neighbors,forPrint,NEIGHBORS);
+ if(linked.length)main+=inlineBlock(key,linked,forPrint,RELATED);
  if(gapCount)
   main+='<div class="node" id="gap-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:8px">ما ينقص هذا العنصر</div>'+
    n.gaps.map(g=>'<div class="ph">'+mdLine(g)+'</div>').join('')+'</div>';
 
- const rn=readNextFor(key);
- if(rn.length){
-  main+='<div class="node" id="rn-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:10px">اقرأ بعد كذلك</div>'+
-   '<div class="rnext">'+rn.map(r=>{
-    const rc=typeClass(r.type);
-    return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-card="'+escHTML(r.id)+'">'+
-     (r.reason?'<span class="rnrel">'+escHTML(r.reason)+'</span>':'')+
-     '<div style="margin-bottom:6px">'+typeBadge({type:r.type,id:''},false)+'</div>'+
-     '<h6><button class="cardTitle" type="button" data-go="'+escHTML(r.id)+'">'+escHTML(r.title)+'</button></h6>'+
-     (r.tgtLede?'<div class="mdbody">'+md(r.tgtLede)+'</div>':'')+
-     '</div>';
-   }).join('')+'</div></div>';
- }
+ if(recommendations.length)main+=inlineBlock(key,recommendations,forPrint,READ_NEXT);
  if(CONCEPT_TIMELINES[key]) main+=renderConceptTimeline(key);
  if(isConcept) main+=renderQuiz(n,key);
  main+='</div>';
@@ -1545,6 +1646,9 @@ function renderNode(key,forPrint=false){
 
  if(forPrint)return h+footer();
  app.innerHTML=h+footer();
+ mountInline(neighbors,NEIGHBORS);
+ mountInline(linked,RELATED);
+ mountInline(recommendations,READ_NEXT);
  setupToc(tocItems);
  applyFontScale();
  applyHighlights(key);
@@ -1666,7 +1770,7 @@ function setupToc(items){
 function go(k){ if(k===ATLAS_HOME){location.hash='#'+k;route();return;}
  /* الروابط التلقائية لأسماء البلاد/اللغات (autoLink) بتوّلد معرّفات مركّبة زي "facet:country:فرنسا"
     بدل معرّف عنصر حقيقي — route() أصلاً عارف يفسّرها، فبس بيعدّوا هنا من غير فحص DATA.nodes */
- if(k.indexOf('facet:')===0){location.hash='#'+k;route();return;}
+ if(k.indexOf('facet:')===0||k.startsWith('school:')||(IS_EN&&k.indexOf('module:')===0)){location.hash='#'+k;route();return;}
  if(!DATA.nodes[k]&&k!==HOME)return; location.hash='#'+k; route(); }
 function goTypeIndex(type){ location.hash='#type:'+encodeURIComponent(type); route(); }
 function goFacetIndex(field,value){ location.hash='#facet:'+field+':'+encodeURIComponent(value); route(); }
@@ -1693,22 +1797,14 @@ function renderAtlasHome(){
  const partCounts={}; Object.values(DATA.nodes).forEach(n=>{ if(n.part) partCounts[n.part]=(partCounts[n.part]||0)+1; });
  const body=
   ''+
-  '<div class="node hero"><div class="heromain">'+
+  '<div class="node hero welcome"><div class="heromain">'+
   '<div class="nodetop"><h1>أطلس النفس البشرية</h1></div>'+
   '<p class="lede">مرجعٌ منظَّم للمفكّرين والمدارس والمفاهيم والدراسات والصلات بينها، في علم النفس والفلسفة والعلوم الإنسانية. عدد العناصر المنشورة: '+Object.keys(DATA.nodes).length+'.</p>'+
-  '</div></div>'+startHereHTML()+
+  '</div></div>'+browseBar()+startHereHTML()+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">أقسام الأطلس</div><div class="schoolgrid">'+
   Object.entries(partCounts).sort((a,b)=>b[1]-a[1]).map(([p,c])=>'<div class="schoolcard ready" data-go="facet:part:'+escHTML(p)+'" role="button" tabindex="0" style="cursor:pointer"><b>'+escHTML(PART_AR[p]||p)+'</b><span class="st">العدد: '+c+'</span></div>').join('')+
   '</div></div>'+
-  '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">مدارس العلاج النفسي</div>'+
-  '<div class="schoolgrid">'+SCHOOLS.map(s=>{
-    const ready=s.st==='ready';
-    return '<div class="schoolcard '+s.st+'"'+(ready?' data-go="'+HOME+'" role="button" tabindex="0" style="cursor:pointer"':'')+'>'+
-      '<b>'+escHTML(s.t)+'</b>'+
-      '<span class="st">'+(ready?'جاهزة · ':'لا وحدةَ طبقاتٍ لها بعد · ')+escHTML(s.note)+'</span>'+
-      (ready?'<span class="chip link" data-go="'+HOME+'">ادخل ←</span>':'')+
-      '</div>';
-  }).join('')+'</div>'+
+  '<div class="node"><h2 class="therapyHeading">'+therapyHeading()+'</h2>'+therapyCards()+
   (relCount.length?('<h6 aria-level="2">ما الذي يربطها الآن</h6><div class="chips">'+
     relCount.slice(0,12).map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+
     (relCount.length>12?'<span class="chip link" onclick="goTypeIndex(\'علاقة بين مدرستين\')">كل العلاقات بين المدارس ('+relCount.length+') ←</span>':'')+'</div>'):'')+
@@ -1732,6 +1828,10 @@ window.renderAtlasHome=renderAtlasHome;
 
 /* ===== English locale: module-driven home, module pages, explicit not-found (audit §5) ===== */
 const IS_EN=(document.documentElement.lang==='en');
+// Each embedded directory owns its jump targets, type controls and letter rail.
+const NEIGHBORS={name:'neighbor',prefix:'edg-',title:'العناصر المجاورة',card:neighborCard};
+const RELATED={name:'related',prefix:'',title:IS_EN?'Related entries':'العناصر المرتبطة'};
+const READ_NEXT={name:'readNext',prefix:'rn-',title:'اقرأ بعد كذلك',card:readNextCard};
 const EN_MODULES=[
  ['psychology','Psychology','Mind, behaviour, development, assessment and clinical practice.'],
  ['philosophy','Philosophy','Logic, knowledge, mind, ethics and the major traditions of thought.'],
@@ -1773,9 +1873,10 @@ function renderEnHome(){
  }).join('');
  app.innerHTML=
   ''+
-  '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>Atlas of the Human Mind</h1></div>'+
-  '<p class="lede">A structured reference to thinkers, schools, concepts, studies and the connections between them across psychology, philosophy and the human sciences. '+total+' published entries.</p></div></div>'+startHereHTML()+
+  '<div class="node hero welcome"><div class="heromain"><div class="nodetop"><h1>Atlas of the Human Mind</h1></div>'+
+  '<p class="lede">A structured reference to thinkers, schools, concepts, studies and the connections between them across psychology, philosophy and the human sciences. '+total+' published entries.</p></div></div>'+browseBar()+startHereHTML()+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">Browse by discipline</div><div class="schoolgrid">'+cards+'</div></div>'+
+  '<div class="node"><h2 class="therapyHeading">'+therapyHeading()+'</h2>'+therapyCards()+'</div>'+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">Browse across all disciplines</div><div class="chips">'+
    '<span class="chip link" onclick="typesDrawer()">By type</span>'+
    '<span class="chip link" onclick="goTypeIndex(\'مفهوم\')">Concepts</span>'+
@@ -1788,17 +1889,9 @@ function renderEnHome(){
 function renderEnModule(key){
  const st=enModuleStats(); const list=st[key]||[];
  const meta=EN_MODULES.find(m=>m[0]===key); const name=meta?meta[1]:(key==='unclassified'?'Unclassified':key);
- const byType={};
- list.forEach(([k,n])=>{(byType[n.type]=byType[n.type]||[]).push([k,n]);});
- app.innerHTML=
-  '<div class="crumbs2"><span class="chip link" data-go="'+ATLAS_HOME+'">Home</span> ← <span class="cnow">'+escHTML(name)+'</span></div>'+
-  '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>'+escHTML(name)+'</h1></div>'+
-  '<p class="lede">'+escHTML(meta?meta[2]:'')+' '+list.length+' entries.</p>'+
-  (DATA.nodes['fld-'+key]?'<p><span class="chip link" data-go="fld-'+key+'">Start here: introduction and reading paths \u2192</span></p>':'')+'</div></div>'+
-  Object.entries(byType).map(([t,items])=>'<div class="node"><h6>'+escHTML(t)+' ('+items.length+')</h6><div class="chips">'+
-    items.sort((a,b)=>String(a[1].title).localeCompare(String(b[1].title))).map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+'</div></div>').join('')+
-  footer();
- window.scrollTo({top:0});
+ const intro=(meta?'<p class="lede">'+escHTML(meta[2])+'</p>':'')+
+  (DATA.nodes['fld-'+key]?'<p><span class="chip link" data-go="fld-'+key+'">Start here: introduction and reading paths \u2192</span></p>':'');
+ renderGroupedFacet(null,name,list,intro);
 }
 function renderNotFound(k,why){
  const en=IS_EN;
@@ -1823,15 +1916,26 @@ function updateStart(id){
  b.title=last?b.textContent+' · '+last.title:b.textContent;
 }
 function route(){ updateStart(safeDecode(location.hash.slice(1))); ROUTED_HASH=location.hash; const k=(location.hash||'#'+ATLAS_HOME).slice(1);
+ const query=k.startsWith('search:')?safeDecode(k.slice(7)).trim():'';
+ const input=document.getElementById('q');
+ if(query||input.dataset.results){
+  qClose();
+  input.value=query;
+  document.getElementById('qClear').hidden=!query;
+  if(query){input.dataset.results='1';renderSearchResults(query);return;}
+  delete input.dataset.results;
+ }
  if(k===ATLAS_HOME||k===''){ if(IS_EN) renderEnHome(); else renderAtlasHome(); return; }
  if(IS_EN && k.indexOf('module:')===0){ const m=k.slice(7); if(EN_MODULES.some(x=>x[0]===m)||m==='unclassified') renderEnModule(m); else renderNotFound(k); return; }
+ if(k.startsWith('school:')){renderTherapyDirectory(k.slice(7));return;}
  if(k.indexOf('type:')===0){ const t=safeDecode(k.slice(5)); if(t&&Object.values(DATA.nodes).some(n=>n.type===t)) renderTypeIndex(t); else renderNotFound(t||k); return; }
+ if(k==='countries'||k==='languages'){renderFacetDirectory(k==='countries'?'country':'language');return;}
  if(k.indexOf('facet:')===0){
    const rest=k.slice(6); const sep=rest.indexOf(':'); const field=sep>0?rest.slice(0,sep):'';
    if(!FACET_TITLES[field]||!rest.slice(sep+1)){ renderNotFound(k); return; }
    renderFacetIndex(field, safeDecode(rest.slice(sep+1))); return;
  }
- if(k==='timeline'){ renderGlobalTimeline(); return; }
+ if(k==='timeline'){ renderGlobalTimeline(timelineView?.filters); return; }
  if(k==='gaps'){ renderGapsIndex(); return; }
  if(k.indexOf('saved:')===0){ renderSavedLink(k.slice(6)); return; }
  if(k.indexOf('compare:')===0){ const pr=k.slice(8).split('|').map(safeDecode); if(pr.length===2&&DATA.nodes[pr[0]]&&DATA.nodes[pr[1]]) renderCompareEntries(pr[0],pr[1]); else renderNotFound(k); return; }
@@ -1856,20 +1960,111 @@ window.goFacetIndex=goFacetIndex;
 
 /* ===== فهرس حسب سمة عامة (بلد أو لغة) — نفس منطق فهرس النوع، لكن مفتوح على أي حقل نصي بسيط ===== */
 const FACET_TITLES={country:'بلد',language:'لغة',part:IS_EN?'Part':'قسم'};
+// Atlas sections, countries and languages share the same type labels, cards and initials as the type index.
+function facetTypeName(type){
+ if(type==='section')return IS_EN?'Sections':'الأقسام';
+ const title=TYPE_INDEX_TITLE[type];
+ if(!title)return type;
+ if(!IS_EN)return type==='مفكر'?'المفكرون':title.replace(/^كل /,'');
+ const name=title.replace(/^All /,'');
+ return name.charAt(0).toUpperCase()+name.slice(1);
+}
+function facetGroups(items){
+ const groups=new Map();
+ for(const item of items){
+  const type=item[1].type;
+  if(!groups.has(type))groups.set(type,[]);
+  groups.get(type).push(item);
+ }
+ return [...groups].sort((a,b)=>b[1].length-a[1].length);
+}
+// Keep expanded letters in memory for Back from an entry. Never store reader data on disk.
+let lastFacetExpansion;
+function renderGroupedFacet(directory,value,items,intro='',options={}){
+ if(lastFacetExpansion?.directory!==directory||lastFacetExpansion.value!==value)
+  lastFacetExpansion={directory,value,shown:new Map()};
+ const count=options.count||entryCount;
+ app.innerHTML=directoryStart(value,directory,count(items.length))+intro+directoryEnd();
+ window.scrollTo({top:0,behavior:'instant'});
+ if(items.length)mountGroupedResults(items,lastFacetExpansion.shown,options);
+}
+// Share the same type navigation, alphabet rail and expansion behavior across result views.
+function mountGroupedResults(items,expanded,{card=directoryCard,count=entryCount,prefix=''}={}){
+ const groups=facetGroups(items), many=groups.length>1;
+ const names=groups.map(([type])=>escHTML(facetTypeName(type)));
+ const jump=IS_EN?'Jump to type':'انتقل إلى النوع';
+ const controls=many?'<nav class="typeJumps" aria-label="'+jump+'">'+
+  '<div class="typeTrack">'+groups.map(([,rows],i)=>
+   '<button type="button" aria-controls="'+prefix+'kind-'+i+'" data-kind-index="'+i+'" title="'+names[i]+'"><span>'+names[i]+'</span> <bdi>'+rows.length+'</bdi></button>').join('')+'</div>'+
+  '<label class="typePicker"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 5h1m4 0h9M3 10h1m4 0h9M3 15h1m4 0h9"/></svg>'+
+  '<span>'+(IS_EN?'Types':'الأنواع')+'</span><select aria-label="'+jump+'" title="'+jump+'">'+
+  groups.map(([,rows],i)=>'<option value="'+i+'">'+names[i]+' ('+rows.length+')</option>').join('')+'</select></label></nav>':'';
+ const host=document.getElementById(prefix+'tiList');
+ if(controls)host.insertAdjacentHTML('beforebegin',controls);
+ host.classList.add('facetSections');
+ host.innerHTML=groups.map(([type,rows],i)=>{
+  const tone=typeClass(type);
+  return '<section class="facetSection" id="'+prefix+'kind-'+i+'" data-entry-type="'+escHTML(type)+'" aria-labelledby="'+prefix+'kind-label-'+i+'" style="--kind:var(--type-'+tone+');--kindSoft:var(--type-'+tone+'-soft)">'+
+   '<h2 tabindex="-1" id="'+prefix+'kind-label-'+i+'">'+names[i]+'<small>'+count(rows.length)+'</small></h2><div class="kindLetters"></div></section>';
+ }).join('');
+ const sections=Array.from(host.children);
+ const rails=sections.map((section,i)=>{
+  const [type,rows]=groups[i];
+  if(!expanded.has(type))expanded.set(type,{});
+  return renderLetterGroups(section.lastElementChild,rows,{title:row=>row[1].title,card,count,
+   keepArticle:type==='مفكر',shown:expanded.get(type)},prefix+'kind-'+i+'-');
+ });
+ const rail=document.getElementById(prefix+'letterRail'),bar=host.parentElement.querySelector('.typeJumps');
+ const track=bar?.querySelector('.typeTrack'),picker=bar?.querySelector('select');
+ let current=-1;
+ function sync(top){
+  let index=0;
+  while(index+1<sections.length&&sections[index+1].getBoundingClientRect().top<=top+10)index++;
+  if(current===index)return;
+  current=index;
+  rail.innerHTML=rails[index];
+  rail.setAttribute('aria-label',(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+' · '+facetTypeName(groups[index][0]));
+  if(!bar)return;
+  picker.selectedIndex=index;
+  track.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const button=track.children[index];
+  button.setAttribute('aria-current','true');
+  const a=button.getBoundingClientRect(),b=track.getBoundingClientRect();
+  if(a.left<b.left||a.right>b.right)track.scrollLeft+=a.left+a.width/2-b.left-b.width/2;
+ }
+ if(bar){
+  function goToType(i){
+   const heading=sections[i].firstElementChild;
+   heading.focus({preventScroll:true});
+   heading.scrollIntoView({block:'start',behavior:'instant'});
+   markInitial();
+  }
+  track.onclick=e=>{
+   const button=e.target.closest('button');
+   if(button)goToType(+button.dataset.kindIndex);
+  };
+  picker.onchange=()=>goToType(picker.selectedIndex);
+ }
+ rail.syncType=sync;
+ rail.hidden=false;
+ rail.onclick=jumpToInitial;
+ markInitial();
+}
+
 function renderFacetIndex(field,value){
  const items=Object.entries(DATA.nodes).filter(([,n])=>n[field]&&facetParts(n[field],field).includes(value));
  const label=FACET_TITLES[field]||field;
  const shown=field==='part'?((IS_EN?(EN_MODULES.find(m=>m[0]===value)||[])[1]:PART_AR[value])||value):value;
+ const directory=facetDirectories[field]||null;
+ if(items.length)return renderGroupedFacet(directory,shown,items);
  const title='كل عناصر '+label+': '+shown;
  app.innerHTML='<div class="crumbs2">'+
    '<a onclick="goAtlasHome()">الأطلس</a> ← '+
+   (directory?'<a href="'+directory.hash+'">'+directory.title+'</a> ← ':'')+
    '<span class="cnow">'+escHTML(title)+'</span></div>'+
   '<div class="node"><div class="nodetop"><h1>'+escHTML(title)+'</h1></div>'+
   '<div class="meta"><span class="tag">'+escHTML(label)+': <b>'+escHTML(shown)+'</b></span><span class="tag">العدد: <b>'+items.length+'</b></span></div>'+
-  '<div class="chips" style="margin-top:14px">'+
-  items.map(([id,n])=>'<span class="chip link" data-go="'+id+'">'+escHTML(n.title)+' <span class="lat">· '+escHTML(n.type)+'</span></span>').join('')+
-  '</div>'+
-  (items.length?'':'<p class="lede">لا عناصر بهذه القيمة بعد.</p>')+
+  '<p class="lede">لا عناصر بهذه القيمة بعد.</p>'+
   '</div>'+footer();
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -1980,7 +2175,7 @@ function timelineItems(){
   .filter(([,n])=>typeof n.active_start==='number')
   .sort((a,b)=>a[1].active_start-b[1].active_start);
 }
-function nodeEffectiveEnd(n){ return n.active_end==='مستمر' ? Infinity : (typeof n.active_end==='number' ? n.active_end : n.active_start); }
+function nodeEffectiveEnd(n){ return (n.active_end==='\u0645\u0633\u062a\u0645\u0631'||n.active_end==='Ongoing') ? Infinity : (typeof n.active_end==='number' ? n.active_end : n.active_start); }
 function timelineFilter(items,f){
  return items.filter(([k,n])=>{
   if(f.country && !splitCountries(n.country).includes(f.country)) return false;
@@ -2015,58 +2210,78 @@ function timelineGroups(items){
  return groups;
 }
 
-/* ===== المخطط الشامل (Grand Chart) — رسم Gantt أفقي لكل عنصر معروض حالياً في الخط الزمني،
-   عنصر لكل صف، شريط من active_start لـ active_end (نقطة لو مفيش نهاية)، على نفس محور السنين،
-   ومتفق تماماً مع الفلاتر الحالية لأنه بيتبني من نفس مصفوفة items تلقائياً مع كل إعادة رسم ===== */
-function ganttChartSVG(items,zoom){
- if(!items.length) return '<p class="lede">لا عناصر بهذا الفلتر بعد.</p>';
- zoom = zoom||1;
- const now=new Date().getFullYear();
- const spans=items.map(([,n])=>{ const e=nodeEffectiveEnd(n); return [n.active_start, e===Infinity?now:e]; });
- const minY=Math.min(...spans.map(s=>s[0])), maxY=Math.max(...spans.map(s=>s[1]));
- const span=Math.max(1,maxY-minY);
- /* التكبير/التصغير بيضرب في كثافة البكسل/سنة الأساسية — ده اللي بيتحكم في المسافات بين تواريخ متباعدة */
- const pxPerYear = (span>800?3 : span>400?5 : span>150?9 : span>60?16 : span>20?26 : 40) * zoom;
- const rowH=22, rowGap=5, leftPad=10, topPad=34, labelPad=8, textReserve=260;
- const chartW=Math.ceil(span*pxPerYear)+leftPad+textReserve;
- const chartH=topPad+items.length*(rowH+rowGap)+14;
- const xOf=y=>leftPad+(y-minY)*pxPerYear;
-
- const tickStep= span>800?100 : span>300?50 : span>100?20 : span>40?10 : 5;
- const ticks=[]; for(let t=Math.ceil(minY/tickStep)*tickStep;t<=maxY;t+=tickStep) ticks.push(t);
- const gridSVG=ticks.map(t=>{
-  const xx=xOf(t);
-  return '<line x1="'+xx+'" y1="'+(topPad-8)+'" x2="'+xx+'" y2="'+(chartH-8)+'" stroke="var(--line)" stroke-width="1" stroke-dasharray="2,3"/>'+
-   '<text x="'+xx+'" y="'+(topPad-14)+'" font-size="10" fill="var(--muted)" text-anchor="middle" font-family="inherit">'+(t<0?Math.abs(t)+' ق.م':t)+'</text>';
- }).join('');
-
- const rowsSVG=items.map(([k,n],i)=>{
-  const y=topPad+i*(rowH+rowGap);
-  const e=nodeEffectiveEnd(n); const endY=e===Infinity?now:e;
-  const x1=xOf(n.active_start), x2=Math.max(x1+6,xOf(endY));
-  const color='var(--type-'+typeClass(n.type)+')';
-  return '<g data-go="'+k+'" style="cursor:pointer">'+
-   '<title>'+escHTML(n.title)+' — '+escHTML(n.type)+'</title>'+
-   '<rect x="'+x1+'" y="'+y+'" width="'+(x2-x1)+'" height="'+rowH+'" rx="4" fill="'+color+'" opacity="0.88"/>'+
-   '<text x="'+(x2+labelPad)+'" y="'+(y+rowH-6)+'" font-size="11" fill="var(--fg)" font-family="inherit">'+escHTML(n.title)+'</text>'+
-   '</g>';
- }).join('');
-
- const legendTypes=[...new Set(items.map(([,n])=>n.type))];
- const legendHTML='<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:11px">'+
-  legendTypes.map(t=>'<span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:3px;background:var(--type-'+typeClass(t)+');display:inline-block"></span>'+escHTML(t)+'</span>').join('')+
-  '</div>';
-
- return legendHTML+
-  /* dir="ltr" ضروري هنا: المخطط بيستخدم إحداثيات زمن قياسية (يسار=الأقدم)، ولو ورث اتجاه الصفحة RTL
-     المتصفح بيحسب scrollLeft=0 كأقصى اليمين مش اليسار فيظهر أول العناصر خارج الشاشة تماماً */
-  '<div dir="ltr" style="overflow:auto;max-height:640px;border:1px solid var(--line);border-radius:10px;padding:6px 0">'+
-   '<svg width="'+chartW+'" height="'+chartH+'" style="display:block;min-width:100%">'+gridSVG+rowsSVG+'</svg>'+
-  '</div>';
+function yearText(y){
+ if(y===Infinity)return IS_EN?'Present':'مستمر';
+ return Math.abs(y)+(y<0?(IS_EN?' BCE':' ق.م'):'');
+}
+function dateSpan(n){
+ const from=n.active_start, to=nodeEffectiveEnd(n);
+ const stamp=y=>'<bdi dir="ltr">'+yearText(y)+'</bdi>';
+ return '<bdi dir="ltr">'+stamp(from)+(from===to?'':' – '+stamp(to))+'</bdi>';
+}
+/* An overview sized to the filtered range. A separate sticky label column keeps names
+   visible when zooming. Append rows on demand without changing the time scale. */
+function mountChart(host,items){
+ const L=(a,e)=>IS_EN?e:a;
+ const now=new Date().getFullYear(), end=n=>nodeEffectiveEnd(n)===Infinity?now:nodeEffectiveEnd(n);
+ const min=items[0][1].active_start,max=Math.max(min+1,...items.map(([,n])=>Math.max(n.active_start,end(n))));
+ const pos=y=>100*(y-min)/(max-min);
+ let zoom=1,shown=0;
+ host.innerHTML='<div class="chartHelp"><p>'+L('من الأقدم يسارًا إلى الأحدث يمينًا. النقطة لتاريخ واحد، والشريط لفترة نشاط.','Time runs left to right. A dot marks one date and a bar spans a period of activity.')+'</p>'+
+  '<div><button id="tlZoomOut" aria-label="'+L('تصغير','Zoom out')+'">−</button><button id="tlZoomReset" title="'+L('إعادة الضبط','Reset')+'">100%</button><button id="tlZoomIn" aria-label="'+L('تكبير','Zoom in')+'">+</button></div></div>'+
+  '<div class="chartPan" dir="ltr" tabindex="0" role="region" aria-label="'+L('المخطط الزمني','Time chart')+'"><div class="chartCanvas"><div class="chartScale"><b>'+L('العنصر','Entry')+'</b><div class="track"></div></div></div></div>';
+ const canvas=host.querySelector('.chartCanvas'), pan=canvas.parentElement, scale=canvas.querySelector('.track');
+ function drawAxis(){
+  const steps=Math.min(max-min,Math.max(1,Math.floor(scale.clientWidth/90)));
+  scale.innerHTML=Array.from({length:steps+1},(_,i)=>{
+   const y=Math.round(min+i*(max-min)/steps);
+   return '<span style="left:'+pos(y)+'%">'+yearText(y)+'</span>';
+  }).join('');
+  canvas.style.setProperty('--tick',100/steps+'%');
+ }
+ function resize(factor){
+  const center=(pan.scrollLeft+(pan.clientWidth-canvas.querySelector('b').offsetWidth)/2)/Math.max(1,scale.clientWidth);
+  zoom=Math.max(1,Math.min(128,factor));
+  canvas.style.width=(100*zoom)+'%';
+  document.getElementById('tlZoomReset').textContent=Math.round(100*zoom)+'%';
+  document.getElementById('tlZoomOut').disabled=zoom===1;
+  document.getElementById('tlZoomIn').disabled=zoom===128;
+  pan.scrollLeft=zoom===1?0:center*scale.clientWidth-(pan.clientWidth-canvas.querySelector('b').offsetWidth)/2;
+  drawAxis();
+ }
+ function append(){
+  const rows=items.slice(shown,shown+100);
+  const old=host.querySelector('.indexMore');old?.remove();
+  canvas.insertAdjacentHTML('beforeend',rows.map(([id,n])=>{
+   const start=pos(n.active_start),width=Math.max(0,pos(end(n))-start);
+   return '<button type="button" class="chartRow" data-go="'+escHTML(id)+'" style="--tone:var(--type-'+typeClass(n.type)+')">'+
+    '<span dir="'+(IS_EN?'ltr':'rtl')+'"><bdi>'+escHTML(n.title)+'</bdi><small>'+dateSpan(n)+'</small></span>'+
+    '<span class="track"><i style="left:'+start+'%;width:'+width+'%"></i></span></button>';
+  }).join(''));
+  if(old)canvas.children[shown+1].focus({preventScroll:true});
+  shown+=rows.length;
+  if(shown<items.length){
+   host.insertAdjacentHTML('beforeend',moreButton(items.length-shown,'chartMore'));
+   host.querySelector('.indexMore').onclick=append;
+  }
+ }
+ append();resize(1);
+ document.getElementById('tlZoomOut').onclick=()=>resize(zoom/2);
+ document.getElementById('tlZoomIn').onclick=()=>resize(zoom*2);
+ document.getElementById('tlZoomReset').onclick=()=>resize(1);
+ new ResizeObserver(drawAxis).observe(scale);
 }
 
+// Keep the current time selection in memory when the reader opens an entry and goes Back.
+let timelineView;
+function periodCard([id,n]){
+ const context=[n.person_subtype,n.country].filter(Boolean).map(t=>'<bdi>'+escHTML(t)+'</bdi>').join(' · ');
+ return '<button class="chip link person periodCard" type="button" data-go="'+escHTML(id)+'">'+
+  '<span class="periodDate">'+dateSpan(n)+'</span><bdi>'+escHTML(n.title)+'</bdi>'+
+  (context?'<span class="periodMeta">'+context+'</span>':'')+'</button>';
+}
 function renderGlobalTimeline(filters){
- const f=Object.assign({country:'',continent:'',language:'',school:'',personType:'',period:'',era:'',yearFrom:'',yearTo:'',zoom:1},filters||{});
+ const f=Object.assign({country:'',continent:'',language:'',school:'',personType:'',period:'',era:'',yearFrom:'',yearTo:'',chart:0,band:null},filters||{});
  const all = timelineItems();
  const totalNodes = Object.keys(DATA.nodes).length;
 
@@ -2079,39 +2294,41 @@ function renderGlobalTimeline(filters){
  const erasPresent=new Set(all.map(([,n])=>eraOf(n.active_start)));
  const eras=ERAS.filter(e=>erasPresent.has(e.key)); /* ترتيب زمني ثابت، مش أبجدي */
 
- const preItems = timelineFilter(all,Object.assign({},f,{period:''}));
+ const L=(a,e)=>IS_EN?e:a;
+ const spans=[[-Infinity,0,L('قبل الميلاد','BCE')],[0,500,'0–499'],[500,1400,'500–1399'],[1400,1800,'1400–1799'],[1800,1900,'1800–1899'],[1900,2000,'1900–1999'],[2000,Infinity,L('من 2000','2000 onwards')]];
+ const pool=timelineFilter(all,f);
+ const band=spans[f.band];
+ const preItems=band?pool.filter(([,n])=>n.active_start>=band[0]&&n.active_start<band[1]):pool;
  const allGroups = timelineGroups(preItems);
  const items = f.period ? preItems.filter(([,n])=>timeTopBucket(n.active_start).topKey===f.period) : preItems;
  const groups = f.period ? allGroups.filter(g=>g.topKey===f.period) : allGroups;
 
- const tc=t=>typeClass(t);
  const rowHTML=([k,n])=>{
-  const endLabel = n.active_end==='مستمر' ? 'مستمر' : (typeof n.active_end==='number' ? n.active_end : n.active_start);
-  const yearLabel = n.active_start===endLabel ? String(n.active_start) : (n.active_start+'–'+endLabel);
-  return '<div class="edge" style="border-inline-start:3px solid var(--type-'+tc(n.type)+')">'+
-   '<span class="chip link" data-go="'+k+'" style="font-weight:600">'+escHTML(n.title)+'</span>'+
-   '<span class="rel">'+escHTML(n.type)+(n.person_subtype?' · '+escHTML(n.person_subtype):'')+'</span>'+
-   (n.country?'<span style="color:var(--muted);font-size:12px">🌍 '+escHTML(n.country)+'</span>':'')+
-   '<span style="color:var(--muted);font-size:12px;margin-inline-start:auto">'+yearLabel+'</span>'+
-   '</div>';
+  const tc=typeClass(n.type);
+  return '<button class="timeEntry" type="button" data-go="'+escHTML(k)+'" style="--tone:var(--type-'+tc+');--tint:var(--type-'+tc+'-soft)">'+
+    '<span class="timeDate">'+dateSpan(n)+'</span>'+
+    '<span class="timeInfo"><bdi>'+escHTML(n.title)+'</bdi><span><em>'+escHTML(n.type)+'</em>'+
+    (n.person_subtype?'<bdi>'+escHTML(n.person_subtype)+'</bdi>':'')+
+    (n.country?'<bdi>'+escHTML(n.country)+'</bdi>':'')+'</span></span></button>';
  };
- /* 11,391 صفّاً و46,908 عنصراً في المخطط كانت تُرسم كلُّها دفعةً واحدة (2.3 ث على الهاتف، صفحةٌ بطول 950 ألف بكسل).
-    الآن: أوّل 40 صفّاً من كل فترة، وزرٌّ يعرض الباقي؛ والمخطط يُرسم حين يصل القارئ إليه. */
- const CAP=40, MORE=[];
- const capRows=arr=>{ if(arr.length<=CAP) return arr.map(rowHTML).join('');
-  const id=MORE.push(arr.slice(CAP))-1;
-  return arr.slice(0,CAP).map(rowHTML).join('')+'<button class="chip link tlmore" type="button" data-more="'+id+'">'+(IS_EN?'Show the other '+(arr.length-CAP):'اعرض الباقي ('+(arr.length-CAP)+')')+'</button>'; };
- const groupsHTML=groups.map(g=>
-  '<div class="node" style="margin-bottom:14px"><div style="font-weight:700;font-size:15px;margin-bottom:10px;color:var(--accent)">'+g.topLabel+'</div>'+
-  (g.isDecadeMode
-   ? g.subs.map((s,i)=>
-      (i>0?'<div style="border-top:1px dashed var(--line);margin:10px 0"></div>':'')+
-      '<div style="font-weight:600;font-size:12px;color:var(--muted);margin-bottom:6px">'+s.label+'</div>'+
-      capRows(s.items)
-     ).join('')
-   : capRows(g.items)
-  )+'</div>').join('');
+ const CAP=32, more=[];
+ const capRows=arr=>{
+  const rows=arr.slice(0,CAP).map(rowHTML).join('');
+  if(arr.length<=CAP)return rows;
+  const id=more.push(arr.slice(CAP))-1;
+  return rows+moreButton(arr.length-CAP,'timelineMore'+id,'data-more="'+id+'"');
+ };
+ const groupsHTML=()=>groups.map(g=>{
+  const count=g.items.length+g.subs.reduce((sum,d)=>sum+d.items.length,0);
+  return '<section class="timeGroup"><h2><bdi dir="ltr">'+g.topLabel+'</bdi><small>'+entryCount(count)+'</small></h2>'+
+   (g.isDecadeMode?g.subs.map(s=>'<h3><bdi dir="ltr">'+s.label+'</bdi></h3>'+capRows(s.items)).join(''):capRows(g.items))+'</section>';
+ }).join('');
 
+ const ribbon='<div class="timeRibbon" role="group" aria-label="'+L('بداية النشاط','Start of activity')+'">'+
+  spans.map(([a,b,label],i)=>{
+   const count=pool.reduce((c,[,n])=>c+(n.active_start>=a&&n.active_start<b),0);
+   return '<button type="button" data-band="'+i+'" aria-pressed="'+(f.band===i)+'"'+(count?'':' disabled')+'><bdi dir="auto">'+label+'</bdi><i></i><small>'+entryCount(count)+'</small></button>';
+  }).join('')+'</div>';
  const opt=(v,label,cur)=>'<option value="'+escHTML(v)+'"'+(v===cur?' selected':'')+'>'+escHTML(label)+'</option>';
  const selectField=(id,label,allLabel,list,cur)=>
   '<label style="display:inline-flex;align-items:center;gap:6px;font-size:13px">'+label+': '+
@@ -2122,13 +2339,26 @@ function renderGlobalTimeline(filters){
  const periodOptions='<option value="">كل الفترات</option>'+
    allGroups.map(g=>opt(g.topKey,g.topLabel,f.period)).join('');
 
- app.innerHTML='<div class="crumbs2"><a onclick="goAtlasHome()">الأطلس</a> ← <span class="cnow">الخط الزمني الشامل</span></div>'+
-  '<div class="node"><div class="nodetop"><h1>الخط الزمني الشامل</h1></div>'+
-  '<p class="lede">كل عناصر الأطلس (من أي نوع ومن أي مدرسة) اللي ليها فترة نشاط موثّقة، مرتبة زمنياً. عناصر لسه محتاجة تحديد فترتها الزمنية ('+(totalNodes-all.length)+' من أصل '+totalNodes+') مش ظاهرة هنا لحد ما تُوثَّق.</p>'+
-  '<div class="meta" style="margin:10px 0;display:flex;flex-wrap:wrap;gap:10px">'+
-   '<span class="tag">العدد المعروض: <b>'+items.length+'</b></span>'+
-   (()=>{ const on=['school','personType','language','country','continent','era','period','yearFrom','yearTo'].filter(k=>f[k]!==''&&f[k]!=null).length;
-     return '<details class="tlfbox"'+(on||!matchMedia('(max-width:640px)').matches?' open':'')+'><summary>'+(IS_EN?'Filters':'التصفية')+(on?' ('+on+(IS_EN?' active)':' مفعّلة)'):'')+'</summary><div class="tlfgrid">'; })()+
+ const selectedTime=!!(band||f.period||f.era||f.yearFrom!==''||f.yearTo!=='');
+ const grouped=selectedTime&&!f.chart&&items.length>0;
+ const modes=[selectedTime?L('حسب النوع','By type'):L('الخط الزمني','Timeline'),L('مخطط الفترات','Duration chart')];
+ const keys=['school','personType','language','country','continent','era','period','yearFrom','yearTo','band'];
+ const on=keys.filter(k=>f[k]!==''&&f[k]!=null).length;
+ const sameSelection=timelineView&&keys.every(k=>timelineView.filters[k]===f[k]);
+ timelineView={filters:f,expanded:sameSelection?timelineView.expanded:new Map()};
+ const range=f.yearFrom!==''&&f.yearTo!==''?yearText(+f.yearFrom)+' – '+yearText(+f.yearTo):
+  f.yearFrom!==''?L('من ','From ')+yearText(+f.yearFrom):f.yearTo!==''?L('حتى ','To ')+yearText(+f.yearTo):'';
+ const activeDates=[f.period&&groups[0]?.topLabel,f.era&&eraLabel(f.era),range].filter(Boolean)
+  .map(label=>'<bdi dir="auto">'+escHTML(label)+'</bdi>').join(' · ');
+ const header='<div class="crumbs2"><a onclick="goAtlasHome()">الأطلس</a> ← <span class="cnow">الخط الزمني الشامل</span></div>'+
+  '<div class="chronicle"><header><h1>'+L('تصفّح عبر الزمن','Browse through time')+'</h1>'+
+   '<p>'+L('اختر فترة حسب بداية النشاط.','Choose a period by start date.')+' '+
+   L('لا تظهر العناصر غير المؤرخة','Undated entries are excluded')+' ('+(totalNodes-all.length)+' '+L('من','of')+' '+totalNodes+').</p></header>'+
+  ribbon+'<small class="timeHint">'+L('اسحب الشريط لعرض فترات أخرى','Swipe for more periods')+'</small></div><div class="timeControls">'+
+  '<div class="timeModes">'+modes.map((title,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(!!f.chart===!!i)+'">'+title+'</button>').join('')+'</div>'+
+  '<b role="status">'+entryCount(items.length)+'</b>'+
+  (on?'<button type="button" id="tlReset">'+L('إعادة ضبط','Reset filters')+'</button>':'')+
+  '<details class="tlfbox"'+(f.open?' open':'')+'><summary>'+L('تصفية','Filters')+'</summary><div class="tlfgrid">'+
    selectField('tlSchoolFilter','المدرسة','كل المدارس',schools,f.school)+
    selectField('tlPersonTypeFilter','نوع الشخص','كل الأنواع',personTypes,f.personType)+
    selectField('tlLanguageFilter','اللغة','كل اللغات',languages,f.language)+
@@ -2142,61 +2372,70 @@ function renderGlobalTimeline(filters){
     '<select id="tlPeriodFilter" style="padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+periodOptions+'</select>'+
    '</label>'+
    '<label style="display:inline-flex;align-items:center;gap:6px;font-size:13px">بحث بمدى سنوات: '+
-    '<input id="tlYearFrom" type="number" placeholder="من سنة" value="'+(f.yearFrom===''?'':f.yearFrom)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
+    '<input id="tlYearFrom" aria-label="من سنة" type="number" placeholder="من سنة" value="'+(f.yearFrom===''?'':f.yearFrom)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
     '<span style="color:var(--muted)">–</span>'+
-    '<input id="tlYearTo" type="number" placeholder="لحد سنة" value="'+(f.yearTo===''?'':f.yearTo)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
+    '<input id="tlYearTo" aria-label="لحد سنة" type="number" placeholder="لحد سنة" value="'+(f.yearTo===''?'':f.yearTo)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
     '<button id="tlYearGo" class="chip link" type="button">تطبيق</button>'+
    '</label>'+
-  '</div></details></div></div>'+
-  (groups.length?groupsHTML:'<p class="lede">لا عناصر بهذا الفلتر بعد.</p>')+
-  '<div class="node" style="margin-top:14px"><div class="nodetop" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">'+
-   '<h2 style="font-size:17px;margin:0">المخطط الشامل (Grand Chart)</h2>'+
-   '<div style="display:inline-flex;align-items:center;gap:6px">'+
-    '<button id="tlZoomOut" class="chip link" type="button" title="تصغير">－</button>'+
-    '<span style="font-size:12px;color:var(--muted);min-width:42px;text-align:center">'+Math.round(f.zoom*100)+'٪</span>'+
-    '<button id="tlZoomIn" class="chip link" type="button" title="تكبير">＋</button>'+
-    '<button id="tlZoomReset" class="chip link" type="button" title="إعادة الضبط">↺</button>'+
-   '</div></div>'+
-  '<p class="lede" style="margin-bottom:12px">نفس '+items.length+' عنصر أعلاه، مرسومين كأشرطة على محور سنة واحد — بداية كل شريط ونهايته من التواريخ المسجّلة. يتحدّث تلقائياً مع أي فلتر تغيّره فوق. لو المسافات بين تواريخ متباعدة زادت أوي، استخدم － للتصغير أو ＋ للتكبير.</p>'+
-  '<div id="tlChart" style="min-height:200px"><p class="lede">يُرسم المخطط حين تصل إليه.</p></div>'+
-  '</div>'+
-  footer();
-
- const bind=(id,key)=>{ document.getElementById(id).onchange=ev=>{ f[key]=ev.target.value; renderGlobalTimeline(f); }; };
+  '</div></details></div>'+
+  (activeDates?'<div class="timeSelection">'+activeDates+'</div>':'');
+ if(grouped){
+  app.innerHTML=header+directoryFrame()+'<div class="node">'+directoryEnd();
+  mountGroupedResults(items,timelineView.expanded,{card:periodCard});
+  app.querySelector('.tlfbox').ontoggle=ev=>{
+   f.open=ev.currentTarget.open;
+   markInitial();
+  };
+ }else{
+  app.innerHTML=header+(!items.length?'<p class="lede" role="status">لا عناصر بهذا الفلتر بعد.</p>':
+   f.chart?'<div class="node" id="tlChart"></div>':'<div class="timeStream">'+groupsHTML()+'</div>')+footer();
+ }
+ function refresh(changes,focus){
+  const fromRibbon=changes.band!=null;
+  const fromDates=!!(changes.era||changes.period||changes.yearFrom||changes.yearTo);
+  const choosingTime=fromRibbon||fromDates;
+  renderGlobalTimeline({...f,open:!choosingTime&&app.querySelector('.tlfbox').open,...changes});
+  if(fromDates)focus='.tlfbox summary';
+  if(focus)app.querySelector(focus)?.focus({preventScroll:true});
+  if(choosingTime){
+   // Keep the selected control visible together with the first results on short screens.
+   app.querySelector(fromRibbon?'.timeRibbon':'.timeControls').scrollIntoView({block:'start',behavior:'instant'});
+   markInitial();
+  }
+ }
+ app.querySelectorAll('[data-chart]').forEach(b=>b.onclick=()=>refresh({chart:+b.dataset.chart},'[data-chart="'+b.dataset.chart+'"]'));
+ app.querySelectorAll('[data-band]').forEach(b=>b.onclick=()=>refresh({period:'',band:f.band===+b.dataset.band?null:+b.dataset.band},'[data-band="'+b.dataset.band+'"]'));
+ const strip=app.querySelector('.timeRibbon'),selected=strip.querySelector('[aria-pressed=true]');
+ if(selected){
+  const center=()=>{const a=selected.getBoundingClientRect(),b=strip.getBoundingClientRect();
+   strip.scrollLeft+=a.left+a.width/2-b.left-b.width/2;
+  };
+  center();new ResizeObserver(center).observe(strip);
+ }
+ const reset=document.getElementById('tlReset');
+ if(reset)reset.onclick=()=>renderGlobalTimeline({chart:f.chart});
+ const bind=(id,key)=>{document.getElementById(id).onchange=ev=>refresh({[key]:ev.target.value,...(key==='period'?{}:{period:''})},'#'+id);};
  bind('tlSchoolFilter','school'); bind('tlPersonTypeFilter','personType'); bind('tlLanguageFilter','language');
  bind('tlCountryFilter','country'); bind('tlContinentFilter','continent'); bind('tlPeriodFilter','period'); bind('tlEraFilter','era');
- const ZOOM_MIN=0.25, ZOOM_MAX=8, ZOOM_STEP=1.4;
- /* أزرار الزووم بترجّع نفس مكان المخطط بعد إعادة الرسم بدل ما ترجعك لأول الصفحة — لازم نمنع
-    الـ scrollTo(top) الافتراضي بتاع renderGlobalTimeline (آخر سطر فيها) وإلا animation الصعود
-    للأعلى بيكمّل ويلغي تصحيحنا لأنه بياخد وقت أطول من setTimeout(0) */
- const rezoom=()=>{ f.__skipScroll=true; renderGlobalTimeline(f);
-  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.includes('Grand Chart'));
-  /* block:'center' مش 'start' — 'start' كان بيحط العنوان وزراير الزووم تحت الشريط العلوي الثابت
-     تماماً (مستخبيين)، فتضطر تعمل scroll يدوي كل مرة بعد كل ضغطة عشان توصلهم تاني */
-  if(h) h.scrollIntoView({block:'center'});
- };
- document.getElementById('tlZoomIn').onclick=()=>{ f.zoom=Math.min(ZOOM_MAX,f.zoom*ZOOM_STEP); rezoom(); };
- document.getElementById('tlZoomOut').onclick=()=>{ f.zoom=Math.max(ZOOM_MIN,f.zoom/ZOOM_STEP); rezoom(); };
- document.getElementById('tlZoomReset').onclick=()=>{ f.zoom=1; rezoom(); };
- const applyYearRange=()=>{
-  const fromV=document.getElementById('tlYearFrom').value, toV=document.getElementById('tlYearTo').value;
-  f.yearFrom = fromV===''?'':parseInt(fromV,10); f.yearTo = toV===''?'':parseInt(toV,10);
-  renderGlobalTimeline(f);
- };
- document.getElementById('tlYearGo').onclick=applyYearRange;
- ['tlYearFrom','tlYearTo'].forEach(id=>{
-  document.getElementById(id).onkeydown=ev=>{ if(ev.key==='Enter'){ ev.preventDefault(); applyYearRange(); } };
+ const from=document.getElementById('tlYearFrom'),to=document.getElementById('tlYearTo');
+ function applyYears(){
+  to.setCustomValidity(from.value&&to.value&&from.valueAsNumber>to.valueAsNumber?L('اختر سنة نهاية تلي البداية','End year must not precede start year'):'');
+  if(from.reportValidity()&&to.reportValidity())refresh({yearFrom:from.value,yearTo:to.value,period:''},'#tlYearGo');
+ }
+ document.getElementById('tlYearGo').onclick=applyYears;
+ for(const el of [from,to])el.onkeydown=e=>{if(e.key==='Enter')applyYears();};
+ if(f.chart&&items.length)mountChart(document.getElementById('tlChart'),items);
+ app.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
+  const rest=more[+b.dataset.more],rows=rest.splice(0,64);
+  b.insertAdjacentHTML('beforebegin',rows.map(rowHTML).join(''));
+  let first=b;for(const row of rows)first=first.previousElementSibling;
+  first.focus({preventScroll:true});
+  if(rest.length)b.querySelector('span').innerHTML=remainingCount(rest.length);else b.remove();
  });
- app.querySelectorAll('.tlmore').forEach(b=>b.onclick=()=>{ b.insertAdjacentHTML('beforebegin',MORE[+b.dataset.more].map(rowHTML).join('')); b.remove(); });
- const chartHost=document.getElementById('tlChart');
- const drawChart=()=>{ if(chartHost.dataset.done) return; chartHost.dataset.done='1'; chartHost.innerHTML=ganttChartSVG(items,f.zoom); };
- if(f.__skipScroll||!('IntersectionObserver' in window)) drawChart();
- else { const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ io.disconnect(); drawChart(); } },{rootMargin:'800px'}); io.observe(chartHost); }
- if(!f.__skipScroll) window.scrollTo({top:0,behavior:'smooth'});
- f.__skipScroll=false; /* علامة لمرة واحدة بس — أي إعادة رسم تانية بعدها (مش عن طريق أزرار الزووم) ترجع تعمل scroll لفوق زي العادة */
+ if(!filters)window.scrollTo({top:0,behavior:'instant'});
 }
 window.renderGlobalTimeline=renderGlobalTimeline;
-function goGlobalTimeline(){ location.hash='#timeline'; route(); }
+function goGlobalTimeline(){ timelineView=null; location.hash='#timeline'; route(); }
 window.goGlobalTimeline=goGlobalTimeline;
 
 /* ===== فهرس حسب النوع (مثلاً: كل المفكرين) ===== */
@@ -2207,12 +2446,207 @@ const TYPE_INDEX_TITLE={'مفكر':'كل المفكرين','مفهوم':'كل ا
  'استعارة/مجاز مؤسِّس':'كل الاستعارات والمجازات المؤسِّسة','بديهية/مبدأ تأسيسي':'كل البديهيات والمبادئ التأسيسية','سؤال مولِّد':'كل الأسئلة المولِّدة',
  'حوار مع مدرسة مجاورة':'كل الحوارات مع مدارس مجاورة','متلازمة':'كل المتلازمات',
  'مدرسة':'كل المدارس','مؤسسة':'كل المؤسسات','فرع':'كل الفروع','إجراء':'كل الإجراءات','عمل':'كل الأعمال الأخرى'};
-/* فهرس النوع: كان 4,341 مفكّراً في كتلةٍ واحدة بلا ترتيب ولا تصفية. الآن: تصفيةٌ بالنص والبلد والفترة،
-   ترتيبٌ أبجدي أو بعدد الروابط، و300 عنصر في المرّة. */
+/* Alphabetical groups expand independently so all initials remain reachable. */
+function entryCount(n){
+ const k='<bdi>'+n.toLocaleString('en-US')+'</bdi>';
+ if(!IS_EN&&n===1)return 'عنصر واحد';
+ if(!IS_EN&&n===2)return 'عنصران';
+ return k+(IS_EN?(n===1?' entry':' entries'):(n%100>=3&&n%100<=10?' عناصر':n%100>=11?' عنصرًا':' عنصر'));
+}
+function remainingCount(n){return IS_EN?entryCount(n)+' left':'المتبقي '+n.toLocaleString('en-US');}
+function moreButton(rest,id,attrs=''){
+ return '<button class="indexMore" type="button" id="'+id+'" '+attrs+'><strong>'+(IS_EN?'Show more':'اعرض المزيد')+'</strong><span>'+remainingCount(rest)+'</span><i aria-hidden="true"></i></button>';
+}
+function directoryInitial(title){
+ const c=norm(title.normalize('NFKD')).replace(/^\P{L}+/u,'').charAt(0).toUpperCase();
+ return ({'پ':'ب','چ':'ج','ڤ':'ف','گ':'ك'})[c]||c;
+}
+const facetDirectories={
+ country:{hash:'#countries',title:'كل البلدان',search:IS_EN?'Search countries':'ابحث عن بلد'},
+ language:{hash:'#languages',title:'كل اللغات',search:IS_EN?'Search languages':'ابحث عن لغة'}
+};
+function directoryFrame(prefix=''){
+ return '<div class="directory"><nav class="letterRail" id="'+prefix+'letterRail" aria-label="'+(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+'" hidden></nav>'+
+  '<div class="directoryMain">';
+}
+function directoryStart(title,parent,summary){
+ return directoryFrame()+'<div class="crumbs2"><a href="#'+ATLAS_HOME+'">الأطلس</a> ← '+
+  (parent?'<a href="'+parent.hash+'">'+parent.title+'</a> ← ':'')+
+  '<span class="cnow">'+escHTML(title)+'</span></div>'+
+  '<div class="node"><div class="nodetop"><h1 tabindex="-1">'+escHTML(title)+'</h1>'+
+   (summary?'<span class="facetSummary">'+summary+'</span>':'')+'</div>';
+}
+function directoryEnd(){
+ return '<div class="chips" id="tiList" style="margin-top:14px"></div></div></div></div>'+footer();
+}
+// Keep the drawer and the full directory on exactly the same set of facet values.
+function facetValues(field){
+ const counts=new Map();
+ for(const n of Object.values(DATA.nodes)){
+  if(!n[field])continue;
+  for(const v of new Set(facetParts(n[field],field)))counts.set(v,(counts.get(v)||0)+1);
+ }
+ return Array.from(counts,([title,count])=>({title,count}));
+}
+function facetCard(field,{title,count}){
+ return '<button type="button" class="typecard facetCard" data-facet-field="'+field+'" data-facet-value="'+escHTML(title)+'">'+
+  '<bdi class="typetitle">'+escHTML(title)+'</bdi><span class="typecount">'+entryCount(count)+'</span></button>';
+}
+function facetCount(n){
+ const count='<bdi>'+n.toLocaleString('en-US')+'</bdi>';
+ if(IS_EN)return count+(n===1?' result':' results');
+ if(n===1)return 'نتيجة واحدة';
+ if(n===2)return 'نتيجتان';
+ return count+(n%100>=3&&n%100<=10?' نتائج':' نتيجة');
+}
+// The directory remembers a visit only while this reader is open.
+let previousFacetList=null;
+function renderFacetDirectory(field){
+ const {title,search}=facetDirectories[field];
+ const rows=facetValues(field), state=previousFacetList?.field===field?previousFacetList:{field,query:'',shown:{}};
+ app.innerHTML=directoryStart(title)+
+  '<div class="facetSearch"><input type="search" id="tiQ" aria-label="'+search+'" placeholder="'+search+'…">'+
+  '<button type="button" id="tiClear" hidden>'+(IS_EN?'Clear':'مسح البحث')+'</button>'+
+  '<span id="tiCount" role="status"></span></div>'+directoryEnd();
+ const host=document.getElementById('tiList'),input=document.getElementById('tiQ');
+ const clear=document.getElementById('tiClear'),count=document.getElementById('tiCount');
+ input.value=state.query;
+ function draw(){
+  const q=norm(input.value);
+  const list=q?rows.filter(row=>norm(row.title).includes(q)):rows;
+  count.innerHTML=facetCount(list.length);
+  clear.hidden=!input.value;
+  alphabeticalDirectory(host,list,{title:row=>row.title,card:row=>facetCard(field,row),
+   count:facetCount,shown:state.shown,facets:true});
+ }
+ input.oninput=()=>{state.query=input.value;state.shown={};draw();};
+ clear.onclick=()=>{input.value='';input.oninput();input.focus();};
+ host.addEventListener('click',e=>{if(e.target.closest('[data-facet-value]'))previousFacetList=state;});
+ draw();
+ window.scrollTo({top:0,behavior:'instant'});
+ app.querySelector('h1').focus({preventScroll:true});
+}
+function directoryCard([id,n]){
+ const parts=!IS_EN&&n.title.match(/^(.+?)\s*\(([A-Za-zÀ-ž][^()]*)\)$/);
+ return '<button class="chip link person" type="button" data-go="'+escHTML(id)+'"><bdi>'+escHTML(parts?parts[1]:n.title)+'</bdi>'+
+  (parts?'<small lang="en" dir="ltr">'+escHTML(parts[2])+'</small>':'')+'</button>';
+}
+function directoryKey(title,keepArticle){
+ // Strip only literal alif-lam, before normalising hamza. Names such as ألمانيا keep their initial.
+ if(IS_EN||keepArticle)return title;
+ return title.normalize('NFKC').replace(/[ً-ْٰـ]/g,'').replace(/^[^\p{L}]*ال(?=\p{L})/u,'');
+}
+function alphabeticalDirectory(host,list,options){
+ const rail=document.getElementById('letterRail');
+ if(!list.length){
+  rail.hidden=true;
+  rail.onclick=host.onclick=null;
+  host.innerHTML='<p class="lede">'+(IS_EN?'Nothing matches this choice.':'لا عنصر يطابق هذا الاختيار.')+'</p>';
+  return;
+ }
+ rail.innerHTML=renderLetterGroups(host,list,options);
+ rail.hidden=false;
+ rail.onclick=jumpToInitial;
+ markInitial();
+}
+function directoryLetters(list,title,keepArticle){
+ const letters=[...(IS_EN?'ABCDEFGHIJKLMNOPQRSTUVWXYZ':'ابتثجحخدذرزسشصضطظعغفقكلمنهوي')];
+ const groups=new Map(letters.map(c=>[c,[]]));
+ const coll=new Intl.Collator(IS_EN?'en':'ar');
+ const keyed=list.map(item=>({item,key:directoryKey(title(item),keepArticle)}));
+ keyed.sort((a,b)=>coll.compare(a.key,b.key));
+ for(const {item,key} of keyed){
+  const c=directoryInitial(key);
+  if(!groups.has(c)&&!groups.has('#'))groups.set('#',[]);
+  groups.get(groups.has(c)?c:'#').push(item);
+ }
+ return groups;
+}
+function renderLetterGroups(host,list,{title,card,count=entryCount,shown={},facets=false,keepArticle=false},prefix=''){
+ const heading=prefix?'h3':'h2';
+ const groups=directoryLetters(list,title,keepArticle);
+ const L=(a,e)=>IS_EN?e:a;
+ const label=c=>c==='#'?L('أسماء أخرى','Other names'):IS_EN?c:'حرف '+({ا:'الألف',ب:'الباء',ت:'التاء',ث:'الثاء',ج:'الجيم',ح:'الحاء',خ:'الخاء',د:'الدال',ذ:'الذال',ر:'الراء',ز:'الزاي',س:'السين',ش:'الشين',ص:'الصاد',ض:'الضاد',ط:'الطاء',ظ:'الظاء',ع:'العين',غ:'الغين',ف:'الفاء',ق:'القاف',ك:'الكاف',ل:'اللام',م:'الميم',ن:'النون',ه:'الهاء',و:'الواو',ي:'الياء'})[c];
+ const batch=36, sections=[];
+ const buttons=Array.from(groups,([c,rows],i)=>{
+  const id=prefix+'initial-'+i, limit=shown[c]||batch;
+  if(rows.length)sections.push('<section class="letterGroup" id="'+id+'" aria-labelledby="'+id+'-heading">'+
+   '<'+heading+' tabindex="-1" id="'+id+'-heading"><b aria-hidden="true">'+c+'</b>'+label(c)+'<small>'+count(rows.length)+'</small></'+heading+'>'+
+   '<div class="'+(facets?'facetGrid':'people')+'">'+rows.slice(0,limit).map(card).join('')+'</div>'+
+   (rows.length>limit?moreButton(rows.length-limit,prefix+'more-'+i,'data-letter="'+c+'" aria-describedby="'+id+'-heading"'):'')+'</section>');
+  return '<button type="button" data-target="'+id+'" aria-label="'+label(c)+'" '+(rows.length?'':'disabled')+'>'+c+'</button>';
+ }).join('');
+ host.innerHTML=sections.join('');
+ host.onclick=e=>{
+  const b=e.target.closest('[data-letter]');if(!b)return;
+  const grid=b.previousElementSibling, rows=groups.get(b.dataset.letter),first=grid.childElementCount;
+  grid.insertAdjacentHTML('beforeend',rows.slice(first,first+batch*2).map(card).join(''));
+  shown[b.dataset.letter]=grid.childElementCount;
+  const left=rows.length-grid.childElementCount;
+  if(left)b.querySelector('span').innerHTML=remainingCount(left);else b.remove();
+  grid.children[first].focus({preventScroll:true});
+  grid.children[first].scrollIntoView({block:'nearest'});
+ };
+ return buttons;
+}
+function jumpToInitial(e){
+  const key=e.target.closest('button');if(!key||key.disabled)return;
+  const h=document.getElementById(key.dataset.target+'-heading');
+  h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:'instant'});
+  markInitial();
+}
+function markInitial(){
+ for(const rail of app.querySelectorAll('.letterRail:not([hidden])'))markRail(rail);
+}
+function markRail(rail){
+ const directory=rail.closest('.directory');
+ const header=document.querySelector('.topbar').offsetHeight;
+ if(!rail.closest('.inlineDirectory')){
+  const offset=Math.ceil(Math.max(rail.getBoundingClientRect().top,header+10));
+  if(rail.dataset.offset!==String(offset)){
+   rail.dataset.offset=offset;
+   rail.style.setProperty('--railTop',Math.max(0,offset)+'px');
+  }
+ }
+ let top=header+12;
+ if(rail.syncType){
+  const bar=directory.querySelector('.typeJumps'),height=bar?.offsetHeight||0;
+  const host=directory.querySelector('.facetSections');
+  if(host.style.getPropertyValue('--typeBar')!==height+'px')host.style.setProperty('--typeBar',height+'px');
+  top+=height;
+  // At the bottom of an article a short final group cannot reach the sticky bar.
+  // Use the heading picked by the reader while the scroll position is clamped.
+  const focus=document.activeElement;
+  if(host.contains(focus)&&focus.matches('h2,h3')&&window.scrollY+innerHeight>=document.documentElement.scrollHeight-1){
+   top=Math.max(top,focus.getBoundingClientRect().top);
+  }
+  rail.syncType(top);
+ }
+ let active=rail.querySelector('button:enabled');
+ for(const key of rail.children){
+  if(key.disabled)continue;
+  if(document.getElementById(key.dataset.target).getBoundingClientRect().top>top+12)break;
+  active=key;
+ }
+ const old=rail.querySelector('[aria-current]');
+ if(active&&old!==active){
+  old?.removeAttribute('aria-current');active.setAttribute('aria-current','location');
+  const bottom=active.offsetTop+active.offsetHeight;
+  if(active.offsetTop<rail.scrollTop||bottom>rail.scrollTop+rail.clientHeight)
+   rail.scrollTop=active.offsetTop-rail.clientHeight/2;
+ }
+}
+window.addEventListener('resize',markInitial);
+new ResizeObserver(([entry])=>{
+ document.documentElement.style.setProperty('--readerTop',Math.ceil(entry.target.getBoundingClientRect().height)+10+'px');
+ markInitial();
+}).observe(document.querySelector('.topbar'));
+window.addEventListener('scroll',markInitial,{passive:true});
+
 function renderTypeIndex(type){
  const items=Object.entries(DATA.nodes).filter(([,n])=>n.type===type);
  const title=TYPE_INDEX_TITLE[type]||('كل عناصر: '+type);
- const tc=typeClass(type), L=(a,e)=>IS_EN?e:a, deg=inDegree(), coll=new Intl.Collator(IS_EN?'en':'ar');
+ const tc=typeClass(type), L=(a,e)=>IS_EN?e:a, deg=inDegree();
  const cent=n=>{ const y=typeof n.active_start==='number'?n.active_start:parseInt(n.active_start,10); return isNaN(y)?'':String(Math.floor(y/100)); };
  const centLabel=c=>{ const k=+c; return k<0?L('القرن '+(-k)+' ق.م',(-k*100)+'s BCE'):L('القرن '+(k+1),(k*100)+'s'); };
  const cc={}, cs={};
@@ -2220,19 +2654,14 @@ function renderTypeIndex(type){
  const opt=(v,l)=>'<option value="'+escHTML(v)+'">'+escHTML(l)+'</option>';
  const sel=(id,label,html)=>'<label class="tifl">'+label+' <select id="'+id+'">'+html+'</select></label>';
  const f={q:'',country:'',cent:'',sort:'az',shown:300};
- app.innerHTML='<div class="crumbs2">'+
-   '<a onclick="goAtlasHome()">الأطلس</a> ← '+
-   '<span class="cnow">'+escHTML(title)+'</span></div>'+
-  '<div class="node"><div class="nodetop"><h1>'+escHTML(title)+'</h1></div>'+
+ app.innerHTML=directoryStart(title)+
   '<div class="meta"><span class="tag">النوع: <b>'+escHTML(type)+'</b></span><span class="tag">العدد: <b id="tiCount" dir="ltr" role="status">'+items.length+'</b></span></div>'+
   (items.length>30?'<div class="tifilters"><input id="tiQ" type="search" placeholder="'+L('صفِّ هذه القائمة…','Filter this list…')+'" aria-label="'+L('صفِّ هذه القائمة','Filter this list')+'">'+
    (Object.keys(cc).length?sel('tiCountry',L('البلد','Country'),opt('',L('كل البلدان','All countries'))+Object.entries(cc).sort((a,b)=>b[1]-a[1]).map(([c,k])=>opt(c,c+' ('+k+')')).join('')):'')+
    (Object.keys(cs).some(Boolean)?sel('tiCent',L('الفترة','Period'),opt('',L('كل الفترات','All periods'))+Object.keys(cs).filter(Boolean).sort((a,b)=>a-b).map(c=>opt(c,centLabel(c)+' ('+cs[c]+')')).join('')+(cs['']?opt('none',L('بلا تاريخ','Undated')+' ('+cs['']+')'):'')):'')+
    sel('tiSort',L('الترتيب','Sort'),opt('az',L('أبجدياً','A–Z'))+opt('links',L('الأكثر ارتباطاً','Most linked')))+
    '<button type="button" class="tbtn" id="tiClear" hidden>'+L('إعادة ضبط','Reset filters')+'</button></div>':'')+
-  '<div class="chips" id="tiList" style="margin-top:14px"></div>'+
-  (items.length?'':'<p class="lede">لا عناصر من هذا النوع بعد.</p>')+
-  '</div>'+footer();
+  directoryEnd();
  const reset=document.getElementById('tiClear');
  if(reset)reset.onclick=()=>{
   Object.assign(f,{q:'',country:'',cent:'',sort:'az',shown:300});
@@ -2242,12 +2671,19 @@ function renderTypeIndex(type){
  const draw=()=>{ const qn=norm(f.q);
   if(reset)reset.hidden=!(f.q||f.country||f.cent||f.sort!=='az');
   const list=items.filter(([,n])=>(!f.country||(n.country&&facetParts(n.country,'country').includes(f.country)))&&(!f.cent||(f.cent==='none'?cent(n)==='':cent(n)===f.cent))&&(!qn||norm(n.title+' '+(n.en||'')).indexOf(qn)>=0));
-  list.sort(f.sort==='links'?((a,b)=>(deg.get(b[0])||0)-(deg.get(a[0])||0)):((a,b)=>coll.compare(String(a[1].title),String(b[1].title))));
-  document.getElementById('tiList').innerHTML=list.slice(0,f.shown).map(([id,n])=>'<span class="chip link" style="border-inline-start:3px solid var(--type-'+tc+')" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</span>').join('')+
-   (list.length>f.shown?'<button class="chip link" type="button" id="tiMore">'+L('اعرض المزيد','Show more')+' ('+(list.length-f.shown)+')</button>':'')+
-   (list.length||!items.length?'':'<p class="lede">'+L('لا عنصر يطابق هذا الاختيار.','Nothing matches this choice.')+'</p>');
+  const host=document.getElementById('tiList');
   document.getElementById('tiCount').textContent=list.length===items.length?items.length:list.length+' / '+items.length;
-  a11yPass(document.getElementById('tiList'));
+  if(f.sort==='az'){
+   alphabeticalDirectory(host,list,{title:row=>row[1].title,card:directoryCard,keepArticle:type==='مفكر'});
+   return;
+  }
+  document.getElementById('letterRail').hidden=true;
+  host.onclick=null;
+  list.sort((a,b)=>(deg.get(b[0])||0)-(deg.get(a[0])||0));
+  host.innerHTML=list.slice(0,f.shown).map(([id,n])=>'<span class="chip link" style="border-inline-start:3px solid var(--type-'+tc+')" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</span>').join('')+
+   (list.length>f.shown?moreButton(list.length-f.shown,'tiMore'):'')+
+   (list.length||!items.length?'':'<p class="lede">'+L('لا عنصر يطابق هذا الاختيار.','Nothing matches this choice.')+'</p>');
+  a11yPass(host);
   const m=document.getElementById('tiMore'); if(m) m.onclick=()=>{ const first=f.shown; f.shown+=600; draw(); document.querySelectorAll('#tiList [data-go]')[first]?.focus(); };
  };
  const on=(id,ev,key)=>{ const el=document.getElementById(id); if(el) el.addEventListener(ev,()=>{ f[key]=el.value; f.shown=300; draw(); }); };
@@ -2280,13 +2716,46 @@ function renderGapsIndex(){
   const box=document.getElementById('gapList');
   const KL={g:head[2],ns:head[3],nl:head[4],nt:L('بلا عنوان عربي','No Arabic title')};
   box.innerHTML='<h2 style="font-size:16px">'+(t==='*'?'':escHTML(t)+' · ')+KL[kind]+' — '+list.length+'</h2>'+
-   list.slice(0,200).map(([k,n])=>'<div class="edge"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>'+(kind==='g'?'<span class="lat">'+(n.gaps||[]).length+' · '+escHTML(String(n.gaps[0]).slice(0,110))+'</span>':'')+'</div>').join('')+
-   (list.length>200?'<p class="lat">'+L('أوّل 200 من ','First 200 of ')+list.length+'</p>':'');
+   smallIndex(list,([k,n])=>'<div class="edge"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>'+(kind==='g'?'<span class="lat">'+(n.gaps||[]).length+' · '+escHTML(String(n.gaps[0]||'').slice(0,110))+'</span>':'')+'</div>');
   box.scrollIntoView({behavior:'smooth',block:'start'}); });
  window.scrollTo({top:0,behavior:'smooth'});
 }
 window.renderGapsIndex=renderGapsIndex;
 /* #saved:أ,ب,ج — قائمة محفوظات تأتي من رابط. تُضاف إلى محفوظات هذه الجلسة؛ لا يُخزَّن شيء على الجهاز. */
+// Each letter appears once. Prefer its group in the type currently being read.
+let smallIndexSerial=0;
+function smallIndex(items,card){
+ if(!items.length)return '<span class="lat">—</span>';
+ const uid='small-'+(++smallIndexSerial),groups=facetGroups(items),targets=new Map();
+ let body='';
+ groups.forEach(([type,rows],i)=>{
+  const letters=directoryLetters(rows,r=>r[1].title,type===(IS_EN?'Thinker':'مفكر'));
+  let content='';
+  for(const [letter,list] of letters){
+   if(!list.length)continue;
+   const id=uid+'-'+i+'-'+letter.codePointAt(0);
+   if(!targets.has(letter))targets.set(letter,id);
+   content+='<section id="'+id+'" class="smallLetter" data-small-letter="'+escHTML(letter)+'"><h4 tabindex="-1">'+escHTML(letter)+' <small>'+entryCount(list.length)+'</small></h4><div class="smallCards">'+list.map(card).join('')+'</div></section>';
+  }
+  body+='<section class="smallType"><h3>'+escHTML(facetTypeName(type))+' <small>'+entryCount(rows.length)+'</small></h3>'+content+'</section>';
+ });
+ const alphabet=[...(IS_EN?'ABCDEFGHIJKLMNOPQRSTUVWXYZ':'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'),'#'];
+ const nav=alphabet.filter(letter=>targets.has(letter)).map(letter=>
+  '<button type="button" data-small-target="'+targets.get(letter)+'" data-small-letter="'+escHTML(letter)+'" aria-label="'+escHTML((IS_EN?'Go to letter ':'انتقل إلى حرف ')+letter)+'" title="'+escHTML((IS_EN?'Go to letter ':'انتقل إلى حرف ')+letter)+'">'+escHTML(letter)+'</button>').join('');
+ return '<div class="smallIndex"><nav class="smallRail" aria-label="'+(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+'">'+nav+'</nav><div class="smallMain">'+body+'</div></div>';
+}
+document.addEventListener('click',e=>{
+ const button=e.target.closest('.smallRail [data-small-target]');if(!button)return;
+ const index=button.closest('.smallIndex'),types=[...index.querySelectorAll('.smallType')];
+ const top=button.closest('.smallRail').getBoundingClientRect().top+12;
+ let current=types[0];
+ for(const type of types)if(type.getBoundingClientRect().top<=top)current=type;
+ const preferred=[...current.querySelectorAll('.smallLetter')].find(group=>group.dataset.smallLetter===button.dataset.smallLetter);
+ const group=preferred||document.getElementById(button.dataset.smallTarget);
+ const h=group?.querySelector('h4');
+ if(h){h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:'instant'});}
+});
+
 function renderSavedLink(raw){
  const L=(a,e)=>IS_EN?e:a, ids=raw.split(',').map(safeDecode).filter(Boolean), ok=ids.filter(k=>DATA.nodes[k]), miss=ids.length-ok.length;
  ok.forEach(k=>{ if(ST.pins.indexOf(k)<0) ST.pins.push(k); });
@@ -2294,7 +2763,7 @@ function renderSavedLink(raw){
   '<div class="node"><div class="nodetop"><h1>'+L('محفوظاتك','Your saved entries')+' ('+ok.length+')</h1></div>'+
   '<p class="lede">'+L('هذه القائمة محمولةٌ في الرابط نفسه، وأُضيفت إلى «رحلتي» لهذه الجلسة. أضِف الرابط إلى المفضّلة لتعود إليها.','This list is carried in the link itself and was added to My journey for this session. Bookmark the link to come back to it.')+'</p>'+
   (miss?'<p class="lat">'+L('عناصر في الرابط لم تعد في هذه النسخة: ','Entries in the link not in this edition: ')+miss+'</p>':'')+
-  '<div class="minelist" style="margin-top:12px">'+ok.map(k=>'<div class="minerow"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(DATA.nodes[k].title)+'</span><span class="mk">'+escHTML(DATA.nodes[k].type)+'</span></div>').join('')+'</div></div>'+footer();
+  smallIndex(ok.map(k=>[k,DATA.nodes[k]]),([k,n])=>'<div class="minerow"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span><span class="mk">'+escHTML(n.type)+'</span></div>')+'</div>'+footer();
  window.scrollTo({top:0});
 }
 
@@ -2306,7 +2775,7 @@ function compareDrawer(a){
   '', L('قارن بـ…','Compare with…'), n?n.title:'');
  const q=document.getElementById('cmpQ'), box=document.getElementById('cmpRes');
  const show=()=>{ const res=q.value.trim()?searchIdx(q.value).filter(it=>it.kind==='node'&&it.k!==a).slice(0,12):[];
-  box.innerHTML=res.map(it=>'<button class="chip link" type="button" style="display:block;margin:0 0 6px;text-align:start" data-cmp="'+escHTML(it.k)+'">'+escHTML(it.t)+' <span class="lat">· '+escHTML(it.grp)+'</span></button>').join('')||(q.value.trim()?'<p class="lat">'+L('لا نتيجة.','No result.')+'</p>':'');
+  box.innerHTML=res.length?smallIndex(res.map(it=>[it.k,{...DATA.nodes[it.k],title:it.t,grp:it.grp}]),([k,n])=>'<button class="chip link" type="button" data-cmp="'+escHTML(k)+'">'+escHTML(n.title)+' <span class="lat">· '+escHTML(n.grp)+'</span></button>'):(q.value.trim()?'<p class="lat">'+L('لا نتيجة.','No result.')+'</p>':'');
   box.querySelectorAll('[data-cmp]').forEach(bn=>bn.onclick=()=>{ drawerClose(); location.hash='#compare:'+encodeURIComponent(a)+'|'+encodeURIComponent(bn.dataset.cmp); route(); }); };
  q.addEventListener('input',show); setTimeout(()=>q.focus(),50);
 }
@@ -2314,7 +2783,7 @@ function renderCompareEntries(a,b){
  const L=(x,e)=>IS_EN?e:x, A=DATA.nodes[a], B=DATA.nodes[b];
  const rel=n=>new Set((n.related||[]).map(r=>r&&r[0]).filter(k=>k&&DATA.nodes[k]));
  const ra=rel(A), rb=rel(B), both=[...ra].filter(k=>rb.has(k)), onlyA=[...ra].filter(k=>!rb.has(k)), onlyB=[...rb].filter(k=>!ra.has(k));
- const chips=ks=>ks.length?ks.slice(0,24).map(k=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(DATA.nodes[k].title)+'</span>').join('')+(ks.length>24?'<span class="lat"> +'+(ks.length-24)+'</span>':''):'<span class="lat">—</span>';
+ const chips=ks=>smallIndex(ks.map(k=>[k,DATA.nodes[k]]),([k,n])=>'<button class="chip link" type="button" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</button>');
  const val=v=>v==null||v===''?'<span class="lat">'+L('غير مسجَّل','not recorded')+'</span>':escHTML(String(v));
  const facts=[[L('النوع','Type'),n=>n.type],[L('التواريخ','Dates'),n=>n.dates||n.active_start],[L('البلد','Country'),n=>n.country],[L('اللغة','Language'),n=>n.language],
   [L('القسم','Part'),n=>n.part&&(IS_EN?n.part:(PART_AR[n.part]||n.part))],[L('علاقات مسجّلة','Recorded links'),n=>(n.related||[]).length],[L('فجوات مسجّلة','Recorded gaps'),n=>(n.gaps||[]).length],
@@ -2327,9 +2796,9 @@ function renderCompareEntries(a,b){
   '<div class="node"><div class="nodetop"><h1>'+bidiT(A.title)+' ⇄ '+bidiT(B.title)+'</h1></div>'+
   '<div class="chips"><a class="chip link" href="#compare:'+encodeURIComponent(b)+'|'+encodeURIComponent(a)+'">'+L('اعكس الترتيب','Swap')+'</a><button class="chip link" type="button" id="cmpChange">'+L('غيّر العنصر الثاني','Change the second entry')+'</button></div>'+
   '<div class="cmpgrid">'+col(a,A)+col(b,B)+'</div></div>'+
-  '<div class="node"><h2 style="font-size:16px">'+L('روابط مشتركة','Links they share')+' ('+both.length+')</h2><div class="chips">'+chips(both)+'</div>'+
-  '<h2 style="font-size:16px">'+L('يرتبط بها الأول وحده','Linked from the first only')+' ('+onlyA.length+')</h2><div class="chips">'+chips(onlyA)+'</div>'+
-  '<h2 style="font-size:16px">'+L('يرتبط بها الثاني وحده','Linked from the second only')+' ('+onlyB.length+')</h2><div class="chips">'+chips(onlyB)+'</div></div>'+footer();
+  '<div class="node"><h2 style="font-size:16px">'+L('روابط مشتركة','Links they share')+' ('+both.length+')</h2>'+chips(both)+''+
+  '<h2 style="font-size:16px">'+L('يرتبط بها الأول وحده','Linked from the first only')+' ('+onlyA.length+')</h2>'+chips(onlyA)+''+
+  '<h2 style="font-size:16px">'+L('يرتبط بها الثاني وحده','Linked from the second only')+' ('+onlyB.length+')</h2>'+chips(onlyB)+'</div>'+footer();
  document.getElementById('cmpChange').onclick=()=>compareDrawer(a);
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -2507,13 +2976,79 @@ const GLOSS = {};
 
 /* ---------- 4. سجل المدارس + قالب المدرسة (الموجة 3) ---------- */
 const SCHOOLS = [
-  { id: 'existential', t: 'الوجودية', st: 'ready', note: 'هذه الوحدة' },
-  { id: 'psychoanalysis', t: 'التحليل النفسي', st: 'planned', note: 'الجار الأقدم — عنصر العلاقة مكتوب' },
-  { id: 'humanistic', t: 'الإنسانية', st: 'planned', note: 'القرابة الملتبسة — عنصر العلاقة مكتوب' },
-  { id: 'cbt', t: 'المعرفية السلوكية', st: 'planned', note: 'لم يُفتح بعد' },
-  { id: 'act', t: 'القبول والالتزام', st: 'planned', note: 'الجار المحرِج — عنصر العلاقة مكتوب' },
-  { id: 'systemic', t: 'النَّسَقية والأسرية', st: 'planned', note: 'لم يُفتح بعد' }
+  { id: 'existential', root: 'sch-existential-therapy', t: 'الوجودية', st: 'ready', note: 'هذه الوحدة' },
+  { id: 'psychoanalysis', root: 'sch-psychoanalysis', t: 'التحليل النفسي', st: 'planned', note: 'الجار الأقدم — عنصر العلاقة مكتوب' },
+  { id: 'humanistic', root: 'sch-humanistic', t: 'الإنسانية', st: 'planned', note: 'القرابة الملتبسة — عنصر العلاقة مكتوب' },
+  { id: 'cbt', root: 'sch-cognitive-behavioral', t: 'المعرفية السلوكية', st: 'planned', note: 'لم يُفتح بعد' },
+  { id: 'act', root: 'sch-act', t: 'القبول والالتزام', st: 'planned', note: 'الجار المحرِج — عنصر العلاقة مكتوب' },
+  { id: 'systemic', root: 'sch-systemic-family', t: 'النَّسَقية والأسرية', st: 'planned', note: 'لم يُفتح بعد' }
 ];
+// Only follow recorded relationships. Keep the legacy layer unit and article URLs intact.
+let schoolDirectories;
+function therapyDirectories(){
+ if(schoolDirectories)return schoolDirectories;
+ const nodes=DATA.nodes,children=new Map();
+ // Some English edges use a school title instead of its ID.
+ const titles=new Map();
+ if(IS_EN){
+  for(const school of SCHOOLS){
+   const title=nodes[school.root]?.title;
+   if(title)titles.set(title,school.root);
+  }
+  titles.set('Cognitive Behavioral Therapy','sch-cognitive-behavioral');
+  titles.set('Cognitive-Behavioral Therapy','sch-cognitive-behavioral');
+  titles.set('Systemic/Family Therapy','sch-systemic-family');
+ }
+ const roots=new Set(SCHOOLS.map(s=>s.root));
+ for(const [id,node] of Object.entries(nodes)){
+  for(const [kind,target] of node.edges){
+   const parent=titles.get(target)||target;
+   if(kind!=='belongs_to'&&kind!=='part_of'&&
+      !(roots.has(parent)&&['discussed_in','occurs_within','neighbour_of','connects'].includes(kind)))continue;
+   if(!children.has(parent))children.set(parent,[]);
+   children.get(parent).push(id);
+  }
+ }
+ schoolDirectories=new Map();
+ for(const school of SCHOOLS){
+  const root=nodes[school.root];
+  if(!root)continue;
+  const ids=new Set([school.root]);
+  // Set iteration visits newly added descendants once, including in cyclic data.
+  for(const key of ids){
+   for(const id of children.get(key)||[])ids.add(id);
+  }
+  for(const [kind,target] of root.edges){
+   if((kind==='founded_by'||kind==='split_into')&&nodes[target])ids.add(target);
+  }
+  ids.delete(school.root);
+  // The English existential psychotherapy article has related links but no membership edges.
+  const relatedOnly=!ids.size;
+  if(relatedOnly){
+   for(const [id] of root.related)if(nodes[id]&&id!==school.root)ids.add(id);
+  }
+  const items=Array.from(ids,id=>[id,nodes[id]]);
+  schoolDirectories.set(school.id,{...school,title:IS_EN?root.title:school.t,items,relatedOnly});
+ }
+ return schoolDirectories;
+}
+function therapyCards(){
+ return '<div class="schoolgrid therapyGrid">'+Array.from(therapyDirectories().values(),s=>
+  '<button type="button" class="schoolcard therapyCard" data-go="school:'+s.id+'"><b>'+escHTML(s.title)+'</b>'+
+   '<span>'+entryCount(s.items.length)+'</span></button>').join('')+'</div>';
+}
+function therapyHeading(){
+ return IS_EN?'Schools of psychotherapy':'مدارس العلاج النفسي';
+}
+function renderTherapyDirectory(id){
+ const school=therapyDirectories().get(id);
+ if(!school)return renderNotFound('school:'+id);
+ const intro='<div class="therapyLinks"><a href="#'+school.root+'">'+(IS_EN?'Read about this school':'اقرأ عن المدرسة')+'</a>'+
+  (!IS_EN&&id==='existential'?'<a href="#'+HOME+'">افتح وحدة الطبقات الوجودية</a>':'')+'</div>'+
+  (!school.items.length?'<p class="lede">'+(IS_EN?'No linked entries yet.':'لا توجد عناصر مرتبطة بعد.')+'</p>':
+   school.relatedOnly?'<p class="lede">'+(IS_EN?'These entries are linked from the school article.':'هذه العناصر مرتبطة بصفحة المدرسة.')+'</p>':'');
+ renderGroupedFacet(null,school.title,school.items,intro);
+}
 /* القالب الموحّد: خانات كل مدرسة. core = لا تُفتح مدرسة بدونها */
 const TEMPLATE = [
   ['what', 'ما هي أصلاً', 'core'], ['phil', 'الأساس الفلسفي أو النظري', 'core'],
@@ -2557,6 +3092,18 @@ function inDegree() {
   return INDEG;
 }
 /* «ابدأ من هنا»: العناصر التي يشير إليها أكبر عددٍ من العناصر الأخرى — معيارٌ يُحسب من البيانات لا اختيارٌ تحريري */
+function browseBar(){
+ const L=(a,e)=>IS_EN?e:a;
+ const items=[
+  ['timelineBtn',L('تصفّح عبر الزمن','Timeline'),'M3 12h4m4 0h10M9 9v-5m0 11v5M17 9v-2m0 8v2M6.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0'],
+  ['people',L('كل المفكرين','All thinkers'),'M8 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8M2 21v-2a6 5 0 0 1 12 0v2M15 4a4 4 0 0 1 0 7m2 3q5 1 5 7'],
+  ['countriesBtn',L('حسب البلد','By country'),'M2 12h20M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20M12 2q-9 10 0 20 9-10 0-20'],
+  ['languagesBtn',L('حسب اللغة','By language'),'M2 6h12M8 3v3m3 0Q10 14 3 17M5 9q2 4 6 6m2 6 4-11 4 11m-6-4h4']
+ ];
+ return '<nav class="browseBar" aria-label="'+L('تصفّح الأطلس','Browse the atlas')+'">'+items.map(([id,name,path])=>
+  '<button type="button" onclick="'+(id==='people'?"goTypeIndex(\'مفكر\')":id==='timelineBtn'?'goGlobalTimeline()':id==='countriesBtn'?'countriesDrawer()':'languagesDrawer()')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>'+name+'</button>').join('')+'</nav>';
+}
+
 function startHereHTML() {
   const top = [...inDegree().entries()].filter(([k]) => DATA.nodes[k] && !DATA.nodes[k].redirect_to).sort((a, b) => b[1] - a[1]).slice(0, 10);
   return '<section class="node starthere"><h2>ابدأ من هنا</h2>' +
@@ -2598,7 +3145,7 @@ function fuzzyIdx(toks) {
   nameMap(); const deg = it => INDEG.get(it.k) || 0;
   return [...pool].sort((a, b) => a[1] - b[1] || deg(b[0]) - deg(a[0]) || norm(a[0].t).length - norm(b[0].t).length).slice(0, 12).map(x => x[0]);
 }
-function searchIdx(qs) {
+function searchIdx(qs,limit=26) {
   ensureIndex();
   let q = norm(qs); if (!q) return [];
   if (SYN[q]) q = SYN[q];
@@ -2629,7 +3176,7 @@ function searchIdx(qs) {
     if (v.join(' ') !== toks.join(' ')) pass(v, 60, new Set(out.map(x => x.it)), v.join(' ')); });
   out.sort((a, b) => b.sc - a.sc);
   if (!out.length) { const fz = fuzzyIdx(toks); fz.fuzzy = fz.length > 0; return fz; }
-  return Object.assign(out.slice(0, 26).map(x => x.it), {total:out.length});
+  return Object.assign(out.slice(0,limit).map(x => x.it), {total:out.length});
 }
 function hl(text, qs) {
   const q = norm(qs).split(' ').filter(Boolean);
@@ -2644,31 +3191,88 @@ function hl(text, qs) {
 }
 
 /* ---------- 6. لوحة البحث ---------- */
+// Keep the ranked shortlist for suggestions. The directory uses the same matches without truncation.
+function searchRows(items){
+ return items.map(hit=>[hit.k,{type:hit.grp,title:hit.t,hit}]);
+}
+function spellingNote(qs){
+ return IS_EN?'No exact match for “'+escHTML(qs)+'”. Showing close spellings.':'لا تطابق تام لـ«'+escHTML(qs)+'». نعرض أقرب الكتابات المتاحة.';
+}
+function emptySearch(qs){
+ return IS_EN?'No results for “'+escHTML(qs)+'”. Try a name or a different term.':'لا نتيجة لـ«'+escHTML(qs)+'». جرّب اسماً، أو مفهوماً، أو مصطلحاً من المعجم.';
+}
+function searchCard(it,qs){
+ const gloss=it.kind==='gloss';
+ const attr=gloss?'data-g':it.kind==='layer'?'data-layer':'data-go';
+ const sub=it.sub&&it.sub!==it.t&&!it.t.includes('('+it.sub+')');
+ return '<button class="chip link person searchHit'+(gloss?' gloss':'')+'" type="button" '+attr+'="'+escHTML(it.k)+'">'+
+  '<bdi>'+hl(it.t,qs)+'</bdi>'+(sub?'<small dir="auto">'+hl(it.sub,qs)+'</small>':'')+'</button>';
+}
+function topMatch(hits){
+ if(hits.length<2||hits[0].kind!=='node')return '';
+ return '<span>'+(IS_EN?'Best match':'أقرب تطابق')+'</span><bdi>'+escHTML(hits[0].t)+'</bdi>';
+}
+function renderSearchResults(qs){
+ const hits=searchIdx(qs,Infinity);
+ const title=(IS_EN?'Search results for “':'نتائج البحث عن «')+qs+(IS_EN?'”':'»');
+ const note=hits.fuzzy?spellingNote(qs):!hits.length?emptySearch(qs):'';
+ const best=topMatch(hits);
+ const intro=(note?'<p class="lede" role="status">'+note+'</p>':'')+
+  (best?'<button type="button" class="bestMatch" data-go="'+escHTML(hits[0].k)+'">'+best+'</button>':'');
+ renderGroupedFacet(null,title,searchRows(hits),intro,
+  {count:facetCount,card:([,row])=>searchCard(row.hit,qs)});
+ app.querySelector('h1').focus({preventScroll:true});
+ qSay(app.querySelector('.facetSummary').textContent);
+}
+function openSearchResults(){
+ const input=document.getElementById('q'),qs=input.value.trim();
+ if(!qs)return;
+ qClose();input.blur();
+ location.hash='#search:'+encodeURIComponent(qs);
+ route();
+}
+
 let QCUR = -1, QLIST = [];
-function qRender(items, qs) {
-  document.getElementById('q').removeAttribute('aria-activedescendant');
-  document.getElementById('qres').scrollTop=0;
-  const box = document.getElementById('qres');
-  if (!items.length) {
-    box.innerHTML = '<div class="qempty">لا نتيجة لـ«' + escHTML(qs) + '». جرّب اسماً، أو مفهوماً، أو مصطلحاً من المعجم.</div>';
-    box.classList.add('on'); QLIST = []; QCUR = -1; qSay(IS_EN ? 'No results' : 'لا نتيجة'); return;
+function qRender(items,qs){
+ const input=document.getElementById('q'),box=document.getElementById('qres');
+ input.removeAttribute('aria-activedescendant');
+ box.scrollTop=0;
+ box.classList.add('on');
+ QLIST=[];QCUR=-1;
+ if(!items.length){
+  box.innerHTML='<div class="qempty">'+emptySearch(qs)+'</div>';
+  qSay(IS_EN?'No results':'لا نتيجة');
+  return;
+ }
+ const total=items.total||items.length;
+ const partial=window.__parts&&!window.__parts.textReady();
+ const status=partial?(IS_EN?'Partial index':'الفهرس غير مكتمل'):
+  items.fuzzy?spellingNote(qs):total>items.length?(IS_EN?'Top matches':'أقرب النتائج'):'';
+ const action=IS_EN?'View all results':'عرض كل النتائج';
+ let head='<div id="qAll" role="option" aria-selected="true"><span>'+action+' <bdi>'+total.toLocaleString('en-US')+'</bdi></span><kbd>Enter</kbd></div>';
+ let h='';
+ if(status)h+='<div class="qstatus">'+status+(total>items.length?' · '+items.length:'')+'</div>';
+ for(const [type,rows] of facetGroups(searchRows(items))){
+  const name=escHTML(facetTypeName(type));
+  const tone=typeClass(type);
+  h+='<div role="group" aria-label="'+name+'" style="--kind:var(--type-'+tone+');--kindSoft:var(--type-'+tone+'-soft)">'+
+   '<div class="qgrouphead" aria-hidden="true">'+name+' <bdi>'+rows.length+'</bdi></div>';
+  for(const [letter,group] of directoryLetters(rows,row=>row[1].title,type==='مفكر')){
+   group.forEach(([,row],j)=>{
+    const it=row.hit,i=QLIST.push(it)-1;
+    h+='<div class="qitem" role="option" aria-selected="false" id="qopt-'+i+'" data-i="'+i+'">'+
+     (j?'':'<b class="qinitial">'+letter+'</b>')+
+     '<span class="qt">'+hl(it.t,qs)+'</span>'+
+     (it.sub&&it.sub!==it.t?'<span class="qs" dir="auto">'+hl(it.sub,qs)+'</span>':'')+'</div>';
+   });
   }
-  let h = items.fuzzy ? '<div class="qempty">' + (IS_EN ? 'No exact match for “' + escHTML(qs) + '”. Closest spellings:' : 'لا تطابقَ تامّاً لـ«' + escHTML(qs) + '». أقربُ الكتابات:') + '</div>' : '', last = '';
-  const total=items.total||items.length;
-  const count=(IS_EN?'Matches':'النتائج')+' '+total+(total>items.length?' · '+(IS_EN?'Shown':'المعروض')+' '+items.length:'');
-  const partial=window.__parts&&!window.__parts.textReady();
-  const status=(partial?(IS_EN?'Partial index':'الفهرس غير مكتمل')+' · ':'')+count;
-  if(!items.fuzzy) h='<div class="qcount" aria-hidden="true">'+status+'</div>';
-  items.forEach((it, i) => {
-    if (it.grp !== last) { h += '<div class="qgrouphead">' + escHTML(it.grp) + '</div>'; last = it.grp; }
-    h += '<div class="qitem" role="option" aria-selected="false" id="qopt-' + i + '" data-i="' + i + '">' +
-      '<span class="qt">' + hl(it.t, qs) + '</span>' +
-      (it.sub&&it.sub!==it.t?'<span class="qs" dir="auto">' + hl(it.sub, qs) + '</span>':'') +
-      '<span class="qk">' + (it.kind === 'layer' ? 'طبقة' : it.kind === 'gloss' ? 'مصطلح' : 'عنصر') + '</span></div>';
-  });
-  h += '<div class="qhint">↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق</div>';
-  box.innerHTML = h; box.classList.add('on'); QLIST = items; QCUR = -1;
-  qSay(items.fuzzy ? (IS_EN ? items.length + ' close spellings' : items.length + ' كتابات قريبة') : status);
+  h+='</div>';
+ }
+ const best=topMatch(items);
+ if(best)head+='<div class="bestMatch" role="option" id="qBest" aria-selected="false" data-i="'+QLIST.indexOf(items[0])+'">'+best+'</div>';
+ box.innerHTML=head+h+'<div class="qhint">'+(IS_EN?'↑ ↓ Select · Enter Open · Esc Close':'↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق')+'</div>';
+ input.setAttribute('aria-activedescendant','qAll');
+ qSay((partial?status+' · ':'')+action+' '+total);
 }
 function qSay(t) {
   let el = document.getElementById('qlive');
@@ -2676,22 +3280,29 @@ function qSay(t) {
   el.textContent = t;
 }
 function qClose() {
-  const clear=document.getElementById('qClear');if(clear)clear.hidden=true;
+  const clear=document.getElementById('qClear');if(clear)clear.hidden=!document.getElementById('q').value;
   const box = document.getElementById('qres');
   box.classList.remove('on'); box.innerHTML = '';
   document.getElementById('q').setAttribute('aria-expanded', 'false'); document.getElementById('q').removeAttribute('aria-activedescendant');
   QLIST = []; QCUR = -1;
 }
-function qMove(d) {
-  if (!QLIST.length) return;
-  QCUR = QCUR<0 && d<0 ? QLIST.length-1 : (QCUR + d + QLIST.length) % QLIST.length;
-  const box = document.getElementById('qres');
-  box.querySelectorAll('.qitem').forEach(e => { const on = +e.dataset.i === QCUR; e.classList.toggle('cur', on); e.setAttribute('aria-selected', on ? 'true' : 'false'); });
-  const cur = box.querySelector('.qitem.cur'); if (cur) cur.scrollIntoView({ block: 'nearest' });
-  document.getElementById('q').setAttribute('aria-activedescendant', cur ? cur.id : '');
+function qMove(d){
+ if(!QLIST.length)return;
+ const box=document.getElementById('qres');
+ const options=Array.from(box.querySelectorAll('[role=option]'));
+ const old=box.querySelector('[aria-selected=true]');
+ const cur=options[(options.indexOf(old)+d+options.length)%options.length];
+ old.setAttribute('aria-selected','false');
+ old.classList.remove('cur');
+ cur.setAttribute('aria-selected','true');
+ cur.classList.add('cur');
+ QCUR=cur.id==='qAll'?-1:+cur.dataset.i;
+ if(QCUR===-1)box.scrollTop=0;
+ else cur.scrollIntoView({block:'nearest'});
+ document.getElementById('q').setAttribute('aria-activedescendant',cur.id);
 }
 function qOpen(it) {
-  qClose(); const inp = document.getElementById('q'); inp.value = ''; inp.blur();
+  const inp = document.getElementById('q'); inp.value = ''; qClose(); inp.blur();
   if (it.kind === 'node') { go(it.k); }
   else if (it.kind === 'layer') {
     if (location.hash.slice(1) !== HOME) { location.hash = '#' + HOME; setTimeout(() => openLayer(it.k), 80); }
@@ -2716,12 +3327,19 @@ function initSearch() {
   inp.addEventListener('keydown', ev => {
     if (ev.key === 'ArrowDown') { ev.preventDefault(); qMove(1); }
     else if (ev.key === 'ArrowUp') { ev.preventDefault(); qMove(-1); }
-    else if (ev.key === 'Enter') { ev.preventDefault(); if (QLIST.length) qOpen(QLIST[QCUR < 0 ? 0 : QCUR]); }
+    else if (ev.key === 'Enter'&&!ev.isComposing) {
+      ev.preventDefault();
+      if(QCUR>=0)qOpen(QLIST[QCUR]);else openSearchResults();
+    }
     else if (ev.key === 'Escape') { qClose(); inp.blur(); }
   });
-  document.getElementById('qres').addEventListener('mousedown', ev => {
-    const t = ev.target.closest('.qitem'); if (!t) return;
-    ev.preventDefault(); qOpen(QLIST[+t.dataset.i]);
+  const box=document.getElementById('qres');
+  box.addEventListener('mousedown',ev=>ev.preventDefault());
+  box.addEventListener('click',ev=>{
+    ev.stopPropagation();
+    if(ev.target.closest('#qAll'))return openSearchResults();
+    const item=ev.target.closest('[data-i]');
+    if(item)qOpen(QLIST[+item.dataset.i]);
   });
   document.addEventListener('click', ev => {
     if (!ev.target.closest('.searchbox')) qClose();
@@ -2788,6 +3406,7 @@ function hideGlossPop() { const p = document.getElementById('glosspop'); if (p) 
 
 /* ---------- 8. اللوح الجانبي ---------- */
 function drawerOpen(html, foot, title, en, openKey) {
+  document.getElementById('pvBrowseAll')?.remove();
   const titleEl = document.getElementById('pvTitle');
   titleEl.innerHTML = escHTML(title) + (en ? '<span class="pven">' + escHTML(en) + '</span>' : '');
   if (openKey) { titleEl.classList.add('pvhtitle'); titleEl.setAttribute('data-open', openKey); titleEl.title = 'افتح الصفحة كاملة'; }
@@ -2795,7 +3414,7 @@ function drawerOpen(html, foot, title, en, openKey) {
   document.getElementById('pvBody').innerHTML = html;
   document.getElementById('pvFoot').innerHTML = foot || '';
   const pv = document.getElementById('pv');
-  if (!pv.classList.contains('on')) PV_OPENER = document.activeElement;
+  if (!pv.classList.contains('on')) PV_OPENER = document.activeElement.closest('#moreMenu') ? document.getElementById('moreBtn') : document.activeElement;
   pv.classList.add('on'); pv.removeAttribute('aria-hidden'); pv.removeAttribute('inert');
   document.getElementById('pvbd').classList.add('on');
   const c = document.getElementById('pvClose'); if (c) c.focus();
@@ -2881,9 +3500,9 @@ function mineDrawer() {
     const n = DATA.nodes[k];
     const t = n ? n.title : (layerOf(k) ? layerOf(k).t : k);
     const ty = n ? n.type : 'طبقة';
-    return '<div class="minerow"><span class="mt" data-mine="' + escHTML(k) + '">' + escHTML(t) + '</span>' +
+    return '<div class="minerow"><button type="button" class="mt" data-mine="' + escHTML(k) + '">' + escHTML(t) + '</button>' +
       '<span class="mk">' + escHTML(ty) + '</span>' +
-      (kind === 'pin' ? '<button class="mx" data-unpin="' + escHTML(k) + '" aria-label="احذف">✕</button>' : '') + '</div>';
+      (kind === 'pin' ? '<button class="mx" data-unpin="' + escHTML(k) + '" aria-label="' + (IS_EN?'Remove ':'حذف ') + escHTML(t) + '">✕</button>' : '') + '</div>';
   };
   const pct = Math.round(ST.opened.length / DATA.layers.length * 100);
   const body =
@@ -2891,7 +3510,7 @@ function mineDrawer() {
     '<div class="minebar"><i style="width:' + pct + '%"></i></div>' +
     '<div style="font-size:12.5px;color:var(--muted)">فتحت ' + ST.opened.length + ' من ' + DATA.layers.length + ' طبقة</div></div>' +
     '<div class="mineblock"><h6>المحفوظات (' + ST.pins.length + ')</h6>' +
-    (ST.pins.length ? '<div class="minelist">' + ST.pins.map(k => row(k, 'pin')).join('') + '</div>'
+    (ST.pins.length ? smallIndex(ST.pins.map(k=>[k,DATA.nodes[k]||{title:layerOf(k)?.t||k,type:IS_EN?'Layer':'طبقة'}]),([k])=>row(k,'pin'))
       : '<div class="mineempty">لم تحفظ شيئاً بعد. زرّ «☆ احفظ» موجود أعلى كل عنصر وفي كل معاينة.</div>') + '</div>' +
     '<div class="mineblock"><h6>آخر ما زرت</h6>' +
     (ST.hist.length ? '<div class="minelist">' + ST.hist.slice(0, 8).map(k => row(k, 'h')).join('') + '</div>'
@@ -2906,15 +3525,10 @@ function mineDrawer() {
 
 /* المدارس */
 function schoolsDrawer() {
-  const body = '<p class="pvlede">الأطلس مبنيّ ليضمّ عدة مدارس. هذه الوحدة هي الأولى، والخانات الأخرى مفتوحة في البنية ولم يُكتب محتواها بعد.</p>' +
-    '<div class="schoolgrid">' + SCHOOLS.map(s =>
-      '<div class="schoolcard ' + s.st + '"><b>' + escHTML(s.t) + '</b>' +
-      (s.st==='ready'&&!IS_EN?'<button type="button" class="tbtn" data-go="'+HOME+'">'+(IS_EN?'Open school':'افتح المدرسة')+'</button>':'')+
-      '<span class="st">' + (s.st === 'ready' ? 'جاهزة · ' : 'لا وحدةَ طبقاتٍ لها بعد · ') + escHTML(s.note) + '</span></div>').join('') + '</div>' +
-    '<h6 aria-level="2">ما الذي يربطها الآن</h6>' +
-    '<div class="chips">' + Object.entries(DATA.nodes).filter(([k, n]) => n.type === 'علاقة بين مدرستين')
-      .map(([k, n]) => '<span class="chip link" data-go="' + escHTML(k) + '">' + escHTML(n.title) + '</span>').join('') + '</div>';
-  drawerOpen(body, '', 'المدارس', 'حالة الأطلس متعدد المدارس');
+  const rels=Object.entries(DATA.nodes).filter(([,n])=>n.type==='علاقة بين مدرستين');
+  const body=therapyCards()+(rels.length?'<h6 aria-level="2">ما الذي يربطها الآن</h6>'+
+    smallIndex(rels,([k,n])=>'<button type="button" class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</button>'):'');
+  drawerOpen(body,'',therapyHeading(),'');
 }
 
 /* تصفح حسب النوع */
@@ -2948,20 +3562,25 @@ function facetParts(v, field) {
 
 /* ===== فهرس عام حسب سمة (بلد/لغة) — نفس فكرة typesDrawer، معمّم على أي حقل نصي بسيط ===== */
 function facetDrawer(field, drawerTitle, drawerSub) {
-  const counts = {};
-  Object.values(DATA.nodes).forEach(n => {
-    const v = n[field]; if (!v) return;
-    facetParts(v, field).forEach(p => { counts[p] = (counts[p] || 0) + 1; });
-  });
-  const values = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'ar'));
-  const body = '<p class="pvlede">' + escHTML(drawerSub) + '</p>' +
-    '<div class="typesgrid">' + values.map(v => {
-      return '<div class="typecard" data-facet-field="' + escHTML(field) + '" data-facet-value="' + escHTML(v) + '" role="button" tabindex="0">' +
-        '<span class="typecount">' + counts[v] + ' عنصراً</span>' +
-        '<span class="typetitle">' + escHTML(v) + '</span></div>';
-    }).join('') + '</div>' +
-    (values.length ? '' : '<p class="lede">لا توجد عناصر موسومة بهذا الحقل بعد.</p>');
-  drawerOpen(body, '', drawerTitle, drawerSub);
+ const values=facetValues(field).sort((a,b)=>a.title.localeCompare(b.title,IS_EN?'en':'ar'));
+ const body='<div class="typesgrid facetGrid">'+values.map(row=>facetCard(field,row)).join('')+'</div>'+
+  (values.length?'':'<p class="lede">لا توجد عناصر موسومة بهذا الحقل بعد.</p>');
+ drawerOpen(body,'',drawerTitle,drawerSub);
+ const link=document.createElement('a');
+ link.id='pvBrowseAll';
+ link.href=facetDirectories[field].hash;
+ link.textContent=IS_EN?'Browse all':'تصفّح الكل';
+ link.setAttribute('aria-label',link.textContent+' · '+drawerTitle);
+ link.onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  drawerClose();
+  previousFacetList=null;
+  location.hash=facetDirectories[field].hash;
+  route();
+ };
+ document.getElementById('pvTitle').after(link);
+ document.getElementById('pvBody').scrollTop=0;
 }
 function countriesDrawer() {
   facetDrawer('country', 'البلدان', 'تصفّح المفكرين والتيارات حسب البلد المرتبط بهم.');
@@ -2983,7 +3602,7 @@ function tplDrawer() {
 
 /* ---------- 9. الإتاحة ---------- */
 function a11yPass(root) {
-  root.querySelectorAll('h6:not([aria-level])').forEach(h => h.setAttribute('aria-level', root.id === 'pv' ? '2' : '3'));
+  root.querySelectorAll('h6:not([aria-level])').forEach(h => h.setAttribute('aria-level', '2'));
   root.querySelectorAll('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind]')
     .forEach(el => {
       if (!el.hasAttribute('tabindex')) el.tabIndex = 0;
@@ -2994,7 +3613,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key !== 'Enter' && ev.key !== ' ') return;
   const t = ev.target;
   if (!t || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.tagName === 'BUTTON') return;
-  if (t.matches('#brandBtn, [data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind], .gloss')) {
+  if (t.matches('#brandBtn, [data-typego], [data-mine], [data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind], .gloss')) {
     ev.preventDefault(); t.click();
   }
   if (ev.key === 'Escape') { drawerClose(); hideGlossPop(); }
@@ -3057,15 +3676,14 @@ function nextStep(key) {
   if (!pick) return '';
   const why = relMap[pick[0]] || relMap[DATA.nodes[pick[0]].title] || relMap[pick[1]];
   const rest = n.related.filter(r => r[0] !== pick[0] && DATA.nodes[r[0]]).slice(0, 4);
-  return '<div class="nextcard"><h5>الخطوة التالية</h5>' +
+  return '<div class="nextcard"><h5 aria-level="2">الخطوة التالية</h5>' +
     '<div class="why2">' +
     (why ? 'لأن هذا العنصر تربطه بـ«' + escHTML(n.title) + '» علاقة <b>' + escHTML(relAr(why)) + '</b>'
       : 'أقرب عنصر لم تفتحه بعد من العناصر المرتبطة بـ«' + escHTML(n.title) + '»') +
     (unseen.length ? '، ولم تزره بعد.' : '.') + '</div>' +
     '<div class="chips"><span class="chip link" data-go="' + escHTML(pick[0]) + '" style="border-color:var(--accent);color:var(--accent);font-weight:600">' +
     escHTML(pick[1]) + ' ←</span>' +
-    rest.map(r => '<span class="chip link" data-go="' + escHTML(r[0]) + '">' + escHTML(r[1]) + '</span>').join('') +
-    '</div></div>';
+    '</div>'+(rest.length?smallIndex(rest.map(r=>[r[0],{...DATA.nodes[r[0]],title:r[1]}]),([id,n])=>'<button type="button" class="chip link" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</button>'):'')+'</div>';
 }
 
 /* ---------- 13. عدسات المدارس داخل المفهوم (الموجة 3) ---------- */
@@ -3384,7 +4002,7 @@ document.addEventListener('click', ev => {
   /* المعاينة: للرقائق داخل المتن فقط. البطاقات والقفزات تفتح مباشرة. */
   const g = ev.target.closest('[data-go]');
   if (g && !ev.metaKey && !ev.ctrlKey) {
-    const inline = g.matches('.chip.link, .nlink') && !g.closest('.pv, .nextcard, .journey, .cbar');
+    const inline = g.matches('.chip.link, .nlink, .timeEntry, .chartRow') && !g.closest('.pv, .nextcard, .journey, .cbar');
     if (inline && DATA.nodes[g.dataset.go]) {
       ev.stopPropagation(); ev.preventDefault(); hideGlossPop(); preview(g.dataset.go); return;
     }
@@ -3440,14 +4058,13 @@ function initV2() {
   /* تعبئة القائمة الفرعية للمدارس — تظهر عند مرور الفأرة أو التركيز */
   const flyout = document.getElementById('schoolsFlyout');
   if (flyout) {
-    flyout.innerHTML = SCHOOLS.map(s =>
-      '<button type="button" class="flyitem" data-school="' + s.id + '" data-ready="' + (s.st === 'ready' ? '1' : '0') + '">' +
-      '<b>' + escHTML(s.t) + '</b><span>' + (s.st === 'ready' ? 'جاهزة الآن' : 'لا وحدةَ طبقاتٍ بعد') + '</span></button>').join('');
+    flyout.innerHTML=Array.from(therapyDirectories().values(),s=>
+      '<button type="button" class="flyitem" data-school="'+s.id+'"><b>'+escHTML(s.title)+'</b><span>'+entryCount(s.items.length)+'</span></button>').join('');
     flyout.querySelectorAll('.flyitem').forEach(b => b.onclick = ev => {
       ev.stopPropagation();
       document.getElementById('moreMenu').classList.remove('on');
       document.getElementById('moreBtn').setAttribute('aria-expanded', 'false');
-      if (b.dataset.school === 'existential') go(HOME); else schoolsDrawer();
+      go('school:'+b.dataset.school);
     });
   }
 
@@ -3462,7 +4079,8 @@ function initV2() {
   langBtn.textContent = IS_EN ? '\u0627\u0644\u0639\u0631\u0628\u064a\u0629' : 'English';
   const altTarget = () => { const k = safeDecode((location.hash || '').slice(1));
     if (DATA.nodes[k]) return ALT.has(k) ? '#' + encodeURIComponent(k) : null;
-    return k === 'timeline' ? '#timeline' : '#' + ATLAS_HOME; };
+    if(k.startsWith('school:')&&therapyDirectories().has(k.slice(7)))return '#'+k;
+    return ['timeline','countries','languages'].includes(k) ? '#'+k : '#' + ATLAS_HOME; };
   const syncLang = () => { langBtn.href = otherFile + (altTarget() || '#' + ATLAS_HOME); };
   langBtn.onclick = ev => {
     const t = altTarget();
