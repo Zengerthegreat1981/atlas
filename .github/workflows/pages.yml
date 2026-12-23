@@ -1,0 +1,35 @@
+name: Build and deploy Atlas
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: atlas-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build Arabic and English
+        run: |
+          python scripts/build_atlas.py ar --split="$RUNNER_TEMP/atlas-site"
+          python scripts/build_atlas.py en --split="$RUNNER_TEMP/atlas-site"
+          test -s "$RUNNER_TEMP/atlas-site/index.html"
+          test -s "$RUNNER_TEMP/atlas-site/index-en.html"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/atlas-site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
