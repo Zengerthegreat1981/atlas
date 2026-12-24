@@ -1,0 +1,50 @@
+dis-polyphobia: written [Healthline; Hypnotherapy Directory; Wikipedia Panphobia via WebSearch] | badged: unverified
+dis-polysurgical-addiction: written [YourDictionary.com; The Recovery Village; GoodRx Health via WebSearch] | badged: unverified
+dis-polysymptomatic-neurosis: written [Wikipedia Neurosis; Merriam-Webster; Encyclopedia.com via WebSearch] | badged: unverified
+dis-ponophobia: written [Wikipedia Ergophobia; Wikiwand; Phobia Library via WebSearch] | badged: unverified
+dis-poriomania: written [CUN Diccionario Medico; Wikipedia Dromomania; Cleveland Clinic via WebSearch] | badged: unverified
+dis-pornographomania: written [Wikipedia Graphomania; scales.arabpsychology.com; Wikiwand via WebSearch] | badged: unverified
+dis-pornography-addiction: written [EBSCO; Wikipedia; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-porphyria: written [MedLink Neurology; PMC1074085; PMC8613433 via WebSearch] | badged: none (confirmed)
+dis-porphyrophobia: written [Cleveland Clinic; Sensational Color; Wikipedia Chromophobia via WebSearch] | badged: none (confirmed)
+dis-positive-exercise-addiction: written [PMC3210598; Wikipedia; News-Medical.net via WebSearch] | badged: unverified
+dis-post-event-depression: written [Psychology Today x2; Cleveland Clinic via WebSearch] | badged: unverified
+dis-post-stroke-depression: written [PMC10047522; PubMed; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-post-stroke-pain: written [PMC7467424; AAPMR now.aapmr.org; NCBI NBK519047 via WebSearch] | badged: none (confirmed)
+dis-postcolonization-stress-disorder: written [PMC6338218; AmAcad.org; PubMed via WebSearch] | badged: unverified
+dis-postencephalitic-states: written [NCBI NBK567791; Journal of Neuropsychiatry; AJP ajp.psychiatryonline.org via WebSearch] | badged: unverified
+dis-posterior-cortical-atrophy: written [Alzheimer's Association; Wikipedia; UCL Dementia Research Centre via WebSearch] | badged: none (confirmed)
+dis-posthallucinogen-perception-disorder: written [Cleveland Clinic; PMC8385145; Frontiers in Psychiatry via WebSearch] | badged: none (confirmed)
+dis-postherpetic-neuralgia: written [PMC4140624; Frontiers in Psychiatry 2026; EBSCO via WebSearch] | badged: none (confirmed)
+dis-posthypnotic-amnesia: written [Wikipedia; Kihlstrom ocf.berkeley.edu x2 via WebSearch] | badged: none (confirmed)
+dis-postoperative-cognitive-dysfunction: written [PMC7685826; PMC11189971; PMC9386869 via WebSearch] | badged: unverified
+dis-postoperative-delirium: written [PMC6998823; NCBI NBK534831; PMC10568362 via WebSearch] | badged: none (confirmed)
+dis-postpartum-anxiety: written [MDedge; PMC7077785; PMC5983016 via WebSearch] | badged: none (confirmed)
+dis-postpartum-depression: written [PMC7587887; APA psychiatryonline.org; PMC9768818 via WebSearch] | badged: none (confirmed)
+dis-postpartum-psychosis: written [PMC11058913; NHS; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-postpartum-thyroiditis: written [PMC10586527; PubMed; Johns Hopkins Medicine via WebSearch] | badged: unverified
+dis-postschizophrenic-depression: written [Gesund.bund.de; Wikipedia; Karger via WebSearch] | badged: none (confirmed)
+dis-poststroke-bipolar-disorder: written [AJP Residents Journal; PMC4065662; JCI Insight via WebSearch] | badged: unverified
+dis-poststroke-mania: written [PMC9565957; PMC6204934; Cambridge Core via WebSearch] | badged: unverified
+dis-poststroke-psychosis: written [PMC6204934; psychiatryonline.org; EJNPN via WebSearch] | badged: none (confirmed)
+dis-posttraumatic-amnesia: written [ACI aci.health.nsw.gov.au; Wikipedia; PubMed via WebSearch] | badged: none (confirmed)
+dis-posttraumatic-personality-disorder: written [PubMed; Psychiatric Times; ptsd.va.gov via WebSearch] | badged: unverified
+dis-potamophobia: written [Wordnik.com; MDCLS blog; Healthline via WebSearch] | badged: unverified
+dis-potophobia: written [Romper; Mashed.com; Harvard Health via WebSearch] | badged: unverified
+dis-pre-menstrual-tension: written [EBSCO; Encyclopedia.com; NLM MeSH via WebSearch] | badged: none (confirmed)
+dis-pre-senile-dementia: written [Wikipedia; Radiopaedia.org; Journal of Alzheimer's Disease via WebSearch] | badged: none (confirmed)
+dis-predatory-paraphilia: written [EBSCO x2; Wikipedia via WebSearch] | badged: unverified
+dis-premenstrual-depression: written [PubMed x2; Maryland Dept of Health via WebSearch] | badged: none (confirmed)
+dis-premenstrual-syndrome-pms: written [Merck Manuals; MSD Manuals; EBSCO via WebSearch] | badged: none (confirmed)
+dis-presbyophrenia: written [PubMed; INHN.org; British Journal of Psychiatry via WebSearch] | badged: unverified
+dis-presenile-dementia-of-the-alzheimer-s-type: written [AJP psychiatryonline.org; Wikipedia; Cambridge Core via WebSearch] | badged: unverified
+dis-pretraumatic-stress-disorder: written [PubMed; NeuroLaunch; Harvard Health via WebSearch] | badged: unverified
+dis-preverbal-depression: written [PMC3184299; Romper.com; Emerging Minds via WebSearch] | badged: unverified
+dis-primary-behavior-disorder: written [NIH MedGen; Wikipedia; SAGE Encyclopedia via WebSearch] | badged: unverified
+dis-primary-degenerative-dementia: written [JNCN psychiatryonline.org; Scilit.com; AJP psychiatryonline.org via WebSearch] | badged: unverified
+dis-primary-degenerative-dementia-presenile-onset: written [Scilit.com; AJP psychiatryonline.org; Cambridge Core via WebSearch] | badged: unverified
+dis-primary-depression: written [AJP doi.org; PubMed; GPnotebook via WebSearch] | badged: unverified
+dis-primary-enuresis: written [AMBOSS; StatPearls/NCBI; eMedicine via WebSearch] | badged: none (confirmed)
+dis-primary-hypersomnia: written [Wikipedia; MSD Manuals; PMC5558858 via WebSearch] | badged: unverified
+dis-primary-hypochondriasis: written [PubMed; MSD Manuals; PsychDB via WebSearch] | badged: unverified
+dis-primary-insomnia: written [APA psychiatry.org; Psychiatric Times; StatPearls via WebSearch] | badged: none (confirmed)

@@ -1,0 +1,4 @@
+content/en/techniques/tec-phenomenological-method.md
+content/en/thinkers/thk-émile-durkheim.md
+content/en/thinkers/thk-kimberlé-crenshaw.md
+content/en/thinkers/thk-marilyn-strathern.md

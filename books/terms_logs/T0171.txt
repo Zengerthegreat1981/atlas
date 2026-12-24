@@ -1,0 +1,50 @@
+ins-sensory-awareness-inventory: written [WebSearch - no direct source, related interoception scales] | badged: unverified
+ins-sensory-integration-and-praxis-tests: written [WebSearch - SIPT Ayres 1989, interrater moderate-high] | badged: confirmed
+ins-sensory-integration-inventory-revised-for-individuals-with-developmental-disabilities: written [WebSearch - SII-R Reisman Hanschu 1992, non-standardized] | badged: unverified
+ins-sentence-completion-test: written [WebSearch - RISB Rotter, inter-rater .93, alpha as low as .69] | badged: confirmed
+ins-sentence-repetition-test: written [WebSearch - SRT Spreen-Benton, effort measure limitations] | badged: confirmed
+ins-sentence-span-test: written [WebSearch - no direct source found, Arabic] | badged: unverified
+ins-separation-anxiety-test: written [WebSearch - SAT Klagsbrun Bowlby 1976, inter-rater acceptable] | badged: confirmed
+ins-serebriakoff-extraversion-scale: written [WebSearch - no source found, Arabic] | badged: unverified
+ins-serial-sevens: written [WebSearch - MMSE item, test-retest r=.40, weak validity] | badged: confirmed
+ins-serial-sevens-task: written [WebSearch - same task as Serial Sevens, cross-linked] | badged: confirmed
+ins-serum-osmolality: written [WebSearch - lab test, psychogenic polydipsia differential] | badged: unverified
+ins-session-alliance-inventory: written [WebSearch - SAI-6, inter-rater .94, single study] | badged: unverified
+ins-session-evaluation-questionnaire: written [WebSearch - SEQ Stiles 1980, alpha .78-.93] | badged: confirmed
+ins-session-rating-scale-srs: written [WebSearch - SRS Duncan Miller 2003, validity low-moderate] | badged: confirmed
+ins-severity-indices-of-personality-problems-sipp: written [WebSearch - SIPP-118 Verheul 2008, 5 domains] | badged: confirmed
+ins-severity-of-dependence-scale: written [WebSearch - SDS Gossop 1995, cutoffs vary by substance] | badged: confirmed
+ins-severity-of-psychosocial-stressors-scale: written [WebSearch - DSM-III Axis IV, kappa .58-.62] | badged: confirmed
+ins-sex-offender-needs-assessment-rating: written [WebSearch - SONAR Hanson Harris 2000] | badged: confirmed
+ins-sex-offender-risk-appraisal-guide: written [WebSearch - SORAG, accuracy ~.85 optimal] | badged: confirmed
+ins-sex-role-egalitarianism-scale: written [WebSearch - SRES Beere King 1984, no exact coefficients] | badged: unverified
+ins-sex-role-stereotype-questionnaire: written [WebSearch - no exact match, related BSRI/PAQ] | badged: unverified
+ins-sex-stereotype-measure: written [WebSearch - Williams Best 1990, no coefficients] | badged: unverified
+ins-sex-with-children-scale: written [WebSearch - SWCH Mann, excellent reliability] | badged: confirmed
+ins-sexual-abuse-fear-evaluation: written [WebSearch - no direct source, related NCTSN Expectations Test] | badged: unverified
+ins-sexual-adjustment-inventory: written [WebSearch - SAI Lindeman, no independent validation] | badged: unverified
+ins-sexual-arousal-inventory: written [WebSearch - SAI Hoon 1976, alpha .91-.92 women only] | badged: confirmed
+ins-sexual-experiences-questionnaire: written [WebSearch - Fitzgerald SEQ, no direct source, related Koss SES] | badged: unverified
+ins-sexual-interest-and-desire-inventory-female: written [WebSearch - SIDI-F Clayton 2010, alpha .9] | badged: confirmed
+ins-sexual-minority-stress-scale: written [WebSearch - no exact match, related SMASI] | badged: unverified
+ins-sexual-opinion-survey-ocr286: written [WebSearch - SOS Fisher 1988, alpha .82-.86] | badged: confirmed
+ins-sexual-orientation-counselor-competency-scale: written [WebSearch - SOCCS Bidell 2005, factor structure debated] | badged: confirmed
+ins-sexual-outlet-inventory: written [WebSearch - no direct source, related SO-OCS] | badged: unverified
+ins-sexual-satisfaction-scale-for-women: written [WebSearch - SSS-W Meston Trapnell 2005] | badged: confirmed
+ins-sexual-self-efficacy-scale-erection-ocr286: written [WebSearch - SSES-E Libman 1985, factor structure varies] | badged: confirmed
+ins-sexual-self-schema-scale: written [WebSearch - Andersen Cyranowski 1994, Polish adaptation] | badged: confirmed
+ins-sexual-sensation-seeking-scale: written [WebSearch - SSSS Kalichman 1994, factor structure issues cross-culturally] | badged: confirmed
+ins-sexual-violence-risk-20: written [WebSearch - SVR-20, limited studies, modest validity] | badged: confirmed
+ins-sexy-seven-measure: written [WebSearch - Schmitt Buss 2000, online versions not validated] | badged: confirmed
+ins-sf-36-health-survey: written [WebSearch - SF-36, alpha .70-.90, vitality weakest] | badged: confirmed
+ins-shame-and-guilt-anxiety-scales: written [WebSearch - no exact match, related TOSCA/SSGS] | badged: unverified
+ins-shape-and-weight-based-self-esteem-inventory: written [WebSearch - SAWBS, 1996 thesis only, no modern psychometrics] | badged: unverified
+ins-shapiro-control-inventory: written [WebSearch - SCI Shapiro 1992, incremental validity found] | badged: unverified
+ins-shapiro-wilk-test: written [WebSearch - statistical test, not psychometric instrument] | badged: confirmed
+ins-shedler-westen-assessment-procedure-swap-200: written [WebSearch - SWAP-200, interrater varies .72-.80+, cross-linked] | badged: confirmed
+ins-shedler-westen-assessment-procedure-200-for-adolescents-swap-200-a: written [WebSearch - SWAP-200-A, 296 clinicians, cross-linked] | badged: confirmed
+ins-shedler-westen-assessment-procedureii: written [WebSearch - SWAP-II, no specific figures, cross-linked] | badged: unverified
+ins-sheehan-clinical-global-improvement-scale: written [WebSearch - S-CGI-21, no published psychometrics] | badged: unverified
+ins-sheehan-disability-scale: written [WebSearch - SDS, alpha .89, test-retest moderate] | badged: confirmed
+ins-sheehan-irritability-scale: written [WebSearch - SIS, n=586, alpha .92-.99] | badged: confirmed
+ins-sheehan-patient-global-improvement-scale: written [WebSearch - S-PGI-21, no published psychometrics] | badged: unverified

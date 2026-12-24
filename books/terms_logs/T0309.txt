@@ -1,0 +1,42 @@
+con-abc-de-framework: written [WebSearch - Ellis REBT disputing/effect extension] | badged: confirmed
+con-abc-model-of-crisis-intervention: written [WebSearch - Kanel model vs Cavaiola/Colford LAPC model] | badged: unverified
+con-abc-model-of-emotions: written [WebSearch - Ellis REBT core model] | badged: confirmed
+con-abc-theory-of-emotional-disturbance: written [WebSearch - Ellis, Dryden situational ABC] | badged: confirmed
+con-abc-theory-of-personality: written [WebSearch - Ellis ABCDE counseling process] | badged: confirmed
+con-abc-x-model: written [WebSearch - Reuben Hill family stress theory] | badged: confirmed
+con-abcdef-model: written [WebSearch - coaching literature, specific steps unconfirmed] | badged: unverified
+con-abcx-family-stress-and-coping-model: written [WebSearch - Double ABCX McCubbin Patterson 1983] | badged: confirmed
+con-abdominal-migraine: written [WebSearch - ICHD-3 criteria, psychogenic classification inconsistent] | badged: unverified
+con-abductive-inference: written [WebSearch - clinical reasoning, supervision link unconfirmed] | badged: confirmed
+con-abductor-sign: written [WebSearch - Sonoo 2004, single-study evidence] | badged: unverified
+con-aberrant-decoding: written [WebSearch - media studies/Eco, Ferro link unconfirmed] | badged: unverified
+con-aberrant-male-hypothesis: written [WebSearch - exact hypothesis definition unconfirmed] | badged: unverified
+con-aberrant-reinforcement-learning-theory: written [WebSearch - Redish 2004 addiction TDRL model] | badged: confirmed
+con-aberrant-response: written [WebSearch - IRT person-fit, validity threat] | badged: confirmed
+con-aberrant-salience-theory: written [WebSearch - Kapur 2003 dopamine psychosis] | badged: confirmed
+con-abience: written [WebSearch - avoidance motive, adience antonym] | badged: confirmed
+con-ability-achievement-discrepancy: written [WebSearch - AAD learning disability criticism] | badged: confirmed
+con-ability-model-of-emotional-intelligence: written [WebSearch - Mayer Salovey four-branch, MSCEIT] | badged: confirmed
+con-ability-trait: written [WebSearch - Cattell 16PF Factor B] | badged: confirmed
+con-abjection: written [WebSearch - Kristeva Powers of Horror, puella link unconfirmed] | badged: unverified
+con-ablation-of-parental-images: written [WebSearch - Rycroft, Jungian framing unconfirmed] | badged: unverified
+con-able-bodied-privilege: written [WebSearch - disability counseling literature] | badged: confirmed
+con-ableism: written [WebSearch - disability discrimination, counseling] | badged: confirmed
+con-abneys-effect: written [WebSearch - purity-on-hue, Abney 1909] | badged: confirmed
+con-abneys-law: written [WebSearch - distinct from effect unconfirmed] | badged: unverified
+con-abnormal-condition-model: written [WebSearch - likely Hilton/Slugoski 1986, Pennington citation unclear] | badged: unverified
+con-abnormal-illness-response: written [WebSearch - Pilowsky 1969] | badged: confirmed
+con-abnormal-mourning: written [WebSearch - Klein depressive position, Freud, Bowlby] | badged: confirmed
+con-abnormal-psychology: written [WebSearch - field overview, defining abnormality] | badged: confirmed
+LIST T0309 PROGRESS: 30/50 con- entries done so far.
+con-aboiement: written [WebSearch - barking tic, not standard nosology term] | badged: unverified
+con-aboutness-principle: written [WebSearch - Higgins 1998] | badged: confirmed
+con-above-average-effect: written [WebSearch - illusory superiority, Lake Wobegon] | badged: confirmed
+con-abrasive-negativistic-personality-style: written [WebSearch - Millon negativistic subtype] | badged: confirmed
+con-abraxas: written [WebSearch - Jung Red Book, Gnostic deity] | badged: confirmed
+con-absent-but-implicit: written [WebSearch - Michael White, single-session link unconfirmed] | badged: unverified
+con-absolute-dependence: written [WebSearch - Winnicott three stages] | badged: confirmed
+con-absolute-judgment: written [WebSearch - psychophysics, Lockhead 2004] | badged: confirmed
+con-absolute-refractory-period: written [WebSearch - sodium channel inactivation] | badged: confirmed
+con-absolute-shame: written [WebSearch - exact term/framework unconfirmed] | badged: unverified
+LIST T0309 PROGRESS: 40/50 con- entries done so far.

@@ -1,0 +1,50 @@
+dis-organic-personality-disorder-opd: written [Wikipedia; Gesund.bund.de ICD F07.0; Wikiwand via WebSearch] | badged: none (confirmed)
+dis-ornithophobia: written [Cleveland Clinic; Wikipedia; WebMD via WebSearch] | badged: none (confirmed)
+dis-orthophobia: written [Dictionary.com; MedicineNet; Encyclopedia.com via WebSearch; term not confirmed] | badged: unverified
+dis-orthorexia: written [PMC9803763; PubMed narrative review; PMC4340368 via WebSearch] | badged: none (confirmed)
+dis-osphreisiophobia: written [Encyclopedia.com; Wikipedia Osmophobia; DoveMed via WebSearch] | badged: unverified
+dis-osphresiophilia: written [Encyclopedia.com; Wikipedia Osmolagnia; Psychology Today via WebSearch; term not confirmed as distinct paraphilia] | badged: unverified
+dis-osteoarthritis: written [Wang & Ni 2022; PMC5098683; PMC7176152 via WebSearch] | badged: none (confirmed)
+dis-ostraconophobia: written [Klarity Health; DoveMed; Mashed.com via WebSearch] | badged: unverified
+dis-other-and-unspecified-attention-deficit-hyperactivity-disorder: written [AAP eqipp.aap.org; Theravive; CDC via WebSearch] | badged: unverified
+dis-other-and-unspecified-schizophrenia-spectrum-and-other-psychotic-disorder: written [MSD Manuals; Merck Manuals; APA psychiatry.org via WebSearch] | badged: unverified
+dis-other-and-unspecified-tic-disorders: written [Wikipedia Tic Disorder; Johns Hopkins Psychiatry Guide; PubMed case report via WebSearch] | badged: unverified
+dis-other-or-unknown-substance-use-disorder: written [AJP; NCBI NBK519702; EBSCO via WebSearch] | badged: unverified
+dis-other-psychosexual-disorders: written [ICD List icdlist.com; Gesund.bund.de; CMS.gov via WebSearch] | badged: unverified
+dis-other-specified-disruptive-impulse-control-and-conduct-disorder: written [APA psychiatry.org; NCBI NBK519712; Psychiatric News via WebSearch] | badged: unverified
+dis-other-specified-dissociative-disorder: written [Wikipedia; Psych Central; AMBOSS via WebSearch] | badged: unverified
+dis-other-specified-feeding-or-eating-disorder: written [NEDA; IAEDP Foundation; HealthPartners via WebSearch] | badged: none (confirmed)
+dis-other-specified-mental-disorder-due-to-another-medical-condition: written [APA psychiatry.org DSM-5 Contents; APA DSM5TR Update Sept 2025; BetterHelp via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-anxiety-disorder: written [PsychDB; Psych Central; csus.edu via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-bipolar-and-related-disorder: written [APA psychiatry.org; PsychDB; Neurotorium.org via WebSearch] | badged: none (confirmed)
+dis-other-specified-or-unspecified-depressive-disorder: written [APA psychiatry.org; PsychDB; Healthline via WebSearch] | badged: none (confirmed)
+dis-other-specified-or-unspecified-elimination-disorder: written [umsystem.pressbooks.pub; sites.google.com mh-md; EBSCO via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-obsessive-compulsive-and-related-disorder: written [PsychDB; umsystem.pressbooks.pub; Carlat Report via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-paraphilic-disorders: written [Wikipedia; JAAPL jaapl.org; APA psychiatry.org via WebSearch] | badged: none (confirmed)
+dis-other-specified-or-unspecified-sexual-dysfunction: written [AMBOSS; umsystem.pressbooks.pub; OpenStax via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-somatic-symptom-and-related-disorder: written [PsychDB; psychiatryonline.org; NCBI NBK519704 via WebSearch] | badged: unverified
+dis-other-specified-or-unspecified-trauma-and-stressor-related-disorder: written [BetterHelp; AMBOSS; Psych Central via WebSearch] | badged: unverified
+dis-other-specified-paraphilic-disorder: written [Wikipedia; Johns Hopkins Psychiatry Guide; Wikiwand Paraphilia NOS via WebSearch] | badged: unverified
+dis-ouranophobia: written [Klarity Health; Babel Free; Phrontistery.info via WebSearch] | badged: unverified
+dis-out-of-control-sexual-behavior-disorder: written [Wikipedia; PubMed; PMC9295215 via WebSearch] | badged: none (confirmed)
+dis-overactivity-disorder-of-toddlerhood: written [PubMed 27603932; CDC; UF Health via WebSearch] | badged: unverified
+dis-overanxious-disorder: written [PMC3353806; BC Government Guidelines; CORE.ac.uk via WebSearch] | badged: unverified
+dis-pain-disorder: written [Lumen Learning; Encyclopedia.com; FSCJ Pressbooks via WebSearch] | badged: unverified
+dis-painful-bladder-syndrome: written [PMC3099040; PubMed systematic review; PMC7810165 via WebSearch] | badged: none (confirmed)
+dis-panphobia: written [Wikipedia; Healthline; DoveMed via WebSearch] | badged: unverified
+dis-papaphobia: written [Wordnik.com; Webster's 1913; PsycoTechn via WebSearch] | badged: unverified
+dis-papyrophobia: written [Cleveland Clinic; Paper World; Book Riot via WebSearch] | badged: none (confirmed)
+dis-paragraphia: written [Wikipedia; Dictionary.com; NCBI NBK559301 via WebSearch] | badged: none (confirmed)
+dis-paralalia: written [Merriam-Webster Medical; Dictionary.com; Taber's Medical Dictionary via WebSearch] | badged: unverified
+dis-paralexia: written [Wikipedia; Merriam-Webster; MedLink Neurology via WebSearch] | badged: none (confirmed)
+dis-paraliphobia: written [WordInfo.info; Phobia Library; Harvard Health via WebSearch] | badged: unverified
+dis-paralysis-agitans: written [Wikipedia; Nature Reviews Neurology; PMC3234454 via WebSearch] | badged: none (confirmed)
+dis-paranoid-personality-disorder-ppd: written [MSD Manuals; Merck Manuals; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-paranoid-psychosis: written [Encyclopedia.com; PubMed origin of paranoia concept; Encyclopedia.com paranoid reactions via WebSearch] | badged: unverified
+dis-paranoid-reactions: written [Encyclopedia.com; Cambridge Core; Frontiers in Psychology via WebSearch] | badged: unverified
+dis-paranoid-schizophrenia: written [Cleveland Clinic; Psych Central; Healthline via WebSearch] | badged: none (confirmed)
+dis-paranoid-states: written [Encyclopedia.com; PubMed; Frontiers in Psychology via WebSearch] | badged: unverified
+dis-paraphilias: written [JAAPL jaapl.org; APA psychiatry.org; Merck Manuals via WebSearch] | badged: none (confirmed)
+dis-paraphilic-coercive-disorder-pcd: written [Psychiatric Times; JAAPL jaapl.org; PMC3769077 via WebSearch] | badged: none (confirmed)
+dis-paraphilic-disorders: written [JAAPL jaapl.org; Merck/MSD Manuals; Continued Psychology via WebSearch] | badged: none (confirmed)
+dis-paraphobia: written [Yahoo Lifestyle; Wikipedia Paraphilia; Psychology Today via WebSearch] | badged: unverified

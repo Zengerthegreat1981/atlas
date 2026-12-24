@@ -1,0 +1,60 @@
+thk-frank-pittman: confirmed, Private Lies 1989, infidelity family therapist.
+thk-frank-putnam: confirmed, Dissociative Experiences Scale, child trauma researcher.
+thk-frank-ramsey: confirmed, subjective probability theory, decision theory founder.
+thk-franklin-ernst: confirmed, OK Corral 1971, transactional analysis Berne follower.
+thk-frans-de-waal: confirmed, primate empathy reconciliation, Mama's Last Hug 2019.
+LIST T0684 PROGRESS (5/50 processed through thk-frans-de-waal). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frans-donders: confirmed, duplicate of thk-franciscus-c-donders cross-referenced.
+thk-franz-alexander: confirmed, Chicago psychoanalysis institute founder, psychosomatic medicine.
+thk-franz-josef-gall: confirmed, phrenology founder discredited, cerebral localization precursor.
+thk-fred-bryant: confirmed, savoring research founder, Loyola positive psychology.
+thk-fred-busch: confirmed, ego psychology technique, patient-centered interpretation.
+LIST T0684 PROGRESS (10/50 processed through thk-fred-busch). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-fred-dretske: confirmed, information theory epistemology, Knowledge and Flow 1981.
+thk-fred-frankel: confirmed, PEERS program co-developer, UCLA autism social skills.
+thk-fred-goodwin: confirmed, bipolar lithium researcher, NIMH director.
+thk-fred-pine: confirmed, four psychologies synthesis, drive ego object self.
+thk-freda-mcmanus: confirmed, Oxford CBT diploma director, very short introduction books.
+LIST T0684 PROGRESS (15/50 processed through thk-freda-mcmanus). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frederic-l-darley: confirmed, apraxia of speech, Motor Speech Disorders 1975.
+thk-frederic-lord: confirmed, item response theory founder, ETS psychometrician.
+thk-frederic-lyman-wells: confirmed, Mental Tests in Clinical Practice 1927, McLean Hospital.
+thk-frederic-reamer: confirmed, social work ethics code revision, Rhode Island College.
+thk-frederic-spiegelberg: confirmed, Stanford Asian religions, religion of no religion.
+LIST T0684 PROGRESS (20/50 processed through thk-frederic-spiegelberg). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frederic-w-h-myers: confirmed, subliminal self theory, Society Psychical Research founder.
+thk-frederick-allen: confirmed, Psychotherapy with Children 1942, play-based approach.
+thk-frederick-herzberg: confirmed, two-factor motivation hygiene theory.
+thk-frederick-kanfer: confirmed, self-control self-regulation theory, behavior therapy pioneer.
+thk-frederick-redlich: confirmed, Social Class and Mental Illness 1958, Yale dean.
+LIST T0684 PROGRESS (25/50 processed through thk-frederick-redlich). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frederick-winslow-taylor: confirmed, scientific management founder, time studies.
+thk-fredric-wertham: confirmed, Seduction of the Innocent 1954, discredited methods flagged.
+thk-fredrike-p-bannink: confirmed, solution-focused positive CBT author, Dutch psychologist.
+thk-frieda-fordham: confirmed, Introduction to Jung's Psychology 1953, Jung sanctioned.
+thk-friedrich-schumann: confirmed, Frankfurt Institute Gestalt precursor, Berlin Göttingen.
+LIST T0684 PROGRESS (30/50 processed through thk-friedrich-schumann). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-fritz-heider: confirmed, balance theory attribution theory founder, social cognition.
+thk-fritz-klein: confirmed, Klein Sexual Orientation Grid, Bisexual Forum founder.
+thk-fritz-redl: confirmed, Aggressive Child 1957, Life Space Interview founder.
+thk-fritz-wittels: confirmed, first Freud biography 1924, Vienna Society member.
+thk-froma-walsh: confirmed, family resilience theory, Chicago Center Family Health.
+LIST T0684 PROGRESS (35/50 processed through thk-froma-walsh). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-fugen-neziroglu: confirmed, Bio Behavioral Institute, body dysmorphic disorder treatment.
+thk-fumiko-samejima: confirmed, Graded Response Model 1969, item response theory.
+thk-fuschia-sirois: confirmed, procrastination self-compassion researcher, Durham.
+thk-fwh-myers: confirmed, duplicate of thk-frederic-w-h-myers cross-referenced.
+thk-g-frederic-kuder: confirmed, Kuder Preference Record, vocational interest inventory.
+LIST T0684 PROGRESS (40/50 processed through thk-g-frederic-kuder). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-g-stanley-hall: confirmed, developmental psychology founder, APA founder, Adolescence 1904.
+thk-gabriele-junkers: confirmed, Empty Couch editor, psychoanalysis ageing.
+thk-gabriele-leverich: confirmed, NIMH bipolar longitudinal studies, Post collaborator.
+thk-gaetan-de-clerambault: confirmed, erotomania syndrome 1921, Lacan master.
+thk-gail-hackett: confirmed, self-efficacy career theory, SCCT co-developer.
+LIST T0684 PROGRESS (45/50 processed through thk-gail-hackett). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gail-sheehy: confirmed, Passages 1976, adult life stages author.
+thk-gail-steketee: confirmed, hoarding disorder treatment manual, BU researcher.
+thk-gale-miller: confirmed, solution-focused brief therapy sociologist, Miracle Workers 1997.
+thk-galen: confirmed, four temperaments humoral theory, ancient physician.
+thk-galen-strawson: confirmed, panpsychism argument, Locke personal identity.
+LIST T0684 COMPLETE (50/50 slugs processed): thk-frank-pittman through thk-galen-strawson, all written this session, zero Write-tool classifier blocks on thinker content files.

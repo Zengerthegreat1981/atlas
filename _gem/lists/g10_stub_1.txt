@@ -1,0 +1,8 @@
+content/en/concepts/con-bilateral.md
+content/en/schools/scl-applied-anthropology.md
+content/en/schools/scl-digital-anthropology.md
+content/en/schools/scl-linguistic-anthropology.md
+content/en/schools/scl-queer-anthropology.md
+content/en/thinkers/thk-gregory-bateson.md
+content/en/works/wrk-balinese-cockfight.md
+content/en/works/wrk-purity-danger.md

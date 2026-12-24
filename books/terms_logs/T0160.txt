@@ -1,0 +1,56 @@
+ins-positive-negative-self-concept-test: written [https://en.wikipedia.org/wiki/Self-concept] | badged: Arabic-origin term, specific test not named, relies on confirmed self-concept measurement background
+ins-positive-psychotherapy-inventory: written [https://en.wikipedia.org/wiki/Positive_psychotherapy] | badged: inventory not described, relies on confirmed Peseschkian vs Seligman-Rashid-Parks positive psychotherapy background
+ins-positron-emission-tomography-pet: written [https://en.wikipedia.org/wiki/Positron_emission_tomography] | badged: confirmed, PET principle/procedure/psychiatric use directly named, fixed typos
+ins-post-therapy-case-rating-scale: written [https://en.wikipedia.org/wiki/Person-centered_therapy] | badged: Arabic-origin term, specific scale not named, relies on confirmed PCT outcome measurement background
+ins-postpartum-depression-screening-scale: written [https://en.wikipedia.org/wiki/Postpartum_depression] | badged: PDSS/Beck not named, relies on confirmed postpartum screening background, fixed typos
+ins-posttraumatic-changes-questionnaire: written [https://en.wikipedia.org/wiki/Positive_psychology, https://en.wikipedia.org/wiki/Posttraumatic_growth] | badged: specific questionnaire not named, relies on confirmed second-wave positive psychology/PTGI background
+ins-posttraumatic-cognitions-inventory: written [https://en.wikipedia.org/wiki/Cognitive_processing_therapy] | badged: PTCI/Foa not named, relies on confirmed CPT stuck-points/five-areas-of-damage background
+ins-posttraumatic-diagnostic-scale-for-dsm-5: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PDS-5/Foa not named, relies on confirmed DSM-5 PTSD instrument background
+ins-posttraumatic-diagnostic-scale-for-dsm-iv: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PDS/Foa not named, relies on confirmed DSM-IV-to-DSM-5 transition background
+ins-posttraumatic-growth-inventory: written [https://en.wikipedia.org/wiki/Posttraumatic_growth] | badged: confirmed, Tedeschi/Calhoun PTGI development/structure/domains directly named
+ins-posttraumatic-stress-diagnostic-scale: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PDS/Foa not named, relies on confirmed formal PTSD diagnostic instrument background
+ins-posttraumatic-stress-disorder-checklist: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PCL confirmed general role/item count noted inconsistent with PCL-5, fixed typos
+ins-posttraumatic-stress-disorder-symptom-scale: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PSS not named by exact title, relies on confirmed PSS-I-5 background
+ins-posttraumatic-stress-related-functioning-inventory: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: PRFI not named, relies on confirmed functional impairment criteria background
+ins-postural-sway-test: written [https://en.wikipedia.org/wiki/Hypnotic_susceptibility] | badged: confirmed, Stanford Scale Form A Item 1 directly named
+ins-potential-stressful-events-interview: written [https://en.wikipedia.org/wiki/Trauma_Symptom_Inventory] | badged: specific interview not named, relies on confirmed exposure-vs-effects trauma assessment background
+ins-power-test: written [https://en.wikipedia.org/wiki/Test_(assessment)] | badged: power/speed distinction not directly confirmed, relies on general testing timing background
+ins-practice-outcome-inventory: written [general knowledge, no dedicated source opened] | badged: no direct source found, reasoned from general social work outcome measurement background
+ins-practice-quality-mindfulness-questionnaire: written [https://en.wikipedia.org/wiki/Mindfulness-based_stress_reduction] | badged: ADHD-specific questionnaire not named, relies on confirmed MBSR weekly practice-quality measure background
+ins-pre-school-personality-quiz: written [https://en.wikipedia.org/wiki/16PF_Questionnaire] | badged: confirmed, PSPQ named directly as 16PF downward extension
+ins-pre-sleep-arousal-scale: written [https://en.wikipedia.org/wiki/Insomnia] | badged: PSAS/Nicassio not named, relies on confirmed hyperarousal model of insomnia background
+ins-prediction-of-suicide-scale: written [https://en.wikipedia.org/wiki/Suicide_risk_assessment] | badged: specific scale not named, relies on confirmed suicide risk prediction accuracy/critique background, fixed typos
+ins-pregnancy-testing: written [https://en.wikipedia.org/wiki/Postpartum_psychosis] | badged: pregnancy testing not directly mentioned, relies on confirmed medical rule-out workup background, fixed typos
+ins-prejudice-perception-assessment: written [https://en.wikipedia.org/wiki/Prejudice] | badged: specific assessment not named, relies on confirmed implicit vs perceived prejudice measurement background
+ins-preliminary-scales-for-icd-11-personality-disorder: written [https://en.wikipedia.org/wiki/ICD-11] | badged: specific scales not named, relies on confirmed ICD-11 dimensional personality disorder framework background
+LIST T0160 RESUMED by continuation agent (25/50 already done by prior agent, stale >56h). Continuing from ins-premarital-personal-and-relationship-inventory. Switched to instruments scope per coordinator instruction.
+ins-premarital-personal-and-relationship-inventory: written [prepare-enrich.com Scientific Foundation; Fowers & Olson 1986] | badged: developer-affiliated evidence predominant
+ins-premature-ejaculation-profile: written [PMC5001997 original validation; PMC11368441 content validity 2019] | badged: no independent validation located
+ins-premenstrual-symptoms-screening-tool: written [PubMed Iranian PSST validation; PubMed DSM-5 screening tool psychometrics] | badged: variable test-retest/DRSP agreement
+ins-premenstrual-tension-syndrome-rating-scale: written [Steiner Haskett Carroll 1980 original; Steiner et al 2011 revision proposal] | badged: scale noted outdated by own authors
+ins-premonitory-urge-for-tics-scale: written [PMC7501098 reliability review; PMC4823310 convergent validity] | badged: discriminant validity debated
+LIST T0160 PROGRESS (30/50 processed through ins-premonitory-urge-for-tics-scale). Continuing per coordinator instrument-scope instruction.
+ins-premorbid-adjustment-scale: written [McGill MAPPRO; PMC2632481 German validation] | badged: literature disagreement on psychometric strength
+ins-preoccupation-with-danger-index: written [CRC Press Huprich Rorschach PD volume] | badged: unverified, index itself not located
+ins-prepare: written [prepare-enrich.com; Perlego Wright handbook listing] | badged: unverified, handbook-PREPARE link not confirmed
+ins-preparing-for-therapy-worksheet: written [general CBT orientation worksheet background] | badged: unverified, exact worksheet not located
+ins-preschool-age-psychiatric-assessment: written [Duke PAPA test-retest study; PMC2853244] | badged: none (confirmed)
+LIST T0160 PROGRESS (35/50 processed through ins-preschool-age-psychiatric-assessment). Continuing per coordinator instrument-scope instruction.
+ins-preschool-and-early-childhood-functional-assessment-scale: written [MHS publisher; Buros/UNL marketplace review listing] | badged: unverified, thin independent evidence base
+ins-preschool-and-kindergarten-behavior-scales: written [EIU ERIC manual; Paideia Portuguese CFA study] | badged: none (confirmed)
+ins-preschool-behavior-questionnaire: written [Springer Behar & Stringfield 1974; typeset.io archive] | badged: Hyperactive/Distractible subscale validity not supported independently
+ins-preschool-language-scale: written [PMC9132022 Mokken study; C-Path COA At-a-Glance review] | badged: thin English-edition reliability documentation
+ins-preschool-personality-questionnaire: written [Wichita State SOAR 1976 boundary study; Wikipedia 16PF background] | badged: unverified, item content/coefficients not located
+LIST T0160 PROGRESS (40/50 processed through ins-preschool-personality-questionnaire). Continuing per coordinator instrument-scope instruction.
+ins-prescriber-medication-management-scale: written [Psychiatric Services MedMAP fidelity study; Springer 2020 antipsychotic fidelity scale] | badged: unverified, exact-name instrument not located
+ins-present-state-examination-pse: written [Cambridge Core PSE misuse article; Cambridge lay-interviewer reliability study] | badged: none (confirmed), superseded by SCAN
+ins-pride-scale-preschool-gifted: written [eMarefa Damascus standardization; ARID Yemeni standardization] | badged: none (confirmed), regional norm variation
+ins-primary-care-evaluation-of-mental-disorders: written [UCSF Whooley Spitzer 1994 JAMA; UWO PRIME-MD summary] | badged: none (confirmed), reliability weaker than validity
+ins-primary-care-posttraumatic-stress-disorder-screen: written [VA National Center for PTSD PC-PTSD-5; PMC10292741 diagnostic accuracy] | badged: none (confirmed)
+LIST T0160 PROGRESS (45/50 processed through ins-primary-care-posttraumatic-stress-disorder-screen). Continuing per coordinator instrument-scope instruction.
+ins-primary-care-ptsd-screen: written [VA original PC-PTSD DSM-IV doc; UW family medicine summary] | badged: none (confirmed), superseded by PC-PTSD-5
+ins-primary-communication-inventory: written [general communication-instrument background] | badged: unverified, exact instrument not located
+ins-prime-md: written [UCSF Whooley Spitzer 1994; UWO PRIME-MD summary] | badged: none (confirmed), duplicate entry of PRIME-MD cross-referenced
+ins-probable-experience-scale: written [Wikipedia attachment measures background] | badged: unverified, exact instrument not located
+ins-problem-and-pathological-gambling-measure: written [Taylor & Francis 2025 CFA study; PMC1797803] | badged: none (confirmed)
+LIST T0160 COMPLETE (50/50 ins- slugs). Verified via comm -23 against list file - zero missing slugs.

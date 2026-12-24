@@ -1,0 +1,50 @@
+tec-thought-awareness-technique: written [https://www.va.gov/WHOLEHEALTHLIBRARY/tools/working-with-our-thinking.asp] | badged: quality unverified (general stress-management exercises described; Arabic manifest source not examined)
+tec-thought-catching: written [https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts] | badged: quality confirmed (CBT technique corroborated), Arabic manifest source not examined
+tec-thought-chaining: written [https://eprints.soton.ac.uk/453569/] | badged: quality unverified (exact technique not confirmed; PBCT general framework described)
+tec-thought-challenging: written [https://Www.Wikipedia.org/wiki/Cognitive_restructuring] | badged: quality confirmed (cognitive restructuring corroborated), Arabic manifest source not examined
+tec-thought-change-record: written [https://www.guilford.com/add/forms/wright3-forms.pdf] | badged: quality confirmed (Wright's form corroborated bibliographically), exact layout not retrieved
+tec-thought-court: written [https://psychologytools.com/resource/court-trial-thought-challenging-record] | badged: quality confirmed (chapter/technique corroborated), full book text not retrieved
+tec-thought-diary: written [https://positivepsychology.com/thought-diary/] | badged: quality confirmed (thought record technique corroborated), Arabic manifest source not examined
+tec-thought-forecasting: written [https://beckinstitute.org/blog/using-the-mnemonic-three-cs-with-children-and-adolescents] | badged: quality unverified (exact term not located; related Three Cs/prediction testing described)
+tec-thought-journaling: written [https://positivepsychology.com/benefits-of-journaling/] | badged: quality confirmed (journaling technique corroborated), manifest source code unresolvable
+tec-thought-register: written [https://www.pesi.com/item/107178/] | badged: quality unverified (exact worksheet name not confirmed; related sample worksheet described)
+tec-thought-sampling: written [https://www.hurlburt.faculty.unlv.edu/hurlburt-heavey-2015.pdf] | badged: quality confirmed (general methodology corroborated), Pollio/Henley/Thompson connection not confirmed
+tec-thought-stopping: written [https://en.wikipedia.org/wiki/Thought_stopping] | badged: quality confirmed (Wolpe technique/criticism corroborated), manifest source not examined
+tec-thoughts-and-your-mood: written [https://i4health.paloaltou.edu/downloads/BRIGHT-member-thoughts.pdf] | badged: quality confirmed (guidebook corroborated), full internal content not retrieved
+tec-thoughts-as-clouds: written [https://www.mindful.org/visualize-thoughts-as-clouds-in-the-sky-12-minute-meditation/] | badged: quality confirmed (ACT defusion exercise corroborated), manifest source not examined
+tec-thoughts-on-cards-exercise: written [https://pressbooks.library.torontomu.ca/strengthinunity/wp-content/uploads/sites/389/2023/10/ACT-cards.pdf] | badged: quality unverified (exact exercise not confirmed; related ACT card-based defusion described)
+tec-three-cornered-therapy: written [https://scienceinsights.org/what-is-the-triangle-of-conflict-in-psychology/] | badged: quality unverified (exact term not located; related triangle-of-conflict/three-persons models described)
+tec-three-good-things: written [https://ggia.berkeley.edu/practice/three-good-things] | badged: quality confirmed (Seligman exercise corroborated), manifest source not examined
+tec-three-good-things-exercise: written [https://ggia.berkeley.edu/practice/three-good-things] | badged: quality confirmed (same underlying technique corroborated), Hodges-specific framing not examined
+tec-three-good-things-practice: written [https://ggia.berkeley.edu/practice/three-good-things] | badged: quality confirmed (same underlying technique corroborated), manifest source unidentifiable
+tec-three-key-issues-evaluation: written [https://www.cipd.org/en/about/news/the-3-things-missing-from-most-LD-strategies/] | badged: quality unverified (exact term/source not located; related L&D evaluation concepts described)
+tec-three-keys-program: written [no confirmed source located] | badged: quality unverified (program/source could not be identified or located)
+tec-three-pictures-technique: written [https://www.sfio.org/interaction/2011-1/interview-luc-isebaert/] | badged: quality unverified (exact technique not located; Bruges Model background described)
+tec-three-pillow-exercise: written [https://www.netce.com/course/content/movement-and-dance-in-psychotherapy/78250/2781] | badged: quality unverified (exact exercise not located; related movement therapy field described)
+tec-three-questions-for-a-good-life: written [https://www.routledge.com/products/9781315559414] | badged: quality unverified (indirect secondhand reference only; direct confirmation not found)
+tec-three-r-s: written [https://pressbooks.pub/responsiverelationships/chapter/care_rapport] | badged: quality unverified (exact term not located; related microskills described)
+tec-three-reasonable-choices-technique: written [https://www.fastcompany.com/91471361/decisions-rule-of-3-framework] | badged: quality unverified (exact term/source not located; related rule-of-three concept described)
+tec-three-second-rule: written [https://guardyoureyes.com/articles/tips-suggestions/item/the-three-second-rule] | badged: quality confirmed (technique corroborated), Arabic source not examined
+tec-three-stage-alliance-supervision: written [https://core.ac.uk/works/4586567] | badged: quality confirmed (TSAS model corroborated), full procedural manual not retrieved
+tec-threshold-traits-analysis: written [https://scite.ai/reports/an-empirical-test-of-a-65Z82M] | badged: quality confirmed (TTA method corroborated), original 1981 article not retrieved directly
+tec-thrombolytic-therapy: written [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6060771/] | badged: quality confirmed (psychiatric effects corroborated), manifest source not examined
+tec-thurstone-paired-comparison-method: written [https://brocku.ca/MeadProject/Thurstone/Thurstone_1927f.html] | badged: quality confirmed (method corroborated via primary source), Arabic source not examined
+tec-thurstone-scaling: written [https://en.wikipedia.org/wiki/Law_of_comparative_judgment] | badged: quality confirmed (method corroborated), manifest source not examined
+tec-thymoleptics: written [https://blogs.bmj.com/bmj/2019/09/27/jeffrey-aronson-when-i-use-a-word-thymoleptic-thymopathies] | badged: quality confirmed (term etymology/usage corroborated), manifest source not examined
+tec-thyroid-hormone-augmentation: written [https://www.psychiatrist.com/pcc/triiodothyronine-augmentation-treatment-resistant-depression] | badged: quality confirmed (technique corroborated), manifest source not examined
+tec-thyroid-supplementation-for-bipolar-depression: written [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9688441/] | badged: quality confirmed (technique corroborated), Arabic source not examined
+tec-tiagabine: written [https://en.wikipedia.org/wiki/Tiagabine] | badged: quality confirmed (drug/psychiatric use corroborated), manifest source not examined
+tec-tianeptine: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC4119213] | badged: quality confirmed (mechanism corroborated), manifest source not examined
+tec-tibolone: written [https://research.monash.edu/en/publications/tibolone-improves-depression-in-women-through-the-menopause-trans/] | badged: quality confirmed (mood effects corroborated), manifest source not examined
+tec-tic-toc-technique: written [https://www.healthline.com/health/mental-health/self-talk-exercises] | badged: quality unverified (exact technique not located; related Triple Column Technique described)
+tec-tiefenpsychologisch-fundierte-psychotherapie: written [https://gesund.bund.de/en/psychotherapy] | badged: quality confirmed (method corroborated), Kernberg-specific framing not examined
+tec-time-and-motion-studies: written [https://en.wikipedia.org/wiki/Time_study] | badged: quality confirmed (technique/history corroborated), manifest source not examined
+tec-time-awareness: written [https://www.carepatron.com/guides/cbt-for-procrastination/] | badged: quality unverified (exact exercise not located; related time-awareness CBT interventions described)
+tec-time-for-a-better-marriage: written [https://www.schweitzer-online.de/en/buch/Carlson/Time-for-Better-Marriage/9781886230460/A16516163/] | badged: quality confirmed (book/content corroborated), authorship discrepancy noted (Slavik not confirmed as co-author)
+tec-time-lag-design: written [https://sk.sagepub.com/ency/edvol/embed/researchdesign/chpt/timelag-study] | badged: quality confirmed (method corroborated), manifest source not examined
+tec-time-limited-adolescent-psychodynamic-psychotherapy: written [https://bpc.org.uk/professionals/kite-mark-therapist/time_limited_adolescent_psychodynamic_psychotherapy] | badged: quality confirmed (TAPP model corroborated), independent outcome evidence not located
+tec-time-limited-day-treatment: written [https://ps.psychiatryonline.org/doi/10.1176/ps.31.12.841] | badged: quality confirmed (format corroborated), manifest source not examined
+tec-time-limited-intercommunication: written [https://www.counselling-directory.org.uk/articles/five-minute-conversations-learning-to-talk-efficiently] | badged: quality unverified (exact term not located; related structured communication exercise described)
+tec-time-limited-therapy: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC6625551] | badged: quality confirmed (concept corroborated), manifest source not examined
+tec-time-out: written [https://www.kqed.org/mindshift/61399/what-parenting-research-really-says-about-timeouts-and-how-to-use-them] | badged: quality confirmed (technique corroborated), manifest source not examined
+tec-time-out-from-positive-reinforcement: written [https://en.wikipedia.org/wiki/Time-out_(parenting)] | badged: quality confirmed (definition corroborated), BACB official glossary not located

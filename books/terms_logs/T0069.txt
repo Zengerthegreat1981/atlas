@@ -1,0 +1,50 @@
+dis-dementia-paralytica: written [MedlinePlus; Merriam-Webster; UF Health via WebSearch] | badged: none (confirmed)
+dis-dementia-pugilistica: written [Merriam-Webster; Boxing Wiki Fandom; PMC4288217 via WebSearch] | badged: none (confirmed)
+dis-dementia-with-lewy-bodies: written [PsychDB; Wikipedia; Walker et al. 2017 Neurology via WebSearch] | badged: none (confirmed)
+dis-demonomania: written [Merriam-Webster Medical Dictionary; Cambridge Core BJP; Encyclopedia.pub via WebSearch] | badged: unverified
+dis-demophobia: written [LifeStance Health; Wikipedia ochlophobia; DoveMed via WebSearch; term scope disputed] | badged: unverified
+dis-dendrophobia: written [Cleveland Clinic; Wiktionary; Medicover Hospitals via WebSearch] | badged: none (confirmed)
+dis-dental-phobia: written [PubMed 19320722; PubMed 21174906; PMC5586885 via WebSearch] | badged: none (confirmed)
+dis-dentophobia: written [Cleveland Clinic; NCBI MedGen 1790464; PMC3937873 via WebSearch] | badged: none (confirmed)
+dis-dependent-victimized-personality: written [MedlinePlus UF Health; Wikipedia dependency; Mount Sinai via WebSearch; term itself unconfirmed] | badged: unverified
+dis-depletion-depression: written [Wikipedia Sidney Blatt; AJP 162.7.1400; Yale Medicine Magazine via WebSearch; term link to Blatt unconfirmed] | badged: unverified
+dis-depression-after-delivery: written [NCBI NBK554546 StatPearls; Postpartum Support International; AJP Focus via WebSearch] | badged: none (confirmed)
+dis-depression-spectrum-disease: written [Cambridge Core BJP; Thieme Connect Pharmacopsychiatry 1982; University of Iowa via WebSearch; full original papers not retrieved] | badged: unverified
+dis-depressive-disorder-with-mixed-features: written [Journal of Clinical Psychiatry 2018; Cambridge Core CNS Spectrums; Journal of Clinical Psychiatry 2026 via WebSearch] | badged: none (confirmed)
+dis-depressive-disorders: written [MSD Manuals; Healthline; UMass Open Books via WebSearch] | badged: none (confirmed)
+dis-depressive-masochistic-personality: written [Wikipedia self-defeating personality disorder; Psychology Today; ExploringYourMind via WebSearch] | badged: unverified
+dis-depressive-mixed-state: written [Koukopoulos validation study; Cambridge Core BJP; PMC8773514 via WebSearch] | badged: none (confirmed)
+dis-depressive-neurosis: written [Wikipedia history of depression; Wikipedia neurosis; PMC3181879 via WebSearch] | badged: none (confirmed)
+dis-depressive-pseudodementia: written [Wikipedia pseudodementia; Psychiatric Times; PMC10452733 via WebSearch] | badged: none (confirmed)
+dis-depressive-psychopathy: written [Wikipedia Kurt Schneider; Cambridge Core BJP; Wikipedia history of psychopathy via WebSearch; depressive type traits not retrieved] | badged: unverified
+dis-depressive-reaction: written [NCBI NBK52208; PMC3181879; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-dermatological-disorders: written [PubMed 29087669; PMC5404497; CCID doi 10.2147/CCID.S111041 via WebSearch] | badged: none (confirmed)
+dis-dermatopathophobia: written [DocCheck Flexikon; Altmeyers Encyclopedia; Cleveland Clinic nosophobia via WebSearch] | badged: unverified
+dis-dermatophobia: written [Cleveland Clinic nosophobia; Psicologia y Mente; Cleveland Clinic phobias via WebSearch; dedicated page not found] | badged: unverified
+dis-desnos: written [EUAA IPSN; VA National Center for PTSD via WebSearch] | badged: none (confirmed)
+dis-deuteranopia: written [NEI; Healthline; NeuroLaunch via WebSearch; psychological impact framing not peer-reviewed] | badged: unverified
+dis-developmental-amnesia: written [PMC6086936; PMC240744; Vargha-Khadem background via WebSearch] | badged: none (confirmed)
+dis-developmental-articulation-disorder: written [Hoffman & Daniloff 1990; ASHA; PMC6633906 via WebSearch; DSM-III exact wording not found] | badged: unverified
+dis-developmental-delay: written [Cleveland Clinic; Oxford Health NHS; Hamad Medical Corporation via WebSearch] | badged: none (confirmed)
+dis-developmental-language-disorder: written [University of Gothenburg; Wikipedia; RCSLT via WebSearch] | badged: none (confirmed)
+dis-developmental-learning-disabilities: written [APA Specific Learning Disorder; APA DSM-5 fact sheet; Baylor Open Books via WebSearch] | badged: none (confirmed)
+dis-developmental-learning-disorder: written [APA Specific Learning Disorder; APA DSM-5 fact sheet; Lumen Learning via WebSearch] | badged: none (confirmed)
+dis-developmental-stuttering: written [Cleveland Clinic; PMC1885473; APA Monitor 2014 via WebSearch] | badged: none (confirmed)
+dis-developmental-trauma-disorder: written [Van der Kolk 2005 Psychiatric Annals; APA Monitor 2007; Trauma Research Foundation via WebSearch] | badged: none (confirmed)
+dis-developmentally-acquired-sociopathy: written [Psychology Today; Wikipedia history of psychopathy; Altru Health System via WebSearch; term itself unconfirmed] | badged: unverified
+dis-dextrophobia: written [Time archive; LeftyFretz; Bored Panda via WebSearch; term not formally recognized] | badged: unverified
+dis-diabetes-mellitus: written [PMC3672403; PMC6516618; PMC7218550 via WebSearch] | badged: none (confirmed)
+dis-diabetic-neuropathic-pain: written [PMC7871534; PMC9293147; Frontiers in Psychiatry 2026 via WebSearch] | badged: none (confirmed)
+dis-diabetophobia: written [Diabetes UK; NIDDK; PMC9304823 via WebSearch; informal term] | badged: unverified
+dis-dialysis-dementia: written [NCBI MedGen 65124; PMC8674209; Wikipedia aluminium toxicity via WebSearch] | badged: none (confirmed)
+dis-dialysis-encephalopathy: written [NCBI MedGen 65124; PMC8674209; PMC5102165 via WebSearch] | badged: none (confirmed)
+dis-didaskaleinophobia: written [Cleveland Clinic; Wiktionary; Gulf News via WebSearch] | badged: none (confirmed)
+dis-diencephalic-amnesia: written [PMC5504269; PMC4462591; Lancaster University glossary via WebSearch] | badged: none (confirmed)
+dis-dietary-neophobia: written [PMC9002550; PMC11720204; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-diffuse-axonal-injury: written [Springer reference; PMC9905128; NCBI Bookshelf NBK326722 via WebSearch; psychiatric effects detail limited] | badged: unverified
+dis-digital-anxiety: written [Psychology Today; PMC10498141; EBSCO via WebSearch; no single clinical definition] | badged: unverified
+dis-digital-depression: written [HowStuffWorks; Child Mind Institute; World Economic Forum via WebSearch; no formal clinical definition] | badged: unverified
+dis-dikephobia: written [Wiktionary invented phobias appendix; phobialibrary unsourced page; ojohaven phobia list via WebSearch; coined term] | badged: unverified
+dis-dinophobia: written [Phobia Dictionary SlideShare; Wiktionary invented phobias; ojohaven via WebSearch; inconsistent definitions] | badged: unverified
+dis-dionysian-alcoholism: written [PMC6876530; ojp.gov; DocCheck Flexikon via WebSearch; term not directly mapped to Jellinek] | badged: unverified
+dis-diplopiaphobia: written [phobialibrary unsourced page; Cleveland Clinic; Harvard Health via WebSearch; exact term not located, closest match diplophobia] | badged: unverified

@@ -1,0 +1,50 @@
+ins-personality-organization-diagnostic-form-podf: written [Diguer Normandin PODF original development; Gamache PODF-II improvement; UQAC PODF scoring manual via WebSearch] | badged: unverified
+ins-personality-related-position-requirement-form: written [Raymark Schmit Guion 1997 PPRF original development; Highhouse 2016 PPRF validity study; Minjina 2017 Romanian PPRF adaptation via WebSearch] | badged: unverified
+ins-personality-research-form: written [Jackson PRF manual SIGMA Assessment Systems; Helmes Jackson 1977 PRF factor structure; Canadian PRF English/French comparability study via WebSearch] | badged: none (confirmed)
+ins-personality-structure-questionnaire-psq: written [2001 original PSQ CAT publication; White Rose 2016 Italian PSQ validation study via WebSearch] | badged: none (confirmed)
+ins-personality-tests: written [generic category entry, encyclopedia source, no single instrument confirmed via WebSearch] | badged: unverified
+ins-personalized-advantage-index: written [DeRubeis 2014 PAI original development; Huibers Cohen DeRubeis 2015 PAI replication; 2024 PAI systematic review via WebSearch] | badged: unverified
+ins-pet-attachment-questionnaire: written [Zilcha-Mano Mikulincer Shaver 2011 original PAQ development; Sahin Kahya 2018 Turkish PAQ validation; PMC5486344 dog attachment review via WebSearch] | badged: none (confirmed)
+ins-peters-delusion-inventory: written [Peters Joseph Garety 1999 original PDI development; Hosseini 2023 BMC Psychology Persian PDI-40 validation; PDI-21 factor structure reliability study via WebSearch] | badged: none (confirmed)
+ins-philadelphia-mindfulness-scale: written [Cardaciotto 2008 Assessment original PHLMS development; Morgan Cardaciotto 2020 meditators study via WebSearch] | badged: none (confirmed)
+ins-phillips-rating-scale-of-premorbid-adjustment-in-schizophrenia: written [Phillips 1953 original scale; prospective predictive validity study; German PAS reliability study for context via WebSearch] | badged: unverified
+ins-physical-anhedonia-scale: written [Chapman Chapman Raulin 1976 Wisconsin Schizotypy Scales original development; New York High Risk Project predictive validity; BMC Psychiatry 2020 generalizability study via WebSearch] | badged: none (confirmed)
+ins-physical-self-description-questionnaire: written [Marsh 1994 original PSDQ development; Marsh Martin Jackson 2010 PSDQ-S short form; 2025 Chinese PSDQ revision via WebSearch] | badged: none (confirmed)
+ins-physical-abilities-analysis: written [Cook Cripps 2005 Psychological Assessment in the Workplace source citation; no standalone instrument confirmed via WebSearch] | badged: unverified
+ins-physical-symptom-inventory: written [Spector Jex 1998 Journal of Occupational Health Psychology original PSI development; arabpsychology.com secondary summary via WebSearch] | badged: unverified
+ins-physiological-indicators-of-anxiety-scale: written [Child and Adolescent Psychopathology source citation; physiological correlates of anxiety meta-analysis; PH-C context via WebSearch] | badged: unverified
+ins-pictorial-intelligence-test: written [Misrata University Journal of Faculty of Arts standardization study (n=702); recent 336-student psychometric study via WebSearch] | badged: none (confirmed)
+ins-pictorial-language-ability-test: written [El-Ashoul Developmental Psychology source citation; 2025 Pictorial Arabic Linguistic Delay Test context; Yemeni linguistic intelligence test context via WebSearch] | badged: unverified
+ins-pictorial-relatedness-test: written [Perceptual and Intuitive Speed source citation; related Arabic pictorial cognitive test context via WebSearch] | badged: unverified
+ins-pictorial-scale-of-perceived-competence-and-acceptance-for-young-children: written [Harter Pike 1984 original development; Heritage 2020 Rasch analysis; Persian adaptation study via WebSearch] | badged: none (confirmed)
+ins-pictorial-similarities-test: written [Perceptual and Intuitive Speed source citation; University of Ottawa thesis; 1979 Pictorial Test of Intelligence factor study via WebSearch] | badged: unverified
+ins-picture-anomalies-test: written [Hebb Morton 1937 McGill Picture Anomaly Test original development; Wikipedia secondary summary via WebSearch] | badged: unverified
+ins-picture-arrangement-test: written [WAIS-III WISC-III Wechsler technical manuals; 1965 short-form study; Wikipedia picture arrangement test summary via WebSearch] | badged: unverified
+ins-picture-frustration-test: written [Rosenzweig original P-F Study; 1976 reliability review; 2022 PFS-AV Dutch forensic validity study via WebSearch] | badged: unverified
+ins-picture-interpretation-test: written [APA Dictionary of Clinical Psychology generic category citation; no standalone instrument confirmed via WebSearch] | badged: unverified
+ins-picture-story-exercise: written [Schultheiss Pang 2007 meta-analysis; Schultheiss Schultheiss 2014; Ramsay Pang Schultheiss 2013 picture set study via WebSearch] | badged: none (confirmed)
+ins-picture-world-test: written [APA Dictionary of Clinical Psychology citation; secondary reference site description via WebSearch] | badged: unverified
+ins-piers-harris-children-s-self-concept-scale: written [Piers Herzberg 2002 PH2 manual; Columbia Psychosocial Measures sheet; 2018 factor structure study; Marshall University split-half thesis via WebSearch] | badged: none (confirmed)
+ins-pinther-paterson-test: written [Pintner Paterson 1917 original Performance Scale; Pintner Reamer comparison study via WebSearch] | badged: unverified
+ins-pittsburgh-sleep-quality-index: written [Buysse 1989 original PSQI development; Rehabilitation Measures Database; 2025 Occupational Medicine brief review via WebSearch] | badged: none (confirmed)
+ins-planned-activity-check: written [Doke Risley 1972 original PLACHECK development; dissertation psychometric evaluation; JABA momentary time sampling study via WebSearch] | badged: unverified
+ins-pleasant-activities-record: written [CBT textbook source citation; Pleasant Events Schedule context via WebSearch] | badged: unverified
+ins-pleasant-events-list: written [DBT skills training source citation; Pleasant Events Schedule context via WebSearch] | badged: unverified
+ins-pleasant-events-schedule: written [MacPhillamy Lewinsohn 1982 original development; Persian PCPE adaptation study via WebSearch] | badged: none (confirmed)
+ins-pleasure-and-mastery-rating-scale: written [CBT worksheet package Kocani source citation; no standalone instrument confirmed via WebSearch] | badged: unverified
+ins-pleasure-predicting-sheet: written [Burns Feeling Good source citation; no standalone psychometric validation confirmed via WebSearch] | badged: unverified
+ins-pma-test: written [Thurstone 1938 original PMA manual; Goodman factorial study; 1988 Iowa dissertation; 1952 superior children study via WebSearch] | badged: unverified
+ins-polysomnography: written [gold-standard sleep assessment reviews; interrater reliability kappa=0.82 study via WebSearch] | badged: unverified
+ins-poor-health: written [MMPI-2 Health Concerns HEA content scale training materials; Hoelzle Meyer factor structure study via WebSearch] | badged: unverified
+ins-pornography-addiction-identification-test: written [CYPAT, YPAST, PPCS related instrument context via WebSearch] | badged: unverified
+ins-porteus-maze-test: written [Porteus original development; Krikorian Bartok 1998 review via WebSearch] | badged: unverified
+ins-portland-digit-recognition-test: written [Binder Willis 1991 original PDRT development; Bianchini 2001; Greve Bianchini 2006; Greve 2009 via WebSearch] | badged: unverified
+ins-portrait-values-questionnaire: written [Schwartz original PVQ theory; 2021 PVQ-RR cross-cultural study; 2012 discriminant validity study; 2007 German validation via WebSearch] | badged: none (confirmed)
+ins-position-analysis-questionnaire: written [McCormick Jeanneret Mecham 1969 original PAQ Purdue development; Dierdorff Wilson 2003 meta-analysis via WebSearch] | badged: unverified
+ins-position-classification-inventory: written [Gottfredson Holland original PCI development; 2003 Spanish validation study via WebSearch] | badged: unverified
+ins-positive-affect-and-negative-affect-scales: written [Watson Clark Tellegen 1988 original PANAS development; established background knowledge] | badged: none (confirmed)
+ins-positive-alcohol-metacognitions-scale: written [Spada Wells 2008 original PAMS development; Gierski 2015 French validation; Khosravani 2019 Persian validation via WebSearch] | badged: none (confirmed)
+ins-positive-and-negative-affect-schedule-expanded-form: written [Watson Clark 1994 PANAS-X manual; 2023 multilevel reliability study; Lithuanian adaptation study via WebSearch] | badged: none (confirmed)
+ins-positive-and-negative-expectancy-questionnaire: written [2001 Personality and Individual Differences original PANEQ development via WebSearch] | badged: none (confirmed)
+ins-positive-beliefs-about-rumination-scale: written [Papageorgiou Wells 2001 original PBRS development; Portuguese Turkish Chinese adaptation studies via WebSearch] | badged: none (confirmed)
+ins-positive-malingering-scale: written [Cofer Chance Judson 1949 original Mp scale; Rogers 2003 meta-analysis; Ingram 2016 MMPI-2-RF meta-analysis via WebSearch] | badged: unverified

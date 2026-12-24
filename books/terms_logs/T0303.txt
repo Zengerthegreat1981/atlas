@@ -1,0 +1,50 @@
+tec-triadic-questions: done - unverified, Milan systemic circular questioning
+tec-triadic-supervision: done - confirmed, two-supervisee CACREP format
+tec-trial-based-cognitive-therapy: done - confirmed, de Oliveira TBCT/TBTR
+tec-trial-therapy: done - confirmed, ISTDP Davanloo/Malan trial interview
+tec-triazolam: done - confirmed, benzodiazepine for insomnia
+tec-trifluoperazine: done - confirmed, high-potency typical antipsychotic
+tec-trihexyphenidyl: done - confirmed, anticholinergic for EPS
+tec-tricyclic-antidepressants: done - confirmed
+tec-triiodothyronine: done - confirmed, T3 antidepressant augmentation
+tec-trimethoxyamphetamine: done - unverified, APA dictionary entry not located
+tec-trimipramine: done - confirmed, atypical TCA, REM sleep effects
+tec-triple-chronotherapy: done - confirmed, bipolar depression adjunct
+tec-triple-column-technique: done - unverified, Belmont attribution not confirmed
+tec-triple-p-positive-parenting-program: done - confirmed
+tec-triptorelin: done - confirmed, GnRH agonist anti-libidinal use
+tec-trofinetide: done - confirmed, Daybue, Rett syndrome FDA approval 2023
+tec-tropisetron: done - unverified, mostly patent-level evidence
+tec-troriluzole: done - confirmed, OCD adjunctive glutamatergic trials
+tec-true-score-item-response-theory-equating: done - unverified, McDonald attribution not confirmed
+tec-true-strength-protocol: done - unverified, named protocol not located
+tec-truisms-hypnosis: done - unverified, Nongard source not directly examined
+tec-trust-based-emotion-focused-psychotherapy: done - unverified, named protocol not located
+tec-trying-vs-doing-exercise: done - unverified, inferred from ACT theory
+tec-tryptophan: done - confirmed, serotonin precursor / depletion paradigm
+tec-tug-of-war-exercise: done - confirmed, ACT creative hopelessness
+tec-tug-of-war-with-a-monster-metaphor: done - confirmed, ACT metaphor
+tec-tummo: done - unverified, no clinical trial evidence located
+tec-twelve-step-facilitation-tsf: done - confirmed, Project MATCH
+tec-twenty-four-hour-commitment: done - unverified, named technique not confirmed
+tec-twenty-four-hour-therapy: done - unverified, Landy model, ethical concerns noted
+tec-twilight-sleep: done - confirmed, historical obstetric practice
+tec-two-chair-enactment: done - confirmed, EFT gestalt-derived technique
+tec-two-chair-work: done - confirmed, EFT gestalt chair work
+tec-two-column-technique: done - unverified, general CBT column record inferred
+tec-two-games-metaphor: done - unverified, named metaphor not located
+tec-two-handed-interweave-technique: done - unverified, general IFS-EMDR interweave inferred
+tec-two-mountains-of-life-metaphor: done - confirmed, Twohig ACT for OCD origin
+tec-two-story-technique: done - unverified, named technique not located
+tec-typical-day-interview: done - unverified, structural family assessment inferred
+tec-tyramine: done - confirmed, MAOI dietary interaction
+tec-u-turn-intervention: done - unverified, MRI brief therapy inferred
+tec-ucla-trauma-and-grief-component-therapy: done - confirmed, TGCTA NCTSN
+tec-ultrabrief-pulse-ect: done - confirmed, mixed efficacy evidence
+tec-ultrashort-term-psychotherapy: done - unverified, VBDT analog used
+tec-ultrasound-capsulotomy: done - confirmed, MRgFUS investigational
+tec-unbalancing: done - confirmed, Minuchin structural family therapy
+tec-unblending: done - confirmed, IFS core concept
+tec-unburdening: done - confirmed, IFS core concept
+tec-unburdening-ritual: done - confirmed, IFS core concept
+tec-trigger-identification: done - confirmed, CBT relapse prevention

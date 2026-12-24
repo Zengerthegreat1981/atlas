@@ -1,0 +1,63 @@
+LIST T0719 CLAIMED. Starting processing (0/50). Self-advanced from completed T0718 per coordinator instruction.
+thk-shitij-kapur: confirmed, aberrant salience hypothesis of psychosis.
+thk-shlomo-breznitz: confirmed, Israeli stress psychology pioneer.
+thk-shyam-jalota: unverified, Indian intelligence test developer.
+thk-sibylle-escalona: confirmed, infant individuality researcher.
+thk-sidney-blatt: confirmed, two configurations depression model.
+LIST T0719 PROGRESS (5/50 processed through thk-sidney-blatt). Continuing per coordinator instruction.
+thk-sidney-rosen: confirmed, My Voice Will Go With You editor.
+thk-sigbert-ganser: confirmed, Ganser syndrome identifier.
+thk-sigmund-friedlander: unverified, likely duplicate of Salamo Friedlaender.
+thk-sigmund-koch: confirmed, Psychology A Study of a Science editor.
+thk-silvan-tomkins: confirmed, affect theory founder.
+LIST T0719 PROGRESS (10/50 processed through thk-silvan-tomkins). Continuing per coordinator instruction.
+thk-silvano-arieti: confirmed, Interpretation of Schizophrenia, National Book Award.
+thk-simon-baron-cohen: confirmed, theory of mind, mindblindness.
+thk-simon-budman: unverified, brief therapy, limited biographical data.
+thk-simon-levay: confirmed, 1991 brain/sexual orientation study.
+thk-simona-calugi: confirmed, CBT-E for adolescents co-developer.
+LIST T0719 PROGRESS (15/50 processed through thk-simona-calugi). Continuing per coordinator instruction.
+thk-siri-gullestad: confirmed, Norwegian psychoanalyst, Sigourney Award 2019.
+thk-smith-ely-jelliffe: confirmed, Psychoanalytic Review co-founder.
+thk-sol-garfield: confirmed, common factors psychotherapy researcher.
+thk-sona-dimidjian: confirmed, behavioral activation for depression researcher.
+thk-sonia-nevis: confirmed, Gestalt Institute of Cleveland co-founder.
+LIST T0719 PROGRESS (20/50 processed through thk-sonia-nevis). Continuing per coordinator instruction.
+thk-sophie-freud: confirmed, social work professor, grandfather critic.
+thk-sophie-lazarus: confirmed, MBCT program director Ohio State.
+thk-sophie-morgenstern: confirmed, French child psychoanalysis pioneer.
+thk-stan-roscoe: unverified, aviation human factors psychologist.
+thk-stanislas-dehaene: confirmed, number sense and VWFA researcher.
+LIST T0719 PROGRESS (25/50 processed through thk-stanislas-dehaene). Continuing per coordinator instruction.
+thk-stanley-olinick: unverified, psychoanalyst, limited biographical data.
+thk-stanley-porteus: confirmed, Porteus Maze Test; gap on racial theory controversy.
+thk-stanley-rachman: confirmed, OCD exposure response prevention pioneer.
+thk-stanley-schachter: confirmed, two-factor theory of emotion.
+thk-stanley-stevens: confirmed, power law, measurement scales.
+LIST T0719 PROGRESS (30/50 processed through thk-stanley-stevens). Continuing per coordinator instruction.
+thk-stanley-strong: unverified, counseling interpersonal influence theorist.
+thk-stanley-sue: confirmed, Asian American mental health research founder.
+thk-stanton-peele: confirmed, addiction theory critic, Love and Addiction.
+thk-stanton-samenow: confirmed, Criminal Personality co-author; gap on controversy.
+thk-starke-r-hathaway: confirmed, MMPI co-creator.
+LIST T0719 PROGRESS (35/50 processed through thk-starke-r-hathaway). Continuing per coordinator instruction.
+thk-stavros-mentzos: confirmed, German psychodynamic psychiatry textbook author.
+thk-stefan-hofmann: unverified, CBT social anxiety researcher, limited biographical data.
+thk-stefanie-stahl: confirmed, inner child bestselling author.
+thk-stefano-bolognini: confirmed, first Italian IPA president.
+thk-stein-braten: confirmed, altercentric participation theorist; gap on nativism debate.
+LIST T0719 PROGRESS (40/50 processed through thk-stein-braten). Continuing per coordinator instruction.
+thk-stella-chess: confirmed, New York Longitudinal Study, goodness of fit.
+thk-stephen-finn: confirmed, Therapeutic Assessment creator.
+thk-stephen-frosh: confirmed, psychosocial studies founder, Birkbeck.
+thk-stephen-gilligan: confirmed, Self-Relations Psychotherapy creator.
+thk-stephen-grossberg: confirmed, Adaptive Resonance Theory creator.
+LIST T0719 PROGRESS (45/50 processed through thk-stephen-grossberg). Continuing per coordinator instruction.
+thk-stephen-hart: confirmed, HCR-20 and CAPP co-developer.
+thk-stephen-hinshaw: confirmed, ADHD researcher, stigma scholar.
+thk-stephen-k-levine: confirmed, expressive arts therapy poiesis theorist.
+thk-stephen-kaplan: confirmed, Attention Restoration Theory co-creator.
+thk-stephen-karpman: confirmed, Drama Triangle creator.
+CORRECTION: thk-siri-gullestad, thk-smith-ely-jelliffe, thk-sol-garfield, thk-sona-dimidjian, thk-sonia-nevis were researched earlier but not written at that time; files now written and verified present.
+LIST T0719 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

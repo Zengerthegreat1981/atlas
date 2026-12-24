@@ -1,0 +1,50 @@
+ins-competency-screening-test: written [WebSearch summary] | McGarry CST confirmed, limitations/malingering vulnerability noted | badged: confirmed
+ins-competitive-state-anxiety-inventory: written [WebSearch summary] | Martens CSAI-2 confirmed, factor-structure debate noted | badged: confirmed
+ins-complete-blood-count-cbc: written [WebSearch - clinical use context, not a psychometric instrument] | badged: unverified
+ins-completion-test: written [WebSearch - generic category term, no single instrument confirmed] | badged: unverified
+ins-compliance-probability-checklist: written [WebSearch - no psychometric data, procedure description only] | badged: unverified
+ins-components-of-attitudes-toward-homosexuality: written [WebSearch - no exact match, related tripartite measures found] | badged: unverified
+ins-composite-international-diagnostic-interview-cidi: written [WebSearch summary] | WHO CIDI confirmed, anxiety-module validity gap noted | badged: confirmed
+ins-comprehensive-assessment-of-at-risk-mental-states: written [WebSearch summary] | Yung CAARMS confirmed, prognostic accuracy caveat noted | badged: confirmed
+ins-comprehensive-assessment-of-symptoms-and-history: written [WebSearch summary] | Andreasen CASH confirmed, self-report underestimation caveat noted | badged: confirmed
+ins-comprehensive-assessment-of-traits-relevant-to-personality-d: written [WebSearch summary] | CAT-PD confirmed, domain-level structure gap noted | badged: confirmed
+ins-comprehensive-effects-of-alcohol-scale: written [WebSearch summary] | Fromme CEOA confirmed, cross-linked to B-CEOA | badged: confirmed
+ins-comprehensive-effects-of-alcohol-scale-brief: written [WebSearch summary] | Ham B-CEOA confirmed, cross-linked to CEOA | badged: confirmed
+ins-comprehensive-executive-function-inventory: written [WebSearch summary] | Naglieri/Goldstein CEFI confirmed, publisher-sourced data noted | badged: confirmed
+ins-comprehensive-metabolic-panel-cmp: written [WebSearch - clinical use context, not a psychometric instrument] | badged: unverified
+ins-comprehensive-psychopathological-rating-scale: written [WebSearch summary] | Asberg CPRS confirmed, MADRS legacy noted | badged: confirmed
+ins-comprehensive-quality-of-life-scale: written [WebSearch summary] | Cummins ComQol confirmed via search | badged: confirmed
+ins-comprehensive-sleep-disorders-questionnaire: written [WebSearch - no exact match, possibly related clinical trial found] | badged: unverified
+ins-comprehensive-test-of-nonverbal-intelligence: written [WebSearch summary] | CTONI-2 confirmed, original-edition validity concern noted | badged: confirmed
+ins-compulsive-activity-checklist: written [WebSearch summary] | Marks/Steketee CAC confirmed, item-total correlation gap noted | badged: confirmed
+ins-compulsive-internet-use-scale: written [WebSearch summary] | Meerkerk CIUS confirmed well via search | badged: confirmed
+ins-compulsive-sexual-behavior-disorder-scale: written [WebSearch summary] | Bothe CSBD-19 confirmed well via search | badged: confirmed
+ins-computed-tomography-ct: written [WebSearch - clinical use context, not a psychometric instrument] | badged: unverified
+ins-computer-programmer-aptitude-battery: written [WebSearch summary] | CPAB confirmed, job-performance prediction gap noted | badged: confirmed
+ins-computerized-adaptive-test-of-personality-disorder-cat-pd: written [WebSearch - adaptive version discontinued per developing lab, cross-linked to static CAT-PD] | badged: unverified
+ins-computerized-assessment-of-response-bias: written [WebSearch summary] | Green/Iverson CARB confirmed well via search | badged: confirmed
+ins-computerized-diagnostic-interview-schedule-for-children: written [WebSearch summary] | C-DISC confirmed, child-informant reliability gap noted | badged: confirmed
+ins-computerized-diagnostic-interview-schedule-revised: written [WebSearch summary] | Robins DIS-III-R confirmed, computerized-specific data gap noted | badged: confirmed
+ins-comrey-personality-scales: written [WebSearch summary] | Comrey CPS confirmed, retest reliability caveat noted | badged: confirmed
+ins-concealed-information-test: written [WebSearch summary] | Lykken CIT confirmed, forensic-sample scarcity and info-leakage noted | badged: confirmed
+ins-concept-of-the-object-scale: written [WebSearch - Blatt scale, no personality-disorder-specific data, distinguished from Urist MOA] | badged: unverified
+ins-concise-associated-symptoms-tracking-scale: written [WebSearch summary] | Trivedi CAST confirmed well via search | badged: confirmed
+ins-concordia-lifetime-drinking-questionnaire: written [WebSearch summary] | Chaikelson CLDQ confirmed, small sample caveat noted | badged: confirmed
+ins-conditional-reasoning-tests: written [WebSearch summary] | James CRT confirmed, COI disclosure and reliability data gap noted | badged: confirmed
+ins-conduct-disorder-symptoms-rating-scale: written [WebSearch - Arabic source, closest match not conclusively confirmed] | badged: unverified
+ins-confidence-scales-sfbt: written [WebSearch - clinical technique within SFBT, not a psychometric instrument] | badged: unverified
+ins-conflict-resolution-inventory: written [WebSearch summary] | Kurdek CRSI confirmed, factor-structure variability noted | badged: confirmed
+ins-conflict-style-inventory: written [WebSearch - generic category, TKI as closest related instrument] | badged: unverified
+ins-conflict-tactics-scale-revised: written [WebSearch summary] | Straus CTS2 confirmed, external validity critique noted | badged: confirmed
+ins-conflict-tactics-scales: written [WebSearch summary] | Straus CTS confirmed, cross-linked to CTS2 | badged: confirmed
+ins-conformity-to-feminine-norms-inventory: written [WebSearch summary] | Mahalik CFNI confirmed, factor-structure critique noted | badged: confirmed
+ins-conformity-to-masculine-norms-inventory: written [WebSearch summary] | Mahalik CMNI confirmed, CMNI-30 validity gap noted | badged: confirmed
+ins-confusion-assessment-method-cam: written [WebSearch summary] | Inouye CAM confirmed well via search | badged: confirmed
+ins-confusion-assessment-protocol: written [WebSearch summary] | CAP confirmed via 2025 Italian adaptation, preliminary status noted | badged: confirmed
+ins-conners-3-adhd-index: written [WebSearch summary] | Conners 3 ADHD Index confirmed, publisher-data caveat noted | badged: confirmed
+ins-conners-3-teacher-rating-scale: written [WebSearch summary] | Conners 3 TRS confirmed, cross-informant caveat noted | badged: confirmed
+ins-conners-31-item-parent-questionnaire: written [WebSearch - no exact 31-item version found, related Conners PRS versions documented] | badged: unverified
+ins-conners-adult-adhd-diagnostic-interview-for-dsm-iv: written [WebSearch summary] | CAADID confirmed, cross-linked to CAARS | badged: confirmed
+ins-conners-adult-adhd-rating-scales: written [WebSearch summary] | CAARS confirmed, observer-form reliability gap noted | badged: confirmed
+ins-conners-behavior-rating-scale: written [WebSearch - ambiguous generic name, unclear source, cross-linked to CBRS/Conners-3] | badged: unverified
+ins-conners-comprehensive-behavior-rating-scales: written [WebSearch summary] | Conners CBRS confirmed, publisher-data caveat noted | badged: confirmed

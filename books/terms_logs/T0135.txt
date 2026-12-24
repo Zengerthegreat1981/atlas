@@ -1,0 +1,50 @@
+ins-health-of-the-nation-outcome-scale: written [BioMed Central doi 10.1186/1477-7525-3-76 Pirkis 2005; PMC3182990 HoNOS validation; RCPsych HoNOS via WebSearch] | badged: none (confirmed)
+ins-health-perceptions-questionnaire: written [NCBI PMC9509514 MHPQ development; PubMed 16731240 Brief IPQ; NCBI PMC8629479 Brief IPQ Malaysia via WebSearch] | badged: unverified
+ins-health-related-quality-of-life-measure: written [Wikipedia HRQoL; NCBI PMC12819306 African HRQOL systematic review; NCBI PMC10175471 German ReQoL psychometric evaluation via WebSearch] | badged: unverified
+ins-health-sickness-rating-scale: written [JAMA Network Luborsky clinicians judgments; Informa Healthcare doi 10.1080/10503309112331334051; University of Pennsylvania Connolly 1999 via WebSearch] | badged: none (confirmed)
+ins-healy-fernald-test: written [Distant Reader Pintner Anderson 1917; CORE research context; NCBI historical performance testing via WebSearch] | badged: unverified
+ins-healy-picture-completion: written [Distant Reader Pintner Anderson 1917; CORE research context; TEDS data dictionary via WebSearch] | badged: unverified
+ins-heart-rate-variability-hrv: written [PMC5756082 pediatric HRV meta-analysis; PubMed 9401419 1997 Psychophysiology report; PMC10346338 wearable technology tutorial via WebSearch] | badged: none (confirmed)
+ins-heartland-forgiveness-scale: written [PMC7793486 Spanish HFS validation; PMC7773814 Italian HFS validation; Frontiers doi 10.3389/fpsyg.2020.596501 Portuguese HFS via WebSearch] | badged: none (confirmed)
+ins-heaviness-of-smoking-index: written [PMC4854494 Brazilian HSI; PMC8080173 Iranian HSI; NIDA Data Share HSI via WebSearch] | badged: none (confirmed)
+ins-hebb-recurring-digits-test: written [PMC10354485 Hebb repetition learning; University of Basque Country ADDI reliability study; scilit learning awareness Hebb digits via WebSearch] | badged: unverified
+ins-hedgess-g: written [UC Merced Hedges 1981; PMC7770064 SMD estimator evaluation; University of Iowa Hunter Schmidt 2000 via WebSearch] | badged: unverified
+ins-hedonimeter: written [eScholarship Edgeworth hedonimeter; Wikipedia Hedonimetry; IDEAS RePEc Colander 2007 via WebSearch] | badged: unverified
+ins-heimler-social-functioning-scale: written [NCBI PubMed 7118443 HSSF validity; PubMed 16252794 SFQ comparable instrument; PMC4383577 German SFS validation context via WebSearch] | badged: unverified
+ins-helpful-response-questionnaire: written [DOAJ MedEdPORTAL 2015 HRQ critical analysis; Research Portal An-Najah HRRQ; Georgia DBHDD motivational interviewing handout via WebSearch] | badged: unverified
+ins-helping-alliance-counting-signs: written [scilit Luborsky 1983 two helping alliance methods; PMC3330579 helping alliance research context; SFU Summit Davis thesis via WebSearch] | badged: unverified
+ins-helping-alliance-questionnaire: written [University of Pennsylvania Luborsky 1996 HAq-II; PMC5914037 German HAq-II validation; NIDA Data Share HAq via WebSearch] | badged: none (confirmed)
+ins-helping-alliance-questionnaire-revised: written [University of Pennsylvania Luborsky 1996 HAq-II; PMC5914037 German HAq-II validation; Universite de Lausanne SERVAL comparison via WebSearch] | badged: none (confirmed)
+ins-helping-style-inventory: written [DOAJ Heliyon 2024 Taveira Helping Relationships Skills Inventory; University of Michigan Deep Blue Medical Helping Relationship Inventory; AMiner psychometric properties via WebSearch] | badged: unverified
+ins-henry-heilbronner-index: written [NSUWorks Henry Heilbronner Index; University of Minnesota MMPI personal injury litigation; Wikipedia MMPI via WebSearch] | badged: none (confirmed)
+ins-herrmann-brain-dominance-instrument: written [Think Herrmann research literature review; Wikipedia HBDI; Think Herrmann 2016 technical overview via WebSearch] | badged: unverified
+ins-herth-hope-index: written [PMC7475204 systematic review; PMC6171309 Rasch analysis cancer patients; PubMed 35735064 Persian HHI via WebSearch] | badged: none (confirmed)
+ins-herth-hope-scale: written [NovoPsych Herth Hope Index; ClinicalTrials.gov protocol HHS reproduction; PMC7475204 systematic review via WebSearch] | badged: none (confirmed)
+ins-hierarchical-personality-inventory-for-children: written [Cambridge Core Australian HiPIC validation; Vilnius University ePublications Lithuanian HiPIC; Monash University Bridges Australian thesis via WebSearch] | badged: none (confirmed)
+ins-high-school-personality-questionnaire: written [University of Ottawa Repository HSPQ internal consistency study; UNL Buros Marketplace HSPQ; scilit HSPQ cross-validation via WebSearch] | badged: unverified
+ins-high-sensitivity-cognitive-screen: written [PMC2117747 HSCS development validation; scilit HSCS; Cambridge Core brief cognitive tests review via WebSearch] | badged: unverified
+ins-hill-interaction-matrix: written [Informa Healthcare HIM construct validity 1976; scilit HIM; UCL Discovery Spector group process questionnaires review via WebSearch] | badged: unverified
+ins-hill-performance-test-of-selected-positional-concepts: written [no direct source located; general search via WebSearch] | badged: unverified
+ins-hiscock-digit-memory-test: written [PMC5166992 comparative SVT sensitivity; Barrow Neurological Institute Scholar Prigatano Amin 1993; Informa Healthcare Hiscock Hiscock reference via WebSearch] | badged: unverified
+ins-hispanic-stress-inventory: written [PMC4781681 abbreviated HSI immigrant version; PMC10994365 HSI2 simplified version Latino smokers; DOAJ PLoS ONE 2024 via WebSearch] | badged: none (confirmed)
+ins-historical-clinical-risk-management: written [PMC9068010 HCR-20V3 reliability validity; PMC6818267 HCR-20 psychometric review; MacEwan University ROAM concurrent validity via WebSearch] | badged: none (confirmed)
+ins-historical-loss-scale: written [Frontiers in Public Health 2024 Hawaiian HLS adaptation; PMC11272616 HLS HLASS Hawaiian psychometric analysis; PMC6038142 HLS longitudinal measurement equivalence via WebSearch] | badged: none (confirmed)
+ins-history-of-attachments-interview: written [PubMed 18605826 Child Attachment Interview psychometric study; PMC9283821 attachment interview review; UCL Discovery Fonagy Target via WebSearch] | badged: unverified
+ins-hits-screening-tool: written [PubMed 9669164 Sherin 1998 HITS original; PubMed 16055473 Hispanic clinical setting; PubMed 23824907 VHA clinical utility via WebSearch] | badged: none (confirmed)
+ins-hiv-aids-provider-stigma-inventory: written [PMC3556353 HAPSI validation context; Springer 10.1007/s10461-014-0834-8; Montclair State Digital Commons via WebSearch] | badged: unverified
+ins-hiv-dementia-scale: written [PMC5938065 HDS IHDS validity review; PMC3851699 IHDS AFRICOS cohort; PMC3628906 HDS cART-era systematic review via WebSearch] | badged: none (confirmed)
+ins-hiv-treatment-optimism-scale: written [PMC3606958 treatment optimism scale development; Drexel University Research Discovery; Springer 10.1007/s10461-009-9553-y via WebSearch] | badged: unverified
+ins-hoarding-rating-scale-interview-hrs-i: written [PMC6753954 HRS-I follow-up psychometric study; PMC2914137 Tolin Frost Steketee 2010 original validation; PMC7155259 Chinese adaptation via WebSearch] | badged: none (confirmed)
+ins-hogan-business-reasoning-inventory: written [Frontiers in Psychology 2025 Furnham Sherman HBRI; Hogan Assessments HBRI; Hogan Assessments HBRI update via WebSearch] | badged: unverified
+ins-hogan-development-survey: written [Hogan Assessments HDS Subscale Technical Supplement; UCL Discovery Furnham Dark Side; Gallup CliftonStrengths HDS comparison via WebSearch] | badged: unverified
+ins-hogan-personality-inventory: written [Hogan Assessments guide to validity/reliability; Hogan HAS bibliography; Kennesaw State DigitalCommons HPI content single-items paper via WebSearch] | badged: unverified
+ins-holland-s-self-directed-search: written [Dozier Sampson Reardon TPC journal SDS review; PAR Standard SDS product page; Yang Lance Hui Chinese SDS psychometric study via WebSearch] | badged: none (confirmed)
+ins-holland-vocational-preference-inventory: written [PAR VPI product page; SAGE VPI encyclopedia entry; Hansen 1984 VPI short form psychometric study via WebSearch] | badged: unverified
+ins-holmes-rahe-life-events-scale: written [PMC Wallace 2023 PLOS ONE SRRS revisit; SimplyPsychology SRRS; Brandeis Roybal Center SRRS docs via WebSearch] | badged: unverified
+ins-holmes-rahe-scale: written [PMC Wallace 2023 PLOS ONE SRRS revisit; SimplyPsychology SRRS; Brandeis Roybal Center SRRS docs via WebSearch] | badged: unverified
+ins-holmgren-wools: written [Wikipedia Holmgren's wool test; UToronto archival Professor Holmgren's Test document; Sydney Museum Seeing in Colour via WebSearch] | badged: unverified
+ins-holtzman-inkblot-test: written [PMC Dawe 2021 HIT validity new indices; Wikipedia Holtzman Inkblot Technique; Darolia Joshi 2004 30-blot reliability study via WebSearch] | badged: unverified
+ins-home-and-community-social-behavior-scales: written [Stoelting HCSBS product page; Brookes Publishing HCSBS sample form; Coladarci 2005 MMY review via WebSearch] | badged: unverified
+ins-home-career-conflict-measure: written [exact named instrument not independently confirmed; Greenhaus Beutell 1985 interrole conflict framework; NIOSH Bacharach Bamberger Conley 1991 Work-Home Conflict scale; Netemeyer 1996 WFC/FWC German validation study via WebSearch] | badged: unverified - gap: exact instrument not confirmed against Handbook of Vocational Psychology 3rd ed source
+ins-home-situations-questionnaire: written [DuPaul Barkley 1992 revised HSQ; Adams adolescent HSQ/SSQ psychometric properties; Guilford BFIS-CA technical info via WebSearch] | badged: unverified
+ins-homework-rating-scale: written [Kazantzis Deane Ronan homework compliance review; PMC homework compliance therapy outcomes meta-analysis; Massey thesis HRS-II/Homework Adherence Competence Scale via WebSearch] | badged: unverified

@@ -1,0 +1,50 @@
+ins-ipde-icd-10-module: written [WebSearch - Loranger Janca Sartorius 1997, cross-linked] | badged: confirmed
+ins-ipsative-scaling: written [WebSearch - forced-choice methodology, Corsini Encyclopedia] | badged: confirmed
+ins-irritability-quotient: written [WebSearch - no source found, possibly informal self-help exercise] | badged: unverified
+ins-ishihara-test: written [WebSearch - color vision screening, sensitivity/specificity data] | badged: confirmed
+ins-isis-wheel: written [WebSearch - Gina Ogden clinical template, not scored] | badged: unverified
+ins-isolation-behavior-scale: written [WebSearch - no exact match, Egyptian/Najah/Baghdad similarly named scales] | badged: unverified
+ins-jaber-nacer-eddins-parental-acceptance-rejection-questionnaire: written [WebSearch - no source for author found, related PARQ/Arabic studies] | badged: unverified
+ins-jackson-personality-inventory: written [WebSearch - Jackson 1976, JPI-R reliability/validity] | badged: confirmed
+ins-jackson-vocational-interest-survey: written [WebSearch - Jackson JVIS manual 2nd ed 2000] | badged: confirmed
+ins-jadad-scale: written [WebSearch - RCT quality systematic review, reliability study] | badged: confirmed
+ins-janet-s-test: written [WebSearch - no instrument found, Pierre Janet background] | badged: unverified
+ins-japanese-and-caucasian-brief-affect-recognition-test: written [WebSearch - Matsumoto 2000] | badged: confirmed
+ins-japanese-illusion-test: written [WebSearch - no instrument found, Japanese illusion research background] | badged: unverified
+ins-jaws: written [WebSearch - Van Katwyk et al 2000, Polish/Brazilian adaptations] | badged: confirmed
+ins-jefferson-scale-of-empathy: written [WebSearch - Hojat 2001/2018, cross-cultural validations] | badged: confirmed
+ins-jenkins-activity-schedule: written [WebSearch - JAS Type A behavior, contested reliability/validity] | badged: confirmed
+ins-jenkins-activity-survey: written [WebSearch - duplicate of Jenkins Activity Schedule, cross-linked] | badged: confirmed
+ins-jesness-behavior-checklist: written [WebSearch - no BCL-specific data, Jesness Inventory validity found] | badged: unverified
+ins-jesness-inventory: written [WebSearch - Putnins 1980, cross-linked to JI-R and BCL] | badged: confirmed
+ins-jesness-inventory-revised: written [WebSearch - Costa & Bazon 2017 Brazilian validation, Spanish adaptation] | badged: confirmed
+ins-jewish-religious-coping-scale: written [WebSearch - Rosmarin et al 2009, 2024 Spanish adaptation] | badged: confirmed
+ins-job-adaptability-inventory: written [WebSearch - Pulakos et al 2000] | badged: confirmed
+ins-job-analysis-form: written [WebSearch - generic category, no exact match, Dierdorff & Wilson meta-analysis] | badged: unverified
+ins-job-attitude-scale: written [WebSearch - no exact match, JIG scale and generic job satisfaction background] | badged: unverified
+ins-job-choice-exercise: written [WebSearch - no exact match, Rynes & Lawler 1983 background] | badged: unverified
+ins-job-components-inventory: written [WebSearch - postal worker reliability study, distinguished from Job Characteristics Inventory] | badged: confirmed
+ins-job-content-questionnaire: written [WebSearch - Karasek & Brisson 1998, Greek/Persian adaptations] | badged: confirmed
+ins-job-descriptive-index: written [WebSearch - Smith Kendall Hulin 1969, meta-analysis] | badged: confirmed
+ins-job-diagnostic-survey: written [WebSearch - Hackman & Oldham 1974, Idaszak & Drasgow 1987] | badged: confirmed
+ins-job-elements-inventory: written [WebSearch - Cowgill 1991 thesis, no direct JEI study confirmed] | badged: unverified
+ins-job-in-general-scale: written [WebSearch - Ironson et al 1989, cross-linked to JDI] | badged: confirmed
+ins-job-stress-survey: written [WebSearch - Spielberger & Vagg, Spanish/Swedish/French adaptations] | badged: confirmed
+ins-job-structure-profile: written [WebSearch - no instrument-specific data found] | badged: unverified
+ins-jordanian-social-adaptation-scale: written [WebSearch - no exact match, related Jordanian social adjustment scales] | badged: unverified
+ins-jourard-self-disclosure-questionnaire: written [WebSearch - Jourard & Lasakow 1958, validity concerns] | badged: unverified
+ins-journal-article-reporting-standards-for-quantitative-research: written [WebSearch - APA JARS-Quant, not a psychometric instrument] | badged: unverified
+ins-judgment-of-line-orientation-test: written [WebSearch - Benton et al, Treccani & Cubelli critique, typo fixed] | badged: confirmed
+ins-jung-type-indicator: written [WebSearch - no independent validation found, ambiguous naming] | badged: unverified
+ins-jung-word-association-test: written [WebSearch - Jung & Riklin 1904, Fierro historical critique] | badged: unverified
+ins-junior-cattell-personality-questionnaire: written [WebSearch - assumed HSPQ match, Irish/Hawaiian studies] | badged: unverified
+ins-junior-temperament-and-character-inventory: written [WebSearch - Luby et al 1999, Turkish/Italian/French/Swedish adaptations] | badged: confirmed
+ins-juvenile-love-scales: written [WebSearch - Greenwell 1983, Brazilian adaptation] | badged: confirmed
+ins-k-scale: written [WebSearch - MMPI K scale, mixed K-correction validity evidence] | badged: confirmed
+ins-kahen-affect-coding-systems: written [WebSearch - no exact match, SPAFF background from Gottman tradition] | badged: unverified
+ins-kahen-engagement-and-affect-coding-system: written [WebSearch - no exact match, cross-linked to other Kahen entries] | badged: unverified
+ins-kahen-engagement-coding-system: written [WebSearch - no exact match, cross-linked to other Kahen entries] | badged: unverified
+ins-kaiser-meyer-olkin-test: written [WebSearch - KMO statistical test, not a psychometric instrument] | badged: unverified
+ins-kansas-family-life-satisfaction-scale: written [WebSearch - Schumm et al 1986, limited construct validity] | badged: confirmed
+ins-kaplan-baycrest-neurocognitive-assessment: written [WebSearch - 2013 discrimination study, typo fixed] | badged: confirmed
+ins-karolinska-scales-of-personality: written [WebSearch - Gustavsson 1997 thesis, Ortet 2002] | badged: confirmed

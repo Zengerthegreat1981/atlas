@@ -1,0 +1,62 @@
+LIST T0718 CLAIMED. Starting processing (0/50). Self-advanced from completed T0717 per coordinator instruction.
+thk-sandra-m-stith: confirmed, Couples Treatment for Domestic Violence.
+thk-sandra-scarr: confirmed, intelligence heritability; gap on lead industry/race-IQ controversy.
+thk-sandra-schwartz-tangri: confirmed, Women's Life Paths Study.
+thk-sante-de-sanctis: confirmed, Italian dream psychology pioneer.
+thk-santiago-ramon-y-cajal: confirmed, neuron doctrine, Nobel laureate.
+LIST T0718 PROGRESS (5/50 processed through thk-santiago-ramon-y-cajal). Continuing per coordinator instruction.
+thk-sara-botella: unverified, French psychoanalyst, perceptive theory.
+thk-sara-lawrence-lightfoot: confirmed, portraiture research method.
+thk-sara-sparrow: confirmed, Vineland Adaptive Behavior Scales.
+thk-sarah-bowen: confirmed, Mindfulness-Based Relapse Prevention.
+thk-sarah-hrdy: confirmed, evolutionary theorist, maternal behavior.
+LIST T0718 PROGRESS (10/50 processed through thk-sarah-hrdy). Continuing per coordinator instruction.
+thk-sarah-kofman: confirmed, feminist Freud philosopher.
+thk-sarah-lazar: confirmed, meditation neuroimaging pioneer.
+thk-saul-rosenzweig: confirmed, Picture-Frustration Study, Dodo Bird Hypothesis.
+thk-saul-sternberg: confirmed, memory scanning paradigm.
+thk-saville-sax: unverified, no biographical data located.
+LIST T0718 PROGRESS (15/50 processed through thk-saville-sax). Continuing per coordinator instruction.
+thk-scott-d-miller: confirmed, feedback-informed treatment creator.
+thk-scott-o-lilienfeld: confirmed, pseudoscience in psychology authority.
+thk-scott-r-woolley: confirmed, EFT couples therapy, infidelity typology.
+thk-scott-stuart: confirmed, interpersonal psychotherapy clinician's guide.
+thk-sean-russell: unverified, no biographical data located.
+LIST T0718 PROGRESS (20/50 processed through thk-sean-russell). Continuing per coordinator instruction.
+thk-selig-hecht: confirmed, biophysics of vision pioneer.
+thk-selma-fraiberg: confirmed, Ghosts in the Nursery, infant mental health.
+thk-semir-zeki: confirmed, neuroaesthetics founder.
+thk-serge-moscovici: confirmed, social representations, minority influence.
+thk-sergei-rubinstein: confirmed, activity theory founder; gap on persecution history.
+LIST T0718 PROGRESS (25/50 processed through thk-sergei-rubinstein). Continuing per coordinator instruction.
+thk-sergei-sergeievich-korsakoff: confirmed, Korsakoff's syndrome.
+thk-seymour-epstein: confirmed, cognitive-experiential self-theory.
+thk-seymour-kessler: unverified, genetic counseling psychological dimensions.
+thk-seymour-kety: confirmed, schizophrenia adoption studies pioneer.
+thk-seymour-moscovitz: unverified, no biographical data located.
+LIST T0718 PROGRESS (30/50 processed through thk-seymour-moscovitz). Continuing per coordinator instruction.
+thk-seymour-sarason: confirmed, community psychology founder.
+thk-sharon-brehm: confirmed, Intimate Relationships, APA president.
+thk-sharone-ornstein: unverified, psychiatrist, limited biographical data.
+thk-shaun-purcell: confirmed, PLINK genetics software creator.
+thk-shauna-shapiro: confirmed, mindfulness researcher.
+LIST T0718 PROGRESS (35/50 processed through thk-shauna-shapiro). Continuing per coordinator instruction.
+thk-sheila-heen: confirmed, Difficult Conversations co-author.
+thk-sheila-rauch: confirmed, prolonged exposure therapy trainer.
+thk-sheldon-bach: confirmed, narcissism reimaginer, psychoanalyst.
+thk-sheldon-kopp: confirmed, Buddha on the Road author.
+thk-sheldon-rose: unverified, social skills group training.
+LIST T0718 PROGRESS (40/50 processed through thk-sheldon-rose). Continuing per coordinator instruction.
+thk-shelley-taylor: confirmed, tend-and-befriend, positive illusions.
+thk-shelly-gable: confirmed, interpersonal capitalization theorist.
+thk-sheo-singh: unverified, Indian psychologist, limited data.
+thk-sheperd-franz: confirmed, cerebral localization critic (duplicate of thk-shepherd-ivory-franz).
+thk-shepherd-ivory-franz: confirmed, cerebral localization critic (duplicate of thk-sheperd-franz).
+LIST T0718 PROGRESS (45/50 processed through thk-shepherd-ivory-franz). Continuing per coordinator instruction.
+thk-shere-hite: confirmed, Hite Report sex researcher.
+thk-shervert-h-frazier: confirmed, McLean Hospital, NIMH director.
+thk-shigetada-nakanishi: confirmed, glutamate receptor molecular biology.
+thk-shirley-glass: confirmed, infidelity research, Not Just Friends.
+thk-shirley-riley: confirmed, family art therapy pioneer.
+LIST T0718 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

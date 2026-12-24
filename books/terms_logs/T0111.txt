@@ -1,0 +1,50 @@
+ins-career-thoughts-inventory: written [WebSearch summary] | Sampson & Peterson CTI confirmed well via search | badged: confirmed
+ins-career-transitions-inventory: written [WebSearch summary] | Heppner CTI confirmed well via search | badged: confirmed
+ins-caregiver-child-social-emotional-relational-rating-scale: written [WebSearch summary] | CCSERRS 2010 confirmed well via search | badged: confirmed
+ins-caregiver-teacher-rating-form: written [WebSearch summary] | Achenbach C-TRF confirmed well via search | badged: confirmed
+ins-caregiver-teacher-report-form: written [WebSearch summary] | Achenbach C-TRF confirmed well via search, cross-linked duplicate | badged: confirmed
+ins-caregiver-traps-scale: written [WebSearch - no standalone reliability study located] | badged: unverified
+ins-carelessness-scale: written [WebSearch - no standalone instrument located] | badged: unverified
+ins-caribbean-culture-specific-screening-questionnaire: written [WebSearch summary] | Abas et al. 1998 CCSS confirmed well via search | badged: confirmed
+ins-caribbean-strength-and-difficulties-checklist: written [WebSearch - no standalone instrument located, likely SDQ adaptation] | badged: unverified
+ins-carnegie-interest-inventory: written [WebSearch summary] | Ream 1924 Carnegie Interest Inventory confirmed well via search | badged: confirmed
+ins-carolina-premenstrual-assessment-scoring-system: written [WebSearch summary] | Eisenlohr-Moul C-PASS confirmed well via search | badged: confirmed
+ins-carroll-depression-scales: written [WebSearch summary] | Carroll CDS confirmed well via search | badged: confirmed
+ins-carroll-rating-scale-for-depression: written [WebSearch summary] | Carroll CRS confirmed well via search, cross-linked duplicate of CDS | badged: confirmed
+ins-carver-cope-inventory: written [WebSearch summary] | Carver/Scheier/Weintraub COPE confirmed well via search | badged: confirmed
+ins-case-study-form: written [generic clinical documentation template, not standardized instrument] | badged: unverified
+ins-catastrophic-cognitions-questionnaire: written [WebSearch summary] | Khawaja & Oei CCQ confirmed well via search | badged: confirmed
+ins-catastrophic-reaction-scale: written [WebSearch summary] | Starkstein et al. Catastrophic Reaction Scale confirmed via search (thin but real) | badged: confirmed
+ins-category-instance-generation-test: written [WebSearch - no standalone instrument located, closest is MATRICS CFT] | badged: unverified
+ins-category-test: written [WebSearch summary] | Halstead Category Test confirmed well via search | badged: confirmed
+ins-cati-coolidge-axis-ii-inventory: written [WebSearch summary] | Coolidge CATI confirmed well via search | badged: confirmed
+ins-cattell-16-personality-factor-questionnaire: written [WebSearch summary] | Cattell 16PF confirmed well via search | badged: confirmed
+ins-cattell-infant-intelligence-scale: written [WebSearch summary] | Psyche Cattell CIIS confirmed well via search | badged: confirmed
+ins-cattell-s-culture-fair-intelligence-test: written [WebSearch summary] | Cattell CFIT confirmed well via search | badged: confirmed
+ins-causes-of-marital-dysfunction-test: written [WebSearch - Arabic sources, no exact standalone match confirmed] | badged: unverified
+ins-cavd-test: written [WebSearch summary] | Thorndike CAVD Test confirmed well via search | badged: confirmed
+ins-center-for-neurologic-study-lability-scale: written [WebSearch summary] | CNS-LS confirmed well via search | badged: confirmed
+ins-centrality-of-event-scale: written [WebSearch summary] | Berntsen & Rubin CES confirmed well via search | badged: confirmed
+ins-cerad-word-list-learning: written [WebSearch summary] | CERAD Word List Learning confirmed well via search | badged: confirmed
+ins-cerebrospinal-fluid-studies: written [not a psychometric instrument - lab diagnostic procedure category] | badged: unverified
+ins-chabot-emotional-differentiation-scale: written [WebSearch summary] | Chabot CEDS confirmed well via Turkish adaptation search | badged: confirmed
+ins-challenging-situation-task: written [WebSearch summary] | Denham CST confirmed via search (weak reliability noted) | badged: confirmed
+ins-change-and-growth-experiences-scale: written [WebSearch - no standalone instrument located after 2 attempts] | badged: unverified
+ins-change-mania-scale: written [WebSearch - no exact match, closest CARS-M] | badged: unverified
+ins-change-sensitive-symptom-list: written [WebSearch - no standalone instrument located] | badged: unverified
+ins-change-strategies-questionnaire: written [WebSearch - no standalone instrument located, CSQ acronym shared by others] | badged: unverified
+ins-changes-in-outlook-questionnaire: written [WebSearch summary] | Joseph CiOQ confirmed well via search | badged: confirmed
+ins-changes-in-sexual-functioning-questionnaire: written [WebSearch summary] | Clayton CSFQ confirmed well via search | badged: confirmed
+ins-chapman-psychosis-proneness-scales: written [WebSearch summary] | Chapman Psychosis Proneness Scales confirmed well via search | badged: confirmed
+ins-characteristics-of-auditory-hallucinations-questionnaire: written [WebSearch - no standalone instrument located] | badged: unverified
+ins-charleston-psychiatric-outpatient-satisfaction-scale: written [WebSearch summary] | Pellegrin CPOSS confirmed well via search | badged: confirmed
+ins-chase-e-mnemonic: written [WebSearch - no source located, likely a clinical mnemonic not a scored instrument] | badged: unverified
+ins-checklist-early-signs-developmental-disorders: written [WebSearch - no specific source article located] | badged: unverified
+ins-checklist-for-posttraumatic-play: written [WebSearch - Gil's checklist found but no psychometric data] | badged: unverified
+ins-checklist-of-psychotherapy-transactions: written [WebSearch - no standalone instrument located] | badged: unverified
+ins-chemical-use-abuse-and-dependence-scale: written [WebSearch summary] | McGovern Morrison CUAD confirmed via search | badged: confirmed
+ins-chen-internet-addiction-scale: written [WebSearch summary] | Chen CIAS confirmed well via search | badged: confirmed
+ins-chevreuls-pendulum-test: written [WebSearch summary] | ideomotor pendulum test confirmed well via search | badged: confirmed
+ins-chicago-multiscale-depression-inventory: written [WebSearch summary] | Nyenhuis CMDI confirmed well via search | badged: confirmed
+ins-chicago-word-fluency-test: written [WebSearch summary] | Thurstone CWFT confirmed well via search | badged: confirmed
+ins-child-abuse-potential-inventory: written [WebSearch summary] | Milner CAPI confirmed well via search | badged: confirmed

@@ -1,0 +1,80 @@
+KEEP content/en/schools/sch-descent-theory.md
+FROM content/en/concepts/con-descent-theory.md
+NOTE Concept and school entries on the same anthropological theory, same module. Text is independently written, but the angle barely differs.
+
+KEEP content/en/fields/fld-philosophy-of-science.md
+FROM content/en/schools/sch-phil-science.md
+NOTE Field entry and "umbrella" school entry on the same discipline, both philosophy. A merge into the fld- page is plausible.
+
+KEEP content/en/thinkers/thk-herodotus.md
+FROM content/en/thinkers/thk-herodotus-inquiry-method.md
+NOTE Same person; the twin is titled as an inquiry-and-oral-sources angle, but covers much the same ground. If merged, keep thk-herodotus (longer, linked).
+
+KEEP content/en/thinkers/thk-thucydides.md
+FROM content/en/thinkers/thk-thucydides-empiricism.md
+NOTE Same person; the twin is titled as an empiricism angle, but covers much the same ground. If merged, keep thk-thucydides (longer, linked).
+
+KEEP content/en/concepts/con-cultural-relativism-boas.md
+FROM content/en/schools/scl-cultural-relativism.md
+NOTE Same Boasian school entry; twin is longer and linked.
+
+KEEP content/en/thinkers/thk-max-gluckman.md
+FROM content/en/thinkers/thk-gluckman.md
+NOTE Same person; similar length, twin has more links. Compare facts first: thk-gluckman had the later check.
+
+KEEP content/en/thinkers/thk-sherry-ortner.md
+FROM content/en/thinkers/thk-ortner.md
+NOTE Same person; longer and better linked. Compare facts first: thk-ortner had the later check.
+
+KEEP content/en/works/wrk-mind-of-primitive-man-boas.md
+FROM content/en/works/wrk-mind-primitive.md
+NOTE Same book; longer and linked.
+
+KEEP content/en/thinkers/thk-franz-boas.md
+FROM content/en/thinkers/thk-boas.md
+NOTE Near-identical text; keep this slug (links) but with the text of thk-boas (extra section, later edits).
+
+KEEP content/en/thinkers/thk-znaniecki.md
+FROM content/en/thinkers/thk-florian-znaniecki.md
+NOTE Same person, same part, parallel entries; linked; merge detail from the longer twin.
+
+KEEP content/en/thinkers/thk-robert-merton.md
+FROM content/en/thinkers/thk-robert-k-merton.md
+NOTE Same person, same part, parallel entries; longer and linked.
+
+KEEP content/en/works/wrk-forest-of-symbols-turner.md
+FROM content/en/works/wrk-forest-symbols.md
+NOTE Same book; longer and linked.
+
+KEEP content/en/works/wrk-goffman-presentation-self.md
+FROM content/en/works/wrk-the-presentation-of-self-in-everyday-life.md
+NOTE Same book; longer and linked.
+
+KEEP content/en/works/wrk-liquid-modernity-bauman.md
+FROM content/en/works/wrk-liquid-modernity.md
+NOTE Same book; longer.
+
+KEEP content/en/works/wrk-suicide-durkheim.md
+FROM content/en/works/wrk-suicide.md
+NOTE Same book (Durkheim); linked, about the same length.
+
+KEEP content/en/works/wrk-orientalism-said.md
+FROM content/en/works/wrk-orientalism.md
+NOTE Same book; longer and linked.
+
+KEEP content/en/works/wrk-outline-theory-practice-bourdieu.md
+FROM content/en/works/wrk-outline-of-a-theory-of-practice.md
+NOTE Same book; longer.
+
+KEEP content/en/works/wrk-protestant-ethic-spirit-capitalism-weber.md
+FROM content/en/works/wrk-the-protestant-ethic-and-the-spirit-of-capitalism.md
+NOTE Same book; longer and linked.
+
+KEEP content/en/works/wrk-second-sex.md
+FROM content/en/works/wrk-the-second-sex.md
+NOTE Same book; longer.
+
+KEEP content/en/works/wrk-social-system-parsons.md
+FROM content/en/works/wrk-the-social-system.md
+NOTE Same book; longer.
+

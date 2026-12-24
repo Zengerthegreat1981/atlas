@@ -1,0 +1,50 @@
+ins-thorndike-puzzle-box: written [WebSearch - Thorndike apparatus, law of effect] | badged: confirmed
+ins-thought-action-fusion-scale: written [WebSearch - TAFS Shafran 1996, weak convergent validity] | badged: confirmed
+ins-thought-control-questionnaire: written [WebSearch - TCQ Wells Davies 1994, reliability concerns] | badged: confirmed
+ins-thought-disorder-index: written [WebSearch - TDI Coleman 1993, findings not retrieved] | badged: unverified
+ins-thought-disorder-questionnaire: written [WebSearch - TDQ 2003 paper, typo fixed] | badged: confirmed
+ins-thought-dysfunction: written [WebSearch - THD MMPI-2-RF scale] | badged: confirmed
+ins-thought-evaluation-worksheet: written [WebSearch - no exact match, Needleman 1999] | badged: unverified
+ins-thought-fusion-instrument: written [WebSearch - TFI Wells Gwilliam Cartwright-Hatton 2001] | badged: confirmed
+ins-thought-problems-scale: written [WebSearch - ASEBA Thought Problems, construct validity concern] | badged: confirmed
+ins-three-dimensional-wisdom-scale: written [WebSearch - 3D-WS Ardelt 2003] | badged: confirmed
+ins-three-factor-eating-questionnaire: written [WebSearch - TFEQ Stunkard Messick 1985, R18 stronger support] | badged: confirmed
+ins-three-mountains-test: written [WebSearch - Piaget Inhelder, visuo-spatial confound] | badged: confirmed
+ins-threshold-assessment-grid: written [WebSearch - TAG Slade 2000, no reliability data found] | badged: confirmed
+ins-thresholds-monthly-work-evaluation-form: written [WebSearch - no exact match, Thresholds Chicago context] | badged: unverified
+ins-thriving-at-work-scale: written [WebSearch - Porath Spreitzer 2012, coefficient conflation noted] | badged: confirmed
+ins-thurstone-perceptual-speed-test: written [WebSearch - no exact match, manual lacks psychometrics] | badged: unverified
+ins-thurstone-personality-schedule: written [WebSearch - Thurstone 1930, cross-linked with Temperament Schedule] | badged: unverified
+ins-thurstone-scale: written [WebSearch - Thurstone scaling method, Likert 1934 comparison] | badged: confirmed
+ins-thurstone-temperament-schedule: written [WebSearch - Thurstone 1930, cross-linked with Personality Schedule] | badged: unverified
+ins-thurstone-vocational-interest-schedule: written [WebSearch - no exact match, general interest inventory background] | badged: unverified
+ins-thurstone-word-fluency-test: written [WebSearch - TWFT Cohen Stanczak 2000] | badged: confirmed
+ins-thyroid-function-testing: written [WebSearch - thyroid testing in psychiatric assessment, typo fixed] | badged: confirmed
+ins-thyroid-stimulating-hormone-tsh: written [WebSearch - TSH, cross-linked with thyroid panel, typo fixed] | badged: confirmed
+ins-tightness-and-looseness-scale: written [WebSearch - CTLS/GTLS, cross-cultural reliability issues] | badged: confirmed
+ins-time-budget-measure: written [WebSearch - no exact match found] | badged: unverified
+ins-time-management-skill-scale: written [WebSearch - no exact match, related Britton-Tesser/NTMS/ATMS] | badged: unverified
+ins-timed-up-and-go-test: written [WebSearch - TUG Podsiadlo Richardson 1991, typo fixed] | badged: confirmed
+ins-timeline-follow-back-tlfb-interview: written [WebSearch - TLFB Sobell 1992, cross-linked with calendar, typo fixed] | badged: confirmed
+ins-timeline-followback-calendar: written [WebSearch - cross-linked with TLFB interview, typo fixed] | badged: confirmed
+ins-tinkertoy-test: written [WebSearch - TTT Lezak 1982, typo fixed] | badged: confirmed
+ins-toddler-behavior-assessment-questionnaire: written [WebSearch - TBAQ Goldsmith 1996] | badged: confirmed
+ins-toddler-behavioral-screening-inventory: written [WebSearch - TBSI, McCain 1999] | badged: confirmed
+ins-toddler-temperament-scale: written [WebSearch - TTS Fullard McDevitt Carey 1984] | badged: confirmed
+ins-token-test: written [WebSearch - De Renzi Vignolo 1962] | badged: confirmed
+ins-tolerance-for-enuresis-scale: written [WebSearch - no exact match, related PTS Butler Brewin Forsythe 1986] | badged: unverified
+ins-tool-for-assessment-of-suicide-risk: written [WebSearch - TASR-A, no reliability/validity figures found, typo fixed] | badged: unverified
+ins-top-problems-measure: written [WebSearch - Weisz et al 2011] | badged: confirmed
+ins-toronto-alexithymia-scale-for-children: written [WebSearch - no exact match, related TAS-20 child adaptations, typo fixed] | badged: unverified
+ins-toronto-empathy-questionnaire: written [WebSearch - TEQ Spreng 2009] | badged: confirmed
+ins-toronto-mindfulness-scale: written [WebSearch - TMS Lau 2006] | badged: confirmed
+ins-toronto-structured-interview-for-alexithymia: written [WebSearch - TSIA Bagby 2006, typo fixed] | badged: confirmed
+ins-toronto-therapeutic-alliance-scales: written [WebSearch - no exact match, Marziali, general alliance scale reviews] | badged: unverified
+ins-torrance-tests-of-creative-thinking: written [WebSearch - TTCT Torrance longitudinal] | badged: confirmed
+ins-tourette-s-syndrome-questionnaire: written [WebSearch - no exact match, cross-linked with symptom checklist] | badged: unverified
+ins-tourette-s-syndrome-symptom-checklist: written [WebSearch - TSSL Cohen 1980, cross-linked with questionnaire] | badged: unverified
+ins-tourette-syndrome-severity-scale: written [WebSearch - Shapiro STSS, typo fixed] | badged: unverified
+ins-tower-of-hanoi-task: written [WebSearch - cross-linked with Tower of London] | badged: confirmed
+ins-tower-of-london-task: written [WebSearch - Shallice 1982, cross-linked with Hanoi] | badged: confirmed
+ins-toxicity-scale: written [WebSearch - Kusy Holloway, no confirmed match] | badged: unverified
+ins-toy-test: written [WebSearch - likely Toy Preference Test 1963] | badged: unverified

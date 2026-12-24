@@ -1,0 +1,15 @@
+content/en/concepts/con-rhetoric-poetics.md
+content/en/concepts/con-rights-justice-islam.md
+content/en/concepts/con-scientific-advancement.md
+content/en/concepts/con-secularization-debate.md
+content/en/concepts/con-semantics-meaning.md
+content/en/concepts/con-shaikh-murshid.md
+content/en/concepts/con-sharia-ethical-system.md
+content/en/concepts/con-shura-consultation.md
+content/en/concepts/con-spiritual-knowledge.md
+content/en/concepts/con-sufi-orders.md
+content/en/concepts/con-theological-debates.md
+content/en/concepts/con-transition-islamic.md
+content/en/concepts/con-translation-methodology.md
+content/en/concepts/con-tribal-knowledge-systems.md
+content/en/concepts/con-universals-particulars.md

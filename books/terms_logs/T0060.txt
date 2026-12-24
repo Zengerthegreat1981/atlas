@@ -1,0 +1,50 @@
+dis-abnormal-illness-behavior: written [Wikipedia Issy Pilowsky; Karger reference via WebSearch] | badged: none (confirmed)
+dis-absence-seizures: written [NCBI StatPearls NBK499867; Harvard Health via WebSearch] | badged: none (confirmed)
+dis-academic-learning-disabilities: written [APA patients-families specific learning disorder via WebSearch] | badged: none (confirmed)
+dis-academic-skills-disorder: written [DSM-III/DSM-III-R historical category via WebSearch secondary summaries] | badged: none (confirmed)
+dis-acalculia: written [Wikipedia; MedLink; PMC6476153 via WebSearch] | badged: none (confirmed)
+dis-acataphasia: written [Vocabulary.com; Merriam-Webster medical via WebSearch; term not standard in current nosology] | badged: unverified
+dis-accident-neurosis: written [JAAPL compensation neurosis; PMC6664590 via WebSearch] | badged: none (confirmed)
+dis-achluophobia: written [Cleveland Clinic nyctophobia; DoveMed via WebSearch] | badged: none (confirmed)
+dis-achromatopsia: written [MedlinePlus Genetics; NORD; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-acousticophobia: written [Wikipedia phonophobia; DoveMed; Choosing Therapy via WebSearch] | badged: none (confirmed)
+dis-acquired-erectile-disorder: written [Theravive DSM-5; UT Meston Lab via WebSearch] | badged: none (confirmed)
+dis-acquired-hepatocerebral-degeneration: written [MedlinePlus; Radiopaedia; Dementia & Neuropsychologia via WebSearch] | badged: none (confirmed)
+dis-acromegaly: written [PMC8266193; PMC4285111 via WebSearch] | badged: none (confirmed)
+dis-acrophobia: written [Lancet Psychiatry 2018; PMC7233312 via WebSearch] | badged: none (confirmed)
+dis-action-planning-disorder: written [Wikipedia apraxia; MSD Manuals via WebSearch; term inferred as ideational apraxia] | badged: unverified
+dis-active-scopophilia: written [Wikipedia scopophilia; Encyclopedia.com via WebSearch] | badged: none (confirmed)
+dis-acute-alcoholic-psychosis: written [NCBI StatPearls NBK459134; Karger review via WebSearch] | badged: none (confirmed)
+dis-acute-and-transient-psychotic-disorder: written [WHO ICD-11 6A23; Cambridge Core via WebSearch] | badged: none (confirmed)
+dis-acute-delusional-psychosis: written [Wikipedia bouffée délirante; Cambridge Core via WebSearch] | badged: none (confirmed)
+dis-acute-dystonia: written [NCBI Bookshelf NBK531466; MHRA via WebSearch] | badged: none (confirmed)
+dis-acute-epileptic-psychosis: written [PMC2265810; Psychology Today; MedLink via WebSearch; term mapped to postictal psychosis] | badged: none (confirmed)
+dis-acute-exogenic-reaction-types: written [AJP 2008 Bonhoeffer profile; INHN Thomas Ban via WebSearch] | badged: none (confirmed)
+dis-acute-hallucinosis: written [Open University OpenLearn; StatPearls NBK459134 via WebSearch] | badged: unverified
+dis-acute-intermittent-porphyria: written [PMC12254715; PMC4923792; PMC7586881 via WebSearch] | badged: none (confirmed)
+dis-acute-schizophrenic-episode: written [NCBI NBK519704; Scientific American schizophrenia timeline via WebSearch] | badged: unverified
+dis-acute-stress-reaction: written [CISMeF ICD-11 QE84; PMC9881111; World Psychiatry 2013 via WebSearch] | badged: none (confirmed)
+dis-acute-suicidal-affective-disturbance-asad: written [PMC6513685 Rogers/Chu/Joiner; PMC8044894 via WebSearch] | badged: none (confirmed)
+dis-addiction-personality-disorder-historical-category: written [The Carlat Report; Wikipedia addictive personality via WebSearch] | badged: none (confirmed)
+dis-addisonian-pseudo-neurosis: written [Taylor & Francis Frankl pseudo-neuroses chapter; AJP Neuropsychiatry 2006 via WebSearch] | badged: unverified
+dis-addisons-disease: written [AJP Neuropsychiatry 2006; Primary Care Companion CNS Disorders; PMC8994832 via WebSearch] | badged: none (confirmed)
+dis-adenoma: written [Frontiers in Endocrinology 2025; PMC11075501 via WebSearch] | badged: none (confirmed)
+dis-adjustment-disorder: written [MSD Manuals; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-adjustment-reaction-of-adult-life: written [Psychiatric Times; Wikipedia adjustment disorder via WebSearch; exact DSM-II phrase unconfirmed] | badged: unverified
+dis-adolescent-onset-conduct-disorder: written [MSD Manuals; StatPearls via WebSearch] | badged: none (confirmed)
+dis-adrenal-insufficiency: written [Endotext NBK279083; Primary Care Companion CNS Disorders via WebSearch] | badged: none (confirmed)
+dis-advanced-sleep-wake-phase-disorder: written [PsychDB; Psychology Today via WebSearch] | badged: none (confirmed)
+dis-aelurophobia: written [Cleveland Clinic ailurophobia; Healthline; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-aeroacrophobia: written [Wikipedia acrophobia; Cleveland Clinic via WebSearch; term not independently confirmed] | badged: unverified
+dis-aeronausiphobia: written [Wikipedia aerophobia; Wikipedia emetophobia via WebSearch; exact term unconfirmed] | badged: unverified
+dis-affective-amnesia: written [Schacter 1989 functional amnesia; Psychology Today via WebSearch; term not standard] | badged: unverified
+dis-affective-melancholia: written [PMC3712975; Archive.org Kraepelin via WebSearch; term not directly confirmed] | badged: unverified
+dis-affective-personality-disorder: written [Psychiatric Times cyclothymia history; Karger via WebSearch] | badged: none (confirmed)
+dis-affective-psychosis: written [PMC11958606; NLM MeSH via WebSearch] | badged: none (confirmed)
+dis-african-trypanosomiasis-sleeping-sickness: written [WHO fact sheet; MedLink Neurology; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-aggressive-behavior-in-children: written [Child Mind Institute; APA psychiatry.org via WebSearch] | badged: none (confirmed)
+dis-agitated-depression: written [Healthline; PMC6258997; Cambridge BJPsych via WebSearch] | badged: none (confirmed)
+dis-agitated-melancholia: written [PMC3712975; Cambridge Journal of Mental Science via WebSearch; term not directly confirmed] | badged: unverified
+dis-agnosia: written [Cleveland Clinic; NCBI StatPearls NBK493156 via WebSearch] | badged: none (confirmed)
+dis-agnosic-alexia: written [Wikipedia pure alexia; NCBI StatPearls NBK557669; MedLink via WebSearch] | badged: none (confirmed)
+dis-agoraphobia-without-panic-history: written [AJP 1995; NCBI StatPearls NBK554387; PMC6548607 via WebSearch] | badged: none (confirmed)

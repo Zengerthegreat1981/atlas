@@ -1,0 +1,50 @@
+ins-functional-limitations-profile: written [University of Plymouth Psychometric Tests FLP; Shirley Ryan AbilityLab SIP; RAND Corporation Stewart Ware Brook 1977 via WebSearch] | badged: unverified
+ins-functional-near-infrared-spectroscopy: written [SPIE JBO test-retest prefrontal affective pictures; PMC8647484; SPIE JBO ICC tutorial via WebSearch] | badged: unverified
+ins-functionality-appreciation-scale: written [PubMed 28822275 Alleva 2017; University of Padua Cerea 2021 Italian; PMC10577199 Feng 2023 Rasch via WebSearch] | badged: none (confirmed)
+ins-fundamental-interpersonal-relations-orientation: written [The Myers-Briggs Company FIRO Validity Technical Guide; The Myers-Briggs Company Reliability Validity; Emporia State University McGurk 1978 via WebSearch] | badged: unverified
+ins-funkenstein-test: written [PMC7780274; PMC5662972; PMC3551396 via WebSearch] | badged: unverified
+ins-future-anxiety-scale: written [Scielo ISCIII Future Anxiety concept measurement; Springer BMC Psychiatry doi 10.1186/s12888-024-05822-z; IMR Press Alpha Psychiatry Turkish adaptation via WebSearch] | badged: none (confirmed)
+ins-future-life-events-scale: written [PMC2796024 Life Events Checklist Korean; PMC4296169; core.ac.uk LIFES 2020 via WebSearch] | badged: unverified
+ins-gaf-scale: written [Springer Annals of General Psychiatry doi 10.1186/1744-859X-9-20; PMC3036670; PMC4287015 via WebSearch] | badged: unverified
+ins-galton-whistle: written [Association for Psychological Science Galton Whistle; Science Museum Group; Hearing Aid Museum via WebSearch] | badged: unverified
+ins-galveston-orientation-and-amnesia-test: written [Houston Methodist Scholars GOAT practical scale; Revista da Escola de Enfermagem da USP 2009 Brazilian validation; Physio-pedia via WebSearch] | badged: none (confirmed)
+ins-gamblers-beliefs-questionnaire: written [Digital Commons at Memphis Steenbergh 2002; Digital Commons at Memphis Marchetti 2016 Italian; Digital Commons at Memphis Winfree 2015 via WebSearch] | badged: none (confirmed)
+ins-gambling-abstinence-self-efficacy-scale: written [University of Calgary PRISM Hodgins Peden Makarchuk 2004; Informa Healthcare doi 10.1080/14459790412331296947; PMC5477641 via WebSearch] | badged: unverified
+ins-gambling-behavior-inventory: written [Nottingham Trent University irep.ntu.ac.uk Griffiths; PMC9684656 GDIT; PMC3971445 OPGBI via WebSearch] | badged: unverified
+ins-gambling-cognitions-inventory: written [IDEAS RePEc McInnes Hodgins Holub 2014; University of Calgary GCI scoring; PMC5744070 Dutch study via WebSearch] | badged: none (confirmed)
+ins-gambling-motives-questionnaire: written [PubMed 18554344 Stewart Zack 2008; Springer doi 10.1007/s10899-014-9467-0; University of Liege ORBi GMQ-F French via WebSearch] | badged: none (confirmed)
+ins-gambling-severity-index: written [University of Houston Dellis 2014 South African PGSI; PMC10628014 Turkish validation; PMC7112728 Spanish CFA via WebSearch] | badged: none (confirmed)
+ins-gambling-timeline-followback: written [Digital Commons at Memphis Behavioral Assessment TLFB; University of Calgary TLFB Gamblers Validity; Springer doi 10.1007/s10899-005-5561-7 via WebSearch] | badged: none (confirmed)
+ins-game-addiction-scale: written [University of Hull dhi.ac.uk Lemmens 2009; PubMed 27160387 French German adults; PMC6131318 IRT analysis via WebSearch] | badged: none (confirmed)
+ins-game-of-dice-task: written [Frontiers in Psychology doi 10.3389/fpsyg.2023.1254179 Buelow 2023; Millisecond GDT library manual; University of Alberta Brand KS05 via WebSearch] | badged: unverified
+ins-gay-affirmative-practice-survey: written [SSWR 2015 Gandy Crisp McKinzie; University of Zaragoza GAP-ES 2024; Frontiers in Public Health doi 10.3389/fpubh.2024.1384429 GAP-PL via WebSearch] | badged: none (confirmed)
+ins-geller-seifter-test: written [UCL discovery-pp.ucl.ac.uk Oberrauch 2019; Wikipedia Vogel Conflict Test comparison; PMC4804324 via WebSearch] | badged: unverified
+ins-gender-feminine-scale: written [Wikipedia Bem Sex-Role Inventory; ResearchGate Holt Ellis 1998; Frontiers in Psychology doi 10.3389/fpsyg.2016.00956 TMF via WebSearch] | badged: unverified
+ins-gender-masculine-scale: written [Wikipedia Bem Sex-Role Inventory; ResearchGate Holt Ellis 1998; University of Murcia Gomez-Berrocal Spanish BSRI via WebSearch] | badged: unverified
+ins-gender-minority-stress-and-resilience-measure: written [PMC7678225 Testa 2015; University of Naples IRIS Scandurra 2020 Italian; Scielo Brazil GMSR validity via WebSearch] | badged: none (confirmed)
+ins-gender-role-assessment-schedule-adult: written [PMC7116055 GERAS; ResearchGate Holt Ellis BSRI follow-up; PMC11985821 Persian PAQ via WebSearch] | badged: unverified
+ins-gender-role-conflict-scale: written [University of Connecticut O'Neil CFA GRCS; PMC6043761 German GRCS-SF; University of Kentucky Scholars Hammer bifactor via WebSearch] | badged: none (confirmed)
+ins-gender-role-journey-measure: written [Springer doi 10.1007/BF00299279 O'Neil Egan Owen Murry 1993; University of Connecticut James O'Neil GRJM manuscripts; PMC7116055 via WebSearch] | badged: unverified
+ins-genderbread-person: written [The Safe Zone Project Genderbread Person; Public Health Post Genderbread Person 3.0; PMC10697610 Gender Self-Report via WebSearch] | badged: unverified
+ins-genderism-and-transphobia-scale: written [ProQuest Hill Willoughby 2005 doi 10.1007/s11199-005-7140-x; University of Minnesota Experts Tebbe Moradi Ege GTS-R; Universitas Gadjah Mada GTS-SV via WebSearch] | badged: unverified
+ins-general-ability-index: written [Eastern Illinois University Canivez 2010 Buros WAIS-IV review; Pearson Assessments WAIS-IV; Dyslexic Advantage GAI overview via WebSearch] | badged: unverified
+ins-general-alcoholics-anonymous-tools-of-recovery-scale: written [PMC9951623 twelve-step test-retest table; University at Buffalo ResearchConnect AAI scale; PMC3707937 Greenfield Tonigan via WebSearch] | badged: unverified
+ins-general-aptitude-test-battery: written [Wikipedia GATB; Frontiers in Psychology doi 10.3389/fpsyg.2019.02227 Salgado Moscoso 2019; National Academies Press NRC review via WebSearch] | badged: unverified
+ins-general-assessment-of-personality-disorders-gapd: written [University of Amsterdam DARE GAPD factor structure; PubMed 23536975; NYU IFP GAPD abstracts via WebSearch] | badged: unverified
+ins-general-attitude-and-belief-scale: written [Springer doi 10.1023/A:1024911014579; SAGE Open Owings 2013; Dergipark SGABS Turkish via WebSearch] | badged: none (confirmed)
+ins-general-behavior-inventory: written [Wikipedia GBI; PMC4355320; University of North Carolina ericyoungstrom Danielson 2003 via WebSearch] | badged: none (confirmed)
+ins-general-causality-orientations-scale: written [Self-Determination Theory GCOS; PMC4267906; Self-Determination Theory Vallerand Blais Lacouture Deci 1987 via WebSearch] | badged: none (confirmed)
+ins-general-culture-scale: written [PMC3965488 OCAI validation; Vilnius University journals.vu.lt HVIC Lithuanian; PMC9477359 ASK-G via WebSearch] | badged: unverified
+ins-general-ethnic-discrimination-scale: written [Springer doi 10.1007/s10865-005-9029-0 Landrine Klonoff 2006; PMC3474598; PMC8365779 CHIS review via WebSearch] | badged: unverified
+ins-general-ethnicity-questionnaire: written [Stanford University Culture Emotion Lab GEQ; UNLV Viri WPA 2009; Arab Psychology Database GEQ via WebSearch] | badged: unverified
+ins-general-health-questionnaire: written [PubMed 9122299 Goldberg 1997 WHO study; Wikipedia GHQ; BioMed Central doi 10.1186/1477-7525-1-66 via WebSearch] | badged: none (confirmed)
+ins-general-mental-health-distress-scale: written [PMC11919097 Kessler K6 K10 reliability generalization; PMC5658946 Arabic Kessler; PMC10094685 Mongolia Brain Overwork Scale via WebSearch] | badged: unverified
+ins-general-neuropsychological-deficit-scale: written [Wikipedia Ralph Reitan; Springer doi 10.1007/978-1-4757-9820-3_4; Nova Southeastern University HRB faculty articles via WebSearch] | badged: unverified
+ins-general-nordic-questionnaire-for-psychological-and-social-factors-at-work: written [NIOSH archive.cdc.gov QPSNordic; Karolinska Institutet Wannstrom thesis; STAMI Norway Rasch analysis via WebSearch] | badged: none (confirmed)
+ins-general-occupational-themes: written [Wikipedia Strong Interest Inventory; The Myers-Briggs Company validity page; UMass Open Publishing PARE Vol 30 via WebSearch] | badged: unverified
+ins-general-risk-appraisal-scale: written [Zhang Highhouse Nye GRiPS; PMC7593702 HRAS-13; PMC7906483 CORAS via WebSearch] | badged: unverified
+ins-general-self-efficacy-scale: written [Freie Universitat Berlin GSE; Freie Universitat Berlin 14 cultures; University of Konstanz KOPS universal construct via WebSearch] | badged: none (confirmed)
+ins-general-temperament-survey: written [Notre Dame University Clark 2005 scale construction; Michigan State University adult temperament dissertation; PMC2810834 TCI review via WebSearch] | badged: unverified
+ins-generalized-anxiety-disorder-7: written [University of Washington GAD-7 reference; PubMed 16717171 Spitzer 2006; PubMed 18388841 2008 general population via WebSearch] | badged: none (confirmed)
+ins-generalized-anxiety-disorder-questionnaire-iv: written [Pennsylvania State University GAD-Q-IV reliability validity; PMC5695386 postpartum mothers; Monash University four racial groups via WebSearch] | badged: none (confirmed)
+ins-generalized-anxiety-disorder-severity-scale: written [Washington University in St. Louis Profiles GADSS older adults; PubMed 18839400 Weiss 2009; PMC2709998 via WebSearch] | badged: none (confirmed)

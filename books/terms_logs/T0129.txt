@@ -1,0 +1,50 @@
+ins-fecal-occult-blood-test-fobt: written [AAFP 2014; PMC3832630 Korean national screening program; PMC6634323 systematic review meta-analysis via WebSearch] | badged: none (confirmed)
+ins-feedback-form-beck: written [King Saud University faculty CBT worksheet; Strathprints Rihacek 2023; PMC4867876 via WebSearch] | badged: unverified
+ins-feeling-and-thinking-scale: written [PMC9519822; PMC9213431; PubMed 40426421 BEES via WebSearch] | badged: unverified
+ins-feeling-thermometer: written [SAGE Research Methods; Wikipedia; Hebrew University of Jerusalem CRIS Gidron via WebSearch] | badged: unverified
+ins-feeling-word-checklist: written [Lund University Research Portal Lindqvist 2017; PMC3359013; PMC4557990 via WebSearch] | badged: unverified
+ins-feelings-of-fatness-questionnaire: written [Journal of Eating Disorders doi 10.1186/s40337-021-00401-z Zhang Burns Touyz 2021; PMC8170806; PubMed 8293029 via WebSearch] | badged: unverified
+ins-felder-silverman-learning-styles-index: written [PEER ASEE Lee Wise Litzinger Felder 2005; CCSENet psychometric analysis ILS; AGRIS FAO ILS validity analysis via WebSearch] | badged: none (confirmed)
+ins-female-experiences-interview-schedule: written [PMC12009447 DISEX-F; UT Austin Meston Lab Meston Derogatis 2002; PubMed 10782451 FSFI via WebSearch] | badged: unverified
+ins-female-sexual-distress-scale: written [UT Austin Meston Lab Meston Derogatis 2002; PMC12009447; PubMed 10782451 via WebSearch] | badged: none (confirmed)
+ins-female-sexual-function-index: written [PubMed 10782451 Rosen 2000; UT Austin Meston Lab Meston Derogatis 2002; PMC12009447 via WebSearch] | badged: none (confirmed)
+ins-feminine-gender-role-stress-scale: written [Virginia Tech VTechWorks Gillespie 1990; Springer doi 10.1007/978-1-4419-1465-1_7; DergiPark Koc Haskan Avci Bayar via WebSearch] | badged: none (confirmed)
+ins-feminist-couple-therapy-scale: written [University of Arizona Experts FaCTS validity; Informa Healthcare doi 10.1080/08952830903079060; Purdue e-Pubs Black dissertation via WebSearch] | badged: none (confirmed)
+ins-feminist-family-therapist-behavior-checklist: written [Purdue e-Pubs Chaney dissertation; Scilit 1988 journal article record; Purdue e-Pubs Black dissertation via WebSearch] | badged: none (confirmed)
+ins-feminist-therapy-behaviors-revised: written [Purdue e-Pubs Chaney dissertation; Purdue e-Pubs Black dissertation; University of Arizona Experts FaCTS via WebSearch] | badged: unverified
+ins-fidgetometer: written [PMC11246969; PubMed 39011341; Durham University Repository via WebSearch] | badged: unverified
+ins-figley-compassion-fatigue-self-test: written [Springer doi 10.1007/s10615-007-0091-7; PMC2699394; OVC ojp.gov cf social workers via WebSearch] | badged: none (confirmed)
+ins-figure-drawing: written [PMC8238768; Wikipedia Draw-A-Man Test; PMC3597590 via WebSearch] | badged: none (confirmed)
+ins-find-your-interests-inventory: written [O*NET Resource Center IP-SF; Wikipedia Strong Interest Inventory; Washington State University Liao et al 2008 via WebSearch] | badged: unverified
+ins-finding-meaning-through-caregiving-scale: written [University of Wisconsin caregiving.education companion references; Cambridge University Press cross-cultural appropriateness; PMC3089433 via WebSearch] | badged: unverified
+ins-finger-localization-test: written [JAMA Network Benton Cohen 1955; 49th Shelf PAR Contributions to Neuropsychological Assessment; PubMed 23373578 via WebSearch] | badged: unverified
+ins-finger-oscillation-test: written [Springer doi 10.1007/978-0-387-79948-3_178; UTHSA Scholars finger tapping alternate hands; Cambridge University Press JINS qualitative features via WebSearch] | badged: none (confirmed)
+ins-finger-tapping-test: written [Springer doi 10.1007/978-0-387-79948-3_178; UTHSA Scholars FTT performance validity; Universidad de La Rioja computerized FTT via WebSearch] | badged: none (confirmed)
+ins-fink-green-bender-test: written [Wikipedia Bender-Gestalt Test; PMC3080354; Pontificia Universidad Javeriana via WebSearch] | badged: unverified
+ins-finnegan-neonatal-abstinence-scoring-system: written [PubMed 29045256; PMC7319884; Duke University Scholars NASSCORES via WebSearch] | badged: unverified
+ins-fire-proclivity-scale: written [Springer doi 10.1007/s10862-022-10011-x; Canterbury Christ Church University Repository Gannon Barrowcliffe 2012; OJP firesetting general population via WebSearch] | badged: none (confirmed)
+ins-fire-setting-scale: written [Canterbury Christ Church University Repository Gannon Barrowcliffe 2012; PMC9323425 Adapted Firesetting Assessment Scale; University of Kent Academic Repository Firesetting Questionnaire via WebSearch] | badged: none (confirmed)
+ins-firesetting-risk-interview: written [Springer doi 10.1007/BF00913791 Kolko Kazdin 1989; Cambridge University Press SAFARI; University of Kent Academic Repository Firesetting Questionnaire via WebSearch] | badged: unverified
+ins-firestone-assessment-of-self-destructive-thoughts: written [PAR Inc FAST FASI; Glendon Association; Psychology Today via WebSearch] | badged: unverified
+ins-firo-b: written [The Myers-Briggs Company FIRO-B reliability validity; The Myers-Briggs Company FIRO Validity technical guide; Wikipedia FIRO-B via WebSearch] | badged: unverified
+ins-five-dimensional-altered-states-of-consciousness-rating-scale: written [PMC10851631; EBSCO Danish validation; PMC2930851 OAV psychometric evaluation via WebSearch] | badged: none (confirmed)
+ins-five-dimensional-personality-test-5dpt: written [VU University Amsterdam Research Portal van Kampen 2012; University of Colorado Colorado Springs 2008 study; VU University Amsterdam Research Portal Italian version via WebSearch] | badged: none (confirmed)
+ins-five-factor-borderline-inventory: written [University of Kentucky Scholars construct validity; University of Kentucky Mullins-Sweatt 2012; PMC8815147 Persian FFBI-SF via WebSearch] | badged: none (confirmed)
+ins-five-factor-histrionic-inventory: written [SciELO IDCP-HPD study; PMC7347654; Magiran brief histrionic personality symptoms scale via WebSearch] | badged: unverified
+ins-five-factor-model-rating-form: written [PMC3682410; University of Kentucky Scholars abbreviated instrument; University of Kentucky Scholars convergent discriminant validity via WebSearch] | badged: none (confirmed)
+ins-five-factor-model-score-sheet: written [PMC3682410 Few et al FFMSS; University of Kentucky cam.as.uky.edu; University of Kentucky Scholars factor structure investigation via WebSearch] | badged: none (confirmed)
+ins-five-factor-narcissism-inventory-ffni: written [University of Munster Jauk 2022 German FFNI; PMC10149890; University of Georgia FFNI-SF via WebSearch] | badged: none (confirmed)
+ins-five-factor-nonverbal-personality-questionnaire: written [International Islamic University Malaysia 2018 adaptation; UNAM Biblat Liberabit Spanish FF-NPQ; BMC Psychiatry clinical sample values via WebSearch] | badged: none (confirmed)
+ins-five-factor-obsessive-compulsive-inventory: written [Australian National University research portal; Florida State University cprlab; University of Kentucky math.as.uky.edu via WebSearch] | badged: unverified
+ins-five-factor-personality-inventory-for-icd-11-fficd: written [University of Kentucky Scholars FFiCD facet-level assessment; University of Liege ORBi Le Corff measurement invariance; PMC8636038 editorial via WebSearch] | badged: none (confirmed)
+ins-five-factor-schizotypal-inventory: written [University of Kentucky Scholars conceptualization assessment schizotypal traits; University of Kentucky bio.as.uky.edu; PMC4834869 via WebSearch] | badged: unverified
+ins-five-factor-wellness-evaluation-of-lifestyle: written [University of Connecticut M3EWB WEL; PMC4110524; PMC6292717 via WebSearch] | badged: none (confirmed)
+ins-five-factor-wellness-inventory: written [University of Connecticut M3EWB 5F-WEL; PMC6292717; PMC10756427 psychometric synthesis 2020 via WebSearch] | badged: none (confirmed)
+ins-five-love-languages-profile-for-couples: written [Millersville University Bland McQueen; California State University Sacramento Scholars Love Languages Scale Validation; PMC9216579 via WebSearch] | badged: unverified
+ins-fk-index: written [IONOS Digital Guide readability index; PubMed 18867058 Flesch-Kincaid original; PMC11181007 readability formula comparison via WebSearch] | badged: unverified
+ins-flags-emotional-screening-tool: written [Springer doi 10.1007/s10826-025-03093-0 SCARED-5; PubMed 22826567 HEADS-ED; Johns Hopkins University Nursing systematic review via WebSearch] | badged: unverified
+ins-flanagan-aptitude-classification-tests: written [University of Nebraska-Lincoln Buros Marketplace; Taylor and Francis FACT overview; University of Baghdad FACT translation validity via WebSearch] | badged: unverified
+ins-fleishman-job-analysis-survey: written [IOS Press doi 10.3233/WOR-220004 Ghanbari Persian FJAS; Universite Paris 8; University of Baltimore Dierdorff Wilson meta-analysis via WebSearch] | badged: none (confirmed)
+ins-fleiss-kappa: written [Wikipedia Fleiss Kappa; PMC8243202; arXiv 2303.12502 via WebSearch] | badged: none (confirmed)
+ins-flexilevel-test: written [ETS Self-Scoring Flexilevel Test; University of Hertfordshire Research Archive computer science undergraduates; ETS theoretical study measurement effectiveness via WebSearch] | badged: unverified
+ins-flinders-fatigue-scale: written [University of Pennsylvania CBTI FFS original article; University of Pennsylvania CBTI Cameron 2017; Flinders University ResearchNow via WebSearch] | badged: none (confirmed)

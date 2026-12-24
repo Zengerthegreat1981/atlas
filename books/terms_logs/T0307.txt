@@ -1,0 +1,61 @@
+LIST T0307 CLAIMED. Starting processing (0/50). Continuing techniques scope (tec- slugs) per coordinator instruction.
+tec-why-why-why-exercise: unverified, ACT rumination exercise (exact content unconfirmed).
+tec-will-therapy: confirmed, Otto Rank's will-centered psychotherapy.
+tec-willingness-dial: unverified, hypnotherapy willingness-gradation technique.
+tec-willingness-switch: confirmed, ACT social anxiety group therapy metaphor.
+tec-willingness-thermostat-metaphor: confirmed, ACT anxiety willingness/control metaphor.
+LIST T0307 PROGRESS (5/50 processed through tec-willingness-thermostat-metaphor). Continuing per coordinator instruction.
+tec-willingness-with-an-avatar-exercise: unverified, ACT avatar visualization (exact content unconfirmed).
+tec-win-win-negotiation: confirmed, Fisher/Ury principled negotiation.
+tec-windmill-motions: unverified, body psychotherapy movement technique.
+tec-wise-person-exercise: unverified, inner-wisdom visualization technique.
+tec-wise-speech: confirmed, Rick Hanson's mindful communication practice.
+LIST T0307 PROGRESS (10/50 processed through tec-wise-speech). Continuing per coordinator instruction.
+tec-wish-sculptures: unverified, family sculpting variant (specific Andolfi attribution unconfirmed).
+tec-withdrawal-design: confirmed, ABA single-subject reversal design.
+tec-withdrawer-reengagement: confirmed, EFT Stage 2 change event.
+tec-without-memory-or-desire: confirmed, Bion's psychoanalytic technical discipline.
+tec-witnessing-a-childhood-origin: confirmed, IFS exile witnessing phase.
+LIST T0307 PROGRESS (15/50 processed through tec-witnessing-a-childhood-origin). Continuing per coordinator instruction.
+tec-wolfes-focusing-technique: unverified, likely Gendlin Focusing adaptation (exact content unconfirmed).
+tec-wonderfulness-interview: confirmed, Epston's narrative therapy technique.
+tec-word-association-technique: confirmed, Jung's unconscious-complex assessment method.
+tec-word-for-word-reflections: unverified, person-centred verbatim reflection style.
+tec-word-repetition-exercise: confirmed, ACT "milk milk milk" defusion technique.
+LIST T0307 PROGRESS (20/50 processed through tec-word-repetition-exercise). Continuing per coordinator instruction.
+tec-work-therapy: unverified, psychiatric rehabilitation via work activities.
+tec-working-memory-training: confirmed, n-back cognitive training (mixed evidence).
+tec-working-on-what-works: confirmed, SFBT solution-building principle.
+tec-working-the-edge: unverified, MBCT mindful-distance concept.
+tec-workplace-counselling: confirmed, EAP-delivered brief counselling.
+LIST T0307 PROGRESS (25/50 processed through tec-workplace-counselling). Continuing per coordinator instruction.
+tec-world-technique: confirmed, Lowenfeld's sand-tray child psychotherapy.
+tec-worry-chain: confirmed, Wells's GAD catastrophizing-chain model.
+tec-worry-postponement: confirmed, Borkovec stimulus-control technique (mixed evidence).
+tec-worry-surfing: confirmed, mindfulness-based worry/anxiety technique.
+tec-worry-time: confirmed, Borkovec et al. 1983 scheduled worry stimulus control.
+LIST T0307 PROGRESS (30/50 processed through tec-worry-time). Continuing per coordinator instruction.
+tec-worry-tree: confirmed, Butler/Hope CBT decision flowchart.
+tec-worrying-chair-technique: unverified, Bruges Model stimulus-control variant.
+tec-worrying-diary-technique: unverified, Bruges Model worry-diary variant.
+tec-worsening-problem-intervention: confirmed, MRI/Palo Alto strategic "more of the same" technique.
+tec-worst-case-scenario-exercise: unverified, Bannink solution-focused trauma exercise.
+LIST T0307 PROGRESS (35/50 processed through tec-worst-case-scenario-exercise). Continuing per coordinator instruction.
+tec-worst-case-scenario-technique: confirmed, Ellis/Beck decatastrophizing.
+tec-wraparound-approach: confirmed, team-based child/family care coordination.
+tec-wraparound-services: confirmed, multi-stressed family service coordination model.
+tec-wreathing-protocol: confirmed, Fine/Berkowitz EMDR+hypnosis dissociation protocol.
+tec-wrist-counter: confirmed, behavioral self-monitoring tally device.
+LIST T0307 PROGRESS (40/50 processed through tec-wrist-counter). Continuing per coordinator instruction.
+tec-write-read-and-burn-technique: confirmed, Milwaukee Brief Therapy Center release ritual.
+tec-write-your-own-epitaph: confirmed, ACT anger values-clarification exercise.
+tec-writing-your-autobiography-exercise: unverified, ACT self-as-context exercise (exact content unconfirmed).
+tec-written-emotional-disclosure: confirmed, Pennebaker expressive writing for trauma.
+tec-xyz-formula-for-a-complaint: unverified, likely "When you X, I feel Y" complaint formula.
+LIST T0307 PROGRESS (45/50 processed through tec-xyz-formula-for-a-complaint). Continuing per coordinator instruction.
+tec-yellow-hat: confirmed, de Bono Six Thinking Hats benefits/optimism hat.
+tec-yes-and-no-exercise: confirmed, ACT acceptance-vs-avoidance contrast exercise.
+tec-yes-set: unverified, solution-focused agreement-building technique.
+tec-yoga: confirmed, adjunctive mind-body technique for mood/anxiety.
+tec-yoga-and-mindfulness-based-cognitive-therapy: confirmed, Pradhan's Y-MBCT integrative model.
+LIST T0307 COMPLETE (50/50 tec- slugs). Verified via comm -23 against list file - zero missing slugs.

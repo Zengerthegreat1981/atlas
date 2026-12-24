@@ -1,0 +1,62 @@
+LIST T0720 CLAIMED. Starting processing (0/50). Self-advanced from completed T0719 per coordinator instruction.
+thk-stephen-laberge: confirmed, lucid dreaming pioneer.
+thk-stephen-laurence: confirmed, philosopher of concepts, Sheffield.
+thk-stephen-lewandowsky: confirmed, misinformation and climate denial researcher.
+thk-stephen-m-sonnenberg: confirmed, trauma of war psychoanalyst.
+thk-stephen-malloch: confirmed, communicative musicality originator.
+LIST T0720 PROGRESS (5/50 processed through thk-stephen-malloch). Continuing per coordinator instruction.
+thk-stephen-manuck: confirmed, cardiovascular reactivity researcher.
+thk-stephen-maren: confirmed, fear conditioning neuroscientist.
+thk-stephen-n-haynes: confirmed, behavioral assessment methodology.
+thk-stephen-regel: confirmed, UK trauma studies founder.
+thk-stephen-stich: confirmed, eliminative materialism philosopher.
+LIST T0720 PROGRESS (10/50 processed through thk-stephen-stich). Continuing per coordinator instruction.
+thk-stephen-wolinsky: confirmed, Quantum Psychology founder.
+thk-stevan-lars-nielsen: unverified, REBT psychologist, limited biographical data.
+thk-steve-berglas: confirmed, self-handicapping researcher.
+thk-steven-beach: confirmed, marital therapy and depression researcher.
+thk-steven-cooper: confirmed, relational psychoanalyst, Psychoanalytic Dialogues editor.
+LIST T0720 PROGRESS (15/50 processed through thk-steven-cooper). Continuing per coordinator instruction.
+thk-steven-d-hollon: confirmed, cognitive therapy for depression researcher.
+thk-steven-ellman: confirmed, psychoanalysis and sleep/dreams researcher.
+thk-steven-hyman: confirmed, former NIMH director and Harvard provost.
+thk-steven-jay-lynn: confirmed, hypnosis and dissociation researcher.
+thk-steven-knoblauch: confirmed, rhythm and embodiment relational psychoanalyst.
+LIST T0720 PROGRESS (20/50 processed through thk-steven-knoblauch). Continuing per coordinator instruction.
+thk-steven-maier: confirmed, learned helplessness co-originator.
+thk-steven-n-gold: confirmed, trauma resolution program founder.
+thk-steven-slate: confirmed, Freedom Model addiction author.
+thk-steven-stern: unverified, likely name mismatch for Donnel B. Stern, enactment theorist.
+thk-steven-stosny: confirmed, CompassionPower founder, Stosny model.
+LIST T0720 PROGRESS (25/50 processed through thk-steven-stosny). Continuing per coordinator instruction.
+thk-stirling-moorey: confirmed, CBT for cancer co-developer.
+thk-stuart-brown: confirmed, National Institute for Play founder.
+thk-sue-gerhardt: confirmed, Why Love Matters author.
+thk-sue-savage-rumbaugh: confirmed, bonobo language researcher; gap on 2012 neglect controversy.
+thk-sue-wilkinson: confirmed, feminist discursive psychologist.
+LIST T0720 PROGRESS (30/50 processed through thk-sue-wilkinson). Continuing per coordinator instruction.
+thk-sumiko-iwao: confirmed, Japanese social psychologist, Keio professor emerita.
+thk-suniya-luthar: confirmed, resilience researcher, Authentic Connections co-founder.
+thk-susan-aach-feldman: unverified, developmental art therapy co-theorist, limited biography.
+thk-susan-bach: confirmed, Jungian spontaneous painting analyst.
+thk-susan-belangee: unverified, NASAP executive director, limited biography.
+LIST T0720 PROGRESS (35/50 processed through thk-susan-belangee). Continuing per coordinator instruction.
+thk-susan-blackmore: confirmed, memetics and consciousness theorist.
+thk-susan-coates: confirmed, childhood gender identity psychoanalyst; gap on reparative-approach controversy.
+thk-susan-dumais: confirmed, Latent Semantic Analysis co-developer.
+thk-susan-embretson: confirmed, item response theory psychometrician.
+thk-susan-fiske: confirmed, stereotype content model co-developer.
+LIST T0720 PROGRESS (40/50 processed through thk-susan-fiske). Continuing per coordinator instruction.
+thk-susan-folkman: confirmed, stress and coping co-developer, UCSF.
+thk-susan-h-mcdaniel: confirmed, family systems medicine, 2016 APA president.
+thk-susan-johnson: confirmed, Emotionally Focused Therapy co-creator.
+thk-susan-kavaler-adler: confirmed, developmental mourning theorist.
+thk-susan-m-orsillo: confirmed, acceptance-based behavioral therapy co-developer.
+LIST T0720 PROGRESS (45/50 processed through thk-susan-m-orsillo). Continuing per coordinator instruction.
+thk-susan-neufeldt: unverified, supervision researcher, limited biography.
+thk-susan-nolen-hoeksema: confirmed, rumination theory originator.
+thk-susannah-cahalan: confirmed, Brain on Fire author.
+thk-susanne-cook-greuter: unverified, ego development theorist, some unconfirmed details.
+thk-susie-orbach: confirmed, Fat Is a Feminist Issue author, Women's Therapy Centre co-founder.
+LIST T0720 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

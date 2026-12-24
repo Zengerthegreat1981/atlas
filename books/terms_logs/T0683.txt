@@ -1,0 +1,60 @@
+thk-evelyn-schwaber: confirmed, listening perspective theory, self psychology.
+thk-ewald-hecker: confirmed, hebephrenia 1871, Kahlbaum collaborator.
+thk-ewald-hering: confirmed, opponent color theory, Helmholtz rival.
+thk-ewald-w-busse: confirmed, Duke Center for Aging founder, APA president 1971.
+thk-ezequiel-chavez: confirmed, Mexican experimental psychology promoter, Porfiriato era.
+LIST T0683 PROGRESS (5/50 processed through thk-ezequiel-chavez). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ezzat-abdel-azim-el-tawil: unverified, likely poet subject of literary psychoanalysis, not a psychologist, flagged.
+thk-fabio-madeddu: confirmed, Milano-Bicocca clinical psychologist, personality disorders lab.
+thk-fahad-dalal: confirmed, Race Colour and Processes of Racialization 2002, group analyst.
+thk-fakhry-davids: confirmed, Internal Racism 2011, neo-Kleinian racism theory.
+thk-fanita-english: confirmed, racket feelings concept, Eric Berne colleague.
+LIST T0683 PROGRESS (10/50 processed through thk-fanita-english). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-fanny-brewster: confirmed, racial complex Jungian theory, Pacifica professor.
+thk-fanny-moser: confirmed, Swiss parapsychologist, Spuk 1950, Jung preface.
+thk-farag-abdel-qader-taha: confirmed, Arabic psychology dictionary co-author.
+thk-fathi-mustafa-al-zayat: confirmed, Egyptian cognitive psychology author, Mansoura.
+thk-faye-crosby: confirmed, relative deprivation gender, affirmative action advocate.
+LIST T0683 PROGRESS (15/50 processed through thk-faye-crosby). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-federico-kiesow: confirmed, Wundt assistant, first Italian psychology lab Turin.
+thk-fergus-craik: confirmed, levels of processing memory framework 1972.
+thk-fernando-flores: confirmed, Understanding Computers and Cognition, ontological coaching founder.
+thk-flora-rheta-schreiber: confirmed, Sybil 1973 author, case later disputed.
+thk-florence-goodenough: confirmed, Draw-a-Man test 1926, Goodenough-Harris revision.
+LIST T0683 PROGRESS (20/50 processed through thk-florence-goodenough). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-florence-hollis: confirmed, Casework psychosocial therapy 1964, person-in-situation.
+thk-florence-l-denmark: confirmed, APA president, Division 35 founder.
+thk-florence-w-kaslow: confirmed, couple family psychologist, EMDR handbook co-editor.
+thk-floyd-allport: confirmed, social psychology founder, J-Curve hypothesis 1934.
+thk-forest-scogin: confirmed, geropsychology bibliotherapy researcher, Alabama.
+LIST T0683 PROGRESS (25/50 processed through thk-forest-scogin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frances-anderson: confirmed, art therapy for children with disabilities, Fulbright 2001.
+thk-frances-c-dickson: unverified, single 1997 book chapter citation only, no independent bio found.
+thk-frances-graham: confirmed, infant heart rate orienting response, NAS 1988.
+thk-francesca-happe: confirmed, weak central coherence theory autism 1994, Frith student.
+thk-francis-cecil-sumner: confirmed, first Black psychology PhD 1920, Howard founder.
+LIST T0683 PROGRESS (30/50 processed through thk-francis-cecil-sumner). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-francis-crick: confirmed, Astonishing Hypothesis 1994, neural correlates of consciousness.
+thk-francis-galton-2: confirmed, psychometrics founder, eugenics discredited flagged.
+thk-francis-y-edgeworth: confirmed, Mathematical Psychics 1881, Edgeworth series.
+thk-franciscus-c-donders: confirmed, mental chronometry, subtraction method 1868.
+thk-franco-de-masi: confirmed, sadomasochistic perversion, psychosis treatment theory.
+LIST T0683 PROGRESS (35/50 processed through thk-franco-de-masi). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-francois-regnault: confirmed, Lacanian philosopher, Ornicar editorial board.
+thk-francois-tosquelles: confirmed, institutional psychotherapy founder, Saint-Alban.
+thk-frank-a-beach: confirmed, behavioral endocrinology founder, Hormones and Behavior 1948.
+thk-frank-angell: confirmed, Wundt student, Stanford Cornell lab founder.
+thk-frank-dattilio: confirmed, cognitive behavioral family therapy, Beck foreword.
+LIST T0683 PROGRESS (40/50 processed through thk-frank-dattilio). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frank-fincham: confirmed, marital attribution forgiveness research, Florida State.
+thk-frank-gilbreth: confirmed, time and motion study, therbligs, Gilbreth team.
+thk-frank-j-ayd: confirmed, chlorpromazine introduction 1953, amitriptyline 1960.
+thk-frank-j-floyd: unverified, PREP program co-author only, no independent bio found.
+thk-frank-jackson: confirmed, knowledge argument Mary's Room 1982, qualia philosopher.
+LIST T0683 PROGRESS (45/50 processed through thk-frank-jackson). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-frank-john-ninivaggi: confirmed, Envy Theory 2010, Yale Child Study Center.
+thk-frank-kline: unverified, single 1976 co-authored article only, no independent bio found.
+thk-frank-logan: confirmed, Hull-Spence learning theorist, micromolar theory.
+thk-frank-neuner: confirmed, Narrative Exposure Therapy co-developer, refugee PTSD.
+thk-frank-parsons: confirmed, vocational guidance founder, Choosing a Vocation 1909.
+LIST T0683 COMPLETE (50/50 slugs processed): thk-evelyn-schwaber through thk-frank-parsons, all written this session, zero Write-tool classifier blocks on thinker content files.

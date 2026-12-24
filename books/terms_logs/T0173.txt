@@ -1,0 +1,50 @@
+ins-single-session-impressions-and-feedback-tool: written [WebSearch - SSIFT, no psychometric data reported per registry] | badged: unverified
+ins-situation-test: written [WebSearch - no exact match, closest SJT format] | badged: unverified
+ins-situational-confidence-questionnaire: written [WebSearch - SCQ Annis Graham 1988, BSCQ r .56-.80] | badged: confirmed
+ins-situational-confidence-questionnaire-for-gambling: written [WebSearch - no exact match, closest CAMH-IGS] | badged: unverified
+ins-situational-humor-response-questionnaire: written [WebSearch - SHRQ Martin Lefcourt 1984, alpha .70-.85] | badged: confirmed
+ins-situational-judgment-test: written [WebSearch - SJT format, validity .34] | badged: confirmed
+ins-situational-test-of-emotional-management: written [WebSearch - STEM MacCann Roberts 2008, alpha .61, cross-linked] | badged: confirmed
+ins-situational-test-of-emotional-understanding: written [WebSearch - STEU MacCann Roberts 2008, alpha .42 weak, cross-linked] | badged: unverified
+ins-situational-tests: written [WebSearch - Arabic, no exact match found] | badged: unverified
+ins-six-item-orientation-memory-concentration-test: written [WebSearch - OMC Katzman 1983, autopsy plaque correlation] | badged: confirmed
+ins-sixteen-personality-factor-questionnaire: written [WebSearch - 16PF Cattell, convergent validity contested] | badged: confirmed
+ins-skills-confidence-inventory: written [WebSearch - SCI Betz, test-retest .83-.87] | badged: confirmed
+ins-skin-conductance-tests: written [WebSearch - psychophysiological method, SCR vs SCL reliability] | badged: confirmed
+ins-skin-picking-scale: written [WebSearch - SPS Keuthen 2001, SPS-R German alpha .93] | badged: confirmed
+ins-skinner-box: written [WebSearch - apparatus not questionnaire] | badged: unverified
+ins-slaton-westphal-functional-assessment-inventory: written [WebSearch - Slaton Westphal 1999, limited access to figures] | badged: unverified
+ins-sleep-associated-monitoring-index: written [WebSearch - SAMI, used in body image/insomnia study, no coefficients found] | badged: unverified
+ins-sleep-behavior-self-rating-scale: written [WebSearch - no exact match, closest SSRS] | badged: unverified
+ins-sleep-diary: written [WebSearch - 7-day reliability .70+, polysomnography kappa .87] | badged: confirmed
+ins-sleep-disorders-inventory-for-students: written [WebSearch - SDIS Luginbuehl 2008, n=821] | badged: confirmed
+ins-sleep-questionnaire-and-assessment-of-wakefulness: written [WebSearch - SQAW Stanford, no psychometric data found] | badged: unverified
+ins-slosson-intelligence-test: written [WebSearch - SIT, test-retest .83/.80, Stanford-Binet r .92] | badged: confirmed
+ins-slow-line-drawing-test: written [WebSearch - no exact match found] | badged: unverified
+ins-smaga-and-ross-integrated-battery: written [WebSearch - no exact match found] | badged: unverified
+ins-smoking-self-concept-scale: written [WebSearch - SSCS Shadel Mermelstein, alpha .74 unverified] | badged: unverified
+ins-smoking-self-efficacy-questionnaire: written [WebSearch - no exact match, related SETS/SSES/SASEQ] | badged: unverified
+ins-snaith-hamilton-pleasure-scale: written [WebSearch - SHAPS Snaith 1993, alpha .94] | badged: confirmed
+ins-snyders-marital-satisfaction-inventory: written [WebSearch - MSI-R Snyder, Spanish ICs .72] | badged: confirmed
+ins-snyder-state-hope-scale: written [WebSearch - Snyder 1996, distinct from dispositional scale] | badged: confirmed
+ins-social-academic-and-emotional-risk-behavior-screener: written [WebSearch - SAEBRS, n=1102 student version] | badged: confirmed
+ins-social-adaptation-self-evaluation-scale: written [WebSearch - SASS Bosc 1997, Turkish alpha .90] | badged: confirmed
+ins-social-adaptive-function-scale: written [WebSearch - no exact match, closest SAFE Harvey] | badged: unverified
+ins-social-adjustment-inventory-for-children-and-adolescents: written [WebSearch - SAICA John 1987, n=124] | badged: confirmed
+ins-social-adjustment-scale-ii: written [WebSearch - SAS-II, no direct coefficients, cross-linked SAS-SR] | badged: unverified
+ins-social-adjustment-scale-iii-family-version: written [WebSearch - no exact match found] | badged: unverified
+ins-social-adjustment-scale-self-report: written [WebSearch - SAS-SR, 2012 Gameroff study n=207] | badged: confirmed
+ins-social-adjustment-schedule: written [WebSearch - Weissman Bothwell 1976 original] | badged: confirmed
+ins-social-and-family-consequences-subscale: written [WebSearch - no exact match, Arabic burnout subscale] | badged: unverified
+ins-social-and-occupational-functioning-assessment-scale: written [WebSearch - SOFAS, DSM-IV Axis V] | badged: confirmed
+ins-social-anhedonia-scale: written [WebSearch - RSAS Eckblad Chapman, alpha >.80] | badged: confirmed
+ins-social-anxiety-scale-children: written [WebSearch - SASC-R La Greca Stone 1993] | badged: confirmed
+ins-social-anxiety-session-change-index: written [WebSearch - SASCI Hayes 2008, n=42] | badged: confirmed
+ins-social-anxiety-thoughts-questionnaire: written [WebSearch - no exact match, related SARQ/SCQ/SAQ/SATI] | badged: unverified
+ins-social-attitude-inventory: written [WebSearch - no exact match, closest Health Workers Attitude Inventory] | badged: unverified
+ins-social-avoidance-and-distress-scale: written [WebSearch - SADS Watson Friend 1969, KR-20 .94] | badged: confirmed
+ins-social-axioms-survey: written [WebSearch - SAS Leung Bond, SAS II factor reliabilities .79-.86] | badged: confirmed
+ins-social-behaviour-assessment-schedule: written [WebSearch - SBAS Platt 1980, cross-linked SBS] | badged: confirmed
+ins-social-behaviour-schedule: written [WebSearch - SBS Wykes Sturt 1986, n=421 SBS-17] | badged: confirmed
+ins-social-cognition-and-object-relations-scale: written [WebSearch - SCORS Westen, cross-linked SCORS-G] | badged: confirmed
+ins-social-cognition-and-object-relations-scale-global-rating-method-scors-g: written [WebSearch - SCORS-G, ICC >0.6, cross-linked SCORS] | badged: confirmed

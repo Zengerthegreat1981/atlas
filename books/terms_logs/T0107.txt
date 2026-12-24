@@ -1,0 +1,50 @@
+ins-binet-simon-scale: written [https://en.wikipedia.org/wiki/Binet%E2%80%93Simon_test] | Binet/Simon 1905 origin, mental age scoring confirmed via WebFetch; cross-linked | badged: unverified
+ins-binge-eating-scale: written [WebSearch summary] | BES Gormally et al 1982 16-item structure confirmed via search | badged: unverified
+ins-biographical-information-blank: written [WebSearch summary] | BIB biodata, Owens theory, validity ~.30-.37 confirmed via search; cross-linked | badged: unverified
+ins-biographical-inventories: written [WebSearch summary] | same biodata category confirmed via search; cross-linked | badged: unverified
+ins-biological-challenge-tests: written [WebSearch summary] | CO2/lactate panic provocation mechanisms confirmed via search | badged: unverified
+ins-bion-grid: written [WebSearch summary] | Bion 1963 Grid rows/columns structure confirmed via search | badged: unverified
+ins-bipolar-inventory-of-symptoms-scale: written [WebSearch summary] | BISS Bowden 2007 44/42-item structure, reliability confirmed via search | badged: unverified
+ins-bipolar-spectrum-diagnostic-scale: written [WebSearch summary] | BSDS Pies/Ghaemi 2005 structure, sensitivity/specificity confirmed via search | badged: unverified
+ins-birchwood-insight-scale: written [WebSearch summary] | BIS Birchwood 1994 8-item structure, factor studies confirmed via search | badged: unverified
+ins-birkbeck-mechanical-comprehension-test: written [WebSearch only] | no exact match confirmed; Bennett MCT, British Timothy I context described | badged: unverified
+ins-birleson-depression-self-rating-scale: written [WebSearch summary] | Birleson 1981 18-item DSRS structure confirmed via search | badged: unverified
+ins-bizarre-mentation-scale: written [WebSearch summary] | MMPI-2 BIZ 24-item content scale confirmed via search | badged: unverified
+ins-black-foot-test: written [WebSearch summary] | Corman 1961 Patte Noire 18-image structure confirmed via search | badged: unverified
+ins-black-intelligence-test-of-cultural-homogeneity: written [https://en.wikipedia.org/wiki/Black_Intelligence_Test_of_Cultural_Homogeneity] | BITCH-100 Williams 1972 confirmed via WebFetch | badged: unverified
+ins-black-personality-questionnaire: written [WebSearch only] | no exact match confirmed; Baldwin Africentric theory, ASC scale described | badged: unverified
+ins-black-racial-identity-attitude-scale: written [WebSearch summary] | RIAS-B Parham/Helms confirmed via search | badged: unverified
+ins-blacky-pictures: written [https://en.wikipedia.org/wiki/Blacky_pictures] | Blum 1947 12-card structure confirmed via WebFetch; cross-linked to ins-black-foot-test | badged: unverified
+ins-blatt-object-relations-scale: written [WebSearch summary] | Blatt 1976 Rorschach concept-of-object scale confirmed via search | badged: unverified
+ins-blessed-dementia-scale: written [WebSearch summary] | Blessed/Tomlinson/Roth 1968 22-item structure confirmed via search, score range discrepancy flagged | badged: unverified
+ins-blessed-information-memory-concentration-test: written [WebSearch summary] | BIMCT structure/reliability confirmed via search, item-count discrepancy flagged; cross-linked to ins-blessed-dementia-scale | badged: unverified
+ins-blob-tree: written [https://en.wikipedia.org/wiki/Blob_Tree] | Wilson/Long early 1980s non-verbal emotion tool confirmed via WebFetch | badged: unverified
+ins-block-design-tests: written [https://en.wikipedia.org/wiki/Block-design_test] | Kohs 1920/Wechsler adaptation confirmed via WebFetch | badged: unverified
+ins-blood-alcohol-level-bal: written [WebSearch summary] | BAL/BAC definition, legal thresholds, limitations confirmed via search | badged: unverified
+ins-blood-injection-symptom-scale: written [WebSearch summary] | BISS Page et al. 1997 3-factor structure confirmed via search | badged: unverified
+ins-blood-oxygenation-leveldependent-bold-fmri: written [https://en.wikipedia.org/wiki/Blood-oxygen-level-dependent_imaging] | BOLD fMRI Ogawa 1990 principle confirmed via WebFetch | badged: unverified
+ins-blum-s-blacky-pictures: written [https://en.wikipedia.org/wiki/Blacky_pictures] | likely duplicate of ins-blacky-pictures; cross-linked both ways | badged: unverified
+ins-body-adjustment-test: written [WebSearch summary] | Witkin TRTC/BAT field dependence confirmed via search | badged: unverified
+ins-body-and-health-questionnaire: written [WebSearch only] | no exact match confirmed; BSQ/BIQ/BPQ related instruments described | badged: unverified
+ins-body-appreciation-scale: written [WebSearch summary] | Avalos/Tylka/Wood-Barcalow 2005 13-item BAS and BAS-2 confirmed via search | badged: unverified
+ins-body-checking-and-avoidance-questionnaire: written [WebSearch summary] | Shafran et al. 2004 BCAQ confirmed via search; cross-linked to BCQ | badged: unverified
+ins-body-checking-questionnaire: written [WebSearch summary] | Reas et al. 2002 23-item BCQ confirmed via search; cross-linked to BCAQ | badged: unverified
+ins-body-dissatisfaction-subscale-edi-2: written [WebSearch summary] | EDI Body Dissatisfaction Subscale structure confirmed via search | badged: unverified
+ins-body-dysmorphic-disorder-symptom-scale-bdd-ss: written [WebSearch summary] | Wilhelm 2016 54-item BDD-SS confirmed via search | badged: unverified
+ins-body-image-acceptance-and-action-questionnaire: written [WebSearch summary] | Sandoz 2013 12-item BI-AAQ confirmed via search | badged: unverified
+ins-body-image-avoidance-questionnaire: written [WebSearch summary] | Rosen et al. 1991 19-item BIAQ confirmed via search | badged: unverified
+ins-body-image-continuum-scale: written [WebSearch only] | no exact match confirmed; CDRS/FRS/SRS/CGFRS related scales described | badged: unverified
+ins-body-mass-index-bmi: written [WebSearch summary] | Quetelet/Keys BMI history, formula, classification confirmed via search | badged: unverified
+ins-body-mind-spirit-well-being-inventory: written [WebSearch summary] | BMSWBI 4-scale structure confirmed via search | badged: unverified
+ins-body-parts-satisfaction-scale: written [WebSearch summary] | 1972 Psychology Today 24-item BPSS confirmed via search, distinguished from Secord/Jourard Body Cathexis | badged: unverified
+ins-body-perception-questionnaire: written [WebSearch summary] | Porges 1993 122-item BPQ confirmed via search | badged: unverified
+ins-body-sensations-interpretation-questionnaire: written [WebSearch summary] | Clark et al. 1997 27-item BSIQ confirmed via search | badged: unverified
+ins-body-sensations-questionnaire: written [WebSearch summary] | Chambless et al. 1984 BSQ 17/18-item discrepancy flagged, confirmed via search | badged: unverified
+ins-body-shape-questionnaire: written [WebSearch summary] | Cooper/Taylor/Cooper/Fairburn 1987 34-item structure confirmed via search | badged: unverified
+ins-body-sway-suggestibility-test: written [WebSearch summary] | Hull 1929/Moutin 1878 postural sway confirmed via search | badged: unverified
+ins-bogus-pipeline: written [https://en.wikipedia.org/wiki/Bogus_pipeline] | Sigall 1971 technique confirmed via WebFetch | badged: unverified
+ins-bonn-scale-for-the-assessment-of-basic-symptoms: written [WebSearch summary] | BSABS Gross/Huber 1987 92-item structure confirmed via search | badged: unverified
+ins-borderline-evaluation-of-severity-over-time-best: written [WebSearch summary] | Pfohl et al. 2009 15-item BEST confirmed via search | badged: unverified
+ins-borderline-interpersonal-relations-scale: written [WebSearch summary] | no exact match confirmed; Kwawer 1979 Rorschach system described | badged: unverified
+ins-borderline-pattern-scale-bps: written [WebSearch summary] | ICD-11 Borderline Pattern qualifier confirmed via search, validity debate flagged | badged: unverified
+ins-borderline-personality-disorder-severity-indexiv-adolescent-version: written [WebSearch summary] | BPDSI-IV-ado Schuppert/Nauta confirmed via search | badged: unverified

@@ -1,0 +1,8 @@
+content/en/concepts/con-shaman.md
+content/en/schools/scl-cultural-relativism.md
+content/en/schools/scl-economic-anthropology.md
+content/en/schools/scl-political-anthropology.md
+content/en/schools/scl-urban-anthropology.md
+content/en/works/wrk-african-systems.md
+content/en/works/wrk-politics-anthropology.md
+content/en/works/wrk-schism-continuity.md

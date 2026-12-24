@@ -1,0 +1,50 @@
+ins-suinn-test-anxiety-behavior-scale: written [WebSearch - STABS Suinn 1969 n=153] | badged: unverified
+ins-suitability-for-cognitive-therapy-rating-scale: written [WebSearch - likely SSCT variant, Safran Segal 1993] | badged: unverified
+ins-suitability-for-short-term-cognitive-therapy-questionnaire: written [WebSearch - SSCT Safran 1993, cross-linked] | badged: confirmed
+ins-summated-rating-scale: written [WebSearch - general Likert method] | badged: confirmed
+ins-sundel-problem-checklist: written [WebSearch - no exact match, Sundel textbook] | badged: unverified
+ins-sundel-problem-role-inventory: written [WebSearch - no exact match, Sundel textbook, cross-linked] | badged: unverified
+ins-sunnen-trance-scale: written [WebSearch - no exact match, hypnosis training manual] | badged: unverified
+ins-super-s-work-values-inventory: written [WebSearch - SWVI-R Super Zytowski] | badged: confirmed
+ins-superior-adult-tests: written [WebSearch - no exact match, likely Concept Mastery Test] | badged: unverified
+ins-superlative-self-presentation-scale: written [WebSearch - S scale Butcher Han 1995 MMPI-2] | badged: unverified
+ins-supernumerary-personality-inventory: written [WebSearch - SPI Paunonen 2002] | badged: unverified
+ins-supervision-adherence-and-guidance-evaluation: written [WebSearch - SAGE/Short-SAGE n=115] | badged: confirmed
+ins-supervision-questionnaire-revised: written [WebSearch - no exact match, closest SRM/SRQ] | badged: unverified
+ins-supervisor-adherence-measure: written [WebSearch - possibly SHIFT SAM 2016] | badged: unverified
+ins-supervisor-competency-scale: written [WebSearch - SCS CORE framework, reliability unknown] | badged: unverified
+ins-supervisor-rating-form: written [WebSearch - no exact match, closest SRM] | badged: unverified
+ins-supervisory-difficulties-questionnaire: written [WebSearch - no exact match found] | badged: unverified
+ins-supervisory-profile-record: written [WebSearch - SPR Buros listing, no psychometrics] | badged: unverified
+ins-supervisory-skills-survey: written [WebSearch - no exact match, closest SRM/systematic review] | badged: unverified
+ins-supervisory-styles-index: written [WebSearch - SSI Friedlander Ward 1984] | badged: confirmed
+ins-supervisory-styles-inventory: written [WebSearch - SSI Friedlander Ward 1984, cross-linked] | badged: confirmed
+ins-supervisory-working-alliance-inventory: written [WebSearch - SWAI Efstation Patton 1990 n=178] | badged: confirmed
+ins-support-and-resiliency-inventory: written [WebSearch - no exact match found] | badged: unverified
+ins-support-expectations-index: written [WebSearch - no exact match, adult attachment field] | badged: unverified
+ins-supports-intensity-scale: written [WebSearch - SIS AAIDD] | badged: confirmed
+ins-survey-of-homosexual-interactions: written [WebSearch - no exact match, historical Rorschach context] | badged: unverified
+ins-survey-of-interpersonal-values: written [WebSearch - SIV Gordon 1960 n=316] | badged: confirmed
+ins-survey-of-life-principles: written [WebSearch - SLP Ciarrochi ACT n=300] | badged: unverified
+ins-survey-of-pain-attitudes: written [WebSearch - SOPA Jensen Karoly 1987] | badged: confirmed
+ins-susceptibility-to-embarrassment-scale: written [WebSearch - SES 1997 vs Modigliani 1968] | badged: confirmed
+ins-sussex-oxford-compassion-scales: written [WebSearch - SOCS Gu et al 2020] | badged: confirmed
+ins-sutter-eyberg-student-behavior-inventory-revised: written [WebSearch - SESBI-R n=983] | badged: confirmed
+ins-swanson-nolan-and-pelham-rating-scale: written [WebSearch - SNAP-IV, typo fixed] | badged: confirmed
+ins-swedish-6-month-temperament-questionnaire: written [WebSearch - Persson-Blennow McNeil 1973 n=160] | badged: confirmed
+ins-swinburne-university-emotional-intelligence-test: written [WebSearch - SUEIT Palmer Stough n=1002] | badged: confirmed
+ins-syllable-span-test: written [WebSearch - no exact match, dictionary source] | badged: unverified
+ins-symbiotic-phenomena-content-scale: written [WebSearch - likely Urist MOA Scale] | badged: unverified
+ins-symbol-digit-modalities-test: written [WebSearch - SDMT MS research n=219] | badged: confirmed
+ins-symbolic-racism-scale: written [WebSearch - SR2K Henry Sears 2002 n=910066] | badged: confirmed
+ins-symlog: written [WebSearch - Bales SYMLOG, vendor claims] | badged: unverified
+ins-symptom-checklist-90-revised: written [WebSearch - SCL-90-R Derogatis 1977] | badged: confirmed
+ins-symptom-induction-test: written [WebSearch - no exact match, panic disorder provocation methods] | badged: unverified
+ins-symptom-onset-in-schizophrenia-inventory: written [WebSearch - SOS Perkins 2000 n=35, typo fixed] | badged: confirmed
+ins-symptom-related-behavioural-disturbance-scale: written [WebSearch - no exact match, closest DBDI/BEHAVE-AD, typo fixed] | badged: unverified
+ins-symptom-validity-scale: written [WebSearch - general SVT category, typo fixed] | badged: unverified
+ins-symptoms-of-traumatic-stress-child-version: written [WebSearch - no exact match, Ford textbook, typo fixed] | badged: unverified
+ins-syndrome-specific-tests: written [WebSearch - general ASEBA category] | badged: confirmed
+ins-synonym-antonym-test: written [WebSearch - general format, n=3469 2015 study] | badged: confirmed
+ins-synthetic-aperture-personality-assessment: written [WebSearch - SAPA Revelle] | badged: confirmed
+ins-syrian-symptoms-and-complaints-inventory: written [WebSearch - no exact match, related PHQ-15/SRQ-20/KID-PIN, typo fixed] | badged: unverified

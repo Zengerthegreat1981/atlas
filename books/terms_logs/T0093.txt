@@ -1,0 +1,50 @@
+dis-somatic-depression: written [no dedicated APA web entry found; based on secondary sources re: masked depression/somatic symptoms] | badged: unverified
+dis-somatic-symptom-and-related-disorders: written [https://psychiatryonline.org/doi/10.1176/appi.focus.11.4.525; Rief & Martin 2014 Annu Rev Clin Psychol] | DSM-5 category restructuring confirmed via WebSearch | badged: none (confirmed)
+dis-somatic-type-delusional-disorder: written [Merck Manual delusional disorder; DSM-5-TR secondary summaries via WebSearch] | badged: none (confirmed)
+dis-somatization-disorder: written [Psychiatric Times/Brown.edu history; DSM-IV-TR criteria via WebSearch] | badged: none (confirmed)
+dis-somatized-mental-disorder: written [Merck Manual overview of somatization; no exact term match found] | badged: unverified
+dis-somatizing-personality-disorder: written [encyclopedia.com somatization/personality disorder comorbidity research] | badged: unverified
+dis-somatoform-autonomic-dysfunction: written [gesund.bund.de ICD-10 F45.3; BMC Medicine bodily distress disorder ICD-11] | badged: none (confirmed)
+dis-somatoform-disorder-not-otherwise-specified: written [lumenlearning DSM-IV-TR 300.81 teaching materials] | badged: none (confirmed)
+dis-somatogenic-neurosis: written [Taylor & Francis secondary scholarship on Frankl's somatogenic/psychogenic/noogenic framework; term itself unconfirmed] | badged: unverified
+dis-somatopsychosis: written [no current psychiatric reference found; reconstructed from etymology and historical body/mind classification context] | badged: unverified
+dis-somesthetic-disorder: written [no DSM/ICD entry found; reconstructed from somesthesis/somatosensory concept] | badged: unverified
+dis-somnambulism: written [PMC/psychiatrictimes.com NREM parasomnia secondary sources via WebSearch] | badged: none (confirmed)
+dis-somniphobia: written [Cleveland Clinic; Sleep Foundation somniphobia pages via WebSearch] | badged: none (confirmed)
+dis-somnophilia: written [Wikipedia somnophilia; Univ Lincoln research via WebSearch] | badged: none (confirmed)
+dis-sophophobia: written [https://en.wiktionary.org/wiki/sophophobia] | dictionary/etymology confirmed via WebFetch; no clinical literature found | badged: unverified
+dis-soteriophobia: written [general wellness blogs via WebSearch; no clinical source found] | badged: unverified
+dis-source-amnesia: written [Wikipedia source amnesia; encyclopedia.com source monitoring; Johnson Hashtroudi Lindsay 1993 via WebSearch] | badged: none (confirmed)
+dis-space-phobia: written [Mayo Clinic/Cleveland Clinic/MSD Manuals agoraphobia via WebSearch] | badged: none (confirmed)
+dis-spacephobia: written [same sources as space-phobia; treated as variant spelling] | badged: none (confirmed)
+dis-spasmophilia: written [Merriam-Webster Medical; NIH MeSH tetany; Wikilectures via WebSearch] | badged: none (confirmed)
+dis-specific-developmental-disorders: written [NHS ICD-10 browser; Wikipedia specific developmental disorder via WebSearch] | badged: none (confirmed)
+dis-speaking-only-social-phobia: written [NHS/Cleveland Clinic selective mutism; DSM-5-TR performance-only specifier via WebSearch] | badged: unverified
+dis-specific-learning-disability-sld: written [psychiatry.org/APA specific learning disorder; secondary DSM-5 summaries via WebSearch] | badged: none (confirmed)
+dis-spectrophobia: written [Wikipedia spectrophobia; BetterHelp via WebSearch] | badged: none (confirmed)
+dis-speech-and-language-disorder: written [Psychology Today communication disorders; DSM-5 secondary summaries via WebSearch] | badged: none (confirmed)
+dis-speech-disorders: written [Healthline; Cincinnati Children's; ASHA via WebSearch] | badged: none (confirmed)
+dis-speech-sound-disorder: written [ASHA; Theravive DSM-5 315.39 via WebSearch] | badged: none (confirmed)
+dis-speech-disorders-in-children: written [Cincinnati Children's; ASHA via WebSearch] | badged: none (confirmed)
+dis-spelling-dyslexia: written [ASHA disorders of reading/writing; Psychology Today dysgraphia via WebSearch] | badged: unverified
+dis-spheksophobia: written [Wikipedia fear of wasps; DoveMed via WebSearch] | badged: none (confirmed)
+dis-spreading-depression: written [Wikipedia cortical spreading depression; PMC Pietrobon & Moskowitz via WebSearch] | badged: none (confirmed)
+dis-st-vituss-dance: written [PMC Sydenham's chorea review; Wikipedia; Brain & Life via WebSearch] | badged: none (confirmed)
+dis-stasiphobia: written [DoveMed; Wikipedia basophobia; OQLF terminology database via WebSearch] | badged: unverified
+dis-staurophobia: written [Phrontistery list of phobias via WebSearch; no clinical literature found] | badged: unverified
+dis-stealing-in-children: written [Healthline; AACAP cited via WebSearch] | badged: unverified
+dis-stenophobia: written [kaikki.org Wiktionary entry; Merriam-Webster claustrophobia via WebSearch] | badged: unverified
+dis-stereotypic-movement-disorder-smd: written [Theravive DSM-5 307.3; PsychDB via WebSearch] | badged: none (confirmed)
+dis-stigiophobia: written [Phobia Fandom Wiki stygiophobia; Christianity Today Baylor study via WebSearch] | badged: none (confirmed)
+dis-stigmatophilia: written [Exploring Your Mind stigmatophilia; no clinical lit found via WebSearch] | badged: unverified
+dis-stimulant-induced-psychosis: written [MSD Manuals substance-induced psychotic disorder; PMC via WebSearch] | badged: none (confirmed)
+dis-stress-related-disorders: written [PMC Maercker & Eberle 2022 ICD-11; MSD Manuals DSM-5-TR via WebSearch] | badged: none (confirmed)
+dis-stroke: written [Psychiatric Times; Nature Reviews Neurology via WebSearch] | badged: none (confirmed)
+dis-subacute-sclerosing-panencephalitis: written [MSD Manuals SSPE via WebSearch] | badged: none (confirmed)
+dis-subaffective-dysthymia: written [Akiskal 1983/1996 secondary summaries; Anderson et al. 1996 via WebSearch] | badged: none (confirmed)
+dis-subclinical-depression: written [PMC3539957 systematic review; Judd et al 1994 via WebSearch] | badged: none (confirmed)
+dis-subcortical-dementia: written [Wikipedia; Healthline; Albert et al 1974 via WebSearch] | badged: none (confirmed)
+dis-subdural-hematoma: written [CNS Spectrums psychosis in CSDH; MedLink Neurology via WebSearch] | badged: none (confirmed)
+dis-substance-abuse: written [NIH NCBI NBK519702; Recovery Research Institute DSM-IV vs DSM-5 via WebSearch] | badged: none (confirmed)
+dis-substance-dependence: written [NIH NCBI NBK519702; Recovery Research Institute via WebSearch] | badged: none (confirmed)
+dis-somatoform-disorders: written [AJP somatoform disorders new approach DSM-V; Focus DSM-IV-TR to DSM-5 via WebSearch] | badged: none (confirmed)

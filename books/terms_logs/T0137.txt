@@ -1,0 +1,50 @@
+ins-impaired-control-scale: written [WebSearch - Heather et al 1993/1998, Marsh 2002] | badged: confirmed
+ins-implicit-association-procedure: written [WebSearch - Greenwald 2009 meta-analysis, Schmukle 2008] | badged: confirmed
+ins-implicit-person-theories-scale: written [WebSearch - Dweck 1995, Peruvian ITIS, De Castella & Byrne] | badged: confirmed
+ins-implicit-relational-assessment-procedure-irap: written [WebSearch - Barnes-Holmes group, 2025 reproducibility concerns] | badged: unverified
+ins-impression-management-by-association-scale: written [WebSearch - Andrews & Kacmar 2001] | badged: confirmed
+ins-impression-motivation-scale: written [WebSearch - no exact match, closest IMSQ-T sport-specific] | badged: unverified
+ins-improvisation-test-for-couples: written [WebSearch - no exact match, related DMT tools, cross-linked] | badged: unverified
+ins-improvisation-test-for-individuals: written [WebSearch - no exact match, related DMT tools, cross-linked] | badged: unverified
+ins-impulsive-behavior-inventory: written [WebSearch - no exact match, possible UPPS-P correspondence] | badged: unverified
+ins-impulsive-premeditated-aggression-scale: written [WebSearch - Stanford et al 2003, Portuguese/college validations] | badged: confirmed
+ins-impulsive-sensation-seeking-scale: written [WebSearch - Zuckerman 1993, Turkish/Portuguese validations] | badged: confirmed
+ins-impulsivity-in-spouses-test: written [WebSearch - no exact match, closest BBIS marital study] | badged: unverified
+ins-in-tray-exercise: written [WebSearch - assessment center generalizability study] | badged: confirmed
+ins-inclusion-of-other-in-self-scale: written [WebSearch - Aron et al 1992, 2015 PLOS ONE eval, Turkish adaptation] | badged: confirmed
+ins-incomplete-sentences-task: written [WebSearch - RISB, Rotter et al 1992 manual] | badged: confirmed
+ins-incongruency-discrimination-assessment: written [WebSearch - no exact match, Berg/Derlega self-disclosure volume] | badged: unverified
+ins-indcol-scale: written [WebSearch - Singelis 1995, Triandis & Gelfand 1998, Turkish/Mexican validations] | badged: confirmed
+ins-independent-living-scale: written [WebSearch - Loeb ILS, Persian validation, part/crumb corrected to psychology] | badged: unverified
+ins-independent-living-skills-inventory: written [WebSearch - 1987 dissertation, Menditto 1999, typo fixed] | badged: confirmed
+ins-independent-living-skills-survey: written [WebSearch - Wallace et al 2000, French/Brazilian/revised versions] | badged: confirmed
+ins-index-of-change: written [WebSearch - no exact match, EFT trauma literature] | badged: unverified
+ins-index-of-family-relations: written [WebSearch - Hudson 1992, WALMYR series] | badged: confirmed
+ins-index-of-fidelity-of-assertive-community-treatment: written [WebSearch - McGrew 1994, related DACTS data] | badged: unverified
+ins-index-of-peer-relations: written [WebSearch - single study N=276] | badged: confirmed
+ins-index-of-potential-suicide: written [WebSearch - Zung IPS, 1985 predictive validity refutation, typo fixed] | badged: confirmed
+ins-index-of-race-related-stress: written [WebSearch - Utsey & Ponterotto 1996, Seaton 2003, IRRS-B concerns] | badged: confirmed
+ins-index-of-sexual-satisfaction-ocr286: written [WebSearch - Hudson 1992, Spanish/Mexican/French validations] | badged: confirmed
+ins-index-of-sibling-relations: written [WebSearch - no exact match, related LSRS/SRI measures] | badged: unverified
+ins-indiana-dissociative-symptom-scale: written [WebSearch - no exact match, Ross DES/DSS related, typo fixed] | badged: unverified
+ins-individual-placement-and-support: written [WebSearch - Bond et al 2012, IPS-25/IPS-15 meta-analysis] | badged: confirmed
+ins-infant-behavior-questionnaire: written [WebSearch - Rothbart 1981, Gartstein & Rothbart 2003, cross-linked] | badged: confirmed
+ins-infant-behavior-record: written [WebSearch - Bayley 1969, SIU thesis, cross-linked] | badged: unverified
+ins-infant-characteristics-questionnaire: written [WebSearch - Bates et al 1979, Portuguese validations] | badged: confirmed
+ins-infant-psychological-development-scale: written [WebSearch - Uzgiris-Hunt 1975, no reliability coefficients found] | badged: unverified
+ins-infant-toddler-social-and-emotional-assessment: written [WebSearch - Carter et al 2003, Norwegian validation] | badged: confirmed
+ins-infant-toddler-symptom-checklist: written [WebSearch - DeGangi, ITSP companion data, typo fixed] | badged: unverified
+ins-informant-personality-inventory-for-icd-11-ipic: written [WebSearch - Oltmanns & Widiger 2021] | badged: confirmed
+ins-informant-personality-trait-rating-form-dsm-5-section-iii: written [WebSearch - PID-5-IRF 2013, assumed closest match] | badged: confirmed
+ins-informant-questionnaire-on-cognitive-decline-in-the-elderly: written [WebSearch - Jorm & Jacomb 1989, typo fixed] | badged: confirmed
+ins-information-test: written [WebSearch - Wechsler Information subtest, assumed closest match] | badged: unverified
+ins-infrequency-criminal-scale: written [WebSearch - Megargee 2004, Sellbom et al 2010] | badged: confirmed
+ins-infrequency-psychopathology-scale: written [WebSearch - Arbisi & Ben-Porath 1995] | badged: confirmed
+ins-infrequency-scale: written [WebSearch - MMPI F scale background, cross-linked] | badged: confirmed
+ins-infrequent-psychopathology-responses-scale: written [WebSearch - Fp-r MMPI-2-RF, cross-linked] | badged: confirmed
+ins-initial-interview: written [WebSearch - generic intake interview concept, no fixed instrument] | badged: unverified
+ins-inkblot-test: written [WebSearch - Exner Comprehensive System, cross-linked to Rorschach] | badged: confirmed
+ins-innovative-moment-in-psychotherapy-scale: written [WebSearch - Gonçalves et al 2011 IMCS] | badged: confirmed
+ins-inpatient-multidimensional-psychiatric-scale: written [WebSearch - Lorr & Klett IMPS, typo fixed] | badged: confirmed
+ins-insight-and-treatment-attitude-questionnaire: written [WebSearch - McEvoy 1981/1989 ITAQ, typo fixed] | badged: confirmed
+ins-insight-in-psychosis-questionnaire: written [WebSearch - Markova & Berrios 1992, assumed closest match, typo fixed] | badged: confirmed

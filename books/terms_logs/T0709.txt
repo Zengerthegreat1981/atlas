@@ -1,0 +1,62 @@
+LIST T0709 CLAIMED. Starting processing (0/50). Self-advanced from completed T0708 per coordinator instruction.
+thk-nikola-rot: confirmed, founding director Institute of Psychology Belgrade.
+thk-nikolaas-tinbergen: confirmed, ethology co-founder, Nobel 1973.
+thk-nina-bull: confirmed, attitude theory of emotion.
+thk-nina-coltart: confirmed, psychoanalysis and Buddhism, British.
+thk-nina-e-c-coltart: confirmed, same person as above, psychiatry-part duplicate slug.
+LIST T0709 PROGRESS (5/50 processed through thk-nina-e-c-coltart). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-noah-goldstein: confirmed, persuasion psychology UCLA.
+thk-noel-entwistle: confirmed, deep/surface approaches to learning, Edinburgh.
+thk-nolan-d-c-lewis: confirmed, NYSPI director, psychoanalysis institution founder.
+thk-nora-volkow: confirmed, NIDA director, addiction neuroscience.
+thk-norine-johnson: confirmed, APA president 2001, psychology of women.
+LIST T0709 PROGRESS (10/50 processed through thk-norine-johnson). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-norman-abeles: confirmed, APA president 1997, aging research.
+thk-norman-cantor: confirmed, bioethics scholar, death and dying law.
+thk-norman-cousins: confirmed, Anatomy of an Illness, laughter/healing.
+thk-norman-endler: confirmed, interactionist personality theory, EMAS.
+thk-norman-garmezy: confirmed, resilience theory founder.
+LIST T0709 PROGRESS (15/50 processed through thk-norman-garmezy). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-norman-kagan: confirmed, Interpersonal Process Recall (IPR) developer.
+thk-norman-o-brown: confirmed, Life Against Death, classicist/psychoanalytic thinker.
+thk-norman-r-pogson: UNVERIFIED - no psychologist found with this name; only unrelated astronomer Norman Robert Pogson located despite multiple searches.
+thk-norman-sartorius: confirmed, WHO Mental Health Division director, IPSS schizophrenia study.
+thk-norman-spack: confirmed, pediatric endocrinologist, transgender youth care pioneer, Boston Children's.
+LIST T0709 PROGRESS (20/50 processed through thk-norman-spack). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-norman-sundberg: confirmed, clinical psychology, Oregon, 41-year career.
+thk-norman-triplett: confirmed, 1898 social facilitation study, early social psychology.
+thk-o-hobart-mowrer: confirmed, two-factor theory of learning, Integrity Groups.
+thk-oana-a-gavita: confirmed, self-acceptance/REBT chapters, Romanian clinical psych.
+thk-octavia-hill: confirmed, housing reform, Charity Organisation Society, social work founder.
+LIST T0709 PROGRESS (25/50 processed through thk-octavia-hill - HALFWAY). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ofer-zur: confirmed, dual relationships/therapeutic boundaries, Zur Institute.
+thk-olaf-blanke: confirmed, out-of-body experience neuroscience, EPFL.
+thk-ormond-mcgill: confirmed, Dean of American Hypnotists, stage hypnosis.
+thk-orson-fowler: confirmed, phrenology popularizer, American Phrenological Journal.
+thk-orvis-irwin: confirmed, infant speech development research, Iowa.
+LIST T0709 PROGRESS (30/50 processed through thk-orvis-irwin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-oscar-buros: confirmed, Mental Measurements Yearbook founder.
+thk-oscar-ichazo: confirmed, Arica School, Enneagram originator.
+thk-oskar-morgenstern: confirmed, game theory co-founder with von Neumann.
+thk-otto-isakower: confirmed, Isakower phenomenon, psychoanalyst.
+thk-otto-klemm: confirmed, Leipzig applied psychology chair, Gestalt school (noted 1933 Nazi Party membership).
+LIST T0709 PROGRESS (35/50 processed through thk-otto-klemm). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-otto-klineberg: confirmed, race/intelligence research, Brown v Board influence.
+thk-otto-weininger: confirmed, Sex and Character (noted misogynistic/antisemitic content).
+thk-p-scott-richards: confirmed, theistic psychotherapy, BYU, Bergin collaborator.
+thk-pamela-reid: confirmed, Division 35 first Black president, gender/racial socialization.
+thk-paolo-bertrando: confirmed, systemic therapy with individuals, Milan approach.
+LIST T0709 PROGRESS (40/50 processed through thk-paolo-bertrando). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paolo-knill: confirmed, expressive arts therapy co-founder, EGS.
+thk-paracelsus: confirmed, early naturalistic psychiatric thought, Renaissance physician.
+thk-parveen-adams: confirmed, psychoanalytic feminist theorist, m/f journal.
+thk-pat-allen: confirmed, Open Studio Process, art therapist.
+thk-pat-love: confirmed, marriage/relationship author, Imago Institute.
+LIST T0709 PROGRESS (45/50 processed through thk-pat-love). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-patricia-arredondo: confirmed, multicultural counseling competencies founder.
+thk-patricia-crittenden: confirmed, Dynamic-Maturational Model of attachment.
+thk-patricia-goldman-rakic: confirmed, prefrontal cortex/working memory neuroscience, Yale.
+thk-patricia-minuchin: confirmed, family systems, Minuchin collaborator.
+thk-patricia-noller: confirmed, marital communication research, Queensland.
+LIST T0709 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

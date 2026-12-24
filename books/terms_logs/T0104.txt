@@ -1,0 +1,50 @@
+ins-authority-conflict: written [WebSearch summary] | no MMPI scale found; Loeber Authority Conflict Pathway described | badged: unverified
+ins-authority-matrix: written [WebSearch only] | no specific tool confirmed; Berne authority diagrams/book context described | badged: unverified
+ins-autism-behavior-checklist: written [WebSearch summary] | ABC Krug/Arick/Almond 1980 origin, structure, factor validity confirmed via search | badged: unverified
+ins-autism-diagnostic-interview: written [https://en.wikipedia.org/wiki/Autism_Diagnostic_Interview] | ADI-R Rutter/LeCouteur/Lord origin, structure, domains, cutoffs confirmed via WebFetch | badged: unverified
+ins-autism-diagnostic-observation-schedule: written [https://en.wikipedia.org/wiki/Autism_Diagnostic_Observation_Schedule] | ADOS Lord/Rutter/DiLavore/Risi origin, modules, versions confirmed via WebFetch; cross-linked with ADI | badged: unverified
+ins-autism-screening-instrument-for-educational-planning: written [WebSearch summary] | ASIEP-3 Krug/Arick/Almond five components confirmed via search; cross-linked with ABC | badged: unverified
+ins-autism-screening-scale: written [WebSearch only] | no exact match found; related Sartawi UAE autism scale described | badged: unverified
+ins-autobiographical-interview: written [WebSearch summary] | Levine/Svoboda/Hay/Winocur/Moscovitch 2002 origin, scoring confirmed via search | badged: unverified
+ins-automated-neuropsychological-assessment-metrics: written [WebSearch summary] | ANAM structure/reliability across versions confirmed via search | badged: unverified
+ins-automatic-thoughts-questionnaire-atq: written [WebSearch summary] | ATQ Hollon/Kendall 1980 origin, 30 items, 4-factor structure confirmed via search | badged: unverified
+ins-autotelic-score: written [WebSearch only] | no specific score confirmed; autotelic personality concept, APQ described | badged: unverified
+ins-awareness-and-expression-of-anger-indicator: written [WebSearch summary] | AEAI validation study structure/validity confirmed via search | badged: unverified
+ins-awareness-of-autonomic-activity-scale: written [WebSearch only] | no exact instrument confirmed; related MAIA/BPQ/ELIA described | badged: unverified
+ins-awareness-of-consequences-test: written [WebSearch only] | no exact instrument confirmed; Hoffman moral judgment intentions/consequences context described | badged: unverified
+ins-awareness-of-social-inference-test: written [WebSearch summary] | TASIT McDonald 2003 origin, 3-part structure, TASIT-S confirmed via search | badged: unverified
+ins-babcock-story-recall-test: written [WebSearch summary] | Babcock 1930 origin, memory-of-paragraph subtest confirmed via search | badged: unverified
+ins-baby-and-preschool-pediatric-symptom-checklist: written [WebSearch summary] | BPSC Sheldrick/Jellinek 12-item 3-subscale structure confirmed via search | badged: unverified
+ins-baby-behavior-questionnaire: written [WebSearch summary] | IBQ/IBQ-R Rothbart/Gartstein origin, structure debate confirmed via search | badged: unverified
+ins-back-infrequency-scale: written [WebSearch summary] | MMPI-2 Fb scale 40 items, yea-saying issue confirmed via search | badged: unverified
+ins-bakker-assertiveness-inventory: written [WebSearch only] | 36-item assertiveness-aggressiveness inventory confirmed via search | badged: unverified
+ins-balanced-emotional-empathy-scale: written [WebSearch summary] | BEES Mehrabian 1997 structure, dimensionality debate confirmed via search | badged: unverified
+ins-balanced-inventory-of-desirable-responding: written [WebSearch summary] | BIDR Paulhus 40-item two-scale structure confirmed via search | badged: unverified
+ins-bales-scoring-system: written [WebSearch summary] | Bales IPA 1950 12-category structure confirmed via search | badged: unverified
+ins-ballard-intelligence-test: written [WebSearch only] | Ballard 1922 Group Tests of Intelligence context confirmed via search | badged: unverified
+ins-balloon-analogue-risk-task: written [WebSearch summary] | BART Lejuez 2002 origin, structure, scoring debates confirmed via search | badged: unverified
+ins-barclay-classroom-assessment-system: written [WebSearch summary] | BCAS/BCCI publisher info, out-of-print status confirmed via search | badged: unverified
+ins-barkley-adult-adhd-rating-scale-iv: written [WebSearch summary] | BAARS-IV structure, manual reliability, independent validity confirmed via search | badged: unverified
+ins-barkley-functional-impairment-scale: written [WebSearch summary] | BFIS/BFIS-CA structure, publisher reliability confirmed via search | badged: unverified
+ins-barkley-home-situation-questionnaire: written [WebSearch summary] | HSQ/HSQ-R item count discrepancy flagged, DuPaul/Barkley 1992 cited via search | badged: unverified
+ins-barkley-screening-checklist-for-adhd: written [WebSearch summary] | Barkley ADHD Quick Screen partial structure confirmed via search | badged: unverified
+ins-barnes-akathisia-scale: written [https://en.wikipedia.org/wiki/Barnes_Akathisia_Scale] | BARS Barnes 1989 4-item structure confirmed via WebFetch+search | badged: unverified
+ins-barratt-impulsiveness-scale: written [https://en.wikipedia.org/wiki/Barratt_Impulsiveness_Scale] | BIS-11 Patton/Stanford/Barratt 1995 structure confirmed via WebFetch; cross-linked | badged: unverified
+ins-barratt-impulsivity-scale: written [https://en.wikipedia.org/wiki/Barratt_Impulsiveness_Scale] | same BIS-11 confirmed via WebFetch; cross-linked as possible duplicate | badged: unverified
+ins-barrett-lennard-relationship-inventory: written [WebSearch summary] | BLRI Barrett-Lennard 1962 origin, 4-subscale structure confirmed via search | badged: unverified
+ins-barron-ego-strength-scale: written [WebSearch summary] | Barron 1953 Es scale origin, multidimensionality debate confirmed via search | badged: unverified
+ins-barron-welsh-art-scale: written [WebSearch summary] | BWAS 86-item figure preference, validity findings confirmed via search | badged: unverified
+ins-barrow-neurological-institute-screen-for-higher-cerebral-functions: written [WebSearch summary] | BNIS 7-subtest structure, reliability confirmed via search | badged: unverified
+ins-barthel-index: written [https://en.wikipedia.org/wiki/Barthel_scale] | Barthel Mahoney 1965 10-item ADL structure confirmed via WebFetch | badged: unverified
+ins-bartholomew-attachment-interview: written [WebSearch only] | no named interview confirmed; Bartholomew 4-category model, RQ described | badged: unverified
+ins-basc-3-teacher-rating-scale: written [WebSearch summary] | BASC-3 TRS structure, independent factor study confirmed via search | badged: unverified
+ins-baseline-assessment-of-compliance-probabilities: written [WebSearch only] | no exact title confirmed; errorless compliance training baseline procedure described | badged: unverified
+ins-basic-achievement-skills-inventory: written [WebSearch summary] | BASI Bardos 2004 structure, correlational validity confirmed via search | badged: unverified
+ins-basic-empathy-scale: written [WebSearch summary] | BES Jolliffe/Farrington 2006 20-item 2-subscale structure confirmed via search | badged: unverified
+ins-basic-interest-scales: written [WebSearch summary] | Strong Interest Inventory BIS structure, item count discrepancy flagged via search | badged: unverified
+ins-basic-metabolic-panel-bmp: written [https://en.wikipedia.org/wiki/Basic_metabolic_panel] | BMP 7-8 test structure, clinical use confirmed via WebFetch | badged: unverified
+ins-basic-needs-satisfaction-scale: written [WebSearch summary] | likely same SDT scale as Basic Psychological Needs Scale; cross-linked | badged: unverified
+ins-basic-personality-inventory: written [WebSearch summary] | BPI Jackson 1996 12-scale structure, radex reanalysis confirmed via search | badged: unverified
+ins-basic-psychological-needs-scale: written [WebSearch summary] | SDT BPNS Deci/Ryan structure, cross-cultural reliability confirmed via search; cross-linked | badged: unverified
+ins-basis-a-inventory: written [WebSearch summary] | BASIS-A Wheeler/Kern/Curlette 1993 5-theme structure confirmed via search | badged: unverified
+ins-bath-adolescent-pain-questionnaire: written [WebSearch summary] | BAPQ Eccleston 2005 61-item 7-subscale structure confirmed via search | badged: unverified

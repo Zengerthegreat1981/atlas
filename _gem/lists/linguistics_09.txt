@@ -1,0 +1,14 @@
+content/en/thinkers/thk-penelope-brown.md
+content/en/thinkers/thk-penelope-eckert.md
+content/en/thinkers/thk-priscian.md
+content/en/thinkers/thk-robert-van-valin.md
+content/en/thinkers/thk-roman-jakobson.md
+content/en/thinkers/thk-sibawayh.md
+content/en/thinkers/thk-stephen-levinson.md
+content/en/thinkers/thk-tammam-hassan.md
+content/en/thinkers/thk-thomas-sebeok.md
+content/en/thinkers/thk-william-labov.md
+content/en/thinkers/thk-william-stokoe.md
+content/en/thinkers/thk-zellig-harris.md
+content/en/works/wrk-al-insaf-masail-al-khilaf-ibn-al-anbari.md
+content/en/works/wrk-al-kitab-sibawayh.md

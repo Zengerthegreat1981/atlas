@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-homans.md
+FROM content/en/thinkers/thk-georg-homans.md
+NOTE Same person; longer and linked.
+
+KEEP content/en/thinkers/thk-simmel.md
+FROM content/en/thinkers/thk-georg-simmel.md
+NOTE Same person, same part, parallel entries; longer and linked.
+
+KEEP content/en/thinkers/thk-martineau.md
+FROM content/en/thinkers/thk-harriet-martineau.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-spencer.md
+FROM content/en/thinkers/thk-herbert-spencer.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-howard-becker.md
+FROM content/en/thinkers/thk-howard-s-becker.md
+NOTE Same person, same part, parallel entries; linked; merge detail from the longer twin.
+
+KEEP content/en/thinkers/thk-wallerstein.md
+FROM content/en/thinkers/thk-immanuel-wallerstein.md
+NOTE Same person, same part, parallel entries; longer and linked.
+

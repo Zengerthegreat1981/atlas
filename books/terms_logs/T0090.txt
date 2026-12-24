@@ -1,0 +1,50 @@
+dis-religious-ocd: written [IOCDF; McLean Hospital; SimplyPsychology.org via WebSearch] | badged: none (confirmed)
+dis-rem-sleep-behavior-disorder: written [Medscape; Wikipedia; PMC6095693 via WebSearch] | badged: none (confirmed)
+dis-renal-failure: written [Psychiatric Times; PMC6707423; Frontiers in Pharmacology via WebSearch] | badged: unverified
+dis-research-ocd: written [New Statesman; NeuroLaunch; IOCDF via WebSearch] | badged: unverified
+dis-residual-attention-deficit-disorder: written [PMC4591104; AJP psychiatryonline.org; Psychiatric Times via WebSearch] | badged: unverified
+dis-residual-schizophrenia: written [NIH MedGen; StatCan; Lumen Learning via WebSearch] | badged: none (confirmed)
+dis-respiratory-depression: written [Cleveland Clinic; Wikipedia; Advances in Therapy via WebSearch] | badged: unverified
+dis-restricting-type-anorexia-nervosa: written [StatPearls/NCBI; PMC5604313; AAFP via WebSearch] | badged: none (confirmed)
+dis-retarded-depression: written [Wikipedia; PMC3830759; Cambridge Core via WebSearch] | badged: none (confirmed)
+dis-retention-hysteria: written [Taylor & Francis; Library of Congress; Wikipedia via WebSearch] | badged: unverified
+dis-retentive-encopresis: written [StatPearls/NCBI; Wikipedia; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-retrograde-ejaculation-ocr286: written [Harvard Health; PMC5002007; MedlinePlus via WebSearch] | badged: unverified
+dis-rhabdophobia: written [Klarity Health; QuizzClub.com; Goodreads.com via WebSearch] | badged: unverified
+dis-rheumatoid-arthritis: written [PMC6033023; PMC11861722; PMC5449457 via WebSearch] | badged: none (confirmed)
+dis-rhypophobia: written [Wordtoolset.com; Osmosis.org; Merriam-Webster via WebSearch] | badged: unverified
+dis-rhytiphobia: written [Klarity Health; WordInfo.info; Wikipedia via WebSearch] | badged: unverified
+dis-rum-phobia: written [The Recovery Village; Disabled World; Wikipedia via WebSearch] | badged: unverified
+dis-rumination-ocd: written [PubMed; Healthline; NOCD via WebSearch] | badged: none (confirmed)
+dis-rumination-regurgitation-disorder: written [MSD Manuals; Merck Manuals; NEDA via WebSearch] | badged: none (confirmed)
+dis-runaway-reaction-of-childhood: written [AJP psychiatryonline.org x2; Mad in America via WebSearch] | badged: unverified
+dis-rupophobia: written [Wordtoolset.com; Wikipedia; Osmosis.org via WebSearch] | badged: unverified
+dis-sacrificial-paraphilia: written [Wikipedia x2; EBSCO via WebSearch] | badged: unverified
+dis-sadistic-personality-disorder: written [Wikipedia; AJP psychiatryonline.org; ArabPsychology.com via WebSearch] | badged: none (confirmed)
+dis-sadomasochistic-personality: written [Wikipedia; Psychology Today; Encyclopedia.com via WebSearch] | badged: unverified
+dis-saliromania: written [Wikipedia x3 via WebSearch] | badged: unverified
+dis-samhainophobia: written [Cleveland Clinic; Dictionary.com; Vocabulary.com via WebSearch] | badged: none (confirmed)
+dis-sarmassophobia: written [ExploringYourMind.com; Grazia Daily; MindBodyGreen.com via WebSearch] | badged: unverified
+dis-satyriasis: written [Merriam-Webster; Psychiatric Times; Encyclopedia.com via WebSearch] | badged: none (confirmed)
+dis-scabiophobia: written [Altmeyers Encyclopedia; Dovepress/JMDH; BabelFree.com via WebSearch] | badged: unverified
+dis-scatophilia: written [Wikipedia; Psychology Today; Lecturio.com via WebSearch] | badged: none (confirmed)
+dis-scatophobia: written [Wikipedia; DoveMed.com; Dictionary.com via WebSearch] | badged: unverified
+dis-scelerophobia: written [Klarity Health; Business Insider; Merriam-Webster via WebSearch] | badged: unverified
+dis-schizo-affective-schizophrenia: written [PMC2646642; Cambridge Core; PMC4207055 via WebSearch] | badged: unverified
+dis-schizoid-disorder-of-childhood: written [AJP doi.org; Wikipedia; Psychology Today via WebSearch] | badged: unverified
+dis-schizoid-disorder-of-childhood-or-adolescence: written [Cambridge Core; AJP psychotherapy.psychiatryonline.org; Wikipedia via WebSearch] | badged: unverified
+dis-schizomania: written [Merriam-Webster x2; ScalesArabPsychology.com via WebSearch] | badged: unverified
+dis-schizophrenia-spectrum-disorders: written [Focus psychiatryonline.org; PMC6526801; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-schizophreniform-psychosis: written [MSD Manuals; Merck Manuals; PsychDB via WebSearch] | badged: none (confirmed)
+dis-schizotypal-disorder: written [PMC6170383; GPnotebook; Gesund.bund.de via WebSearch] | badged: none (confirmed)
+dis-school-phobia: written [AJP psychiatryonline.org; Encyclopedia.com; PMC2249814 via WebSearch] | badged: none (confirmed)
+dis-scoleciphobia: written [DoveMed.com; ExploringYourMind.com; ABCT.org via WebSearch] | badged: unverified
+dis-scolionophobia: written [Cleveland Clinic; DoveMed.com; NCBI MedGen via WebSearch] | badged: none (confirmed)
+dis-scotomaphobia: written [NeuroLaunch; Wiktionary; Wikipedia via WebSearch] | badged: unverified
+dis-scotophilia: written [Dictionary.com x2; Wikipedia via WebSearch] | badged: unverified
+dis-scriptophobia: written [Writer's Digest; WritersWeekly.com; PsicologiaYMente.com via WebSearch] | badged: unverified
+dis-seasonal-affective-disorder: written [StatPearls/NCBI; PsychDB; AAFP via WebSearch] | badged: none (confirmed)
+dis-seasonal-mood-disorder: written [NIMH; StatPearls/NCBI; Penn Medicine via WebSearch] | badged: none (confirmed)
+dis-secondary-depression: written [PubMed; StatPearls/NCBI; GPnotebook via WebSearch] | badged: none (confirmed)
+dis-secondary-dissociative-disorder: written [AMBOSS; MSD Manuals; Wikipedia via WebSearch] | badged: unverified
+dis-secondary-enuresis: written [AMBOSS; StatPearls/NCBI; eMedicine via WebSearch] | badged: none (confirmed)

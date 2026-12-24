@@ -1,0 +1,8 @@
+content/en/thinkers/thk-thomas-franck.md
+content/en/works/wrk-al-ashbah-wa-al-nazair-ibn-nujaym.md
+content/en/works/wrk-al-bahr-al-muhit-zarkashi.md
+content/en/works/wrk-al-hidaya-marghinani.md
+content/en/works/wrk-al-ihkam-al-amidi.md
+content/en/works/wrk-al-mustasfa-ghazali.md
+content/en/works/wrk-al-muwafaqat-shatibi.md
+content/en/works/wrk-al-risala-shafii.md

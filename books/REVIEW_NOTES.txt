@@ -1,0 +1,1 @@
+R13 (queue 121-130): agent relied on search summaries only, no result pages opened; consider re-review

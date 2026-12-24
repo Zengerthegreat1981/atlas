@@ -1,0 +1,60 @@
+thk-john-garcia: confirmed, taste aversion conditioning discoverer.
+thk-john-h-flavell: confirmed, metacognition theory of mind founder.
+thk-john-harlow: confirmed, Phineas Gage case physician.
+thk-john-haslam: confirmed, Bethlem Hospital paranoid schizophrenia case.
+thk-john-heron: confirmed, Six Categories of Intervention Analysis.
+LIST T0696 PROGRESS (5/50 processed through thk-john-heron). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-hinckley-jr: confirmed, insanity defense case study.
+thk-john-holland: confirmed, RIASEC vocational typology.
+thk-john-horn: confirmed, fluid crystallized intelligence Cattell-Horn-Carroll.
+thk-john-hughlings-jackson: confirmed, evolution dissolution nervous system neurologist.
+thk-john-jenkins: unverified, ambiguous identity encyclopedia citation.
+LIST T0696 PROGRESS (10/50 processed through thk-john-jenkins). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-jonides: confirmed, working memory attention neuroscientist.
+thk-john-keller: confirmed, ARCS motivational design model.
+thk-john-krumboltz: confirmed, happenstance learning theory career psychology.
+thk-john-langdon-down: confirmed, Down syndrome classifier.
+thk-john-layard: confirmed, anthropologist Jungian analyst.
+LIST T0696 PROGRESS (15/50 processed through thk-john-layard). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-m-heaton: confirmed, Wittgenstein existential psychotherapy.
+thk-john-m-oldham: confirmed, DSM-5 personality disorders model.
+thk-john-mack: confirmed, Lawrence of Arabia biographer alien abduction controversy.
+thk-john-mayer: confirmed, emotional intelligence co-founder.
+thk-john-money: confirmed, John/Joan case gravely contested.
+LIST T0696 PROGRESS (20/50 processed through thk-john-money). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-murphy: confirmed, solution-focused school counseling.
+thk-john-okeefe: confirmed, hippocampal place cells Nobel laureate.
+thk-john-p-wincze-ocr286: confirmed, sexual dysfunction therapy researcher.
+thk-john-r-graham: confirmed, MMPI-2 restandardization.
+thk-john-r-weisz: confirmed, evidence-based youth psychotherapy.
+LIST T0696 PROGRESS (25/50 processed through thk-john-r-weisz). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-reid: unverified, no confirmed identity matching citation.
+thk-john-rickman: confirmed, Northfield Experiment group therapy founder.
+thk-john-rosen: confirmed, direct analysis gravely contested.
+thk-john-rowan: confirmed, subpersonalities humanistic psychotherapy.
+thk-john-sarno: confirmed, TMS mind-body pain contested.
+LIST T0696 PROGRESS (30/50 processed through thk-john-sarno). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-shep-jeffreys: confirmed, grief counseling thanatologist.
+thk-john-sommers-flanagan: confirmed, clinical interviewing textbook author.
+thk-john-spiegel: confirmed, family therapy social psychiatry APA president.
+thk-john-suler: confirmed, online disinhibition effect cyberpsychology founder.
+thk-john-sweller: confirmed, cognitive load theory.
+LIST T0696 PROGRESS (35/50 processed through thk-john-sweller). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-thibaut: confirmed, interdependence theory social exchange.
+thk-john-tooby: confirmed, evolutionary psychology co-founder.
+thk-john-townsend: confirmed, Boundaries bestseller co-author.
+thk-john-walter: confirmed, solution-focused brief therapy.
+thk-john-weir-perry: confirmed, renewal process psychosis Diabasis.
+LIST T0696 PROGRESS (40/50 processed through thk-john-weir-perry). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-john-welwood: confirmed, spiritual bypassing concept.
+thk-john-whitmore: confirmed, GROW coaching model.
+thk-john-z-sadler: confirmed, values psychiatric diagnosis philosophy.
+thk-john-zinner: confirmed, object relations family therapy Washington DC.
+thk-johnmarshall-reeve: confirmed, self-determination theory education.
+LIST T0696 PROGRESS (45/50 processed through thk-johnmarshall-reeve). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-johnny-s-kim: confirmed, solution-focused brief therapy meta-analyst.
+thk-jon-mills: confirmed, Jungian philosophy archetypal ontology.
+thk-jonathan-edwards: confirmed, philosophical theologian religious affections.
+thk-jonathan-evans: confirmed, dual-process reasoning theory.
+thk-jonathan-lear: confirmed, radical hope Freud philosopher.
+LIST T0696 COMPLETE (50/50): thk-john-garcia through thk-jonathan-lear.

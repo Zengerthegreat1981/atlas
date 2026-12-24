@@ -1,0 +1,25 @@
+KEEP content/en/works/wrk-interpretation-of-cultures-geertz.md
+FROM content/en/works/wrk-interpretation-cultures.md
+NOTE Same book; far longer.
+
+KEEP content/en/works/wrk-patterns-of-culture-benedict.md
+FROM content/en/works/wrk-patterns-culture.md
+FROM content/en/works/wrk-patterns-of-culture.md
+NOTE Same book three times. The third is filed under sociology, so confirm no per-part copy is wanted.
+
+KEEP content/en/studies/stu-turner-schism-continuity.md
+FROM content/en/works/wrk-schism-continuity.md
+NOTE Both are work entries on the same book; twin is longer. Consider the stu- prefix.
+
+KEEP content/en/concepts/con-rite-of-passage.md
+FROM content/en/concepts/con-rites-passage.md
+NOTE Same concept; longer.
+
+KEEP content/en/concepts/con-bilateral-kinship.md
+FROM content/en/concepts/con-bilateral.md
+NOTE Same concept; longer and linked.
+
+KEEP content/en/concepts/con-shamanism.md
+FROM content/en/concepts/con-shaman.md
+NOTE Same anthropological concept; longer and linked.
+

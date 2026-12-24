@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-victor-turner.md
+FROM content/en/thinkers/thk-turner.md
+NOTE Same person; far longer and better linked.
+
+KEEP content/en/thinkers/thk-clifford-geertz.md
+FROM content/en/thinkers/thk-geertz.md
+NOTE Same person; far longer and better linked.
+
+KEEP content/en/thinkers/thk-douglas.md
+FROM content/en/thinkers/thk-mary-douglas.md
+NOTE Same person; longer and checked in this pass, although the twin has more links (retarget them).
+
+KEEP content/en/studies/stu-geertz-balinese-cockfight.md
+FROM content/en/works/wrk-balinese-cockfight.md
+NOTE Both are work entries on the same essay; twin is longer. Consider the stu- prefix.
+
+KEEP content/en/works/wrk-purity-and-danger-douglas.md
+FROM content/en/works/wrk-purity-danger.md
+NOTE Same book; longer.
+
+KEEP content/en/works/wrk-african-political-systems-fortes-evans-pritchard.md
+FROM content/en/works/wrk-african-systems.md
+NOTE Same book, both work entries; twin is longer.
+

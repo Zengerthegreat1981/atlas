@@ -1,0 +1,50 @@
+ins-who-depression-scale: written [WebSearch - no exact match found, typo fixed] | badged: unverified
+ins-who-quality-of-life-100: written [WebSearch - WHOQOL Group 1998] | badged: confirmed
+ins-whoqol-100: written [WebSearch - WHOQOL-100 Field Trial] | badged: confirmed
+ins-wide-range-achievement-test-wrat: written [WebSearch - WRAT5/WRAT4] | badged: confirmed
+ins-wide-range-achievement-test-4: written [WebSearch - WRAT4 Pearson] | badged: confirmed
+ins-wide-range-assessment-of-memory-and-learning: written [WebSearch - WRAML3 2021] | badged: confirmed
+ins-wide-range-intelligence-test: written [WebSearch - WRIT vs WASI] | badged: confirmed
+ins-wiesbaden-inventory-for-positive-psychotherapy-and-family-therapy: written [WebSearch - WIPPF Peseschkian Remmers] | badged: unverified
+ins-wiggins-content-scales: written [WebSearch - Wiggins 1966 MMPI content scales] | badged: unverified
+ins-wiggly-block: written [WebSearch - no exact match found] | badged: unverified
+ins-wilcoxon-mann-whitney-test: written [WebSearch - statistical nonparametric method] | badged: confirmed
+ins-will-temperament-tests: written [WebSearch - Downey 1923] | badged: confirmed
+ins-will-temperament-tests-and-profile: written [WebSearch - Downey 1923, profile variant] | badged: confirmed
+ins-willoughby-personality-inventory: written [WebSearch - Turner DiTomasso 1980, no specific coefficients] | badged: unverified
+ins-wilson-rapid-approximate-intelligence-test: written [WebSearch - WRAIT Wilson 1967] | badged: unverified
+ins-wisconsin-manual-for-assessing-psychotic-like-experiences: written [WebSearch - WMAPLE/WMAPE, typo fixed] | badged: confirmed
+ins-wisconsin-personality-disorders-inventory-wispi: written [WebSearch - WISPI Klein 1993] | badged: confirmed
+ins-wisconsin-quality-of-life-index: written [WebSearch - W-QLI Becker Diamond Sainfort 1993, no coefficients found] | badged: unverified
+ins-wisconsin-smoking-withdrawal-scale: written [WebSearch - WSWS/WSWS2, typo fixed] | badged: confirmed
+ins-wolpe-lazarus-assertive-inventory: written [WebSearch - WLAS Kogan 1995] | badged: confirmed
+ins-wolpe-lazarus-assertiveness-schedule: written [WebSearch - WLAS family, Kogan 1995] | badged: confirmed
+ins-woman-abuse-screening-tool: written [WebSearch - WAST 1996, multi-language validations] | badged: confirmed
+ins-women-s-belief-scale: written [WebSearch - likely OWBS, identification caveat] | badged: unverified
+ins-wonderlic-personnel-test: written [WebSearch - WPT, alternate-form limitations] | badged: confirmed
+ins-wonderlic-tests: written [WebSearch - general category, Wonderlic family] | badged: confirmed
+ins-wong-and-law-emotional-intelligence-scale: written [WebSearch - WLEIS Wong Law 2002] | badged: confirmed
+ins-woodcock-johnson-iii: written [WebSearch - WJ III Cog/ACH] | badged: confirmed
+ins-woodcock-johnson-psychoeducational-battery: written [WebSearch - original battery, WJ III/IV/V] | badged: confirmed
+ins-woodcock-johnson-tests-of-achievement: written [WebSearch - WJ IV ACH] | badged: confirmed
+ins-woodworth-personal-data-sheet: written [WebSearch - WPDS WWI origin] | badged: confirmed
+ins-word-association-test: written [WebSearch - Galton/Jung/Kraepelin history] | badged: confirmed
+ins-word-completion-memory-test: written [WebSearch - WCMT Hilsabeck 2001] | badged: confirmed
+ins-word-in-context-test: written [WebSearch - WiC NLP benchmark, identification caveat] | badged: unverified
+ins-word-memory-test: written [WebSearch - WMT Green, typo fixed] | badged: confirmed
+ins-word-span-test: written [WebSearch - simple span task, no specific coefficients] | badged: unverified
+ins-work-and-meaning-inventory: written [WebSearch - WAMI Steger 2012] | badged: confirmed
+ins-work-and-social-adjustment-scale: written [WebSearch - WSAS Mundt 2002] | badged: confirmed
+ins-work-behavior-checklist: written [WebSearch - WBC, no exact match found] | badged: unverified
+ins-work-behavior-inventory: written [WebSearch - WBI Bryson 1997] | badged: confirmed
+ins-work-climate-questionnaire: written [WebSearch - WCQ Deci Connell Ryan 1989, no coefficients found] | badged: unverified
+ins-work-history-inventory: written [WebSearch - WHI, no exact match found] | badged: unverified
+ins-work-hope-scale: written [WebSearch - 2024 Iranian validation] | badged: confirmed
+ins-work-importance-profile: written [WebSearch - O*NET WIP-C, no specific coefficients] | badged: unverified
+ins-work-preference-inventory: written [WebSearch - WPI Amabile 1994] | badged: confirmed
+ins-work-profiling-system: written [WebSearch - SHL WPS, no specific coefficients] | badged: unverified
+ins-work-related-flow-inventory: written [WebSearch - WOLF Bakker 2008] | badged: confirmed
+ins-work-related-irrational-beliefs-questionnaire: written [WebSearch - WIB-Q Van Wijhe 2013] | badged: unverified
+ins-work-sample-tests: written [WebSearch - general category, Schmidt Hunter 1998] | badged: confirmed
+ins-workability-assessment-summary: written [WebSearch - ACT concept, WAAQ related, typo fixed] | badged: unverified
+ins-workgroup-emotional-intelligence-profile: written [WebSearch - WEIP-S Jordan Lawrence 2009] | badged: confirmed

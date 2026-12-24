@@ -1,0 +1,5 @@
+NOTE: T0189 is a mixed list (46 syn- syndrome rows + 4 ins- instrument rows). Per task scope (content/en/instruments/ only), only the 4 instruments rows below were completed. The full T0189.txt claim file was NOT created/touched, so another agent can still claim T0189 for its syndromes rows without collision.
+ins-zung-self-rating-depression-scale: written [WebSearch - Zung 1965, typo fixed] | badged: confirmed
+ins-zurich-dream-process-coding-system: written [WebSearch - ZDPCS Fischmann et al., developer self-assessment only] | badged: unverified
+ins-zurich-resource-model: written [WebSearch - ZRM, no coefficients found, distinct from unrelated FRMC] | badged: unverified
+ins-zwaardemaker-olfactometer: written [WebSearch - Zwaardemaker 1888, historical instrument] | badged: confirmed

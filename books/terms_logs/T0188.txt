@@ -1,0 +1,61 @@
+LIST T0188 CLAIMED. Starting processing (0/50). Instrument scope per coordinator instruction.
+ins-working-alliance-inventory: written [UTS OPUS systematic review; McGill MAP Pro] | badged: none (confirmed), 2022 systematic review critical
+ins-working-memory-index: written [Pearson WISC-IV technical report; Canivez EIU publications] | badged: none (confirmed), structural validity concerns noted
+ins-working-memory-test-battery-for-children: written [Buros test review; MRC CALM assessment tools] | badged: none (confirmed), test out of print since 2015
+ins-working-model-of-the-child-interview: written [Tulane WMCI materials; PMC9283821] | badged: none (confirmed), WMCI-D evidence stronger than full interview
+ins-workplace-apathy-and-relationship-disturbance-subscale: written [PMC8702721 burnout model background; PMC6422925 OLBI adaptation] | badged: unverified, specific Arabic source not independently located
+LIST T0188 PROGRESS (5/50 processed through ins-workplace-apathy-and-relationship-disturbance-subscale). Continuing per coordinator instrument-scope instruction.
+ins-workplace-incivility-scale: written [UMich Cortina Lab; Frontiers in Psychology validation] | badged: none (confirmed)
+ins-world-assumption-scale: written [PMC6590400 van Bruggen 2018; UMN Kaler 2009 dissertation] | badged: none (confirmed), structural validity debate noted
+ins-world-health-organization-disability-assessment-schedule-2-0: written [PMC2971503; PMC5288428 Norwegian validation] | badged: none (confirmed), validity variable outside high-income settings
+ins-world-health-organization-quality-of-life-scale: written [PMC3847352 WHOQOL-OLD Chinese; PMC2813624 Arabic WHOQOL-BREF] | badged: none (confirmed), domain-specific weaknesses noted
+ins-world-health-organization-well-being-index: written [PubMed 25831962 systematic review; PMC8998902 Malay validation] | badged: none (confirmed)
+LIST T0188 PROGRESS (10/50 processed through ins-world-health-organization-well-being-index). Continuing per coordinator instrument-scope instruction.
+ins-world-health-organization-world-mental-health-composite-international-diagnostic-interview-who-wmh-cidi: written [Harvard HCP WMH overview; PMC6878301 CIDI-SCID concordance] | badged: none (confirmed), validity via SCID concordance not gold standard
+ins-worry-and-anxiety-questionnaire: written [Arab Psychology Database; PubMed 18558144 Spanish ROC study] | badged: none (confirmed)
+ins-worry-domains-questionnaire: written [Kent KAR Tallis 1992; Bristol Nuevo CFA study] | badged: none (confirmed), factor structure mixed support
+ins-worry-scale-ws: written [Springer Current Psychology BWS; PubMed PSWQ development] | badged: unverified, exact instrument not located
+ins-wundt-sound-pendulum: written [Harvard CHSI complication apparatus; Leipzig Wundt archive] | badged: none (confirmed), historical apparatus
+LIST T0188 PROGRESS (15/50 processed through ins-wundt-sound-pendulum). Continuing per coordinator instrument-scope instruction.
+ins-x-o-tests: written [Wikipedia Pressey X-O test; SAGE Encyclopedia of Measurement] | badged: none (confirmed), low reliability/validity documented, discontinued
+ins-yale-adherence-and-competence-scale: written [VA MIRECC YACS-II guidelines; SIRC resource page] | badged: none (confirmed)
+ins-yale-brown-cornell-eating-disorder-scale: written [PMC5582801 YBC-EDS-SRQ; Weill Cornell VIVO] | badged: none (confirmed)
+ins-yale-brown-symptom-checklist: written [UW Y-BOCS materials; Ovid Y-BOCS-II] | badged: none (confirmed)
+ins-yale-food-addiction-scale: written [PubMed 19121351 original validation; PMC11884959 2024 meta-analysis] | badged: none (confirmed)
+LIST T0188 PROGRESS (20/50 processed through ins-yale-food-addiction-scale). Continuing per coordinator instrument-scope instruction.
+ins-yale-global-tic-severity-scale-ygtss: written [PMC7949908 EMTICS psychometric study; PMC8351146 Chinese factor structure] | badged: none (confirmed), weaker internal consistency in large sample
+ins-yerkes-bridges-point-scale: written [Smithsonian NMAH; UB History of CDS] | badged: none (confirmed), historical, discontinued
+ins-youdens-index: written [Wikipedia Youden's J statistic; PMC12538704] | badged: none (confirmed)
+ins-young-adult-alcohol-consequences-questionnaire: written [UW-Madison ARC resource; PMC2493538] | badged: none (confirmed)
+ins-young-atkinson-mode-inventory: written [Maastricht SMI validation; Wikipedia schema therapy] | badged: unverified, exact instrument not located
+LIST T0188 PROGRESS (25/50 processed through ins-young-atkinson-mode-inventory). Continuing per coordinator instrument-scope instruction.
+ins-young-child-outcome-rating-scale: written [CORC resource; UCL Deighton CORS study] | badged: unverified, no YCORS-specific psychometrics located
+ins-young-child-ptsd-screen: written [PMC7163841; Springer 2022 preschool PTSD screens] | badged: unverified, reliability not yet established per own authors
+ins-young-child-session-rating-scale: written [CORC resource; CORE System Trust YP-CORE] | badged: unverified, exact instrument not located
+ins-young-childrens-achievement-test: written [PAR Inc YCAT-2 product page; PRO-ED product page] | badged: none (confirmed), publisher-reported data
+ins-young-compensation-inventory: written [NYU IFP Turkish YCI abstract; PUCRS Brazilian Portuguese YCI] | badged: none (confirmed)
+LIST T0188 PROGRESS (30/50 processed through ins-young-compensation-inventory). Continuing per coordinator instrument-scope instruction.
+ins-young-loneliness-inventory: written [PubMed 8576833 UCLA Loneliness Scale v3; PubMed 660402 original UCLA scale] | badged: unverified, exact instrument not located
+ins-young-parenting-inventory-ypi: written [PMC6221272 YPI-R2 validation; STORRE original YPI] | badged: none (confirmed), structural revision documented
+ins-young-rygh-avoidance-inventory: written [Coimbra Psychologica; PUCRS Brazilian YRAI] | badged: none (confirmed)
+ins-young-schema-questionnaire-ysq: written [PMC9914719 YSQ-R predictive validity; Hogrefe German YSQ-S3] | badged: none (confirmed), predictive validity mixed
+ins-youth-level-of-service-case-management-inventory: written [OJP/NCJRS 2005 study; OJP 2004 NIJ report] | badged: none (confirmed)
+LIST T0188 PROGRESS (35/50 processed through ins-youth-level-of-service-case-management-inventory). Continuing per coordinator instrument-scope instruction.
+ins-youth-outcome-questionnaire: written [CEBC Y-OQ-2.01 rating; OQ Measures Ridge 2009 psychometrics] | badged: none (confirmed)
+ins-youth-psychopathic-traits-inventory-ypi: written [Örebro University YPI resource; Springer 2017 review] | badged: none (confirmed), factor structure debated
+ins-youth-self-report: written [NCTSN YSR summary; Harvard Weisz Lab] | badged: none (confirmed)
+ins-zagazig-depression-scale: written [PMC3003634 UK pilot; BMC Psychiatry Egyptian validation] | badged: none (confirmed)
+ins-zaki-saleh-pictorial-intelligence-test: written [Misurata University Libyan standardization; Univ Blida Algerian adaptation] | badged: none (confirmed), original coefficients not located
+LIST T0188 PROGRESS (40/50 processed through ins-zaki-saleh-pictorial-intelligence-test). Continuing per coordinator instrument-scope instruction.
+ins-zaltman-metaphor-elicitation-technique: written [Wikipedia ZMET; Emerald JSM Hancock & Foster 2020] | badged: unverified, no independent psychometric study located
+ins-zan-bpd: written [PMC8412222 factor structure/2021 replication; PMC4609276 self-report version] | badged: none (confirmed), duplicate cluster 1/3, factor structure replication failed
+ins-zanarini-rating-scale-for-borderline-personality-disorder-zan-bpd: written [same sources] | badged: none (confirmed), duplicate cluster 2/3
+ins-zanarini-rating-scale-for-bpd-zan-bpd: written [same sources] | badged: none (confirmed), duplicate cluster 3/3
+ins-zeigarnik-quotient: written [Psychology Today Zeigarnik effect; BPS The Psychologist] | badged: none (confirmed), historical, replication problems documented, discontinued
+LIST T0188 PROGRESS (45/50 processed through ins-zeigarnik-quotient). Continuing per coordinator instrument-scope instruction.
+ins-zener-cards: written [Wikipedia Zener cards; APA Monitor 2008] | badged: none (confirmed), historical, scientifically discredited, discontinued
+ins-zimmer-sentence-completion-test: written [BMJ SCD commentary; UKE SCD study] | badged: unverified, exact instrument not located
+ins-zuckerman-kuhlman-aluja-personality-questionnaire: written [Cambridge Catalan/Hungarian validation; Abacus ZKA-PQ/SF] | badged: none (confirmed)
+ins-zulliger-test: written [Unime Italian standardization 2025; SciELO Paideia] | badged: none (confirmed)
+ins-zung-anxiety-scale: written [PMC5828114; VCOM 2023 validity reexamination] | badged: none (confirmed), cutoff scoring concerns documented
+LIST T0188 COMPLETE (50/50 ins- slugs). Verified via comm -23 against list file - zero missing slugs.

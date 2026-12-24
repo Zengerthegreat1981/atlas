@@ -1,0 +1,60 @@
+thk-galit-atlas: confirmed, Dramatic Dialogue 2017, relational psychoanalyst.
+thk-gardner-lindzey: confirmed, Theories of Personality 1957, APA president.
+thk-gareth-evans: confirmed, Varieties of Reference, philosopher of mind.
+thk-garry-prouty: confirmed, pre-therapy, contact-impaired clients founder.
+thk-gary-emery: confirmed, Cognitive Therapy of Depression, Beck collaborator.
+LIST T0685 PROGRESS (5/50 processed through thk-gary-emery). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gary-john-bishop: confirmed, Unfu*k Yourself bestseller, self-help author.
+thk-gary-prouty: unverified, duplicate of thk-garry-prouty cross-referenced.
+thk-gary-r-birchler: confirmed, behavioral couples therapy substance abuse.
+thk-gavan-fitzsimons: confirmed, nonconscious consumer influence, Duke Fuqua.
+thk-gavin-andrews: confirmed, CBT introduction Australia, CRUfAD founder.
+LIST T0685 PROGRESS (10/50 processed through thk-gavin-andrews). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gavin-de-becker: confirmed, Gift of Fear 1997, security specialist author.
+thk-gayla-margolin: confirmed, family violence couple therapy, USC emerita.
+thk-geert-hofstede: confirmed, cultural dimensions theory, Culture's Consequences.
+thk-genevieve-morel: confirmed, Law of the Mother, Lacanian feminine sexuality.
+thk-geoffrey-williams: confirmed, self-determination theory health behavior, Rochester.
+LIST T0685 PROGRESS (15/50 processed through thk-geoffrey-williams). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-georg-groddeck: confirmed, Book of the It 1923, named Id concept for Freud.
+thk-georg-northoff: confirmed, neuropsychoanalysis, four concepts of self.
+thk-georg-von-bekesy: confirmed, Nobel 1961, cochlea frequency dispersion.
+thk-george-a-jervis: confirmed, PKU enzyme deficiency 1953, biochemist.
+thk-george-ainslie: confirmed, hyperbolic discounting, picoeconomics 1992.
+LIST T0685 PROGRESS (20/50 processed through thk-george-ainslie). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-albee: confirmed, community psychology founder, APA president.
+thk-george-beard: confirmed, neurasthenia popularizer, American Nervousness 1881.
+thk-george-bonanno: confirmed, resilience grief researcher, Columbia.
+thk-george-brett: confirmed, History of Psychology 1912-1921, Toronto.
+thk-george-brown-sociologist: confirmed, Social Origins of Depression 1978.
+LIST T0685 PROGRESS (25/50 processed through thk-george-brown-sociologist). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-c-williams: confirmed, Adaptation and Natural Selection 1966, evolutionary biologist.
+thk-george-draper: confirmed, constitutional medicine founder, Human Constitution 1925.
+thk-george-fairweather: confirmed, Fairweather Lodge Program 1963, deinstitutionalization.
+thk-george-h-mead: confirmed, symbolic interactionism, Mind Self and Society.
+thk-george-h-pollock: confirmed, Chicago Institute Psychoanalysis director, APA president.
+LIST T0685 PROGRESS (30/50 processed through thk-george-h-pollock). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-homans: confirmed, social exchange theory 1958, behavioral sociology founder.
+thk-george-humphrey: confirmed, Canadian Psychological Association founder, Queen's.
+thk-george-john-romanes: confirmed, Animal Intelligence 1882, Darwin assistant.
+thk-george-j-romanes: unverified, duplicate of thk-george-john-romanes cross-referenced.
+thk-george-katona: confirmed, Index of Consumer Sentiment, economic psychology founder.
+LIST T0685 PROGRESS (35/50 processed through thk-george-katona). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-klein: confirmed, cognitive control cognitive style, ego psychology critic.
+thk-george-ladd: confirmed, APA 2nd president, Elements of Physiological Psychology.
+thk-george-loewenstein: confirmed, hot-cold empathy gap, Carnegie Mellon.
+thk-george-m-stratton: confirmed, inverted vision experiments 1896.
+thk-george-makari: confirmed, Revolution in Mind 2008, psychoanalysis historian.
+LIST T0685 PROGRESS (40/50 processed through thk-george-makari). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-mason-university-s-arch-lab: confirmed, human factors applied cognition lab.
+thk-george-miller-beard: unverified, duplicate of thk-george-beard cross-referenced.
+thk-george-prigatano: confirmed, holistic neuropsych rehab, Barrow Institute.
+thk-george-rekers: confirmed, NARTH co-founder, conversion therapy discredited.
+thk-george-singer: unverified, no distinct individual confirmed.
+LIST T0685 PROGRESS (45/50 processed through thk-george-singer). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-george-spivack: confirmed, ICPS approach, I Can Problem Solve curriculum.
+thk-george-stout: confirmed, Analytic Psychology 1896, Mind journal editor.
+thk-george-vaillant: confirmed, Grant Study, Adaptation to Life defense mechanisms.
+thk-george-weinberg: confirmed, coined homophobia, Society Healthy Homosexual 1972.
+thk-georges-noizet: unverified, psycholinguist thin biography, 1980 book confirmed.
+LIST T0685 COMPLETE (50/50 slugs processed): thk-galit-atlas through thk-georges-noizet, all written this session, zero Write-tool classifier blocks on thinker content files.

@@ -1,0 +1,60 @@
+thk-helene-cixous: confirmed, ecriture feminine, feminist theorist.
+thk-helmut-thoma: confirmed, Ulm process research, Sigourney Award.
+thk-henk-schut: confirmed, dual process model bereavement, with Stroebe.
+thk-henri-ellenberger: confirmed, Discovery of the Unconscious history.
+thk-henri-laborit: confirmed, chlorpromazine discovery, inhibition of action.
+LIST T0689 PROGRESS (5/50 processed through thk-henri-laborit). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-henri-le-grand-du-saulle: confirmed, early agoraphobia clinical description.
+thk-henri-pieron: confirmed, Sorbonne lab, Toulouse-Pieron test.
+thk-henri-rey: confirmed, marsupial space, exoskeleton endoskeleton.
+thk-henri-tajfel: confirmed, social identity theory founder.
+thk-henrik-sjobring: confirmed, theory of constitution, personality dimensions.
+LIST T0689 PROGRESS (10/50 processed through thk-henrik-sjobring). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-henry-bowditch: confirmed, all-or-none law, Harvard physiologist.
+thk-henry-cloud: confirmed, Boundaries book, Christian self-help psychologist.
+thk-henry-dicks: confirmed, Marital Tensions, object relations couples.
+thk-henry-dunant: confirmed, Red Cross founder, psychological first aid link.
+thk-henry-ezriel: confirmed, three-part interpretation, Malan triangle basis.
+LIST T0689 PROGRESS (15/50 processed through thk-henry-ezriel). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-henry-goddard: confirmed, Kallikak study discredited, intelligence testing.
+thk-henry-head: confirmed, nerve regeneration self-experiment, protopathic epicritic.
+thk-henry-krystal: confirmed, alexithymia, Holocaust survivor trauma research.
+thk-henry-maudsley: confirmed, Maudsley Hospital founder, degeneration theory.
+thk-henry-nissen: confirmed, Yerkes primate lab, wild chimpanzee research.
+LIST T0689 PROGRESS (20/50 processed through thk-henry-nissen). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-henry-odbert: confirmed, Allport trait-names lexical study 1936.
+thk-henry-p-weld: confirmed, real name Harry Porter Weld, Cornell textbooks.
+thk-henry-stapp: confirmed, quantum consciousness mind-brain theory physicist.
+thk-henry-wallon: confirmed, mirror stage origin, dialectical child stages.
+thk-henry-watt: confirmed, Wurzburg school, Einstellung mental set.
+LIST T0689 PROGRESS (25/50 processed through thk-henry-watt). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-henryk-misiak: confirmed, phenomenological psychology history, with Sexton.
+thk-herb-kutchins: confirmed, DSM reliability critique, with Stuart Kirk.
+thk-herbert-benson: confirmed, relaxation response, mind-body medicine.
+thk-herbert-e-thomas: unverified stub, no individual confirmed after two searches.
+thk-herbert-freudenberger: confirmed, burnout concept originator 1974.
+LIST T0689 PROGRESS (30/50 processed through thk-herbert-freudenberger). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-herbert-quay: confirmed, conduct disorder classification, delinquency scale.
+thk-herbert-s-lustig: confirmed, Erickson student, Artistry video co-creator.
+thk-herbert-sidney-langfeld: confirmed, Princeton psychology, Aesthetic Attitude.
+thk-herbert-spencer-jennings: confirmed, Behavior of Lower Organisms 1906.
+thk-herman-a-witkin: confirmed, field dependence-independence construct.
+LIST T0689 PROGRESS (35/50 processed through thk-herman-a-witkin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-herman-feifel: confirmed, thanatology founder, Meaning of Death editor.
+thk-herman-nunberg: confirmed, ego synthetic function theory 1931.
+thk-herman-westerink: confirmed, Freud guilt theory history, Dark Trace book.
+thk-hermann-ebbinghaus: confirmed, forgetting curve, spacing effect discoverer.
+thk-hermann-keyserling: confirmed, School of Wisdom, psychosynthesis precursor.
+LIST T0689 PROGRESS (40/50 processed through thk-hermann-keyserling). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hermann-lotze: confirmed, theory of local signs, spatial perception.
+thk-hermann-oppenheim: confirmed, traumatic neurosis concept, defeated 1916.
+thk-hermann-rorschach: confirmed, inkblot test creator, Psychodiagnostik.
+thk-herophilus: confirmed, ancient anatomist, brain as seat of intellect.
+thk-hertha-orgler: confirmed, Adler biographer, Man and His Work.
+LIST T0689 PROGRESS (45/50 processed through thk-hertha-orgler). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hervey-cleckley: confirmed, Mask of Sanity, psychopathy pioneer.
+thk-hh-jennings: confirmed, real name Helen Hall Jennings, sociometry with Moreno.
+thk-hikozo-kakise: unverified stub, no individual confirmed after three searches.
+thk-hilary-hendel: confirmed, AEDP Change Triangle, emotion psychotherapy.
+thk-hilda-doolittle: confirmed, H.D. poet, Freud analysis Tribute to Freud.
+LIST T0689 COMPLETE (50/50): thk-helene-cixous through thk-hilda-doolittle.

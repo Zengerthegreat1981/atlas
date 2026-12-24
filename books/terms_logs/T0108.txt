@@ -1,0 +1,50 @@
+ins-borderline-personality-features-scale-for-children: written [WebSearch summary] | BPFS-C confirmed well via search | badged: confirmed
+ins-borderline-personality-features-scale-for-childrenparent-report: written [WebSearch summary] | BPFS-P confirmed via broader BPFS family research | badged: confirmed
+ins-borderline-personality-questionnaire: written [WebSearch summary] | Poreh BPQ confirmed well via search | badged: confirmed
+ins-borderline-personality-severity-index: written [WebSearch summary] | Arntz BPDSI confirmed well via search | badged: confirmed
+ins-borderline-symptom-list: written [WebSearch summary] | Bohus BSL-23 confirmed well via search | badged: confirmed
+ins-borderline-syndrome-index: written [WebSearch summary] | Conte BSI (1980) confirmed well via search | badged: confirmed
+ins-boston-diagnostic-aphasia-examination: written [WebSearch summary] | Goodglass & Kaplan BDAE confirmed well via search | badged: confirmed
+ins-boston-naming-test: written [WebSearch summary] | Kaplan/Goodglass/Weintraub BNT confirmed well via search | badged: confirmed
+ins-boundary-questionnaire: written [WebSearch summary] | Hartmann BQ confirmed well via search | badged: confirmed
+ins-bourne-anxiety-scale: written [WebSearch only] | no exact match found; possibly Burns Anxiety Inventory transliteration | badged: unverified
+ins-boyhood-gender-conformity-scale: written [WebSearch summary] | Hockenberry & Billingham BGCS (1987) confirmed well via search | badged: confirmed
+ins-bracken-basic-concept-scale-expressive: written [WebSearch summary] | BBCS-3:E confirmed well via search | badged: confirmed
+ins-brain-integration-scale: written [WebSearch summary] | Travis BIS (TM research) confirmed well via search | badged: confirmed
+ins-brainage: written [WebSearch summary] | BrainAGE neuroimaging biomarker confirmed well via search | badged: confirmed
+ins-brazelton-neonatal-assessment-scale: written [WebSearch summary] | Brazelton NBAS confirmed well via search | badged: confirmed
+ins-bricklin-perceptual-scales: written [WebSearch summary] | Bricklin BPS confirmed, independent critique noted | badged: confirmed
+ins-brief-accessibility-and-responsiveness-scale: written [WebSearch summary] | Sandberg et al. BARE confirmed well via search | badged: confirmed
+ins-brief-assessment-of-cognition-in-affective-disorders: written [WebSearch summary] | Keefe et al. BAC-A confirmed well via search | badged: confirmed
+ins-brief-assessment-of-cognition-in-schizophrenia: written [WebSearch summary] | Keefe BACS confirmed well via search | badged: confirmed
+ins-brief-assessment-of-recovery-capital: written [WebSearch summary] | BARC-10 confirmed well via search | badged: confirmed
+ins-brief-assessment-schedule-depression-cards: written [WebSearch summary] | Adshead/Cody/Pitt BASDEC confirmed well via search | badged: confirmed
+ins-brief-comprehensive-effects-of-alcohol-scale: written [WebSearch summary] | Ham et al. B-CEOA confirmed well via search | badged: confirmed
+ins-brief-core-schema-scales: written [WebSearch summary] | Fowler BCSS confirmed well via search | badged: confirmed
+ins-brief-hexaco-inventory: written [WebSearch summary] | De Vries BHI confirmed well via search | badged: confirmed
+ins-brief-hypomanic-attitudes-and-positive-predictions-inventory: written [WebSearch summary] | Mansell HAPPI/Brief-HAPPI confirmed well via search | badged: confirmed
+ins-brief-impairment-scale: written [WebSearch summary] | Bird BIS confirmed well via search | badged: confirmed
+ins-brief-index-of-sexual-functioning-for-women: written [WebSearch summary] | Taylor/Rosen/Leiblum BISF-W confirmed well via search | badged: confirmed
+ins-brief-infant-sleep-questionnaire: written [WebSearch summary] | Sadeh BISQ confirmed well via search | badged: confirmed
+ins-brief-infant-toddler-social-and-emotional-assessment: written [WebSearch summary] | Briggs-Gowan BITSEA confirmed well via search | badged: confirmed
+ins-brief-instrumental-functioning-scale: written [WebSearch summary] | Sullivan et al. BIFS confirmed well via search | badged: confirmed
+ins-brief-interview-for-mental-status: written [WebSearch summary] | BIMS (MDS 3.0) confirmed well via search | badged: confirmed
+ins-brief-jail-mental-health-screen: written [WebSearch summary] | Steadman BJMHS confirmed well via search | badged: confirmed
+ins-brief-male-sexual-function-inventory: written [WebSearch summary] | O'Leary BMSFI/BSFI confirmed well via search | badged: confirmed
+ins-brief-medication-questionnaire: written [WebSearch summary] | Svarstad BMQ confirmed well via search | badged: confirmed
+ins-brief-mentalized-affectivity-scale: written [WebSearch summary] | Greenberg B-MAS confirmed well via search | badged: confirmed
+ins-brief-negative-symptom-scale: written [WebSearch summary] | Kirkpatrick BNSS confirmed well via search | badged: confirmed
+ins-brief-pain-inventory: written [WebSearch summary] | Cleeland & Ryan BPI confirmed well via search | badged: confirmed
+ins-brief-problem-monitor: written [WebSearch summary] | Achenbach BPM confirmed well via search | badged: confirmed
+ins-brief-psychiatric-rating-scale-for-children: written [WebSearch summary] | Lachar/Hughes BPRS-C confirmed well via search | badged: confirmed
+ins-brief-reasons-for-living-inventory: written [WebSearch summary] | Ivanoff/Linehan BRFL confirmed well via search | badged: confirmed
+ins-brief-religious-coping-scale: written [WebSearch summary] | Pargament Brief RCOPE confirmed well via search | badged: confirmed
+ins-brief-resilience-scale: written [WebSearch summary] | Smith BRS confirmed well via search | badged: confirmed
+ins-brief-screen-for-adolescent-depression: written [WebSearch - no exact match, closest BADS Vaughan 2023] | badged: unverified
+ins-brief-sensation-seeking-scale: written [WebSearch summary] | Hoyle BSSS confirmed well via search | badged: confirmed
+ins-brief-sexual-function-inventory-m: written [WebSearch summary] | O'Leary BSFI-M confirmed well via search, cross-linked to BMSFI | badged: confirmed
+ins-brief-social-phobia-scale: written [WebSearch summary] | Davidson BSPS confirmed well via search | badged: confirmed
+ins-brief-stress-and-coping-inventory: written [WebSearch summary] | Rahe & Tolles BSCI confirmed well via search | badged: confirmed
+ins-brief-symptom-inventory: written [WebSearch summary] | Derogatis BSI confirmed well via search | badged: confirmed
+ins-brief-trauma-questionnaire: written [WebSearch summary] | VA/Schnurr BTQ confirmed well via search | badged: confirmed
+ins-brief-visuospatial-memory-test: written [WebSearch summary] | Benedict BVMT-R confirmed well via search | badged: confirmed

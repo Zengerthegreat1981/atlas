@@ -1,0 +1,50 @@
+ins-personal-empowerment-scale: written [WebSearch - PES two subscales, Castelein 2008 comparison with Empowerment Scale/MHCS] | badged: confirmed
+ins-personal-evaluation-of-transitions-in-treatment: written [WebSearch - PETiT original alpha 0.92, Nigerian/Spanish adaptations] | badged: confirmed
+ins-personal-experience-inventory: written [WebSearch - PEI adolescent substance abuse, 1996/1997/2006 studies] | badged: confirmed
+ins-personal-experience-screening-questionnaire: written [WebSearch - Winters 1992 PESQ, Brazilian/South African validations] | badged: confirmed
+ins-personal-feelings-questionnaire: written [WebSearch - Harder Zalma 1990 PFQ original, 16-item adjective checklist] | badged: confirmed
+ins-personal-feelings-questionnaire-revised: written [WebSearch - PFQ-2, Norwegian validation, PFQ-2 Brief for men] | badged: confirmed
+ins-personal-globe-inventory: written [WebSearch - Tracey 2002 PGI spherical octant model, Caribbean 2013 study] | badged: confirmed
+ins-personal-hygiene-performance-index: written [WebSearch - no exact match; PC-PART/PASS/ADLIC-D hygiene-related scales noted] | badged: unverified
+ins-personal-investigator: written [WebSearch - no exact match; Guterman solution-focused context, career counseling link unconfirmed] | badged: unverified
+ins-personal-meaning-index: written [WebSearch - PMI derived from Life Attitude Profile, distinguished from Wong's PMP] | badged: unverified
+ins-personal-orientation-inventory: written [WebSearch - Shostrom POI, Hattie 1986 vs Weiss 1987 validity dispute] | badged: confirmed
+ins-personal-position-repertoire-method: written [WebSearch - no exact match; Kelly Rep Test/personal construct theory noted] | badged: unverified
+ins-personal-progress-scale: written [WebSearch - no exact match; related Personal Questionnaire Elliott Wagner noted] | badged: unverified
+ins-personal-report-of-confidence-as-a-speaker: written [WebSearch - Paul 1966 PRCS, Heeren 2013 12-item short form, Turkish adaptation] | badged: confirmed
+ins-personal-social-adjustment-test-hana: written [WebSearch EN+AR - no exact match; Jordanian personal-social adjustment study noted] | badged: unverified
+ins-personal-standards-scale: written [WebSearch - no exact Blatt match; related PS/SC perfectionism dimensions, DiBartolo study] | badged: unverified
+ins-personal-style-inventory-psi: written [WebSearch - Robins PSI-II, sociotropy confirmed, autonomy validity disputed] | badged: confirmed
+ins-personal-values-questionnaire-pvq: written [WebSearch - Blackledge Ciarrochi PVQ no psychometric data, PVQ-II 2014 Japanese study] | badged: unverified
+ins-personal-values-scale: written [WebSearch - no single clear match; Scott 1965 PVS, McDonald Gandz scale, Super Values Scale all candidates] | badged: unverified
+ins-personal-wellbeing-index: written [WebSearch - Cummins PWI, Lau Cummins 2005 reliability, cross-cultural validation] | badged: confirmed
+ins-personality-adjective-check-list: written [WebSearch - Strack PACL 153 items, PACL-D Belgian validation] | badged: confirmed
+ins-personality-analysis-test: written [WebSearch EN+AR - no exact match; general Arabic personality assessment context] | badged: unverified
+ins-personality-and-preference-inventory: written [WebSearch - PAPI Cubiks, Hough 2017 validity, PAPI-I/PAPI-N distinction] | badged: confirmed
+ins-personality-assessment-form: written [WebSearch - PAF 13 dimensions, CLPS use, distinguished from SIDP-IV] | badged: confirmed
+ins-personality-assessment-inventory-pai: written [WebSearch - Morey PAI 344 items, test-retest .66-.94, contested factor structure] | badged: confirmed
+ins-personality-assessment-inventory-borderline-features-scale: written [WebSearch - PAI-BOR Morey 24 items, Dutch alpha .81, Distel 2008 ROC] | badged: confirmed
+ins-personality-assessment-inventory-for-adolescentsborderline-features-scale: written [WebSearch - no direct PAI-A-BOR data; related BPFS-C findings] | badged: unverified
+ins-personality-assessment-inventoryborderline-subscale: written [WebSearch - same instrument as PAI-BOR, different source text] | badged: confirmed
+ins-personality-assessment-questionnaire: written [WebSearch EN+AR - no exact match; psychosomatic disorders context] | badged: unverified
+ins-personality-assessment-questionnaire-for-icd-11-paq-11: written [WebSearch - PAQ-11/PAQ-11-R, mixed factor structure across cultures] | badged: confirmed
+ins-personality-assessment-schedule-pas: written [WebSearch - Tyrer PAS, 13 categories, PAS-R rapid version moderate agreement] | badged: confirmed
+ins-personality-beliefs-questionnaire: written [WebSearch - Beck Beck PBQ, Fournier 7-factor structure, Butler PBQ-SF] | badged: confirmed
+ins-personality-deviance-scale: written [WebSearch EN+AR - no exact match; general Arabic personality measurement context] | badged: unverified
+ins-personality-diagnostic-examination: written [WebSearch - Loranger 1987 PDE, excellent inter-rater reliability, IPDE successor] | badged: confirmed
+ins-personality-diagnostic-questionnaire-pdq: written [WebSearch - Hyler PDQ-4+, over-diagnosis concerns, low specificity] | badged: confirmed
+ins-personality-disorder-beliefs-questionnaire-pdbq: written [WebSearch - Dreessen Arntz 1995 PDBQ, Arntz 2004 validation, related to PBQ] | badged: confirmed
+ins-personality-disorder-evaluation-in-adolescents: written [WebSearch - no single exact match; SAPAS-AV, FISSPD, SIDP-IV adolescent screens noted] | badged: unverified
+ins-personality-disorder-examination-pde: written [WebSearch - same instrument as PDE/Loranger 1987, different source text] | badged: confirmed
+ins-personality-disorder-interview-iv-pdi-iv: written [WebSearch - Widiger PDI-IV, Huprich 2015 comparison vs SCID-II] | badged: confirmed
+ins-personality-disorder-questionnaire-revised: written [WebSearch - PDQ-R predecessor to PDQ-4+, high sensitivity low specificity] | badged: confirmed
+ins-personality-disorder-severity-icd-11-pds-icd-11: written [WebSearch - Bach 2021 PDS-ICD-11, clinician form ICC .94, cross-cultural validation] | badged: confirmed
+ins-personality-dynamics-diary: written [WebSearch - PDD daily diary measure, 77 inpatients, multilevel EFA] | badged: confirmed
+ins-personality-evaluation-inventory: written [WebSearch - no exact match; possible confusion with PAI] | badged: unverified
+ins-personality-inventories: written [general category entry, no single instrument] | badged: unverified
+ins-personality-inventory-for-children-pic-2: written [WebSearch - Lachar Gruber 2001 PIC-2, 275 items, normative sample] | badged: confirmed
+ins-personality-inventory-for-dsm-5-and-icd-11-brief-form-plus-modified-pid5bf-m: written [WebSearch - Bach PID5BF+M 36 items, 8-country validation, Riegel standalone study] | badged: confirmed
+ins-personality-inventory-for-dsm-5brief-form: written [WebSearch - Krueger 2013 PID-5-BF 25 items, Brazilian and Italian validation] | badged: confirmed
+ins-personality-inventory-for-dsm-iv-pid-iv: written [WebSearch - no exact match; possibly PID-5 precursor or WISPI-IV] | badged: unverified
+ins-personality-inventory-for-icd-11-picd: written [WebSearch - Oltmanns Widiger 2018 PiCD 60 items, German/Italian validation] | badged: confirmed
+ins-personality-inventory-for-youth: written [WebSearch - Lachar Gruber 1993 PIY 270 items, Wrobel 1999 validity scales, Spanish version] | badged: confirmed

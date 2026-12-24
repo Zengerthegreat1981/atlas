@@ -1,0 +1,60 @@
+thk-graham-hitch: confirmed, working memory model co-developer with Baddeley.
+thk-graham-spanier: confirmed, Dyadic Adjustment Scale 1976, Penn State.
+thk-grant-harris: confirmed, Violence Risk Appraisal Guide, Canada forensic.
+thk-gregorio-bermann: confirmed, Argentine psychoanalysis mentor, left politics.
+thk-gregorio-kohon: confirmed, British Independent tradition editor, Laing.
+LIST T0687 PROGRESS (5/50 processed through thk-gregorio-kohon). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gregory-kramer: confirmed, Insight Dialogue meditation founder.
+thk-gregory-meyer: confirmed, R-PAS co-developer, Rorschach assessment.
+thk-gregory-murphy: confirmed, concepts and categorization, NYU.
+thk-gregory-razran: confirmed, Soviet conditioning research interpreter.
+thk-grete-bibring: confirmed, pregnancy psychology, first female Harvard professor.
+LIST T0687 PROGRESS (10/50 processed through thk-grete-bibring). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-guido-gainotti: confirmed, right hemisphere dominance emotion, Rome.
+thk-guido-guidano: confirmed, post-rationalist cognitive therapy, SITCC founder.
+thk-guillaume-benjamin-duchenne: confirmed, facial expression physiology 1862.
+thk-guillermina-jasso: confirmed, justice evaluation function, NYU sociology.
+thk-guillermo-garcia: unverified, no individual confirmed despite searches.
+LIST T0687 PROGRESS (15/50 processed through thk-guillermo-garcia). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gustav-aschaffenburg: confirmed, forensic psychiatry pioneer, Kraepelin student.
+thk-gustav-fechner: confirmed, psychophysics founder, Weber-Fechner law.
+thk-gustav-jahoda: confirmed, first modern cross-cultural psychologist.
+thk-guy-bodenmann: confirmed, dyadic coping model, Zurich couples research.
+thk-guy-corneau: confirmed, Absent Fathers Lost Sons, Jungian men's movement.
+LIST T0687 PROGRESS (20/50 processed through thk-guy-corneau). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-guy-dove: confirmed, embodied cognition, symbol ungrounding problems.
+thk-guy-whipple: confirmed, mental tests manual 1910, educational psychology.
+thk-h-charles-fishman: confirmed, Treating Troubled Adolescents, structural therapy.
+thk-h-shmuel-erlich: confirmed, denial in adolescence, Hebrew University.
+thk-hagop-akiskal: confirmed, bipolar spectrum concept, temperament UCSD.
+LIST T0687 PROGRESS (25/50 processed through thk-hagop-akiskal). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-haim-ginott: confirmed, Between Parent and Child 1965, parent educator.
+thk-hamed-abdel-salam-zahran: confirmed, Egyptian mental health professor, Ain Shams.
+thk-hamilton-i-mccubbin: confirmed, Double ABCX family stress model.
+thk-hanna-damasio: confirmed, brain imaging pioneer, USC neuroanatomy.
+thk-hanna-levenson: confirmed, time-limited dynamic psychotherapy, UCSF.
+LIST T0687 PROGRESS (30/50 processed through thk-hanna-levenson). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hannah-stone: confirmed, birth control pioneer, Marriage Manual.
+thk-hannie-van-genderen: confirmed, schema therapy, Maastricht, Arntz collaborator.
+thk-hans-asperger: confirmed, autism syndrome namesake, Nazi-era disputed.
+thk-hans-cohn: confirmed, Heidegger existential therapy, Regent's College.
+thk-hans-driesch: confirmed, embryology vitalism entelechy, systems theory.
+LIST T0687 PROGRESS (35/50 processed through thk-hans-driesch). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hans-gruhle: confirmed, Heidelberg phenomenological psychopathology, Jaspers colleague.
+thk-hans-joachim-kornadt: confirmed, cross-cultural aggression motivation theory.
+thk-hans-schmid-guisan: confirmed, Jung correspondent, psychological types.
+thk-hans-selye: confirmed, General Adaptation Syndrome, stress concept.
+thk-hans-silberer: confirmed, real name Herbert Silberer, symbol formation theory.
+LIST T0687 PROGRESS (40/50 processed through thk-hans-silberer). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hans-wallach: confirmed, aperture problem, kinetic depth effect, Swarthmore.
+thk-hanscarl-leuner: confirmed, Guided Affective Imagery, psycholytic LSD therapy.
+thk-harald-hoffding: confirmed, Outlines of Psychology, Danish philosopher.
+thk-hardi-fischer: unverified, no individual confirmed despite searches.
+thk-harold-blum: confirmed, JAPA editor, Freud Archives director.
+LIST T0687 PROGRESS (45/50 processed through thk-harold-blum). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-harold-d-lasswell: confirmed, propaganda technique, content analysis founder.
+thk-harold-gulliksen: confirmed, psychometrics pioneer, Princeton Thurstone student.
+thk-harold-kelley: confirmed, interdependence theory, attribution theory UCLA.
+thk-harold-p-blum: confirmed, same person as thk-harold-blum, duplicate manifest entry.
+thk-harold-pashler: confirmed, attention bottleneck, Boolean Map Theory UCSD.
+LIST T0687 COMPLETE (50/50 slugs processed): thk-graham-hitch through thk-harold-pashler, all written this session, zero Write-tool classifier blocks on thinker content files.

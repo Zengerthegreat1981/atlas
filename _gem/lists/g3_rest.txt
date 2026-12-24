@@ -1,0 +1,10 @@
+content/en/works/wrk-godwired-wagner.md
+content/en/works/wrk-playing-with-religion-in-digital-games-campbell-grieve.md
+content/en/works/wrk-religion-and-film-plate.md
+content/en/studies/stu-schoolyard-stories.md
+content/en/studies/stu-the-dignity-deficit.md
+content/en/studies/stu-the-second-shift-in-china.md
+content/en/thinkers/thk-ali-al-wardi.md
+content/en/thinkers/thk-ali-shariati.md
+content/en/works/wrk-strangers-in-their-own-land.md
+content/en/works/wrk-the-sociological-condition.md

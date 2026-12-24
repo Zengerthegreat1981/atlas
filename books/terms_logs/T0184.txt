@@ -1,0 +1,50 @@
+ins-trust-game: written [WebSearch - Trust Game/Investment Game, Berg 1995] | badged: confirmed
+ins-trust-metric: written [WebSearch - Gottman 2011, mathematical model] | badged: unverified
+ins-trust-mistrust-in-god-scale: written [WebSearch - Rosmarin, BTMGS translations] | badged: confirmed
+ins-tubingen-pain-behavior-scale: written [WebSearch - PaBS 2019 validation, typo fixed] | badged: confirmed
+ins-tukeys-honestly-significant-difference-test: written [WebSearch - Tukey HSD statistical method] | badged: confirmed
+ins-tupes-christal-scales: written [WebSearch - Tupes Christal 1961, Air Force] | badged: unverified
+ins-tweak-brief-questionnaire-screen: written [WebSearch - TWEAK alcohol screen] | badged: confirmed
+ins-twenty-questions-task: written [WebSearch - 2004 prefrontal lesion study, no reliability data] | badged: unverified
+ins-twenty-statements-test: written [WebSearch - TST Kuhn McPartland 1954, Bettinghaus 1966] | badged: unverified
+ins-two-dimensional-social-interaction-scale: written [WebSearch - no exact match, 2019 workplace measure] | badged: unverified
+ins-two-question-depression-screen: written [WebSearch - Whooley 1997, related PHQ-2, typo fixed] | badged: confirmed
+ins-two-scales-metaphor: written [WebSearch - ACT metaphor, no source found, Zettle] | badged: unverified
+ins-two-stage-test: written [WebSearch - IRT multistage testing, de Ayala] | badged: unverified
+ins-two-step-learning-task: written [WebSearch - habit/goal-directed learning paradigm, Poldrack] | badged: unverified
+ins-two-tiered-violence-risk-estimates-scale: written [WebSearch - no exact match, related VERA-2R/START/HCR-20, typo fixed] | badged: unverified
+ins-two-way-communication-checklist: written [WebSearch - 2-COM Van Os 2002, no psychometrics found] | badged: unverified
+ins-type-a-behavior-scales: written [WebSearch - JAS/Framingham/Bortner scales] | badged: confirmed
+ins-tyrer-s-brief-scale-for-anxiety: written [WebSearch - BSA Tyrer Owen Cicchetti 1984, typo fixed] | badged: unverified
+ins-ucla-hoarding-severity-scale: written [WebSearch - UHSS Saxena 2015] | badged: confirmed
+ins-ucla-loneliness-scale: written [WebSearch - Russell Peplau Ferguson 1978, V3 1996] | badged: confirmed
+ins-ucla-ptsd-reaction-index: written [WebSearch - RI-5 variants, typo fixed] | badged: confirmed
+ins-ucla-social-attainment-survey: written [WebSearch - no psychometrics found] | badged: unverified
+ins-uconn-racial-and-ethnic-stress-and-trauma-survey: written [WebSearch - UnRESTS Williams Zare 2022] | badged: confirmed
+ins-ucsd-performance-based-skills-assessment: written [WebSearch - UPSA, Hong Kong UPSA-2-ER] | badged: confirmed
+ins-udvalg-for-kliniske-undersgelser-uku-side-effect-rating-scale: written [WebSearch - UKU, Turkish/ID adaptations] | badged: confirmed
+ins-unconditional-acceptance-questionnaire: written [WebSearch - related to USAQ Chamberlain Haaga] | badged: unverified
+ins-unconditional-self-acceptance-questionnaire: written [WebSearch - USAQ Chamberlain Haaga 2001] | badged: confirmed
+ins-uniact-interest-inventory: written [WebSearch - ACT 1977 report, RIASEC] | badged: confirmed
+ins-unified-huntingtons-disease-rating-scale: written [WebSearch - UHDRS 1996, typo fixed] | badged: confirmed
+ins-unified-parkinson-s-disease-rating-scale: written [WebSearch - UPDRS 1994, MDS-UPDRS, typo fixed] | badged: confirmed
+ins-unified-tri-service-cognitive-performance-assessment-battery: written [WebSearch - UTC-PAB, no psychometrics found] | badged: unverified
+ins-uniform-child-custody-evaluation-system: written [WebSearch - UCCES Munsinger Karlson 1994, manual reports no psychometrics] | badged: unverified
+ins-uniform-client-data-instrument: written [WebSearch - no source found] | badged: unverified
+ins-unipolar-rating-scale: written [WebSearch - general scaling/format concept, APA dictionary] | badged: unverified
+ins-unisex-edition-of-the-act-interest-inventory: written [WebSearch - UNIACT 1977 report, same family as UNIACT entry] | badged: confirmed
+ins-universal-nonverbal-intelligence-test: written [WebSearch - UNIT] | badged: confirmed
+ins-university-life-adjustment-scale: written [WebSearch - no source found, Arabic dissertation] | badged: unverified
+ins-university-of-california-san-diego-performance-based-skills-assessment: written [WebSearch - duplicate of UPSA entry, typo fixed] | badged: confirmed
+ins-university-of-pennsylvania-smell-identification-test: written [WebSearch - UPSIT, typo fixed] | badged: confirmed
+ins-university-of-rhode-island-change-assessment: written [WebSearch - URICA] | badged: confirmed
+ins-unrealistic-optimism-pessimism-scale: written [WebSearch - no exact match, related Dember/EOP/SOP2] | badged: unverified
+ins-unstructured-clinical-interviews: written [WebSearch - general interview format, low reliability documented] | badged: confirmed
+ins-untrustworthiness-metric: written [WebSearch - Gottman 2011, related betrayal metric] | badged: unverified
+ins-unusual-perceptions-schedule: written [WebSearch - MUPS Carter 1995] | badged: confirmed
+ins-urge-specific-questionnaire-and-general-change-strategies: written [WebSearch - no exact match, related AUQ/SUTD] | badged: unverified
+ins-urinalysis: written [WebSearch - psychiatric context, 2026 low utility study, typo fixed] | badged: confirmed
+ins-urine-drug-screening: written [WebSearch - UDS immunoassay/confirmatory, typo fixed] | badged: confirmed
+ins-useful-field-of-view: written [WebSearch - UFOV subtest reliability, typo fixed] | badged: confirmed
+ins-utrecht-gender-dysphoria-scale: written [WebSearch - UGDS/UGDS-GS translations, typo fixed] | badged: confirmed
+ins-utrecht-work-engagement-scale: written [WebSearch - UWES Schaufeli] | badged: confirmed

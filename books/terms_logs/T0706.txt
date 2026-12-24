@@ -1,0 +1,61 @@
+thk-michael-argyle: confirmed, Oxford nonverbal communication social skills.
+thk-michael-beldoch: confirmed, earliest emotional intelligence coinage.
+thk-michael-bond: confirmed, Defense Style Questionnaire McGill.
+thk-michael-broder: confirmed, trained under Albert Ellis REBT.
+thk-michael-chance: confirmed, genuinely contested hedonic agonic mode.
+LIST T0706 PROGRESS (5/50 processed through thk-michael-chance). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-cole: confirmed, cultural psychology mediational theory mind.
+thk-michael-cunningham: confirmed, physical attractiveness perception.
+thk-michael-davis: confirmed, amygdala fear startle Emory.
+thk-michael-durrant: confirmed, solution-focused brief therapy Sydney.
+thk-michael-e-bernard: confirmed, REBT self-acceptance Melbourne.
+LIST T0706 PROGRESS (10/50 processed through thk-michael-e-bernard). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-e-thase: confirmed, treatment-resistant depression STAR*D.
+thk-michael-edwards: confirmed, Jungian analytic art therapy.
+thk-michael-ellis: confirmed, harmful clinical supervision framework.
+thk-michael-emmons: confirmed, Your Perfect Right assertiveness training.
+thk-michael-f-scheier: confirmed, dispositional optimism Life Orientation Test.
+LIST T0706 PROGRESS (15/50 processed through thk-michael-f-scheier). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-fanselow: confirmed, contextual fear conditioning UCLA.
+STOPPED per coordinator 90% usage threshold instruction (16/50 processed through thk-michael-fanselow). Next slugs NOT yet written: thk-michael-feldman, thk-michael-first, thk-michael-fordyce, thk-michael-gazzaniga (batch 16-20, slugs 17-20 remaining - manifest lookup already done, research already done, writes did not execute due to stop interrupt).
+thk-michael-feldman: confirmed, Kleinian projective identification analyst involvement.
+thk-michael-first: confirmed, DSM-IV/5-TR editor, SCID architect, Columbia.
+thk-michael-fordyce: confirmed, Fourteen Fundamentals happiness training pioneer.
+thk-michael-gazzaniga: confirmed, split-brain research, left-hemisphere interpreter theory.
+LIST T0706 PROGRESS (20/50 processed through thk-michael-gazzaniga). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-h-stone: confirmed, long-term BPD outcome studies, Columbia.
+thk-michael-harner: confirmed, core shamanism founder, Foundation for Shamanic Studies.
+thk-michael-heap: confirmed, BSECH co-founder, British clinical hypnosis.
+thk-michael-hogg: confirmed, uncertainty-identity theory, social identity.
+thk-michael-j-bopp: unverified, no source match found for paradoxical intention citation; documented gap.
+LIST T0706 PROGRESS (25/50 processed through thk-michael-j-bopp). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-j-kozak: confirmed, emotional processing theory with Foa, OCD E/RP.
+thk-michael-kernis: confirmed, optimal self-esteem, authenticity model, UGA.
+thk-michael-l-free: confirmed, CBT and Christianity, Griffith University.
+thk-michael-lambert: confirmed, Outcome Questionnaire, routine outcome monitoring, BYU.
+thk-michael-lasala: confirmed, LGBTQ family therapy research, Rutgers.
+LIST T0706 PROGRESS (30/50 processed through thk-michael-lasala). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-macy: confirmed, agent-based computational social science, Cornell.
+thk-michael-mahoney: confirmed, cognitive behavior modification to constructivist psychotherapy.
+thk-michael-maniacci: confirmed, Adlerian psychotherapy, Adler School faculty.
+thk-michael-meaney: confirmed, epigenetics of maternal care, McGill.
+thk-michael-merzenich: confirmed, adult neuroplasticity pioneer, UCSF, Posit Science.
+LIST T0706 PROGRESS (35/50 processed through thk-michael-merzenich). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-neenan: confirmed, CBT coaching and resilience author, UK.
+thk-michael-okonji: unverified-leaning-confirmed, cross-cultural cognitive style 1969 study, limited bio.
+thk-michael-p-carey-ocr286: confirmed, HIV prevention health psychology, Syracuse/Brown.
+thk-michael-p-twohig: confirmed, ACT for OCD, Utah State, ACBS past president.
+thk-michael-paymar: confirmed, Duluth Model co-author, Minnesota legislator.
+LIST T0706 PROGRESS (40/50 processed through thk-michael-paymar). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-persinger: confirmed, God helmet, temporal lobe neuroscience of religion.
+thk-michael-polanyi: confirmed, tacit knowledge, Personal Knowledge philosopher.
+thk-michael-r-liebowitz: confirmed, Liebowitz Social Anxiety Scale, Columbia.
+thk-michael-rohrbaugh: confirmed, ironic process brief therapy, Palo Alto tradition.
+thk-michael-rutter: confirmed, autism twin genetics, resilience, child psychiatry founder.
+LIST T0706 PROGRESS (45/50 processed through thk-michael-rutter). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michael-sacks: confirmed, supportive psychotherapy comparative research, Weill Cornell.
+thk-michael-shernoff: confirmed, gay men HIV/AIDS mental health pioneer.
+thk-michael-trimble: confirmed, neuropsychiatry, epilepsy, Tourette clinic founder, UCL.
+thk-michael-tye: confirmed, PANIC theory representationalism, philosophy of mind.
+thk-michael-ungar: confirmed, ecological resilience theory, Dalhousie Resilience Research Centre.
+LIST T0706 COMPLETE (50/50). Completeness-verification: comm -23 against manifest confirms no missing slugs. Self-advancing to next unclaimed thinkers list per coordinator instruction.

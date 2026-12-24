@@ -1,0 +1,24 @@
+KEEP content/en/works/wrk-argonauts-western-pacific-malinowski.md
+FROM content/en/works/wrk-argonauts.md
+NOTE Same book; longer and much better linked.
+
+KEEP content/en/studies/stu-malinowski-kula-ring-exchange.md
+FROM content/en/studies/stu-argonauts-western-pacific.md
+NOTE Two study entries on the same book and kula findings; keep the better linked one, after merging unique material from the longer one.
+
+KEEP content/en/works/wrk-structure-function-primitive-society-radcliffe-brown.md
+FROM content/en/works/wrk-structure-function-primitive.md
+NOTE Same collection; longer and linked.
+
+KEEP content/en/works/wrk-coming-of-age-samoa-mead.md
+FROM content/en/works/wrk-coming-age.md
+NOTE Same book; far longer and better linked.
+
+KEEP content/en/studies/stu-evans-pritchard-the-nuer.md
+FROM content/en/works/wrk-nuer.md
+NOTE Both are full work entries on the same book; twin is far longer. Consider the stu- prefix.
+
+KEEP content/en/studies/stu-leach-political-systems-highlands-burma.md
+FROM content/en/works/wrk-political-systems.md
+NOTE Both are work entries on the same book; twin is far longer. Consider the stu- prefix.
+

@@ -1,0 +1,50 @@
+dis-teutophobia: written [https://en.wiktionary.org/wiki/Teutophobia] | definition, synonyms, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-texting-addiction: written [https://en.wikipedia.org/wiki/Problematic_smartphone_use; attempt failed: 404 direct page] | problematic smartphone use content confirmed via WebFetch; texting-specific focus limited | badged: unverified
+dis-textophobia: written [attempt failed: 404 Wiktionary; not in List of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-thalamic-aphasia: written [https://en.wikipedia.org/wiki/Aphasia; attempt failed: 404 direct page] | general aphasia classification, thalamus as cause confirmed via WebFetch; thalamic-specific symptoms not found | badged: unverified
+dis-thalassophobia: written [https://en.wikipedia.org/wiki/Thalassophobia] | definition, causes, symptoms, prevalence confirmed via WebFetch | badged: none (fully confirmed)
+dis-thanatomania: written [https://en.wikipedia.org/wiki/Psychogenic_death] | voodoo death/psychogenic death content confirmed via WebFetch; exact term not found | badged: unverified
+dis-thanatophobia: written [https://en.wikipedia.org/wiki/Fear_of_death] | definition, symptoms, causes, treatment confirmed via WebFetch; source has citation-reliability tags | badged: unverified
+dis-theomania: written [https://en.wikipedia.org/wiki/Religious_delusion] | religious delusion/hyperreligiosity content confirmed via WebFetch; exact historical term not found | badged: unverified
+dis-theophobia: written [https://en.wikipedia.org/wiki/Theophobia] | religious "fear of God" content confirmed via WebFetch; clinical framing not covered by source | badged: unverified
+dis-thermophobia: written [https://en.wiktionary.org/wiki/thermophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-thiamine-deficiency: written [https://en.wikipedia.org/wiki/Thiamine_deficiency] | definition, causes, symptoms, Wernicke-Korsakoff, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-thixophobia: written [https://en.wiktionary.org/wiki/thixophobia; https://en.wikipedia.org/wiki/Haphephobia] | synonym confirmed, haphephobia content confirmed via WebFetch; source itself flags citation issues | badged: unverified
+dis-thought-process-disorder: written [https://en.wikipedia.org/wiki/Formal_thought_disorder] | definition, symptoms, causes, schizophrenia relation confirmed via WebFetch | badged: none (fully confirmed)
+dis-thyroid-storm: written [https://en.wikipedia.org/wiki/Thyroid_storm] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-thyrotoxicosis: written [https://en.wikipedia.org/wiki/Thyroid_storm] | thyrotoxic crisis content confirmed via WebFetch; general thyrotoxicosis definition less separated in source | badged: unverified
+dis-time-and-rhythm-disorders: written [https://en.wikipedia.org/wiki/Dyschronometria] | dyschronometria content confirmed via WebFetch; exact label not used in source | badged: unverified
+dis-tocophobia: written [https://en.wikipedia.org/wiki/Tokophobia] | definition, prevalence, symptoms, causes, risks, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-tomomania: written [https://en.wikipedia.org/wiki/Factitious_disorder_imposed_on_self] | Menninger's unnecessary-surgery pattern confirmed via WebFetch; exact term not found | badged: unverified
+dis-tonitrophobia: written [https://en.wiktionary.org/wiki/tonitrophobia] | definition, synonym, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-topographical-amnesia: written [https://en.wikipedia.org/wiki/Topographical_disorientation] | topographical disorientation types, causes, treatment confirmed via WebFetch; exact term variant used | badged: unverified
+dis-topophobia: written [https://en.wiktionary.org/wiki/topophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-total-dyslalia: written [https://en.wikipedia.org/wiki/Dyslalia; https://en.wikipedia.org/wiki/Speech_sound_disorder] | general dyslalia/speech sound disorder content confirmed via WebFetch; exact "total" term not found | badged: unverified
+dis-tourettes-disorder: written [https://en.wikipedia.org/wiki/Tourette_syndrome] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-tourettic-ocd: written [https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder] | term and OCD-tic comorbidity confirmed via WebFetch; "just right" phenomena not confirmed | badged: unverified
+dis-toxic-psychosis: written [https://en.wikipedia.org/wiki/Substance-induced_psychosis] | definition, causes, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-toxicomania: written [https://en.wikipedia.org/wiki/Substance_use_disorder] | substance use disorder content confirmed via WebFetch; exact historical term not found | badged: unverified
+dis-toxophobia: written [attempt failed: 404 Wiktionary] | etymology-only definition (ambiguous root), no confirming source found | badged: unverified
+dis-toxoplasmosis: written [https://en.wikipedia.org/wiki/Toxoplasmosis] | definition, causes, symptoms, psychiatric links, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-trance-and-possession-disorder: written [https://en.wikipedia.org/wiki/Dissociative_identity_disorder; attempt failed: 404 direct page] | possession-form DID content confirmed via WebFetch; ICD category not separately detailed | badged: unverified
+dis-trance-disorders: written [https://en.wikipedia.org/wiki/Dissociative_identity_disorder] | trance states differential diagnosis content confirmed via WebFetch; exact label not used in source | badged: unverified
+dis-transcortical-aphasia: written [https://en.wikipedia.org/wiki/Transcortical_sensory_aphasia] | sensory and motor subtypes confirmed via WebFetch | badged: none (fully confirmed)
+dis-transcortical-sensory-aphasia: written [https://en.wikipedia.org/wiki/Transcortical_sensory_aphasia] | definition, cause, symptoms, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-transient-ischemic-attacks: written [https://en.wikipedia.org/wiki/Transient_ischemic_attack] | definition, causes, symptoms, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-transient-situational-disturbances: written [https://en.wikipedia.org/wiki/Adjustment_disorder] | adjustment disorder content confirmed via WebFetch; DSM-II label not found | badged: unverified
+dis-transient-situational-personality-disturbances: written [https://en.wikipedia.org/wiki/Adjustment_disorder] | adjustment disorder content confirmed via WebFetch; DSM-I label not found | badged: unverified
+dis-transient-tic-disorder: written [https://en.wikipedia.org/wiki/Tic_disorder] | DSM-IV-TR/DSM-5 transition, symptoms, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-transvestic-disorder: written [https://en.wikipedia.org/wiki/Transvestic_disorder] | definition, criteria, history, ICD-11 status confirmed via WebFetch; causes/treatment not covered | badged: unverified
+dis-transvestic-fetishism: written [https://en.wikipedia.org/wiki/Transvestic_disorder] | DSM-IV term confirmed via WebFetch; causes/treatment not covered | badged: unverified
+dis-transvestism: written [https://en.wikipedia.org/wiki/Transvestic_disorder] | historical predecessor content confirmed via WebFetch; exact older term and criteria not separately found | badged: unverified
+dis-trauma-and-stressor-related-disorders: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | category reclassification, two member disorders confirmed via WebFetch; full category list not found | badged: unverified
+dis-traumatic-brain-injury: written [https://en.wikipedia.org/wiki/Traumatic_brain_injury] | definition, causes, symptoms, psychiatric effects, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-traumatic-dementia: written [https://en.wikipedia.org/wiki/Chronic_traumatic_encephalopathy] | CTE/dementia pugilistica content confirmed via WebFetch; exact phrase not found | badged: unverified
+dis-traumatic-disorder: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | trauma-related disorders content confirmed via WebFetch; exact phrase not found | badged: unverified
+dis-traumatic-grief: written [https://en.wikipedia.org/wiki/Prolonged_grief_disorder] | term confirmed as alt name for PGD; definition, symptoms, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-traumatic-neurosis: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder; attempt failed: 404 direct page] | traumatic war neurosis and PTSD history confirmed via WebFetch; broader term not found | badged: unverified
+dis-traumatic-psychosis: written [https://en.wikipedia.org/wiki/Traumatic_brain_injury] | TBI-psychosis link, Phineas Gage case confirmed via WebFetch; exact term not found | badged: unverified
+dis-traumatic-war-neurosis: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | term directly confirmed as historical wartime diagnosis via WebFetch | badged: none (fully confirmed)
+dis-treatment-resistant-depression: written [https://en.wikipedia.org/wiki/Treatment-resistant_depression] | definition, criteria, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-treatment-resistant-bipolar-disorder: written [https://en.wikipedia.org/wiki/Bipolar_disorder] | concept and treatment approaches confirmed via WebFetch; formal definition not found | badged: unverified
+dis-treatment-resistant-obsessive-compulsive-disorder: written [https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder] | treatment approaches confirmed via WebFetch; formal definition not found | badged: unverified

@@ -1,0 +1,50 @@
+ins-missouri-automated-mental-status-examination-checklist: written [WebSearch - 1970 article, no figures retrieved] | badged: unverified
+ins-missouri-children-s-behavior-checklist: written [WebSearch - Sines 1969, weaker affective sensitivity] | badged: confirmed
+ins-missouri-occupational-preference-inventory: written [WebSearch - no distinct source located] | badged: unverified
+ins-mistaken-beliefs-questionnaire: written [WebSearch - Bourne workbook exercise, no validation located] | badged: unverified
+ins-mixed-methods-article-reporting-standards: written [WebSearch - MMARS, reporting standard not scored instrument] | badged: unverified
+ins-mmpi-2-content-scales: written [WebSearch - Butcher 1989, overlap with RC scales noted] | badged: confirmed
+ins-mmpi-2-restructured-form: written [WebSearch - Tellegen Ben-Porath 2008/2011] | badged: confirmed
+ins-mmpi-clinical-scales-scoring-key: written [WebSearch - Hathaway McKinley, racial disparity critiques] | badged: confirmed
+ins-mobility-inventory-for-agoraphobia: written [WebSearch - Chambless 1985, single-item panic scale modest] | badged: confirmed
+ins-modern-homonegativity-scale: written [WebSearch - Morrison 2002/2003, cross-culturally validated] | badged: confirmed
+ins-modern-homophobia-scale: written [WebSearch - Raja Stokes 1998, regional validity limited, cross-linked] | badged: confirmed
+ins-modern-racism-scale: written [WebSearch - McConahay 1986, substantive validity concerns] | badged: confirmed
+ins-modern-sexism-scale: written [WebSearch - Swim 1995, unidimensionality not consistently supported] | badged: confirmed
+ins-modified-al-qaisi-self-concept-scale: written [WebSearch - no distinct instrument located] | badged: unverified
+ins-modified-beth-israel-questionnaire: written [WebSearch - no distinct modified version located, typo fixed] | badged: unverified
+ins-modified-differential-emotions-scale: written [WebSearch - Fredrickson mDES, Greek/Italian validations] | badged: confirmed
+ins-modified-erikson-psychosocial-stage-inventory: written [WebSearch - MEPSI 1988, subscale data more variable] | badged: confirmed
+ins-modified-fatigue-impact-scale: written [WebSearch - MFIS, test-retest mixed, typo fixed] | badged: confirmed
+ins-modified-ischemic-score: written [WebSearch - Hachinski/Rosen, reliability gap, typo fixed] | badged: confirmed
+ins-modified-mania-rating-scale: written [WebSearch - no distinct MMRS located, typo fixed] | badged: unverified
+ins-modified-mini-mental-state-exam: written [WebSearch - Teng Chui 1987, secondary catalogue coefficients] | badged: confirmed
+ins-modified-ptsd-symptom-scale: written [WebSearch - MPSS-SR, German adaptation, typo fixed] | badged: confirmed
+ins-modified-scale-for-suicidal-ideation: written [WebSearch - MSSI, two-factor structure confirmed, typo fixed] | badged: confirmed
+ins-mol-session-evaluation-form: written [WebSearch - no distinct form located, MOL evidence thin] | badged: unverified
+ins-monitoring-system-discharge-questionnaire: written [WebSearch - no distinct instrument located, index citation only] | badged: unverified
+ins-montgomery-asberg-scale: written [WebSearch - MADRS, cross-culturally validated] | badged: confirmed
+ins-months-backward-test: written [WebSearch - MBT, lacks administration standardization, typo fixed] | badged: confirmed
+ins-montreal-children-s-hospital-feeding-scale: written [WebSearch - Ramsay 2010, item count inconsistency, typo fixed] | badged: confirmed
+ins-mood-and-anxiety-symptom-questionnaire: written [WebSearch - MASQ, anxiety scale discriminant validity contested, typo fixed] | badged: confirmed
+ins-mood-and-feelings-questionnaire: written [WebSearch - MFQ, Costello Angold, SMFQ not validated for young adults] | badged: confirmed
+ins-mood-and-feelings-questionnaire-for-children: written [cross-linked to MFQ parent entry] | badged: confirmed
+ins-mood-disorder-questionnaire: written [WebSearch - MDQ, sensitivity varies greatly across settings] | badged: confirmed
+ins-mood-meter: written [WebSearch - Mood Meter, teaching tool not psychometric instrument] | badged: unverified
+ins-mood-monitoring-chart: written [WebSearch - simplified LCM derivative, no own validation data] | badged: unverified
+ins-mood-survey: written [WebSearch - Underwood Froming 1980, German adaptation, typo fixed] | badged: confirmed
+ins-moodkit: written [WebSearch - CBT app, RCT source promotional, treated cautiously] | badged: confirmed
+ins-moodpanda: written [WebSearch - no peer-reviewed validation located] | badged: unverified
+ins-mooney-closure-test: written [WebSearch - 1951 original unsuited for test-retest, no primary data] | badged: unverified
+ins-mooney-problem-checklist: written [WebSearch - Mooney Gordon, out of print, no reliability coefficients] | badged: confirmed
+ins-moos-coping-responses-inventory: written [WebSearch - CRI Moos, Iranian structure differs] | badged: confirmed
+ins-moral-foundations-questionnaire: written [WebSearch - MFQ Graham 2011, structure contested, MFQ-2 revision] | badged: confirmed
+ins-moral-judgment-interview: written [WebSearch - Kohlberg MJI, Gilligan critique, DIT alternative] | badged: confirmed
+ins-moral-justice-interview: written [WebSearch - no exact match located, related Moral Justification Scale] | badged: unverified
+ins-morel-emotional-numbing-test: written [WebSearch - MENT, 2024 suggestibility confound finding] | badged: confirmed
+ins-morisky-medication-adherence-scale: written [WebSearch - MMAS-8, 2017 meta-analysis criterion validity caveat] | badged: confirmed
+ins-morningside-rehabilitation-status-scale: written [WebSearch - single 1987 appraisal, no reliability data] | badged: unverified
+ins-morris-water-maze: written [WebSearch - rodent spatial test, cross-linked to water-task] | badged: unverified
+ins-morris-water-task: written [cross-linked to morris-water-maze, same test] | badged: unverified
+ins-morrisby-profile: written [WebSearch - no numeric coefficients, promotional sources] | badged: unverified
+ins-mosaic-test: written [WebSearch - Lowenfeld, early validity studies not accessible] | badged: unverified

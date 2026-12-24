@@ -1,0 +1,16 @@
+content/en/works/wrk-modernity-at-large.md
+content/en/concepts/con-animism-tylor.md
+content/en/concepts/con-history-collective.md
+content/en/concepts/con-structural-opposition.md
+content/en/drafts/con-division-labor.md
+content/en/drafts/thk-abdalla-salem.md
+content/en/drafts/thk-akira-fujii.md
+content/en/schools/sch-applied-anthropology-expanded.md
+content/en/schools/sch-economic-anthropology-expanded.md
+content/en/schools/sch-linguistic-anthropology-expanded.md
+content/en/schools/sch-urban-anthropology-expanded.md
+content/en/thinkers/thk-evans-pritchard.md
+content/en/thinkers/thk-graeber.md
+content/en/thinkers/thk-nancy-scheper-hughes.md
+content/en/thinkers/thk-ulf-hannersson.md
+content/en/thinkers/thk-ward-goodenough.md

@@ -1,0 +1,50 @@
+ins-cohen-conflict-response-inventory: written [WebSearch only] | no exact match confirmed; ROCI-II and related workplace conflict measures described | badged: unverified
+ins-cohen-mansfield-agitation-inventory: written [WebSearch summary] | 29-item CMAI confirmed well, factor structure debate noted | badged: unverified
+ins-cohen-s-kappa: written [WebSearch summary] | Cohen 1960 kappa statistic confirmed well via search | badged: unverified
+ins-cohens-d: written [WebSearch summary] | Cohen 1988 effect size statistic confirmed well via search | badged: unverified
+ins-collaborative-study-psychotherapy-rating-scale: written [WebSearch summary] | CSPRS/CSPRS-6 TDCRP confirmed via search | badged: unverified
+ins-collective-self-esteem-scale: written [WebSearch summary] | Luhtanen/Crocker 1992 16-item four-subscale CSE confirmed well via search | badged: unverified
+ins-college-alcohol-problem-scale: written [WebSearch summary] | Maddock et al. 2001 CAPS/CAPS-R confirmed well via search | badged: unverified
+ins-college-student-experiences-questionnaire: written [WebSearch summary] | Pace 1979/Kuh 1998 CSEQ confirmed via search | badged: unverified
+ins-college-student-inventory: written [WebSearch summary] | Stratil 1988 100-item CSI confirmed well via search | badged: unverified
+ins-college-student-reasons-for-living-inventory: written [WebSearch summary] | Westefeld et al. 1992 46-item CSRLI confirmed well via search | badged: unverified
+ins-color-blind-racial-attitudes-scale: written [WebSearch summary] | Neville et al. 2000 20-item CoBRAS confirmed via search | badged: unverified
+ins-colorado-child-temperament-inventory: written [WebSearch summary] | Rowe/Plomin 1977 CCTI confirmed via search, trait-count discrepancy noted | badged: unverified
+ins-colorado-client-assessment-record: written [WebSearch summary] | Colorado state CCAR confirmed via search | badged: unverified
+ins-colorado-symptom-index: written [WebSearch summary] | Shern et al. 1994 CSI confirmed via search | badged: unverified
+ins-colour-blindness-tests: written [WebSearch summary] | Ishihara 1917 test confirmed well via search | badged: unverified
+ins-columbia-impairment-scale: written [WebSearch summary] | Bird et al. 1993 13-item CIS confirmed well via search | badged: unverified
+ins-columbia-mental-maturity-scale: written [WebSearch summary] | Burgemeister/Blum/Lorge 1954 CMMS confirmed via search | badged: unverified
+ins-columbia-obstruction-box: written [WebSearch summary] | Jenkins/Warden 1924 obstruction method confirmed via search | badged: unverified
+ins-columbia-suicide-screen: written [WebSearch summary] | Shaffer et al. 2004 CSS confirmed via search; cross-linked to ins-columbia-teen-screen | badged: unverified
+ins-columbia-teen-screen: written [WebSearch summary] | TeenScreen Program 1999/2003 confirmed well via search; cross-linked to ins-columbia-suicide-screen | badged: unverified
+ins-coma-recovery-scale-revised: written [WebSearch summary] | Giacino et al. 2004 23-item CRS-R confirmed via search | badged: unverified
+ins-combat-exposure-scale: written [WebSearch summary] | Keane et al. 1989 7-item CES confirmed well via search | badged: unverified
+ins-combination-test: written [WebSearch only] | no exact match confirmed; dictionary source context described | badged: unverified
+ins-combinations-task: written [WebSearch only] | no exact match confirmed; PSST context described | badged: unverified
+ins-combined-schizotypal-traits-questionnaire: written [WebSearch summary] | Boyle 1998 CSTQ five-factor model confirmed via search | badged: unverified
+ins-comfortable-interpersonal-distance-scale: written [WebSearch summary] | Duke/Nowicki 1972 CID confirmed via search | badged: unverified
+ins-comic-strip-task: written [WebSearch only] | no exact match confirmed; projective completion task category described | badged: unverified
+ins-common-belief-inventory-for-students: written [WebSearch summary] | Hooper/Layne 1983 CBIS confirmed via search | badged: unverified
+ins-common-beliefs-survey-iii: written [WebSearch summary] | Bessai CBS-III confirmed via search | badged: unverified
+ins-common-factors-feedback-interview: written [WebSearch summary] | Karam/Blow 2023 book exercise confirmed via search | badged: unverified
+ins-common-language-q-sort: written [WebSearch only] | no exact match confirmed; related SWAP-200 Q-sort described | badged: unverified
+ins-communal-narcissism-inventory: written [WebSearch summary] | Gebauer et al. 2012 CNI confirmed via search | badged: unverified
+ins-communalism-scale: written [WebSearch summary] | Boykin et al. 1997 Communalism Scale confirmed well via search | badged: unverified
+ins-communication-patterns-questionnaire: written [WebSearch summary] | Christensen 1987 35-item CPQ confirmed well via search | badged: unverified
+ins-communication-skills-self-assessment-inventory: written [WebSearch only] | no exact match confirmed; Arabic source context described | badged: unverified
+ins-community-adjustment-potential-scale: written [WebSearch only] | no exact match confirmed; related CAPS/CAS/CIS-APP/CCS instruments described | badged: unverified
+ins-community-adjustment-profile-system: written [WebSearch summary] | 1977 AJP CAPS automated evaluation system confirmed via search | badged: unverified
+ins-community-adjustment-scale: written [WebSearch only] | no exact match confirmed; related CAPS/Community Adaptation Schedule described | badged: unverified
+ins-community-assessment-of-psychic-experiences: written [WebSearch summary] | Stefanis et al. 2002 CAPE-42 well confirmed via search, multiple validations | badged: confirmed
+ins-community-competence-scale: written [WebSearch summary] | Searight Oliver Grisso 1983 original scale confirmed; CCS-SF short form not independently confirmed | badged: unverified
+ins-community-living-assessment-scale: written [WebSearch summary] | CLAS confirmed via search with 1998 thesis reliability data (.82) | badged: unverified
+ins-community-oriented-programs-environment-scale: written [WebSearch summary] | Moos COPES confirmed well via search, now published as CPES | badged: confirmed
+ins-community-placement-questionnaire: written [WebSearch summary] | Clifford Charman Webb 1991 BJCP CPQ confirmed via search | badged: confirmed
+ins-comparative-psychotherapy-process-scale-cpps: written [WebSearch summary] | Hilsenroth CPPS confirmed well via search, Italian validation noted | badged: confirmed
+ins-compass-tracking-system: written [WebSearch summary] | Lueger/Howard Integra-COMPASS system confirmed via search, details sparse | badged: unverified
+ins-compassion-satisfaction-and-fatigue-test: written [WebSearch summary] | Figley/Stamm 1996 66-item CFS confirmed well via search, 2024 Halamova critique noted | badged: confirmed
+ins-competence-assessment-tool-for-psychiatric-advance-directives: written [WebSearch only] | Srebnik Appelbaum Russo 2004 cited as reference only; DCAT-PAD/CAT-AD/MacCAT-T related tools described | badged: unverified
+ins-competence-in-cat-measure-ccat: written [WebSearch summary] | Bennett & Parry 2004 CCAT confirmed well via search | badged: confirmed
+ins-competency-assessment-instrument: written [WebSearch summary] | Chinman Young 2003 CAI 55-item 15-scale confirmed well via search | badged: confirmed
+ins-competency-checklist-for-cognitive-therapists: written [WebSearch only] | no exact match confirmed; Padesky & Greenberger Clinician's Guide context described; CTS/CTS-R and MOM skills checklist distinguished | badged: unverified

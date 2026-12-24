@@ -1,0 +1,25 @@
+LIST T0310 CLAIMED. Starting processing (0/50). Concepts scope per coordinator instruction.
+con-abstract-attitude: written [MPI PuRe Goldstein; UB History of CDS] | badged: none (confirmed)
+con-abstract-intelligence: written [Gwern Thorndike 1920; Indiana Univ Thorndike resource] | badged: none (confirmed)
+con-abstract-modeling: written [EBSCO social learning theory; Simply Psychology Bandura] | badged: unverified, exact term not located in primary source
+con-abstract-thinking: written [Simply Psychology formal operational; SAGE abstract reasoning] | badged: none (confirmed)
+con-abstract-versus-concrete-movements: written [Stanford Encyclopedia Merleau-Ponty; UAlberta P&PR] | badged: none (confirmed)
+LIST T0310 PROGRESS (5/50 processed through con-abstract-versus-concrete-movements). Concepts scope per coordinator instruction.
+con-abstracting-disabilities: written [Taylor & Francis brain injury chapter; UW AccessComputing] | badged: unverified, exact term not located
+con-absurd-dreams: written [York Classics Freud Ch VI; Project Gutenberg full text] | badged: none (confirmed)
+con-abuse: written [WHO; APA Dictionary] | badged: none (confirmed), general umbrella concept
+con-abuse-mistrust-schema: written [Psychology Tools; Wikipedia maladaptive schemas list] | badged: none (confirmed)
+con-abused-and-abandoned-child-mode: written [PMC8813040 schema mode taxonomy; Wikipedia schema therapy] | badged: none (confirmed)
+LIST T0310 PROGRESS (10/50 processed through con-abused-and-abandoned-child-mode). Concepts scope per coordinator instruction.
+con-abused-child: written [NSPCC Learning; NAP review] | badged: none (confirmed)
+con-abuser-victim-paradigm: written [Leiden Krause-Utz; Wikipedia cycle of abuse] | badged: unverified, formal paradigm not located, synthesized from related literatures
+con-abusive-mother: written [Publishers Weekly; Kirkus Reviews] | badged: none (confirmed)
+con-abusive-personality: written [Routledge Dutton book; Wikipedia cycle of abuse] | badged: none (confirmed)
+con-abusive-relationship: written [Wikipedia cycle of abuse; Cleveland Clinic] | badged: none (confirmed)
+LIST T0310 PROGRESS (15/50 processed through con-abusive-relationship). Concepts scope per coordinator instruction.
+con-academic-delay: written [PMC5037185; SAGE underachievers in schools] | badged: none (confirmed)
+con-academic-happiness: written [PMC6095025 doctoral wellbeing review; Frontiers in Education 2026] | badged: none (confirmed)
+con-academic-help-seeking: written [Wikipedia help-seeking; Psychology Today Karabenick types] | badged: none (confirmed)
+con-academic-intervention: written [EBSCO academic interventions; SAGE school psychology encyclopedia] | badged: none (confirmed)
+con-academic-optimism: written [Emerald JEA academic optimism urban schools; NAU Sacco 2023] | badged: none (confirmed)
+LIST T0310 PROGRESS (20/50 processed through con-academic-optimism). STOPPING per coordinator instruction: user needs to move the project folder to another disk location. Next slug would have been con-acceptance (line 21).

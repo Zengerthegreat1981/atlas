@@ -1,0 +1,14 @@
+content/en/studies/stu-progresa-conditional-cash-transfers-mexico.md
+content/en/studies/stu-reinhart-rogoff-growth-in-a-time-of-debt-2010.md
+content/en/studies/stu-solow-residual-1957.md
+content/en/thinkers/thk-abhijit-banerjee.md
+content/en/thinkers/thk-albert-o-hirschman.md
+content/en/thinkers/thk-alexander-chayanov.md
+content/en/thinkers/thk-alfred-marshall-economist.md
+content/en/thinkers/thk-arthur-cecil-pigou.md
+content/en/thinkers/thk-carl-menger.md
+content/en/thinkers/thk-daron-acemoglu.md
+content/en/thinkers/thk-david-ricardo.md
+content/en/thinkers/thk-elinor-ostrom.md
+content/en/thinkers/thk-esther-duflo.md
+content/en/thinkers/thk-eugen-von-bohm-bawerk.md

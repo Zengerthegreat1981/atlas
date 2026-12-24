@@ -1,0 +1,50 @@
+ins-relationship-balance-assessment: written [WebSearch - RBA Luttrell 2018 Contemporary Family Therapy, EFA multidimensional] | badged: confirmed
+ins-relationship-closeness-scale: written [WebSearch - no exact match, related Berscheid Snyder Omoto 1989 RCI] | badged: unverified
+ins-relationship-dimensions-scale: written [WebSearch - EFFT Appendix H handout, no independent validation, related ECPM] | badged: unverified
+ins-relationship-problems-questionnaire: written [WebSearch - Minnis 2007 RPQ, RAD/DSED screening, Spanish/multi-informant validations] | badged: confirmed
+ins-relationship-profile-test: written [WebSearch - RPT 30 items 3 subscales, 2003 JPA study, Italian RPT-I] | badged: confirmed
+ins-relationship-quality-interview: written [WebSearch - RQI 2011 Psychological Assessment, strong reliability/validity] | badged: confirmed
+ins-relationship-quality-inventory: written [WebSearch - no exact match, related QRI/Chonody/EVOS/SCORE-15] | badged: unverified
+ins-relationship-satisfaction-scale: written [WebSearch - no Burns Sayers match, related Norwegian RS10/RS5] | badged: unverified
+ins-relationship-scales-questionnaire: written [WebSearch - RSQ Griffin Bartholomew 1994, Kurdek 2002 critique] | badged: confirmed
+ins-relationships-beliefs-inventory: written [WebSearch - Eidelson Epstein 1982 RBI, Turkish/Spanish/Hungarian adaptations] | badged: confirmed
+ins-relationships-questionnaire: written [WebSearch - Bartholomew Horowitz 1991 RQ, mixed reliability evidence] | badged: unverified
+ins-relative-autonomy-index: written [WebSearch - RAI self-determination theory, Sheldon 2017 Comprehensive RAI] | badged: confirmed
+ins-relatives-opinions-regarding-schizophrenia: written [WebSearch - no exact RORS match, related Magliano 1999 QOF] | badged: unverified
+ins-reliable-digit-span: written [WebSearch - RDS Wechsler embedded validity measure, meta-analysis 24 studies] | badged: confirmed
+ins-religiosity-scale: written [WebSearch - no exact match, related Arabic CRS-5/BIAC/Lebanese clinical scale] | badged: unverified
+ins-religious-coping-index: written [WebSearch - Pargament 2000 RCOPE, Brief RCOPE cross-cultural evidence] | badged: confirmed
+ins-religious-fundamentalism: written [WebSearch - MMPI REL scale, Taylor 1972 test-retest .93-.95] | badged: confirmed
+ins-religious-history-scale: written [WebSearch - George 2003 Religious/Spiritual History scale, vague secondary source] | badged: unverified
+ins-religious-orientation-scale: written [WebSearch - Allport Ross ROS, Batson Ventis quest dimension, Kirkpatrick critique] | badged: confirmed
+ins-religious-well-being-scale: written [WebSearch - RWBS Paloutzian Ellison subscale of SWBS] | badged: confirmed
+ins-remember-know-judgments: written [WebSearch - Tulving 1985 paradigm, Gardiner vs Tulving debate] | badged: unverified
+ins-remission-from-depression-questionnaire: written [WebSearch - Zimmerman RDQ 7 constructs, test-retest >0.8] | badged: confirmed
+ins-remote-associates-test: written [WebSearch - Mednick 1964 RAT, Spearman-Brown .91-.92, validity critiques] | badged: confirmed
+ins-renard-diagnostic-interview: written [WebSearch - RDI 1981 Archives General Psychiatry, lay interviewer validity] | badged: confirmed
+ins-renfrew-language-test: written [WebSearch - no direct evaluation, related Denman 2017 review, New Reynell scales] | badged: unverified
+ins-renzulli-scales-superior-students: written [WebSearch - SRBCSS Renzulli 1971, 2009 factor study, 2021 Qatar validation] | badged: confirmed
+ins-repeatable-battery-for-the-assessment-of-neuropsychological-status-rbans: written [WebSearch - RBANS Randolph 1998, Wilk 2002 schizophrenia, factor structure unsettled] | badged: confirmed
+ins-repetitive-behavior-scalerevised: written [WebSearch - RBS-R Bodfish 2000, Lam Aman 2007 reliability, factor structure unresolved] | badged: confirmed
+ins-resident-assessment-protocols: written [WebSearch - RAPs MDS, critical evaluation found deficiencies] | badged: confirmed
+ins-resident-intruder-test: written [WebSearch - Koolhaas protocol, social defeat stress model, Mouse Aggression Detector 2021] | badged: confirmed
+ins-residual-variation-intolerance-score: written [WebSearch - no direct psychometric data located, Petrovski 2013 attribution] | badged: unverified
+ins-resilience-scale-for-adults: written [WebSearch - RSA Hjemdal Friborg 2003, Brazilian/Australian cross-cultural validation] | badged: confirmed
+ins-resiliency-scale-for-children-and-adolescents: written [WebSearch - RSCA Prince-Embury 2007, Brazilian/Spanish adaptations] | badged: confirmed
+ins-response-bias-scale: written [WebSearch - RBS MMPI-2, Wygant 2010 effect sizes, incremental validity] | badged: confirmed
+ins-response-evaluation-measure: written [WebSearch - REM-71 Steiner 2001, Italian validation 1060 students] | badged: confirmed
+ins-response-styles-questionnaire-rsq: written [WebSearch - Nolen-Hoeksema Morrow 1991, rumination/distraction factors] | badged: confirmed
+ins-response-to-childhood-incest-questionnaire: written [WebSearch - RCIQ 7-factor structure, NCTSN profile, criterion validity gap] | badged: confirmed
+ins-response-to-intrusions-questionnaire: written [WebSearch - no direct psychometric study, related Experience of Intrusions Scale] | badged: unverified
+ins-response-to-stressful-experiences-scale: written [WebSearch - RSES Johnson 2011, RSES-4 short form better fit] | badged: confirmed
+ins-responses-to-script-driven-imagery-scale: written [WebSearch - RSDI Hopper 2007, three-factor structure] | badged: confirmed
+ins-responsibility-attitudes-scale: written [WebSearch - RAS Salkovskis 2000, 83 OCD patients, specificity to OCD] | badged: confirmed
+ins-responsibility-interpretations-questionnaire: written [WebSearch - RIQ companion to RAS, Salkovskis 2000] | badged: confirmed
+ins-resting-motor-threshold-rmt: written [WebSearch - RMT TMS calibration, MEP reliability heterogeneity] | badged: confirmed
+ins-resting-state-fmri: written [WebSearch - rs-fMRI biomarker research, limited clinical translation] | badged: confirmed
+ins-restructured-clinical-scales: written [WebSearch - RC Scales Tellegen 2003, MMPI-2-RF, Hoelzle Meyer 2008] | badged: confirmed
+ins-ret-self-help-form: written [WebSearch - Ellis ABCDE worksheet, no formal psychometrics, related RBI] | badged: unverified
+ins-revised-behavior-problem-checklist: written [WebSearch - RBPC Quay Peterson, uneven interrater reliability] | badged: confirmed
+ins-revised-california-personality-inventory-self-control-scale: written [WebSearch - CPI Sc scale, no independent psychometric data, vendor-only claims] | badged: unverified
+ins-revised-children-s-manifest-anxiety-scale-second-edition-rcmas-2: written [WebSearch - RCMAS-2 Reynolds Richmond 2008, cross-cultural factor variability] | badged: confirmed
+ins-revised-childrens-anxiety-and-depression-scale: written [WebSearch - RCADS Chorpita 2000, short form, parent version] | badged: confirmed

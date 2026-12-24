@@ -1,0 +1,50 @@
+ins-multidimensional-scale-of-perceived-social-support: written [https://en.wikipedia.org/wiki/Social_support] | badged: confirmed, MSPSS structure/development directly named
+ins-multidimensional-self-concept-scale: written [https://en.wikipedia.org/wiki/Self-concept] | badged: specific scale not named, relies on confirmed domain-specificity/comparable instrument background
+ins-multidimensional-self-esteem-inventory: written [https://en.wikipedia.org/wiki/Self-esteem] | badged: MSEI/O'Brien/Epstein not named, relies on confirmed global/domain-specific self-esteem background
+ins-multidimensional-sense-of-humor-scale: written [https://en.wikipedia.org/wiki/Sense_of_humor] | badged: MSHS/Martin/Lefcourt/Thorson/Powell not named, relies on confirmed multidimensional humor model background
+ins-multidimensional-sexual-self-concept-questionnaire: written [https://en.wikipedia.org/wiki/Self-concept] | badged: MSSCQ/Snell not named on general self-concept page, relies on confirmed domain-specific self-concept background, Arabic title in lede
+ins-multidimensional-students-life-satisfaction-scale: written [https://en.wikipedia.org/wiki/Life_satisfaction] | badged: MSLSS/Huebner not named, relies on confirmed life satisfaction measurement background
+ins-multifaceted-empathy-test: written [https://en.wikipedia.org/wiki/Empathy] | badged: MET not named, relies on confirmed affective/cognitive empathy distinction background
+ins-multifactor-leadership-questionnaire: written [https://en.wikipedia.org/wiki/Full_Range_Leadership_Model] | badged: confirmed, MLQ factor structure/leadership style mapping directly named
+ins-multigroup-ethnic-identity-measure: written [https://en.wikipedia.org/wiki/Ethnic_identity_development] | badged: confirmed via Phinney model + Gaines 2010 MEIM psychometric citation
+ins-multilingual-aphasia-examination: written [https://en.wikipedia.org/wiki/Aphasia] | badged: MAE/Benton not named, relies on confirmed aphasia classification/symptom profiling background
+ins-multimodal-life-history-inventory: written [https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy] | badged: specific inventory not named (Lazarus mentioned only in passing), relies on confirmed CBT behavioral assessment/BASIC ID background
+ins-multiphasic-environmental-assessment-procedure: written [https://en.wikipedia.org/wiki/Nursing_home_care] | badged: MEAP/Moos/Lemke not named (informal considerations only), relies on confirmed regulatory/environment background
+ins-multiphasic-sex-inventory-ii: written [https://en.wikipedia.org/wiki/Paraphilia] | badged: MSI-II/Nichols/Molinder not named, relies on confirmed paraphilia DSM-5/development background, fixed typos
+ins-multiple-affect-adjective-check-list: written [https://en.wikipedia.org/wiki/Positive_and_Negative_Affect_Schedule] | badged: MAACL/Zuckerman/Lubin not named, relies on confirmed PANAS/affect measurement history background
+ins-multiple-errands-test: written [https://en.wikipedia.org/wiki/Executive_dysfunction] | badged: specific test not named, relies on confirmed executive function assessment background
+ins-multiple-pro-social-behavior-index: written [https://en.wikipedia.org/wiki/Risky_sexual_behavior] | badged: Jessor/index not named (ProblemBehaviorTheory page 404), relies on confirmed co-occurring risk behavior background, cross-ref to Problem Behavior Index
+ins-multiple-problem-behavior-index: written [https://en.wikipedia.org/wiki/Risky_sexual_behavior] | badged: Jessor/index not named (ProblemBehaviorTheory page 404), relies on confirmed co-occurring risk behavior background, cross-ref to Pro-Social Index
+ins-multiple-sleep-latency-test-mslt: written [https://en.wikipedia.org/wiki/Multiple_Sleep_Latency_Test] | badged: confirmed, detailed MSLT procedure/scoring/history
+ins-multiplex-empirically-guided-inventory-of-ecological-aggregates: written [https://en.wikipedia.org/wiki/Ecological_systems_theory] | badged: specific inventory not named, relies on confirmed Bronfenbrenner nested-systems background
+ins-multiscale-dissociation-inventory: written [https://en.wikipedia.org/wiki/Dissociation_(psychology)] | badged: confirmed, MDI named directly + Briere attribution via cited reference
+ins-multiscore-depression-inventory: written [https://en.wikipedia.org/wiki/Depression_(mood)] | badged: MDI/Berndt not named, relies on confirmed BDI/PHQ-9 depression measurement background, fixed typos
+ins-multisource-assessment-of-personality-pathology-mapp: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: MAPP not named (no collateral/multi-informant content), relies on confirmed PD diagnostic background
+ins-multnomah-community-ability-scale: written [https://en.wikipedia.org/wiki/Serious_mental_illness] | badged: MCAS not named, relies on confirmed SMI functioning/insight/housing background
+ins-munsell-scale: written [https://en.wikipedia.org/wiki/Munsell_color_system] | badged: confirmed, detailed hue/value/chroma structure and history
+ins-murphy-meisgeier-type-indicator-for-children: written [https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator] | badged: MMTIC/Murphy/Meisgeier not named, relies on confirmed MBTI structure/validity background
+ins-music-aptitude-test: written [https://en.wikipedia.org/wiki/Music_psychology] | badged: specific test not named, relies on confirmed Seashore music aptitude testing background, Arabic title in lede
+ins-muslim-religiosity-scale: written [https://en.wikipedia.org/wiki/Religiosity] | badged: Muslim-specific scale not found, relies on confirmed multidimensional religiosity measurement background
+ins-mutuality-of-autonomy-scale: written [https://en.wikipedia.org/wiki/Rorschach_test] | badged: MOA/Blatt not named, relies on confirmed Rorschach object relations/card-theme background
+ins-my-vocational-situation: written [https://en.wikipedia.org/wiki/John_L._Holland] | badged: MVS/Daiger/Power not named, relies on confirmed Holland RIASEC theory background
+ins-myklebust-pupil-rating-scale: written [https://en.wikipedia.org/wiki/Learning_disability] | badged: Myklebust not named, relies on confirmed teacher-rating/RTI screening background, Arabic title in lede
+ins-n-back-task: written [https://en.wikipedia.org/wiki/N-back] | badged: confirmed, detailed procedure/validity debate/training research
+ins-naglieri-nonverbal-ability-test: written [https://en.wikipedia.org/wiki/Raven%27s_Progressive_Matrices] | badged: NNAT named only as See-also link, relies on confirmed nonverbal testing background
+ins-nalline-test: written [https://en.wikipedia.org/wiki/Opioid] | badged: Nalline test procedure not named, relies on confirmed precipitated withdrawal principle background
+ins-name-letter-test: written [https://en.wikipedia.org/wiki/Implicit-association_test] | badged: Name-Letter Test/Nuttin not named, relies on confirmed implicit self-esteem/balanced-identity background
+ins-narcissistic-admiration-and-rivalry-questionnaire: written [https://en.wikipedia.org/wiki/Narcissism] | badged: NARQ not directly explained, relies on confirmed grandiose/vulnerable narcissism background + Back citation
+ins-narcissistic-personality-inventory-npi: written [https://en.wikipedia.org/wiki/Narcissistic_Personality_Inventory] | badged: confirmed, detailed NPI structure/subscales/validity concerns
+ins-narcotic-withdrawal-scale: written [https://en.wikipedia.org/wiki/Opioid_use_disorder] | badged: Narcotic Withdrawal Scale not named (COWS is), relies on confirmed withdrawal symptom background, fixed typos
+ins-narrative-process-coding-system: written [https://en.wikipedia.org/wiki/Narrative_therapy] | badged: coding system/Greenberg/Angus not named, relies on confirmed narrative therapy concepts/empirical gap background
+ins-national-adult-reading-test: written [https://en.wikipedia.org/wiki/Intelligence_quotient] | badged: NART not named (dedicated pages 404), relies on confirmed IQ reliability background
+ins-national-clinical-mental-health-counseling-examination: written [https://en.wikipedia.org/wiki/Licensed_professional_counselor] | badged: confirmed, NCMHCE named directly + licensure process detail
+ins-national-institute-of-mental-health-obsessive-compulsive-scale: written [https://en.wikipedia.org/wiki/Obsessive%E2%80%93compulsive_disorder] | badged: NIMH-OCS not named, relies on confirmed Y-BOCS/OCD severity measurement background, fixed typos
+ins-national-intelligence-scale: written [https://en.wikipedia.org/wiki/Army_Alpha] | badged: specific scale not named, relies on confirmed early group intelligence testing background
+ins-national-survey-of-student-engagement: written [https://en.wikipedia.org/wiki/Student_engagement] | badged: confirmed, NSSE named directly + engagement indicator detail
+ins-national-triage-scale: written [https://en.wikipedia.org/wiki/Emergency_Severity_Index] | badged: NTS named only via successor ATS reference, relies on confirmed triage standardization background, fixed typos
+ins-navon-task: written [https://en.wikipedia.org/wiki/Global_precedence] | badged: confirmed, detailed Navon procedure/findings/cultural-clinical variation
+ins-navy-computerized-adaptive-personality-scales: written [https://en.wikipedia.org/wiki/Computerized_adaptive_testing] | badged: NCAPS not named (no personality CAT content), relies on confirmed general CAT principles background
+ins-neecham-confusion-scale: written [https://en.wikipedia.org/wiki/Delirium] | badged: NEECHAM not named, relies on confirmed delirium diagnostic criteria/comparable tool background, fixed typos
+ins-need-achievement-scale: written [https://en.wikipedia.org/wiki/Need_for_achievement] | badged: confirmed, N-Ach/TAT scoring/predictive validity directly named
+ins-need-for-change-scale: written [https://en.wikipedia.org/wiki/Transtheoretical_model] | badged: NFCS not named (SMI context not covered), relies on confirmed stages-of-change background
+ins-need-to-belong-scale: written [https://en.wikipedia.org/wiki/Belongingness] | badged: Baumeister/Leary scale not named directly, relies on confirmed belongingness theory/SOBI-P background

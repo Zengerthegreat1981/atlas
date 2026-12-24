@@ -1,0 +1,50 @@
+ins-hooper-visual-organization-test: written [https://en.wikipedia.org/wiki/Visual_perception] | badged: VOT not named, relies on confirmed Gestalt perceptual organization background
+ins-hoover-s-test: written [https://en.wikipedia.org/wiki/Hoover%27s_sign_(leg_paresis)] | badged: well confirmed, Charles Franklin Hoover, administration/interpretation/limitations detailed
+ins-hope-scale: written [https://en.wikipedia.org/wiki/Hope] | badged: well confirmed, Snyder 12-item structure (pathways/agency/filler) detailed
+ins-hopelessness-scale: written [https://en.wikipedia.org/wiki/Suicidal_ideation] | badged: Beck Hopelessness Scale not named specifically (Beck Scale for Suicide Ideation confirmed as related), fixed typos in crumb/part, cross-referenced to children's version
+ins-hopelessness-scale-for-children: written [https://en.wikipedia.org/wiki/Suicidal_ideation] | badged: specific scale not named, relies on confirmed suicide risk assessment background, cross-referenced to adult Hopelessness Scale
+ins-hopemont-capacity-assessment-interview: written [https://en.wikipedia.org/wiki/Competency_evaluation_(law)] | badged: HCAI not named, relies on confirmed legal competency evaluation background, fixed typos, cross-referenced to HCAT
+ins-hopkins-competency-assessment-test: written [https://en.wikipedia.org/wiki/Competency_evaluation_(law)] | badged: HCAT not named, relies on confirmed competency evaluation background, fixed typos, cross-referenced to HCAI
+ins-hopkins-motor-and-vocal-tic-scale: written [https://en.wikipedia.org/wiki/Tourette_syndrome] | badged: specific scale not named, relies on confirmed YGTSS/tic severity assessment background, fixed typos
+ins-hopkins-symptom-checklist: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: full checklist not named, relies on confirmed HSCL-25/refugee trauma background, cross-referenced to HSCL-25
+ins-hopkins-symptom-checklist-25: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: HSCL-25 not named specifically but refugee PTSD statistics confirmed, fixed typos, cross-referenced to full checklist
+ins-hopkins-verbal-learning-test: written [https://en.wikipedia.org/wiki/Memory_and_aging] | badged: HVLT not named, relies on confirmed verbal memory/free recall background
+ins-horizontal-and-vertical-individualism-and-collectivism: written [https://en.wikipedia.org/wiki/Individualism_and_collectivism] | badged: well confirmed, horizontal social organization concept confirmed directly
+ins-hostage-situation-negotiator-scale: written [https://en.wikipedia.org/wiki/Hostage_negotiation] | badged: specific scale not named, relies on confirmed Behavioral Change Stairway Model background, Arabic title in lede
+ins-hostility-and-direction-of-hostility-questionnaire: written [] | badged: no web source found describing this specific instrument (HDHQ), documented honest-uncertainty page
+ins-house-tree-person-drawing-technique: written [https://en.wikipedia.org/wiki/House-Tree-Person_test] | badged: well confirmed, John Buck 1946, administration and validity limitations detailed
+ins-house-tree-person-test: written [https://en.wikipedia.org/wiki/House-Tree-Person_test] | badged: well confirmed, duplicate entry of HTP technique, cross-referenced
+ins-how-i-think-questionnaire: written [https://en.wikipedia.org/wiki/Cognitive_distortion] | badged: HIT not named specifically but Gibbs/Potter typology confirmed directly
+ins-howard-alertness-scale: written [https://en.wikipedia.org/wiki/Dissociation_(psychology)] | badged: specific scale not named, relies on confirmed dissociative continuum/screening tools background, fixed typos
+ins-hudson-index-of-marital-satisfaction: written [https://en.wikipedia.org/wiki/Couples_therapy] | badged: Hudson/WALMYR not named, relies on confirmed marital outcome tracking background
+ins-human-figure-drawings: written [https://en.wikipedia.org/wiki/Draw-a-Person_test] | badged: well confirmed, QSS/SPED scoring systems and validity critique (Chapman & Chapman) detailed
+ins-human-preference-test: written [https://en.wikipedia.org/wiki/Claudio_Naranjo] | badged: specific test not named, relies on confirmed Naranjo biographical/work background
+ins-human-worth-scale: written [https://en.wikipedia.org/wiki/Cognitive_distortion] | badged: specific scale not named, relies on confirmed Burns cognitive distortion framework background
+ins-humor-styles-questionnaire: written [https://en.wikipedia.org/wiki/Sense_of_humor] | badged: well confirmed, Martin et al 2003, four styles and well-being correlates detailed
+ins-hunter-opinions-and-personal-expectancies-scale: written [https://en.wikipedia.org/wiki/Hope] | badged: HOPES not named, relies on confirmed Snyder hope model/GESS background
+ins-hunter-serotonin-toxicity-criteria: written [https://en.wikipedia.org/wiki/Serotonin_syndrome] | badged: well confirmed, exact 5 criteria, sensitivity/specificity 84%/97%, fixed typos
+ins-hypochondriasis-yale-brown-obsessive-compulsive-scale: written [https://en.wikipedia.org/wiki/Hypochondriasis] | badged: H-YBOCS not named, relies on confirmed hypochondriasis diagnostic criteria, fixed typos
+ins-hypoglycemia-fear-survey: written [https://en.wikipedia.org/wiki/Diabetes] | badged: specific survey not named, relies on confirmed hypoglycemia symptom/unawareness background, fixed typos
+ins-hypomania-checklist: written [https://en.wikipedia.org/wiki/Hypomania_Checklist] | badged: well confirmed, Jules Angst, 32-item structure and validation detailed
+ins-i7-adult-impulsivity-questionnaire: written [https://en.wikipedia.org/wiki/Impulsivity] | badged: well confirmed, Eysenck Impulsiveness Scale, 3 dimensions detailed
+ins-icd-10-addiction-criteria: written [https://en.wikipedia.org/wiki/ICD-10, https://en.wikipedia.org/wiki/Substance_dependence] | badged: specific F10-F19 criteria items not found, relies on confirmed chapter classification, Arabic title in lede, fixed typos
+ins-ickes-empathic-accuracy-measure: written [https://en.wikipedia.org/wiki/Empathic_accuracy] | badged: well confirmed, Ickes dyadic interaction paradigm, Arabic title in lede
+ins-icps-family-functioning-scales: written [] | badged: ICPS abbreviation and specific source not found, honest-uncertainty page (404 on attempted source)
+ins-illinois-test-of-psycholinguistic-abilities: written [https://en.wikipedia.org/wiki/Language_development] | badged: ITPA not named (dedicated page 404), relies on confirmed language disorder assessment background
+ins-illness-attitude-scales: written [https://en.wikipedia.org/wiki/Hypochondriasis] | badged: IAS/Kellner not named, relies on confirmed hypochondriasis diagnostic criteria, fixed typos
+ins-illness-behavior-encouragement-scale: written [https://en.wikipedia.org/wiki/Secondary_gain] | badged: specific scale not named, relies on confirmed secondary/tertiary gain background
+ins-illness-behavior-questionnaire: written [https://en.wikipedia.org/wiki/Illness_behavior] | badged: IBQ/Pilowsky not named, relies on confirmed normal sickness behavior background
+ins-illness-intrusiveness-rating-scale: written [https://en.wikipedia.org/wiki/Quality_of_life] | badged: specific scale/Devins not named, relies on confirmed QoL assessment background, fixed typos
+ins-illness-perception-questionnaire: written [https://en.wikipedia.org/wiki/Quality_of_life] | badged: IPQ not named (dedicated pages 404), relies on confirmed QoL/illness cognition background
+ins-illness-perception-questionnaire-for-schizophrenia: written [https://en.wikipedia.org/wiki/Quality_of_life] | badged: IPQS not named, relies on confirmed QoL background, fixed typos
+ins-illness-perception-questionnaire-for-schizophrenia-relatives-version: written [https://en.wikipedia.org/wiki/Quality_of_life] | badged: IPQS-R not named, relies on confirmed QoL background, cross-ref to IPQS, fixed typos
+ins-illness-perception-questionnaire-revised: written [https://en.wikipedia.org/wiki/Quality_of_life] | badged: IPQ-R revisions not named, relies on confirmed IPQ background, cross-ref to IPQ
+ins-illness-worry-scale: written [https://en.wikipedia.org/wiki/Hypochondriasis] | badged: specific scale/Whiteley Index not named, relies on confirmed diagnostic criteria, fixed typos
+ins-immediate-post-concussion-assessment-and-cognitive-testing: written [https://en.wikipedia.org/wiki/Concussion] | badged: ImPACT not named (dedicated page 404), relies on confirmed neuropsych/baseline testing background
+ins-impact-message-inventory: written [https://en.wikipedia.org/wiki/Interpersonal_circumplex] | badged: well confirmed, Kiesler et al 1997, indirect measurement approach detailed
+ins-impact-of-event-scale: written [https://en.wikipedia.org/wiki/Impact_of_Event_Scale] | badged: well confirmed, IES/IES-R structure, 22 items, 3 subscales detailed
+ins-hypermasculine-inventory: written [https://en.wikipedia.org/wiki/Narcissism] | badged: specific inventory not named, relies on confirmed compensatory masculinity/narcissism background
+ins-hypersensitive-narcissism-scale: written [https://en.wikipedia.org/wiki/Narcissism] | badged: well confirmed, Hendin & Cheek, vulnerable narcissism construct detailed
+ins-hypervigilance-index: written [https://en.wikipedia.org/wiki/Hypervigilance] | badged: specific index not named, relies on confirmed hypervigilance symptom/condition background
+ins-hypnogram: written [https://en.wikipedia.org/wiki/Polysomnography] | badged: well confirmed, sleep staging/epoch scoring detailed, fixed typos
+ins-hypnotic-induction-profile: written [https://en.wikipedia.org/wiki/Hypnosis] | badged: HIP listed among susceptibility scales, relies on confirmed hypnotizability/trauma background

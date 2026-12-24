@@ -1,0 +1,50 @@
+ins-older-person-s-pleasant-events-schedule: written [https://en.wikipedia.org/wiki/Behavioral_activation] | badged: specific schedule not named, relies on confirmed behavioral activation/reinforcement background
+ins-olweus-bully-victim-questionnaire: written [https://en.wikipedia.org/wiki/Bullying] | badged: Olweus definition/types/roles confirmed, specific questionnaire structure not found
+ins-omni-personality-inventory: written [https://en.wikipedia.org/wiki/Personality_test] | badged: OMNI not named, relies on confirmed general personality inventory development background
+ins-omnibus-test: written [https://en.wikipedia.org/wiki/Intelligence_test] | badged: "omnibus" term not found, relies on confirmed composite IQ scoring/historical background
+ins-online-cognition-scale: written [https://en.wikipedia.org/wiki/Internet_addiction_disorder] | badged: Davis SPIU/GPIU model confirmed directly, OCS name itself not found among listed instruments
+ins-online-victimization-scale: written [https://en.wikipedia.org/wiki/Cyberbullying] | badged: specific scale not named, relies on confirmed cyberbullying measurement design background
+ins-ontario-test-of-intrinsic-motivation: written [https://en.wikipedia.org/wiki/Self-determination_theory] | badged: specific test not named, relies on confirmed SDT measurement concepts/named comparable scales
+ins-operant-motive-test: written [https://en.wikipedia.org/wiki/Thematic_Apperception_Test] | badged: OMT/Kuhl not named, relies on confirmed TAT-style projective assessment background
+ins-operation-span-task: written [https://en.wikipedia.org/wiki/Working_memory] | badged: OSPAN not named, relies on confirmed complex span/reading span paradigm background
+ins-operational-criteria: written [https://en.wikipedia.org/wiki/Diagnostic_and_Statistical_Manual_of_Mental_Disorders] | badged: OPCRIT not named (dedicated page 404), relies on confirmed operational diagnostic criteria background
+ins-operationalized-psychodynamic-diagnosis-in-childhood-and-adolescence-opd-ca-2: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: OPD-CA-2 not named (dedicated pages 404), relies on confirmed psychodynamic history-taking background
+ins-operationalized-psychodynamic-diagnosis-opd-2: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: OPD-2 not named (dedicated pages 404), relies on confirmed psychodynamic diagnosis background
+ins-opposites-test: written [https://en.wikipedia.org/wiki/Intelligence_test] | badged: specific test not named, relies on confirmed verbal intelligence subtest/crystallised intelligence background
+ins-oppression-based-traumatic-stress-inventory: written [https://en.wikipedia.org/wiki/Racial_trauma] | badged: specific inventory not named, relies on confirmed oppression-based trauma symptom/comparable instrument background
+ins-optimism-and-pessimism-scale: written [https://en.wikipedia.org/wiki/Optimism] | badged: confirmed via detailed LOT/LOT-R background, specific scale name not found
+ins-option-scale: written [https://en.wikipedia.org/wiki/Shared_decision-making_in_medicine] | badged: confirmed, OPTION scale/Elwyn directly named with detail
+ins-optional-thinking-test: written [https://en.wikipedia.org/wiki/Divergent_thinking] | badged: specific test not named, relies on confirmed divergent thinking background
+ins-oral-history-interview: written [https://en.wikipedia.org/wiki/John_Gottman] | badged: Oral History Interview not named by that specific name, relies on confirmed Gottman research background
+ins-oral-optimism-questionnaire: written [https://en.wikipedia.org/wiki/Psychometrics, https://en.wikipedia.org/wiki/Optimism] | badged: oral format not named, relies on confirmed optimism construct/test admin standards background
+ins-oral-pessimism-questionnaire: written [https://en.wikipedia.org/wiki/Psychometrics, https://en.wikipedia.org/wiki/Optimism] | badged: oral format not named, relies on confirmed pessimism construct/test admin standards background
+ins-oral-proficiency-interview: written [https://en.wikipedia.org/wiki/Oral_Proficiency_Interview] | badged: confirmed, ACTFL OPI structure/scoring/OPIc directly named
+ins-organic-brain-syndrome-scale: written [https://en.wikipedia.org/wiki/Organic_brain_syndrome] | badged: scale not named, relies on confirmed organic brain syndrome diagnostic background, fixed typos
+ins-organic-integrity-test: written [https://en.wikipedia.org/wiki/Neuropsychological_test] | badged: specific test not named, relies on confirmed neuropsychological assessment background
+ins-organicism-mechanism-paradigm-inventory: written [https://en.wikipedia.org/wiki/Stephen_Pepper, https://en.wikipedia.org/wiki/Experiential_learning] | badged: inventory not named, relies on confirmed Pepper root-metaphor worldview background
+ins-organizational-climate-questionnaire: written [https://en.wikipedia.org/wiki/Organizational_climate] | badged: specific questionnaire not named, relies on confirmed organizational climate measurement background
+ins-organizational-commitment-questionnaire: written [https://en.wikipedia.org/wiki/Organizational_commitment] | badged: OCQ not described directly, relies on confirmed Mowday/Meyer-Allen commitment model background
+ins-organizational-constraints-scale: written [https://en.wikipedia.org/wiki/Occupational_stress] | badged: scale/Peters-O'Connor not named, relies on confirmed occupational stress model background
+ins-organizational-culture-profile: written [https://en.wikipedia.org/wiki/Organizational_culture] | badged: OCP/O'Reilly-Chatman-Caldwell not named, relies on confirmed organizational culture dimension background
+ins-organizational-empowerment-scale: written [https://en.wikipedia.org/wiki/Empowerment] | badged: SMI context not covered, relies on confirmed general empowerment dimension/framework background
+ins-organizational-medication-management-scale: written [https://en.wikipedia.org/wiki/Medication_therapy_management] | badged: OMMS/SMI context not covered, relies on confirmed medication therapy management background, fixed typos
+ins-organizational-practices-scale: written [https://en.wikipedia.org/wiki/Industrial_and_organizational_psychology] | badged: specific scale not named, relies on confirmed organizational analysis/climate/culture background
+ins-orgasm-rating-scale: written [https://en.wikipedia.org/wiki/Orgasm] | badged: Mah/Binik scale not named, relies on confirmed orgasm measurement/definitional complexity background
+ins-orgone-accumulator: written [https://en.wikipedia.org/wiki/Orgone] | badged: confirmed, Reich/Einstein/FDA history directly named
+ins-oshodi-sentence-completion-index: written [https://en.wikipedia.org/wiki/Sentence_completion_test] | badged: Oshodi/African American context not named, relies on confirmed sentence completion test background
+ins-oswestry-disability-index: written [https://en.wikipedia.org/wiki/Oswestry_Disability_Index] | badged: confirmed, Fairbank development/structure/scoring directly named
+ins-other-deception-scale: written [https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory] | badged: specific scale not named, relies on confirmed MMPI-2 validity scale background
+ins-otis-lennon-school-ability-test: written [https://en.wikipedia.org/wiki/Otis%E2%80%93Lennon_School_Ability_Test] | badged: confirmed, OLSAT publisher/structure/scoring directly named
+ins-otis-lennon-test: written [https://en.wikipedia.org/wiki/Otis%E2%80%93Lennon_School_Ability_Test] | badged: confirmed via OLSAT (same instrument, Arabic name)
+ins-otis-self-administering-test-of-mental-ability: written [https://en.wikipedia.org/wiki/Intelligence_quotient] | badged: Otis/his test not named directly, relies on confirmed WWI group testing background
+ins-outcome-questionnaire: written [https://en.wikipedia.org/wiki/Psychotherapy] | badged: OQ-45/Lambert not named (dedicated sources 404), relies on confirmed psychotherapy outcome measurement background
+ins-outcome-questionnaire-45: written [https://en.wikipedia.org/wiki/Psychotherapy] | badged: OQ-45/Lambert not named (dedicated page 404), relies on confirmed psychotherapy outcome measurement background
+ins-outcome-questionnaire45-qc-45: written [https://en.wikipedia.org/wiki/Psychotherapy] | badged: OQ-45/Lambert not named, relies on confirmed psychotherapy outcome measurement background, fixed typos
+ins-outcome-rating-scale: written [https://en.wikipedia.org/wiki/Psychotherapy] | badged: specific scale not named, relies on confirmed psychotherapy outcome measurement background
+ins-outness-inventory: written [https://en.wikipedia.org/wiki/Outing, https://en.wikipedia.org/wiki/Coming_out] | badged: inventory not named, relies on confirmed outness/disclosure measurement background
+ins-overall-anxiety-severity-and-impairment-scale: written [https://en.wikipedia.org/wiki/Generalized_anxiety_disorder] | badged: OASIS not named, relies on confirmed anxiety severity measurement background
+ins-overall-depression-severity-and-impairment-scale: written [reasoned from companion OASIS instrument, no direct ODSIS source found] | badged: unverified, no direct source for ODSIS, reasoned from confirmed OASIS/transdiagnostic severity background
+ins-overcontrolled-hostility-scale: written [https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory] | badged: confirmed, O-H scale directly named on MMPI page
+ins-overt-aggression-scale-modified: written [https://en.wikipedia.org/wiki/Aggression] | badged: OAS-M not named, relies on confirmed general aggression definitional/measurement background, fixed typos
+ins-oxford-happiness-questionnaire: written [https://en.wikipedia.org/wiki/Subjective_well-being] | badged: Argyle/Hills not named (dedicated page 404), relies on confirmed SWB measurement background
+ins-oxford-liverpool-inventory-of-feelings-and-experiences: written [https://en.wikipedia.org/wiki/Schizotypy] | badged: confirmed, O-LIFE/Mason-Claridge directly named with citation

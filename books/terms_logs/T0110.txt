@@ -1,0 +1,50 @@
+ins-california-f-scale: written [https://en.wikipedia.org/wiki/F-scale_(personality_test)] | Adorno et al. 1940s/1950 F Scale confirmed via search | badged: unverified
+ins-california-loneliness-scale: written [WebSearch only] | no exact match confirmed; UCLA Loneliness Scale related instrument described | badged: unverified
+ins-california-neuropsychological-testing-for-neurotoxicity-battery: written [WebSearch only] | no exact match confirmed; WHO NCTB/FIOH/NES3 related batteries described | badged: unverified
+ins-california-psychological-inventory: written [https://en.wikipedia.org/wiki/California_Psychological_Inventory] | Gough CPI 434-item structure confirmed via search | badged: unverified
+ins-california-q-set: written [WebSearch summary] | Block 1961 100-item CAQ confirmed via search | badged: unverified
+ins-california-q-set-alexithymia-prototype: written [WebSearch summary] | Haviland/Reise 1996 CAQ-AP confirmed via search; cross-linked to ins-california-q-set | badged: unverified
+ins-california-sorting-test: written [WebSearch summary] | D-KEFS Sorting Test (formerly California Card Sorting Test) confirmed via search | badged: unverified
+ins-california-test-of-mental-abilities: written [WebSearch summary] | no exact distinct match confirmed; cross-linked as likely CTMM variant | badged: unverified
+ins-california-test-of-personality: written [WebSearch summary] | Thorpe/Clark/Tiegs 1939-1953 confirmed via search | badged: unverified
+ins-california-tests-of-mental-maturity: written [WebSearch summary] | Sullivan/Clark/Tiegs 1936 CTMM 7-subtest structure confirmed via search; cross-linked | badged: unverified
+ins-california-therapeutic-alliance-scales: written [WebSearch summary] | CALPAS 24-item structure confirmed via search | badged: unverified
+ins-california-toronto-scales: written [WebSearch only] | no exact match confirmed; CAQ-AP and TAS-20 related traditions described | badged: unverified
+ins-california-verbal-learning-test: written [https://en.wikipedia.org/wiki/California_Verbal_Learning_Test] | Delis et al. 1987 CVLT confirmed via WebFetch | badged: unverified
+ins-camberwell-assessment-of-need: written [WebSearch summary] | Phelan et al. 1995 22-domain CAN confirmed via search | badged: unverified
+ins-camberwell-family-interview: written [WebSearch summary] | Brown/Rutter CFI expressed emotion confirmed via search | badged: unverified
+ins-cambridge-depersonalization-scale: written [WebSearch summary] | Sierra/Berrios 2000 29-item CDS confirmed via search | badged: unverified
+ins-cambridge-gambling-task: written [WebSearch summary] | Rogers et al. 1999 CGT confirmed via search | badged: unverified
+ins-cambridge-mental-disorders-of-the-elderly-examination: written [WebSearch summary] | CAMDEX Roth et al. 1986 confirmed via search | badged: unverified
+ins-cambridge-neuropsychological-test-automated-batteries: written [https://en.wikipedia.org/wiki/Cambridge_Neuropsychological_Test_Automated_Battery] | CANTAB 1987 25-test battery confirmed via search | badged: unverified
+ins-campbell-hallam-team-development-survey: written [WebSearch summary] | Campbell/Hallam 1994 19-dimension survey confirmed via search | badged: unverified
+ins-campbell-interest-and-skill-survey: written [WebSearch summary] | CISS 7-orientation/29-basic-scale structure confirmed via search | badged: unverified
+ins-canadian-problem-gambling-index-problem-gambling: written [WebSearch summary] | Ferris/Wynne 2001 CPGI confirmed via search | badged: unverified
+ins-cancellation-test: written [WebSearch summary] | Denny-Brown 1963/Albert cancellation paradigm confirmed via search | badged: unverified
+ins-cancer-coping-questionnaire: written [WebSearch summary] | Moorey/Frampton/Greer 2003 21-item CCQ confirmed via search | badged: unverified
+ins-cancer-patient-optimism-scale: written [WebSearch summary] | ONS congress abstract pilot study confirmed via search | badged: unverified
+ins-cantril-self-anchoring-striving-scale: written [WebSearch summary] | Cantril 1965 ladder scale confirmed via search | badged: unverified
+ins-capa-confidence-inventory: written [WebSearch only] | no exact match confirmed; confidence measurement research described | badged: unverified
+ins-capacity-to-report-quality-of-life: written [WebSearch summary] | Wong et al. 2005 CapQOL confirmed via search | badged: unverified
+ins-carbon-dioxide-challenge: written [WebSearch summary] | CO2 panic-provocation paradigm confirmed via search | badged: unverified
+ins-cardiff-anomalous-perceptions-scale: written [WebSearch summary] | Bell/Halligan/Ellis 2006 32-item CAPS confirmed via search | badged: unverified
+ins-cardinal-needs-schedule: written [WebSearch summary] | Marshall/Hogg/Gath/Lockwood 1995 RCNS confirmed via search | badged: unverified
+ins-care-index: written [WebSearch summary] | Crittenden Infant/Toddler CARE-Index confirmed via search | badged: unverified
+ins-career-ability-placement-survey: written [WebSearch summary] | Knapp/Knapp 1981 CAPS confirmed via search | badged: unverified
+ins-career-aspiration-scale: written [WebSearch summary] | Gray/O'Brien 2007 CAS confirmed via search | badged: unverified
+ins-career-assessment-inventory: written [WebSearch summary] | Johansson CAI RIASEC-based confirmed via search | badged: unverified
+ins-career-attitudes-and-strategies-inventory: written [WebSearch summary] | Holland/Gottfredson CASI confirmed via search | badged: unverified
+ins-career-barriers-inventory: written [WebSearch summary] | Swanson/Tokar 1991 CBI confirmed via search | badged: unverified
+ins-career-beliefs-inventory: written [WebSearch summary] | Krumboltz 96-item CBI confirmed via search | badged: unverified
+ins-career-counseling-self-efficacy-scale: written [WebSearch summary] | O'Brien et al. 1997 CCSES confirmed via search | badged: unverified
+ins-career-decision-making-difficulty-questionnaire: written [WebSearch summary] | Gati/Krausz/Osipow 1996 44-item CDDQ confirmed via search | badged: unverified
+ins-career-decision-scale: written [WebSearch summary] | Osipow 19-item CDS confirmed via search | badged: unverified
+ins-career-decision-self-efficacy-scale: written [WebSearch summary] | Betz/Taylor CDSES 25-item short form confirmed via search | badged: unverified
+ins-career-development-inventory: written [WebSearch summary] | Super et al. 1979 91-item CDI confirmed via search | badged: unverified
+ins-career-factors-inventory: written [WebSearch summary] | Chartrand et al. 1990 21-item CFI confirmed via search | badged: unverified
+ins-career-interest-card-sort: written [WebSearch summary] | Dolliver/Knowdell/Athanasou-Hosking card sort tradition confirmed via search | badged: unverified
+ins-career-mastery-inventory: written [WebSearch summary] | Crites CMI/CADI confirmed via search; distinguished from Career Maturity Inventory | badged: unverified
+ins-career-occupational-preference-system: written [WebSearch summary] | Knapp/Knapp-Lee COPS 168-item confirmed via search | badged: unverified
+ins-career-pathfinder-interest-inventory: written [WebSearch only] | no exact match confirmed; RIASEC-based inventory category described | badged: unverified
+ins-career-planning-survey: written [WebSearch summary] | Buros catalogue listing confirmed via search; distinguished from ACT CPP | badged: unverified
+ins-career-sustaining-behaviors-questionnaire: written [WebSearch summary] | Stevanovic/Rupert CSBQ attribution confirmed via search | badged: unverified

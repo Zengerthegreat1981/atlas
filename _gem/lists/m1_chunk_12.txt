@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-ralf-dahrendorf.md
+FROM content/en/thinkers/thk-dahrendorf.md
+NOTE Same person, same part, parallel entries; longer.
+
+KEEP content/en/thinkers/thk-haraway.md
+FROM content/en/thinkers/thk-donna-haraway.md
+NOTE Identical body (only id and gaps differ); better linked.
+
+KEEP content/en/thinkers/thk-durkheim.md
+FROM content/en/thinkers/thk-émile-durkheim.md
+NOTE Same person, same part, parallel entries; much better linked.
+
+KEEP content/en/thinkers/thk-goffman.md
+FROM content/en/thinkers/thk-erving-goffman.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-fanon.md
+FROM content/en/thinkers/thk-frantz-fanon.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-foucault.md
+FROM content/en/thinkers/thk-michel-foucault.md
+NOTE Same person, same part, parallel entries; much better linked.
+

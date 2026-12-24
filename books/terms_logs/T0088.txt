@@ -1,0 +1,50 @@
+dis-primary-male-desire-problems: written [https://en.wikipedia.org/wiki/Hypoactive_sexual_desire_disorder] | badged: source uses lifelong/acquired terminology, Arabic source page not examined
+dis-primary-mental-deficiency: written [https://en.wikipedia.org/wiki/Intellectual_disability] | badged: source does not use primary/secondary terminology directly, Arabic source page not examined
+dis-primary-mood-disorder: written [https://en.wikipedia.org/wiki/Mood_disorder] | badged: source does not use primary terminology directly, Arabic source page not examined
+dis-primary-sleep-disorder: written [https://en.wikipedia.org/wiki/Sleep_disorder] | badged: formal classification not organized by primary/secondary, Arabic source page not examined
+dis-primary-thought-disorder: written [https://en.wikipedia.org/wiki/Thought_disorder] | badged: source does not use primary/secondary terminology directly, Arabic source page not examined
+dis-primeisodophobia: written [https://www.wordinfo.info/unit/2723/page:34] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-prion-disease: written [https://en.wikipedia.org/wiki/Prion_disease] | badged: Arabic source page not examined
+dis-prison-psychosis: written [https://en.wikipedia.org/wiki/Ganser_syndrome] | badged: Arabic source page not examined
+dis-process-schizophrenia: written [https://dictionary.apa.org/process-schizophrenia] | badged: reactive schizophrenia not independently defined, Arabic source page not examined
+dis-profile-of-a-disorder: written [https://dictionary.apa.org/profile-of-a-disorder] | badged: Arabic source page not examined
+dis-progressive-nonfluent-aphasia: written [https://en.wikipedia.org/wiki/Primary_progressive_aphasia] | badged: Arabic source page not examined
+dis-progressive-supranuclear-palsy: written [https://en.wikipedia.org/wiki/Progressive_supranuclear_palsy] | badged: Arabic source page not examined
+dis-prolactinoma: written [https://en.wikipedia.org/wiki/Prolactinoma] | badged: source book title not confirmed, Arabic source page not examined
+dis-prosopagnosia: written [https://en.wikipedia.org/wiki/Prosopagnosia] | badged: Arabic source page not examined
+dis-prosophobia: written [https://www.wordinfo.info/unit/2723/page:34] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-protein-energy-malnutrition: written [https://en.wikipedia.org/wiki/Malnutrition] | badged: treatment section not fully reached, Arabic source page not examined
+dis-provisional-tic-disorder: written [https://en.wikipedia.org/wiki/Tic_disorder] | badged: specific duration criteria not confirmed, Arabic source page not examined
+dis-provoked-vestibulodynia: written [https://en.wikipedia.org/wiki/Vulvodynia] | badged: Arabic source page not examined
+dis-psellismophobia: written [https://www.wordinfo.info/unit/2723/page:35] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-pseudo-mental-retardation: written [https://en.wikipedia.org/wiki/Intellectual_disability] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-pseudo-neurosis: written [https://en.wikipedia.org/wiki/Pseudoneurotic_schizophrenia] | badged: exact term not directly confirmed, source book title not confirmed, Arabic source page not examined
+dis-pseudobulbar-affect: written [https://en.wikipedia.org/wiki/Pseudobulbar_affect] | badged: Arabic source page not examined
+dis-pseudocyesis: written [https://en.wikipedia.org/wiki/Pseudocyesis] | badged: Arabic source page not examined
+dis-pseudohypoparathyroidism: written [https://en.wikipedia.org/wiki/Pseudohypoparathyroidism] | badged: psychiatric symptoms not specifically confirmed, Arabic source page not examined
+dis-pseudologia-fantastica: written [https://en.wikipedia.org/wiki/Pathological_lying] | badged: treatment not discussed in source, Arabic source page not examined
+dis-pseudoneurotic-schizophrenia: written [https://en.wikipedia.org/wiki/Pseudoneurotic_schizophrenia] | badged: source flags key claims as unsourced, Arabic source page not examined
+dis-pseudopsychopathic-schizophrenia: written [https://en.wikipedia.org/wiki/Pseudoneurotic_schizophrenia, https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-pseudopsychopathy: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-pseudosychopathic-schizophrenia: written [https://en.wikipedia.org/wiki/Pseudoneurotic_schizophrenia, https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | badged: exact term not directly confirmed, likely duplicate spelling of pseudopsychopathic-schizophrenia, Arabic source page not examined
+dis-pseudounipolar-depression: written [https://en.wikipedia.org/wiki/Bipolar_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-psychocutaneous-disorder: written [https://en.wikipedia.org/wiki/Psychodermatology] | badged: field evidence noted as inconsistent, Arabic source page not examined
+dis-psychogenic-amenorrhea: written [https://en.wikipedia.org/wiki/Functional_hypothalamic_amenorrhea] | badged: exact term not used directly, source truncated, Arabic source page not examined
+dis-psychogenic-amnesia: written [https://en.wikipedia.org/wiki/Dissociative_amnesia] | badged: Arabic source page not examined
+dis-psychogenic-cardiovascular-disorder: written [https://en.wikipedia.org/wiki/Takotsubo_cardiomyopathy] | badged: exact term not used directly, Arabic source page not examined
+dis-psychogenic-dysphonia: written [https://en.wikipedia.org/wiki/Conversion_disorder] | badged: exact term not used directly, Arabic source page not examined
+dis-psychogenic-fever: written [https://en.wikipedia.org/wiki/Psychogenic_fever] | badged: mechanism not fully explained, Arabic source page not examined
+dis-psychogenic-fugue: written [https://en.wikipedia.org/wiki/Dissociative_fugue] | badged: Arabic source page not examined
+dis-psychogenic-hearing-loss: written [https://en.wikipedia.org/wiki/Functional_neurological_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-psychogenic-movement-disorders: written [https://en.wikipedia.org/wiki/Functional_neurological_disorder] | badged: term now called functional movement disorder, source flagged for sourcing standards, Arabic source page not examined
+dis-psychogenic-neurosis: written [https://en.wikipedia.org/wiki/Neurosis] | badged: exact term not directly confirmed, source book title not confirmed, Arabic source page not examined
+dis-psychogenic-nonepileptic-seizures-pnes: written [https://en.wikipedia.org/wiki/Psychogenic_non-epileptic_seizures] | badged: Arabic source page not examined
+dis-psychogenic-pain-disorder: written [https://en.wikipedia.org/wiki/Somatic_symptom_disorder] | badged: exact older term not directly confirmed, Arabic source page not examined
+dis-psychogenic-rheumatism: written [https://en.wikipedia.org/wiki/Fibromyalgia] | badged: History section not reached, exact term not directly confirmed, Arabic source page not examined
+dis-psychogenic-schizophrenia: written [https://en.wikipedia.org/wiki/Schizophrenia] | badged: History section not reached, exact term not directly confirmed, Arabic source page not examined
+dis-psychogenic-urinary-retention: written [https://en.wikipedia.org/wiki/Urinary_retention] | badged: source mentions cause only briefly, Arabic source page not examined
+dis-psychogenic-vomiting: written [https://en.wikipedia.org/wiki/Cyclic_vomiting_syndrome] | badged: exact term not used directly in source, Arabic source page not examined
+dis-psychomotor-disorder: written [https://dictionary.apa.org/psychomotor-disorder] | badged: Arabic source page not examined
+dis-psychopathic-inferiority: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder, https://en.wikipedia.org/wiki/Psychopathy] | badged: exact term and origin not directly confirmed, Arabic source page not examined
+dis-psychopathy: written [https://en.wikipedia.org/wiki/Psychopathy] | badged: History section not reached, Arabic source page not examined
+dis-psychophysiologic-disorders: written [https://en.wikipedia.org/wiki/Psychosomatic_medicine] | badged: exact term and DSM-II history not directly confirmed, Arabic source page not examined

@@ -1,0 +1,20 @@
+con-act-acceptance: ok [https://contextualscience.org/publications/hayes_strosahl_wilson_1999] | 1999 Guilford book confirmed; badge present; first fixed-none confirmed; other claims left badged
+con-scientific-advancement: ok [https://www.routledge.com/Optics-Astronomy-and-Logic-Studies-in-Arabic-Science-and-Philosophy/Sabra/p/book/9780860784357] | Sabra article title fix applied and supported by chapter title; sagepub 403 so volume/year only from search summary; badge present
+thk-robert-merton: ok [https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-k-merton] | page lacks Medal claim; birth name/1910/1936 not confirmed by opened page; badge present, no change
+con-geriatric-depression: ok [https://pmc.ncbi.nlm.nih.gov/articles/PMC2852580/] | Wetherell first name fix applied and supported (Fiske, Julie Loebach Wetherell, Gatz 2009, vol 5, 363-389)
+sch-solution-focused: ok [https://solutionfocused.net/what-is-solution-focused-therapy/] | de Shazer 1940-2005, Berg, Milwaukee confirmed (Berg 1934-2007 ok); late 1970s consistent; badge present
+thk-spinoza: ok [https://plato.stanford.edu/entries/spinoza/] | 1632/1656/1670/1677, The Hague confirmed; exact 24 Nov birth date and Ethics date not on SEP page; badge present
+dis-dissociative-amnesia: ok [https://www.msdmanuals.com/professional/psychiatric-disorders/dissociative-disorders/dissociative-amnesia] | disagreement: MSD defines continuous amnesia as forgetting each new event as it happens, matches the page's "cannot form memories" wording; prevalence range 0.2-7.3% on source; badge present
+con-replication-crisis: ok [https://en.wikipedia.org/wiki/Replication_crisis] | Ioannidis 2005 title, OSC 2015 3 journals confirmed; Wikipedia says 36% replicated, journal Science not shown; badge present
+thk-sartre: ok [https://plato.stanford.edu/entries/sartre/] | works dates 1938/1943/1946/1948/1957/1960 and 1905-1980 confirmed; grandfather Schweitzer and father's death not on SEP page (SEP mentions grandmother raising), badge present, text left
+sch-indigenous-ethics: ok [https://milkweed.org/book/braiding-sweetgrass] | Kimmerer, Milkweed, first published 2013 confirmed; badge present
+tec-clinical-supervision: badged: nothing newly confirmed; https://www.apa.org/monitor/2014/09/clinical-supervision.html returned empty content; existing unverified badge retained
+con-ritualization-bell: ok [https://academic.oup.com/book/49683] | page returned title only, no author/year; Bell claims unconfirmed; badge present
+stu-baddeley-hitch-working-memory: ok [https://en.wikipedia.org/wiki/Baddeley%27s_model_of_working_memory] | 1974 chapter vol 8 Academic Press, 2000 episodic buffer confirmed; annualreviews 403, pubmed cookie wall; badge present
+thk-socrates: ok [https://plato.stanford.edu/entries/socrates/] | disagreement: SEP gives 469-399 BCE, page says 470-399; Clouds 423 and trial 399 confirmed; left as sources differ; badge present
+br-institutional-sociology: ok [https://ecommons.cornell.edu/entities/publication/65b24167-62ff-49ec-8689-74b63af6894f] | Tolbert and Zucker 1983 ASQ 28(1) confirmed; badge present
+con-time: ok [https://wellcomecollection.org/works/xyz8bbsc] | Binswanger Being-in-the-World 1963 Basic Books confirmed (translator Needleman); badge present
+sch-law-and-economics: ok [https://www.aeaweb.org/about-aea/honors-awards/distinguished-fellows/richard-posner] | Economic Analysis of Law 1973, ninth edition 2014 confirmed; publisher Wolters Kluwer unconfirmed; badge present
+thk-hla-hart: disagreement: [https://www.law.ox.ac.uk/research-and-subject-groups/jurisprudence-oxford/hla-hart] Oxford says chair 1952-1969, page says 1968; one source only, left unchanged; 1907-1992, Concept of Law 1961, MI5 confirmed; badge present
+con-treatment-resistant: badged: STAR*D figures not confirmed; pubmed.ncbi.nlm.nih.gov/16585470 refused (cookie wall), en.wikipedia STAR*D url 404; existing badge retained
+sch-cultural-psychology: badged: no new page opened (apa.org returned empty for another page, so not retried); existing badge retained

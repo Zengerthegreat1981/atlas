@@ -1,0 +1,8 @@
+content/en/concepts/con-rites-passage.md
+content/en/schools/scl-british-functionalism.md
+content/en/schools/scl-disability-anthropology.md
+content/en/schools/scl-medical-anthropology.md
+content/en/schools/scl-sensory-anthropology.md
+content/en/thinkers/thk-zora-hurston.md
+content/en/works/wrk-mind-primitive.md
+content/en/works/wrk-rites-passage.md

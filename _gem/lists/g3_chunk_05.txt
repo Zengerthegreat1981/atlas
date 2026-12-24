@@ -1,0 +1,8 @@
+content/en/concepts/con-insanity-defense-mnaghten.md
+content/en/concepts/con-istihsan-juristic-preference.md
+content/en/concepts/con-legal-personality.md
+content/en/concepts/con-legal-transplants-watson.md
+content/en/concepts/con-madhhab-legal-school-institution.md
+content/en/concepts/con-qawaid-fiqhiyya-legal-maxims.md
+content/en/thinkers/thk-abd-al-qadir-awda.md
+content/en/thinkers/thk-abd-al-razzaq-al-sanhuri.md

@@ -1,0 +1,24 @@
+KEEP content/en/schools/sch-cognitive-anthropology.md
+FROM content/en/schools/scl-cognitive-anthropology.md
+NOTE Same school; keeps the link, but merge the longer scl- text first.
+
+KEEP content/en/schools/sch-comtean-positivism.md
+FROM content/en/schools/sch-comtean-positivism-english.md
+NOTE Same school and dates; longer.
+
+KEEP content/en/schools/sch-durkheimian-structural-functionalism.md
+FROM content/en/schools/sch-durkheimian-functionalism-english.md
+NOTE Same school and dates; longer and linked.
+
+KEEP content/en/schools/sch-marxist-classical-sociology.md
+FROM content/en/schools/sch-marxist-classical-sociology-english.md
+NOTE Same school and dates; longer and linked.
+
+KEEP content/en/schools/sch-parsonian-structural-functionalism-agil.md
+FROM content/en/schools/sch-parsonian-agil-english.md
+NOTE Same school and dates; longer.
+
+KEEP content/en/schools/sch-simmelian-formal-sociology.md
+FROM content/en/schools/sch-simmelian-formal-english.md
+NOTE Same school and dates; longer.
+

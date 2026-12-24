@@ -1,0 +1,50 @@
+ins-emotion-mood-index: written [PubMed 3397865; Wikipedia Affect Measures; Universidad Complutense de Madrid EVEA via WebSearch] | badged: unverified
+ins-emotion-perception-test: written [Springer doi 10.1186/s41235-023-00521-x; PMC10381771; PMC12471117 via WebSearch] | badged: unverified
+ins-emotion-test-batteries: written [PMC6901831; UCL Discovery Roiser EMOTICOM; PMC4784484 via WebSearch] | badged: none (confirmed)
+ins-emotional-awareness-questionnaire: written [UCL Discovery Rieffe et al 2007; ULB DI-fusion Lahaye and Luminet 2010; Springer doi 10.1007/s12144-018-0074-6 via WebSearch] | badged: none (confirmed)
+ins-emotional-competency-inventory: written [PMC6099111; Statistics Solutions; Frontiers in Psychology doi 10.3389/fpsyg.2018.01438 via WebSearch] | badged: none (confirmed)
+ins-emotional-eating-scale: written [PMC3288283; PubMed 27322519; Springer doi 10.1007/s40519-015-0186-z via WebSearch] | badged: none (confirmed)
+ins-emotional-expressive-behavior-coding-system: written [Arab Psychology Database; PMC6237017; PMC4288308 via WebSearch] | badged: unverified
+ins-emotional-forgiveness-scale: written [University of Derby Repository; Springer doi 10.1007/s12144-020-00838-6; Squarespace Worthington et al via WebSearch] | badged: none (confirmed)
+ins-emotional-intelligence-appraisal: written [TalentSmartEQ Technical Manual; Psicothema Bradberry and Su 2006; Wikipedia via WebSearch] | badged: unverified
+ins-emotional-internalizing-dysfunction: written [University of Southern Queensland Research; PMC10903129; PMC11344912 via WebSearch] | badged: unverified
+ins-emotional-investment-scale: written [PUC-Rio Maxwell Repository; Northwestern University Rusbult Martz Agnew 1998; ISCTE-IUL Repository via WebSearch] | badged: unverified
+ins-emotional-overeating-questionnaire: written [Springer doi 10.1007/s40519-019-00821-6; University of Bologna CRIS Casu Gremigni Masheb 2020; PubMed 16231349 via WebSearch] | badged: none (confirmed)
+ins-emotional-processing-difficulties-scale-revised: written [PMC9213431; Nature Scientific Reports doi 10.1038/s41598-022-14712-x; Bournemouth University Staff Profiles via WebSearch] | badged: none (confirmed)
+ins-emotional-productivity-scale: written [PMC9213431; PMC2793257; PMC12261773 via WebSearch] | badged: unverified
+ins-emotional-quotient-inventory: written [PMC10402643; Universidad de La Rioja Dialnet Neophytou; MHS cdn.mhs.com EQ-i 2.0 Manual via WebSearch] | badged: none (confirmed)
+ins-emotional-quotient-inventory-youth-version: written [PMC10402643; Redalyc Navarro-Roldan et al 2023; Cambridge University Press Esnaola et al 2016 via WebSearch] | badged: none (confirmed)
+ins-emotional-reactivity-scale: written [Harvard Nock Lab Nock et al 2008; PMC6736644; Hogrefe doi 10.1027/1015-5759/a000171 via WebSearch] | badged: none (confirmed)
+ins-emotional-stroop-task: written [PMC5223119; Wikipedia; PMC8717459 Smolker et al via WebSearch] | badged: none (confirmed)
+ins-emotions-profile-index: written [DOAJ Psiholoska Obzorja 2005; University of Ljubljana Repository; DOAJ Psiholoska Istrazivanja 2014 via WebSearch] | badged: unverified
+ins-empathic-tendency-scale: written [UCSD Emerge Lab; University of Valencia Davis 1980; Kaaj.com BEES via WebSearch] | badged: none (confirmed)
+ins-empathy-with-spouse-test: written [PMC12129003; DergiPark Turkish Empathy Scale in Marriage; PeerJ Chinese IRIC Couples via WebSearch] | badged: unverified
+ins-empirically-derived-test: written [Wikipedia MMPI; Encyclopedia.com MMPI; SimplyPsychology MMPI via WebSearch] | badged: none (confirmed)
+ins-empirically-keyed-test: written [Wikipedia MMPI; Encyclopedia.com MMPI; SimplyPsychology MMPI via WebSearch] | badged: none (confirmed)
+ins-employee-aptitude-survey: written [IResearchNet Psychology; Buros Center for Testing; Iowa State University Repository Henderson 1994 via WebSearch] | badged: unverified
+ins-endicott-work-productivity-scale: written [PMC3210752; AJMC 2015 systematic review; University of Amsterdam DARE via WebSearch] | badged: none (confirmed)
+ins-endler-multidimensional-anxiety-scales: written [CBB Journal Romanian adaptation 2009; CEEOL; University of Zadar MorePress via WebSearch] | badged: none (confirmed)
+ins-enneagram-personality-types-scale: written [PubMed 33332604; Wikipedia Enneagram of Personality; Manchester Metropolitan University e-space Nario 2024 via WebSearch] | badged: unverified
+ins-enneagram-type-indicator: written [Statistics Solutions; CORE.ac.uk; Arab Psychology Database via WebSearch] | badged: unverified
+ins-ennis-weir-critical-thinking-essay-test: written [UCL Discovery Hollis ICTET Preprint; TaCL Measurement Library; Evolkov.net via WebSearch] | badged: unverified
+ins-enright-forgiveness-inventory: written [PMC11317186; Universidad de Murcia Spanish EFI-30; Springer doi 10.1007/s10597-006-9065-4 via WebSearch] | badged: none (confirmed)
+ins-environmental-assessment-technique: written [IResearchNet Psychology; Cardiff University ORCA; British Library EThOS 2017 via WebSearch] | badged: unverified
+ins-environmental-reward-observation-scale: written [University of Tennessee Trace Repository Armento 2006; PMC9407833; PMC5853911 via WebSearch] | badged: none (confirmed)
+ins-eppendorf-schizophrenia-inventory: written [Universidade do Algarve Sapientia; Elsevier Spanish Journal of Psychiatry and Mental Health; Hogrefe via WebSearch] | badged: none (confirmed)
+ins-epstein-overinclusion-test: written [Cambridge University Press; University of Houston Institutional Repository; Pennsylvania State University Pure via WebSearch] | badged: unverified
+ins-epworth-sleepiness-scale: written [PubMed 1519015 Johns 1992; PMC6367806; PubMed 20358406 via WebSearch] | badged: none (confirmed)
+ins-equidiscriminating-test: written [Wikipedia Item Response Theory; SAGE Knowledge Psychometrics; Michigan Technological University IRT course materials via WebSearch] | badged: unverified
+ins-erben-s-test: written [ULY Clinic Erben's Reflex; PubMed 24695995 History of Examination of Reflexes; Encyclopedia.com Reflex Tests via WebSearch] | badged: unverified
+ins-eriksen-flanker-test: written [Nature Communications doi 10.1038/s41467-023-37777-2; Springer Behavior Research Methods doi 10.3758/s13428-023-02327-7; Georgia Tech EngleLab Burgoyne 2023 via WebSearch] | badged: none (confirmed)
+ins-ethical-climate-questionnaire: written [UCL ConstructDB Cullen et al 1993; SAJHRM Gwamanda and Mahembe; Dove Press Psychology Research and Behavior Management via WebSearch] | badged: none (confirmed)
+ins-euro-d-scale: written [PMC4332422; PMC4533237; PMC5546281 via WebSearch] | badged: none (confirmed)
+ins-european-american-values-scale-for-asian-americans: written [Arab Psychology Database EAVS-AA; eScholarship UC; Ewha Womans University Repository via WebSearch] | badged: unverified
+ins-euroqol: written [PubMed 33284428; PubMed 21479777; PMC7661771 via WebSearch] | badged: none (confirmed)
+ins-evaluation-of-competency-to-stand-trial-revised: written [SAGE Knowledge; JAAPL Evaluating Competency to Stand Trial; British Library EThOS 2019 meta-analysis via WebSearch] | badged: none (confirmed)
+ins-evaluative-beliefs-scale: written [SCIRP Role of Irrational Beliefs review; Springer doi 10.1007/s12144-023-05544-7; Macquarie University Core Beliefs Questionnaire via WebSearch] | badged: unverified
+ins-evans-index: written [PMC8787286; PMC4914253; Surgical Neurology International via WebSearch] | badged: unverified
+ins-everyday-discrimination-scale: written [Harvard T.H. Chan School of Public Health Williams resource 2023; PMC4703564; PMC4152383 via WebSearch] | badged: none (confirmed)
+ins-everyday-memory-questionnaire: written [PMC11939623; NovoPsych EMQ-R; ClinicalTrials.gov NCT07967999 via WebSearch] | badged: none (confirmed)
+ins-evoked-potentials: written [PMC10922751; bioRxiv Individual Reliability ERP; Florida State University CPR Lab Psychometric Considerations via WebSearch] | badged: unverified
+ins-examination-of-anomalous-self-experience: written [PMC4193705; PMC3406535; Centre for Subjectivity Research University of Copenhagen via WebSearch] | badged: none (confirmed)
+ins-examination-of-anomalous-world-experience: written [Karger Psychopathology vol 50 no 1 p55 2017; Karger Psychopathology vol 50 no 1 p10; Rutgers University Community Repository via WebSearch] | badged: none (confirmed)

@@ -1,0 +1,60 @@
+thk-harold-pepinsky: confirmed, scientist-practitioner model, OSU counseling.
+thk-harold-schlosberg: confirmed, three dimensions of emotion, facial expressions.
+thk-harold-searles: confirmed, countertransference pioneer, schizophrenia treatment.
+thk-harriet-wadeson: confirmed, art therapy pioneer, Art Psychotherapy 1980.
+thk-harriett-bartlett: confirmed, Working Definition social work 1958.
+LIST T0688 PROGRESS (5/50 processed through thk-harriett-bartlett). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-harrington-ingham: confirmed, Johari Window co-creator with Luft.
+thk-harris-chaiklin: confirmed, VA social work transition advisor.
+thk-harris-winitz: confirmed, Comprehension Approach, Learnables system.
+thk-harrison-gough: confirmed, California Psychological Inventory 1956.
+thk-harry-benjamin: confirmed, Transsexual Phenomenon 1966, gender clinics pioneer.
+LIST T0688 PROGRESS (10/50 processed through thk-harry-benjamin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-harry-frankfurt: confirmed, personhood second-order volitions, On Bullshit.
+thk-harry-harlow: confirmed, rhesus monkey surrogate mother experiments.
+thk-harry-helson: confirmed, adaptation-level theory.
+thk-harry-hollingworth: confirmed, advertising psychology pioneer, Coca-Cola study.
+thk-harry-ingram: confirmed, same person as thk-harrington-ingham, coaching context.
+LIST T0688 PROGRESS (15/50 processed through thk-harry-ingram). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-harry-korman: confirmed, solution-focused brief therapy, Malmo researcher.
+thk-harry-levitt: confirmed, adaptive testing, digital hearing aid pioneer.
+thk-harry-specht: confirmed, Unfaithful Angels, social work critique.
+thk-harry-swildens: confirmed, process-oriented client-centred therapy Dutch.
+thk-harry-tiebout: confirmed, surrender concept, first AA psychiatric endorser.
+LIST T0688 PROGRESS (20/50 processed through thk-harry-tiebout). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-harry-triandis: confirmed, individualism-collectivism framework.
+thk-harvey-carr: confirmed, Chicago functionalism, Kerplunk experiment.
+thk-harvey-cushing: confirmed, neurosurgery pioneer, Cushing's syndrome.
+thk-harvey-ratner: confirmed, BRIEF co-founder, solution-focused London.
+thk-havelock-ellis: confirmed, Studies in Psychology of Sex, sexology pioneer.
+LIST T0688 PROGRESS (25/50 processed through thk-havelock-ellis). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-haydee-faimberg: confirmed, telescoping of generations concept.
+thk-hayden-ellis: confirmed, face perception, Capgras delusion research.
+thk-heather-b-macintosh: confirmed, DCTCT couple therapy, McGill trauma.
+thk-hector-fabrega: confirmed, real name Horacio Fabrega, ethnomedical psychiatry.
+thk-hector-prestera: confirmed, The Body Reveals co-author with Kurtz.
+LIST T0688 PROGRESS (30/50 processed through thk-hector-prestera). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-hedwig-von-restorff: confirmed, isolation effect memory 1933.
+thk-heidi-m-levitt: confirmed, APA qualitative research reporting standards.
+thk-heidi-maibom: confirmed, empathy psychopathy moral psychology philosopher.
+thk-heinrich-kluver: confirmed, Kluver-Bucy syndrome, blindsight discovery.
+thk-heinrich-racker: confirmed, countertransference concordant complementary.
+LIST T0688 PROGRESS (35/50 processed through thk-heinrich-racker). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-heinrich-wilhelm-dove: confirmed, binaural beats discovery 1839, physicist.
+thk-heinrich-wilhelm-neumann: confirmed, unitary psychosis theory, Breslau.
+thk-heinz-heckhausen: confirmed, achievement motivation, Rubicon model.
+thk-heinz-von-foerster: confirmed, second-order cybernetics originator.
+thk-heinz-werner: confirmed, orthogenetic principle, Clark University.
+LIST T0688 PROGRESS (40/50 processed through thk-heinz-werner). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-heisaku-kosawa: confirmed, Ajase complex, Japanese psychoanalysis founder.
+thk-helen-bradford-woolley: confirmed, first sex differences experimental study.
+thk-helen-farmer: confirmed, career achievement motivation model women.
+thk-helen-flanders-dunbar: confirmed, psychosomatic medicine society founder.
+thk-helen-harris-perlman: confirmed, problem-solving model social casework.
+LIST T0688 PROGRESS (45/50 processed through thk-helen-harris-perlman). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-helen-l-erickson: confirmed, Modeling and Role-Modeling nursing theory.
+thk-helen-roehlke: confirmed, developmental model clinical supervision.
+thk-helen-tager-flusberg: confirmed, autism language development BU researcher.
+thk-helen-thompson-woolley: confirmed, duplicate of helen-bradford-woolley.
+thk-helena-hargaden: confirmed, relational transactional analysis, Berne award.
+LIST T0688 COMPLETE (50/50): thk-harold-pepinsky through thk-helena-hargaden.

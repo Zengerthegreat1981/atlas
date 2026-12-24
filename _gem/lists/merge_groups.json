@@ -1,0 +1,939 @@
+[
+ {
+  "slugs": [
+   "scl-applied-anthropology",
+   "sch-applied-anthropology-expanded"
+  ],
+  "keep": "sch-applied-anthropology-expanded",
+  "tag": "anth",
+  "note": "Same field overview; twin is longer and has the inbound link. The c2 note also named the development page, which is a different subfield (next row)."
+ },
+ {
+  "slugs": [
+   "scl-development-anthropology",
+   "sch-applied-anthropology-development"
+  ],
+  "keep": "sch-applied-anthropology-development",
+  "tag": "anth",
+  "note": "Both are \"Development Anthropology\"; twin is longer and better linked (slug says \"applied\", title does not)."
+ },
+ {
+  "slugs": [
+   "scl-digital-anthropology",
+   "sch-digital-anthropology"
+  ],
+  "keep": "sch-digital-anthropology",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-linguistic-anthropology",
+   "sch-linguistic-anthropology-expanded"
+  ],
+  "keep": "sch-linguistic-anthropology-expanded",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-queer-anthropology",
+   "sch-queer-anthropology"
+  ],
+  "keep": "sch-queer-anthropology",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-disability-anthropology",
+   "con-disability-anthropology"
+  ],
+  "keep": "con-disability-anthropology",
+  "tag": "anth",
+  "note": "Same field; twin is typed as a school despite the con- prefix, longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-sensory-anthropology",
+   "con-sensory-anthropology"
+  ],
+  "keep": "con-sensory-anthropology",
+  "tag": "anth",
+  "note": "Same field; twin is typed as a school despite the con- prefix, longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-medical-anthropology",
+   "sch-medical-anthropology"
+  ],
+  "keep": "sch-medical-anthropology",
+  "tag": "anth",
+  "note": "Same field; longest and best linked."
+ },
+ {
+  "slugs": [
+   "scl-economic-anthropology",
+   "sch-economic-anthropology-expanded"
+  ],
+  "keep": "sch-economic-anthropology-expanded",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-urban-anthropology",
+   "sch-urban-anthropology-expanded"
+  ],
+  "keep": "sch-urban-anthropology-expanded",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-political-anthropology",
+   "br-political-anthropology-subfield"
+  ],
+  "keep": "br-political-anthropology-subfield",
+  "tag": "anth",
+  "note": "Both are general school entries titled \"Political Anthropology\"; twin is longer and better linked."
+ },
+ {
+  "slugs": [
+   "scl-feminist-anthropology",
+   "sch-feminist-anthropology"
+  ],
+  "keep": "sch-feminist-anthropology",
+  "tag": "anth",
+  "note": "Same field; longer and much better linked."
+ },
+ {
+  "slugs": [
+   "scl-psychological-anthropology",
+   "sch-psychological-anthropology"
+  ],
+  "keep": "sch-psychological-anthropology",
+  "tag": "anth",
+  "note": "Same field; longer and linked."
+ },
+ {
+  "slugs": [
+   "scl-british-functionalism",
+   "sch-british-functionalism"
+  ],
+  "keep": "sch-british-functionalism",
+  "tag": "anth",
+  "note": "Same school; twin is longer. It has no inbound links, so retarget those of the scl page."
+ },
+ {
+  "slugs": [
+   "scl-cultural-relativism",
+   "con-cultural-relativism-boas"
+  ],
+  "keep": "con-cultural-relativism-boas",
+  "tag": "anth",
+  "note": "Same Boasian school entry; twin is longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-gregory-bateson",
+   "thk-gbateson"
+  ],
+  "keep": "thk-gbateson",
+  "tag": "anth",
+  "note": "Same person; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-zora-hurston",
+   "thk-zora-neale-hurston"
+  ],
+  "keep": "thk-zora-neale-hurston",
+  "tag": "anth",
+  "note": "Same person; longer, full name in slug."
+ },
+ {
+  "slugs": [
+   "thk-ernest-becker",
+   "thk-becker"
+  ],
+  "keep": "thk-becker",
+  "tag": "anth",
+  "note": "Same person; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-gluckman",
+   "thk-max-gluckman"
+  ],
+  "keep": "thk-max-gluckman",
+  "tag": "anth",
+  "note": "Same person; similar length, twin has more links. Compare facts first: thk-gluckman had the later check."
+ },
+ {
+  "slugs": [
+   "thk-ortner",
+   "thk-sherry-ortner"
+  ],
+  "keep": "thk-sherry-ortner",
+  "tag": "anth",
+  "note": "Same person; longer and better linked. Compare facts first: thk-ortner had the later check."
+ },
+ {
+  "slugs": [
+   "thk-myerhoff",
+   "thk-barbara-myerhoff"
+  ],
+  "keep": "thk-barbara-myerhoff",
+  "tag": "anth",
+  "note": "Same person; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-turner",
+   "thk-victor-turner"
+  ],
+  "keep": "thk-victor-turner",
+  "tag": "anth",
+  "note": "Same person; far longer and better linked."
+ },
+ {
+  "slugs": [
+   "thk-geertz",
+   "thk-clifford-geertz"
+  ],
+  "keep": "thk-clifford-geertz",
+  "tag": "anth",
+  "note": "Same person; far longer and better linked."
+ },
+ {
+  "slugs": [
+   "thk-douglas",
+   "thk-mary-douglas"
+  ],
+  "keep": "thk-douglas",
+  "tag": "anth",
+  "note": "Same person; longer and checked in this pass, although the twin has more links (retarget them)."
+ },
+ {
+  "slugs": [
+   "wrk-balinese-cockfight",
+   "stu-geertz-balinese-cockfight"
+  ],
+  "keep": "stu-geertz-balinese-cockfight",
+  "tag": "anth",
+  "note": "Both are work entries on the same essay; twin is longer. Consider the stu- prefix."
+ },
+ {
+  "slugs": [
+   "wrk-purity-danger",
+   "wrk-purity-and-danger-douglas"
+  ],
+  "keep": "wrk-purity-and-danger-douglas",
+  "tag": "anth",
+  "note": "Same book; longer."
+ },
+ {
+  "slugs": [
+   "wrk-mind-primitive",
+   "wrk-mind-of-primitive-man-boas"
+  ],
+  "keep": "wrk-mind-of-primitive-man-boas",
+  "tag": "anth",
+  "note": "Same book; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-african-systems",
+   "wrk-african-political-systems-fortes-evans-pritchard"
+  ],
+  "keep": "wrk-african-political-systems-fortes-evans-pritchard",
+  "tag": "anth",
+  "note": "Same book, both work entries; twin is longer."
+ },
+ {
+  "slugs": [
+   "wrk-argonauts",
+   "wrk-argonauts-western-pacific-malinowski"
+  ],
+  "keep": "wrk-argonauts-western-pacific-malinowski",
+  "tag": "anth",
+  "note": "Same book; longer and much better linked."
+ },
+ {
+  "slugs": [
+   "stu-argonauts-western-pacific",
+   "stu-malinowski-kula-ring-exchange"
+  ],
+  "keep": "stu-malinowski-kula-ring-exchange",
+  "tag": "anth",
+  "note": "Two study entries on the same book and kula findings; keep the better linked one, after merging unique material from the longer one."
+ },
+ {
+  "slugs": [
+   "wrk-structure-function-primitive",
+   "wrk-structure-function-primitive-society-radcliffe-brown"
+  ],
+  "keep": "wrk-structure-function-primitive-society-radcliffe-brown",
+  "tag": "anth",
+  "note": "Same collection; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-coming-age",
+   "wrk-coming-of-age-samoa-mead"
+  ],
+  "keep": "wrk-coming-of-age-samoa-mead",
+  "tag": "anth",
+  "note": "Same book; far longer and better linked."
+ },
+ {
+  "slugs": [
+   "wrk-nuer",
+   "stu-evans-pritchard-the-nuer"
+  ],
+  "keep": "stu-evans-pritchard-the-nuer",
+  "tag": "anth",
+  "note": "Both are full work entries on the same book; twin is far longer. Consider the stu- prefix."
+ },
+ {
+  "slugs": [
+   "wrk-political-systems",
+   "stu-leach-political-systems-highlands-burma"
+  ],
+  "keep": "stu-leach-political-systems-highlands-burma",
+  "tag": "anth",
+  "note": "Both are work entries on the same book; twin is far longer. Consider the stu- prefix."
+ },
+ {
+  "slugs": [
+   "wrk-interpretation-cultures",
+   "wrk-interpretation-of-cultures-geertz"
+  ],
+  "keep": "wrk-interpretation-of-cultures-geertz",
+  "tag": "anth",
+  "note": "Same book; far longer."
+ },
+ {
+  "slugs": [
+   "wrk-patterns-culture",
+   "wrk-patterns-of-culture-benedict",
+   "wrk-patterns-of-culture"
+  ],
+  "keep": "wrk-patterns-of-culture-benedict",
+  "tag": "anth",
+  "note": "Same book three times. The third is filed under sociology, so confirm no per-part copy is wanted."
+ },
+ {
+  "slugs": [
+   "wrk-schism-continuity",
+   "stu-turner-schism-continuity"
+  ],
+  "keep": "stu-turner-schism-continuity",
+  "tag": "anth",
+  "note": "Both are work entries on the same book; twin is longer. Consider the stu- prefix."
+ },
+ {
+  "slugs": [
+   "con-rites-passage",
+   "con-rite-of-passage"
+  ],
+  "keep": "con-rite-of-passage",
+  "tag": "anth",
+  "note": "Same concept; longer."
+ },
+ {
+  "slugs": [
+   "con-bilateral",
+   "con-bilateral-kinship"
+  ],
+  "keep": "con-bilateral-kinship",
+  "tag": "anth",
+  "note": "Same concept; longer and linked."
+ },
+ {
+  "slugs": [
+   "con-shaman",
+   "con-shamanism"
+  ],
+  "keep": "con-shamanism",
+  "tag": "anth",
+  "note": "Same anthropological concept; longer and linked."
+ },
+ {
+  "slugs": [
+   "con-social-capital",
+   "con-econ-anthropology-6"
+  ],
+  "keep": "con-econ-anthropology-6",
+  "tag": "anth",
+  "note": "Same concept; longer and linked. The numeric slug is poor, so a maintainer may prefer to move its text."
+ },
+ {
+  "slugs": [
+   "tec-phenomenological-method",
+   "tec-phenomenological-exploration"
+  ],
+  "keep": "tec-phenomenological-exploration",
+  "tag": "anth",
+  "note": "Same technique (psychology part); longer and linked."
+ },
+ {
+  "slugs": [
+   "br-conversation-analysis",
+   "sch-conversation-analysis"
+  ],
+  "keep": "sch-conversation-analysis",
+  "tag": "other",
+  "note": "Both typed as a current in sociology (sch- crumb says Branches); longer and linked."
+ },
+ {
+  "slugs": [
+   "con-agency",
+   "con-agency-anthropology"
+  ],
+  "keep": "con-agency-anthropology",
+  "tag": "other",
+  "note": "Same sociology concept; longer and linked (slug misleads)."
+ },
+ {
+  "slugs": [
+   "con-content-analysis",
+   "ins-content-analysis-method"
+  ],
+  "keep": "ins-content-analysis-method",
+  "tag": "other",
+  "note": "Same sociology concept; longer. Consider moving it to the con- slug."
+ },
+ {
+  "slugs": [
+   "con-habitus",
+   "con-habitus-anthropology"
+  ],
+  "keep": "con-habitus-anthropology",
+  "tag": "other",
+  "note": "Same sociology concept; longer and linked (slug misleads)."
+ },
+ {
+  "slugs": [
+   "sch-cognitive-anthropology",
+   "scl-cognitive-anthropology"
+  ],
+  "keep": "sch-cognitive-anthropology",
+  "tag": "other",
+  "note": "Same school; keeps the link, but merge the longer scl- text first."
+ },
+ {
+  "slugs": [
+   "sch-comtean-positivism",
+   "sch-comtean-positivism-english"
+  ],
+  "keep": "sch-comtean-positivism",
+  "tag": "other",
+  "note": "Same school and dates; longer."
+ },
+ {
+  "slugs": [
+   "sch-durkheimian-functionalism-english",
+   "sch-durkheimian-structural-functionalism"
+  ],
+  "keep": "sch-durkheimian-structural-functionalism",
+  "tag": "other",
+  "note": "Same school and dates; longer and linked."
+ },
+ {
+  "slugs": [
+   "sch-marxist-classical-sociology",
+   "sch-marxist-classical-sociology-english"
+  ],
+  "keep": "sch-marxist-classical-sociology",
+  "tag": "other",
+  "note": "Same school and dates; longer and linked."
+ },
+ {
+  "slugs": [
+   "sch-parsonian-agil-english",
+   "sch-parsonian-structural-functionalism-agil"
+  ],
+  "keep": "sch-parsonian-structural-functionalism-agil",
+  "tag": "other",
+  "note": "Same school and dates; longer."
+ },
+ {
+  "slugs": [
+   "sch-simmelian-formal-english",
+   "sch-simmelian-formal-sociology"
+  ],
+  "keep": "sch-simmelian-formal-sociology",
+  "tag": "other",
+  "note": "Same school and dates; longer."
+ },
+ {
+  "slugs": [
+   "stu-evicted",
+   "stu-evicted-desmond"
+  ],
+  "keep": "stu-evicted",
+  "tag": "other",
+  "note": "Same study entry; much longer, retarget the twin's links."
+ },
+ {
+  "slugs": [
+   "stu-gang-leader-for-a-day",
+   "stu-gang-leader-for-a-day-venkatesh"
+  ],
+  "keep": "stu-gang-leader-for-a-day",
+  "tag": "other",
+  "note": "Same study entry; much longer, retarget links."
+ },
+ {
+  "slugs": [
+   "stu-middletown",
+   "stu-middletown-lynd"
+  ],
+  "keep": "stu-middletown",
+  "tag": "other",
+  "note": "Same study entry; much longer, retarget links."
+ },
+ {
+  "slugs": [
+   "stu-street-corner-society",
+   "stu-street-corner-society-whyte"
+  ],
+  "keep": "stu-street-corner-society-whyte",
+  "tag": "other",
+  "note": "Two short study entries; this one is linked."
+ },
+ {
+  "slugs": [
+   "stu-whyte-street-corner-society",
+   "wrk-street-corner-society"
+  ],
+  "keep": "stu-whyte-street-corner-society",
+  "tag": "other",
+  "note": "Both are work entries (crumb Works, type work) despite stu- prefix; longer. Consider the wrk- slug."
+ },
+ {
+  "slugs": [
+   "thk-ali-al-wardi",
+   "thk-alwardi"
+  ],
+  "keep": "thk-ali-al-wardi",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer."
+ },
+ {
+  "slugs": [
+   "thk-anselm-l-strauss",
+   "thk-anselm-strauss"
+  ],
+  "keep": "thk-anselm-strauss",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-arlie-russell-hochschild",
+   "thk-hochschild"
+  ],
+  "keep": "thk-hochschild",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-auguste-comte",
+   "thk-comte"
+  ],
+  "keep": "thk-comte",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge fuller detail from the twin."
+ },
+ {
+  "slugs": [
+   "thk-bell-hooks",
+   "thk-bhooks"
+  ],
+  "keep": "thk-bell-hooks",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer."
+ },
+ {
+  "slugs": [
+   "thk-blumer",
+   "thk-herbert-blumer"
+  ],
+  "keep": "thk-blumer",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-boas",
+   "thk-franz-boas"
+  ],
+  "keep": "thk-franz-boas",
+  "tag": "other",
+  "note": "Near-identical text; keep this slug (links) but with the text of thk-boas (extra section, later edits)."
+ },
+ {
+  "slugs": [
+   "thk-bourdieu",
+   "thk-pierre-bourdieu"
+  ],
+  "keep": "thk-bourdieu",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; better linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-bronislaw-malinowski",
+   "thk-malinowski"
+  ],
+  "keep": "thk-malinowski",
+  "tag": "other",
+  "note": "Same person; far longer, slightly better linked."
+ },
+ {
+  "slugs": [
+   "thk-buber",
+   "thk-mbuber"
+  ],
+  "keep": "thk-mbuber",
+  "tag": "other",
+  "note": "Same person; BUBER_MERGE_PLAN prefers this slug (AR). Compare texts and retarget thk-buber links."
+ },
+ {
+  "slugs": [
+   "thk-butler",
+   "thk-judith-butler"
+  ],
+  "keep": "thk-judith-butler",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer."
+ },
+ {
+  "slugs": [
+   "thk-claude-levi-strauss",
+   "thk-levistrauss"
+  ],
+  "keep": "thk-claude-levi-strauss",
+  "tag": "other",
+  "note": "Same person and title; keep the linked slug, merge the longer thk-levistrauss text."
+ },
+ {
+  "slugs": [
+   "thk-coleman",
+   "thk-james-s-coleman"
+  ],
+  "keep": "thk-coleman",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-crenshaw",
+   "thk-kimberlé-crenshaw"
+  ],
+  "keep": "thk-crenshaw",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-dahrendorf",
+   "thk-ralf-dahrendorf"
+  ],
+  "keep": "thk-ralf-dahrendorf",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer."
+ },
+ {
+  "slugs": [
+   "thk-donna-haraway",
+   "thk-haraway"
+  ],
+  "keep": "thk-haraway",
+  "tag": "other",
+  "note": "Identical body (only id and gaps differ); better linked."
+ },
+ {
+  "slugs": [
+   "thk-durkheim",
+   "thk-émile-durkheim"
+  ],
+  "keep": "thk-durkheim",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; much better linked."
+ },
+ {
+  "slugs": [
+   "thk-erving-goffman",
+   "thk-goffman"
+  ],
+  "keep": "thk-goffman",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-fanon",
+   "thk-frantz-fanon"
+  ],
+  "keep": "thk-fanon",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-florian-znaniecki",
+   "thk-znaniecki"
+  ],
+  "keep": "thk-znaniecki",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-foucault",
+   "thk-michel-foucault"
+  ],
+  "keep": "thk-foucault",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; much better linked."
+ },
+ {
+  "slugs": [
+   "thk-georg-homans",
+   "thk-homans"
+  ],
+  "keep": "thk-homans",
+  "tag": "other",
+  "note": "Same person; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-georg-simmel",
+   "thk-simmel"
+  ],
+  "keep": "thk-simmel",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-harriet-martineau",
+   "thk-martineau"
+  ],
+  "keep": "thk-martineau",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-herbert-spencer",
+   "thk-spencer"
+  ],
+  "keep": "thk-spencer",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-howard-becker",
+   "thk-howard-s-becker"
+  ],
+  "keep": "thk-howard-becker",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked; merge detail from the longer twin."
+ },
+ {
+  "slugs": [
+   "thk-immanuel-wallerstein",
+   "thk-wallerstein"
+  ],
+  "keep": "thk-wallerstein",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer and linked."
+ },
+ {
+  "slugs": [
+   "thk-karl-marx",
+   "thk-marx"
+  ],
+  "keep": "thk-marx",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; much better linked."
+ },
+ {
+  "slugs": [
+   "thk-linda-tuhiwai-smith",
+   "thk-lindatuhiwai"
+  ],
+  "keep": "thk-lindatuhiwai",
+  "tag": "other",
+  "note": "Identical body (only id and gaps differ); linked."
+ },
+ {
+  "slugs": [
+   "thk-maimonides",
+   "thk-maimonides-rambam"
+  ],
+  "keep": "thk-maimonides-rambam",
+  "tag": "other",
+  "note": "Same person, same historian-philosopher angle; longer."
+ },
+ {
+  "slugs": [
+   "thk-max-weber",
+   "thk-weber"
+  ],
+  "keep": "thk-weber",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; much better linked."
+ },
+ {
+  "slugs": [
+   "thk-parsons",
+   "thk-talcott-parsons"
+  ],
+  "keep": "thk-parsons",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; linked."
+ },
+ {
+  "slugs": [
+   "thk-patricia-hill-collins",
+   "thk-phcollins"
+  ],
+  "keep": "thk-phcollins",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer."
+ },
+ {
+  "slugs": [
+   "thk-robert-k-merton",
+   "thk-robert-merton"
+  ],
+  "keep": "thk-robert-merton",
+  "tag": "other",
+  "note": "Same person, same part, parallel entries; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-forest-of-symbols-turner",
+   "wrk-forest-symbols"
+  ],
+  "keep": "wrk-forest-of-symbols-turner",
+  "tag": "other",
+  "note": "Same book; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-goffman-presentation-self",
+   "wrk-the-presentation-of-self-in-everyday-life"
+  ],
+  "keep": "wrk-goffman-presentation-self",
+  "tag": "other",
+  "note": "Same book; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-liquid-modernity",
+   "wrk-liquid-modernity-bauman"
+  ],
+  "keep": "wrk-liquid-modernity-bauman",
+  "tag": "other",
+  "note": "Same book; longer."
+ },
+ {
+  "slugs": [
+   "wrk-suicide",
+   "wrk-suicide-durkheim"
+  ],
+  "keep": "wrk-suicide-durkheim",
+  "tag": "other",
+  "note": "Same book (Durkheim); linked, about the same length."
+ },
+ {
+  "slugs": [
+   "wrk-orientalism",
+   "wrk-orientalism-said"
+  ],
+  "keep": "wrk-orientalism-said",
+  "tag": "other",
+  "note": "Same book; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-outline-of-a-theory-of-practice",
+   "wrk-outline-theory-practice-bourdieu"
+  ],
+  "keep": "wrk-outline-theory-practice-bourdieu",
+  "tag": "other",
+  "note": "Same book; longer."
+ },
+ {
+  "slugs": [
+   "wrk-protestant-ethic-spirit-capitalism-weber",
+   "wrk-the-protestant-ethic-and-the-spirit-of-capitalism"
+  ],
+  "keep": "wrk-protestant-ethic-spirit-capitalism-weber",
+  "tag": "other",
+  "note": "Same book; longer and linked."
+ },
+ {
+  "slugs": [
+   "wrk-second-sex",
+   "wrk-the-second-sex"
+  ],
+  "keep": "wrk-second-sex",
+  "tag": "other",
+  "note": "Same book; longer."
+ },
+ {
+  "slugs": [
+   "wrk-social-system-parsons",
+   "wrk-the-social-system"
+  ],
+  "keep": "wrk-social-system-parsons",
+  "tag": "other",
+  "note": "Same book; longer."
+ },
+ {
+  "slugs": [
+   "con-descent-theory",
+   "sch-descent-theory"
+  ],
+  "keep": "sch-descent-theory",
+  "tag": "unsure",
+  "note": "Concept and school entries on the same anthropological theory, same module. Text is independently written, but the angle barely differs."
+ },
+ {
+  "slugs": [
+   "fld-philosophy-of-science",
+   "sch-phil-science"
+  ],
+  "keep": "fld-philosophy-of-science",
+  "tag": "unsure",
+  "note": "Field entry and \"umbrella\" school entry on the same discipline, both philosophy. A merge into the fld- page is plausible."
+ },
+ {
+  "slugs": [
+   "thk-herodotus",
+   "thk-herodotus-inquiry-method"
+  ],
+  "keep": "thk-herodotus",
+  "tag": "unsure",
+  "note": "Same person; the twin is titled as an inquiry-and-oral-sources angle, but covers much the same ground. If merged, keep thk-herodotus (longer, linked)."
+ },
+ {
+  "slugs": [
+   "thk-thucydides",
+   "thk-thucydides-empiricism"
+  ],
+  "keep": "thk-thucydides",
+  "tag": "unsure",
+  "note": "Same person; the twin is titled as an empiricism angle, but covers much the same ground. If merged, keep thk-thucydides (longer, linked)."
+ }
+]

@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-marx.md
+FROM content/en/thinkers/thk-karl-marx.md
+NOTE Same person, same part, parallel entries; much better linked.
+
+KEEP content/en/thinkers/thk-lindatuhiwai.md
+FROM content/en/thinkers/thk-linda-tuhiwai-smith.md
+NOTE Identical body (only id and gaps differ); linked.
+
+KEEP content/en/thinkers/thk-maimonides-rambam.md
+FROM content/en/thinkers/thk-maimonides.md
+NOTE Same person, same historian-philosopher angle; longer.
+
+KEEP content/en/thinkers/thk-weber.md
+FROM content/en/thinkers/thk-max-weber.md
+NOTE Same person, same part, parallel entries; much better linked.
+
+KEEP content/en/thinkers/thk-parsons.md
+FROM content/en/thinkers/thk-talcott-parsons.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-phcollins.md
+FROM content/en/thinkers/thk-patricia-hill-collins.md
+NOTE Same person, same part, parallel entries; longer.
+

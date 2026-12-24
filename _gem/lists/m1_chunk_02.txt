@@ -1,0 +1,24 @@
+KEEP content/en/concepts/con-sensory-anthropology.md
+FROM content/en/schools/scl-sensory-anthropology.md
+NOTE Same field; twin is typed as a school despite the con- prefix, longer and linked.
+
+KEEP content/en/schools/sch-medical-anthropology.md
+FROM content/en/schools/scl-medical-anthropology.md
+NOTE Same field; longest and best linked.
+
+KEEP content/en/schools/sch-economic-anthropology-expanded.md
+FROM content/en/schools/scl-economic-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/schools/sch-urban-anthropology-expanded.md
+FROM content/en/schools/scl-urban-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/branches/br-political-anthropology-subfield.md
+FROM content/en/schools/scl-political-anthropology.md
+NOTE Both are general school entries titled "Political Anthropology"; twin is longer and better linked.
+
+KEEP content/en/schools/sch-feminist-anthropology.md
+FROM content/en/schools/scl-feminist-anthropology.md
+NOTE Same field; longer and much better linked.
+

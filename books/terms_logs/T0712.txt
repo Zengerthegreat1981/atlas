@@ -1,0 +1,64 @@
+LIST T0712 CLAIMED. Starting processing (0/50). Self-advanced from completed T0711 per coordinator instruction.
+WebSearch budget exhausted mid-batch on T0712 (0/50 written, claim logged). Next 5 slugs identified via manifest grep but not yet researched: thk-philip-c-kendall (THK-23744), thk-philip-gold (THK-23745), thk-philip-j-barnard (THK-23746), thk-philip-johnson-laird (THK-23747), thk-philip-shaver (THK-23748). Handing back - hard tool limit (WebSearch exhausted).
+WebSearch budget confirmed refreshed/working - resuming per coordinator instruction.
+thk-philip-c-kendall: confirmed, Coping Cat, Temple University.
+thk-philip-gold: confirmed, stress hormone dysregulation model of depression, NIMH.
+thk-philip-j-barnard: confirmed, Interacting Cognitive Subsystems theory.
+thk-philip-johnson-laird: confirmed, mental model theory of reasoning, Princeton.
+thk-philip-shaver: confirmed, adult attachment theory co-originator, UC Davis.
+LIST T0712 PROGRESS (5/50 processed through thk-philip-shaver). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-philip-vernon: confirmed, verbal-perceptual intelligence model.
+thk-philip-zabriskie: UNVERIFIED - Jungian analyst, gap noted on Invisible Partners authorship attribution.
+thk-philipp-wegener: confirmed, psychology of language pioneer.
+thk-philippa-garety: confirmed, CBT for psychosis pioneer, King's College London.
+thk-philippe-aries: confirmed, Centuries of Childhood historian.
+LIST T0712 PROGRESS (10/50 processed through thk-philippe-aries). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-philippe-pinel: confirmed, moral treatment, gaps note disputed unchaining legend.
+thk-phillip-j-resnick: confirmed, forensic psychiatry/malingering, Case Western.
+thk-phineas-gage: confirmed, frontal lobe injury case, gaps note contested narrative details.
+thk-phyllis-bottome: confirmed, Adler biographer/novelist.
+thk-phyllis-chesler: confirmed, Women and Madness.
+LIST T0712 PROGRESS (15/50 processed through thk-phyllis-chesler). WebSearch budget confirmed working - continuing per coordinator instruction, no stopping to report.
+thk-phyllis-katz: confirmed, racial/gender attitude development, Katz-Zalk test.
+thk-phyllis-solomon: confirmed, severe mental illness social work research, UPenn.
+thk-pia-mellody: confirmed, Meadows Model codependency, gaps note 1988 harassment allegation re: husband.
+thk-pierre-barrouillet: confirmed, TBRS working memory model, Geneva.
+thk-pierre-daco: UNVERIFIED - thin biography, French popular psychology writer.
+LIST T0712 PROGRESS (20/50 processed through thk-pierre-daco). Continuing per coordinator instruction.
+thk-pierre-deniker: confirmed, chlorpromazine co-discoverer.
+thk-pierre-fedida: confirmed, French psychoanalyst, depression metapsychology.
+thk-pierre-flourens: confirmed, brain ablation experiments, cerebral equipotentiality.
+thk-pierre-geissmann: UNVERIFIED - thin biography, child psychoanalysis historian.
+thk-pierre-gilles-gueguen: UNVERIFIED - thin biography, Lacanian psychoanalyst.
+LIST T0712 PROGRESS (25/50 processed through thk-pierre-gilles-gueguen). Continuing per coordinator instruction.
+thk-pierre-gloor: confirmed, epilepsy/limbic system, McGill Montreal Neuro.
+thk-pierre-jean-georges-cabanis: confirmed, Idéologues, brain-thought materialist theory.
+thk-pierre-marty: confirmed, Paris School of Psychosomatics founder.
+thk-pierre-paul-broca: confirmed, Broca's area/aphasia.
+thk-pierre-turquet: confirmed, Tavistock, "oneness" basic assumption.
+LIST T0712 PROGRESS (30/50 processed through thk-pierre-turquet). Continuing per coordinator instruction.
+thk-pierre-vermersch: confirmed, explicitation interview, psycho-phenomenology.
+thk-pim-cuijpers: confirmed, meta-analysis psychotherapy for depression, VU Amsterdam.
+thk-polly-young-eisendrath: confirmed, Jungian analyst, Dialogue Therapy for Couples.
+thk-poul-bjerre: confirmed, Swedish psychoanalyst, Freud/Jung correspondent.
+thk-puncky-heppner: confirmed, Problem Solving Inventory, Missouri.
+LIST T0712 PROGRESS (35/50 processed through thk-puncky-heppner). Continuing per coordinator instruction.
+thk-quicheng-jing: confirmed, Chinese Academy of Sciences psychologist.
+thk-r-duncan-luce: confirmed, mathematical psychology, choice axiom.
+thk-rachel-giora: confirmed, Graded Salience Hypothesis.
+thk-rachel-hare-mustin: confirmed, feminist family therapy pioneer.
+thk-rachel-kaplan: UNVERIFIED - contemporary EMDR/IFS therapist, identity ambiguity noted.
+LIST T0712 PROGRESS (40/50 processed through thk-rachel-kaplan). Continuing per coordinator instruction.
+thk-radhanath-rath: confirmed, founder Utkal University psychology dept.
+thk-raissa-epstein: confirmed, Alfred Adler's wife, women's rights activist.
+thk-ralph-adolphs: confirmed, amygdala/social neuroscience, Caltech.
+thk-ralph-hefferline: confirmed, Gestalt Therapy co-author.
+thk-ralph-m-reitan: confirmed, Halstead-Reitan neuropsychological battery.
+LIST T0712 PROGRESS (45/50 processed through thk-ralph-m-reitan). Continuing per coordinator instruction.
+thk-ralph-r-greenson: confirmed, Marilyn Monroe's psychiatrist, gaps note serious ethical criticism.
+thk-ralph-stacey: confirmed, complexity theory in organizations.
+thk-ramakrishna-rao: confirmed, parapsychology, Andhra University.
+thk-randall-salekin: confirmed, child/adolescent psychopathy, Alabama.
+thk-randi-kreger: confirmed, Stop Walking on Eggshells author.
+LIST T0712 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

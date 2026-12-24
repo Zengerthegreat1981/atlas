@@ -1,0 +1,50 @@
+ins-rct-psychotherapy-quality-rating-scale: written [WebSearch - RCT-PQRS 25 items, APA subcommittee, ICC .76 alpha .87] | badged: confirmed
+ins-ratio-measure-of-sex-stereotyping: written [WebSearch - no exact match, related TMF/GRSS/GERAS scales] | badged: unverified
+ins-rational-and-irrational-beliefs-scale: written [WebSearch - Bernard Dryden REBT, distinguished from RAIBS Mogase 2013] | badged: unverified
+ins-rational-and-irrational-beliefs-scale-general-format: written [WebSearch - RIBS-GF self-acceptance variant, cross-linked] | badged: unverified
+ins-rational-and-irrational-ideas-test: written [WebSearch - Arabic IBI-34/PIBS related instruments, no exact match] | badged: unverified
+ins-rational-behavior-inventory: written [WebSearch - Shorkey Whiteman 1977 RBI, 11 Guttman scales, clinical validation] | badged: confirmed
+ins-rational-experiential-inventory: written [WebSearch - Pacini Epstein 1999 REI, mixed reliability, REI-A alpha >.80] | badged: confirmed
+ins-ravens-coloured-progressive-matrices: written [WebSearch - CPM 36 items, Victorian Australia norms, construct validity concern] | badged: confirmed
+ins-rcmas-2-defensiveness-scale: written [WebSearch - Reynolds Richmond RCMAS-2, 49 items 5 scales, no subscale-specific psychometrics found] | badged: unverified
+ins-reaction-to-hypothetical-contradiction: written [WebSearch - RTHC, MADS Wessely 1993, Chadwick Lowe 1994] | badged: confirmed
+ins-reactivity-rating-scales: written [WebSearch - Friedenberg Strelau 1982 RRS, Polish Psychological Bulletin] | badged: confirmed
+ins-readiness-ruler: written [WebSearch - Rollnick single-item 0-10 scale, Copenhagen opiate study, cross-linked to RCQ] | badged: confirmed
+ins-readiness-to-change-questionnaire: written [WebSearch - Rollnick 1992 RCQ 12 items, Heather 1999/2008 versions, cross-linked] | badged: confirmed
+ins-reading-and-writing-difficulties-diagnostic-scale: written [WebSearch - no exact match, related Arabic Ain Shams 120-item scale] | badged: unverified
+ins-reading-span-test: written [WebSearch - Daneman Carpenter 1980, mixed reliability evidence, Daneman Merikle 1996 meta-analysis] | badged: confirmed
+ins-reading-the-mind-in-the-eyes-test: written [WebSearch - Baron-Cohen 2001 RMET 36 items, 2025 scoping review validity concerns] | badged: confirmed
+ins-real-life-test: written [WebSearch - historical gender identity clinical practice term, no psychometric data] | badged: unverified
+ins-reasons-for-antipsychotic-discontinuance: written [WebSearch - Matza 2012 RAD-I, kappas .63-1.0, 121 schizophrenia patients] | badged: confirmed
+ins-reasons-for-depression-questionnaire-rfd: written [WebSearch - Addis Truax Jacobson 1995 RFD, 8 subscales, UK standardization 2004] | badged: confirmed
+ins-reasons-for-drinking-questionnaire: written [WebSearch - no exact match, related RHDQ/DMQ-R instruments] | badged: unverified
+ins-reasons-for-living-inventory: written [WebSearch - Linehan RFL 48 items, BRFL/BRFL-A/RFL-OA variants, LRFL alpha .93] | badged: confirmed
+ins-reasons-for-suicide-attempts-questionnaire: written [WebSearch - Holden DeLisle RASQ 134 attempters, Hebrew RASQ-H validation] | badged: confirmed
+ins-rebellion-scale: written [WebSearch - no exact match, related Arabic Basra scout/intermediate scales] | badged: unverified
+ins-rebt-self-help-form: written [WebSearch - Ellis MacLaren clinical worksheet, no psychometric validation found] | badged: unverified
+ins-receptive-and-expressive-affect-processing: written [WebSearch - REAP no exact match, related blunted affect measures] | badged: unverified
+ins-receptive-one-word-picture-vocabulary-test: written [WebSearch - ROWPVT-5, Amster 1985 split-half .81-.93, publisher alpha .77-.98] | badged: confirmed
+ins-reciprocal-attachment-questionnaire: written [WebSearch - West Sheldon Reiffer 1987 Reciprocal Attachment Scale candidate] | badged: unverified
+ins-recognition-memory-test: written [WebSearch - Warrington RMT, Sweet 2000 reliability critique, 2024 malingering study] | badged: confirmed
+ins-record-keeping: written [WebSearch - CBT self-monitoring technique, accuracy concerns, no formal psychometrics] | badged: unverified
+ins-recovery-assessment-scale: written [WebSearch - Corrigan 1999 RAS 41 items, test-retest .88, Salzer Brusilovskiy 2015 review] | badged: confirmed
+ins-recovery-attitudes-questionnaire: written [WebSearch - RAQ-7, Japanese validation alpha .64, Massey thesis unsatisfactory reliability] | badged: confirmed
+ins-recovery-checklist: written [WebSearch - no exact match, related Arabic ASI-5/SEPRS instruments] | badged: unverified
+ins-recovery-knowledge-inventory: written [WebSearch - RKI 20 items 4 scales, Malay/Japanese versions, R-KAS replacement 2025] | badged: confirmed
+ins-recovery-self-assessment: written [WebSearch - RSA 30 items 5 subscales, Chinese CRSA-SU, Japanese 2024 marginal fit] | badged: confirmed
+ins-reduced-competence-and-achievement-subscale: written [WebSearch - MBI Personal Accomplishment subscale, reliability generalization meta-analysis weak] | badged: confirmed
+ins-reference-group-identity-dependence-scale: written [WebSearch - Wade Gelso 1998 RGIDS, four-factor structure, Levant McKelvey 2021 short form] | badged: confirmed
+ins-reflective-functioning-questionnaire-for-youth: written [WebSearch - RFQ-Y versions 46/23/RFQY-5/RFQY-13, Martin-Gagnon 2023] | badged: confirmed
+ins-reflective-functioning-scale: written [WebSearch - Fonagy 1998 RFS, AAI-based gold standard, Levy lab critique] | badged: confirmed
+ins-reflective-parenting-assessment: written [WebSearch - Ensink 2017 Squiggle Assessment, PRFQ-18 related self-report] | badged: confirmed
+ins-regulatory-disorders-checklist: written [WebSearch - DeGangi infant regulatory disorders, Baby-DIPS related reliability] | badged: confirmed
+ins-rehabilitation-evaluation: written [WebSearch - Baker Hall 1988 REHAB, Foreman Baker 1986 criterion validity] | badged: confirmed
+ins-reinforcing-event-menu: written [WebSearch - no exact match, related MacPhillamy Lewinsohn Pleasant Events Schedule] | badged: unverified
+ins-reiss-screen-for-maladaptive-behavior: written [WebSearch - RSMB Reiss 1987, Sturmey 1995, Dutch/Swedish versions] | badged: confirmed
+ins-reitan-aphasia-screening-test: written [WebSearch - RIAST Halstead-Reitan battery, Farsi version dissertation] | badged: unverified
+ins-relapse-analysis-schedule: written [WebSearch - no exact match, related TRQ/A-RSAQ relapse instruments] | badged: unverified
+ins-relational-and-item-specific-encoding-task: written [WebSearch - RISE Ragland 2012 CNTRaCS, 2015 fMRI validation] | badged: confirmed
+ins-relational-efficacy-and-social-harmony-efficacy-scale: written [WebSearch - no exact match, related Vignoles 2016 cross-cultural study] | badged: unverified
+ins-relationship-anecdote-paradigm: written [WebSearch - RAP Crits-Christoph Luborsky, CCRT scoring kappa .55-.70] | badged: confirmed
+ins-relationship-assessment-scale: written [WebSearch - Hendrick 1988 RAS 7 items, Russian alpha .84-.89] | badged: confirmed
+ins-relationship-attribution-measure: written [WebSearch - Fincham Bradbury 1992 RAM, Myanmar/Japanese/Croatian versions] | badged: confirmed

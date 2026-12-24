@@ -1,0 +1,63 @@
+LIST T0711 CLAIMED. Starting processing (0/50). Self-advanced from completed T0710 per coordinator instruction.
+thk-peer-hultberg: confirmed, Jungian analyst/Danish novelist.
+thk-peggy-kleinplatz: confirmed, sexology/optimal sexual experience, Ottawa.
+thk-peggy-kolodny: confirmed, art therapy/IFS/EMDR integration.
+thk-peggy-mcintosh: confirmed, white privilege "invisible knapsack".
+thk-penelope-hasking: confirmed, self-injury/self-compassion research, Curtin.
+LIST T0711 PROGRESS (5/50 processed through thk-penelope-hasking). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-pepper-schwartz: confirmed, sociologist/sexologist, American Couples.
+thk-per-mindus: UNVERIFIED - death date/detailed biography not confirmed, only capsulotomy research record.
+thk-per-vaglum: confirmed, Norwegian personality disorder research pioneer.
+thk-percy-w-bridgman: confirmed, physicist/operationalism, Nobel laureate.
+thk-perley-g-nutting: confirmed, optical physicist/color discrimination psychophysics.
+LIST T0711 PROGRESS (10/50 processed through thk-perley-g-nutting). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-pete-walker: confirmed, CPTSD author/therapist.
+thk-peter-bertrando: confirmed as Paolo Bertrando (manifest name variant), systemic family therapy, noted gap.
+thk-peter-blos: confirmed, second individuation process of adolescence.
+thk-peter-breggin: confirmed, psychiatric medication critic.
+thk-peter-brugger: confirmed, neuropsychology of magical ideation/paranormal belief.
+LIST T0711 PROGRESS (15/50 processed through thk-peter-brugger). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-buirski: confirmed, intersubjective systems theory, Denver.
+thk-peter-casement: confirmed as Patrick Casement (manifest name variant), On Learning from the Patient, noted gap/edge to thk-patrick-casement.
+thk-peter-chadwick: confirmed, peer-professional psychosis researcher.
+thk-peter-dayan: confirmed, computational neuroscience/dopamine reward prediction error.
+thk-peter-facione: confirmed, Delphi Report critical thinking.
+LIST T0711 PROGRESS (20/50 processed through thk-peter-facione). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-fraenkel: confirmed, couples therapy, Ackerman Institute.
+thk-peter-giovacchini: UNVERIFIED - dates/biography not confirmed, only theoretical/bibliographic record.
+thk-peter-gollwitzer: confirmed, implementation intentions, NYU.
+thk-peter-hawkins: confirmed, Seven-Eyed Model of Supervision, Bath Consultancy.
+thk-peter-honey: confirmed, Honey-Mumford Learning Styles.
+LIST T0711 PROGRESS (25/50 processed through thk-peter-honey). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-kramer: confirmed, Listening to Prozac, Brown University.
+thk-peter-lang: confirmed, psychophysiology of fear/emotion, University of Florida.
+thk-peter-laqueur: UNVERIFIED - dates/biography not confirmed, only multiple family therapy bibliographic record.
+thk-peter-lomas: confirmed, critical psychoanalyst, Doing Good?.
+thk-peter-ludlow: confirmed, philosopher, gaps note 2015 sexual harassment finding at Northwestern.
+LIST T0711 PROGRESS (30/50 processed through thk-peter-ludlow). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-m-lewinsohn: confirmed, behavioral theory of depression, Oregon.
+thk-peter-marler: confirmed, ethologist/birdsong neurobiology.
+thk-peter-marris: UNVERIFIED - dates/biography not confirmed, only Loss and Change bibliographic record.
+thk-peter-muntigl: confirmed, conversation analysis of psychotherapy, Simon Fraser.
+thk-peter-nathan: confirmed, clinical psychology/addiction research, Iowa.
+LIST T0711 PROGRESS (35/50 processed through thk-peter-nathan). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-philippson: confirmed, Gestalt therapy, Manchester Gestalt Centre.
+thk-peter-rudnytsky: confirmed, Ferenczi scholar, University of Florida.
+thk-peter-salovey: confirmed, emotional intelligence co-originator, Yale president.
+thk-peter-sedgwick: confirmed, PsychoPolitics, anti-psychiatry critic.
+thk-peter-senge: confirmed, The Fifth Discipline, learning organization.
+LIST T0711 PROGRESS (40/50 processed through thk-peter-senge). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-sifneos: confirmed, alexithymia/STAPP, Harvard.
+thk-peter-strawson: confirmed, descriptive metaphysics, Oxford.
+thk-peter-titelman: confirmed, Bowen family systems theory editor.
+thk-peter-tyrer: confirmed, ICD-11 personality disorder classification.
+thk-peter-wason: confirmed, confirmation bias/selection task.
+LIST T0711 PROGRESS (45/50 processed through thk-peter-wason). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-peter-zachar: confirmed, philosophy of psychiatric classification.
+thk-petra-netter: confirmed, personality psychopharmacology, Giessen.
+thk-petra-stoerig: confirmed, blindsight researcher, Dusseldorf.
+thk-philip-barker: confirmed, psychotherapeutic metaphors, Calgary.
+thk-philip-blumstein: UNVERIFIED - dates/biography not confirmed, only American Couples study record, edge to thk-pepper-schwartz.
+LIST T0711 PROGRESS (50/50 processed through thk-philip-blumstein).
+LIST T0711 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

@@ -1,0 +1,62 @@
+LIST T0721 CLAIMED. Starting processing (0/50). Self-advanced from completed T0720 per coordinator instruction.
+thk-suzanne-barnard: confirmed, Lacanian scholar, Reading Seminar XX co-editor.
+thk-suzanne-kobasa: confirmed, hardiness construct originator.
+thk-svenn-torgersen: confirmed, twin-study personality disorder researcher.
+thk-sydney-shoemaker: confirmed, personal identity philosopher.
+thk-sylvia-payne: confirmed, British Psychoanalytical Society president.
+LIST T0721 PROGRESS (5/50 processed through thk-sylvia-payne). Continuing per coordinator instruction.
+thk-sylvia-shellenberger: unverified, no confirmable biography located.
+thk-synesius: confirmed, Neoplatonist philosopher-bishop, On Dreams author.
+thk-t-wesley-mills: confirmed, Canadian comparative psychologist.
+thk-tamara-dembo: confirmed, field theory and rehabilitation psychology pioneer.
+thk-tamara-fischmann: confirmed, chronic depression researcher, IPU Berlin.
+LIST T0721 PROGRESS (10/50 processed through thk-tamara-fischmann). Continuing per coordinator instruction.
+thk-tania-singer: confirmed, social neuroscience empathy/compassion researcher.
+thk-tatiana-bachkirova: confirmed, coaching psychology professor, Oxford Brookes.
+thk-teodoro-ayllon: confirmed, token economy pioneer.
+thk-terence-t-gorski: confirmed, relapse prevention model founder.
+thk-terence-tracey: confirmed, counseling psychology editor, ASU.
+LIST T0721 PROGRESS (15/50 processed through thk-terence-tracey). Continuing per coordinator instruction.
+thk-teresa-lafromboise: confirmed, Native American youth suicide prevention researcher.
+thk-teri-quatman: confirmed, psychodynamic psychotherapy educator.
+thk-terrence-deacon: confirmed, The Symbolic Species author; gap on Incomplete Nature controversy, resolved.
+thk-terrie-moffitt: confirmed, developmental taxonomy of antisocial behavior originator.
+thk-terry-martin: confirmed, intuitive-instrumental grieving styles co-developer.
+LIST T0721 PROGRESS (20/50 processed through thk-terry-martin). Continuing per coordinator instruction.
+thk-terry-real: confirmed, Relational Life Therapy founder.
+thk-terry-robinson: confirmed, incentive-sensitization theory co-originator.
+thk-tertullian: confirmed, De Anima author, traducianism originator.
+thk-thaddeus-l-bolton: confirmed, Temple University psychology founding chairman.
+thk-thalia-wheatley: confirmed, social neuroscience researcher, Dartmouth.
+LIST T0721 PROGRESS (25/50 processed through thk-thalia-wheatley). Continuing per coordinator instruction.
+thk-thanh-lan-ngo: unverified, no confirmable biography located.
+thk-thelma-hunt: confirmed, GWU psychology chair, test construction innovator.
+thk-theo-bouman: confirmed, hypochondriasis/health anxiety researcher.
+thk-theo-herrmann: confirmed, German psycholinguist.
+thk-theodor-lipps: confirmed, Einfühlung/empathy theorist.
+LIST T0721 PROGRESS (30/50 processed through thk-theodor-lipps). Continuing per coordinator instruction.
+thk-theodor-ziehen: confirmed, German psychiatrist, affective psychosis terminology.
+thk-theodora-abel: confirmed, cross-cultural psychology pioneer.
+thk-theodore-blau: confirmed, APA president 1977-78; gap on contested tobacco-testimony allegation.
+thk-theodore-flournoy: confirmed, Swiss psychologist, mediumship researcher.
+thk-theodore-jacobs: confirmed, enactment concept originator.
+LIST T0721 PROGRESS (35/50 processed through thk-theodore-jacobs). Continuing per coordinator instruction.
+thk-theodore-newcomb: confirmed, Bennington College attitude change study.
+thk-theodore-sarbin: confirmed, role theory applied to hypnosis.
+thk-theodore-schneirla: confirmed, army ant comparative psychologist.
+thk-theodore-simon: confirmed, Binet-Simon scale co-developer.
+thk-theodule-armand-ribot: confirmed, Ribot's Law originator, French scientific psychology founder.
+LIST T0721 PROGRESS (40/50 processed through thk-theodule-armand-ribot). Continuing per coordinator instruction.
+thk-theresa-moyers: confirmed, motivational interviewing mechanisms researcher.
+thk-therese-benedek: confirmed, Hungarian-American psychoanalyst, parenthood developmental theory.
+thk-therese-rando: confirmed, complicated mourning clinical authority.
+thk-thibaut-meurisse: unverified, biographical details thin/single-sourced.
+thk-thomas-a-c-rennie: confirmed, first Cornell social psychiatry professor.
+LIST T0721 PROGRESS (45/50 processed through thk-thomas-a-c-rennie). Continuing per coordinator instruction.
+thk-thomas-a-widiger: confirmed, DSM-5 personality disorder work group co-chair.
+thk-thomas-brown: confirmed, Scottish associationist philosopher.
+thk-thomas-d-borkovec: confirmed, cognitive avoidance theory of worry originator.
+thk-thomas-elbert: confirmed, Narrative Exposure Therapy co-developer.
+thk-thomas-gordon: confirmed, Parent Effectiveness Training creator.
+LIST T0721 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

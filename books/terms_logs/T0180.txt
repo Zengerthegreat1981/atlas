@@ -1,0 +1,50 @@
+ins-system-for-analyzing-verbal-interaction: written [WebSearch - FIAS Flanders 1968, no direct reliability study found] | badged: unverified
+ins-system-for-observing-family-therapy-alliances: written [WebSearch - SOFTA Friedlander 2006 n=120] | badged: confirmed
+ins-system-of-interactive-guidance-and-information: written [WebSearch - SIGI ETS, no exact coefficients] | badged: unverified
+ins-system-of-multicultural-pluralistic-assessment: written [WebSearch - SOMPA Mercer Lewis 1978, discontinued 2003] | badged: unverified
+ins-systematic-screening-for-behavior-disorders: written [WebSearch - SSBD Walker Severson 1990 n=40] | badged: confirmed
+ins-systematic-treatment-selection-clinician-rating-form: written [WebSearch - STS-CRF Fisher Beutler Williams 1999] | badged: confirmed
+ins-systemic-therapy-inventory-of-change: written [WebSearch - STIC Pinsof 2009, IPS subscale contested] | badged: confirmed
+ins-systems-neuroscience-of-psychosis-synopsis: written [WebSearch - SyNoPsis Bern group, research framework not fixed instrument] | badged: unverified
+ins-szondi-test: written [WebSearch - Szondi, disputed/discredited per 2006 Delphi poll] | badged: unverified
+ins-t-maze: written [WebSearch - Tolman Nyswander 1927, Tryon 1930] | badged: confirmed
+ins-tactile-form-recognition-test: written [WebSearch - TFR Wolfson Reitan n=50/50] | badged: confirmed
+ins-tactual-performance-test: written [WebSearch - TPT Halstead-Reitan, 1982 thesis n=200] | badged: confirmed
+ins-taif-hospital-anxiety-scale: written [WebSearch - no exact match, related Arabic HADS] | badged: unverified
+ins-taif-hospital-depression-scale: written [WebSearch - no exact match, related Taif Arabic BDI, typo fixed] | badged: unverified
+ins-tail-suspension-test: written [WebSearch - TST animal depression model] | badged: confirmed
+ins-tailored-adaptive-personality-assessment-system: written [WebSearch - TAPAS Army n=151625] | badged: confirmed
+ins-taking-inventory-exercise: written [WebSearch - no exact match, Zettle ACT for Depression] | badged: unverified
+ins-talkabout-assessment: written [WebSearch - TASS Kelly Pearson 2024, explicitly untested] | badged: unverified
+ins-tampa-scale-of-kinesiophobia: written [WebSearch - TSK 2023 review 41 studies] | badged: confirmed
+ins-tapping-test: written [WebSearch - Finger Tapping Test Halstead-Reitan, digital adaptations] | badged: confirmed
+ins-target-complaints: written [WebSearch - TC Battle 1966, no reliability data found] | badged: unverified
+ins-task-of-emotional-development: written [WebSearch - no exact match, related EDS/SED-S/SERT] | badged: unverified
+ins-taxonomy-of-deliberate-practice-activities-in-psychotherapy: written [WebSearch - APA field guide, no psychometric testing of taxonomy itself] | badged: unverified
+ins-taxonomy-of-helpful-impacts: written [WebSearch - Elliott 1985 n=24 interviews] | badged: unverified
+ins-taylor-johnson-temperament-analysis: written [WebSearch - T-JTA publisher manual figures] | badged: confirmed
+ins-taylor-manifest-anxiety-scale: written [WebSearch - TMAS Taylor 1953, typo fixed] | badged: confirmed
+ins-teacher-irrational-belief-scale: written [WebSearch - TIBS Bernard, Greek n=835] | badged: confirmed
+ins-teacher-locus-of-control-scale: written [WebSearch - TLC Rose Medway 1981, no Arabic validation found] | badged: confirmed
+ins-teacher-observations-of-classroom-adaptation-revised: written [WebSearch - TOCA-R Brazilian/Chilean validations] | badged: confirmed
+ins-teacher-s-report-form: written [WebSearch - TRF Achenbach, NCTSN summary] | badged: confirmed
+ins-teacher-temperament-questionnaire: written [WebSearch - TTQ Velicer Baker 1982 n=116] | badged: confirmed
+ins-teaching-pyramid-observation-tool: written [WebSearch - TPOT publisher data, n=50 pilot] | badged: confirmed
+ins-team-role-self-perception-inventory: written [WebSearch - Belbin TRSPI, mixed reliability evidence] | badged: confirmed
+ins-teenager-experiences-of-racial-socialization: written [WebSearch - TERS Stevenson 2002] | badged: confirmed
+ins-tell-me-a-story-test: written [WebSearch - TEMAS Costantino 1988, n=642 norm] | badged: confirmed
+ins-tellegen-absorption-scale: written [WebSearch - TAS Tellegen Atkinson 1974] | badged: confirmed
+ins-temperament-and-emotion-questionnaire: written [WebSearch - no exact match, related EATQ-R/ECBQ] | badged: unverified
+ins-temperament-and-values-inventory: written [WebSearch - no exact match, related TCI Cloninger] | badged: unverified
+ins-temperament-assessment-battery-for-children: written [WebSearch - no exact match, related Lab-TAB] | badged: unverified
+ins-temperament-evaluation-of-memphis-pisa-paris-and-san-diego: written [WebSearch - TEMPS-A multiple adaptations, typo fixed] | badged: confirmed
+ins-temporal-distancing-questionnaire: written [WebSearch - Bruehlman-Senecal 2016] | badged: confirmed
+ins-temporal-satisfaction-with-life-scale: written [WebSearch - TSWLS Pavot Diener Suh 1998] | badged: confirmed
+ins-temporal-traits-inventory: written [WebSearch - no exact match, related ZTPI] | badged: unverified
+ins-temptation-and-restraint-inventory: written [WebSearch - TRI Collins Lapp 1992, MacKillop 2006 n=480/231] | badged: confirmed
+ins-temptations-to-gamble-scale: written [WebSearch - TGQ Holub Hodgins 2005 n=101] | badged: confirmed
+ins-ten-item-personality-inventory: written [WebSearch - TIPI Gosling 2003, 2023 review 29 studies] | badged: confirmed
+ins-tender-mindedness: written [WebSearch - NEO PI-R facet, n=34108 McCrae] | badged: confirmed
+ins-tennessee-self-concept-scale: written [WebSearch - TSCS, disputed factor structure] | badged: confirmed
+ins-tension-and-relaxation-monitoring-scale: written [WebSearch - no exact match, related RSQ] | badged: unverified
+ins-terman-group-test-of-mental-ability: written [WebSearch - 1920s Terman test, no coefficients found] | badged: unverified

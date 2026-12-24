@@ -1,0 +1,50 @@
+ins-letter-span-test: written [WebSearch - no direct match found] | badged: unverified
+ins-level-of-community-support-systems-scale: written [WebSearch - 1996 Psychiatric Services validation study] | badged: confirmed
+ins-level-of-differentiation-of-self-scale: written [WebSearch - Haber 1984, no direct coefficients found] | badged: unverified
+ins-level-of-expressed-emotion-scale: written [WebSearch - Hong Kong Chinese version, Cole Kazarian 1988] | badged: confirmed
+ins-level-of-personality-functioning-questionnaire-12-18-lopf-q-12-18: written [WebSearch - 2023 Assessment study, Turkish/Lithuanian adaptations] | badged: confirmed
+ins-level-of-personality-functioning-scale-brief-form-lpfs-bf: written [WebSearch - chronic pain study, Norwegian/Italian/Brazilian adaptations] | badged: confirmed
+ins-level-of-personality-functioning-scale-lpfs: written [WebSearch - SCID-5-AMPD-I interrater study, 2025 German clinician survey] | badged: confirmed
+ins-level-of-personality-functioning-scale-questionnaire-based-implicit-association-test-lpfs-qiat: written [WebSearch - Natoli et al 2024, no specific coefficients found] | badged: confirmed
+ins-level-of-personality-functioning-scale-self-report-lpfs-sr: written [WebSearch - Hopwood Good Morey 2018, Portuguese/Czech adaptations] | badged: confirmed
+ins-level-of-positive-affect: written [WebSearch - no validated scale found, IFS-EMDR context] | badged: unverified
+ins-level-of-service-inventory: written [WebSearch - Vose Smith Cullen 2013, Lowenkamp inter-rater study] | badged: confirmed
+ins-level-of-supervision-inventory: written [WebSearch - Andrews 1982, original LSI, cross-linked to LSI-R] | badged: confirmed
+ins-level-of-urge-to-protect: written [WebSearch - single blog post source, informal clinical rating] | badged: unverified
+ins-levels-of-emotional-awareness-scale: written [WebSearch - Lane Schwartz 1990, Japanese LEAS-J adaptation] | badged: confirmed
+ins-levels-of-engagement-scales: written [WebSearch - Paivio et al 2001, University of Windsor dissertation] | badged: unverified
+ins-levels-of-recovery-from-psychotic-disorders-chart: written [WebSearch - no psychometric data found for this chart] | badged: unverified
+ins-levenes-test: written [WebSearch - statistical test, not psychometric instrument] | badged: unverified
+ins-levenson-self-report-psychopathy-scale-lsrp: written [WebSearch - two vs three factor debate, PCL-R correlation .30-.35] | badged: confirmed
+ins-lewis-obstetric-complications-scale: written [WebSearch - Lewis Murray 1987, retrospective methodological concerns] | badged: confirmed
+ins-leyton-obsessional-inventory: written [WebSearch - Cooper 1970, child version inconsistent evidence] | badged: confirmed
+ins-lgb-knowledge-and-attitudes-scale-for-heterosexuals: written [WebSearch - Worthington Dillon Becker-Schutte 2005] | badged: confirmed
+ins-lgbt-people-of-color-microaggressions-scale: written [WebSearch - Balsam et al 2011, Zelaya 2022, brief version] | badged: confirmed
+ins-lie-scale: written [WebSearch - generic term, MMPI/EPQ Lie scales, parent inventory unspecified] | badged: unverified
+ins-liebert-morris-emotionality-and-worry-scales: written [WebSearch - Liebert Morris 1967, no direct coefficients found] | badged: unverified
+ins-liebowitz-anxiety-scale-for-children-and-adolescents: written [WebSearch - Masia-Warner 2003, Storch 2006 factor structure] | badged: confirmed
+ins-liebowitz-disability-self-rating-scale: written [WebSearch - single small study N=32, typo fixed] | badged: confirmed
+ins-life-assessment-questionnaire: written [WebSearch - Tearnan Ross 2012, chronic pain malingering] | badged: confirmed
+ins-life-chart-method-tm: written [WebSearch - Stanley Foundation Bipolar Network validation] | badged: confirmed
+ins-life-chart-schedule: written [WebSearch - 27-admission interrater study, schizophrenia course] | badged: confirmed
+ins-life-events-and-coping-inventory: written [WebSearch - Dise-Lewis 1988, no specific coefficients found] | badged: unverified
+ins-life-events-and-difficulties-schedule-leds: written [WebSearch - Brown Harris, CLEAR validation study] | badged: confirmed
+ins-life-events-checklist: written [WebSearch - Gray et al 2004, VA LEC-5 psychometrics not yet available] | badged: confirmed
+ins-life-events-rating-scale: written [WebSearch - Holmes Rahe 1967 SRRS, Gerst et al 1978] | badged: confirmed
+ins-life-experiences-survey: written [WebSearch - Sarason Johnson Siegel 1978, no direct coefficients found] | badged: unverified
+ins-life-functioning-questionnaire: written [WebSearch - Altshuler Mintz Leight, N=87 mood disorder validation] | badged: confirmed
+ins-life-o-gram: written [WebSearch - no exact match found, closest is Career-O-Gram] | badged: unverified
+ins-life-orientation-test: written [WebSearch - Scheier Carver 1985, LOT-R 1994, multi-country Rasch study] | badged: confirmed
+ins-life-regard-index: written [WebSearch - Debats 1990, Chamberlain Zika 1988 structural critique] | badged: confirmed
+ins-life-review-and-experience-form: written [WebSearch - 1974 qualitative tool, no quantitative data available] | badged: unverified
+ins-life-satisfaction-index-a: written [WebSearch - Neugarten Havighurst Tobin 1961, Hoyt Creech 1983 critique] | badged: confirmed
+ins-life-satisfaction-index-for-the-third-age: written [WebSearch - successor to LSIA, higher reliability .90-.93] | badged: confirmed
+ins-life-script-interview: written [WebSearch - no exact match, related AAI/CRI instruments] | badged: unverified
+ins-life-skills-profile: written [WebSearch - Rosen Hadzi-Pavlovic Parker 1989/1991] | badged: confirmed
+ins-life-story-interview: written [WebSearch - McAdams narrative identity, no specific coefficients found] | badged: unverified
+ins-life-stress-exposure-questionnaire: written [WebSearch - no exact match, likely original to Arabic source book] | badged: unverified
+ins-life-stress-signs-and-symptoms-scale: written [WebSearch - no exact match, likely original to Arabic source book] | badged: unverified
+ins-life-stress-test: written [WebSearch - no exact match, likely original to Arabic source book] | badged: unverified
+ins-life-stressor-checklist-revised: written [WebSearch - Korean adaptation study, VA methodological review] | badged: confirmed
+ins-life-stressors-and-social-resources-inventory: written [WebSearch - Moos Fenn Billings 1988, publisher reliability figures] | badged: confirmed
+ins-life-style-index: written [WebSearch - Plutchik Kellerman Conte 1979, Greek adaptation] | badged: confirmed

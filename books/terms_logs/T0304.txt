@@ -1,0 +1,50 @@
+tec-uncertainty-experiments: done - confirmed, Robichaud Worry Workbook
+tec-uncertainty-inoculation: done - unverified, named technique not located
+tec-unconventional-therapy: done - unverified, APA entry not located
+tec-unconditional-acceptance-delayed-confrontation: done - unverified, Arabic source not examined
+tec-understanding-the-car-metaphor: done - unverified, specific metaphor not located
+tec-unified-detachment: done - confirmed, IBCT Christensen Jacobson
+tec-unicorn-method: done - unverified, named technique not located
+tec-underweight-and-undereating-module: done - confirmed, CBT-E adolescents
+tec-unified-therapy: done - confirmed, Allen integrative model
+tec-unified-therapy-for-borderline-personality-disorder: done - confirmed
+tec-unilateral-family-therapy: done - confirmed, Thomas model alcohol abuse
+tec-unilateral-couple-counseling: done - unverified, inferred from unilateral family therapy
+tec-unobtrusive-analyst: done - unverified, Grossmark term used as proxy
+tec-unsaturated-interpretations: done - confirmed, Busch/Ferro
+tec-vagus-nerve-stimulation-vns: done - confirmed, FDA 2005 TRD
+tec-valbenazine: done - confirmed, Ingrezza VMAT2 inhibitor
+tec-valerian: done - confirmed, herbal sleep aid
+tec-valerian-root: done - confirmed, herbal sleep aid
+tec-valproate: done - confirmed
+tec-valproic-acid: done - confirmed
+tec-vardenafil: done - confirmed, PDE5 inhibitor depression ED
+tec-validation-dbt: done - confirmed, Linehan six levels
+tec-validation-strategies-dbt: done - confirmed, Linehan six levels
+tec-validation-strategy-in-dialectical-behavior-therapy: done - confirmed, Linehan six levels
+tec-upward-arrow-technique: done - unverified, inferred from downward arrow
+tec-urine-alarm-training: done - confirmed, enuresis alarm therapy
+tec-utilization-approach: done - confirmed, Erickson
+tec-utilization-approach-to-hypnosis: done - confirmed, Erickson
+tec-utilization-strategy: done - unverified, Gilligan specific content not located
+tec-vacuum-aided-erections-ocr286: done - confirmed, VCD for ED
+tec-vakt-method: done - confirmed, Fernald multisensory reading
+tec-uniting-couples-in-the-treatment-of-anxiety-disorders: done - confirmed, spouse-aided therapy
+tec-values-cards: done - confirmed, Harris Happiness Trap card sort
+tec-values-compass: done - unverified, Sandoz DuFrene specific exercise not located
+tec-values-in-the-trash-exercise: done - unverified, named exercise not located
+tec-value-parade-exercise: done - unverified, specific content not located
+tec-value-congruent-disclosure: done - confirmed, Stitt ACT gender identity
+tec-value-congruent-expression: done - confirmed, Stitt ACT gender identity
+tec-values-over-perfection: done - confirmed, Johnson self-compassion workbook
+tec-values-pie-chart: done - unverified, inferred from Bull's Eye exercise
+tec-use-of-silence: done - confirmed, general counseling skills
+tec-use-of-silence-in-counselling: done - confirmed, IGNOU course material general content
+tec-underlying-themes-in-automatic-thoughts: done - unverified, CBT core belief theory
+tec-unfreezing-traits: done - unverified, systemic therapy inferred
+tec-unmasking: done - unverified, mask/authentic-self concept
+tec-unsent-letter-exercise: done - confirmed, expressive writing/anger management
+tec-use-of-humor-rebt: BLOCKED - Write tool denied by auto-mode classifier; researched: Albert Ellis REBT uses humor to expose irrational/catastrophizing beliefs, exaggeration technique, rational humorous songs, caution re: rapport first; needs manual retry later
+tec-use-of-imagery-to-elicit-automatic-thoughts: BLOCKED - Write tool denied by auto-mode classifier; researched: guided imagery reactivates vivid sensory recall of a situation to surface automatic thoughts not accessible via verbal recall alone, used retrospectively and prospectively; needs manual retry later
+tec-value-box: done - unverified, inferred counseling values-clarification
+tec-using-symptoms: done - unverified, structural family therapy

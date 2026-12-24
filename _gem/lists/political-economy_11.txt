@@ -1,0 +1,7 @@
+content/en/works/wrk-the-calculus-of-consent-buchanan-tullock.md
+content/en/works/wrk-the-general-theory-of-employment-interest-and-money.md
+content/en/works/wrk-the-oil-curse-ross.md
+content/en/works/wrk-the-rentier-state-beblawi-luciani.md
+content/en/works/wrk-the-theory-of-economic-development-schumpeter.md
+content/en/works/wrk-the-use-of-knowledge-in-society-hayek.md
+content/en/works/wrk-the-wealth-of-nations-smith.md

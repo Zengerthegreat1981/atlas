@@ -1,0 +1,14 @@
+content/en/schools/sch-international-political-economy.md
+content/en/schools/sch-islamic-banking-and-finance.md
+content/en/schools/sch-keynesian-economics.md
+content/en/schools/sch-latin-american-structuralism-cepal.md
+content/en/schools/sch-marginal-revolution.md
+content/en/schools/sch-marshallian-neoclassical-economics.md
+content/en/schools/sch-marx-critique-of-political-economy.md
+content/en/schools/sch-mercantilism-and-cameralism.md
+content/en/schools/sch-modern-islamic-economics.md
+content/en/schools/sch-monetarism-chicago-school.md
+content/en/schools/sch-monetary-economics-tradition.md
+content/en/schools/sch-neoclassical-keynesian-synthesis.md
+content/en/schools/sch-new-institutional-economics.md
+content/en/schools/sch-paretian-welfare-economics.md

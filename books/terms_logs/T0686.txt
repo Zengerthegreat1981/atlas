@@ -1,0 +1,60 @@
+thk-georges-politzer: confirmed, concrete psychology 1928, Marxist philosopher.
+thk-georgii-chelpanov: confirmed, Moscow Institute Psychology founder, 1911.
+thk-gerald-caplan: confirmed, mental health consultation originator, crisis theory.
+thk-gerald-corey: confirmed, Theory Practice Group Counseling textbook author.
+thk-gerald-davison: confirmed, Clinical Behavior Therapy, conversion therapy reversal.
+LIST T0686 PROGRESS (5/50 processed through thk-gerald-davison). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gerald-edelman: confirmed, Nobel 1972, neural Darwinism, consciousness theory.
+thk-gerald-g-jampolsky: confirmed, Love Is Letting Go of Fear, Attitudinal Healing.
+thk-gerald-m-siegel: confirmed, speech pathology, developmental language disorders.
+thk-gerald-oster: confirmed, Using Drawings in Clinical Practice, art therapy.
+thk-gerald-r-weeks: confirmed, Paradoxical Psychotherapy 1982, sex therapy founder.
+LIST T0686 PROGRESS (10/50 processed through thk-gerald-r-weeks). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gerald-young: confirmed, malingering model, Psychological Injury and Law editor.
+thk-gerard-egan: confirmed, Skilled Helper model, Loyola Chicago.
+thk-gerard-haddad: confirmed, Le jour ou Lacan m'a adopte, analysis with Lacan.
+thk-gerhard-bosch: confirmed, early Asperger diagnosis 1950s, autism researcher.
+thk-gerhard-fichtner: confirmed, Freud-Binswanger correspondence editor.
+LIST T0686 PROGRESS (15/50 processed through thk-gerhard-fichtner). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-germain-lietaer: confirmed, person-centered researcher, KU Leuven, Rogers postdoc.
+thk-germaine-guex: confirmed, abandonment neurosis 1950, Swiss psychoanalyst.
+thk-german-berrios: confirmed, History of Mental Symptoms 1996, Cambridge.
+thk-gerry-lane: unverified, co-author Cybernetics of Prejudices 1994.
+thk-ghislaine-boulanger: confirmed, Wounded by Reality, adult onset trauma.
+LIST T0686 PROGRESS (20/50 processed through thk-ghislaine-boulanger). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-giacomo-rizzolatti: confirmed, mirror neurons discovery, Parma.
+thk-gian-vittorio-caprara: confirmed, Big Five Questionnaire, self-efficacy with Bandura.
+thk-giancarlo-dimaggio: confirmed, Metacognitive Interpersonal Therapy, Rome.
+thk-gianni-francesetti: confirmed, psychopathological field, Gestalt therapy Turin.
+thk-gianpiero-petriglieri: confirmed, portable self, INSEAD leadership identity.
+LIST T0686 PROGRESS (25/50 processed through thk-gianpiero-petriglieri). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gilbert-durand: confirmed, anthropological structures of imaginary 1960.
+thk-gilbert-v-hamilton: confirmed, A Research in Marriage 1929, sex survey.
+thk-gilbert-wrenn: confirmed, Division Counseling Psychology president 1949.
+thk-gillie-bolton: confirmed, reflective practice writing, therapeutic writing.
+thk-giovanni-enrico-morselli: unverified, name conflation with Enrico Morselli disputed.
+LIST T0686 PROGRESS (30/50 processed through thk-giovanni-enrico-morselli). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-giovanni-fava: confirmed, Well-Being Therapy originator, clinimetrics.
+thk-giovanni-salonia: confirmed, Istituto di Gestalt co-founder 1979.
+thk-gisela-konopka: confirmed, mother of social group work, Minnesota.
+thk-glen-o-gabbard: confirmed, boundary violations psychoanalysis, IJP editor.
+thk-glenn-walters: confirmed, lifestyle theory of crime, PICTS.
+LIST T0686 PROGRESS (35/50 processed through thk-glenn-walters). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-godfrey-barrett-lennard: confirmed, Barrett-Lennard Relationship Inventory, empathy cycle.
+thk-godfrey-hounsfield: confirmed, CT scanner inventor, Nobel 1979.
+thk-godfrey-thomson: confirmed, sampling theory of intelligence vs Spearman.
+thk-golan-shahar: confirmed, Erosion self-criticism psychopathology, Ben-Gurion.
+thk-goran-hogberg: confirmed, memory reconsolidation affective psychotherapy 2011.
+LIST T0686 PROGRESS (40/50 processed through thk-goran-hogberg). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gordon-bower: confirmed, Human Associative Memory 1973, Stanford.
+thk-gordon-claridge: confirmed, schizotypy concept, Oxford abnormal psychology.
+thk-gordon-flett: confirmed, Multidimensional Perfectionism Scale, York.
+thk-gordon-l-paul: confirmed, systematic desensitization outcome studies, Illinois.
+thk-gordon-wheeler: confirmed, field-based theory of shame, Gestalt.
+LIST T0686 PROGRESS (45/50 processed through thk-gordon-wheeler). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-gotthilf-heinrich-von-schubert: confirmed, Symbolik des Traumes 1814, Romantic dreams.
+thk-gottlieb-frege: confirmed, sense-reference distinction, founder modern logic.
+thk-grace-baruch: confirmed, psychology of women, Competent Woman 1978.
+thk-grace-coyle: confirmed, group work pioneer, Western Reserve 1923.
+thk-graham-alexander: confirmed, GROW coaching model originator.
+LIST T0686 COMPLETE (50/50 slugs processed): thk-georges-politzer through thk-graham-alexander, all written this session, zero Write-tool classifier blocks on thinker content files.

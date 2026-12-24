@@ -1,0 +1,50 @@
+ins-problem-appraisal-scales: written [WebSearch - no exact match; related PSI, Cognitive Appraisal Scale, Brief COPE] | badged: unverified
+ins-problem-box: written [WebSearch - no exact match; possible Thorndike puzzle box connection] | badged: unverified
+ins-problem-gambling-severity-index: written [WebSearch - Ferris Wynne 2001 PGSI 9 items, alpha .84, category validity issues] | badged: confirmed
+ins-problem-setting-checklist: written [WebSearch - no exact match; related Brief Problem Checklist, Children's Problems Checklist] | badged: unverified
+ins-problem-severity-summary: written [WebSearch - PSS 13 items, Washington State mental health systems, compendium] | badged: confirmed
+ins-problem-solving-ability-scale: written [WebSearch AR - no single clear match; multiple distinct Arabic instruments with this name] | badged: unverified
+ins-problem-solving-inventory: written [WebSearch - Heppner Petersen 1982 PSI 35 items, cross-cultural validation] | badged: confirmed
+ins-problematic-internet-use-scale: written [WebSearch - Caplan GPIUS2, German/Japanese/Polish validation] | badged: confirmed
+ins-problematic-online-gaming-questionnaire: written [WebSearch - Demetrovics 2012 POGQ 18 items, six-factor structure] | badged: confirmed
+ins-problematic-pornography-use-scale: written [WebSearch - Bothe et al PPCS, International Sex Survey 26 languages] | badged: confirmed
+ins-procaine-challenge: written [WebSearch - pharmacological limbic probe, PET/SPECT studies] | badged: confirmed
+ins-processing-speed-index: written [WebSearch - WAIS-IV/WISC-IV PSI, GAI rationale] | badged: confirmed
+ins-prodromal-questionnaire: written [WebSearch - Loewy PQ-16, Ising 2012 validation, Italian 2024 study] | badged: confirmed
+ins-professional-quality-of-life-scale: written [WebSearch - Stamm ProQOL, Rasch analysis, ProQOL-21] | badged: confirmed
+ins-profile-of-chronic-pain-extended-assessment: written [WebSearch - PCP:EA 86 items, related PCP:S COSMIN review] | badged: confirmed
+ins-profile-of-female-sexual-functions: written [WebSearch - Rust PFSF 7 domains, B-PFSF brief version] | badged: confirmed
+ins-profile-of-functional-impairment-in-communication: written [WebSearch - Linscott Knight Godfrey 1996 PFIC, pediatric study] | badged: confirmed
+ins-profile-of-mood-states: written [WebSearch - McNair Lorr Droppleman 1971 POMS, POMS 2, 16-item short form] | badged: confirmed
+ins-profile-of-nonverbal-sensitivity: written [WebSearch - Rosenthal 1979 PONS, MiniPONS, Spanish adaptation] | badged: confirmed
+ins-profile-tests: written [general category dictionary term, related to POMS] | badged: unverified
+ins-prognosis-and-treatment-progress-rating-scale-for-dissociative-disorders: written [WebSearch - no exact match; related PITQ, DTMI] | badged: unverified
+ins-programme-for-international-student-assessment: written [WebSearch - OECD PISA technical reports, anchor items] | badged: confirmed
+ins-progress-evaluation-scales: written [WebSearch - Ihilevich et al 1981 PES seven domains] | badged: confirmed
+ins-progress-in-treatment-questionnaire: written [WebSearch - Brand Classen Lanius PITQ, Schielke 2017 validation] | badged: confirmed
+ins-projection-tests: written [general category dictionary term, related to Projective Test] | badged: unverified
+ins-projective-test: written [general category encyclopedia term, related to Rorschach/TAT] | badged: unverified
+ins-projective-tests: written [Arabic general category term, related to Projective Test/Projection Tests] | badged: unverified
+ins-protective-factor-index: written [WebSearch - Bass Lee Wells Carey Lee PFI 13 items, early factor-structure validity] | badged: unverified
+ins-proverb-test: written [WebSearch - identified as Gorham Proverbs Test 1956, Benjamin theory, Felsenheimer 2024 meta-analysis] | badged: confirmed
+ins-proverbs-matching-test: written [WebSearch - no exact confirmed match; possible Stankov confidence measure or separate personality inventory] | badged: unverified
+ins-psychache-scale: written [WebSearch - Holden 2001, correlations with suicide ideation/attempts, PAS10 revision] | badged: confirmed
+ins-psycheval-personality-questionnaire: written [WebSearch - Cattell PEPQ, lineage from CAQ/16PF] | badged: confirmed
+ins-psychiatric-and-personal-history-schedule: written [WebSearch - no exact match; related Psychiatric Status Schedule] | badged: unverified
+ins-psychiatric-assessment-schedule-for-adults-with-developmental-disabilities: written [WebSearch - Moss PAS-ADD, ICD-10 Kappa 0.65, Mini PAS-ADD 81%] | badged: confirmed
+ins-psychiatric-diagnostic-interview: written [WebSearch - Othmer PDI vs DIS comparison, 86 inpatients] | badged: confirmed
+ins-psychiatric-diagnostic-screening-questionnaire: written [WebSearch - Zimmerman Mattia PDSQ 1999, alpha .82, Korean K-PDSQ recalibration] | badged: confirmed
+ins-psychiatric-discomfort-scale: written [WebSearch - 1999 Psychiatric Services, 35 items, inpatient day 3 change] | badged: confirmed
+ins-psychiatric-epidemiology-research-interview-life-events-scale: written [WebSearch - Dohrenwend 1978 PERI, intracategory variability] | badged: confirmed
+ins-psychiatric-examination-form: written [Arabic general category term for intake forms] | badged: unverified
+ins-psychiatric-rehabilitation-beliefs-goals-and-practices-scale: written [WebSearch - PRBGPS/PBGP staff beliefs scale, 2003 training sensitivity study] | badged: confirmed
+ins-psychiatric-research-interview-for-substance-and-mental-disorders: written [WebSearch - Hasin PRISM, PRISM-IV, PRISM-5 reliability studies] | badged: confirmed
+ins-psychiatric-status-schedule: written [WebSearch - Spitzer Endicott PSS 1970, patient vs general population reliability] | badged: confirmed
+ins-psycho-social-well-being-scale: written [WebSearch - O'Hare 2002 PSWS, 12 domains, AUDIT concurrent validity] | badged: confirmed
+ins-psychodiagnostic-chart: written [WebSearch - Gordon Bornstein PDC-2, 2024 BPD convergent validity study] | badged: confirmed
+ins-psychodynamic-diagnostic-manual-pdm: written [WebSearch - PDM-2/PDM-3 Lingiardi McWilliams, training requirement limitation] | badged: confirmed
+ins-psychodynamic-intervention-rating-scale: written [WebSearch - Palmieri Kleinbub 2025 systematic review of PIRS coding system] | badged: confirmed
+ins-psychogalvanic-reflex: written [WebSearch - Tarchanoff 1890, Veraguth, Jung Peterson 1907 Brain article] | badged: confirmed
+ins-psychogalvanometer: written [WebSearch - Jung Burgholzli word association, Peterson 1907 Brain, Wertheimer Klein 1904] | badged: confirmed
+ins-psychograph: written [general dictionary term, related to psychogram/psychography/profile] | badged: unverified
+ins-psychological-acculturation-scale: written [WebSearch - Tropp Erkut Garcia Coll 1999 PAS, alpha .90, Puerto Rican sample] | badged: confirmed

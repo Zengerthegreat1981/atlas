@@ -1,0 +1,50 @@
+ins-solution-focused-measure-occupational-function: written [WebSearch - no exact match, closest COPM] | badged: unverified
+ins-solution-identification-form: written [WebSearch - no exact match found] | badged: unverified
+ins-solution-identification-scale: written [WebSearch - Murphy book appendix, no coefficients] | badged: unverified
+ins-soma-assessment-interview: written [WebSearch - no exact match, closest H-YBOCS-M] | badged: unverified
+ins-somatoform-disorders-schedule: written [WebSearch - WHO SDS Janca 1995, n=180] | badged: confirmed
+ins-somatoform-dissociation-questionnaire-20: written [WebSearch - SDQ-20 Nijenhuis 1996] | badged: confirmed
+ins-somatomorphic-matrix: written [WebSearch - Cafri 2004, NSM-M, SM-F] | badged: confirmed
+ins-somatosensory-amplification-scale: written [WebSearch - SSAS Barsky 1990] | badged: confirmed
+ins-sone-scale: written [WebSearch - Stevens 1936 psychophysics] | badged: confirmed
+ins-sorting-paired-features-task: written [WebSearch - SPF Bar-Anan Nosek Vianello 2009] | badged: confirmed
+ins-sources-of-meaning-profile: written [WebSearch - SOMP-R Reker 1996, closest SoMe] | badged: unverified
+ins-south-african-personality-inventory: written [WebSearch - SAPI n=510] | badged: confirmed
+ins-spadafore-adhd-rating-scale: written [WebSearch - no exact match found] | badged: unverified
+ins-span-of-apprehension-test: written [WebSearch - SoA schizophrenia vulnerability marker] | badged: confirmed
+ins-span-self-report: written [WebSearch - SPAN Meltzer-Brody 1999] | badged: confirmed
+ins-spann-fischer-codependency-scale: written [WebSearch - SF-CDS Fischer Spann Crawford 1991] | badged: confirmed
+ins-spatial-construction-test: written [WebSearch - Arabic, no exact match found] | badged: unverified
+ins-spatial-span-test: written [WebSearch - CANTAB SSP bipolar 2009] | badged: unverified
+ins-special-hospitals-assessment-personality-socialization: written [WebSearch - SHAPS Blackburn unpublished] | badged: unverified
+ins-specific-affect-coding-system: written [WebSearch - SPAFF Gottman Krokoff 1989] | badged: confirmed
+ins-specific-levels-of-functioning-scale: written [WebSearch - SLOF Mucci 2014 n=895] | badged: confirmed
+ins-spect-scan: written [WebSearch - SPECT psychiatric diagnosis skepticism] | badged: unverified
+ins-speech-sounds-perception-test: written [WebSearch - Halstead-Reitan battery] | badged: confirmed
+ins-speed-test: written [WebSearch - Gulliksen 1950 psychometric concept] | badged: confirmed
+ins-speeded-test: written [WebSearch - Nunnally Bernstein, Gulliksen Cronbach Warrington] | badged: confirmed
+ins-spheres-of-control-scale: written [WebSearch - SOC Paulhus 1983] | badged: confirmed
+ins-spider-questionnaire: written [WebSearch - SPQ 31-item spider phobia] | badged: confirmed
+ins-spider-s-web-test: written [WebSearch - no exact match found] | badged: unverified
+ins-spielberger-state-anxiety-inventory: written [WebSearch - STAI-S state scale] | badged: confirmed
+ins-spielberger-state-trait-anxiety-inventory-trait-anxiety-stai-t: written [WebSearch - STAI-T trait scale] | badged: confirmed
+ins-spiritual-acceptance-scale: written [WebSearch - no exact match, closest SAIL] | badged: unverified
+ins-spiritual-history-scale: written [WebSearch - SHS-4 Hays 2001] | badged: confirmed
+ins-spiritual-intelligence-scale: written [WebSearch - Arabic Arnout Arabization n=70] | badged: confirmed
+ins-spiritual-transcendence-scale: written [WebSearch - STS Piedmont 1999] | badged: confirmed
+ins-split-span-test: written [WebSearch - no exact match, closest dichotic listening] | badged: unverified
+ins-spontaneity-test: written [WebSearch - Moreno, successor SAI-R] | badged: confirmed
+ins-sport-anxiety-scale: written [WebSearch - SAS-2 Smith 2006] | badged: confirmed
+ins-sport-motivation-scale: written [WebSearch - SMS/SMS-II Pelletier 1995/2013] | badged: confirmed
+ins-spousal-assault-risk-assessment: written [WebSearch - SARA Kropp Hart 2000] | badged: confirmed
+ins-spouse-behavior-questionnaire: written [WebSearch - no exact match, closest SOC] | badged: unverified
+ins-spouse-observation-checklist: written [WebSearch - SOC Wills Weiss Patterson 1974] | badged: confirmed
+ins-spouse-partner-description-questionnaire: written [WebSearch - no exact match found] | badged: unverified
+ins-spouse-response-inventory: written [WebSearch - SRI, closest MPI spouse version] | badged: confirmed
+ins-springfield-religiosity-scale: written [WebSearch - no exact match found] | badged: unverified
+ins-st-andrews-fire-and-arson-risk-instrument: written [WebSearch - SAFARI Long Banyard Fulton Hollin 2013] | badged: confirmed
+ins-st-louis-inventory-of-community-living-skills: written [WebSearch - SLICLS, Chinese adaptation n=80] | badged: confirmed
+ins-st-louis-university-mental-status-exam: written [WebSearch - SLUMS n=705 veterans] | badged: confirmed
+ins-staff-attitudes-about-intimacy-and-dementia-questionnaire: written [WebSearch - no exact match, closest SIDQ] | badged: unverified
+ins-staff-burnout-scale: written [WebSearch - no exact match, possible MBI-like scale] | badged: unverified
+ins-stages-of-change-readiness-and-treatment-eagerness-scale: written [WebSearch - SOCRATES Miller Tonigan N=1672] | badged: confirmed

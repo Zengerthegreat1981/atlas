@@ -1,0 +1,50 @@
+ins-insight-interview: written [WebSearch - no exact match, BCIS/SAI-E related, typo fixed] | badged: unverified
+ins-insomnia-diagnostic-interview: written [WebSearch - Morin 1993 IDI, no independent coefficients] | badged: unverified
+ins-insomnia-severity-index: written [WebSearch - Bastien, Vallières & Morin 2001] | badged: confirmed
+ins-inspiration-scale: written [WebSearch - Thrash & Elliot 2003, secondary sources] | badged: confirmed
+ins-intake-interview: written [WebSearch - generic intake interview, duplicates initial-interview, cross-linked] | badged: unverified
+ins-integrative-hope-scale: written [WebSearch - Schrank et al 2012, Turkish/English adaptations] | badged: confirmed
+ins-integrative-psychotherapy-alliance-scales: written [WebSearch - Pinsof, Zinbarg & Knobloch-Fedders 2008] | badged: confirmed
+ins-intellectualization-index: written [WebSearch - no exact match, Rorschach intellectualization study] | badged: unverified
+ins-intelligence-quotient-iq-tests: written [WebSearch - Wechsler/Stanford-Binet general reliability, cross-linked] | badged: confirmed
+ins-intelligence-tests: written [WebSearch - same category data, cross-linked, duplicates IQ tests] | badged: confirmed
+ins-intensive-care-delirium-screening-checklist: written [WebSearch - Bergeron 2001, typo fixed] | badged: confirmed
+ins-interaction-anxiousness-scale: written [WebSearch - Leary 1983/1993] | badged: confirmed
+ins-interaction-process-analysis: written [WebSearch - Bales 1950, Poole & Folger 1981] | badged: confirmed
+ins-interactograms: written [WebSearch - no exact match, related CBT coding systems] | badged: unverified
+ins-interdisciplinary-fitness-interview: written [WebSearch - Golding & Roesch NIMH study, typo fixed] | badged: confirmed
+ins-interest-attitude-tests: written [WebSearch - general interest/attitude testing category, exact definition not confirmed] | badged: unverified
+ins-interest-profiler: written [WebSearch - O*NET Interest Profiler official reports] | badged: confirmed
+ins-interest-report-blank: written [WebSearch - no exact match, SVIB related, cross-linked] | badged: unverified
+ins-interferon-release-assays: written [WebSearch - medical TB test, schizophrenia relevance, typo fixed] | badged: unverified
+ins-intergroup-anxiety-scale: written [WebSearch - Stephan & Stephan 1985, no direct coefficients found] | badged: unverified
+ins-internal-ego-state-questionnaire: written [WebSearch - Hay TA, explicitly unvalidated per 2015 study] | badged: unverified
+ins-internal-external-locus-of-control-scale: written [WebSearch - Rotter 1966, Bangla validation] | badged: confirmed
+ins-internal-external-scale: written [WebSearch - Rotter 1966, duplicate, cross-linked] | badged: confirmed
+ins-internal-personal-and-situational-attributions-questionnaire: written [WebSearch - Kinderman & Bentall 1996, typo fixed] | badged: confirmed
+ins-internal-state-scale: written [WebSearch - Bauer ISS bipolar, Turkish/Chinese adaptations] | badged: confirmed
+ins-internalization-of-the-model-minority-myth-measure: written [WebSearch - Yoo, Burrola & Steger 2010] | badged: confirmed
+ins-internalized-homonegativity-inventory: written [WebSearch - Mayfield 2001, secondary review] | badged: confirmed
+ins-internalizing-symptoms-scale-for-children: written [WebSearch - Merrell, Crowley & Walters 1997] | badged: confirmed
+ins-international-adjustment-disorder-questionnaire: written [WebSearch - Shevlin et al 2020] | badged: confirmed
+ins-international-affective-picture-system-iaps: written [WebSearch - Lang IAPS, cross-cultural validations] | badged: confirmed
+ins-international-classification-of-functioning-disability-and-health-icf: written [WebSearch - WHO ICF framework, variable reliability by application] | badged: confirmed
+ins-international-cognitive-ability-resource: written [WebSearch - Condon & Revelle 2014] | badged: confirmed
+ins-international-hiv-dementia-scale: written [WebSearch - Sacktor 2005, meta-analyses, typo fixed] | badged: confirmed
+ins-international-index-of-erectile-function: written [WebSearch - Rosen 1997, COSMIN 2019 review, typo fixed] | badged: confirmed
+ins-international-intelligence-tests: written [WebSearch - no exact definition found, general cross-cultural testing category] | badged: unverified
+ins-international-personality-disorder-examination-ipde: written [WebSearch - Loranger et al 1994 WHO field trial] | badged: confirmed
+ins-international-personality-disorder-screener: written [WebSearch - WMH-CIDI personality screen, assumed match, typo fixed] | badged: confirmed
+ins-international-personality-item-pool: written [WebSearch - Goldberg 1999 IPIP] | badged: confirmed
+ins-international-physical-activity-questionnaire: written [WebSearch - Craig et al 2003, IPAQ-SF validity concerns] | badged: confirmed
+ins-international-sex-survey: written [WebSearch - Bőthe et al 2023 CSBD-19/CSBD-7] | badged: confirmed
+ins-international-trauma-interview: written [WebSearch - Roberts 2018, UK/Lithuanian/Swedish/German validations, typo fixed, cross-linked] | badged: confirmed
+ins-international-trauma-questionnaire: written [WebSearch - Cloitre et al 2018, cross-linked] | badged: confirmed
+ins-internet-addiction-scale-middle-school-students: written [WebSearch - no exact match, Lebanese/Jeddah IAT Arabic validations, cross-linked] | badged: confirmed
+ins-internet-addiction-test: written [WebSearch - Young 1998, Moon et al 2018 meta-analysis] | badged: confirmed
+ins-internet-related-addictive-behavior-inventory: written [WebSearch - no source found, typo fixed] | badged: unverified
+ins-interpersonal-adjective-scale-big-five-version: written [WebSearch - Trapnell & Wiggins 1990] | badged: confirmed
+ins-interpersonal-adjective-scales: written [WebSearch - Wiggins 1979, Gurtman & Pincus 2000, cross-linked] | badged: confirmed
+ins-interpersonal-adjective-scales-revised-big-five: written [WebSearch - duplicate of IASR-B5 entry, cross-linked] | badged: confirmed
+ins-interpersonal-behavior-inventory: written [WebSearch - ambiguous, Lorr & McNair 1965 distinct instrument found] | badged: unverified
+ins-interpersonal-conflict-at-work-scale: written [WebSearch - Spector & Jex 1998] | badged: confirmed

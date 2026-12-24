@@ -1,0 +1,50 @@
+ins-academic-behavioral-confidence-scale: written [attempt failed: 403 research.tees.ac.uk; attempt failed: Anubis block openpublishing.library.umass.edu] | WebSearch summary of origin/format/validation used; no page successfully opened | badged: unverified
+ins-academic-performance-rating-scale: written [attempt failed: PMC4261004 bot-check; attempt failed: clinicaltrials.gov PDF unreadable binary] | WebSearch summary of DuPaul 1991 origin, items, subscales used; no page successfully opened | badged: unverified
+ins-academic-self-concept-scale: written [https://youthrex.com/measure/academic-self-concept-scale/] | origin, author, publication confirmed via WebFetch; item count/reliability not found | badged: unverified
+ins-academic-self-description-questionnaire: written [attempt failed: UCSC page no content; attempt failed: 403 ACU page] | Marsh SDQ family content from WebSearch used; no page successfully opened | badged: unverified
+ins-acceptance-and-action-questionnaire-aaq: written [attempt failed: DNS error eprints-gro.gold.ac.uk; attempt failed: Wikipedia ACT page no AAQ mention] | WebSearch summary of Bond et al. 2011 AAQ-II psychometrics used | badged: unverified
+ins-acceptance-and-action-questionnaire-ii: written [WebSearch Bond et al 2011] | AAQ-II psychometrics confirmed via search summary; edges to AAQ and AAQ-ABI added | badged: unverified
+ins-acceptance-and-action-questionnaire-for-acquired-brain-injury: written [https://contextualscience.org/es/node/12013] | 9-item short form, scoring, population confirmed via WebFetch | badged: unverified
+ins-acceptance-and-action-questionnaire-for-trichotillomania: written [https://contextualscience.org/book/export/html/33875] | origin and citation confirmed via WebFetch; items/reliability from WebSearch summary | badged: unverified
+ins-acceptance-of-others-scale-nimr: written [https://db.arabpsychology.com/scales/acceptance-of-others-scale-aos/] | origin, items, subscales, format confirmed via WebFetch; NIMR designation not explained | badged: unverified
+ins-acculturation-rating-scale-for-mexican-americans: written [https://www.pathwaysstudy.pitt.edu/codebook/arsma-sf.html] | item counts, subscales, CFA fit confirmed via WebFetch; original 1995 alpha from secondary summary | badged: unverified
+ins-acculturation-scale-for-vietnamese-adolescents: written [attempt failed: redirect to socialwork.columbia.edu] | WebSearch summary of Nguyen et al 1999 used; no page successfully opened | badged: unverified
+ins-ace-test: written [https://en.wikipedia.org/wiki/Adverse_childhood_experiences] | categories, scoring, use confirmed via WebFetch | badged: unverified
+ins-achenbach-child-behavior-checklist: written [https://en.wikipedia.org/wiki/Child_Behavior_Checklist] | items, subscales, reliability, validity confirmed via WebFetch | badged: none (fully confirmed)
+ins-achenbach-system-of-empirically-based-assessment: written [https://en.wikipedia.org/wiki/Child_Behavior_Checklist] | ASEBA family structure confirmed via WebFetch; full system overview not found | badged: unverified
+ins-achenbach-teacher-report-form: written [https://www.nctsn.org/node/561] | items, subscales, reliability confirmed via WebFetch | badged: unverified (item count discrepancy)
+ins-achievement-anxiety-test: written [https://db.arabpsychology.com/scales/achievement-anxiety-test/] | origin, items, subscales, format, test-retest reliability confirmed via WebFetch | badged: unverified
+ins-achievement-goal-questionnaire: written [https://chiral.chemedx.org/instrument/3x2-achievement-goal-questionnaire] | 2x2 origin via WebSearch; 3x2 revision confirmed via WebFetch | badged: unverified
+ins-achievement-motivation-test-for-children-and-adults: written [attempt failed: unreadable binary PDF] | Hermans PMT/PMT-K likely relation via WebSearch; connection not independently verified | badged: unverified
+ins-achievement-striving: written [https://en.wikipedia.org/wiki/Revised_NEO_Personality_Inventory] | placement as Conscientiousness facet confirmed via WebFetch; specific definition not found | badged: unverified
+ins-achievement-of-therapeutic-objectives-scale: written [attempt failed: 405 USQ PDF] | WebSearch summary of 2011 trial, 2014 factor analysis, 2022 pilot study used | badged: unverified
+ins-achievement-test-content-analysis-scale: written [attempt failed: DNS error dqd.nu.edu.sa; attempt failed: unreadable binary PDF asjp.cerist.dz] | general methodology via WebSearch; no single named instrument confirmed | badged: unverified
+ins-ackerman-schoendorf-scales-for-parent-evaluation-of-custody-aspect: written [https://psychology.iresearchnet.com/forensic-psychology/divorce-and-child-custody/aspect/] | structure, scoring, reliability, criticisms confirmed via WebFetch | badged: none (fully confirmed)
+ins-acrophobia-questionnaire: written [https://en.wikipedia.org/wiki/Acrophobia] | item count, dual rating scales confirmed via WebFetch | badged: unverified
+ins-act-advisor: written [WebSearch only] | source book confirmed; specific tool name not found | badged: unverified
+ins-act-interest-inventory: written [https://www.act.org/content/dam/act/unsecured/documents/interest_inventory.pdf] | modern inventory confirmed via WebFetch; UNIACT history/items from WebSearch summary | badged: unverified
+ins-actigraphy: written [https://en.wikipedia.org/wiki/Actigraphy] | mechanism, uses, validity, limitations confirmed via WebFetch | badged: none (fully confirmed)
+ins-activation-deactivation-adjective-check-list: written [https://www.nimh.nih.gov/research/research-funded-by-nimh/rdoc/units/self-reports/151136] | RDoC classification confirmed via WebFetch; structure from WebSearch summary | badged: unverified
+ins-activity-chart: written [attempt failed: unreadable binary PDF VA guide] | general CBT activity monitoring content from WebSearch used | badged: unverified
+ins-activity-preference-questionnaire: written [WebSearch only, multiple targeted queries] | no specific instrument confirmed; EAS Activity dimension used as closest related concept | badged: unverified
+ins-acute-stress-disorder-scale: written [https://www.sralab.org/rehabilitation-measures/acute-stress-disorder-scale] | items, format, reliability, validity confirmed via WebFetch | badged: none (fully confirmed)
+ins-acute-stress-disorder-interview: written [https://www.sralab.org/rehabilitation-measures/acute-stress-disorder-scale] | correlation with ASDS confirmed via WebFetch; own structure from WebSearch summary | badged: unverified
+ins-acute-dissociation-inventory-cognitive-adi-c: written [WebSearch only, multiple targeted queries] | specific instrument not found; peritraumatic dissociation category described instead | badged: unverified
+ins-adaptive-behavior-assessment-system: written [https://en.wikipedia.org/wiki/Adaptive_behavior] | ABAS history confirmed via WebFetch; structure details from WebSearch summary | badged: unverified
+ins-adaptive-behavior-scale: written [attempt failed: UCSC page no content] | AAMD-ABS origin, editions, structure via WebSearch summary | badged: unverified
+ins-adapted-measure-of-support-in-conversation: written [attempt failed: 403 ASHA journal] | MSC origin/reliability via WebSearch summary; attribution correction noted | badged: unverified
+ins-adapted-shame-and-guilt-scale: written [https://en.wikipedia.org/wiki/Measures_of_guilt_and_shame] | no specific named instrument found; SSGS/TOSCA/SCAAI/GASP described instead | badged: unverified
+ins-add-skills-inventory: written [WebSearch only] | no specific instrument confirmed; CBT ADHD treatment context described | badged: unverified
+ins-addiction-acknowledgment-scale: written [attempt failed: unreadable binary PDF UMN] | MMPI-2 AAS origin, items, validity via WebSearch summary | badged: unverified
+ins-addiction-admission-scale: written [WebSearch only] | no distinct instrument found; likely same as AAS, cross-linked | badged: unverified
+ins-addiction-potential-scale: written [WebSearch summary] | APS origin, items, validity confirmed via search; cross-linked with AAS | badged: unverified
+ins-addiction-like-eating-behavior-scale: written [https://en.wikipedia.org/wiki/Yale_Food_Addiction_Scale] | YFAS origin, structure, versions, validity confirmed via WebFetch | badged: unverified
+ins-addiction-research-center-inventory: written [https://en.wikipedia.org/wiki/Addiction_Research_Center_Inventory] | origin, structure, use confirmed via WebFetch | badged: unverified
+ins-addiction-self-test: written [https://medlineplus.gov/lab-tests/drug-use-screening-tests] | general screening test category confirmed via WebFetch; specific Arabic test not found | badged: unverified
+ins-addiction-severity-index: written [attempt failed: 404 Wikipedia] | WebSearch summary of domains, origin, reliability used; cross-linked with ASI-G | badged: unverified
+ins-addiction-severity-index-gambling-severity-index: written [WebSearch summary] | origin, items, reliability confirmed via search; cross-linked with ASI | badged: unverified
+ins-adhd-rating-scale: written [https://en.wikipedia.org/wiki/ADHD_rating_scale] | origin, structure, scoring, reliability, validity confirmed via WebFetch; cross-linked with RS-IV | badged: unverified
+ins-adhd-rating-scale-iv: written [https://en.wikipedia.org/wiki/ADHD_rating_scale] | DSM-IV edition confirmed via same WebFetch source; cross-linked with ADHD Rating Scale | badged: unverified
+ins-adhd-comprehensive-teacher-rating-scale: written [WebSearch summary] | ACTeRS authors, structure, standardization via search | badged: unverified
+ins-adhd-symptoms-rating-scale: written [WebSearch summary] | ADHD-SRS origin, factors, validity via search | badged: unverified
+ins-adjective-check-list: written [https://en.wikipedia.org/wiki/Adjective_Check_List] | origin, structure, 37 scales confirmed via WebFetch | badged: unverified

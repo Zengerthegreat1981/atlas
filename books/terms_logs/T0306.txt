@@ -1,0 +1,61 @@
+LIST T0306 CLAIMED. Starting processing (0/50). Scope switched to content/en/techniques/ (tec- slugs) per coordinator instruction.
+tec-vitex-agnus-castus-extract-chasteberry: confirmed, PMS/PMDD herbal extract.
+tec-vivification-of-resistance: confirmed, existential-humanistic therapy stance.
+tec-vivifying-enactments: unverified, EFT couples enactment technique.
+tec-vocational-card-sorts: confirmed, career counseling qualitative assessment.
+tec-vocational-counseling: confirmed, career counseling field.
+LIST T0306 PROGRESS (5/50 processed through tec-vocational-counseling). Continuing per coordinator instruction.
+tec-vocational-exploration-group: confirmed, group career counseling format.
+tec-voice-dialogue-technique: confirmed, Hal/Sidra Stone subpersonalities method.
+tec-voice-stress-analyzer: confirmed; evidence shows poor deception-detection validity.
+tec-voice-therapy: unverified, Firestone method; Engel attribution unconfirmed.
+tec-volatile-inhalants: confirmed, ICD-11 substance use classification (not a technique).
+LIST T0306 PROGRESS (10/50 processed through tec-volatile-inhalants). Continuing per coordinator instruction.
+tec-volitional-help-sheet: confirmed, implementation-intention behavior change tool.
+tec-volleyball-metaphor: unverified, ACT metaphor (specific content unconfirmed).
+tec-voluntarily-regulated-breathing-practices-vrbps: confirmed, breathwork for anxiety.
+tec-vortioxetine: confirmed, multimodal antidepressant.
+tec-voucher-based-contingency-treatments: confirmed, contingency management for SUD.
+LIST T0306 PROGRESS (15/50 processed through tec-voucher-based-contingency-treatments). Continuing per coordinator instruction.
+tec-voxel-based-lesion-symptom-mapping: confirmed, VLSM neuroimaging method.
+tec-waiting-for-the-wrong-train-metaphor: unverified, ACT metaphor.
+tec-wake-therapy: confirmed, sleep deprivation depression treatment.
+tec-wakefulness-promoting-agents: confirmed, modafinil/armodafinil class.
+tec-walk-in-therapy: confirmed, single-session therapy delivery model.
+LIST T0306 PROGRESS (20/50 processed through tec-walk-in-therapy). Continuing per coordinator instruction.
+tec-walking-and-talking-therapy: confirmed, outdoor psychotherapy.
+tec-walking-down-the-street: confirmed, MBCT thoughts-and-feelings exercise.
+tec-walking-meditation: unverified, DBT-adjacent mindfulness practice.
+tec-walking-the-middle-path: confirmed, DBT-A fifth skills module.
+tec-walking-the-path-metaphor: unverified, ACT values journey metaphor.
+LIST T0306 PROGRESS (25/50 processed through tec-walking-the-path-metaphor). Continuing per coordinator instruction.
+tec-wall-method: unverified, no source located for this Arabic-origin term.
+tec-warfarin: confirmed, psychiatric drug interaction profile.
+tec-warrior-goddess-empowerment: unverified, no established IFS/EMDR technique found.
+tec-warriors-internet-recovery-and-education: unverified, WIRED veteran PTSD program (outcomes not located).
+tec-watch-skill: unverified, DBT observing skill (specific mnemonic unconfirmed).
+LIST T0306 PROGRESS (30/50 processed through tec-watch-skill). Continuing per coordinator instruction.
+tec-watch-wait-and-wonder: confirmed, infant-led parent-infant psychotherapy.
+tec-watchful-waiting: confirmed, active monitoring for mild depression/anxiety.
+tec-watching-the-flags-exercise: unverified, ACT anger management exercise.
+tec-watching-the-mind-train-exercise: unverified, ACT defusion exercise.
+tec-waves-for-change-programme: confirmed, South African surf therapy for trauma.
+LIST T0306 PROGRESS (35/50 processed through tec-waves-for-change-programme). Continuing per coordinator instruction.
+tec-wdep-system: confirmed, Wubbolding's reality therapy delivery system.
+tec-we-are-all-in-this-together: unverified, ACT common-humanity metaphor (exact source unconfirmed).
+tec-wearing-the-patients-attributions: unverified, no source for exact phrase; manifest lists no source book.
+tec-weekly-activity-schedule: confirmed, behavioral activation tool.
+tec-weighing-the-evidence: confirmed, CBT cognitive restructuring technique.
+LIST T0306 PROGRESS (40/50 processed through tec-weighing-the-evidence). Continuing per coordinator instruction.
+tec-well-being-therapy: confirmed, Fava's psychological well-being enhancement therapy.
+tec-wellbeing-plan: confirmed, CBT-integrated self-care/wellbeing planning.
+tec-wellness-counseling: confirmed, Myers/Sweeney holistic wellness framework.
+tec-wellness-recovery-action-plan: confirmed, WRAP, Copeland's recovery model.
+tec-wellness-works-in-schools: unverified, exact program name not confirmed.
+LIST T0306 PROGRESS (45/50 processed through tec-wellness-works-in-schools). Continuing per coordinator instruction.
+tec-what-if-technique: confirmed, Ellis/Burns downward-arrow uncovering technique.
+tec-what-is-better: confirmed, SFBT follow-up session opener question.
+tec-white-hat: confirmed, de Bono Six Thinking Hats facts/information hat.
+tec-white-mountain-apache-garrett-lee-smith-suicide-prevention-program: confirmed, tribal youth suicide prevention program.
+tec-who-me-yes-you-intervention: unverified, no source for exact phrase; self-acceptance exercise family.
+LIST T0306 COMPLETE (50/50 tec- slugs). Verified via comm -23 against list file - zero missing slugs.

@@ -1,0 +1,50 @@
+ins-dimensional-personality-symptom-item-pool-dipsi: written [PMC8311289; PMC3794671; Frontiers in Psychology via WebSearch] | badged: unverified
+ins-dimensions-of-temperament-survey-revised: written [CDC Stacks; RAND Corporation; PMC2810834 via WebSearch] | badged: unverified
+ins-direct-assessment-of-functional-status-scale: written [PMC2867495; PMC3058129; PMC2679691 via WebSearch] | badged: none (confirmed)
+ins-direct-observation-form: written [ASEBA; Scilit.com; PMC2929014 via WebSearch] | badged: none (confirmed)
+ins-directed-facial-action-task: written [Berkeley BPL x2; Pomona College Thesis via WebSearch] | badged: unverified
+ins-directed-lie-test: written [OJP.gov; PubMed x2 via WebSearch] | badged: unverified
+ins-dirty-dozen: written [PMC4782707; PMC4811972; Wikipedia via WebSearch] | badged: none (confirmed)
+ins-disability-assessment-scale: written [Diposit UB; WHO.int; Edith Cowan University via WebSearch] | badged: none (confirmed)
+ins-disability-rating-form: written [NINDS CDE; Shirley Ryan AbilityLab; Wikipedia via WebSearch] | badged: none (confirmed)
+ins-disarranged-sentence-test: written [Journal of Educational Psychology via Loughborough catalog; ETS.org; Wikipedia via WebSearch] | badged: unverified
+ins-disc-model: written [Wikipedia; Truity.com; ERE.net via WebSearch] | badged: unverified
+ins-discover: written [SAGE Knowledge; iResearchNet; ACT.org via WebSearch] | badged: none (confirmed)
+ins-disgust-emotion-scale: written [Springer DOI 10.1007/s10862-006-9027-8; research.rug.nl; Vanderbilt University via WebSearch] | badged: none (confirmed)
+ins-dispositional-resilience-scale: written [Psychological Topics DOAJ; Springer DOI 10.1007/s11136-014-0713-9; UWC Scholar via WebSearch] | badged: none (confirmed)
+ins-disruptive-behavior-disorder-symptoms-rating-scale: written [Wikipedia; PMC9708864; Penn State pure.psu.edu via WebSearch] | badged: none (confirmed)
+ins-disruptive-behavior-rating-scale: written [University of Iowa Research Repository; Wikipedia via WebSearch] | badged: unverified
+ins-dissimulation-scale: written [Vilnius University ePublications; PMC6224864; TDL-IR Texas Tech via WebSearch] | badged: unverified
+ins-dissociation-paradigm: written [University of Victoria; PhilPapers; Springer doi 10.3758/s13423-023-02332-z via WebSearch] | badged: unverified
+ins-dissociation-questionnaire: written [Kobe University; PMC10443992; Universite de Lille via WebSearch] | badged: none (confirmed)
+ins-dissociation-tension-scale-dts: written [University of Lubeck; Thieme Connect; Heidelberg University Library via WebSearch] | badged: none (confirmed)
+ins-dissociative-content-scale: written [EM-Consulte; University of Denver Digital Commons; PMC8614541 via WebSearch] | badged: unverified
+ins-dissociative-disorders-interview-schedule-ddis: written [University of Oregon ScholarsBank; University of Coimbra; LMU Munich via WebSearch] | badged: none (confirmed)
+ins-dissociative-experiences-scale: written [University of Oregon ScholarsBank; Psychology Today (Trujillo et al 2022); PMC4902245 via WebSearch] | badged: none (confirmed)
+ins-dissociative-experiences-scale-taxon: written [Zenodo.org; Maastricht University; PMC4877290 via WebSearch] | badged: none (confirmed)
+ins-dissociative-processes-scale: written [PMC4902245; PubMed DES-II Rasch; PubMed DEMO Iranian validation via WebSearch] | badged: unverified
+ins-dissociative-symptoms-scale: written [VA National Center for PTSD; Heidelberg University Library; ConductScience via WebSearch] | badged: none (confirmed)
+ins-distress-thermometer: written [Oncology Nursing Society; PMC3571987; PMC12818667 via WebSearch] | badged: none (confirmed)
+ins-distressing-event-questionnaire: written [PubMed 10887766; VA National Center for PTSD; UMass Lowell via WebSearch] | badged: none (confirmed)
+ins-disturbing-dream-and-nightmare-severity-index: written [PubMed 33146123; Mississippi State University Scholars Junction; Sheffield Hallam University via WebSearch] | badged: none (confirmed)
+ins-dog-phobia-questionnaire: written [McMaster University Experts Portal; PMC12218438; PMC7229493 via WebSearch] | badged: none (confirmed)
+ins-domestic-violence-in-child-custody-protocol: written [SAGE Publishing; University of Michigan Deep Blue; NCJFCJ Safe Havens via WebSearch] | badged: unverified
+ins-domestic-violence-inventory: written [OJP.gov NCJRS Abstract; OJP.gov/NIJ.ojp.gov IPV Risk Assessment Study; PMC11545129 via WebSearch] | badged: unverified
+ins-dosage-record-treatment-emergent-symptom-scale: written [PsychRights.org; Dove Press; Springer doi 10.1007/s40264-013-0036-8 via WebSearch] | badged: unverified
+ins-dot-counting-test: written [Springer Reference doi 10.1007/978-3-319-57111-9_173; UT Southwestern; Pearson Clinical via WebSearch] | badged: none (confirmed)
+ins-dot-probe-detection-task: written [PMC4442069; PMC8939897; Springer doi 10.3758/s13428-024-02403-6 via WebSearch] | badged: none (confirmed)
+ins-downey-individual-will-temperament-test: written [Wikipedia; Smithsonian Institution; Texas A&M University Libraries via WebSearch] | badged: none (confirmed)
+ins-dpa-fidelity-scale: written [PMC10246542; PMC8979536; Squarespace DBT PFC Manual via WebSearch] | badged: unverified
+ins-drane-s-test: written [Cambridge University Press; PhilArchive; Psychiatric Times via WebSearch] | badged: none (confirmed)
+ins-draw-a-man-and-tree-test: written [Wikipedia; PMC3597590; Encyclopedia.com via WebSearch] | badged: unverified
+ins-draw-a-person-technique: written [University of Ottawa Research Repository; Wikipedia; PMC3597590 via WebSearch] | badged: none (confirmed)
+ins-draw-a-story: written [Taylor & Francis; Wikipedia; Routledge via WebSearch] | badged: unverified
+ins-draw-your-wall-assessment: written [Wikipedia x2; ExploringYourMind.com via WebSearch] | badged: unverified
+ins-drawing-test: written [Wikipedia x2; Encyclopedia.com via WebSearch] | badged: unverified
+ins-drinker-inventory-of-consequences: written [PMC2653616; University of New Mexico CASAA; PMC3434306 via WebSearch] | badged: none (confirmed)
+ins-drinking-context-scale: written [Statistics Solutions; PMC3150847; PMC3988445 via WebSearch] | badged: unverified
+ins-drinking-diary: written [PMC5797334; PMC4293078; PMC2887925 via WebSearch] | badged: unverified
+ins-drinking-motives-questionnaire-revised: written [Aston University Research Publications; University of Wisconsin ARC; British Library EThOS via WebSearch] | badged: none (confirmed)
+ins-drinking-refusal-self-efficacy-questionnaire: written [PubMed; University of Sunshine Coast Research Portal; University of Southern Mississippi Aquila via WebSearch] | badged: none (confirmed)
+ins-drinking-patterns-questionnaire: written [PMC3150847; Rutgers University Community Repository; PMC4803668 via WebSearch] | badged: none (confirmed)
+ins-drinking-triggers-inventory: written [University of Bologna CRIS; PMC3150847; PMC7051841 via WebSearch] | badged: unverified

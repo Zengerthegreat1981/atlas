@@ -1,0 +1,24 @@
+KEEP content/en/schools/sch-psychological-anthropology.md
+FROM content/en/schools/scl-psychological-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/schools/sch-british-functionalism.md
+FROM content/en/schools/scl-british-functionalism.md
+NOTE Same school; twin is longer. It has no inbound links, so retarget those of the scl page.
+
+KEEP content/en/thinkers/thk-gbateson.md
+FROM content/en/thinkers/thk-gregory-bateson.md
+NOTE Same person; longer and linked.
+
+KEEP content/en/thinkers/thk-zora-neale-hurston.md
+FROM content/en/thinkers/thk-zora-hurston.md
+NOTE Same person; longer, full name in slug.
+
+KEEP content/en/thinkers/thk-becker.md
+FROM content/en/thinkers/thk-ernest-becker.md
+NOTE Same person; longer and linked.
+
+KEEP content/en/thinkers/thk-barbara-myerhoff.md
+FROM content/en/thinkers/thk-myerhoff.md
+NOTE Same person; longer and linked.
+

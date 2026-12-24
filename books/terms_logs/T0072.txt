@@ -1,0 +1,50 @@
+dis-emancipation-disorder: written [ArabPsychology Scales low-authority; MSD Manuals; Wikipedia via WebSearch; term unconfirmed in DSM/ICD] | badged: unverified
+dis-emetophobia: written [Cleveland Clinic; Wikipedia; Child Mind Institute via WebSearch] | badged: none (confirmed)
+dis-emotional-intensity-disorder-eid: written [Psychology Today HSP; Wikipedia SPS; PMC9752870 via WebSearch; EID term itself not found] | badged: unverified
+dis-emotionally-dysregulated-personality: written [PMC3973423; Wikipedia; Cambridge Core European Psychiatry via WebSearch; term itself not formally defined] | badged: unverified
+dis-emotionally-unstable-personality-disorder: written [Patient.info; NHS Scotland Right Decisions via WebSearch] | badged: none (confirmed)
+dis-emphysema: written [PMC11546101; PMC12470185; PMC10037643 via WebSearch] | badged: none (confirmed)
+dis-encephalitis-lethargica: written [NCBI Bookshelf NBK567791; PMC11495101; ASM.org 2025 via WebSearch] | badged: none (confirmed)
+dis-encephalopathy: written [Cleveland Clinic; WebMD; MedicineNet via WebSearch] | badged: none (confirmed)
+dis-endogenomorphic-depression: written [Klein 1974 Archives of General Psychiatry; Wikipedia; Healthline via WebSearch] | badged: none (confirmed)
+dis-endogenous-autism: written [Wikipedia history of autism; University of Oregon Autism History Project; Wikipedia classic autism via WebSearch; term itself not found] | badged: unverified
+dis-endogenous-depression: written [Wikipedia; PMC3181879; Healthline via WebSearch] | badged: none (confirmed)
+dis-endogenous-psychosis: written [Wikipedia Kraepelinian dichotomy; PMC2632489; PMC2927892 via WebSearch] | badged: none (confirmed)
+dis-endogenous-schizophrenia: written [PMC3181977; PMC7365293; Wikipedia Karl Leonhard via WebSearch; term not standalone-defined] | badged: unverified
+dis-enduring-personality-change-after-psychiatric-illness: written [gesund.bund.de ICD code F62.1; NHS classbrowser; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-enduring-personality-changes: written [gesund.bund.de ICD F62; NHS classbrowser; gesund.bund.de F62.0 via WebSearch] | badged: none (confirmed)
+dis-enema-addiction: written [Cambridge.org case report; Wikipedia klismaphilia; PMC8567337 via WebSearch; no formal definition] | badged: unverified
+dis-enochlophobia: written [BetterHelp; LifeStance Health; DoveMed via WebSearch] | badged: none (confirmed)
+dis-environmental-agnosia: written [Wikipedia topographical disorientation; Wikipedia agnosia; PubMed 12757910 via WebSearch; boundaries debated] | badged: unverified
+dis-ephebophilia: written [Wikipedia ephebophile; Wikipedia hebephilia; Wikipedia pedophilia via WebSearch] | badged: none (confirmed)
+dis-epidemic-chorea: written [Wikipedia dancing mania; PMC4454991; National Geographic via WebSearch] | badged: none (confirmed)
+dis-epidemic-hysteria: written [Wikipedia mass psychogenic illness; EBSCO; AAFP via WebSearch] | badged: none (confirmed)
+dis-epidural-hematoma: written [Cleveland Clinic; Penn Medicine; MedlinePlus via WebSearch; no specific psychiatric syndrome definition found] | badged: unverified
+dis-epilepsia-partialis-continua: written [Wikipedia; NCBI Bookshelf NBK532275; DocCheck Flexikon via WebSearch] | badged: none (confirmed)
+dis-epilepsy: written [PMC8465099; PubMed 28470748; PMC4556015 via WebSearch] | badged: none (confirmed)
+dis-epileptic-dementia: written [PMC5972564; PubMed 26900650; Brain 2018 Sen et al via WebSearch; term not formally defined] | badged: unverified
+dis-episodic-amnesia: written [Mayo Clinic; MSD Manuals; PubMed 23296343 via WebSearch; term itself not directly defined] | badged: unverified
+dis-episodic-excessive-drinking: written [gesund.bund.de ICD F10; icdlist.com; SimplePractice via WebSearch; specific pattern code not located] | badged: unverified
+dis-episodic-paroxysmal-anxiety: written [gesund.bund.de ICD F41.0; Wikipedia panic disorder; AAPC via WebSearch] | badged: none (confirmed)
+dis-epistaxiophobia: written [Psicologia y Mente; Mayo Clinic; EBSCO via WebSearch; informal coinage] | badged: unverified
+dis-epochal-psychoses: written [PMC3181977; INHN cycloid psychoses; Revistas RCAAP Psilogos via WebSearch; term itself not found] | badged: unverified
+dis-equinophobia: written [Cleveland Clinic; Wikipedia; DoveMed via WebSearch] | badged: none (confirmed)
+dis-erectile-dysfunction: written [PubMed 11402580; PubMed 16156420; Psychology Today via WebSearch] | badged: none (confirmed)
+dis-eremophilia: written [Merriam-Webster; Psychology Today; PMC10637102 via WebSearch; term itself not directly defined] | badged: unverified
+dis-eremophobia: written [Cleveland Clinic; WebMD; ChoosingTherapy.com via WebSearch] | badged: none (confirmed)
+dis-ergasiophobia: written [Wikipedia ergophobia; Dictionary.com; MentalHealth.com via WebSearch] | badged: none (confirmed)
+dis-ergomania: written [Wikipedia; EBSCO work addiction; Van Houdenhove & Neerinckx 1999 via WebSearch; no full definition located] | badged: unverified
+dis-ergophobia: written [Wikipedia; ChoosingTherapy.com; MentalHealth.com via WebSearch] | badged: none (confirmed)
+dis-erotic-pyromania: written [Wikipedia pyrophilia; Cleveland Clinic pyromania; Psychiatry Online via WebSearch] | badged: none (confirmed)
+dis-erotographomania: written [Wiktionary; Wikipedia graphomania; Merriam-Webster via WebSearch; low-authority primary source] | badged: unverified
+dis-erotomania: written [Wikipedia; Patient.info; PMC7585286 via WebSearch] | badged: none (confirmed)
+dis-erotophonophilia: written [Wikipedia lust murder disputed accuracy; ojp.gov; Wikipedia paraphilia via WebSearch] | badged: unverified
+dis-erythrophobia: written [Drummond 2020; Cambridge Core European Psychiatry; ChoosingTherapy.com via WebSearch] | badged: none (confirmed)
+dis-esodophobia: written [Phobia Fandom Wiki vestiphobia; NeuroLaunch; The Fact Site via WebSearch; term itself not found, closest match vestiphobia] | badged: unverified
+dis-everyday-depression: written [Mayo Clinic; Psychology Today; Healthline via WebSearch; thresholds inconsistent across sources] | badged: unverified
+dis-examination-phobia: written [Wikipedia test anxiety; Healthline; EBSCO via WebSearch] | badged: none (confirmed)
+dis-excessive-sexual-drive: written [gesund.bund.de ICD F52.7; gesund.bund.de ICD F52; Wikipedia hypersexual via WebSearch] | badged: none (confirmed)
+dis-executive-aprosodia: written [Wikipedia aprosodia; MedLink Neurology; PMC9256864 via WebSearch; term itself not found] | badged: unverified
+dis-exercise-addiction: written [PMC3210598; PMC6260729; PMC5264415 via WebSearch; no formal diagnosis criteria] | badged: unverified
+dis-exhibitionism: written [MSD Manuals; Psychology Today; Carepatron via WebSearch] | badged: none (confirmed)
+dis-exogenous-depression: written [ChoosingTherapy.com; Wikipedia; Healthline via WebSearch] | badged: none (confirmed)

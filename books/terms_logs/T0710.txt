@@ -1,0 +1,62 @@
+LIST T0710 CLAIMED. Starting processing (0/50). Self-advanced from completed T0709 per coordinator instruction.
+thk-patricia-rozee: confirmed, rape/violence against women scholar.
+thk-patricia-shaw: confirmed, complex responsive processes theory, Hertfordshire.
+thk-patrick-bracken: confirmed, critical psychiatry/postpsychiatry co-founder.
+thk-patrick-carnes: confirmed, sex addiction concept popularizer.
+thk-patrick-casement: confirmed, "Learning from the Patient" psychoanalyst.
+LIST T0710 PROGRESS (5/50 processed through thk-patrick-casement). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-patrick-haggard: confirmed, sense of agency neuroscience, UCL.
+thk-patrick-legeron: confirmed, workplace stress pioneer, Stimulus founder.
+thk-patrick-luyten: confirmed, mentalization/BPD researcher, UCL.
+thk-patrick-mahony: confirmed, Freud scholar, Rat Man identification.
+thk-paul-amato: confirmed, marriage/divorce sociologist, Penn State.
+LIST T0710 PROGRESS (10/50 processed through thk-paul-amato). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-baltes: confirmed, lifespan developmental psychology, SOC metatheory.
+thk-paul-bloom: confirmed, moral development, Yale, "Just Babies".
+thk-paul-c-rosenblatt: confirmed, grief/bereavement, Minnesota.
+thk-paul-charpentier: confirmed, chlorpromazine synthesis chemist.
+thk-paul-costa: confirmed, Five Factor Model co-developer, NEO inventories.
+LIST T0710 PROGRESS (15/50 processed through thk-paul-costa). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-diel: confirmed, introspective analysis/symbolism, CNRS.
+thk-paul-dubois: confirmed, persuasion/rational therapy, Swiss psychotherapy pioneer.
+thk-paul-e-meehl: confirmed, clinical vs statistical prediction, Minnesota.
+thk-paul-fraisse: confirmed, psychology of time, French experimental psychology.
+thk-paul-frewen: confirmed, trauma/self neuroscience, Western University.
+LIST T0710 PROGRESS (20/50 processed through thk-paul-frewen). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-gray: confirmed, close process attention, ego psychology.
+thk-paul-guillaume: confirmed, French Gestalt psychology, imitation studies.
+thk-paul-hartenberg: UNVERIFIED - death date and detailed biography not found, only bibliographic record of performance anxiety work.
+thk-paul-hauck: confirmed, REBT popular author, Overcoming Depression.
+thk-paul-hewitt: confirmed, perfectionism model co-developer, UBC.
+LIST T0710 PROGRESS (25/50 processed through thk-paul-hewitt - HALFWAY). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-horst: confirmed, Psychometric Society co-founder, Psychometrika.
+thk-paul-julius-moebius: confirmed, Moebius syndrome, neurologist/psychiatrist (gaps note troubling sexist pamphlet).
+thk-paul-laurent-assoun: confirmed, Freud/philosophy scholar, Paris Cite.
+thk-paul-linden: confirmed, somatic psychology/Aikido trauma recovery.
+thk-paul-lysaker: confirmed, metacognition in psychosis, MERIT co-developer.
+LIST T0710 PROGRESS (30/50 processed through thk-paul-lysaker). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-m-g-emmelkamp: confirmed, anxiety disorders/VR exposure therapy, Amsterdam.
+thk-paul-maclean: confirmed, limbic system/triune brain (gaps note triune brain discredited).
+thk-paul-mason: confirmed, Stop Walking on Eggshells co-author.
+thk-paul-mussen: confirmed, Child Development and Personality, Berkeley.
+thk-paul-naecke: confirmed, coined "narcissism" (gaps note troubling eugenic writings).
+LIST T0710 PROGRESS (35/50 processed through thk-paul-naecke). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-pedersen: confirmed, multicultural counseling founder, triad training model.
+thk-paul-popenoe: confirmed, eugenicist turned marriage counselor (gaps note troubling eugenics history).
+thk-paul-ricoeur: confirmed, hermeneutic philosopher, Freud and Philosophy.
+thk-paul-roazen: confirmed, psychoanalysis historian, Freud and His Followers.
+thk-paul-rozin: confirmed, disgust/food psychology researcher, Penn.
+LIST T0710 PROGRESS (40/50 processed through thk-paul-rozin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-schilder: confirmed, body image concept, Bellevue psychiatry.
+thk-paul-secord: confirmed, social psychology theory, sex-ratio research.
+thk-paul-t-costa-jr: confirmed, Five Factor Model co-developer (duplicate slug for Paul Costa per manifest structure).
+thk-paul-tholey: confirmed, lucid dreaming pioneer, reflection technique.
+thk-paul-tournier: confirmed, Medicine of the Person, Christian pastoral counseling.
+LIST T0710 PROGRESS (45/50 processed through thk-paul-tournier). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-paul-verhaeghe: confirmed, Lacanian theorist, Ghent.
+thk-paul-young: confirmed, hedonic theory of motivation, Illinois.
+thk-paula-clayton: confirmed, bereavement research, first female psychiatry chair.
+thk-pauline-boss: confirmed, ambiguous loss originator, Minnesota.
+thk-pauline-sears: confirmed, Stanford child development, achievement motivation.
+LIST T0710 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

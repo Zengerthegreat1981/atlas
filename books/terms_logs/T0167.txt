@@ -1,0 +1,50 @@
+ins-rorschach-depression-index: written [WebSearch - DEPI, contested meta-analyses, no reliability data] | badged: unverified
+ins-rorschach-alexithymia-scale: written [WebSearch - RAS Porcelli Mihura 2010, excellent diagnostic accuracy] | badged: confirmed
+ins-rorschach-defense-scales: written [WebSearch - RDS Cooper Perry Arnow 1988, preliminary validity] | badged: unverified
+ins-rorschach-oral-dependency-scale: written [WebSearch - ROD Masling 1967, good interrater, weak internal reliability] | badged: confirmed
+ins-rorschach-oral-dependency-oral-dependent-language-scale-rod-odl: written [WebSearch - ROD/ODL combined, related to core ROD] | badged: confirmed
+ins-rorschach-performance-assessment-system: written [WebSearch - R-PAS Viglione 2012, successor to Comprehensive System] | badged: confirmed
+ins-rorschach-test: written [WebSearch - Exner Comprehensive System, 1996 critique, 2013 meta-analysis] | badged: confirmed
+ins-rorschach-psychodiagnostic: written [WebSearch - Rorschach 1921 original work, related to Rorschach Test] | badged: confirmed
+ins-rosenberg-occupations-and-values-test: written [WebSearch - Rosenberg 1957, no direct psychometric data found] | badged: unverified
+ins-rosenfeld-empowerment-scale: written [WebSearch - Rogers 1997 Empowerment Scale, cross-cultural factor variation] | badged: confirmed
+ins-rosenzweig-picture-frustration-study: written [WebSearch - P-F Study, retest good, validity contested] | badged: unverified
+ins-ross-test-of-higher-cognitive-processes: written [WebSearch - Bloom's Taxonomy CFA study, no reliability data] | badged: unverified
+ins-rothwell-miller-interest-blank: written [WebSearch - RMIB 1947/1950, never Buros-reviewed, out of print] | badged: unverified
+ins-rothwell-miller-interest-inventory: written [WebSearch - same as RMIB, cross-linked] | badged: unverified
+ins-rothwell-miller-test: written [WebSearch - same as RMIB, cross-linked] | badged: unverified
+ins-rotter-sentence-completion-test: written [WebSearch - RISB Rotter, high interrater .93, modest internal consistency] | badged: confirmed
+ins-routine-task-inventory: written [WebSearch - RTI, cited as criterion for CPT, no direct psychometrics] | badged: unverified
+ins-rubin-and-peplau-just-world-scale: written [WebSearch - JWS 1975, two-factor structure, low internal consistency] | badged: confirmed
+ins-rubin-s-love-scale: written [WebSearch - Rubin 1970, internally consistent, predictive gazing validity] | badged: confirmed
+ins-rubin-scale: written [WebSearch - likely Rubin Love/Liking Scales, unclear exact referent] | badged: unverified
+ins-ruff-figural-fluency-test: written [WebSearch - RFFT, digital vs paper ICC, moderate test-retest] | badged: confirmed
+ins-ruff-neurobehavioral-inventory: written [WebSearch - RNBI malingering, 84% hit rate 27% false positive] | badged: unverified
+ins-rumination-reflection-questionnaire: written [WebSearch - RRQ Trapnell Campbell 1999, alpha .87] | badged: confirmed
+ins-rumination-response-scale: written [WebSearch - RRS Nolen-Hoeksema, alpha .88-.92, depression overlap] | badged: confirmed
+ins-rupture-resolution-rating-system: written [WebSearch - 3RS Eubanks 2019, ICC .85-.98, weak SASB convergent] | badged: confirmed
+ins-rutgers-alcohol-problem-index: written [WebSearch - RAPI White Labouvie, alpha >.90, IRT misfit items] | badged: confirmed
+ins-rutgers-drugs-problem-screener: written [WebSearch - no exact match, related RAPI/RDPS] | badged: unverified
+ins-rutter-b-scale: written [WebSearch - Rutter Teacher Questionnaire, cross-national adaptations] | badged: confirmed
+ins-rye-forgiveness-scale: written [WebSearch - RFS Rye 2001, test-retest .78, Polish adaptation] | badged: confirmed
+ins-sacks-sentence-completion: written [WebSearch - SSCT Sacks Levy 1950, thin psychometric data] | badged: unverified
+ins-sad-persons-scale: written [WebSearch - 1983 origin, AUC .572 no better than chance] | badged: confirmed
+ins-safety-behaviours-questionnaire: written [WebSearch - Salkovskis 1991 concept, SBQ-PB ambiguous identity] | badged: unverified
+ins-salamon-conte-life-satisfaction-in-the-elderly-scale: written [WebSearch - LSES 1984, Persian translation ICC >.60] | badged: confirmed
+ins-salience-attribution-task: written [WebSearch - SAT Roiser, aberrant salience, mixed replication] | badged: unverified
+ins-salience-inventory: written [WebSearch - SI Nevill Super 1986, no direct psychometrics] | badged: unverified
+ins-sally-anne-false-belief-task: written [WebSearch - classic ToM task, 2021 curse-of-knowledge critique] | badged: confirmed
+ins-sally-anne-test: written [WebSearch - same as False Belief Task, cross-linked] | badged: confirmed
+ins-same-opposite-test: written [WebSearch - no exact match, historical opposites tests] | badged: unverified
+ins-same-opposite-world-subtest: written [WebSearch - no exact match, social cognition task reliability context] | badged: unverified
+ins-san-francisco-general-hospital-depression-clinic-mood-check-up: written [WebSearch - likely Munoz MDE Screener, kappa .82] | badged: unverified
+ins-sanity-schema: written [WebSearch - no exact match, likely family counselling mnemonic] | badged: unverified
+ins-santosh-francis-scale-of-attitude-towards-hinduism: written [WebSearch - 2008, alpha .90-.91 cross-cultural] | badged: confirmed
+ins-sarason-social-support-scale: written [WebSearch - SSQ Sarason 1983, alpha .97/.94, short forms] | badged: confirmed
+ins-sarason-test-anxiety-scale: written [WebSearch - TASC 1960, no direct adult TAS data] | badged: unverified
+ins-sasb-cyclic-maladaptive-pattern-sasb-cmp: written [WebSearch - SASB Benjamin 1968, no CMP-specific data] | badged: unverified
+ins-sasb-intrex: written [WebSearch - Benjamin 2000 manual, restricted access] | badged: unverified
+ins-satisfaction-index-mental-health: written [WebSearch - SI-MH Nabati 1998, high reliability no validity] | badged: confirmed
+ins-satisfaction-of-life-assessment: written [WebSearch - no exact match, likely Diener SWLS in REBT context] | badged: unverified
+ins-satisfaction-profile: written [WebSearch - SAT-P Majani 2000, 5-factor structure, no alpha found] | badged: unverified
+ins-satisfaction-mediation-outcome-measure: written [WebSearch - SMOS, no dedicated psychometric study found] | badged: unverified

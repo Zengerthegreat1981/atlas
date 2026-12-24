@@ -1,0 +1,50 @@
+ins-eating-attitudes-test: written [Cambridge University Press Psychological Medicine; PMC9864971; Springer doi 10.1186/s40337-022-00580-3 via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-assessment-for-men: written [PMC6091251; Cambridge University Press European Psychiatry; DOAJ via WebSearch] | badged: unverified
+ins-eating-disorder-belief-questionnaire: written [Springer doi 10.1186/s40337-022-00542-9; PMC8830168; SID.ir via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-diagnostic-scale: written [Wikipedia; PMC6815513; Elsevier Ansiedad y Estres via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-examination: written [PMC3668855; University of Oxford Department of Psychiatry; Cambridge University Press BJP via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-examination-questionnaire: written [PMC3668855; PubMed 17304585; PMC4854480 via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-inventory: written [PMC3044826; PAR Inc. Fact Sheet EDI-3; Springer doi 10.1007/s10862-010-9207-4 via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-inventory-for-children: written [PMC2990906; PMC12354608; Wiley doi 10.1002/eat.20097 via WebSearch] | badged: none (confirmed)
+ins-eating-disorder-screen-for-primary-care: written [PMC7080881; WHO EMRO; Macquarie University Research Portal via WebSearch] | badged: none (confirmed)
+ins-eating-disorders-evaluation-for-children: written [University of Southampton Eprints; PMC11914358; PMC12180226 via WebSearch] | badged: none (confirmed)
+ins-eating-disorders-in-youth-questionnaire: written [Harvard T.H. Chan School STRIPED; PMC8262257; PMC5505789 via WebSearch] | badged: unverified
+ins-eating-disorders-quality-of-life: written [Springer doi 10.1186/s40337-023-00832-w; PMC7395422; PMC1878470 via WebSearch] | badged: none (confirmed)
+ins-eating-inventory: written [Wikipedia; Universidade Federal de Pelotas; PMC3668855 via WebSearch] | badged: none (confirmed)
+ins-eating-pathology-symptoms-inventory: written [PMC11978102; PMC12131885; Scielo.br via WebSearch] | badged: none (confirmed)
+ins-eating-problem-checklist: written [Universita di Modena e Reggio Emilia IRIS; PubMed 30346888; PMC3668855 via WebSearch] | badged: none (confirmed)
+ins-eccentricity-checklist: written [PMC4834869; University of Cambridge Psychometrics Centre; Wikipedia via WebSearch] | badged: unverified
+ins-eco-map: written [Wikipedia; Springer doi 10.1007/s10615-009-0203-7; BYU ScholarsArchive via WebSearch] | badged: unverified
+ins-ecological-behavioral-assessment-system: written [eScholarship; PMC9163273; Perspectives on Behavior Science doi 10.1007/s40614-022-00339-w via WebSearch] | badged: unverified
+ins-edgington-attitude-toward-physical-education-scale: written [Informa Healthcare doi 10.1207/S15327841Mpee0401_4; University of Illinois IDEALS; Scilit.net via WebSearch] | badged: unverified
+ins-edrophonium-test: written [PMC12888114; Washington University Neuromuscular Disease Center; Wikipedia via WebSearch] | badged: none (confirmed)
+ins-edwards-personal-preference-schedule: written [Wikipedia; ETS.org Stricker 1963; EKT Greek standardization study via WebSearch] | badged: none (confirmed)
+ins-edwards-social-desirability-scale: written [Decision Lab UBC Sauder; Scilit.com; University of Kent Academic Repository via WebSearch] | badged: unverified
+ins-ego-identity-questionnaire-youth: written [OJP.gov NCJRS; EKT Hellenic Academic Libraries; PsyTests.org via WebSearch] | badged: none (confirmed)
+ins-ego-impairment-index: written [University of Toledo; University of Turin IRIS; University of Milano-Bicocca BOA via WebSearch] | badged: none (confirmed)
+ins-ego-resiliency-scale: written [Manchester Metropolitan University e-space; PMC9835690; Pontificia Universidad Javeriana via WebSearch] | badged: none (confirmed)
+ins-ego-strength-effectance-scale: written [OJP.gov NCJRS; University of Minnesota Experts; PMC8053275 via WebSearch] | badged: unverified
+ins-egocentricity-index: written [University of Toledo; Notre Dame Wood et al 1996; Meyer 2002 via WebSearch] | badged: unverified
+ins-egogram: written [University of Tsukuba Repository; Metanoia Institute Repository; PMC12401603 via WebSearch] | badged: unverified
+ins-egogram-assessment-tool: written [PMC9727321; University of Tsukuba Repository; Tokushima University Repository via WebSearch] | badged: unverified
+ins-egoism-scale: written [Taylor & Francis Psychology Crime & Law doi 10.1080/10683169908401777; Dove Press PRBM 2025; Scilit.com via WebSearch] | badged: none (confirmed)
+ins-egyptian-army-police-scale: written [Journal of Military and Veterans Health; OJP.gov NCJRS; Sheffield Hallam University SHURA via WebSearch] | badged: unverified
+ins-egyptian-family-socioeconomic-scale: written [PMC12930555; EMHJ WHO EMRO El-Gilany et al 2012; Czech Academy of Sciences Library Catalog via WebSearch] | badged: none (confirmed)
+ins-eight-state-questionnaire: written [Wikipedia 16PF; Wichita State SOAR Repository; Cambridge Core via WebSearch] | badged: unverified
+ins-ekman-60-faces-test: written [UNSW psy.unsw.edu.au FEEST; Frontiers in Psychology doi 10.3389/fpsyg.2023.1198386; University of Granada Digibug via WebSearch] | badged: none (confirmed)
+ins-el-deebs-adjustment-scale-for-retirees: written [PMC11368552; Iraqi Academic Scientific Journals; Emarefa Search Portal via WebSearch] | badged: unverified
+ins-el-ezabys-life-satisfaction-scale-for-older-adults: written [PMC5845598; PMC10706306; PMC12671452 via WebSearch] | badged: unverified
+ins-electrocardiography-ecg: written [University of Chicago Knowledge 2024 SPR Committee Report; PMC9766966; PMC8147413 via WebSearch] | badged: none (confirmed)
+ins-electroconvulsive-therapy-cognitive-assessment: written [Emory University ETD; ClinicalTrials.gov NCT07527234; PubMed 39312853 via WebSearch] | badged: unverified
+ins-electrodermal-activity-eda: written [Wikipedia Skin Conductance; PMC7014446; PMC3075336 via WebSearch] | badged: unverified
+ins-electroencephalography-eeg: written [PMC10262067; PMC12586465; PubMed 15999903 via WebSearch] | badged: unverified
+ins-electromagnetic-neuroimaging-methods: written [PMC8775104; PMC7772354; PMC5405052 via WebSearch] | badged: unverified
+ins-electromyography-emg: written [University of Goettingen Hess et al 2017; Tilburg University Research Portal; Frontiers in Human Neuroscience doi 10.3389/fnhum.2023.1126336 via WebSearch] | badged: unverified
+ins-electronically-activated-recorder: written [PubMed 11816455 Mehl et al 2001; University of Arizona Repository; Association for Psychological Science via WebSearch] | badged: none (confirmed)
+ins-electrooculography-eog: written [PMC7936383; PMC12609384; University of Padova Research Archive via WebSearch] | badged: unverified
+ins-elemental-psychopathy-assessment-epa: written [Springer doi 10.1007/s10862-010-9213-6; University of Kentucky Scholars; British Library EThOS via WebSearch] | badged: none (confirmed)
+ins-elevated-plus-maze: written [PMC3623971; PMC6257936; Wikipedia via WebSearch] | badged: none (confirmed)
+ins-ellis-emotional-efficiency-inventory: written [Springer doi 10.1007/978-3-319-93118-0_4; University of Barcelona Diposit Digital; Manchester Metropolitan University e-space via WebSearch] | badged: unverified
+ins-embarrassability-scale: written [Florida Gulf Coast University; CORE.ac.uk; Informa Healthcare doi 10.1080/10615809708249306 via WebSearch] | badged: none (confirmed)
+ins-embedded-figures-test: written [Sage Encyclopedia of Measurement and Statistics; Wikipedia GEFT; UCL Discovery Huygelier et al 2018 via WebSearch] | badged: unverified
+ins-embu-parenting-styles-test: written [PubMed 7446184 Perris et al 1980; Universitat Autonoma de Barcelona; Dove Press PRBM doi 10.2147/PRBM.S111073 via WebSearch] | badged: none (confirmed)

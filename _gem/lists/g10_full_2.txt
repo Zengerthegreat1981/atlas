@@ -1,0 +1,5 @@
+content/en/thinkers/thk-geertz.md
+content/en/thinkers/thk-myerhoff.md
+content/en/thinkers/thk-turner.md
+content/en/works/wrk-interpretation-cultures.md
+content/en/works/wrk-patterns-culture.md

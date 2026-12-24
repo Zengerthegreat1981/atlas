@@ -1,0 +1,50 @@
+ins-student-interaction-specific-settings-tool: written [WebSearch - no exact match, closest ASSIST] | badged: unverified
+ins-student-perception-of-teacher-attitudes-questionnaire: written [WebSearch - no exact match, Arabic source] | badged: unverified
+ins-student-risk-screening-scale-for-internalizing-and-externalizing-behavior: written [WebSearch - SRSS-IE n=937] | badged: confirmed
+ins-students-life-satisfaction-scale: written [WebSearch - SLSS Huebner 1991] | badged: confirmed
+ins-study-of-values: written [WebSearch - Allport Vernon Lindzey n=8000+] | badged: confirmed
+ins-stuttering-severity-instrument: written [WebSearch - SSI-4 Davidow Scott 2017] | badged: confirmed
+ins-subject-object-interview: written [WebSearch - SOI Kegan Lahey 1988] | badged: unverified
+ins-subjective-anxiety-scale: written [WebSearch - no exact match, closest SUDS] | badged: unverified
+ins-subjective-deficit-syndrome-scale: written [WebSearch - SDSS Jaeger 1990 n=166] | badged: confirmed
+ins-subjective-experience-of-negative-symptoms: written [WebSearch - SENS Selten 1995, distinct from SNS] | badged: unverified
+ins-subjective-happiness-scale: written [WebSearch - SHS Lyubomirsky Lepper 1999 n=2732] | badged: confirmed
+ins-subjective-memory-questionnaire: written [WebSearch - SMQ, distinct from SMCQ] | badged: unverified
+ins-subjective-opiate-withdrawal-scale: written [WebSearch - SOWS Handelsman 1987] | badged: confirmed
+ins-subjective-quality-of-life-questionnaire: written [WebSearch - SQUALA Nadalet 2005] | badged: confirmed
+ins-subjective-sense-of-calling-in-childrearing-scale: written [WebSearch - Coulson Oades Stoyles 2012] | badged: confirmed
+ins-subjective-test: written [WebSearch - general category term, Anastasi framework] | badged: confirmed
+ins-subjective-units-of-anxiety-scale: written [WebSearch - likely SUDS variant, cross-linked] | badged: unverified
+ins-subjective-units-of-discomfort-scale: written [WebSearch - likely SUDS variant, cross-linked] | badged: unverified
+ins-subjective-units-of-distress-scale-suds: written [WebSearch - SUDS Wolpe 1966, cross-linked to variants] | badged: unverified
+ins-substance-abuse-relapse-assessment: written [WebSearch - no exact match, closest TRQ/BAM/SRRS, typo fixed] | badged: unverified
+ins-substance-abuse-self-stigma-scale: written [WebSearch - SASSS Luoma 2013 n=352] | badged: confirmed
+ins-substance-abuse-subtle-screening-inventory: written [WebSearch - SASSI-2 Miller 2009 meta-analysis, cross-linked, typo fixed] | badged: confirmed
+ins-substance-abuse-subtle-screening-inventory-adolescent: written [WebSearch - SASSI-A2, cross-linked, typo fixed] | badged: unverified
+ins-substance-abuse-treatment-scale: written [WebSearch - SATS McHugo 1995, typo fixed] | badged: confirmed
+ins-substance-dependence-severity-scale: written [WebSearch - SDSS Miele 2000, distinct from other SDSS] | badged: confirmed
+ins-substance-use-beliefs-questionnaire: written [WebSearch - SUBQ Kouimtsidis] | badged: unverified
+ins-substance-use-disorders-diagnostic-schedule-iv: written [WebSearch - SUDDS-IV Hoffmann, typo fixed] | badged: confirmed
+ins-substance-use-risk-profile-pregnancy-scale: written [WebSearch - SURP-P 2010 n=2684, typo fixed] | badged: confirmed
+ins-substitution-test: written [WebSearch - general category, DSST] | badged: confirmed
+ins-subtle-and-blatant-racism-scale: written [WebSearch - Pettigrew Meertens 1995] | badged: confirmed
+ins-subtle-avoidance-frequency-examination: written [WebSearch - SAFE Cuming 2009] | badged: confirmed
+ins-success-tracker: written [WebSearch - no exact match, McKenna self-help book] | badged: unverified
+ins-successful-negotiator-scale: written [WebSearch - no exact match, closest Arabic n=230] | badged: unverified
+ins-succession-identity-and-consumption-scale-of-prescriptive-ageism: written [WebSearch - SIC North Fiske n=2010] | badged: confirmed
+ins-suds-scale: written [WebSearch - SUDS duplicate, cross-linked] | badged: unverified
+ins-suffering-inventory: written [WebSearch - no exact match, ACT metaphors book] | badged: unverified
+ins-suicidal-ideation-attributes-scale: written [WebSearch - SIDAS van Spijker 2014, typo fixed] | badged: confirmed
+ins-suicide-assessment-battery: written [WebSearch - no exact match, closest S_Chron/SITBI-R, typo fixed] | badged: unverified
+ins-suicide-attempt-self-injury-interview: written [WebSearch - SASII Linehan 2006, typo fixed] | badged: confirmed
+ins-suicide-behaviors-interview: written [WebSearch - Reynolds/SITBI family] | badged: confirmed
+ins-suicide-behaviors-questionnaire-revised: written [WebSearch - SBQ-R Osman 2001, typo fixed] | badged: confirmed
+ins-suicide-cognitions-scale: written [WebSearch - SCS/B-SCS Rudd Bryan, typo fixed] | badged: confirmed
+ins-suicide-constellation: written [WebSearch - S-CON Exner Rorschach] | badged: confirmed
+ins-suicide-ideation-and-behavior-assessment-tool: written [WebSearch - SIBAT n=130/394, typo fixed] | badged: confirmed
+ins-suicide-ideation-questionnaire: written [WebSearch - SIQ/SIQ-JR Reynolds] | badged: confirmed
+ins-suicide-intent-scale: written [WebSearch - SIS Beck 1974 n=45, typo fixed] | badged: confirmed
+ins-suicide-potential-scale: written [WebSearch - PAI SPI/MMPI-2 variant, typo fixed] | badged: unverified
+ins-suicide-probability-scale: written [WebSearch - SPS Cull Gill 1992, typo fixed] | badged: confirmed
+ins-suicide-status-form: written [WebSearch - SSF Jobes CAMS, typo fixed] | badged: confirmed
+ins-suinn-lew-asian-self-identity-acculturation-scale: written [WebSearch - SL-ASIA n=324] | badged: confirmed

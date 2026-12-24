@@ -1,0 +1,8 @@
+content/en/thinkers/thk-al-shatibi.md
+content/en/thinkers/thk-franz-wieacker.md
+content/en/thinkers/thk-friedrich-carl-von-savigny.md
+content/en/thinkers/thk-herbert-packer.md
+content/en/thinkers/thk-ibn-hazm.md
+content/en/thinkers/thk-ibn-taymiyya.md
+content/en/thinkers/thk-mustafa-al-zarqa.md
+content/en/thinkers/thk-rene-david.md

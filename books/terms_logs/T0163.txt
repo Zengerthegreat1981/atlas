@@ -1,0 +1,50 @@
+ins-qualitative-meta-analysis-article-reporting-standards: written [WebSearch - Levitt 2018 JARS-Qual, APA reporting standards] | badged: confirmed
+ins-quality-of-erection-questionnaire: written [WebSearch - QEQ 2007 development, alpha .92, Portuguese validation] | badged: confirmed
+ins-quality-of-life-checklist: written [WebSearch - no exact match; Malm found as dissertation examiner not author] | badged: unverified
+ins-quality-of-life-enjoyment-and-satisfaction-questionnaire: written [WebSearch - Endicott 1993 Q-LES-Q, Italian validation, contested factor structure] | badged: confirmed
+ins-quality-of-life-for-eating-disorders: written [WebSearch - QOL-ED distinguished from ED-QOL/EDQOL/EDQLS] | badged: unverified
+ins-quality-of-life-index: written [WebSearch - Ferrans Powers 1985 QLI, alpha .93, four subscales] | badged: confirmed
+ins-quality-of-life-index-for-mental-health: written [WebSearch - Becker Diamond Sainfort 1993 QLI-MH, nine domains] | badged: confirmed
+ins-quality-of-life-interview-scale: written [WebSearch - Lehman 1988 QOLI, 981 inpatients study, domain-dependent validity] | badged: confirmed
+ins-quality-of-life-interview-self-administered-short-form: written [WebSearch - no distinct self-administered version confirmed; base QLI is interviewer-administered] | badged: unverified
+ins-quality-of-life-inventory: written [WebSearch - Frisch QOLI, 3927-client validation, predictive validity for academic retention] | badged: confirmed
+ins-quality-of-life-scale: written [WebSearch - Heinrichs-Carpenter QLS 1984, French and Indian adaptations] | badged: confirmed
+ins-quality-of-marriage-index: written [WebSearch - Norton 1983 QMI, German/US/Persian validations] | badged: confirmed
+ins-quality-of-object-relations-scale: written [WebSearch - Piper QORS, STDP relational style selection] | badged: unverified
+ins-quality-of-sex-inventory: written [WebSearch - Shaw Rogge 2016 QSI, IRT development, 3060 participants] | badged: confirmed
+ins-quality-of-socialization-questionnaire: written [WebSearch - QSQ-R Laugeson PEERS, distinguished from PEERS-Q] | badged: unverified
+ins-quality-of-supported-employment-implementation-scale: written [WebSearch - QSEIS 33 items, alpha .72, concurrent validity .85 vs IPS-15] | badged: confirmed
+ins-quality-of-well-being-scale: written [WebSearch - Kaplan Bush Berry QWB, test-retest .93-.98, cross-linguistic reliability] | badged: confirmed
+ins-quantitative-electroencephalography: written [WebSearch - QEEG mixed literature, 2006 skeptical vs later supportive reviews] | badged: confirmed
+ins-quantitative-workload-inventory: written [WebSearch - Spector Jex 1998 QWI 5 items] | badged: confirmed
+ins-questionnaire-of-cognitive-and-affective-empathy: written [WebSearch - Reniers 2011 QCAE, Portuguese/South African validations, Gomez 2022 CFA] | badged: confirmed
+ins-questionnaire-of-experiences-of-dissociation: written [WebSearch - Riley 1988 QED, Dunn cutoff 15, 1463-subject intercorrelation study] | badged: confirmed
+ins-questionnaire-of-twins-physical-resemblance: written [WebSearch - Oniszczenko QTPR, Serbian validation 222 twin pairs, >90% accuracy] | badged: confirmed
+ins-questionnaire-on-eating-and-weight-patterns: written [WebSearch - QEWP-R/QEWP-5 Brazilian validations, sensitivity/specificity vs SCID] | badged: confirmed
+ins-quick-inventory-of-depressive-symptomatology: written [WebSearch - QIDS-C16/SR16, 37-study meta-analysis, alpha .65-.89] | badged: confirmed
+ins-quick-inventory-of-depressive-symptomatology-self-rated: written [WebSearch - QIDS-SR16 specific, MADRS convergent validity] | badged: confirmed
+ins-quick-neurological-screening-test: written [WebSearch - QNST-R/QNST-II studies, perceptual-motor deficit classification] | badged: confirmed
+ins-race-based-stress-and-trauma-symptom-scale: written [WebSearch - Carter Mazzula 2013 RBTSSS, CFA good fit, 2023 validity study] | badged: confirmed
+ins-race-related-stressor-scale: written [WebSearch - Loo 2001 RRSS, 300 Asian American Vietnam veterans] | badged: confirmed
+ins-racial-microaggression-in-counseling-scale: written [WebSearch - Constantine RMCS 10 items, alpha .73] | badged: confirmed
+ins-racism-and-life-experiences-scales: written [WebSearch - Harrell 1997 unpublished manuscript, RaLES-B brief version] | badged: unverified
+ins-radial-maze: written [WebSearch - Olton Samuelson 1976 RAM, methodological confounds, human HRAM adaptation] | badged: confirmed
+ins-rahe-s-stress-and-coping-inventory: written [WebSearch - Rahe 2000 SCI, 1772-person reliability sample, Brief SCI] | badged: confirmed
+ins-rahim-organizational-conflict-inventory: written [WebSearch - Rahim 1983 ROCI-II 28 items, CFA 1219 managers] | badged: confirmed
+ins-rancho-los-amigos-levels-of-cognitive-functioning-scale: written [WebSearch - RLAS/RLAS-R, Gouvier 1987, NOS-TBI correlations] | badged: confirmed
+ins-randt-memory-test: written [WebSearch - 1989 Clinical Neuropsychologist reliability, ECT short-stories subtest use] | badged: confirmed
+ins-range-of-impaired-functioning-tool: written [WebSearch - Leon 2000 LIFE-RIFT, alpha .81-.83, ICC .94] | badged: confirmed
+ins-rapaport-gill-schafer-word-association-test: written [WebSearch - Rapaport Gill Schafer 1945-46 Diagnostic Psychological Testing] | badged: confirmed
+ins-rapaport-word-association-test: written [WebSearch - shorthand for Rapaport-Gill-Schafer test, cross-linked] | badged: confirmed
+ins-rape-aftermath-symptom-test: written [WebSearch - Kilpatrick 1988 RAST, secondary reliability .85] | badged: unverified
+ins-rapid-assessment-instruments: written [WebSearch - Levitt Reid 1981 RAI category, Abell Springer Kamata 2009] | badged: confirmed
+ins-rapid-couples-interaction-scoring-system: written [WebSearch - Krokoff Gottman Haas 1989 RCISS, 22 behaviors] | badged: confirmed
+ins-rapid-macro-peer-interaction-coding-system: written [WebSearch - Gottman 1983 R-MACRO, Holbein 2014 PIMS derivative] | badged: unverified
+ins-rapid-plasma-reagin-rpr-test: written [WebSearch - RPR syphilis screening, sensitivity varies by stage 62-100%] | badged: confirmed
+ins-rapid-visual-information-processing-test: written [WebSearch - CANTAB RVP, sustained attention bipolar vulnerability marker] | badged: confirmed
+ins-raskin-depression-scale: written [WebSearch - Raskin Schulterbrandt Reatig McKeon 1969, three-area scale] | badged: unverified
+ins-rasmussen-ego-identity-scale: written [WebSearch - Rasmussen 1964 EIS 72 items, Erikson stages, alpha .851] | badged: confirmed
+ins-rathus-assertiveness-schedule: written [WebSearch - Rathus 1973 RAS 30 items, test-retest .76-.86 across samples] | badged: confirmed
+ins-rating-of-aggression-against-people-and-or-property-scale: written [WebSearch - Kemph 1993 RAAPP, aripiprazole trial use] | badged: confirmed
+ins-rating-of-experiential-learning-and-components-of-teaching-and-supervision: written [WebSearch - no exact match, SAGE CBT supervision candidate] | badged: unverified
+ins-rating-of-medication-influences-scale: written [WebSearch - ROMI 1994 Schizophrenia Bulletin, 115 outpatients, 3 subscales] | badged: confirmed

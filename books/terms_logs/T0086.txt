@@ -1,0 +1,50 @@
+dis-petulant-borderline-personality-millon: written [https://en.wikipedia.org/wiki/Borderline_personality_disorder] | Millon subtype definitions directly confirmed via WebFetch | badged: none (fully confirmed)
+dis-petulant-borderline-subtype: written [https://en.wikipedia.org/wiki/Borderline_personality_disorder] | Millon subtype definitions directly confirmed via WebFetch | badged: none (fully confirmed)
+dis-peyronies-disease-ocr286: written [https://en.wikipedia.org/wiki/Peyronie%27s_disease] | definition, symptoms, causes, psychological impact, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phagomania: written [https://en.wiktionary.org/wiki/phagomania] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phalacrophobia: written [attempts failed: 404 Wiktionary, not in Wikipedia list of phobias, 403 thefreedictionary.com] | etymology-only definition, no confirming source found | badged: unverified
+dis-phallic-narcissist: written [https://en.wikipedia.org/wiki/Wilhelm_Reich; https://en.wikipedia.org/wiki/Narcissistic_personality_disorder] | Reich character theory, Masterson subtypes confirmed via WebFetch; exact term not found in either source | badged: unverified
+dis-phantom-limb-pain: written [https://en.wikipedia.org/wiki/Phantom_limb] | definition, prevalence, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pharmacophobia: written [https://en.wiktionary.org/wiki/pharmacophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phasmophobia: written [https://en.wiktionary.org/wiki/phasmophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phencyclidine-abuse: written [https://en.wikipedia.org/wiki/Phencyclidine] | definition, effects, abuse potential, intoxication symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phencyclidine-related-disorders: written [https://en.wikipedia.org/wiki/Phencyclidine] | category definition, symptoms, psychosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phenylketonuria-pku: written [https://en.wikipedia.org/wiki/Phenylketonuria] | definition, genetics, symptoms, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pheochromocytoma: written [https://en.wikipedia.org/wiki/Pheochromocytoma] | definition, symptoms incl. psychiatric mimicry, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-philosophobia: written [https://en.wiktionary.org/wiki/philosophobia] | definition confirmed via WebFetch; no etymology/clinical detail in source | badged: unverified
+dis-phobia: written [https://en.wikipedia.org/wiki/Phobia] | definition, types, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phobic-anxiety-depersonalization-syndrome: written [https://en.wikipedia.org/wiki/Depersonalization-derealization_disorder] | general anxiety/depersonalization link confirmed via WebFetch; Roth's exact historical term not found | badged: unverified
+dis-phobic-anxiety-disorder: written [https://en.wikipedia.org/wiki/Phobia] | types, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phobic-disorders: written [https://en.wikipedia.org/wiki/Phobia] | types, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phobic-neurosis: written [https://en.wikipedia.org/wiki/Phobia] | general phobia content confirmed via WebFetch; DSM-II/III history not specifically confirmed by source | badged: unverified
+dis-phobophobia: written [https://en.wiktionary.org/wiki/phobophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phonemophobia: written [https://en.wikipedia.org/wiki/List_of_phobias; attempt failed: 404 Wiktionary] | confirmed via closely related phonophobia entry | badged: unverified
+dis-phonological-disorders: written [https://en.wikipedia.org/wiki/Speech_sound_disorder] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-phonological-dyslexia: written [https://en.wikipedia.org/wiki/Dyslexia] | dual-route model, phonological/surface distinction confirmed via WebFetch; specific detail not confirmed | badged: unverified
+dis-photoaugiaphobia: written [https://en.wikipedia.org/wiki/List_of_phobias; attempt failed: 404 Wiktionary] | confirmed via related photophobia/heliophobia entries, exact term not found | badged: unverified
+dis-photomania: written [https://en.wiktionary.org/wiki/photomania] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phrenitis: written [https://en.wikipedia.org/wiki/Phrenitis] | definition, history, decline confirmed via WebFetch | badged: none (fully confirmed)
+dis-phrenophobia: written [attempts failed: 404 Wiktionary, not found in visible Wikipedia list of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-phronemophobia: written [https://en.wiktionary.org/wiki/phronemophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phthiriophobia: written [https://en.wiktionary.org/wiki/phthiriophobia] | definition confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-phthisiophobia: written [https://en.wiktionary.org/wiki/phthisiophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-physiology-of-fear-and-anxiety: written [https://en.wikipedia.org/wiki/Fear] | brain regions, fight-or-flight, hormones, symptoms confirmed via WebFetch | badged: none (fully confirmed)
+dis-picks-disease: written [https://en.wikipedia.org/wiki/Pick%27s_disease] | definition, history, symptoms, pathology, relation to FTD confirmed via WebFetch | badged: none (fully confirmed)
+dis-pictophilia: written [https://en.wikipedia.org/wiki/Paraphilia; attempt failed: 404 Wiktionary] | general paraphilia framework confirmed via WebFetch; exact term not found | badged: unverified
+dis-placophobia: written [https://en.wiktionary.org/wiki/placophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-plutomania: written [https://en.wiktionary.org/wiki/plutomania] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-plutophobia: written [https://en.wiktionary.org/wiki/plutophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-pluviophobia: written [attempts failed: 404 Wiktionary, not in visible Wikipedia list of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-pneumatophobia: written [https://en.wiktionary.org/wiki/pneumatophobia] | definition confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-pneumocystis-jiroveci-pneumonia: written [https://en.wikipedia.org/wiki/Pneumocystis_pneumonia] | definition, risk factors, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pneumonia: written [https://en.wikipedia.org/wiki/Pneumonia] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pocrescophobia: written [https://en.wikipedia.org/wiki/List_of_phobias; attempt failed: Wiktionary no entry] | relation to anorexia nervosa confirmed via general knowledge, term itself not confirmed | badged: unverified
+dis-pogonophobia: written [https://en.wikipedia.org/wiki/List_of_phobias] | definition confirmed via WebFetch | badged: unverified, brief source only
+dis-poinephobia: written [attempts failed: Wiktionary no entry, not in Wikipedia list of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-poliosophobia: written [attempts failed: 404 Wiktionary, not in Wikipedia list of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-polycystic-ovary-syndrome: written [https://en.wikipedia.org/wiki/Polycystic_ovary_syndrome] | definition, symptoms, causes, psychiatric comorbidities, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-polydrug-abuse: written [https://en.wikipedia.org/wiki/Polysubstance_dependence] | definition, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-polyfragmented-dissociative-identity-disorder: written [https://en.wikipedia.org/wiki/Dissociative_identity_disorder] | general DID identity-count/severity data confirmed via WebFetch; exact subtype term not found | badged: unverified
+dis-polyiterophilia: written [https://en.wikipedia.org/wiki/Paraphilia; attempt failed: 404 Wiktionary] | general paraphilia framework confirmed via WebFetch; exact term not found | badged: unverified
+dis-polyneuritic-psychosis: written [https://en.wikipedia.org/wiki/Korsakoff_syndrome] | relation to Korsakoff syndrome confirmed via WebFetch; exact historical term not listed in source | badged: unverified
+dis-polyphagia: written [https://en.wikipedia.org/wiki/Polyphagia] | definition, causes, relation to diabetes confirmed via WebFetch | badged: none (fully confirmed)

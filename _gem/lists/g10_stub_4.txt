@@ -1,0 +1,8 @@
+content/en/concepts/con-social-capital.md
+content/en/schools/scl-development-anthropology.md
+content/en/schools/scl-feminist-anthropology.md
+content/en/schools/scl-psychological-anthropology.md
+content/en/thinkers/thk-ernest-becker.md
+content/en/works/wrk-argonauts.md
+content/en/works/wrk-psychological-anthropology.md
+content/en/works/wrk-structure-function-primitive.md

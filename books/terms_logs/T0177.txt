@@ -1,0 +1,50 @@
+ins-stress-related-growth-scale: written [WebSearch - SRGS Park Cohen Murch 1996] | badged: confirmed
+ins-stress-resistance-needs-questionnaire: written [WebSearch - no exact match found] | badged: unverified
+ins-stress-tolerance-processes-scale: written [WebSearch - no exact match, closest DTS] | badged: unverified
+ins-stressful-life-events-screening-questionnaire: written [WebSearch - SLESQ Goodman 1998] | badged: confirmed
+ins-stressful-life-situations-scale: written [WebSearch - no exact match found] | badged: unverified
+ins-stroke-aphasia-depression-questionnaire: written [WebSearch - SADQ Sutcliffe Lincoln 1998] | badged: confirmed
+ins-stroke-inpatient-depression-inventory: written [WebSearch - SIDI Rybarczyk 1996 n=50] | badged: confirmed
+ins-strong-campbell-interest-inventory: written [WebSearch - SCII 1974, cross-linked] | badged: confirmed
+ins-strong-interest-inventory-sii: written [WebSearch - SII, cross-linked] | badged: confirmed
+ins-strong-vocational-interest-blank: written [WebSearch - SVIB 1927, cross-linked] | badged: confirmed
+ins-stroop-like-day-night-task: written [WebSearch - Gerstadt 1994, cross-linked] | badged: confirmed
+ins-stroop-task: written [WebSearch - reliability paradox Hedge 2018, cross-linked] | badged: confirmed
+ins-stroop-test: written [WebSearch - clinical Golden version, cross-linked] | badged: confirmed
+ins-structural-family-systems-ratings-scale: written [WebSearch - SFSR Szapocznik 1991] | badged: confirmed
+ins-structural-profile-inventory: written [WebSearch - SPI n=223 VPI comparison] | badged: confirmed
+ins-structure-of-temperament-questionnaire: written [WebSearch - STQ Rusalov Trofimova 2007] | badged: confirmed
+ins-structured-and-scaled-interview-to-assess-maladjustment: written [WebSearch - SSIAM Gurland 1972 n=164, cross-linked to SIASM] | badged: confirmed
+ins-structured-assessment-of-protective-factors-for-violence-risk: written [WebSearch - SAPROF, Swiss n=94/143] | badged: confirmed
+ins-structured-assessment-of-violence-risk-in-youth: written [WebSearch - SAVRY, meta-regression 68 studies] | badged: confirmed
+ins-structured-clinical-interview-for-dissociative-disorders: written [WebSearch - SCID-D Steinberg] | badged: confirmed
+ins-structured-clinical-interview-for-dsm-5-alternative-model-of-personality-disorders-scid-5-ampd: written [WebSearch - SCID-5-AMPD, cross-linked] | badged: confirmed
+ins-structured-clinical-interview-dsm-disorders-dissociation: written [WebSearch - SCID-D Steinberg] | badged: confirmed
+ins-structured-clinical-interview-for-dsm-iii: written [WebSearch - SCID Spitzer Williams 1984] | badged: confirmed
+ins-structured-clinical-interview-for-dsm-personality-disorders-scid-ii: written [WebSearch - SCID-II n=231] | badged: confirmed
+ins-structured-clinical-interview-for-pathological-gambling: written [WebSearch - SCI-PG Grant 2004 n=72] | badged: confirmed
+ins-structured-clinical-interview-for-social-anxiety-spectrum: written [WebSearch - SCI-SHY n=36/12] | badged: confirmed
+ins-structured-clinical-interview-for-the-level-of-personality-functioning-scale: written [WebSearch - SCID-5-AMPD Module I, cross-linked] | badged: confirmed
+ins-structured-diagnostic-interview-for-hypochondriasis: written [WebSearch - SDIH, secondary sources only] | badged: confirmed
+ins-structured-diagnostic-interview-for-marital-distress-and-partner: written [WebSearch - closest match Heyman 2001] | badged: unverified
+ins-structured-interview-for-anorexia-and-bulimia-nervosa: written [WebSearch - SIAB-EX Fichter 2001] | badged: confirmed
+ins-structured-interview-for-assessing-perceptual-anomalies: written [WebSearch - SIAPA Spanish n=129/200] | badged: confirmed
+ins-structured-interview-for-disorders-of-extreme-stress: written [WebSearch - SIDES Pelcovitz 1997 n=520] | badged: confirmed
+ins-structured-interview-for-dsm-iv-personality-disorders: written [WebSearch - SIDP-IV n=433 recruits] | badged: confirmed
+ins-structured-interview-for-dsm-personality-disorders-sidp: written [WebSearch - SIDP family, cross-linked to SIDP-IV] | badged: confirmed
+ins-structured-interview-for-hoarding-disorder: written [WebSearch - SIHD Nordsletten 2013, typo fixed] | badged: confirmed
+ins-structured-interview-for-personality-organization-stipo: written [WebSearch - STIPO Clarkin Caligor Kernberg] | badged: confirmed
+ins-structured-interview-for-psychosis-risk-syndromes-sips: written [WebSearch - SIPS NAPLS-2] | badged: confirmed
+ins-structured-interview-for-ptsd: written [WebSearch - SI-PTSD Davidson 1990, typo fixed] | badged: unverified
+ins-structured-interview-for-schizotypy-sis: written [WebSearch - SIS Kendler, SIS-R n=42] | badged: confirmed
+ins-structured-interview-for-tanning-abuse-and-dependence: written [WebSearch - SITAD Hillhouse 2012 n=296, typo fixed] | badged: confirmed
+ins-structured-interview-for-the-five-factor-model-of-personality-siffm: written [WebSearch - SIFFM Trull Widiger 1997] | badged: confirmed
+ins-structured-interview-guide-for-ham-d: written [WebSearch - SIGH-D Williams 1988, typo fixed] | badged: confirmed
+ins-structured-interview-guide-for-the-hamilton-depression-rating-scale: written [WebSearch - SIGH-D duplicate title, cross-linked, typo fixed] | badged: confirmed
+ins-structured-interview-guide-for-the-madrs: written [WebSearch - SIGMA Williams Kobak 2008, typo fixed] | badged: confirmed
+ins-structured-interview-of-personality-organization-revised-stipo-r: written [WebSearch - STIPO-R, cross-linked to STIPO] | badged: confirmed
+ins-structured-interview-of-reported-symptoms: written [WebSearch - SIRS Rogers, cross-linked, typo fixed] | badged: confirmed
+ins-structured-inventory-of-malingered-symptomatology: written [WebSearch - SIMS Smith Burger 1997] | badged: confirmed
+ins-structured-inventory-of-reported-symptoms: written [WebSearch - likely SIRS naming variant, cross-linked, typo fixed] | badged: unverified
+ins-sts-clinician-rating-form: written [WebSearch - Fisher Beutler Williams 1999] | badged: unverified
+ins-student-engagement-inventory: written [WebSearch - no exact match, closest USEI/SEI] | badged: unverified

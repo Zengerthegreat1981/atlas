@@ -1,0 +1,62 @@
+LIST T0724 CLAIMED. Starting processing (0/50). Self-advanced from completed T0723 per coordinator instruction.
+thk-walter-dill-scott: confirmed, first advertising professor, applied psychology pioneer.
+thk-walter-f-dearborn: confirmed, reading/eye-movement researcher, Harvard.
+thk-walter-kintsch: confirmed, construction-integration model of comprehension.
+thk-walter-lippmann: confirmed, Public Opinion, stereotyping concept.
+thk-walter-r-miles: confirmed, physiological psychology, Stanford/Yale.
+LIST T0724 PROGRESS (5/50 processed through thk-walter-r-miles). Continuing per coordinator instruction.
+thk-walter-s-hunter: confirmed, delayed-response research, Clark/Brown.
+thk-walter-toman: confirmed, family constellation/sibling position theory.
+thk-walter-w-hudson: unverified, clinical measurement scales author, no biography found.
+thk-wang-xuefu: confirmed, Zhi Mian Therapy founder.
+thk-ward-halstead: confirmed, Halstead-Reitan battery originator.
+LIST T0724 PROGRESS (10/50 processed through thk-ward-halstead). Continuing per coordinator instruction.
+thk-warner-brown: unverified, Berkeley psychology dept founder, thin biography.
+thk-warner-fite: confirmed, philosopher/ethicist, Angell collaboration.
+thk-warner-schaie: confirmed, Seattle Longitudinal Study founder.
+thk-warren-colman: unverified, Jungian analyst, symbolic imagination theorist.
+thk-warren-mcculloch: confirmed, McCulloch-Pitts neuron co-creator.
+LIST T0724 PROGRESS (15/50 processed through thk-warren-mcculloch). Continuing per coordinator instruction.
+thk-wen-shing-tseng: confirmed, cultural psychiatry founder.
+thk-wendel-ray: unverified, MRI systemic family therapy, thin biography.
+thk-wendell-johnson: confirmed, stuttering researcher; gap notes Monster Study ethics controversy.
+thk-wendy-grolnick: confirmed, SDT parenting researcher.
+thk-wendy-hollway: confirmed, psychosocial studies methodologist.
+LIST T0724 PROGRESS (20/50 processed through thk-wendy-hollway). Continuing per coordinator instruction.
+thk-wendy-manning: confirmed, cohabitation/family demographer.
+thk-wendy-t-behary: confirmed, schema therapy narcissism authority.
+thk-werner-mendel: unverified, existential psychiatry, single paper located.
+thk-wilber-penfield: confirmed, name-spelling cross-reference to thk-wilder-penfield.
+thk-wilder-penfield: confirmed, Montreal Neurological Institute founder, cortical homunculus.
+LIST T0724 PROGRESS (25/50 processed through thk-wilder-penfield). Continuing per coordinator instruction.
+thk-wilfred-trotter: confirmed, herd instinct theorist.
+thk-wilhelm-fliess: confirmed, Freud collaborator; gap notes Eckstein surgery ethics issue.
+thk-wilhelm-griesinger: confirmed, biological psychiatry founder.
+thk-wilhelm-keller: unverified, name-match uncertain against Jungian source.
+thk-wilhelmina-s-koedam: unverified, single EMDR/family therapy chapter.
+LIST T0724 PROGRESS (30/50 processed through thk-wilhelmina-s-koedam). Continuing per coordinator instruction.
+thk-willard-harley: confirmed, His Needs Her Needs marriage counselor.
+thk-willi-hoffer: confirmed, child psychoanalysis, Anna Freud collaborator.
+thk-william-abney: confirmed, color vision/trichromatic theory researcher.
+thk-william-backus: confirmed, Misbelief Therapy originator.
+thk-william-battie: confirmed, Treatise on Madness, St Luke's Hospital.
+LIST T0724 PROGRESS (35/50 processed through thk-william-battie). Continuing per coordinator instruction.
+thk-william-blatz: confirmed, security theory, Ainsworth mentor.
+thk-william-bridges: confirmed, Bridges Transition Model.
+thk-william-cullen: confirmed, coined "neurosis."
+thk-william-d-hamilton: confirmed, kin selection/Hamilton's rule.
+thk-william-damon: confirmed, purpose/moral development, Stanford.
+LIST T0724 PROGRESS (40/50 processed through thk-william-damon). Continuing per coordinator instruction.
+thk-william-e-cross: confirmed, Nigrescence model originator.
+thk-william-estes: confirmed, stimulus sampling theory, mathematical psychology.
+thk-william-f-cornell: confirmed, TA/psychoanalysis/body psychotherapy integrator.
+thk-william-fals-stewart: confirmed; gap documents serious research misconduct case.
+thk-william-gossett: confirmed, Student's t-distribution originator.
+LIST T0724 PROGRESS (45/50 processed through thk-william-gossett). Continuing per coordinator instruction.
+thk-william-h-burnham: confirmed, mental hygiene educational psychologist.
+thk-william-healy: confirmed, child guidance movement founder.
+thk-william-j-hiebert: unverified, premarital counseling co-author, thin biography.
+thk-william-j-richardson: confirmed, Heidegger scholar/Lacanian psychoanalyst.
+thk-william-jankowiak: confirmed, cross-cultural romantic love researcher.
+LIST T0724 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

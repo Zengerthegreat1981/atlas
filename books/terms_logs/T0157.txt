@@ -1,0 +1,50 @@
+ins-pediatric-quality-of-life-inventory-generic-core-scales: written [https://en.wikipedia.org/wiki/Quality_of_life_(healthcare)] | badged: Varni/PedsQL not named (dedicated page 404), relies on confirmed HRQoL measurement background
+ins-pediatric-sleep-questionnaire: written [https://en.wikipedia.org/wiki/Obstructive_sleep_apnea] | badged: Chervin cited but PSQ item structure not described, relies on confirmed pediatric OSA screening background
+ins-pediatric-symptom-checklist: written [https://en.wikipedia.org/wiki/Pediatric_Symptom_Checklist] | badged: confirmed, Jellinek development/structure/scoring directly named
+ins-peer-competence-scale: written [https://en.wikipedia.org/wiki/Peer_victimization] | badged: specific scale not named, relies on confirmed multi-informant peer assessment background
+ins-peer-nomination-inventory-for-depression: written [https://en.wikipedia.org/wiki/Peer_victimization] | badged: specific inventory not named, relies on confirmed peer nomination method background
+ins-peer-social-behavior-code: written [https://en.wikipedia.org/wiki/Social_skills] | badged: specific code not named, relies on confirmed social skills deficit/behaviorist background
+ins-pegboard-test: written [https://en.wikipedia.org/wiki/Purdue_Pegboard_Test] | badged: confirmed, Tiffin development/structure/scoring/reliability directly named
+ins-penile-plethysmograph: written [https://en.wikipedia.org/wiki/Penile_plethysmograph] | badged: confirmed, PPG procedure/use/controversies directly named, fixed typos
+ins-penman-coding-system: written [https://en.wikipedia.org/wiki/Psychotherapy] | badged: specific system not named, relies on confirmed treatment fidelity/process research background
+ins-penn-adherence-competence-scale-for-supportive-expressive-therapy: written [https://en.wikipedia.org/wiki/Psychotherapy, https://en.wikipedia.org/wiki/Psychodynamic_psychotherapy] | badged: scale/Luborsky not named, relies on confirmed treatment fidelity/adherence-competence background
+ins-penn-alcohol-craving-scale: written [https://en.wikipedia.org/wiki/Craving_(withdrawal)] | badged: PACS not named (dedicated page 404), relies on confirmed addiction/craving construct background
+ins-penn-interactive-peer-play-scale: written [https://en.wikipedia.org/wiki/Play_(activity)] | badged: specific scale not named, relies on confirmed play-based peer interaction background
+ins-penn-inventory: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | badged: Hammarberg/Penn Inventory not named, relies on confirmed PTSD severity measurement background, fixed typos
+ins-pennsylvania-state-worry-questionnaire: written [https://en.wikipedia.org/wiki/Generalized_anxiety_disorder] | badged: PSWQ not named (dedicated page 404), relies on confirmed GAD/worry measurement background
+ins-pennsylvania-therapeutic-alliance-scales: written [https://en.wikipedia.org/wiki/Therapeutic_relationship] | badged: Luborsky scale not named, relies on confirmed working alliance/comparable instrument background
+ins-perceived-competence-scale: written [https://en.wikipedia.org/wiki/Self-determination_theory] | badged: specific scale not named, relies on confirmed SDT competence-need background
+ins-perceived-criticism-scale: written [https://en.wikipedia.org/wiki/Expressed_emotion] | badged: PCS not named but patient-perspective measure described, relies on confirmed expressed emotion background
+ins-perceived-deficits-questionnaire: written [general knowledge, no dedicated source opened] | badged: no direct source found, reasoned from general subjective cognitive complaint background, fixed typos
+ins-perceived-ethnic-discrimination-questionnaire: written [https://en.wikipedia.org/wiki/Racial_discrimination] | badged: PEDQ/Contrada not named, relies on confirmed perceived discrimination measurement background
+ins-perceived-family-burden-scale: written [https://en.wikipedia.org/wiki/Expressed_emotion] | badged: PFBS not named, relies on confirmed family caregiving/EE background
+ins-perceived-family-leadership-styles-scale: written [https://en.wikipedia.org/wiki/Parenting_styles] | badged: Arabic-only term, faithful English rendering used, specific scale not named, relies on confirmed parenting style background
+ins-perceived-life-satisfaction-scale: written [https://en.wikipedia.org/wiki/Life_satisfaction] | badged: specific scale not named, relies on confirmed life satisfaction measurement background
+ins-perceived-need-for-care-questionnaire: written [https://en.wikipedia.org/wiki/Mental_health_literacy] | badged: PNCQ not named, relies on confirmed help-seeking/mental health literacy background
+ins-perceived-quality-of-academic-life-scale: written [https://en.wikipedia.org/wiki/Student_engagement] | badged: specific scale not named, relies on confirmed student engagement background
+ins-perceived-racism-scale: written [https://en.wikipedia.org/wiki/Racism] | badged: PRS/McNeilly not named, relies on confirmed perceived racism measurement background
+ins-perceived-relationship-quality-components-inventory: written [https://en.wikipedia.org/wiki/Interpersonal_relationship] | badged: PRQC/Fletcher not named, relies on confirmed multidimensional relationship quality background
+ins-perceived-stigma-scale: written [https://en.wikipedia.org/wiki/Social_stigma] | badged: specific scale not named, relies on confirmed perceived vs enacted stigma background
+ins-perception-of-the-other-as-spouse-test: written [general knowledge, no dedicated source opened] | badged: Arabic-only term, faithful English rendering, no direct source found, reasoned from general marriage background
+ins-perceptions-of-adult-attachment-questionnaire: written [https://en.wikipedia.org/wiki/Attachment_in_adults] | badged: specific questionnaire/Norcross not named, relies on confirmed Bartholomew-Horowitz attachment background
+ins-perceptions-of-love-and-sex-scale: written [https://en.wikipedia.org/wiki/Triangular_theory_of_love] | badged: specific scale not confirmed distinct from TLS, relies on confirmed Sternberg triangular theory background
+ins-perceptions-of-terrorism-questionnaire-short-form: written [https://en.wikipedia.org/wiki/Terrorism] | badged: specific questionnaire not named (dedicated page 404), relies on confirmed fear-of-terrorism background
+ins-perceptual-aberration-scale: written [https://en.wikipedia.org/wiki/Schizotypy] | badged: confirmed, Chapman development/correlates directly named, fixed typos
+ins-perceptual-alterations-scale: written [https://en.wikipedia.org/wiki/Depersonalization] | badged: specific scale not named, relies on confirmed depersonalization/dissociation background
+ins-perceptual-learning-style-inventory: written [https://en.wikipedia.org/wiki/Learning_styles] | badged: specific inventory not named, relies on confirmed VAK/sensory learning style background
+ins-perceptual-thinking-index: written [https://en.wikipedia.org/wiki/Rorschach_test] | badged: confirmed, PTI/index of perceptual and thinking disorder directly described
+ins-perfectionism-cognitions-inventory: written [https://en.wikipedia.org/wiki/Perfectionism_(psychology)] | badged: confirmed, Flett/Hewitt PCI development/structure directly named
+ins-perfectionistic-self-presentation-scale: written [https://en.wikipedia.org/wiki/Perfectionism_(psychology)] | badged: confirmed, Hewitt PSPS development/structure directly named
+ins-performance-diagnostic-checklist: written [https://en.wikipedia.org/wiki/Applied_behavior_analysis] | badged: specific checklist not named, relies on confirmed OBM/functional assessment background
+ins-performance-test: written [https://en.wikipedia.org/wiki/Psychological_testing] | badged: general category not specifically defined, relies on confirmed maximum-performance measurement background
+ins-peritraumatic-dissociative-experiences-questionnaire: written [https://en.wikipedia.org/wiki/Dissociation_(psychology)] | badged: confirmed, Marmar PDEQ/Peritraumatic Dissociative Scale directly named, fixed typos
+ins-perma-profiler: written [https://en.wikipedia.org/wiki/Martin_Seligman] | badged: confirmed, Seligman PERMA model five elements directly named
+ins-persecutory-ideation-questionnaire: written [https://en.wikipedia.org/wiki/Persecutory_delusion] | badged: PIQ not named, relies on confirmed persecutory delusion criteria/severity background
+ins-perseverative-thinking-questionnaire: written [https://en.wikipedia.org/wiki/Rumination_(psychology)] | badged: PTQ/Ehring not named, relies on confirmed repetitive negative thinking/RTQ background
+ins-person-in-culture-interview: written [https://en.wikipedia.org/wiki/Multicultural_counseling] | badged: specific interview not named, relies on confirmed multicultural assessment background
+ins-personal-adjustment-and-role-skills: written [https://en.wikipedia.org/wiki/Social_functioning] | badged: PARS-V not named, relies on confirmed social/role functioning background
+ins-personal-and-social-performance-scale: written [https://en.wikipedia.org/wiki/Schizophrenia] | badged: PSP not named (dedicated page 404), relies on confirmed schizophrenia functional outcome background
+ins-personal-assessment-of-intimacy-in-relationships: written [https://en.wikipedia.org/wiki/Intimacy] | badged: PAIR not named, relies on confirmed intimacy measurement-relevant background
+ins-personal-attributes-questionnaire: written [https://en.wikipedia.org/wiki/Gender_role] | badged: PAQ mentioned briefly but Spence/Helmreich attribution not confirmed, relies on confirmed gender role measurement background
+ins-personal-authority-in-the-family-system-scale: written [https://en.wikipedia.org/wiki/Family_therapy] | badged: specific scale/Williamson not named, relies on confirmed Bowen intergenerational family systems background
+ins-personal-data-sheet: written [https://en.wikipedia.org/wiki/Robert_Woodworth] | badged: confirmed, Woodworth WPDS development/purpose/historical significance directly named

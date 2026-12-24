@@ -1,0 +1,50 @@
+ins-marital-satisfaction-inventory-brief: written [WebSearch - Snyder MSI-B, Arabic validation study, cross-linked] | badged: confirmed
+ins-marital-satisfaction-inventory-revised: written [WebSearch - Snyder MSI-R, cross-cultural validation, cross-linked] | badged: confirmed
+ins-marital-status-inventory: written [WebSearch - Weiss Cerreto 1980, discriminant validity questioned] | badged: confirmed
+ins-markova-and-berrios-insight-scale: written [WebSearch - 1992, Spanish/Portuguese adaptations, typo fixed] | badged: confirmed
+ins-marlowe-crowne-social-desirability-scale: written [WebSearch - Crowne Marlowe 1960] | badged: confirmed
+ins-maroondah-assessment-profile-for-problem-gambling: written [WebSearch - Chinese G-MAP validation, typo fixed] | badged: confirmed
+ins-marriage-readiness-components-scale: written [WebSearch - no direct match, related Arabic scales found] | badged: unverified
+ins-martin-larsen-approval-motivation-scale: written [WebSearch - Martin 1984, no primary reliability coefficients] | badged: unverified
+ins-martin-temperament-assessment-battery: written [WebSearch - Roy Martin 1988, confused with Lab-TAB] | badged: unverified
+ins-masculine-behavior-scale: written [WebSearch - Snell 1989, secondary claims unconfirmed] | badged: unverified
+ins-masculine-gender-role-stress-scale: written [WebSearch - Eisler Skidmore 1987, Turkish adaptation] | badged: confirmed
+ins-masculinity-femininity-scale: written [WebSearch - generic name, Terman-Miles vs MMPI Mf, 2024 measurement error critique] | badged: unverified
+ins-maslach-burnout-inventory: written [WebSearch - Maslach Jackson 1981, factor structure inconsistency] | badged: confirmed
+ins-maslow-emotional-security-inventory: written [WebSearch - Maslow 1952, only derivative scales found] | badged: unverified
+ins-maslow-security-insecurity-inventory: written [same instrument as ins-maslow-emotional-security-inventory, cross-linked] | badged: unverified
+ins-massachusetts-general-hospital-hairpulling-scale: written [WebSearch - Keuthen MGH-HPS, inconsistent test-retest across studies] | badged: confirmed
+ins-masselon-test: written [WebSearch - no definition found, likely obscure/historical term] | badged: unverified
+ins-mastery-and-pieasure-record: written [WebSearch - Beck 1979 clinical self-monitoring tool, not standardized instrument] | badged: unverified
+ins-matching-familiar-figures-test: written [WebSearch - Kagan 1964, thin validity evidence] | badged: confirmed
+ins-matching-person-and-technology: written [WebSearch - Scherer 1986, no direct coefficients found] | badged: unverified
+ins-maternal-infant-bonding-survey: written [WebSearch - Taylor et al 2005, high correlation with mood] | badged: confirmed
+ins-mathematics-anxiety-rating-scale-revised: written [WebSearch - Richardson Suinn 1972/Hopko 2003, no direct MARS-R report] | badged: confirmed
+ins-matrics-consensus-cognitive-battery: written [WebSearch - MCCB, strong test-retest, typo fixed] | badged: confirmed
+ins-matson-evaluation-of-social-skills: written [WebSearch - MESSY, cross-cultural variation] | badged: confirmed
+ins-mattis-dementia-rating-scale: written [WebSearch - Mattis 1973/1988, strong internal consistency, typo fixed] | badged: confirmed
+ins-maudsley-addiction-profile: written [WebSearch - Marsden et al 1998, strong cross-national reliability] | badged: confirmed
+ins-maudsley-medical-questionnaire: written [WebSearch - Eysenck 1952, no direct coefficients, superseded by MPI/EPQ] | badged: unverified
+ins-maudsley-obsessive-compulsive-inventory: written [WebSearch - Hodgson Rachman 1977, limited symptom coverage] | badged: confirmed
+ins-maudsley-personality-inventory: written [WebSearch - Eysenck 1959, excellent reliability per 1965 review, cross-linked] | badged: confirmed
+ins-maudsley-personality-scale: written [same instrument as MPI, cross-linked] | badged: confirmed
+ins-mayo-portland-adaptability-inventory: written [WebSearch - 2023 systematic review, inpatient vs outpatient reliability gap] | badged: confirmed
+ins-maze: written [WebSearch - Porteus Maze Test, originator-only reliability claim] | badged: confirmed
+ins-mcarthur-health-and-behavior-questionnaire: written [WebSearch - Essex et al 2002, distinguished from unrelated SCI HBQ] | badged: confirmed
+ins-mccarthy-scales-of-children-s-abilities: written [WebSearch - Basque/Irish/Malaysian validation studies] | badged: confirmed
+ins-mccoy-female-sexuality-questionnaire: written [WebSearch - Italian validation Rellini 2005, original lacks data] | badged: confirmed
+ins-mcgill-illness-narrative-interview: written [WebSearch - qualitative interview, no quant psychometrics] | badged: unverified
+ins-mcgill-object-relations-scale: written [WebSearch - Dymetryszyn 1997, single study, no figures] | badged: unverified
+ins-mcgill-pain-questionnaire: written [WebSearch - Melzack 1975, strong reliability, flagged critiques] | badged: confirmed
+ins-mcgill-picture-anomalies-test: written [WebSearch - Hebb Morton, no diagnostic value per follow-up studies] | badged: unverified
+ins-mcglashan-semistructured-interview: written [WebSearch - no exact named instrument found, typo fixed] | badged: unverified
+ins-mclean-screening-instrument-for-borderline-personality-disorder: written [WebSearch - Zanarini 2003, cutoff varies by population] | badged: confirmed
+ins-mcmaster-clinical-rating-scale: written [WebSearch - developer-only evidence, adequate reliability] | badged: confirmed
+ins-mcmaster-family-assessment-device: written [WebSearch - Epstein 1983, subscale overlap flagged] | badged: confirmed
+ins-mcmaster-health-index-questionnaire: written [WebSearch - Chambers 1976/1982, domain reliability varies] | badged: confirmed
+ins-mcneil-sjostrom-scale: written [WebSearch - no psychometric data located, typo fixed] | badged: unverified
+ins-means-ends-problem-solving-procedure: written [WebSearch - Platt Spivack 1971, validity seriously questioned] | badged: unverified
+ins-measure-of-awareness-and-coping-in-autobiographical-memory: written [WebSearch - no primary source located] | badged: unverified
+ins-measure-of-criminal-attitudes-and-associates: written [WebSearch - strong 4-factor structure, N=72099 Texas study] | badged: confirmed
+ins-measure-of-disordered-personality-functioning-mdpf: written [WebSearch - no psychometric data, non-academic source only] | badged: unverified
+ins-measure-of-offender-thinking-styles: written [WebSearch - Mandracchia Morgan 2011, 3-factor CFA support] | badged: confirmed

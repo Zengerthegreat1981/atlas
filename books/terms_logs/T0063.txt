@@ -1,0 +1,50 @@
+dis-apraxia: written [Wikipedia; Merck Manuals; NIH MedGen 115961 via WebSearch] | badged: none (confirmed)
+dis-aprosexia: written [Merriam-Webster; WikiDoc; cun.es Diccionario Médico via WebSearch] | badged: none (confirmed)
+dis-aprosodia: written [Wikipedia; MedLink Neurology; PMC7510567 via WebSearch] | badged: none (confirmed)
+dis-aquaphobia: written [Wikipedia; Cleveland Clinic; Healthline via WebSearch] | badged: none (confirmed)
+dis-arachibutyrophobia: written [BetterHelp; United We Care; Klarity Health via WebSearch; low-tier sources] | badged: unverified
+dis-arachnophobia: written [Psychology Today; PMC5674525; SingleCare via WebSearch] | badged: none (confirmed)
+dis-arithmomania: written [Wikipedia; Simply Psychology; Choosing Therapy via WebSearch] | badged: none (confirmed)
+dis-arithmophobia: written [Cleveland Clinic; Wikipedia numerophobia; Klarity Health via WebSearch] | badged: none (confirmed)
+dis-arrhenophobia: written [Cleveland Clinic androphobia; Ro Health Guide; Psicología y Mente via WebSearch; term confirmed mainly as synonym] | badged: unverified
+dis-arsonphobia: written [Cleveland Clinic pyrophobia; Wikipedia via WebSearch; term not independently confirmed] | badged: unverified
+dis-asocial-personality: written [Wikipedia antisocial personality disorder; Harvard Health via WebSearch; term not confirmed as distinct historical diagnosis] | badged: unverified
+dis-asomatagnosia: written [Wikipedia asomatognosia; Cortex 2018; Frontiers in Psychology 2020 via WebSearch] | badged: none (confirmed)
+dis-associative-visual-agnosia: written [Wikipedia; Healthline; PubMed 11149704 via WebSearch] | badged: none (confirmed)
+dis-asthenic-personality-disorder: written [Kidzsearch wiki; Psychiatry Online Focus via WebSearch; DSM-II text not directly retrieved] | badged: unverified
+dis-asthenophobia: written [Redkiwiapp.com; Science of People; Cleveland Clinic via WebSearch; low-tier sources] | badged: unverified
+dis-asthma: written [PubMed 27817815; PMC9142921; PMC10163458 via WebSearch] | badged: none (confirmed)
+dis-astraphobia: written [Wikipedia; Cleveland Clinic; Healthline via WebSearch] | badged: none (confirmed)
+dis-asymbolia: written [Wikipedia pain asymbolia; PMC8626377; Philosophy of Science 2025 via WebSearch] | badged: none (confirmed)
+dis-asymptomatic-neurocognitive-impairment: written [PMC4265066; PMC3260107; PubMed 17914061 via WebSearch] | badged: none (confirmed)
+dis-ataxia: written [NINDS; Mayo Clinic; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-atelophobia: written [Cleveland Clinic; BetterHelp; Choosing Therapy via WebSearch; clinical validity disputed] | badged: unverified
+dis-atephobia: written [Science of People; Miami University phobia list via WebSearch; definitions conflict, term unconfirmed] | badged: unverified
+dis-attachment-disorder-of-infancy: written [Wikipedia attachment disorder; AJP 1998; PMC4127428 via WebSearch] | badged: none (confirmed)
+dis-attachment-disorders: written [PMC4342270; PMC7227130; LibreTexts via WebSearch] | badged: none (confirmed)
+dis-attentional-dyslexia: written [PMC4290487; Frontiers in Psychology 2014 via WebSearch] | badged: none (confirmed)
+dis-atychiphobia: written [Cleveland Clinic; Healthline; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-atypical-anorexia-nervosa: written [PMC9035356; Journal of Eating Disorders; PMC5867898 via WebSearch] | badged: none (confirmed)
+dis-atypical-conduct-disorder: written [NHS ICD-10 classbrowser; Bionity.com via WebSearch; exact term not confirmed against WHO text] | badged: unverified
+dis-atypical-depression: written [Wikipedia; PubMed 19741592; PsychDB via WebSearch] | badged: none (confirmed)
+dis-atypical-dissociative-disorder: written [scales.arabpsychology.com; Wikipedia OSDD; Headway.co via WebSearch; historical claim unverified] | badged: unverified
+dis-atypical-eating-disorder: written [Wikipedia EDNOS/OSFED; NEDA; Beat Eating Disorders via WebSearch] | badged: none (confirmed)
+dis-atypical-facial-pain: written [Wikipedia; IASP; ICHD-3 via WebSearch] | badged: none (confirmed)
+dis-atypical-gender-identity-disorder: written [WHO ICD FAQ; gesund.bund.de; Psychiatric News via WebSearch; exact ICD-10 F64.8 wording unconfirmed] | badged: unverified
+dis-atypical-impulse-control-disorder: written [Wikipedia; AJP 149.3.318; EBSCO via WebSearch; exact term not used in sources] | badged: none (confirmed)
+dis-atypical-paranoid-disorder: written [INHN.org DSM-III Appendix IV; PubMed 31080154; AJP 146.8.953 via WebSearch] | badged: none (confirmed)
+dis-atypical-paraphilia: written [Archives of Sexual Behavior 2010 Kafka; Wikipedia; Merck Manuals via WebSearch] | badged: none (confirmed)
+dis-atypical-psychosis: written [PMC9303716; PMC6189064; PubMed 27414748 via WebSearch] | badged: none (confirmed)
+dis-atypical-specific-developmental-disorder: written [NHS ICD-10 classbrowser; gesund.bund.de; Sprypt via WebSearch] | badged: none (confirmed)
+dis-atypical-stereotyped-movement-disorder: written [Disease Ontology DOID:2303; gesund.bund.de; AAPC via WebSearch] | badged: none (confirmed)
+dis-atypical-tic-disorder: written [gesund.bund.de; Wikipedia; icdlist.com via WebSearch] | badged: none (confirmed)
+dis-aulophobia: written [Wiktionary; Drlogy; Klarity Health via WebSearch; conflicting definitions found] | badged: unverified
+dis-autassassinophilia: written [Wikipedia; Downing 2004 Sexuality and Culture; Psychology Today via WebSearch] | badged: unverified
+dis-autism: written [APA DSM-5-TR; Autism Speaks; CDC via WebSearch] | badged: none (confirmed)
+dis-autism-in-childhood: written [gesund.bund.de; NHS ICD-10 classbrowser; NCBI NBK92974 via WebSearch] | badged: none (confirmed)
+dis-autistic-disorder: written [University of Oregon Autism History Project; Transmitter Spectrum; Springer 2021 via WebSearch] | badged: none (confirmed)
+dis-autistic-psychopathy: written [Wikipedia Hans Asperger; University of Oregon Autism History Project; PMC5907291 via WebSearch] | badged: none (confirmed)
+dis-autoagonistophilia: written [Wikipedia autagonistophilia; Merck Manuals; EBSCO via WebSearch; spelling variant] | badged: unverified
+dis-autodysomophobia: written [Merck Manuals olfactory reference disorder; Wikipedia; PubMed 20533369 via WebSearch] | badged: none (confirmed)
+dis-autohypnotic-amnesia: written [MSD Manuals; Merck Manuals dissociative amnesia via WebSearch; exact term unconfirmed] | badged: unverified
+dis-autoimmune-disease: written [PMC9903299; UC Davis Health 2024; UC Davis Health 2025 via WebSearch] | badged: none (confirmed)

@@ -1,0 +1,14 @@
+content/en/thinkers/thk-arvid-carlsson.md
+content/en/thinkers/thk-david-clark.md
+content/en/thinkers/thk-david-kupfer.md
+content/en/thinkers/thk-edmund-bourne.md
+content/en/thinkers/thk-frederick-goodwin.md
+content/en/thinkers/thk-henry-steadman.md
+content/en/thinkers/thk-james-garbarino.md
+content/en/thinkers/thk-jonas-rappeport.md
+content/en/thinkers/thk-judith-herman.md
+content/en/thinkers/thk-julius-axelrod.md
+content/en/thinkers/thk-kurt-schneider.md
+content/en/thinkers/thk-laurence-kirmayer.md
+content/en/thinkers/thk-marsha-linehan.md
+content/en/thinkers/thk-nancy-andreasen.md

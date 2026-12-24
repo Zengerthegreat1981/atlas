@@ -1,0 +1,24 @@
+KEEP content/en/schools/sch-applied-anthropology-expanded.md
+FROM content/en/schools/scl-applied-anthropology.md
+NOTE Same field overview; twin is longer and has the inbound link. The c2 note also named the development page, which is a different subfield (next row).
+
+KEEP content/en/schools/sch-applied-anthropology-development.md
+FROM content/en/schools/scl-development-anthropology.md
+NOTE Both are "Development Anthropology"; twin is longer and better linked (slug says "applied", title does not).
+
+KEEP content/en/schools/sch-digital-anthropology.md
+FROM content/en/schools/scl-digital-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/schools/sch-linguistic-anthropology-expanded.md
+FROM content/en/schools/scl-linguistic-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/schools/sch-queer-anthropology.md
+FROM content/en/schools/scl-queer-anthropology.md
+NOTE Same field; longer and linked.
+
+KEEP content/en/concepts/con-disability-anthropology.md
+FROM content/en/schools/scl-disability-anthropology.md
+NOTE Same field; twin is typed as a school despite the con- prefix, longer and linked.
+

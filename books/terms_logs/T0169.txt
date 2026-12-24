@@ -1,0 +1,50 @@
+ins-schizophrenia-quality-of-life-questionnaire: written [WebSearch - S-QoL 18 Boyer, 8-factor CFA confirmed 2013] | badged: confirmed
+ins-schizophrenia-quality-of-life-scale: written [WebSearch - SQLS Wilkinson 2000, alpha satisfactory, SQLS-R4] | badged: confirmed
+ins-schizophrenia-substance-abuse-interview-schedule: written [WebSearch - no exact match, related AUS/DUS/PRISM-IV] | badged: unverified
+ins-schizophrenia-suicide-risk-scale: written [WebSearch - SSRS Taiminen 2001, low anamnestic consistency] | badged: confirmed
+ins-schizotypal-personality-questionnaire: written [WebSearch - SPQ Raine, alpha .91, SPQ-B/SPQ-BR] | badged: confirmed
+ins-schizotypal-symptom-inventory: written [WebSearch - no exact match, related Kendler SIS-R] | badged: unverified
+ins-schizotypic-syndrome-questionnaire: written [WebSearch - SSQ van Kampen 2006, 3-factor structure] | badged: confirmed
+ins-scholastic-assessment-test: written [WebSearch - SAT, College Board predictive validity studies] | badged: confirmed
+ins-schonell-test: written [WebSearch - Schonell 1945, no coefficients, called outdated] | badged: unverified
+ins-school-adjustment-scale-university-students: written [WebSearch - Arabic scale, South Valley 2024 n=136] | badged: unverified
+ins-school-adjustment-test: written [WebSearch - Arabic test, Fayoum 6-indicator factor analysis] | badged: unverified
+ins-school-age-temperament-inventory: written [WebSearch - SATI McClowry 2003, weak withdrawal subscale Thai] | badged: confirmed
+ins-school-archival-records-search: written [WebSearch - SARS Walker 1991, out of print, no coefficients] | badged: unverified
+ins-school-counselor-burnout-scale: written [WebSearch - Arabic Maslach adaptation, Mostaganem thesis] | badged: unverified
+ins-school-motivation-analysis-test: written [WebSearch - SMAT Boyle 1989, Cooper Kline critique] | badged: unverified
+ins-school-phobia-scale: written [WebSearch - no exact match, related SRAS-R alpha .93] | badged: unverified
+ins-school-refusal-assessment-scale: written [WebSearch - SRAS-R, avoidance subscale alpha/omega .93] | badged: confirmed
+ins-school-situations-questionnaire: written [WebSearch - no exact match, possible Schaefer Watkins Canivez 2000] | badged: unverified
+ins-school-social-behavior-scales: written [WebSearch - SSBS/SSBS-2, internal consistency .94-.98] | badged: confirmed
+ins-school-stress-scale: written [WebSearch - no exact match, related Arabic coping/stress scales] | badged: unverified
+ins-school-violence-behaviors-scale: written [WebSearch - no exact match, related Arabic/Ecuadorian scales] | badged: unverified
+ins-school-violence-scale: written [WebSearch - no exact match, related Bahrain/Egypt scales] | badged: unverified
+ins-schwartz-outcomes-scale-10: written [WebSearch - SOS-10, Czech alpha .92, Farsi alpha .96] | badged: confirmed
+ins-schwartz-value-survey: written [WebSearch - SVS 10-value model, Turkish validity critique] | badged: confirmed
+ins-schwarz-getter-interparental-influence-scale: written [WebSearch - no exact match, related CPIC/Kerig scales] | badged: unverified
+ins-scientific-imagination-test: written [WebSearch - no exact match, related Arabic kindergarten tests] | badged: unverified
+ins-scoff-questionnaire: written [WebSearch - SCOFF Morgan 1999, sensitivity varies 53-95%] | badged: confirmed
+ins-score-index-of-family-functioning: written [WebSearch - SCORE-15/28, EFTA adopted, good reliability] | badged: confirmed
+ins-screen-child-anxiety-related-emotional-disorders: written [WebSearch - SCARED, mixed test-retest reliability] | badged: confirmed
+ins-screen-for-cognitive-impairment-for-psychiatry: written [WebSearch - SCIP-G parallel-form r .69-.76] | badged: confirmed
+ins-screen-for-posttraumatic-stress-symptoms: written [WebSearch - SPTSS Carlson 2001, no psychometric data found] | badged: unverified
+ins-screener-and-opioid-assessment-for-patients-with-pain: written [WebSearch - SOAPP-R alpha .88, AUC .74-.827] | badged: confirmed
+ins-screening-test: written [WebSearch - general concept, Trevethan 2017 sensitivity/specificity review] | badged: confirmed
+ins-screening-tool-for-early-predictors-of-ptsd: written [WebSearch - STEPP, sensitivity varies .73-.96] | badged: confirmed
+ins-seashore-measure-of-musical-talents: written [WebSearch - Seashore 1919/1960, no coefficients found] | badged: unverified
+ins-seashore-rhythm-test: written [WebSearch - SRT Halstead-Reitan, 1997 study "not a good test"] | badged: confirmed
+ins-seasonal-pattern-assessment-questionnaire: written [WebSearch - SPAQ Rosenthal 1984, weak kappa .19-.47] | badged: confirmed
+ins-sechs-faktoren-test: written [WebSearch - no direct source, related German BFI-2/HEXACO] | badged: unverified
+ins-secure-base-scoring-system: written [WebSearch - secure base script scoring, r=.54 test-retest] | badged: confirmed
+ins-seeking-of-noetic-goals-test: written [WebSearch - SONG Crumbaugh 1977, second factor unreliable] | badged: confirmed
+ins-seguin-form-board-test: written [WebSearch - Pintner Paterson, Indian study ~0.9 reliability] | badged: confirmed
+ins-selection-index: written [WebSearch - no exact instrument found, EAS illustrative comparison] | badged: unverified
+ins-self-anchored-scale: written [WebSearch - Nugent, 1993 self-esteem study unacceptably low reliability] | badged: unverified
+ins-self-and-interpersonal-functioning-scale-sifs: written [WebSearch - SIFS DSM-5 AMPD, German/Russian/Polish adaptations] | badged: confirmed
+ins-self-appraisal-of-illness-questionnaire: written [WebSearch - SAIQ Marks 2000, PANSS r=.58] | badged: confirmed
+ins-self-as-context-tracking-sheet: written [WebSearch - no direct data, related SACS Zettle] | badged: unverified
+ins-self-assessed-wisdom-scale: written [WebSearch - SAWS 40-item, factor structure fails to replicate] | badged: confirmed
+ins-self-assessment-guide: written [WebSearch - no source located] | badged: unverified
+ins-self-assessment-manikin: written [WebSearch - SAM Bradley Lang 1994, r=.63 valence] | badged: confirmed
+ins-self-awareness-of-deficits-interview: written [WebSearch - SADI ICC=.94 test-retest, AQ r=.62] | badged: confirmed

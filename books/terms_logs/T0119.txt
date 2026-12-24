@@ -1,0 +1,50 @@
+ins-cornell-medical-index: written [WebSearch summary] | CMI confirmed, limitations noted | badged: confirmed
+ins-cornell-scale-for-depression-in-dementia: written [WebSearch summary] | Alexopoulos CSDD confirmed well via search | badged: confirmed
+ins-cornell-service-index: written [WebSearch summary] | Sirey CSI confirmed for reliability, no validity data found | badged: confirmed
+ins-cornell-word-form-test: written [WebSearch - no source found for this exact instrument] | badged: unverified
+ins-corporate-culture-questionnaire: written [WebSearch summary] | Walker/Symon/Davies CCQ confirmed, validity gap noted | badged: confirmed
+ins-corporate-ethical-values-scale: written [WebSearch - no psychometric data found for original Hunt/Wood/Chonko scale, distinguished from Kaptein CEV] | badged: unverified
+ins-correction-scale: written [WebSearch summary] | MMPI K scale confirmed, K-correction validity mixed | badged: confirmed
+ins-correctional-institution-environment-scale: written [WebSearch summary] | Moos CIES confirmed, Wright & Boudouris validity critique noted | badged: confirmed
+ins-correctional-offender-management-profiling-for-alternative-sanctions: written [WebSearch summary] | COMPAS confirmed, racial bias controversy documented | badged: confirmed
+ins-correctional-treatment-resistance-scale: written [WebSearch - Shearer & Ogan 2002 study found but coefficients not in abstract] | badged: unverified
+ins-corrective-feedback-self-efficacy-instrument: written [WebSearch summary] | Page & Hulse-Killacky 1999 CFSI confirmed, coefficients not found | badged: confirmed
+ins-costs-of-non-assertiveness-scale: written [WebSearch - no source found for this exact Arabic scale] | badged: unverified
+ins-cottraux-panic-scale: written [WebSearch - no distinct panic scale found, closest related Cottraux Fear Questionnaire validation] | badged: unverified
+ins-counseling-needs-scale: written [WebSearch - generic category, multiple distinct Arabic versions found, specific one unconfirmed] | badged: unverified
+ins-counselling-and-therapeutic-beliefs-scale-based-on-the-theory-of-planned-behavior: written [WebSearch - Al-Hadidi study found, coefficients not accessed] | badged: unverified
+ins-counselor-activity-self-efficacy-scale: written [WebSearch summary] | Lent/Hill/Hoffman CASES confirmed well across languages | badged: confirmed
+ins-counselor-effectiveness-rating-scale: written [WebSearch summary] | Atkinson & Wampold CERS confirmed, intrascale correlation critique noted | badged: confirmed
+ins-countertransference-factors-inventory: written [WebSearch summary] | Van Wagoner/Gelso/Hayes CFI confirmed, psychometric limitations documented | badged: confirmed
+ins-couple-attachment-joint-interview: written [WebSearch - Fisher & Crandell 2001 CAJI, minimal empirical work found] | badged: unverified
+ins-couple-therapeutic-alliance-scale-revised: written [WebSearch - Pinsof/Catherall family confirmed, CTAS-R specific coefficients not found] | badged: unverified
+ins-couples-critical-incidents-check-list: written [WebSearch - no source found under this name] | badged: unverified
+ins-couples-illness-communication-scale: written [WebSearch summary] | Arden-Close CICS confirmed well | badged: confirmed
+ins-couples-precounseling-inventory: written [WebSearch - Stuart & Jacobson CPCI identified via Buros, no coefficients found] | badged: unverified
+ins-couples-satisfaction-index: written [WebSearch summary] | Funk & Rogge CSI confirmed strongly, cross-cultural validation | badged: confirmed
+ins-couples-therapy-alliance-scale: written [WebSearch - Pinsof & Catherall family confirmed, cross-linked to CTAS-R] | badged: unverified
+ins-courtauld-emotional-control-scale: written [WebSearch summary] | Watson & Greer CECS confirmed well, cross-culturally validated | badged: confirmed
+ins-crafft: written [WebSearch summary] | Knight et al. CRAFFT confirmed well | badged: confirmed
+ins-craving-log: written [WebSearch - clinical self-monitoring worksheet, not a standardized instrument] | badged: unverified
+ins-crawford-small-parts-dexterity-test: written [WebSearch - no specific coefficients found, out of print] | badged: unverified
+ins-creative-personality-traits-checklist: written [WebSearch - no exact Arabic match found, Gough CPS closest related] | badged: unverified
+ins-credibility-expectancy-questionnaire: written [WebSearch summary] | Devilly & Borkovec CEQ confirmed strongly | badged: confirmed
+ins-crime-related-ptsd-scale: written [WebSearch summary] | CR-PTSD Scale (SCL-90-R derived) confirmed via concurrent validity | badged: confirmed
+ins-criminal-attitudes-to-violence-scale: written [WebSearch summary] | Polaschek/Collie/Walkey CAVS confirmed well | badged: confirmed
+ins-criminal-cognitions-scale: written [WebSearch summary] | Tangney/Stuewig/Furukawa CCS (Criminogenic Cognitions Scale) confirmed | badged: confirmed
+ins-criminal-sentiments-scale-modified: written [WebSearch summary] | Shields & Simourd CSS-M confirmed, cross-cultural validation noted | badged: confirmed
+ins-criminogenic-thinking-profile: written [WebSearch summary] | Mitchell & Tafrate CTP confirmed, mixed subsequent support noted | badged: confirmed
+ins-criminogenic-cognitions-scale: written [WebSearch summary] | duplicate of ins-criminal-cognitions-scale, cross-linked | badged: confirmed
+ins-crisis-stabilization-scale: written [WebSearch - Balkin CriSS identified, no published figures found] | badged: unverified
+ins-crisis-triage-rating-scale: written [WebSearch summary] | Bengelsdorf et al. CTRS confirmed for predictive validity | badged: confirmed
+ins-criteria-based-content-analysis: written [WebSearch summary] | CBCA confirmed, meta-analysis discourages summary scores | badged: confirmed
+ins-crites-career-maturity-inventory: written [WebSearch summary] | Crites CMI confirmed, weak internal consistency documented | badged: confirmed
+ins-critical-flicker-fusion: written [WebSearch summary] | CFF confirmed reliable but contested validity as arousal/diagnostic marker | badged: confirmed
+ins-critical-ingredients-of-community-management: written [WebSearch - no source found under this exact name] | badged: unverified
+ins-cronholm-ottosson-depression-scale: written [WebSearch - historical scale, no direct psychometric data found] | badged: unverified
+ins-cross-cultural-counseling-inventory-revised: written [WebSearch summary] | LaFromboise CCCI-R confirmed well, Malaysian adaptation | badged: confirmed
+ins-cross-cultural-personality-assessment-inventory: written [WebSearch summary] | Cheung CPAI confirmed well cross-culturally | badged: confirmed
+ins-cross-cutting-measures: written [WebSearch summary] | DSM-5 Cross-Cutting Symptom Measures confirmed via Field Trials | badged: confirmed
+ins-cross-group-friendships-scale: written [WebSearch - no exact source found, related ICIS found] | badged: unverified
+ins-cross-racial-identity-scale: written [WebSearch summary] | Vandiver/Cross/Worrell CRIS confirmed well | badged: confirmed
+ins-crown-crisp-experiential-index: written [WebSearch summary] | CCEI confirmed, factor structure caveat noted | badged: confirmed

@@ -1,0 +1,50 @@
+dis-haphephobia: written [Cleveland Clinic; Wikipedia; MentalHealth.com via WebSearch] | badged: none (confirmed)
+dis-harpaxophobia: written [Psicologia y Mente; Miami University phobia list; Harvard Health via WebSearch; mixed quality sources] | badged: unverified
+dis-hartnup-disease: written [MedlinePlus Genetics; Merck Manuals; PMC495328 via WebSearch] | badged: none (confirmed)
+dis-hashimotos-thyroiditis: written [PMC5402495; PMC4980907; Frontiers in Psychiatry 2025 via WebSearch] | badged: none (confirmed)
+dis-head-trauma: written [PMC3182011; PubMed 24820171; PubMed 21323264 via WebSearch] | badged: none (confirmed)
+dis-health-anxiety-disorder: written [MSD Manuals; Merck Manuals; Carepatron via WebSearch] | badged: none (confirmed)
+dis-heart-disease-and-panic-disorder: written [PMC5149447; PMC2528236; PMC3340909 via WebSearch] | badged: none (confirmed)
+dis-heart-focused-anxiety-hfa: written [Eifert et al 2000; PMC9124936; Frontiers in Psychiatry 2022 via WebSearch] | badged: none (confirmed)
+dis-heart-neurosis: written [Wikipedia Da Costa syndrome; LITFL; DocCheck Flexikon via WebSearch] | badged: none (confirmed)
+dis-heavy-metal-toxicity: written [MedLink Neurology; PMC4158644; CDC Stacks via WebSearch; mostly case series and older reports] | badged: unverified
+dis-hebephilia: written [Wikipedia; JAAPL commentary; dx.doi.org 10.1007/s10508-015-0542-0 via WebSearch] | badged: none (confirmed)
+dis-hebephrenia: written [Wikipedia; Cambridge Core; Elsevier Revista Colombiana de Psiquiatria via WebSearch] | badged: none (confirmed)
+dis-heresyphobia: written [Wikipedia heresy; Wikisource 1911 Britannica; Klarity Health via WebSearch; term not confirmed, inferred] | badged: unverified
+dis-heroin-dependence: written [CDC; CU training materials; VA/DoD guideline addendum via WebSearch] | badged: none (confirmed)
+dis-herpes-encephalitis: written [Psychiatryonline JNCN; AJP ajp.133.2.165; Medscape via WebSearch] | badged: none (confirmed)
+dis-herpetophobia: written [Wikipedia; Healthline; DoveMed via WebSearch] | badged: none (confirmed)
+dis-heterophobia: written [Merriam-Webster; Dictionary.com; WBEZ 2013 via WebSearch; contested term] | badged: unverified
+dis-hierarchy-of-anxiety-levels: written [Wikipedia systematic desensitization; SimplyPsychology; Athabasca University via WebSearch] | badged: none (confirmed)
+dis-hierophobia: written [Klarity Health; Phrontistery; WordInfo.info via WebSearch] | badged: unverified
+dis-high-functioning-autism: written [Cleveland Clinic; Child Mind Institute via WebSearch] | badged: none (confirmed)
+dis-higher-functioning-autism-spectrum-disorder: written [Cleveland Clinic; Child Mind Institute; PubMed 31215791 via WebSearch; term not distinctly defined from high-functioning] | badged: unverified
+dis-hikikomori: written [Cambridge Core; PMC6953582; PubMed 31148350 via WebSearch] | badged: none (confirmed)
+dis-hippophobia: written [Wikipedia Equinophobia; Cleveland Clinic; DoveMed via WebSearch] | badged: none (confirmed)
+dis-hippopotomonstrosesquippedaliophobia: written [Vocabulary.com; Healthline; BetterHelp via WebSearch; clinical status claims unverified] | badged: unverified
+dis-histrionic-personality-disorder-hpd: written [Merck Manuals; MSD Manuals; NCBI NBK542325 via WebSearch] | badged: none (confirmed)
+dis-hiv: written [University of Washington hiv.uw.edu; Johns Hopkins Psychiatry Guide; PMC4319681 via WebSearch] | badged: none (confirmed)
+dis-hiv-associated-dementia: written [MSD Manuals; Merck Manuals; PubMed 17914061 via WebSearch] | badged: none (confirmed)
+dis-hiv-associated-neurocognitive-disorder: written [PubMed 17914061; NCBI NBK507700; PMC4265066 via WebSearch] | badged: none (confirmed)
+dis-hobophobia: written [Wikiwand Aporophobia; NeuroLaunch; Phrontistery via WebSearch; term not confirmed, closest match aporophobia] | badged: unverified
+dis-hodophobia: written [Wikipedia; WebMD; DoveMed via WebSearch] | badged: none (confirmed)
+dis-homichlophobia: written [Dictionary.com; Phrontistery; Psicologia y Mente via WebSearch] | badged: none (confirmed)
+dis-homicidomania: written [Encyclopedia.com Manias; NCBI PMC5093421; Dictionary.com via WebSearch; obsolete term] | badged: unverified
+dis-homicidophilia: written [Merck Manuals; MSD Manuals; Wikipedia Lust Murder via WebSearch; term not directly confirmed] | badged: unverified
+dis-homocystinuria: written [Merck Manuals; PMC4470953; PMC2830775 via WebSearch] | badged: none (confirmed)
+dis-hopelessness-depression-hd: written [Abramson Metalsky Alloy 1989; PMC4689589; PubMed 3281732 via WebSearch] | badged: none (confirmed)
+dis-hoplophobia: written [Wiktionary; DoveMed; YourDictionary via WebSearch; polemical usage caveat] | badged: unverified
+dis-hormephobia: written [Psicologia y Mente; Constant Fear blog; Harvard Health via WebSearch] | badged: unverified
+dis-hormonal-depression-in-women: written [Psychiatric Times 2026; PMC7873927; UNC med.unc.edu via WebSearch] | badged: none (confirmed)
+dis-hedonophobia: written [Wikipedia; Psychology Today; ScienceAlert via WebSearch] | badged: unverified
+dis-height-phobia: written [Wikipedia Acrophobia; Cleveland Clinic; Healthline via WebSearch] | badged: none (confirmed)
+dis-heliophobia: written [Wikipedia; Merriam-Webster; DoveMed via WebSearch] | badged: none (confirmed)
+dis-hellenologophobia: written [WordInfo.info; Arts and Opinion 2015; World Wide Words via WebSearch; informal coinage not clinical] | badged: unverified
+dis-helminthophobia: written [Wordnik; DoveMed; Exploring Your Mind via WebSearch] | badged: none (confirmed)
+dis-hematoma: written [Cambridge Core BJP; Cambridge Core CNS Spectrums; MedLink Neurology via WebSearch] | badged: none (confirmed)
+dis-hemineglect: written [StatPearls; Physio-pedia; Gammeri et al 2020 via WebSearch] | badged: none (confirmed)
+dis-hemophobia: written [Wikipedia Blood Phobia; RxList; Healthline via WebSearch] | badged: none (confirmed)
+dis-hepatic-encephalopathy: written [PMC2131363; PubMed 32245526; academic.oup.com West Haven via WebSearch] | badged: none (confirmed)
+dis-hepatic-failure: written [MSD Manuals; PMC3317375; University of Washington hepatitisc.uw.edu via WebSearch] | badged: none (confirmed)
+dis-hepatitis: written [AJP 2000 doi 10.1176/appi.ajp.157.6.867; PubMed 12450640; PubMed 3307672 via WebSearch] | badged: none (confirmed)
+dis-hepatolenticular-degeneration: written [PMC6022881; PMC9528305; JNCN doi 10.1176/jnp.3.4.377 via WebSearch] | badged: none (confirmed)

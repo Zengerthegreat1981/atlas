@@ -1,0 +1,50 @@
+ins-terman-merrill-tests: written [WebSearch - 1937 Stanford-Binet revision, forms L/M r=.90] | badged: confirmed
+ins-terman-miles-masculinity-femininity-test: written [WebSearch - Terman Miles 1936, no coefficients found] | badged: unverified
+ins-termination-status-questionnaire: written [WebSearch - no exact match, Swift Greenberg dropout research] | badged: unverified
+ins-terrorism-catastrophizing-scale: written [WebSearch - TCS Sinclair LoCicero 2007, no reliability found] | badged: confirmed
+ins-test-anxiety-questionnaire: written [WebSearch - Mandler Sarason 1952, no original coefficients found] | badged: confirmed
+ins-test-battery: written [WebSearch - general methodological concept] | badged: confirmed
+ins-test-of-adaptive-behavior-in-schizophrenia: written [WebSearch - TABS Velligan 2006, typo fixed] | badged: confirmed
+ins-test-of-adolescent-social-skills-knowledge: written [WebSearch - TASSK PEERS, no dedicated psychometric study] | badged: unverified
+ins-test-of-cognitive-skills: written [WebSearch - two distinct TCS instruments noted] | badged: confirmed
+ins-test-of-everyday-attention: written [WebSearch - TEA, validated up to age 80] | badged: confirmed
+ins-test-of-everyday-attention-for-children: written [WebSearch - TEA-Ch, Australian norms, generalizability questioned] | badged: confirmed
+ins-test-of-grocery-shopping-skills: written [WebSearch - TOGSS Hamera Brown, developer studies] | badged: confirmed
+ins-test-of-implied-meanings: written [WebSearch - no exact match, related COTIME] | badged: unverified
+ins-test-of-memory-and-malingering: written [WebSearch - TOMM Tombaugh 1996, cross-linked with duplicate entry] | badged: confirmed
+ins-test-of-memory-malingering: written [WebSearch - TOMM Tombaugh 1996, cross-linked duplicate] | badged: confirmed
+ins-test-of-nonverbal-intelligence: written [WebSearch - TONI-4 schizophrenia n=103 ICC .73] | badged: confirmed
+ins-test-of-self-conscious-affect-3: written [WebSearch - TOSCA-3 Tangney 2000, weak convergent validity] | badged: confirmed
+ins-test-of-variables-of-attention: written [WebSearch - TOVA, group vs individual reliability, typo fixed] | badged: confirmed
+ins-test-of-word-reading-efficiency: written [WebSearch - TOWRE-2 publisher figures] | badged: confirmed
+ins-test-retest-correlation: written [WebSearch - general reliability concept] | badged: confirmed
+ins-test-retest-index: written [WebSearch - no exact match, MMPI-2 general reliability] | badged: unverified
+ins-test-reviews-online: written [WebSearch - Mental Measurements Yearbook/Buros] | badged: confirmed
+ins-test-selection: written [WebSearch - general practice concept, no APA dict entry found] | badged: unverified
+ins-test-taking-defensiveness-scale: written [WebSearch - 1957 MMPI-derived scale, no current coefficients] | badged: confirmed
+ins-test-wise: written [WebSearch - Millman Bishop Ebel 1965 testwiseness concept] | badged: confirmed
+ins-testing-condition-error: written [WebSearch - no exact match, general measurement error concept] | badged: unverified
+ins-texas-christian-university-criminal-thinking-scales: written [WebSearch - TCU CTS Knight 2006, mixed predictive validity] | badged: confirmed
+ins-texas-revised-inventory-of-grief: written [WebSearch - TRIG, factor structure unsettled across studies] | badged: confirmed
+ins-thematic-test: written [WebSearch - no exact match, general TAT/thematic projective category] | badged: unverified
+ins-themes-concerning-blacks: written [WebSearch - no exact match, related C-TCB Hoy 1997] | badged: unverified
+ins-theory-of-mind-assessment-scale: written [WebSearch - Th.o.m.a.s. Bosco 2016] | badged: confirmed
+ins-theory-of-mind-inventory: written [WebSearch - ToMI Hutchins 2012, Greenslade Coggins replication] | badged: confirmed
+ins-therapeutic-alliance-rating-scale: written [WebSearch - TARS, no exact match, related CIS-R] | badged: unverified
+ins-therapeutic-bond-scales: written [WebSearch - Saunders Howard, no PD-specific study found] | badged: unverified
+ins-therapeutic-collaboration-coding-system: written [WebSearch - TCCS Ribeiro 2013, preliminary n=5 cases] | badged: unverified
+ins-therapeutic-distance-scale: written [WebSearch - TDS, cross-linked with observer version] | badged: confirmed
+ins-therapeutic-distance-scale-observer-version: written [WebSearch - TDS-O, cross-linked with TDS] | badged: confirmed
+ins-therapeutic-reactance-scale: written [WebSearch - TRS Dowd 1991, factor structure challenged] | badged: confirmed
+ins-therapist-adherence-measure: written [WebSearch - TAM, no exact match, related TAM-R MST] | badged: unverified
+ins-therapist-attunement-scales: written [WebSearch - TASc Talia Muzi Lingiardi Taubner, small samples] | badged: confirmed
+ins-therapist-behavior-rating-scale-competence: written [WebSearch - no exact match, related SPS/ITT-CEFT/G-COMP] | badged: unverified
+ins-therapist-empathy-scale: written [WebSearch - TES Watson 1999 adapted, MI context not coaching] | badged: confirmed
+ins-therapy-attitude-inventory: written [WebSearch - TAI Eyberg, Brestan 1999, Neuman 2024] | badged: confirmed
+ins-therapy-personalisation-form: written [WebSearch - no exact match, related C-NIP Cooper Norcross] | badged: unverified
+ins-therapy-session-notes-beck: written [WebSearch - Beck Institute documentation worksheet] | badged: confirmed
+ins-therapy-with-women-scale: written [WebSearch - no exact match, related FaCTS/FFTS/CWCS] | badged: unverified
+ins-thinking-about-recovery-scale: written [WebSearch - TARS Schilpzand, typo fixed] | badged: confirmed
+ins-thinking-styles-inventory: written [WebSearch - TSI Sternberg, cross-cultural factor divergence] | badged: confirmed
+ins-thomas-kilmann-conflict-mode-instrument: written [WebSearch - TKI 1974, mostly publisher claims] | badged: confirmed
+ins-thorndike-gallup-vocabulary-test: written [WebSearch - no exact match found] | badged: unverified

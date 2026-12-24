@@ -1,0 +1,50 @@
+dis-psychophysiological-insomnia: written [https://en.wikipedia.org/wiki/Insomnia; attempt failed: 404 direct page] | conditioned wakefulness, hyperarousal, treatment confirmed via WebFetch; exact term not in visible source | badged: unverified
+dis-psychoses-of-aging: written [https://en.wikipedia.org/wiki/Psychosis; attempts failed: 404 on late-onset-psychosis pages] | dementia-related psychosis confirmed via WebFetch; exact term not found | badged: unverified
+dis-psychosexual-disorders: written [https://en.wikipedia.org/wiki/Psychosexual_disorder] | definition, types, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-psychosis-with-cerebral-arteriosclerosis: written [https://en.wikipedia.org/wiki/Vascular_dementia] | vascular pathology confirmed via WebFetch; exact DSM-II term not found | badged: unverified
+dis-psychosis-with-epilepsy: written [https://en.wikipedia.org/wiki/Epilepsy; attempt failed: 404 Psychosis_of_epilepsy] | postictal psychosis, comorbidities confirmed via WebFetch; ictal/interictal not confirmed | badged: unverified
+dis-psychosis-with-mental-retardation: written [https://en.wikipedia.org/wiki/Intellectual_disability] | general distinction/misdiagnosis risk confirmed via WebFetch; specific detail not confirmed | badged: unverified
+dis-psychosomatic-diseases: written [https://en.wikipedia.org/wiki/Psychosomatic_medicine] | definition, examples, mechanisms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-psychosomatic-disorder: written [https://en.wikipedia.org/wiki/Psychosomatic_medicine] | definition, examples, mechanisms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-psychotic-depression: written [https://en.wikipedia.org/wiki/Psychotic_depression] | definition, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-psychotic-depressive-reaction: written [https://en.wikipedia.org/wiki/Psychotic_depression] | modern equivalent confirmed via WebFetch; DSM-II term itself not found | badged: unverified
+dis-psychotic-disorder-due-to-another-medical-condition: written [https://en.wikipedia.org/wiki/Psychosis; attempt failed: 404 Secondary_psychosis] | causes, distinguishing features, diagnostic process confirmed via WebFetch | badged: none (fully confirmed)
+dis-psychotic-disorder-not-otherwise-specified: written [https://en.wikipedia.org/wiki/Psychotic_disorder] | general classification confirmed via WebFetch; exact category not detailed in visible source | badged: unverified
+dis-psychotophobia: written [attempt failed: 404 Wiktionary] | etymology-only definition, no confirming source found | badged: unverified
+dis-pteromerhanophobia: written [https://en.wikipedia.org/wiki/Fear_of_flying] | definition, symptoms, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pteronophobia: written [https://en.wiktionary.org/wiki/pteronophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-ptsd-in-children-and-adolescents: written [https://en.wikipedia.org/wiki/Posttraumatic_stress_disorder] | presentation, assessment, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pubertal-psychosis: written [https://en.wikipedia.org/wiki/Childhood_schizophrenia; attempt failed: 404 Early-onset_schizophrenia] | related historical term, childhood/adolescent psychosis confirmed via WebFetch | badged: unverified
+dis-puberty-neurosis: written [https://en.wikipedia.org/wiki/Adolescence] | psychoanalytic storm-and-stress view confirmed via WebFetch; exact term not found | badged: unverified
+dis-public-speaking-anxiety: written [https://en.wikipedia.org/wiki/Glossophobia] | definition, prevalence, symptoms, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-puerilism: written [https://en.wiktionary.org/wiki/puerilism; attempt failed: Ganser_syndrome no mention] | definition, Aubrey Lewis/Huizinga historical context confirmed via WebFetch | badged: unverified
+dis-puerperal-disorder: written [https://en.wikipedia.org/wiki/Postpartum_psychosis] | general puerperal psychosis content confirmed via WebFetch; broader category term not directly confirmed | badged: unverified
+dis-puerperal-psychosis: written [https://en.wikipedia.org/wiki/Postpartum_psychosis] | definition, symptoms, causes, risk factors, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pulmonary-thromboembolism: written [https://en.wikipedia.org/wiki/Pulmonary_embolism] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pure-alexia: written [https://en.wikipedia.org/wiki/Pure_alexia] | definition, causes, lesion location, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-pure-word-deafness: written [https://en.wikipedia.org/wiki/Pure_word_deafness] | definition, causes, symptoms, lesion location, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-purity-and-prayer-obsessions: written [https://en.wikipedia.org/wiki/Scrupulosity] | scrupulosity general features, purity/prayer content confirmed via WebFetch; "waswas" term/subtype not confirmed | badged: unverified
+dis-pyrexiophobia: written [attempt failed: 404 Wiktionary] | etymology-only definition, no confirming source found | badged: unverified
+dis-pyrophobia: written [https://en.wikipedia.org/wiki/List_of_phobias] | definition confirmed via WebFetch | badged: unverified, brief source only
+dis-radiophobia: written [https://en.wikipedia.org/wiki/Radiophobia] | definition, history, causes, psychological impact confirmed via WebFetch | badged: none (fully confirmed)
+dis-ranidaphobia: written [https://en.wiktionary.org/wiki/ranidaphobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-rapid-cycling-bipolar-disorder: written [https://en.wikipedia.org/wiki/Rapid_cycling] | definition, criteria, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-rapid-onset-gender-dysphoria: written [https://en.wikipedia.org/wiki/Rapid-onset_gender_dysphoria] | definition, origin, scientific reception, current status confirmed via WebFetch | badged: none (fully confirmed)
+dis-reactive-depression: written [https://en.wikipedia.org/wiki/Reactive_depression] | definition, causes, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-reactive-depressive-psychosis: written [https://en.wikipedia.org/wiki/Psychotic_depression] | relation to psychotic depression confirmed via WebFetch; exact reactive term not found | badged: unverified
+dis-reactive-excitative-psychosis: written [https://en.wikipedia.org/wiki/Brief_psychotic_disorder] | brief reactive psychosis confirmed via WebFetch; excitative subtype not found | badged: unverified
+dis-reactive-mania: written [https://en.wikipedia.org/wiki/Mania] | general mania, stress triggers confirmed via WebFetch; exact term not found | badged: unverified
+dis-reactive-neurosis: written [https://en.wikipedia.org/wiki/Neurosis] | historical neurosis classification, reactive depression/trauma neuroses confirmed via WebFetch; exact term not found | badged: unverified
+dis-reactive-psychosis: written [https://en.wikipedia.org/wiki/Brief_psychotic_disorder] | definition, causes, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-reactive-schizophrenia: written [https://en.wikipedia.org/wiki/Schizophrenia] | general stress/prognosis, Kraepelin/Bleuler history confirmed via WebFetch; reactive/process distinction term not found | badged: unverified
+dis-reading-disorder: written [https://en.wikipedia.org/wiki/Dyslexia] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-reasoning-mania: written [https://en.wikipedia.org/wiki/Delusional_disorder; attempt failed: 404 Wiktionary] | delusional disorder's logical-coherence feature confirmed via WebFetch; exact term not found | badged: unverified
+dis-receptive-aphasia: written [https://en.wikipedia.org/wiki/Receptive_aphasia] | definition, symptoms, causes, lesion location, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-receptive-language-disorder: written [https://en.wikipedia.org/wiki/Language_disorder] | general definition, causes, treatment confirmed via WebFetch; receptive-specific detail limited in source | badged: unverified
+dis-rectophobia: written [https://en.wiktionary.org/wiki/rectophobia] | definition, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-recurrent-brief-depression: written [https://en.wikipedia.org/wiki/Recurrent_brief_depression] | definition, criteria, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-refractory-bipolar-disorder: written [https://en.wikipedia.org/wiki/Treatment-resistant_depression] | general treatment-resistance concepts confirmed via WebFetch; dedicated bipolar detail not found | badged: unverified
+dis-refractory-unipolar-depression: written [https://en.wikipedia.org/wiki/Treatment-resistant_depression] | definition, criteria, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-refsum-disease: written [https://en.wikipedia.org/wiki/Refsum_disease] | definition, cause, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-regulatory-sensory-processing-disorder: written [https://en.wikipedia.org/wiki/Sensory_processing_disorder] | Regulation Disorders of Sensory Processing term and general SPD content confirmed via WebFetch; PDM-3 framing not confirmed | badged: unverified
+dis-religious-mania: written [https://en.wikipedia.org/wiki/Religious_delusion; attempt failed: 404 direct page] | religious delusion, hyperreligiosity, bipolar/schizophrenia links confirmed via WebFetch; exact historical term not found | badged: unverified

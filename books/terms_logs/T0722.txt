@@ -1,0 +1,62 @@
+LIST T0722 CLAIMED. Starting processing (0/50). Self-advanced from completed T0721 per coordinator instruction.
+thk-thomas-gutheil: confirmed, forensic psychiatrist, Harvard.
+thk-thomas-h-morgan: confirmed, Nobel laureate geneticist, chromosome theory.
+thk-thomas-h-ollendick: confirmed, childhood phobia/anxiety researcher.
+thk-thomas-huxley: unverified, Darwin's bulldog; comparative psychology link unconfirmed.
+thk-thomas-insel: confirmed, NIMH director 2002-2015.
+LIST T0722 PROGRESS (5/50 processed through thk-thomas-insel). Continuing per coordinator instruction.
+thk-thomas-joiner: confirmed, interpersonal theory of suicide originator.
+thk-thomas-kirkbride: confirmed, Kirkbride Plan asylum architecture founder.
+thk-thomas-l-sexton: confirmed, Functional Family Therapy co-developer.
+thk-thomas-landauer: confirmed, latent semantic analysis pioneer.
+thk-thomas-m-french: unverified, Chicago Institute director of research, dates/details thin.
+LIST T0722 PROGRESS (10/50 processed through thk-thomas-m-french). Continuing per coordinator instruction.
+thk-thomas-m-skovholt: confirmed, therapist development co-originator.
+thk-thomas-main: confirmed, therapeutic community coiner, Cassel Hospital director.
+thk-thomas-r-malthus: confirmed, population theory founder.
+thk-thomas-salmon: confirmed, WWI military psychiatry architect.
+thk-thomas-schramme: unverified, philosophy of psychiatry scholar, biography thin.
+LIST T0722 PROGRESS (15/50 processed through thk-thomas-schramme). Continuing per coordinator instruction.
+thk-thomas-schur: unverified, likely name mismatch, no confirmable individual located.
+thk-thomas-sydenham: confirmed, English Hippocrates, hysteria clinical description.
+thk-thomas-upham: confirmed, first American study of mental disorders.
+thk-thomas-willis: confirmed, father of neurology, circle of Willis.
+thk-thomas-young: confirmed, trichromatic color vision theory.
+LIST T0722 PROGRESS (20/50 processed through thk-thomas-young). Continuing per coordinator instruction.
+thk-thure-von-uexkull: confirmed, psychosomatic medicine pioneer, biosemiotics.
+thk-tim-desmond: confirmed, self-compassion psychotherapy author.
+thk-tim-gallwey: confirmed, Inner Game method originator.
+thk-tim-kasser: confirmed, materialism and well-being researcher.
+thk-tim-salthouse: confirmed, cognitive aging researcher.
+LIST T0722 PROGRESS (25/50 processed through thk-tim-salthouse). Continuing per coordinator instruction.
+thk-timothie-bright: confirmed, earliest English melancholia treatise author.
+thk-timothy-a-brown: unverified, ADIS co-author with Barlow, biography thin.
+thk-timothy-e-quill: confirmed, palliative care/physician-assisted dying leader.
+thk-timothy-j-ofarrell: confirmed, Behavioral Couples Therapy co-developer.
+thk-timothy-j-trull: confirmed, borderline personality disorder researcher.
+LIST T0722 PROGRESS (30/50 processed through thk-timothy-j-trull). Continuing per coordinator instruction.
+thk-timothy-wilson: confirmed, adaptive unconscious theorist.
+thk-tina-payne-bryson: confirmed, Whole-Brain Child co-author.
+thk-tirril-harris: unverified, Social Origins of Depression co-author, biography thin.
+thk-todd-thrash: confirmed, inspiration contagion researcher.
+thk-tom-bradbury: confirmed, marital development researcher, UCLA.
+LIST T0722 PROGRESS (35/50 processed through thk-tom-bradbury). Continuing per coordinator instruction.
+thk-tom-mcglashan: confirmed, schizophrenia prodrome early intervention pioneer, Yale.
+thk-tony-attwood: confirmed, Asperger syndrome leading authority.
+thk-tony-buzan: confirmed, mind mapping inventor.
+thk-tony-ryle: confirmed, cognitive analytic therapy creator.
+thk-tor-bjorn-hagglund: unverified, Finnish psychoanalyst, ageing/dying studies, biography thin.
+LIST T0722 PROGRESS (40/50 processed through thk-tor-bjorn-hagglund). Continuing per coordinator instruction.
+thk-torsten-wiesel: confirmed, 1981 Nobel laureate, visual cortex discovery.
+thk-toshio-iritani: unverified, Japanese cross-cultural psychologist, biography thin.
+thk-tracy-tylka: confirmed, positive body image researcher.
+thk-trevor-robbins: confirmed, dopamine/cognition neuroscientist, CANTAB developer.
+thk-trigant-burrow: confirmed, group analysis pioneer.
+LIST T0722 PROGRESS (45/50 processed through thk-trigant-burrow). Continuing per coordinator instruction.
+thk-troy-dufrene: confirmed, ACT/CFT co-author.
+thk-trudi-newton: confirmed, educational transactional analysis co-editor.
+thk-truman-kelley: confirmed, classical test reliability theory originator.
+thk-tyler-burge: confirmed, anti-individualism/content externalism originator.
+thk-ugo-cerletti: confirmed, electroconvulsive therapy co-inventor.
+LIST T0722 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

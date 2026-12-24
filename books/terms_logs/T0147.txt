@@ -1,0 +1,50 @@
+ins-measure-of-participation-in-conversation: written [WebSearch - Adapted Kagan Scales, reliability varies by study] | badged: confirmed
+ins-measurement-error: written [statistical/methodological concept, not scored instrument] | badged: unverified
+ins-measures-of-psychosocial-development: written [WebSearch - Hawley MPD, no coefficients, distinguished from MEPSI] | badged: unverified
+ins-medical-avoidance-survey: written [WebSearch - used only as comparison measure, typo fixed] | badged: unverified
+ins-medical-lethality-scale: written [WebSearch - no exact instrument found, typo fixed] | badged: unverified
+ins-medical-outcomes-study-form36-sf-36: written [WebSearch - Ware MOS, social functioning subscale weaker] | badged: confirmed
+ins-medical-symptom-validity-test: written [WebSearch - Green 2004, low false-positive rate] | badged: confirmed
+ins-medication-adherence-rating-scale: written [WebSearch - multiple versions, typo fixed] | badged: confirmed
+ins-medication-event-monitoring-system: written [WebSearch - behavioral monitoring device, not scored scale, typo fixed] | badged: unverified
+ins-megargee-offender-classification-system: written [WebSearch - 1992 NIJ report, cross-cultural replication inconsistent] | badged: confirmed
+ins-mehrabian-temperament-scale: written [WebSearch - Mehrabian 1978 PAD model, no reliability located] | badged: unverified
+ins-melbourne-curiosity-inventory: written [WebSearch - Naylor 1981, no coefficients located] | badged: unverified
+ins-memorial-delirium-assessment-scale: written [WebSearch - Breitbart 1997, excellent reliability, typo fixed] | badged: confirmed
+ins-memory-and-behavior-problems-checklist: written [WebSearch - Teri 1992, disruptive behavior subscale weaker, typo fixed] | badged: confirmed
+ins-memory-and-reasoning-competence-inventory: written [WebSearch - no exact instrument located] | badged: unverified
+ins-memory-assessment-scales: written [WebSearch - Williams 1991, modest WMS-R convergence] | badged: confirmed
+ins-memory-complaints-inventory: written [WebSearch - 2005 validation N=1479, group differentiation strong] | badged: confirmed
+ins-memory-disorders-and-cognitive-deficit-battery-bec96: written [WebSearch - Signoret BEC96, only pediatric Algerian adaptation found] | badged: unverified
+ins-memory-for-designs-test: written [WebSearch - Graham-Kendall, low reliability per broad review] | badged: unverified
+ins-memory-impairment-screen: written [WebSearch - Buschke 1999, outperforms 3-word recall, typo fixed] | badged: confirmed
+ins-memory-insight-questionnaire: written [WebSearch - no exact instrument found, typo fixed] | badged: unverified
+ins-mental-deterioration-quotient: written [WebSearch - closest match Wechsler MDI 1958, no exact match] | badged: unverified
+ins-mental-fatigue-scale: written [WebSearch - Johansson Rönnbäck 2010, functional relevance, no coefficients] | badged: unverified
+ins-mental-health-assessment-form: written [WebSearch - generic title, no exact instrument found] | badged: unverified
+ins-mental-health-confidence-scale: written [WebSearch - Carpinello et al, 3-factor CFA N=554] | badged: confirmed
+ins-mental-health-recovery-measure: written [WebSearch - Young Ensing 1999, alpha .93 test-retest .92] | badged: confirmed
+ins-mental-health-recovery-star: written [WebSearch - Killaspy 2012, Dickens 2012, mixed/contested reliability] | badged: confirmed
+ins-mental-health-triage-scale: written [WebSearch - purpose-built vs general tools differ, typo fixed] | badged: confirmed
+ins-mental-status-checklist: written [WebSearch - no exact instrument located, intake aid only] | badged: unverified
+ins-mental-status-examination-mse: written [WebSearch - clinical framework not scored scale, limited reliability data] | badged: unverified
+ins-mental-status-questionnaire: written [WebSearch - Kahn Goldfarb 1960, bedside screen, typo fixed] | badged: confirmed
+ins-mentalized-affectivity-scale: written [WebSearch - Greenberg Jurist 2017, cross-cultural consistency] | badged: confirmed
+ins-merci-s-criteria: written [WebSearch - no exact criteria located, typo fixed] | badged: unverified
+ins-merrill-palmer-scale-of-mental-tests: written [WebSearch - revised version strongest evidence, 1931 original undocumented] | badged: confirmed
+ins-meta-cognitions-questionnaire: written [WebSearch - MCQ-30, weaker reliability in psychiatric samples] | badged: confirmed
+ins-meta-emotion-interview: written [WebSearch - Katz Gottman 1986, no test-retest data located] | badged: unverified
+ins-meta-worry-questionnaire: written [WebSearch - Wells 2005, very good internal reliability] | badged: confirmed
+ins-metacognition-assessment-interview: written [WebSearch - Semerari 2012, later superseded, typo fixed] | badged: confirmed
+ins-metacognition-assessment-scale: written [WebSearch - Semerari 2003, transcript-based rating] | badged: confirmed
+ins-metacognition-assessment-scale-abbreviated: written [WebSearch - Lysaker, factor structure less settled] | badged: confirmed
+ins-metacognitions-questionnaire: written [same instrument as meta-cognitions-questionnaire, cross-linked] | badged: confirmed
+ins-metacognitions-questionnaire-for-adolescents: written [WebSearch - Cartwright-Hatton 2004, strong cross-cultural support] | badged: confirmed
+ins-metacognitions-questionnaire-for-children: written [WebSearch - Bacow 2009, thinner evidence than MCQ-A] | badged: confirmed
+ins-metacognitive-awareness-inventory: written [WebSearch - Schraw Dennison 1994, measurement invariance unestablished] | badged: confirmed
+ins-metacognitive-beliefs-questionnaire: written [WebSearch - no distinct instrument located, typo fixed] | badged: unverified
+ins-metacognitive-skills-scale: written [WebSearch - no exact Arabic instrument match located] | badged: unverified
+ins-metacognitive-skills-test: written [same source book as metacognitive-skills-scale, cross-linked] | badged: unverified
+ins-meyers-neuropsychological-battery: written [WebSearch - MNB, security-withheld cutoffs] | badged: confirmed
+ins-michigan-alcohol-screening-test: written [WebSearch - Selzer 1971, cutoff varies widely, typo fixed] | badged: confirmed
+ins-michigan-alcohol-screening-test-geriatric-version-mast-g: written [WebSearch - MAST-G, no large meta-analysis located] | badged: confirmed

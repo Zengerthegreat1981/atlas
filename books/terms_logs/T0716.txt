@@ -1,0 +1,62 @@
+LIST T0716 CLAIMED. Starting processing (0/50). Self-advanced from completed T0715 per coordinator instruction.
+thk-robert-w-rieber: confirmed, history of psychology editor, Vygotsky collected works.
+thk-robert-wallerstein: confirmed, Menninger Psychotherapy Research Project.
+thk-robert-waska: unverified, Kleinian projective identification author.
+thk-robert-weiss: confirmed, bereavement and loneliness researcher.
+thk-robert-whitaker: confirmed, Anatomy of an Epidemic; gap on contested scientific claims.
+LIST T0716 PROGRESS (5/50 processed through thk-robert-whitaker). Continuing per coordinator instruction.
+thk-robert-white: confirmed, effectance motivation, competence, Harvard.
+thk-robert-whytt: confirmed, spinal reflex pioneer, 18th century Scottish physician.
+thk-robert-winch: confirmed, complementary needs theory, mate selection.
+thk-robert-woodworth: confirmed, dynamic psychology, S-O-R formula, Columbia.
+thk-robert-wubbolding: confirmed, reality therapy, Glasser Institute.
+LIST T0716 PROGRESS (10/50 processed through thk-robert-wubbolding). Continuing per coordinator instruction.
+thk-robert-wyer-jr: confirmed, social cognition theory, Illinois.
+thk-robin-aupperle: confirmed, neuroimaging anxiety/depression, Laureate Institute.
+thk-robin-b-jarrett: confirmed, continuation-phase CT for depression relapse prevention.
+thk-robin-shapiro: confirmed, EMDR solutions author/trainer.
+thk-robin-shohet: confirmed, supervision pioneer, CSTD co-founder.
+LIST T0716 PROGRESS (15/50 processed through thk-robin-shohet). Continuing per coordinator instruction.
+thk-robin-skynner: confirmed, family therapy, Institute of Family Therapy founder.
+thk-rodney-cotterill: confirmed, consciousness research, Enchanted Looms.
+thk-roger-barker: confirmed, ecological psychology, behavior setting concept.
+thk-roger-frie: confirmed, existential-phenomenological psychology, relational tradition.
+thk-roger-gould: confirmed, Transformations adult development; gap on Sheehy plagiarism dispute.
+LIST T0716 PROGRESS (20/50 processed through thk-roger-gould). Continuing per coordinator instruction.
+thk-roger-l-greene: confirmed, MMPI-2 interpretive manual.
+thk-roger-money-kyrle: confirmed, Kleinian psychoanalyst, New Directions in Psychoanalysis.
+thk-roger-mucchielli: unverified, group dynamics theorist, La Dynamique des Groupes.
+thk-roger-russell: confirmed, IUPsyS president; gap on APA presidency discrepancy.
+thk-roger-shepard: confirmed, mental rotation research, Stanford.
+LIST T0716 PROGRESS (25/50 processed through thk-roger-shepard). Continuing per coordinator instruction.
+thk-roland-summit: confirmed, CSAAS; gap on serious scientific/legal controversy.
+thk-rom-harre: confirmed, positioning theory, ethogenics.
+thk-roman-kotov: unverified, HiTOP consortium co-developer.
+thk-ron-frederick: confirmed, AEDP trainer, Living Like You Mean It.
+thk-ron-mallon: confirmed, social construction of race philosophy.
+LIST T0716 PROGRESS (30/50 processed through thk-ron-mallon). Continuing per coordinator instruction.
+thk-ronald-c-kessler: confirmed, WHO World Mental Health Survey, psychiatric epidemiology.
+thk-ronald-d-laing: confirmed, anti-psychiatry, The Divided Self; gap on contested legacy.
+thk-ronald-fairbairn: confirmed, object relations theory, Scottish psychoanalyst.
+thk-ronald-fisher: confirmed, ANOVA, experimental design; gap on eugenics.
+thk-ronald-glaser: confirmed, psychoneuroimmunology co-founder, Ohio State.
+LIST T0716 PROGRESS (35/50 processed through thk-ronald-glaser). Continuing per coordinator instruction.
+thk-ronald-hambleton: confirmed, item response theory, UMass.
+thk-ronald-levant: confirmed, masculinity psychology, APA president 2005.
+thk-ronald-p-rohner: confirmed, IPARTheory, parental acceptance-rejection.
+thk-ronald-rapee: confirmed, Cool Kids anxiety program, Macquarie.
+thk-ronald-sandison: confirmed, LSD therapy pioneer, Powick Hospital.
+LIST T0716 PROGRESS (40/50 processed through thk-ronald-sandison). Continuing per coordinator instruction.
+thk-ronald-w-pies: confirmed, psychiatric ethics; gap on contested chemical imbalance position.
+thk-ronda-dearing: confirmed, shame and guilt researcher.
+thk-rosalie-rayner: confirmed, Little Albert experiment; gap on ethics/identity controversy.
+thk-rosalind-barnett: confirmed, expansionist theory of gender/work/family.
+thk-rosemary-gordon: confirmed, Jungian analyst, Dying and Creating.
+LIST T0716 PROGRESS (45/50 processed through thk-rosemary-gordon). Continuing per coordinator instruction.
+thk-rosi-reubsaet: confirmed, phase-oriented schema therapy approach.
+thk-rosie-phillips-bingham: confirmed, APA president 2019, multicultural counseling.
+thk-ross-ashby: confirmed, Law of Requisite Variety, cybernetics pioneer.
+thk-roxanna-erickson-klein: unverified, Milton Erickson Foundation board, Collected Works co-editor.
+thk-roy-grinker: confirmed, Men Under Stress, psychosomatic medicine.
+LIST T0716 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

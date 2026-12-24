@@ -1,0 +1,50 @@
+ins-sheehan-suicidality-tracking-scale: written [WebSearch - S-STS, 2013 Italian study, behavior subscale less stable] | badged: confirmed
+ins-sheffield-psychotherapy-rating-scale: written [WebSearch - SPRS Shapiro Startup 1990, no specific coefficients] | badged: unverified
+ins-shipley-institute-of-living-scale-revised: written [WebSearch - SILS-2, WAIS-R validity mixed across studies] | badged: confirmed
+ins-shipley-scale: written [WebSearch - Arabic, no direct source found] | badged: unverified
+ins-shl-motivation-questionnaire: written [WebSearch - MQ SHL, no published psychometrics] | badged: unverified
+ins-shock-probe-burying: written [WebSearch - Pinel Treit 1978, no reliability stats found] | badged: confirmed
+ins-short-alcohol-withdrawal-scale: written [WebSearch - SAWS Elholm 2010, one-factor structure] | badged: confirmed
+ins-short-anger-measure: written [WebSearch - SAM Gerace Day 2014, n=73 offenders] | badged: confirmed
+ins-short-dark-triad: written [WebSearch - SD3 Jones Paulhus 2014, validity debated] | badged: confirmed
+ins-short-falls-efficacy-scale-international: written [WebSearch - Short FES-I, COSMIN review high quality] | badged: confirmed
+ins-short-flow-scale: written [WebSearch - ambiguous name, multiple candidate instruments] | badged: unverified
+ins-short-form-36-health-survey: written [WebSearch - duplicate of SF-36, cross-linked] | badged: confirmed
+ins-short-form-mcgill-pain-questionnaire-ii: written [WebSearch - SF-MPQ-2, alpha .83-.95] | badged: confirmed
+ins-short-hardiness-scale: written [WebSearch - SHS Bartone, no specific alpha retrieved] | badged: unverified
+ins-short-health-anxiety-inventory: written [WebSearch - SHAI Salkovskis 2002, alpha .82] | badged: confirmed
+ins-short-imaginal-processes-questionnaire: written [WebSearch - SIPI Huba 1982, no reliability coefficients found] | badged: confirmed
+ins-short-index-of-problems: written [WebSearch - SIP Miller Tonigan 1995, alpha .98, cross-linked] | badged: confirmed
+ins-short-internalized-homonegativity-scale: written [WebSearch - SIHS Smolenski 2010, large European validation n=130718] | badged: confirmed
+ins-short-inventory-of-problems: written [WebSearch - SIP Alterman 2009, cross-linked with Short Index of Problems] | badged: confirmed
+ins-short-mental-health-scale: written [WebSearch - Arabic, no direct source match] | badged: unverified
+ins-short-michigan-alcohol-screening-test-geriatric-version-smast-g: written [WebSearch - SMAST-G Blow 1998, no geriatric-specific figures found] | badged: confirmed
+ins-short-portable-mental-status-questionnaire: written [WebSearch - SPMSQ Pfeiffer 1975, test-retest .82-.85] | badged: confirmed
+ins-short-post-traumatic-stress-disorder-rating-interview-expanded: written [WebSearch - SPRINT-E Norris 2008, AUC .87] | badged: confirmed
+ins-short-ptsd-rating-interview: written [WebSearch - SPRINT Connor Davidson 2001, cross-linked with SPRINT-E] | badged: confirmed
+ins-short-sadistic-impulse-scale: written [WebSearch - SSIS O'Meara 2011, alpha .86] | badged: confirmed
+ins-short-screening-scale-for-ptsds-seven-item: written [WebSearch - Breslau 7-item, sensitivity 80% specificity 97%] | badged: confirmed
+ins-short-term-assessment-of-risk-and-treatability: written [WebSearch - START, excellent interrater reliability] | badged: confirmed
+ins-short-test-of-musical-preferences: written [WebSearch - STOMP Rentfrow Gosling 2003, no alpha found] | badged: confirmed
+ins-shortened-general-attitude-and-belief-scale: written [WebSearch - SGABS Lindner 1999, Turkish alpha .84] | badged: confirmed
+ins-shorter-mood-and-feelings-questionnaire: written [WebSearch - SMFQ, Chinese SMFQ-9 alpha .86] | badged: confirmed
+ins-shuqair-panic-signs-scale: written [WebSearch - Arabic, no direct source found] | badged: unverified
+ins-shutdown-dissociation-scale: written [WebSearch - Shut-D Schalinski 2015, excellent retest reliability] | badged: confirmed
+ins-shuttle-box: written [WebSearch - apparatus not questionnaire, behavioral paradigm] | badged: unverified
+ins-sibling-relationship-questionnaire: written [WebSearch - SRQ Furman Buhrmester 1985, Dutch validation n=428] | badged: confirmed
+ins-sickness-impact-profile: written [WebSearch - SIP Bergner 1976, test-retest .88-.92] | badged: confirmed
+ins-siegel-tukey-test: written [WebSearch - statistical procedure not instrument] | badged: confirmed
+ins-siena-reasoning-test: written [WebSearch - SRT, no specific reliability coefficients found] | badged: unverified
+ins-silver-drawing-test: written [WebSearch - SDT Rawley Silver, Iranian study alpha .92/.64, cross-linked] | badged: confirmed
+ins-silver-drawing-test-of-cognitive-skills: written [WebSearch - cross-linked with SDT Cognition and Emotion] | badged: confirmed
+ins-silver-lining-scale: written [WebSearch - SLS Hussain 2024 Pakistan, alpha .93] | badged: confirmed
+ins-simple-scale-for-measuring-recovery: written [WebSearch - Arabic, no direct source found] | badged: unverified
+ins-simpson-angus-scale: written [WebSearch - SAS, test-retest/inter-rater r>.8] | badged: confirmed
+ins-simpson-dyskinesia-scale: written [WebSearch - Simpson Lee Zoubok 1979, distinct from Simpson-Angus] | badged: confirmed
+ins-simulated-social-interaction-test: written [WebSearch - no exact match, closest Social Interaction Test alpha .701] | badged: unverified
+ins-simultaneous-item-bias-test: written [WebSearch - SIBTEST Shealy Stout 1993, statistical DIF method] | badged: confirmed
+ins-singer-loomis-inventory-of-personality: written [WebSearch - SLIP, marginal construct validity for most scales] | badged: confirmed
+ins-single-alcohol-screening-question: written [WebSearch - NIAAA single question, Smith 2009 sens 81.8%] | badged: confirmed
+ins-single-item-depression-scale: written [WebSearch - no exact SIDS match, closest Zimmerman 2006] | badged: unverified
+ins-single-item-self-esteem-scale: written [WebSearch - SISE Robins 2001, Polish ICC .79] | badged: confirmed
+ins-single-photon-emission-computed-tomography-spect: written [WebSearch - SPECT, contested psychiatric diagnostic use] | badged: unverified

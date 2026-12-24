@@ -1,0 +1,50 @@
+ins-p4-suicidality-screener: written [WebSearch - Dube 2010 SCAMP/INCPAD trials, 42-country validation, German adaptation] | badged: confirmed
+ins-paced-auditory-serial-addition-test: written [WebSearch - Gronwall PASAT, g-factor loading study, practice effects] | badged: confirmed
+ins-padua-inventory: written [WebSearch - Sanavio 1988, 2017 reliability generalization meta-analysis] | badged: confirmed
+ins-pain-anxiety-symptoms-scale: written [WebSearch - McCracken 1992 PASS, PASS-20 short form, cross-cultural validations] | badged: confirmed
+ins-pain-appraisal-inventory: written [WebSearch - Unruh Ritchie 1998, Chinese short-form validation] | badged: confirmed
+ins-pain-assessment-in-advanced-dementia: written [WebSearch - PAINAD, Dunford 2022, Rasch analysis, cross-cultural adaptations] | badged: confirmed
+ins-pain-assessment-index: written [WebSearch - no exact match; McGill Pain Questionnaire noted as closely related] | badged: unverified
+ins-pain-beliefs-and-perceptions-inventory: written [WebSearch - Williams Thorn 1989 PBPI, 4-factor structure, cross-cultural validations] | badged: confirmed
+ins-pain-catastrophizing-scale: written [WebSearch - Sullivan Bishop 1995 PCS, rumination/magnification/helplessness, meta-analysis] | badged: confirmed
+ins-pain-conceptualization-questionnaire: written [WebSearch - no exact match; COPAQ/PEB Scale/BiPS Matrix noted as related] | badged: unverified
+ins-pain-disability-index: written [WebSearch - Pollard 1984 PDI, Dutch/German/French-Canadian factor structure debate] | badged: confirmed
+ins-pain-disability-questionnaire: written [WebSearch - Anagnostis Gatchel Mayer 2004 PDQ, Serbian/Brazilian validations] | badged: confirmed
+ins-pain-feigning-detection-test: written [WebSearch - proposed 67-item instrument, no published validation found] | badged: unverified
+ins-pain-patient-profile: written [WebSearch - Tollison Langley P-3, McGuire 2008 factor structure challenge] | badged: confirmed
+ins-pain-perception-scale: written [WebSearch EN+AR - no exact match; related NRS/VAS/PCS/NPSI noted] | badged: unverified
+ins-pain-quality-assessment-scale: written [WebSearch - Waterman 2010 PQAS IRT analysis, PQAS-R content validity] | badged: confirmed
+ins-pain-scale: written [WebSearch - general concept term, APA dictionary context; no single instrument] | badged: unverified
+ins-pain-self-efficacy-questionnaire: written [WebSearch - Nicholas PSEQ, PSEQ-2 short form, Hebrew/Hungarian validations] | badged: confirmed
+ins-panas-x: written [WebSearch - Watson Clark PANAS-X, 2023 EMA reliability study, Lithuanian adaptation] | badged: confirmed
+ins-panic-agoraphobia-spectrum-scale: written [WebSearch - Cassano PAS/PAS-SR/SCI-PAS/PAS-SV, Shear 2001, Spanish adaptation] | badged: confirmed
+ins-panic-and-agoraphobia-scale: written [WebSearch - Bandelow 1995 P&A, Turkish adaptation, CGI/HAMA correlations] | badged: confirmed
+ins-panic-associated-symptom-scale: written [WebSearch - Argyle 1991 PASS, Chinese validation cross-reference] | badged: unverified
+ins-panic-attack-cognitions-questionnaire: written [WebSearch - no exact Clum PACQ match; related Broyles 1987 thesis, Agoraphobia Cognitions Questionnaire] | badged: unverified
+ins-panic-attacks-symptom-questionnaire: written [WebSearch - identified as PAQ/PAQ-IV Norton 2008, Cox 1996 convergent validity] | badged: confirmed
+ins-panic-belief-questionnaire: written [WebSearch - no exact match; related Panic Belief Inventory Greenberg noted] | badged: unverified
+ins-panic-disorder-severity-scale-pdss: written [WebSearch - Shear 1997/2001 PDSS, Houck 2002 PDSS-SR] | badged: confirmed
+ins-parachek-geriatric-rating-scale: written [WebSearch - no source found; NOSGER/PBAT noted as related geriatric scales] | badged: unverified
+ins-paranoid-depression-scale: written [WebSearch - no exact match; BPRS Overall Gorham factor structures noted] | badged: unverified
+ins-paranoid-personality-scale: written [WebSearch EN+AR - no exact match; Arabic DSM-5 battery and JU prevalence study noted] | badged: unverified
+ins-paranormal-belief-scale: written [WebSearch - Tobacyk PBS/RPBS, Dagnall 2023, Drinkwater 2017] | badged: confirmed
+ins-parent-adolescent-communication-scale: written [WebSearch - Barnes Olson 1982 PACS, cross-cultural validations US/German/Peru/Mexico] | badged: confirmed
+ins-parent-awareness-skills-survey: written [WebSearch - Bricklin PASS custody evaluation, Buros catalog, no reliability coefficients found] | badged: unverified
+ins-parent-child-attribution-and-reaction-survey: written [WebSearch - no exact match; related Arizona parental shame/guilt attribution study] | badged: unverified
+ins-parent-child-early-relational-assessment: written [WebSearch - Clark PCERA, 8-subscale factor structure, normative reliability .75-.96] | badged: confirmed
+ins-parent-child-relationship-inventory: written [WebSearch - Gerard 1994 PCRI, manual vs 2021 independent synthesis discrepancy] | badged: confirmed
+ins-parent-child-relationship-survey: written [WebSearch - Fine Moreland Schwebel 1981/1985 PCRS, 24-item unidimensional scales] | badged: confirmed
+ins-parent-daily-report: written [WebSearch - OSLC PDR 1969, Fast Track technical reports, PDR-T toddler adaptation] | badged: confirmed
+ins-parent-development-interview: written [WebSearch - Slade PDI-RF, Sleed Slade Fonagy 2020 validity study] | badged: confirmed
+ins-parent-experiences-of-racial-socialization: written [WebSearch - Thomas et al 2013 PERS factor analysis] | badged: confirmed
+ins-parent-irrational-beliefs-revised: written [WebSearch - no exact match; related P-RIBS Gavita 2011, Turkish Kaya Hamamci 2011] | badged: unverified
+ins-parent-perception-of-child-profile: written [WebSearch - Bricklin PPCP custody evaluation, no independent validation found] | badged: unverified
+ins-parent-problems-checklist: written [WebSearch - identified as Parent Problem Checklist Dadds Powell 1991, German/Australian/Indonesian adaptations] | badged: confirmed
+ins-parent-rational-and-irrational-beliefs-scale: written [WebSearch - Gavita 2011 P-RIBS, Turkish adaptation reliability] | badged: confirmed
+ins-parent-readiness-for-change-scale: written [WebSearch - Brestan 1999 PRFCS, Wade Andrade 2015, PARC/READI-SF related] | badged: confirmed
+ins-parent-temperament-questionnaire: written [WebSearch - no exact match; Thomas Chess framework, Behavioral Style Questionnaire related] | badged: unverified
+ins-parent-trauma-response-questionnaire: written [WebSearch - Williamson 2018 PTRQ development and validation, 365 parents] | badged: confirmed
+ins-parent-young-mania-rating-scale: written [WebSearch - Gracious 2002 P-YMRS JAACAP, distinguished from CMRS-P] | badged: confirmed
+ins-parental-abuse-scale: written [WebSearch EN+AR - no exact match; multiple related Arabic instruments, CAP Inventory noted] | badged: unverified
+ins-parental-attitudes-scale-perceived-by-children: written [WebSearch EN+AR - no exact match; Rohner PARQ/PARTheory noted as related] | badged: unverified
+ins-parental-behavior-form: written [WebSearch - possible Schaefer 1965 connection, warmth/hostility framework] | badged: unverified

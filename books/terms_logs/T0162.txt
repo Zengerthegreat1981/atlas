@@ -1,0 +1,44 @@
+ins-psychological-adjustment-to-illness-scale: written [Morrow Chiarello Derogatis 1978 original PAIS development; Derogatis 1986 review; Kolokotroni 2017 Greek breast cancer study via WebSearch] | badged: none (confirmed)
+ins-psychological-and-physical-exhaustion-subscale: written [Arabic occupational burnout scale source citation; Maslach Burnout Inventory context via WebSearch] | badged: unverified
+ins-psychological-effects-of-abuse-checklist: written [generic clinical source document citation; no standalone validation confirmed via WebSearch] | badged: unverified
+ins-psychological-emotional-readiness-efficiency-scale: written [Marital Readiness Trainer's Guide source citation; no standalone validation confirmed via WebSearch] | badged: unverified
+ins-psychological-entitlement-scale: written [Campbell Bonacci Shelton Exline Bushman 2004 original PES development; Portuguese Turkish adaptation studies via WebSearch] | badged: none (confirmed)
+ins-psychological-flexibility-questionnaire-accessible: written [CNTW PFQ-Ax user guide; ADAPTS related context via WebSearch] | badged: unverified
+ins-psychological-flexibility-questionnaire-for-people-with-intellectual-disabilities: written [Curvis Methley ACT and Brain Injury source citation; PFQ-Ax related context via WebSearch] | badged: unverified
+ins-psychological-impairments-rating-scale: written [WHO 1978 Psychological Impairments Rating Schedule; Atakan Cooper 1989; Davies 2013 Australian PIRS critique via WebSearch] | badged: unverified
+ins-psychological-inventory-criminal-thinking-styles: written [Walters original PICTS development and revisions; 2012 meta-analysis; Dutch prison study; English reconviction study via WebSearch] | badged: none (confirmed)
+ins-psychological-maltreatment-of-women-inventory: written [Tolman 1989 original PMWI development; Tolman 1999 validation; Turkish adaptation via WebSearch] | badged: none (confirmed)
+ins-psychological-stress-scale-gaza-workers: written [generic Arabic source document citation; no standalone validation confirmed via WebSearch] | badged: unverified
+ins-psychological-stress-scale-yemeni-working-women: written [maternal employment source study citation; no standalone validation confirmed via WebSearch] | badged: unverified
+ins-psychological-tension-test: written [Magdy Habib source citation; Arabic Kessler Psychological Distress Scale context via WebSearch] | badged: unverified
+ins-psychological-treatment-inventory-alexithymia-scale: written [Bagby Parker Taylor 1994 original TAS-20 development; Finnish validation; 2021 PeerJ content validity study; 2024 dimensionality study via WebSearch] | badged: none (confirmed)
+ins-psychological-well-being-schedule: written [Current Treatments of OCD source citation; OCI-R OBS-SV related context via WebSearch] | badged: unverified
+ins-psychometric-tests: written [APA Textbook of Psychiatry generic category citation; no standalone instrument confirmed via WebSearch] | badged: unverified
+ins-psychopathic-personality-inventory-ppi: written [Lilienfeld Andrews 1996 original development; Poythress 2009 PCL-R convergent validity via WebSearch] | badged: none (confirmed)
+ins-psychopathic-personality-inventory-revised-ppi-r: written [Lilienfeld Widows 2005 PPI-R manual; Swedish non-criminal study; Uzieblo community sample CFA; female offender sample via WebSearch] | badged: none (confirmed)
+ins-psychopathy-checklist-revised-pcl-r: written [Hare original PCL-R development; Ismail Looman field reliability; forensic psychologists statement of concern and counterstatement via WebSearch] | badged: none (confirmed)
+ins-psychopathy-checklist-screening-version: written [Hare PCL:SV development; 2008 internal consistency study; Swedish and Australian factor structure studies via WebSearch] | badged: none (confirmed)
+ins-psychopathy-checklist-youth-version-pcl-yv: written [2002 nonincarcerated adolescent males study; incarcerated girls study; 2022 Spanish-language study via WebSearch] | badged: none (confirmed)
+ins-psychopathy-screening-device: written [likely Antisocial Process Screening Device (APSD); Frick Hare development; 2025 reliability generalization meta-analysis; Turkish adaptation via WebSearch] | badged: none (confirmed)
+ins-psychoneurotic-inventory: written [Woodworth original WWI development; 1936 delinquent boys reliability study via WebSearch] | badged: none (confirmed)
+ins-psychophysiological-assessments: written [generic category citation; 2024 wearable device validity study; Current Psychiatry Reports review via WebSearch] | badged: unverified
+ins-psychomotor-test: written [APA Dictionary of Clinical Psychology generic category citation; Croatian RPM test sensitivity study via WebSearch] | badged: unverified
+ins-psychomotor-tests: written [Ahmed Abdel-Khaleq Personality Measurement source citation; Arabic physical education psychomotor measurement context via WebSearch] | badged: unverified
+LIST T0162 RESUMED by continuation agent (36/50 already done by prior agent, stale >5h). Continuing from ins-psychotic-symptom-rating-scales. Instrument scope per coordinator instruction.
+ins-psychotic-symptom-rating-scales: written [UNC PSYRATS manual; Springer PSYRATS validation] | badged: none (confirmed), no total-score use advised
+ins-psychotic-symptoms-rating-scales: written [UNC PSYRATS manual; Springer PSYRATS validation] | badged: none (confirmed), duplicate cross-referenced
+ins-psychotomimetic-states-inventory: written [ClinicalTrials.gov protocol; Scilit Mason PSI] | badged: unverified, no reliability/validity coefficients located
+ins-ptsd-checklist-civilian-version: written [VA PCL psychometric info; VA MIRECC checklist/scoring] | badged: none (confirmed), civilian-version documentation gap
+ins-ptsd-diagnostic-scale: written [RAND Foa 1997 original validation; PMC2977525 German PDS-5] | badged: none (confirmed)
+LIST T0162 PROGRESS (41/50 processed through ins-ptsd-diagnostic-scale). Continuing per coordinator instrument-scope instruction.
+ins-ptsd-symptom-scale: written [Springer Foa 1993 PSS development; APA PTSD assessment guideline] | badged: none (confirmed)
+ins-ptsd-symptom-scale-interview: written [VA PSS-I summary; ISTSS PSS-I-5] | badged: none (confirmed), validity limited to past-month window
+ins-public-self-consciousness-scale: written [UM Fenigstein 1975 reprint; UBC DMIDI summary] | badged: none (confirmed), test-retest inconsistency noted
+ins-purdue-pegboard: written [StrokEngine PPT; APTA PPT summary] | badged: none (confirmed), practice effect caveat
+ins-purdue-ptsd-scale-revised: written [ScienceGate 1996 PPTSD-R study; Scilit record] | badged: none (confirmed), college-sample generalizability
+LIST T0162 PROGRESS (46/50 processed through ins-purdue-ptsd-scale-revised). Continuing per coordinator instrument-scope instruction.
+ins-purpose-in-life-test: written [Crumbaugh/Maholick 1964 background; Johns Hopkins Medicine PIL summary] | badged: none (confirmed), construct-validity debate noted
+ins-pursuit-rotor-motor-learning-test: written [NeuRA childhood motor development review; PMC4241745 schizophrenia pursuit rotor study] | badged: none (confirmed), mixed schizophrenia findings
+ins-pursuitmeter: written [Millisecond.com pursuit rotor background; Scilit Pursuit Meter II 1982] | badged: unverified, relation to pursuit rotor unconfirmed
+ins-qattans-adjustment-scale-for-older-adults: written [Univ Guelma thesis; ekb.eg Oran study] | badged: unverified, original psychometrics not located
+LIST T0162 COMPLETE (50/50 ins- slugs). Verified via comm -23 against list file - zero missing slugs.

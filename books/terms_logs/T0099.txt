@@ -1,0 +1,50 @@
+ins-adjective-mood-scale: written [WebSearch only] | no exact match confirmed; POMS/MACL/HAAS/StAQ related measures described | badged: unverified
+ins-adjective-q-set-for-nonprofessional-sorters: written [WebSearch summary] | Block 1961/1978 Form III appendix confirmed via search; item count/authorship from lower-reliability secondary sources | badged: unverified
+ins-adjustment-control-scale: written [WebSearch only] | no exact match confirmed for this Arabic instrument/author; other unrelated Arabic adjustment scales described | badged: unverified
+ins-adjustment-disorder-new-module: written [WebSearch summary] | ADNM-29/20/8/4 ICD-11 instrument confirmed well via search, multiple validations | badged: confirmed
+ins-adjustment-inventory: written [WebSearch summary] | likely Bell 1934 Adjustment Inventory; APA Dictionary entry itself not accessed | badged: unverified
+ins-adjustment-scale-2-0: written [WebSearch only] | no exact match confirmed in Hunsley Guide; BASE-6/WSAS related measures described | badged: unverified
+ins-adolescent-depressive-experiences-questionnaire: written [WebSearch summary] | DEQ-A adaptation confirmed via abstract only, limited detail | badged: unverified
+ins-adolescent-discrimination-distress-index: written [WebSearch summary] | Fisher Wallace Fenton 2000 ADDI confirmed well via search, Korean adaptation and NYTS use noted | badged: confirmed
+ins-adolescent-dissociative-experiences-scale-a-des: written [WebSearch summary] | Armstrong Putnam et al 1997 A-DES confirmed well via search | badged: confirmed
+ins-adolescent-family-inventory-of-life-events: written [WebSearch summary] | McCubbin/Patterson A-FILE confirmed via secondary sources with conflicting details | badged: unverified
+ins-adolescent-health-and-development-questionnaire: written [WebSearch only] | no exact match confirmed; related AYA/Add Health/Adolescent Health Review/NHIS-Teen described | badged: unverified
+ins-adolescent-interpersonal-competence-questionnaire: written [WebSearch summary] | Buhrmester et al 1988 parent ICQ confirmed; AICQ adolescent variant details sparse/conflicting | badged: unverified
+ins-adolescent-personality-questionnaire: written [WebSearch summary] | 16PF APQ (Schuerger) confirmed well via search; FFM-APQ and APS-Q related variants noted | badged: confirmed
+ins-adolescent-psychological-stress-scale: written [WebSearch summary] | exact source instrument not confirmed; plausibly related Ain Shams 61-item scale described | badged: unverified
+ins-adolescent-psychopathology-scale: written [WebSearch summary] | Reynolds 1998 APS PAR confirmed well via search, 346-item/40-scale structure | badged: confirmed
+ins-adolescent-self-efficacy-scale: written [WebSearch summary] | exact source instrument not confirmed; plausibly related Ain Shams scale and other Arabic scales described | badged: unverified
+ins-adolescent-symptom-inventory: written [WebSearch summary] | Gadow Sprafkin ASI/ASI-4R confirmed well via search | badged: confirmed
+ins-adolescent-treatment-outcomes-module: written [WebSearch summary] | Robbins et al 2001 ATOM UAMS confirmed well via search | badged: confirmed
+ins-adorno-f-scale: written [WebSearch summary] | Adorno 1947 F-scale confirmed well via search, acquiescence bias criticism noted | badged: confirmed
+ins-adult-adhd-investigator-symptom-rating-scale: written [WebSearch summary] | AISRS 18-item confirmed well via search, Spencer 2010 validation | badged: confirmed
+ins-adult-adhd-rating-scale: written [WebSearch summary] | no single exact match; ADHD-RS-IV/ASRS/Conners related measures described | badged: unverified
+ins-adult-aggressiveness-scale-hassan: written [WebSearch only] | no exact match confirmed for Hassan-attributed Arabic scale; BPAQ/A-SHARP related measures described | badged: unverified
+ins-adult-attachment-projective-picture-system: written [WebSearch summary] | George & West 2012 AAP confirmed well via search | badged: confirmed
+ins-adult-attachment-questionnaire: written [WebSearch summary] | two distinct AAQ instruments found (Simpson; Melero & Cantero), not resolved which this entry means | badged: unverified
+ins-adult-attachment-scale: written [WebSearch summary] | Collins & Read 1990 AAS confirmed well via search | badged: confirmed
+ins-adult-attachment-scale-revised: written [WebSearch summary] | Collins 1996 AAS-R confirmed well via search | badged: confirmed
+ins-adult-attention-deficit-disorders-evaluation-scale: written [WebSearch only] | A-ADDES referenced only in passing thesis review, no detail found | badged: unverified
+ins-adult-authoritarianism-scale-hassan: written [WebSearch only] | no exact match confirmed for Hassan-attributed Arabic scale; cross-linked to ins-adorno-f-scale and ins-adult-aggressiveness-scale-hassan | badged: unverified
+ins-adult-career-concerns-inventory: written [WebSearch summary] | Super Thompson Lindeman 1988 ACCI confirmed well via search | badged: confirmed
+ins-adult-memory-and-information-processing-battery-amipb: written [WebSearch summary] | Coughlan & Hollows 1985 AMIPB confirmed well via search, BMIPB successor noted | badged: confirmed
+ins-adult-self-report: written [WebSearch summary] | Achenbach & Rescorla 2003 ASR confirmed well via search, ASEBA system | badged: confirmed
+ins-adult-suicidal-ideation-questionnaire: written [WebSearch summary] | Reynolds ASIQ confirmed well via search, strong reliability data | badged: confirmed
+ins-adult-temperament-questionnaire: written [WebSearch summary] | Evans & Rothbart 2007 ATQ confirmed well via search, 77-item short form | badged: confirmed
+ins-adult-trait-hope-scale: written [WebSearch summary] | Snyder et al 1991 Adult Hope Scale confirmed well via search | badged: confirmed
+ins-aecom-coping-scales: written [WebSearch only] | no exact match confirmed despite multiple search attempts; unrelated coping measures described | badged: unverified
+ins-aesthesiometer: written [WebSearch summary] | Sieveking 1856 aesthesiometer and two-point discrimination confirmed well via search | badged: confirmed
+ins-affect-adjective-checklist: written [WebSearch summary] | Zuckerman 1960 AACL confirmed well via search, MAACL successor noted | badged: confirmed
+ins-affect-grid: written [WebSearch summary] | Russell Weiss Mendelsohn 1989 Affect Grid confirmed well via search | badged: confirmed
+ins-affect-in-play-scale: written [WebSearch summary] | Russ APS confirmed well via search, multiple age-range versions | badged: confirmed
+ins-affect-integration-inventory: written [WebSearch summary] | Solbakken & Monsen 2013/2017 AII confirmed well via search | badged: confirmed
+ins-affect-intensity-measure: written [WebSearch summary] | Larsen 1984/Larsen & Diener 1987 AIM confirmed well via search | badged: confirmed
+ins-affect-misattribution-procedure: written [WebSearch summary] | Payne et al 2005 AMP confirmed well via search, mechanism debate noted | badged: confirmed
+ins-affective-communication-test: written [WebSearch summary] | Friedman et al 1980 ACT confirmed well via search | badged: confirmed
+ins-affective-disorders-evaluation: written [WebSearch only] | no exact match confirmed; likely treatment-planner protocol not standalone psychometric instrument; MDQ/CIDI related screens described | badged: unverified
+ins-affective-inferences-scoring-system-revised: written [WebSearch only] | no exact match confirmed; SPAFF/FACES related coding systems described | badged: unverified
+ins-affective-lability-scales: written [WebSearch summary] | Harvey Greenberg Serper 1989 ALS confirmed well via search, ALS-18 short form | badged: confirmed
+ins-affective-neuroscience-personality-scales: written [WebSearch summary] | Davis Panksepp Normansell 2003 ANPS confirmed well via search | badged: confirmed
+ins-affectometer-two: written [WebSearch summary] | Kammann & Flett 1983 Affectometer 2 confirmed well via search, UK validation data | badged: confirmed
+ins-affiliation-motivation-test: written [WebSearch only] | exact Arabic instrument not confirmed; related Shipley/Veroff/Heyns affiliation motive tradition described | badged: unverified
+ins-affiliative-tendency-scale: written [WebSearch summary] | exact Arabic instrument not confirmed; related Mehrabian MAFF scale described | badged: unverified

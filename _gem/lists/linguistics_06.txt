@@ -1,0 +1,14 @@
+content/en/schools/sch-usage-based-grammar.md
+content/en/schools/sch-variationist-sociolinguistics.md
+content/en/studies/stu-ferguson-diglossia-1959.md
+content/en/studies/stu-genie-wild-child-critical-period-case.md
+content/en/studies/stu-hawaiian-language-revival.md
+content/en/studies/stu-hebrew-language-revival.md
+content/en/studies/stu-kuhl-native-language-magnet-1991.md
+content/en/studies/stu-kuuk-thaayorre-spatial-cognition-boroditsky-gaby.md
+content/en/studies/stu-labov-department-store-r.md
+content/en/studies/stu-marthas-vineyard-centralization-labov.md
+content/en/studies/stu-nicaraguan-sign-language-emergence-senghas.md
+content/en/studies/stu-nim-chimpsky-ape-language-terrace.md
+content/en/studies/stu-tok-pisin-creolization.md
+content/en/studies/stu-wug-test-berko-1958.md

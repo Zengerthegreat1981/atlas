@@ -1,0 +1,50 @@
+dis-learning-disorder: written [https://psychiatry.org/patients-families/specific-learning-disorder/what-is-specific-learning-disorder] | badged: Arabic source page not examined
+dis-leukophobia: written [https://my.clevelandclinic.org/health/diseases/22388-leukophobia-fear-of-the-color-white] | badged: leukophobia-specific details limited to general color phobia info, Arabic source page not examined
+dis-levophobia: written [https://leftyfretz.com/sinistrophobia/] | badged: no clinical source located, general phobia-reference page used, Arabic source page not examined
+dis-lewy-body-dementia: written [https://medlineplus.gov/lewybodydementia.html] | badged: Arabic source page not examined
+dis-lewy-body-disease: written [https://medlineplus.gov/lewybodydementia.html] | badged: exact phrase 'Lewy body disease' not directly confirmed in opened source, Arabic source page not examined
+dis-ligyrophobia: written [https://en.wikipedia.org/wiki/Phonophobia] | badged: ligyro- etymology not directly confirmed, Arabic source page not examined
+dis-lilapsophobia: written [https://my.clevelandclinic.org/health/diseases/22375-lilapsophobia] | badged: Arabic source page not examined
+dis-limb-kinetic-apraxia: written [https://rarediseases.org/rare-diseases/apraxia/] | badged: Liepmann melokinetic history not directly confirmed (source 403), Arabic source page not examined
+dis-limbic-encephalitis: written [https://en.wikipedia.org/wiki/Limbic_encephalitis] | badged: Arabic source page not examined
+dis-limit-setting-sleep-disorder: written [https://www.aafp.org/pubs/afp/issues/2022/0200/p168.html] | badged: Arabic source page not examined
+dis-limnophobia: written [https://wordinfo.info/unit/2723/page:23] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-linonophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-litigaphobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-litigious-paranoia: written [https://en.wikipedia.org/wiki/Querulant] | badged: Arabic source page not examined
+dis-lockiophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: exact term not located, possible childbirth-fear equivalence unconfirmed, Arabic source page not examined
+dis-logopenic-phonological-variant: written [https://en.wikipedia.org/wiki/Primary_progressive_aphasia] | badged: exact combined name not confirmed, Arabic source page not examined
+dis-logophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-loss-of-control-and-panic-disorder: written [https://en.wikipedia.org/wiki/Panic_disorder] | badged: Arabic source citation illegible in manifest, Arabic source page not examined
+dis-loss-of-sexual-desire: written [https://en.wikipedia.org/wiki/Hypoactive_sexual_desire_disorder] | badged: Arabic source page not examined
+dis-love-addiction: written [https://en.wikipedia.org/wiki/Love_addiction] | badged: Arabic source page not examined
+dis-low-back-pain: written [https://en.wikipedia.org/wiki/Low_back_pain] | badged: Arabic source page not examined
+dis-low-functioning-autism: written [https://my.clevelandclinic.org/health/diseases/8855-autism, https://en.wikipedia.org/wiki/Autism_spectrum] | badged: term's absence from current sources noted, no direct critique citation found, Arabic source page not examined
+dis-luiphobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-lunaphobia: written [https://wordinfo.info/unit/2723/page:24] | badged: term not located in phobia dictionary, meaning inferred from etymology, Arabic source page not examined
+dis-lutraphobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-lycanthropy: written [https://en.wikipedia.org/wiki/Clinical_lycanthropy] | badged: Drever source framing not directly examined, Arabic source page not examined
+dis-lygophilia: written [https://wordinfo.info/unit/2723/page:24] | badged: exact term not located, meaning inferred from lygophobia antonym pattern, Arabic source page not examined
+dis-lygophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-lyme-disease: written [https://en.wikipedia.org/wiki/Lyme_disease] | badged: Arabic source page not examined
+dis-lypemania: written [https://en.wiktionary.org/wiki/lypemania] | badged: Esquirol attribution not directly confirmed, Arabic source page not examined
+dis-lyssophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-mageirocophobia: written [https://en.wikipedia.org/wiki/List_of_phobias] | badged: only brief definition confirmed, Arabic source page not examined
+dis-maieusiophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: clinical detail drawn from related synonym tocophobia, Arabic source page not examined
+dis-major-depression: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: ICD-11 source framing not directly examined, Arabic source page not examined
+dis-malaria: written [https://en.wikipedia.org/wiki/Malaria] | badged: Arabic source page not examined
+dis-malaxophobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-male-early-ejaculation: written [https://en.wikipedia.org/wiki/Premature_ejaculation] | badged: ICD-11 source framing not directly examined, Arabic source page not examined
+dis-male-hysteria: written [https://en.wikipedia.org/wiki/Hysteria] | badged: manifest source framing not directly examined, Arabic source page not examined
+dis-male-orgasmic-disorder: written [https://en.wikipedia.org/wiki/Delayed_ejaculation] | badged: exact phrase 'male orgasmic disorder' not directly confirmed, Arabic source page not examined
+dis-male-sexual-disorder: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: APA Dictionary source framing not directly examined, Arabic source page not examined
+dis-malevolent-antisocial-personality-millon: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | badged: Treatment Planner source framing not directly examined, Arabic source page not examined
+dis-malignant-hypertension: written [https://en.wikipedia.org/wiki/Hypertensive_emergency] | badged: Arabic source page not examined
+dis-malignant-paranoid-personality-millon: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder, https://en.wikipedia.org/wiki/Paranoid_personality_disorder] | badged: exact subtype not located despite multiple attempts, meaning inferred from Millon's general pattern, Arabic source page not examined
+dis-maniaphobia: written [https://wordinfo.info/unit/2723/page:24] | badged: no clinical source located, phobia dictionary used, Arabic source page not examined
+dis-manic-depressive-illness: written [https://en.wikipedia.org/wiki/Bipolar_disorder] | badged: exact terminology shift date/reasoning not fully confirmed, Arabic source page not examined
+dis-manic-depressive-psychosis: written [https://en.wikipedia.org/wiki/Bipolar_disorder] | badged: historical usage detail limited, Arabic source page not examined
+dis-manie-sans-delire: written [https://en.wikipedia.org/wiki/Philippe_Pinel] | badged: Arabic source page not examined
+dis-manipulatory-narcissistic-disorder: written [https://en.wikipedia.org/wiki/Narcissistic_personality_disorder] | badged: exact manifest source framing not directly examined, Arabic source page not examined
+dis-marasmus: written [https://en.wikipedia.org/wiki/Marasmus] | badged: specific psychiatric associations beyond general cognitive effects not confirmed, Arabic source page not examined
+dis-marchiafava-bignami-disease: written [https://en.wikipedia.org/wiki/Marchiafava%E2%80%93Bignami_disease] | badged: Arabic source page not examined

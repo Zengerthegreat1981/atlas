@@ -1,0 +1,50 @@
+ins-anxiety-symptoms-inventory: written [WebSearch only] | exact instrument not confirmed; related ASI/Zung ASI/ASQ measures described | badged: unverified
+ins-anxiety-test-adolescents-jabr: written [WebSearch only] | no Jabr-attributed instrument found; related Arabic SCARED/GAD-7/Spence instruments described | badged: unverified
+ins-anxious-romantic-attachment-scale: written [WebSearch summary] | no single exact match; related ECR-R/ECR-S/ECR-RS/ASQ-SF measures described | badged: unverified
+ins-anxious-thoughts-inventory: written [WebSearch summary] | Wells AnTI confirmed well via search, Spanish validation noted | badged: confirmed
+ins-apathy-evaluation-scale: written [WebSearch summary] | Marin et al 1991 AES confirmed well via search | badged: confirmed
+ins-apathy-inventory: written [WebSearch summary] | Robert et al 2002 AI confirmed well via search | badged: confirmed
+ins-appearance-schemas-inventory: written [WebSearch summary] | Cash & Labarge 1996 ASI / Cash Melnyk Hrabosky 2004 ASI-R confirmed well via search | badged: confirmed
+ins-appraisal-of-social-concerns: written [WebSearch summary] | Telch et al 2004 ASC confirmed well via search | badged: confirmed
+ins-appraisal-styles-inventory: written [WebSearch only] | likely unpublished Smith Kirby David 2008 manuscript, no published description found | badged: unverified
+ins-approach-avoidance-temperament-questionnaire: written [WebSearch summary] | Elliot & Thrash 2010 ATQ confirmed well via search, multiple cross-cultural validations | badged: confirmed
+ins-aptitude-index-battery: written [WebSearch only] | no detailed psychometric data found; possible LIMRA lineage noted | badged: unverified
+ins-aptitude-test: written [general knowledge, APA dictionary definition] | general category term defined per APA College Dictionary | badged: confirmed
+ins-arabic-anger-scale: written [WebSearch summary] | exact instrument not confirmed; related Arabic STAXI/DAR-5-A described | badged: unverified
+ins-arabic-child-adolescent-depression-inventory: written [WebSearch only] | exact instrument not confirmed; related Arabic MFQ/SMFQ-P/AYMH/RCADS-25 and sibling ACDI described | badged: unverified
+ins-arabic-childrens-depression-inventory: written [WebSearch summary] | Abdel-Khalek 1993 ACDI confirmed well via search | badged: confirmed
+ins-arabic-chronic-fatigue-syndrome-scale: written [WebSearch summary] | Abdel-Khalek & Al-Theeb ASCFS confirmed well via search | badged: confirmed
+ins-arabic-obsessive-compulsive-scale: written [WebSearch summary] | Abdel-Khalek AOCS confirmed well via search, Spanish adaptation noted | badged: confirmed
+ins-arabic-scale-of-irrational-thoughts: written [WebSearch only] | Abdel Sattar Ibrahim authorship not confirmed; related Hooper/Layer Arabic adaptation and other scales described | badged: unverified
+ins-arabic-scale-of-positive-thinking: written [WebSearch summary] | Abdel Sattar Ibrahim authorship found in secondary source, used in comparative Kuwait/Egypt study | badged: unverified
+ins-arabiyyat-psychological-stress-inventory: written [WebSearch only] | no instrument confirmed by this name; related Arabic PSS-10/SNRS-11/DSS-A/CPDS described | badged: unverified
+ins-archetypal-symbol-inventory: written [WebSearch only] | no standardized inventory found; related Roesler/Sotirova-Kohli recall paradigm described | badged: unverified
+ins-archimedes-spiral-aftereffect: written [WebSearch summary] | SAE/Eysenck cortical inhibition theory confirmed well via search, mixed personality findings | badged: confirmed
+ins-area-of-change-questionnaire: written [WebSearch summary] | Weiss Hops Patterson 1973 ACQ confirmed well via search | badged: confirmed
+ins-areas-of-change-and-acceptance-questionnaire: written [WebSearch only] | no exact instrument confirmed; related to ACQ Margolin 1983 and IBCT acceptance concepts | badged: unverified
+ins-areas-of-difficulty-checklist-modified: written [WebSearch only] | no instrument confirmed; related MCAS-SR/PSS/MARS described | badged: unverified
+ins-arizona-sexual-experience-scale: written [WebSearch summary] | McGahuey et al 2000 ASEX confirmed well via search | badged: confirmed
+ins-arizona-social-support-inventory: written [WebSearch summary] | likely Barrera ASSIS, naming discrepancy (Inventory vs Interview Schedule) not resolved | badged: unverified
+ins-armed-forces-qualification-test: written [WebSearch summary] | AFQT history confirmed well via search | badged: confirmed
+ins-armed-services-vocational-aptitude-battery: written [WebSearch summary] | ASVAB history confirmed well via search | badged: confirmed
+ins-army-alpha-and-beta-tests: written [WebSearch summary + general knowledge] | Yerkes WWI Army Alpha/Beta confirmed well via search | badged: confirmed
+ins-army-alpha-test: written [WebSearch summary + general knowledge] | Army Alpha confirmed well via search | badged: confirmed
+ins-army-beta-test: written [WebSearch summary] | Army Beta confirmed well via search, Gould critique noted | badged: confirmed
+ins-army-general-classification-test: written [WebSearch summary] | AGCT WWII history confirmed well via search | badged: confirmed
+ins-army-tests-world-war-i: written [WebSearch summary, overlapping prior entries] | collective WWI Army testing program confirmed well via search | badged: confirmed
+ins-arnett-inventory-of-sensation-seeking: written [WebSearch summary] | Arnett 1994 AISS confirmed well via search, reliability concerns noted | badged: confirmed
+ins-arons-depth-scale: written [WebSearch only] | no instrument found by this name; related Davis-Husband/inventory/Long Stanford hypnotic depth scales described | badged: unverified
+ins-arousal-predisposition-scale: written [WebSearch summary] | Coren 1988/Coren & Mah 1993 APS confirmed well via search | badged: confirmed
+ins-arthur-point-scale: written [WebSearch summary] | Grace Arthur scale confirmed well via search | badged: confirmed
+ins-arthur-point-scale-of-performance-tests: written [WebSearch summary] | Grace Arthur 1930/1933 confirmed well via search | badged: confirmed
+ins-arthur-test: written [WebSearch summary] | same instrument as Arthur Point Scale, confirmed well via search | badged: confirmed
+ins-articulated-thoughts-in-simulated-situations: written [WebSearch summary] | Davison Robins Johnson 1983 ATSS confirmed well via search | badged: confirmed
+ins-asam-patient-placement-criteria: written [WebSearch summary] | ASAM Criteria confirmed well via search | badged: confirmed
+ins-asexuality-identification-scale: written [WebSearch summary] | Yule Brotto Gorzalka 2015 AIS confirmed well via search | badged: confirmed
+ins-asgw-best-practice-guidelines: written [WebSearch summary] | ASGW 2007 Thomas & Pender guidelines confirmed well via search | badged: confirmed
+ins-asian-values-scale: written [WebSearch summary] | Kim Atkinson Yang 1999 AVS confirmed well via search | badged: confirmed
+ins-ask-about-suicide-questionnaire: written [WebSearch only] | no distinct instrument found; likely variant of related ASQ (ins-ask-suicide-screening-questions) | badged: unverified
+ins-ask-suicide-screening-questions: written [WebSearch summary] | NIMH ASQ confirmed well via search | badged: confirmed
+ins-ask-yourself-scale: written [WebSearch only] | Abdel Sattar Ibrahim authorship not confirmed; no matching instrument found | badged: unverified
+ins-asperger-syndrome-diagnostic-scale: written [WebSearch summary] | Myles Jones-Bock Simpson 2001 ASDS confirmed well via search, psychometric weaknesses noted | badged: confirmed
+ins-aspiration-index: written [WebSearch summary] | Kasser & Ryan Aspiration Index confirmed well via search | badged: confirmed

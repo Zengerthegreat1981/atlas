@@ -1,0 +1,50 @@
+dis-secondary-hypochondriasis: written [https://en.wikipedia.org/wiki/Hypochondriasis] | badged: source does not use primary/secondary terminology directly, Arabic source page not examined
+dis-secondary-male-low-sexual-desire: written [https://en.wikipedia.org/wiki/Hypoactive_sexual_desire_disorder] | badged: source uses acquired terminology, some claims marked citation needed, Arabic source page not examined
+dis-secondary-mental-deficiency: written [https://en.wikipedia.org/wiki/Intellectual_disability] | badged: source does not use primary/secondary terminology directly, Arabic source page not examined
+dis-secondary-mood-disorder: written [https://en.wikipedia.org/wiki/Mood_disorder] | badged: source does not use secondary terminology directly, Arabic source page not examined
+dis-sedative-amnestic-disorder: written [https://en.wikipedia.org/wiki/Benzodiazepine] | badged: formal clinical name and criteria not directly confirmed, Arabic source page not examined
+dis-sedative-hypnotic-or-anxiolytic-dependence: written [https://en.wikipedia.org/wiki/Sedative] | badged: formal diagnosis name not directly confirmed, source itself flags citation gaps, Arabic source page not examined
+dis-sedative-use-disorders: written [https://en.wikipedia.org/wiki/Substance_use_disorder, https://en.wikipedia.org/wiki/Sedative] | badged: sedative-specific DSM-5 category not directly confirmed, Arabic source page not examined
+dis-selaphobia: written [https://www.wordinfo.info/unit/2723/page:37] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-selective-attention-disorder: written [https://en.wikipedia.org/wiki/Attention] | badged: not specifically related to schizophrenia in source, Arabic source page not examined
+dis-selenophobia: written [https://www.wordinfo.info/unit/2723/page:37] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-self-abuse: written [https://en.wikipedia.org/wiki/Self-harm] | badged: Arabic source page not examined
+dis-self-blaming-depression: written [https://en.wikipedia.org/wiki/Attributional_style] | badged: exact term not used directly, Arabic source page not examined
+dis-self-defeating-personality-disorder: written [https://en.wikipedia.org/wiki/Self-defeating_personality_disorder] | badged: Arabic source page not examined
+dis-self-defeating-sadistic-personality-disorder-historical-category: written [https://en.wikipedia.org/wiki/Self-defeating_personality_disorder, https://en.wikipedia.org/wiki/Sadistic_personality_disorder] | badged: combined category relationship not directly confirmed, Arabic source page not examined
+dis-self-destructive-borderline-personality-millon: written [https://en.wikipedia.org/wiki/Borderline_personality_disorder] | badged: Arabic source page not examined
+dis-self-destructive-borderline-subtype: written [https://en.wikipedia.org/wiki/Borderline_personality_disorder] | badged: Arabic source page not examined
+dis-selfless-dependent-personality-millon: written [https://en.wikipedia.org/wiki/Dependent_personality_disorder, https://en.wikipedia.org/wiki/Borderline_personality_disorder] | badged: specific subtype features not directly confirmed, Arabic source page not examined
+dis-selfobject-disorders: written [https://en.wikipedia.org/wiki/Self_psychology] | badged: exact term not used directly, Arabic source page not examined
+dis-selfobject-relations-disorders: written [https://en.wikipedia.org/wiki/Self_psychology] | badged: exact term not used directly, Arabic source page not examined
+dis-semantic-dementia: written [https://en.wikipedia.org/wiki/Semantic_dementia] | badged: Arabic source page not examined
+dis-semantic-pragmatic-disorder: written [https://en.wikipedia.org/wiki/Pragmatic_language_impairment] | badged: Arabic source page not examined
+dis-semantic-psychosis: written [https://en.wikipedia.org/wiki/General_semantics] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-semantogenic-disorder: written [https://en.wikipedia.org/wiki/Stuttering] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-senile-affective-psychosis: written [https://en.wikipedia.org/wiki/Mood_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-senile-dementia: written [https://en.wikipedia.org/wiki/Dementia] | badged: History/Terminology sections not reached, Arabic source page not examined
+dis-senile-dementia-of-the-alzheimer-s-type: written [https://en.wikipedia.org/wiki/Alzheimer%27s_disease] | badged: historical DSM-III term not directly confirmed, Arabic source page not examined
+dis-sensory-processing-disorder: written [https://en.wikipedia.org/wiki/Sensory_processing_disorder] | badged: Arabic source page not examined
+dis-seplophobia: written [https://www.wordinfo.info/unit/2723/page:37] | badged: term itself not found in dictionaries, treated as variant of septophobia, Arabic source page not examined
+dis-septophobia: written [https://www.wordinfo.info/unit/2723/page:37] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-sesquipedalophobia: written [https://en.wiktionary.org/wiki/sesquipedalophobia] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-severe-depression: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: treatment section truncated, Arabic source page not examined
+dis-severe-infantile-character-disorders: written [https://en.wikipedia.org/wiki/Anaclitic_depression] | badged: Blatt typology not directly confirmed, source book title partially confirmed, Arabic source page not examined
+dis-sexophobia: written [https://www.wordinfo.info/unit/2723/page:37, https://www.wordinfo.info/unit/2723/page:38] | badged: term not found in dictionary sources, Arabic source page not examined
+dis-sexual-anhedonia: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: source discusses term only briefly, Arabic source page not examined
+dis-sexual-arousal-disorders: written [https://en.wikipedia.org/wiki/Female_sexual_arousal_disorder] | badged: male subtype not detailed in source, Arabic source page not examined
+dis-sexual-arousal-dysfunctions: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: ICD-11 framing not directly confirmed, Arabic source page not examined
+dis-sexual-aversion-disorder: written [https://en.wikipedia.org/wiki/Hypoactive_sexual_desire_disorder, https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: causes/treatment not detailed in sources, DSM edition clarified as DSM-III-R, Arabic source page not examined
+dis-sexual-deviation-personality-disorder-historical-category: written [https://en.wikipedia.org/wiki/Paraphilia] | badged: combined personality disorder name not directly confirmed, Arabic source page not examined
+dis-sexual-disorder-not-otherwise-specified: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: exact NOS category not directly confirmed, Arabic source page not examined
+dis-sexual-dysfunctions: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: Arabic source page not examined
+dis-sexual-dysfunctions-and-sexual-pain-disorders: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: ICD-11 combined category not directly confirmed, Arabic source page not examined
+dis-sexual-masochism-disorder: written [https://en.wikipedia.org/wiki/Sexual_masochism_disorder] | badged: causes/treatment not detailed in source, Arabic source page not examined
+dis-sexual-neurasthenia: written [https://en.wikipedia.org/wiki/Neurasthenia] | badged: term and Adler connection not directly confirmed, Arabic source page not examined
+dis-sexual-pain-disorders: written [https://en.wikipedia.org/wiki/Dyspareunia] | badged: Arabic source page not examined
+dis-sexual-sadism-disorder: written [https://en.wikipedia.org/wiki/Sexual_sadism_disorder] | badged: treatment not detailed in source, Arabic source page not examined
+dis-sexually-transmitted-disease: written [https://en.wikipedia.org/wiki/Sexually_transmitted_infection] | badged: Arabic source page not examined
+dis-sham-disorder: written [https://en.wikipedia.org/wiki/Factitious_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-shared-paranoid-disorder: written [https://en.wikipedia.org/wiki/Folie_%C3%A0_deux] | badged: exact term not directly confirmed, treated as closely related to shared psychotic disorder, Arabic source page not examined
+dis-shared-psychotic-disorder: written [https://en.wikipedia.org/wiki/Folie_%C3%A0_deux] | badged: Arabic source page not examined
+dis-shift-work-sleep-disorder: written [https://en.wikipedia.org/wiki/Shift_work_sleep_disorder] | badged: Arabic source page not examined

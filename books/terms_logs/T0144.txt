@@ -1,0 +1,50 @@
+ins-life-values-inventory: written [WebSearch - Brown Crace 1996, no sourced coefficients found] | badged: unverified
+ins-lifestyle-assessment-questionnaire: written [WebSearch - no exact match, related Adlerian instruments found] | badged: unverified
+ins-lifestyle-criminality-screening-form: written [WebSearch - Croatian prison sample, US federal prison validation] | badged: confirmed
+ins-lifetime-suicide-attempt-self-injury-count: written [WebSearch - no direct match found, typo fixed] | badged: unverified
+ins-lifetime-trauma-and-victimization-history: written [WebSearch - Widom Dutton Czaja DuMont 2005, N=896] | badged: confirmed
+ins-light-dark-exploration-test: written [WebSearch - rodent anxiety model, not human instrument] | badged: unverified
+ins-light-test: written [WebSearch - no clear match, two unrelated similarly-named instruments found] | badged: unverified
+ins-likelihood-to-sexually-harass: written [WebSearch - Pryor 1987, Japanese/Turkish adaptations] | badged: confirmed
+ins-likert-rebelliousness-scale: written [WebSearch - no exact match, Social Reactivity Scale conceptually related] | badged: unverified
+ins-likert-scaling: written [WebSearch - general methodology, not a single instrument] | badged: unverified
+ins-liking-and-loving-scale: written [WebSearch - Rubin 1970, behavioral observation predictive validity] | badged: confirmed
+ins-limbic-system-checklist-33: written [WebSearch - 253 outpatient study, typo fixed] | badged: unverified
+ins-linguistic-inquiry-and-word-count: written [WebSearch - Pennebaker, Hunter Grant 2025 critique] | badged: confirmed
+ins-lipid-panel: written [WebSearch - medical lab test, not psychometric, typo fixed] | badged: unverified
+ins-lisrel: written [WebSearch - SEM software, not psychometric instrument] | badged: unverified
+ins-listening-scale: written [WebSearch - no exact match, AELS/Turkish/Mosul related scales] | badged: unverified
+ins-lithium-response-scale: written [WebSearch - Alda scale, ConLiGen reliability report, typo fixed] | badged: confirmed
+ins-liverpool-university-neuroleptic-side-effect-rating-scale: written [WebSearch - Day et al 1995, typo fixed] | badged: confirmed
+ins-livesley-personality-disorder-scales: written [WebSearch - DAPP-BQ, Dutch/Flemish short form studies] | badged: confirmed
+ins-locus-of-control-of-behaviour-scale: written [WebSearch - Craig Franklin Andrews 1984, stutterer relapse prediction] | badged: confirmed
+ins-locus-of-control-scale-for-children-al-dabbagh: written [WebSearch - no direct match, related international scales found] | badged: unverified
+ins-logo-test: written [WebSearch - Lukas 1971, weak psychometric properties documented] | badged: unverified
+ins-londons-childrens-hypnotic-susceptibility-scale: written [WebSearch - London 1963, Moore Cooper 1966 test-retest] | badged: confirmed
+ins-long-mental-health-scale: written [WebSearch - possibly MHC-LF, identity not confirmed] | badged: unverified
+ins-longitudinal-expert-all-data-standard: written [WebSearch - Spitzer 1983, LEADING guideline 2025] | badged: confirmed
+ins-longitudinal-interval-follow-up-evaluation: written [WebSearch - Keller Lavori 1987, no specific coefficients found] | badged: confirmed
+ins-longitudinal-interval-follow-up-evaluation-range-of-impaired-functioning-tool: written [WebSearch - Leon et al LIFE-RIFT, typo fixed] | badged: confirmed
+ins-longitudinal-psychopathological-schedule: written [WebSearch - Brockington et al 1992, typo fixed] | badged: confirmed
+ins-looming-maladaptive-style-questionnaire: written [WebSearch - Riskind 2000, 10-country invariance study] | badged: confirmed
+ins-lorge-thorndike-intelligence-tests: written [WebSearch - 1954 original, only CogAT successor data found] | badged: unverified
+ins-los-angeles-suicide-prevention-scale: written [WebSearch - no direct match, related suicide-risk scales found, typo fixed] | badged: unverified
+ins-louisville-behavior-checklist: written [WebSearch - Miller 1967/1971/1980] | badged: confirmed
+ins-love-attitudes-scale: written [WebSearch - Hendrick Hendrick 1986, structural fit questioned] | badged: confirmed
+ins-love-of-life-scale: written [WebSearch - Abdel-Khalek 2007 LLS, manifest attribution to Russell 1992 unconfirmed] | badged: unverified
+ins-love-of-people-scale: written [WebSearch - no direct match, related scales found] | badged: unverified
+ins-love-quiz-shaver-hazan: written [WebSearch - Hazan Shaver 1987, no primary reliability coefficient found] | badged: unverified
+ins-love-story-card-sort: written [WebSearch - Sternberg/Lee 1988, no direct psychometric data] | badged: unverified
+ins-love-work-play-and-health-interview: written [WebSearch - no direct match, possibly ACT interview framework, typo fixed] | badged: unverified
+ins-lowenfeld-test: written [WebSearch - Lowenfeld 1939, no direct reliability data, cross-linked] | badged: unverified
+ins-lowenfeld-world-test: written [WebSearch - same instrument, workplace context, cross-linked] | badged: unverified
+ins-lubben-social-network-scale: written [WebSearch - LSNS, cross-cultural validation studies] | badged: confirmed
+ins-lubin-depression-adjective-check-lists: written [WebSearch - Lubin 1981, concurrent validity study] | badged: confirmed
+ins-lumbar-puncture: written [medical procedure, not psychometric instrument, typo fixed] | badged: unverified
+ins-luria-nebraska-neuropsychological-battery: written [WebSearch - Golden Berg Graber 1981, disputed validity, typo fixed] | badged: confirmed
+ins-luria-test: written [WebSearch - generic name, Luria DNA-2 found, typo fixed] | badged: unverified
+ins-luscher-color-test: written [WebSearch - 2026 critical review, discredited test] | badged: unverified
+ins-lynfield-obsessional-compulsive-questionnaire: written [WebSearch - brief mention only, no coefficients found] | badged: unverified
+ins-maastricht-assessment-of-coping-strategies: written [WebSearch - no direct match, unrelated adolescent MACS found] | badged: unverified
+ins-macandrew-alcoholism-scale-revised: written [WebSearch - weak reliability documented, typo fixed] | badged: unverified
+ins-macarthur-competence-assessment-tool: written [WebSearch - MacCAT-T strong inter-rater reliability, typo fixed] | badged: confirmed

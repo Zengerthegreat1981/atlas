@@ -1,0 +1,14 @@
+content/en/schools/sch-gricean-pragmatics.md
+content/en/schools/sch-historical-comparative-linguistics.md
+content/en/schools/sch-language-evolution.md
+content/en/schools/sch-language-ideology.md
+content/en/schools/sch-language-policy-endangerment.md
+content/en/schools/sch-linguistic-typology.md
+content/en/schools/sch-minimalist-program.md
+content/en/schools/sch-modern-arabic-linguistics.md
+content/en/schools/sch-politeness-theory.md
+content/en/schools/sch-second-language-acquisition.md
+content/en/schools/sch-sentence-processing-psycholinguistics.md
+content/en/schools/sch-sign-language-linguistics.md
+content/en/schools/sch-structuralist-semiology.md
+content/en/schools/sch-systemic-functional-linguistics.md

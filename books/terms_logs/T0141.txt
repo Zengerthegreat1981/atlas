@@ -1,0 +1,50 @@
+ins-karson-clinical-report: written [WebSearch - Karson & O'Dell 1975/1987, no specific psychometric study found] | badged: unverified
+ins-katz-adjustment-scales: written [WebSearch - Katz & Lyerly 1963, Vickrey et al 1992 epilepsy revision] | badged: confirmed
+ins-kaufman-adolescent-and-adult-intelligence-test-kait: written [WebSearch - Kaufman & Kaufman 1993, Purdue dissertation] | badged: confirmed
+ins-kaufman-assessment-battery-for-children-k-abc: written [WebSearch - Kaufman & Kaufman 2004, German clinical study] | badged: confirmed
+ins-kaufman-brief-intelligence-test: written [WebSearch - Canivez 1995, online vs in-person study] | badged: confirmed
+ins-kaufman-functional-academic-skills-test: written [WebSearch - 1997 concurrent validity study, K-BIT correlation] | badged: confirmed
+ins-kaufman-short-neurological-assessment-procedure: written [WebSearch - Pearson publication summary, encyclopedia.com] | badged: confirmed
+ins-kaufman-test-of-educational-achievement: written [WebSearch - McCurdy 2017, KTEA-3 confirmatory factor analyses] | badged: confirmed
+ins-keane-ptsd-scale: written [WebSearch - 1996 combat veteran study, 1986 cross-validation] | badged: confirmed
+ins-keirsey-temperament-sorter: written [WebSearch - physician-leader reliability study, mixed findings] | badged: confirmed
+ins-kempe-family-stress-inventory: written [WebSearch - no direct KFI data found, Korfmacher 2000 cited] | badged: unverified
+ins-kent-rosanoff-free-association-test: written [WebSearch - norm drift over time documented] | badged: unverified
+ins-kent-rosanoff-list: written [WebSearch - duplicate of Kent-Rosanoff Free Association Test, cross-linked] | badged: unverified
+ins-kent-test: written [WebSearch - Grace Kent 1942 emergency battery, Mullen 1943 comparison] | badged: unverified
+ins-kentucky-inventory-of-mindfulness-skills-kims: written [WebSearch - Baer Smith Allen 2004, four-factor structure] | badged: confirmed
+ins-kenyon-attitude-toward-physical-activity-inventory: written [WebSearch - Kenyon 1968, Croatian children's study] | badged: confirmed
+ins-kessler-psychological-distress-scale: written [WebSearch - Kessler et al 2002, 2024 reliability meta-analysis] | badged: confirmed
+ins-key-math-test-revised: written [WebSearch - Rhodes et al 2015, Walker Arnault 1991 factorial study] | badged: confirmed
+ins-khalidi-married-adults-attachment-scale: written [WebSearch - no exact author match found] | badged: unverified
+ins-kid-scid: written [WebSearch - 2015 Dutch study, Smith Huber Hall 2005] | badged: confirmed
+ins-kiddie-sads: written [WebSearch - cross-cultural K-SADS-PL validations, typo fixed] | badged: confirmed
+ins-kiddie-schedule-for-affective-disorders-and-schizophrenia: written [WebSearch - duplicate of Kiddie-SADS, cross-linked] | badged: confirmed
+ins-kids-eating-disorder-survey: written [WebSearch - 1993 original validation, 2024 M-KEDS study, typo fixed] | badged: confirmed
+ins-kids-empathetic-development-scale: written [WebSearch - Reid et al 2012/2013, no reliability figures found] | badged: unverified
+ins-kimura-box-test: written [WebSearch - no direct description found, Kimura 1977/Jason 1985 refs] | badged: unverified
+ins-kinetic-family-drawing: written [WebSearch - SAGE encyclopedia, BDI-II validity study] | badged: unverified
+ins-kinetic-family-drawing-technique: written [WebSearch - duplicate of Kinetic Family Drawing, cross-linked] | badged: unverified
+ins-kinetic-school-drawing: written [WebSearch - Prout & Celmer 1974, Rhodes University thesis] | badged: unverified
+ins-kings-schizotypy-questionnaire: written [WebSearch - Jones et al 2000, typo fixed] | badged: unverified
+ins-kinsey-scale: written [WebSearch - PNAS commentary on conflated constructs] | badged: unverified
+ins-kirtner-cartwright-in-therapy-behavior-scale: written [WebSearch - no direct match found] | badged: unverified
+ins-kirton-adaptation-inventory: written [WebSearch - Kirton 1976, 2011 discriminant validity study] | badged: confirmed
+ins-kirton-adaption-innovation-inventory: written [WebSearch - duplicate of Kirton Adaptation Inventory, cross-linked] | badged: confirmed
+ins-klein-sexual-orientation-grid: written [WebSearch - Weinrich factor analysis, face validity study] | badged: confirmed
+ins-klove-grooved-pegboard-test: written [WebSearch - Klove 1963, test-retest and performance validity data, typo fixed] | badged: confirmed
+ins-klove-roughness-discrimination-test: written [WebSearch - no direct match found, typo fixed] | badged: unverified
+ins-knowledge-about-schizophrenia-interview: written [WebSearch - no specific coefficients found, typo fixed] | badged: unverified
+ins-knox-cube-test: written [WebSearch - Richardson 2005 review, construct validity study] | badged: confirmed
+ins-knox-test: written [WebSearch - duplicate of Knox Cube Test, cross-linked] | badged: confirmed
+ins-kogan-wallach-battery: written [WebSearch - Kogan Wallach 1965, Cropley Maslany dispute] | badged: confirmed
+ins-koh-s-block-design: written [WebSearch - Kohs 1920, no specific coefficients found] | badged: unverified
+ins-kohnstamm-test: written [WebSearch - Kohnstamm's phenomenon, physiological not psychometric] | badged: unverified
+ins-kohs-test: written [WebSearch - duplicate of Koh's Block Design Test, cross-linked] | badged: unverified
+ins-kolb-learning-style-inventory: written [WebSearch - extensive independent criticism documented] | badged: confirmed
+ins-kolb-milner-facial-sequence-test: written [WebSearch - no direct match found] | badged: unverified
+ins-koppitz-developmental-scoring-system: written [WebSearch - 1980 test-retest study, publisher claims] | badged: unverified
+ins-koppitz-developmental-scoring-system-for-the-bender-gestalt-test: written [WebSearch - duplicate of Koppitz Developmental Scoring System, cross-linked] | badged: unverified
+ins-koss-butcher-critical-item-set: written [WebSearch - Koss & Butcher 1986, no specific data found] | badged: unverified
+ins-kraepelin-ergograph: written [WebSearch - 1880s ergograph history, no modern coefficients found] | badged: unverified
+ins-krawiecka-psychiatric-assessment-scale: written [WebSearch - Krawiecka Goldberg Vaughn 1977, typo fixed] | badged: unverified

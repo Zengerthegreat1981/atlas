@@ -1,0 +1,62 @@
+LIST T0707 CLAIMED, starting processing (Thu Dec 24 04:14:42 EET 2026).
+thk-michael-wertheimer: confirmed, historian of psychology, Max Wertheimer's son.
+thk-michel-breal: confirmed, founder of semantics, linguist.
+thk-michel-de-muzan: confirmed, pensee operatoire, French psychosomatics.
+thk-michel-dugas: confirmed, intolerance of uncertainty model of worry.
+thk-michel-jouvet: confirmed, paradoxical sleep brainstem discovery.
+LIST T0707 PROGRESS (5/50 processed through thk-michel-jouvet). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michel-pecheux: confirmed, founder of French discourse analysis.
+thk-michela-gecele: confirmed, Gestalt psychopathology field theory, Turin.
+thk-michele-novellino: confirmed, psychodynamic transactional analysis, Italy.
+thk-michele-paludi: confirmed, sexual harassment psychology expert, Ivory Power.
+thk-michelle-bograd: confirmed, feminist family therapy, domestic violence intersectionality.
+LIST T0707 PROGRESS (10/50 processed through thk-michelle-bograd). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-michelle-craske: confirmed, UCLA anxiety/exposure therapy researcher.
+thk-michelle-fine: confirmed, critical psychology, participatory action research, CUNY.
+thk-michelle-richardson: unverified, thin bio, confirmed only as IFS-EMDR chapter contributor.
+thk-miguel-siguan: confirmed, bilingualism researcher, founder of Spanish psychology.
+thk-mikhail-bakhtin: confirmed, dialogism, polyphony, foundation of dialogical self theory.
+LIST T0707 PROGRESS (15/50 processed through thk-mikhail-bakhtin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-mikhail-basov: confirmed, Soviet pedology, structure of conduct, Leningrad.
+thk-mildred-dickemann: confirmed, sociobiology of dowry/hypergyny, female infanticide models.
+thk-mildred-lachman-chapin: confirmed, self-psychology art therapy, AATA founding era.
+thk-miles-a-tinker: confirmed, print legibility psychology, University of Minnesota.
+thk-milicent-shinn: confirmed, first woman PhD Berkeley, infant development diary study.
+LIST T0707 PROGRESS (20/50 processed through thk-milicent-shinn). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-milton-rokeach: confirmed, Rokeach Value Survey, Three Christs of Ypsilanti.
+thk-mim-pew: confirmed, Adlerian marriage counseling with William Pew, psychodrama.
+thk-miriam-greenspan: confirmed, dark emotions, feminist therapy, grief.
+thk-mohamed-emad-el-din-ismail: confirmed, MMPI Arabic standardization, Egyptian psychology.
+thk-mohamed-taha-seddik: confirmed, popular Arabic psychiatry author, Minia University.
+LIST T0707 PROGRESS (25/50 processed through thk-mohamed-taha-seddik). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-molyn-leszcz: confirmed, group psychotherapy with Yalom, Toronto.
+thk-mona-dekoven-fishbane: confirmed, interpersonal neurobiology couple therapy.
+thk-monica-hanaway: confirmed, existential coaching supervision founder.
+thk-monica-mcgoldrick: confirmed, genogram godmother, Multicultural Family Institute.
+thk-montana-katz: confirmed, psychoanalytic field theory, metaphor.
+LIST T0707 PROGRESS (30/50 processed through thk-montana-katz). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-mordecai-kaffman: confirmed, kibbutz family therapy, Minuchin case study.
+thk-morris-eagle: confirmed, attachment-psychoanalysis integration.
+thk-morris-moscovitch: confirmed, Component Process Model memory, Toronto.
+thk-morris-viteles: confirmed, founder industrial psychology, Penn.
+thk-morris-zelditch: confirmed, status characteristics theory, Stanford.
+LIST T0707 PROGRESS (35/50 processed through thk-morris-zelditch). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-morton-deutsch: confirmed, cooperation/competition theory, Columbia.
+thk-morton-f-reiser: confirmed, Yale psychiatry chair, psychoanalysis-neurobiology.
+thk-morton-prince: confirmed, Dissociation of a Personality, Harvard Psych Clinic.
+thk-morton-schatzman: confirmed, Soul Murder, Schreber case reinterpretation.
+thk-mostafa-ziwar: confirmed, Egyptian psychoanalysis founder, Paris Institute.
+LIST T0707 PROGRESS (40/50 processed through thk-mostafa-ziwar). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-muriel-gardiner: confirmed, Wolf Man biographer, anti-Nazi activist.
+thk-muriel-james: confirmed, Born to Win, TA popularizer, Berne student.
+thk-murray-a-straus: confirmed, Conflict Tactics Scale, family violence founder.
+thk-murray-sidman: confirmed, stimulus equivalence, Coercion and Its Fallout.
+thk-murray-webster: confirmed, expectation states theory, status characteristics.
+LIST T0707 PROGRESS (45/50 processed through thk-murray-webster). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-mustafa-soueif: confirmed, Cairo University psychology founder.
+thk-muzafer-sherif: confirmed, Robbers Cave, realistic conflict theory.
+thk-myra-fernandes: confirmed, memory cognitive neuroscience, Waterloo.
+thk-myriam-mongrain: confirmed, self-criticism depression vulnerability, York.
+thk-myrna-friedlander: confirmed, SOFTA family therapy alliance, Albany.
+LIST T0707 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

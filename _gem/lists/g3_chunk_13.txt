@@ -1,0 +1,8 @@
+content/en/thinkers/thk-anouar-abdel-malek.md
+content/en/thinkers/thk-barney-glaser.md
+content/en/thinkers/thk-bell-hooks.md
+content/en/thinkers/thk-boaventura-de-sousa-santos.md
+content/en/thinkers/thk-halim-barakat.md
+content/en/works/wrk-fighting-back.md
+content/en/works/wrk-forms-of-capital-bourdieu.md
+content/en/works/wrk-on-suicide.md

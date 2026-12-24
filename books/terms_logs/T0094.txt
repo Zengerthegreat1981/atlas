@@ -1,0 +1,50 @@
+dis-substance-induced-disorder: written [https://en.wikipedia.org/wiki/Substance-induced_psychosis] | badged: source truncated before broader non-psychosis coverage, Arabic source page not examined
+dis-substance-induced-persisting-amnestic-disorder: written [https://en.wikipedia.org/wiki/Alcohol-related_dementia] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-substance-induced-persisting-dementia: written [https://en.wikipedia.org/wiki/Alcohol-related_dementia] | badged: broader multi-substance term not directly confirmed, Arabic source page not examined
+dis-substance-induced-psychotic-disorders: written [https://en.wikipedia.org/wiki/Substance-induced_psychosis] | badged: Arabic source page not examined
+dis-substance-medication-induced-bipolar-and-related-disorder: written [https://en.wikipedia.org/wiki/Bipolar_disorder] | badged: source discusses term only briefly, Arabic source page not examined
+dis-substance-medication-induced-depressive-disorder: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: exact label not directly used in source, Arabic source page not examined
+dis-substance-medication-induced-mental-disorders: written [https://en.wikipedia.org/wiki/Substance-induced_psychosis] | badged: broad umbrella category not directly confirmed, Arabic source page not examined
+dis-substance-medication-induced-neurocognitive-disorders: written [https://en.wikipedia.org/wiki/Substance-induced_psychosis] | badged: source does not substantively discuss neurocognitive effects, Arabic source page not examined
+dis-substance-medication-induced-sexual-dysfunction: written [https://en.wikipedia.org/wiki/Sexual_dysfunction] | badged: source discusses term only briefly, limited treatment guidance, Arabic source page not examined
+dis-substance-related-and-addictive-disorders: written [https://en.wikipedia.org/wiki/Substance_use_disorder] | badged: full DSM-5 chapter listing not covered in source, Arabic source page not examined
+dis-substance-related-disorders: written [https://en.wikipedia.org/wiki/Substance_use_disorder] | badged: full chapter structure not detailed in source, Arabic source page not examined
+dis-substance-use-disorder: written [https://en.wikipedia.org/wiki/Substance_use_disorder] | badged: Arabic source page not examined
+dis-subsyndromal-depression: written [https://en.wikipedia.org/wiki/Minor_depressive_disorder] | badged: exact term vs minor depressive disorder synonymy not fully confirmed, Arabic source page not examined
+dis-subsyndromal-somatization-disorder: written [https://en.wikipedia.org/wiki/Somatic_symptom_disorder] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-suicidal-behavior-disorder: written [https://en.wikipedia.org/wiki/Suicidal_ideation] | badged: exact DSM-5 term not directly confirmed, Arabic source page not examined
+dis-suicidal-ideation: written [https://en.wikipedia.org/wiki/Suicidal_ideation] | badged: Arabic source page not examined
+dis-summer-depression: written [https://en.wikipedia.org/wiki/Seasonal_affective_disorder] | badged: treatment specific to summer pattern not confirmed, Arabic source page not examined
+dis-sundowning: written [https://en.wikipedia.org/wiki/Sundowning] | badged: Arabic source page not examined
+dis-supersensitivity-psychosis: written [https://en.wikipedia.org/wiki/Tardive_psychosis] | badged: condition not established as fact per source, symptom match with tardive psychosis disputed, Arabic source page not examined
+dis-surface-dyslexia: written [https://en.wikipedia.org/wiki/Dyslexia, https://en.wikipedia.org/wiki/Semantic_dementia] | badged: detailed definition relies on semantic dementia source, Arabic source page not examined
+dis-suriphobia: written [https://www.wordinfo.info/unit/2723/page:38] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-suspicious-personality: written [https://en.wikipedia.org/wiki/Paranoid_personality_disorder] | badged: exact term not directly used in source, Arabic source page not examined
+dis-sydenham-chorea: written [https://en.wikipedia.org/wiki/Sydenham_chorea] | badged: Arabic source page not examined
+dis-sydenhams-chorea: written [https://en.wikipedia.org/wiki/Sydenham_chorea] | badged: OCD-specific relationship not detailed in source, Arabic source page not examined
+dis-symbiotic-psychosis: written [https://en.wikipedia.org/wiki/Margaret_Mahler] | badged: relationship to autism not detailed in source, Arabic source page not examined
+dis-symbolophobia: written [https://www.wordinfo.info/unit/2723/page:38] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-symptomatic-narcolepsy: written [https://en.wikipedia.org/wiki/Narcolepsy] | badged: source uses term secondary narcolepsy, full synonymy not confirmed, Arabic source page not examined
+dis-syngenesophobia: written [https://www.wordinfo.info/unit/2723/page:38] | badged: found under variant headword syngenescophobia, Arabic source page not examined
+dis-syphilis: written [https://en.wikipedia.org/wiki/Neurosyphilis] | badged: source focuses on neurosyphilis specifically, Arabic source page not examined
+dis-syphilophobia: written [https://www.wordinfo.info/unit/2723/page:38] | badged: found under variant headword syphiliphobia, Arabic source page not examined
+dis-systemic-lupus-erythematosus-sle: written [https://en.wikipedia.org/wiki/Neuropsychiatric_systemic_lupus_erythematosus] | badged: source focuses on neuropsychiatric manifestations only, Arabic source page not examined
+dis-tabes-dorsalis: written [https://en.wikipedia.org/wiki/Neurosyphilis] | badged: Arabic source page not examined
+dis-tachylalia: written [https://en.wikipedia.org/wiki/Cluttering] | badged: exact term not directly used in source, Arabic source page not examined
+dis-tactile-agnosia: written [https://en.wikipedia.org/wiki/Agnosia] | badged: source discusses term only briefly, cause citation flagged as needed in source, Arabic source page not examined
+dis-taeniophobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-tanning-addiction: written [https://en.wikipedia.org/wiki/Tanning_addiction] | badged: Arabic source page not examined
+dis-taphophilia: written [https://dictionary.apa.org/taphophilia] | badged: only brief dictionary definition available, Arabic source page not examined
+dis-taphophobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-tapinophobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-tauopathies: written [https://en.wikipedia.org/wiki/Tauopathy] | badged: Arabic source page not examined
+dis-taurophobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-tay-sachs-disease: written [https://en.wikipedia.org/wiki/Tay%E2%80%93Sachs_disease] | badged: Arabic source page not examined
+dis-telephone-scatologia: written [https://en.wikipedia.org/wiki/Telephone_scatologia] | badged: symptoms/causes/treatment not detailed in source, Arabic source page not examined
+dis-temporal-lobe-amnesia: written [https://en.wikipedia.org/wiki/Temporal_lobe_epilepsy] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-temporal-lobe-epilepsy: written [https://en.wikipedia.org/wiki/Temporal_lobe_epilepsy] | badged: ICD-11 classification specifics not confirmed, Arabic source page not examined
+dis-tension-headache: written [https://en.wikipedia.org/wiki/Tension_headache] | badged: Arabic source page not examined
+dis-terdekaphobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, Arabic source page not examined
+dis-terror-psychoses: written [https://en.wikipedia.org/wiki/Acute_stress_reaction] | badged: exact term not directly confirmed, Arabic source page not examined
+dis-testophobia: written [https://www.wordinfo.info/unit/2723/page:39] | badged: dictionary source only, no clinical literature found, Arabic source page not examined
+dis-tetanoid-pseudo-neurosis: written [https://en.wikipedia.org/wiki/Tetanus] | badged: exact term not directly confirmed, Arabic source page not examined

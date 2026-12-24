@@ -1,0 +1,6 @@
+content/en/thinkers/thk-douglas.md
+content/en/thinkers/thk-gluckman.md
+content/en/thinkers/thk-ortner.md
+content/en/works/wrk-coming-age.md
+content/en/works/wrk-nuer.md
+content/en/works/wrk-political-systems.md

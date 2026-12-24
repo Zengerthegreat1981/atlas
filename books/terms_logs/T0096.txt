@@ -1,0 +1,50 @@
+dis-treatment-resistant-ptsd: written [Leiden Univ systematic review; Psychiatric Times TR-PTSD; E-TRIP via WebSearch] | badged: none (confirmed)
+dis-treatment-resistant-schizophrenia: written [TRRIP consensus guidelines; PMC8394694 via WebSearch] | badged: none (confirmed)
+dis-trichobezoar: written [Psychiatrist.com; Cleveland Clinic Rapunzel syndrome; PMC9124086 via WebSearch] | badged: none (confirmed)
+dis-trichopathophobia: written [JAMA original coinage; Healthline trichophobia via WebSearch] | badged: none (confirmed)
+dis-trichophobia: written [Healthline; DoveMed; BetterHelp via WebSearch] | badged: none (confirmed)
+dis-trigeminal-neuralgia: written [NHS; IASP; Cleveland Clinic ConsultQD via WebSearch] | badged: none (confirmed)
+dis-triskaidekaphobia: written [Merriam-Webster; Wikipedia; MathWorld via WebSearch] | badged: none (confirmed)
+dis-tropophobia: written [Exploring Your Mind metathesiophobia; Talkspace via WebSearch; no clinical source found] | badged: unverified
+dis-trypanophobia: written [Cleveland Clinic; Harvard Health; Healthline via WebSearch] | badged: none (confirmed)
+dis-trypanosomiasis: written [WHO fact sheet; Kennedy & Rodgers 2019 Frontiers Immunology via WebSearch] | badged: none (confirmed)
+dis-tuberous-sclerosis: written [PMC6131901 TOSCA TAND; 2012 Intl Consensus Conference via WebSearch] | badged: none (confirmed)
+dis-type-b-spelling-disorder: written [ASHA; Wikipedia dysgraphia subtypes via WebSearch; exact term unconfirmed] | badged: unverified
+dis-typhomania: written [Wordnik; Progress in Psychiatry 1901 via WebSearch] | badged: none (confirmed)
+dis-undersocialized-aggressive-conduct-disorder: written [JAAPL Bulletin 1982 DSM-III; Kolko chapter via WebSearch] | badged: none (confirmed)
+dis-undifferentiated-schizophrenia: written [NCBI NBK519704; ICD-10 F20.3 via WebSearch] | badged: none (confirmed)
+dis-undifferentiated-somatoform-disorder: written [Lumen Learning DSM-IV-TR; PsychDB via WebSearch] | badged: none (confirmed)
+dis-unipolar-depression: written [Healthline; PsychCentral; NeuRA via WebSearch] | badged: none (confirmed)
+dis-unipolar-disorder: written [NCBI MedGen C0041696; Wikipedia mood disorder via WebSearch] | badged: none (confirmed)
+dis-unipolar-mania: written [Wikipedia unipolar mania; PMC10719688 systematic review via WebSearch] | badged: none (confirmed)
+dis-unipolar-psychosis: written [Psychology Today psychosis/mood disorders via WebSearch; term not independently confirmed] | badged: unverified
+dis-unprincipled-narcissistic-personality-millon: written [appstate.edu Millon reproduction; News-Medical via WebSearch] | badged: none (confirmed)
+dis-unsocialized-aggressive-reaction-of-childhood: written [JAAPL Bulletin 1982; ICD-10 F91 via WebSearch] | badged: none (confirmed)
+dis-unspecified-disruptive-impulse-control-and-conduct-disorder: written [APA psychiatry.org disruptive/impulse-control/conduct disorders; Psychiatric News via WebSearch] | badged: none (confirmed)
+dis-unspecified-dissociative-disorder: written [AMBOSS dissociative disorders; Psych Central via WebSearch] | badged: none (confirmed)
+dis-unspecified-intellectual-disability: written [MentalHealth.com DSM-5 criteria; PsychDB via WebSearch] | badged: none (confirmed)
+dis-unspecified-paraphilic-disorder: written [Wikipedia unspecified/other specified paraphilic disorder; JAAPL via WebSearch] | badged: none (confirmed)
+dis-uranomania: written [Wordsmith.org A.Word.A.Day via WebSearch; term not a formal clinical diagnosis] | badged: unverified
+dis-uranophobia: written [Phrontistery.info; Babel Free Dictionary via WebSearch; term not confirmed as clinical diagnosis] | badged: unverified
+dis-urbach-wiethe-disease: written [PubMed PMID27091312; Cambridge European Psychiatry 2023 via WebSearch] | badged: none (confirmed)
+dis-uremia: written [StatPearls/PMC uremic encephalopathy; Frontiers in Neurology 2021 via WebSearch] | badged: none (confirmed)
+dis-uremic-encephalopathy: written [StatPearls/PMC; Frontiers in Neurology 2021 via WebSearch] | badged: none (confirmed)
+dis-urophilia: written [JAAPL DSM-5 Paraphilic Disorders via WebSearch] | badged: none (confirmed)
+dis-vaginismus: written [Merck Manuals GPPPD; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-vascular-cognitive-disorder: written [PMC4139434 VASCOG; PMC5921186 via WebSearch] | badged: none (confirmed)
+dis-vascular-dementia: written [Mayo Clinic; Cleveland Clinic; AMBOSS via WebSearch] | badged: none (confirmed)
+dis-vascular-depression: written [PMC3674224; PubMed 23439482 via WebSearch] | badged: none (confirmed)
+dis-vascular-neurocognitive-disorder: written [PsychDB; PMC4139434 via WebSearch] | badged: none (confirmed)
+dis-vegetative-state: written [MSD Manuals; PMC6139817; BMC Medicine 2010 via WebSearch] | badged: none (confirmed)
+dis-venustaphobia: written [DoveMed; Exploring Your Mind via WebSearch; term not confirmed as formal clinical diagnosis] | badged: unverified
+dis-verbal-amnesia: written [OQLF Vitrine linguistique; Wikipedia semantic amnesia via WebSearch; historical term not in current use] | badged: unverified
+dis-verbomania: written [Wikipedia logorrhea; Vocabulary.com logomania via WebSearch; term inferred as synonym] | badged: unverified
+dis-verbophobia: written [Trusted Translations blog; Vocabulary.com logophobia via WebSearch; term not confirmed as formal diagnosis] | badged: unverified
+dis-vermiphobia: written [DoveMed; Exploring Your Mind via WebSearch; term not confirmed as formal clinical diagnosis] | badged: unverified
+dis-very-late-onset-schizophrenia-like-psychosis: written [AJP 2000 International Consensus; PMC6796200; PMC4418466 via WebSearch] | badged: none (confirmed)
+dis-vesania-typica-circularis: written [Wikipedia dementia praecox/unitary psychosis; psiquiatria.com glossary via WebSearch] | badged: unverified
+dis-vestiphobia: written [Klarity Health; Neurolaunch via WebSearch; term not confirmed as formal clinical diagnosis] | badged: unverified
+dis-virgivitiphobia: written [YourDictionary parthenophobia; Wikipedia genophobia via WebSearch; exact term unconfirmed] | badged: unverified
+dis-visual-agnosia: written [Wikipedia; NCBI StatPearls NBK493156 via WebSearch] | badged: none (confirmed)
+dis-visual-asymbolia: written [Wikipedia pain asymbolia; PMC8626377 via WebSearch; term inferred by analogy, unconfirmed] | badged: unverified
+dis-visual-attention-disorder: written [Scholarpedia Hemineglect; EyeWiki visual neglect via WebSearch; term not a unified formal diagnosis] | badged: unverified

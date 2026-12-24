@@ -1,0 +1,10 @@
+content/en/thinkers/thk-ulrich-beck.md
+content/en/thinkers/thk-wallerstein.md
+content/en/thinkers/thk-web-du-bois.md
+content/en/thinkers/thk-weber.md
+content/en/thinkers/thk-william-f-whyte.md
+content/en/thinkers/thk-william-i-thomas.md
+content/en/thinkers/thk-znaniecki.md
+content/en/thinkers/thk-zygmunt-bauman.md
+content/en/thinkers/thk-ralf-dahrendorf.md
+content/en/works/wrk-fighting-back.md

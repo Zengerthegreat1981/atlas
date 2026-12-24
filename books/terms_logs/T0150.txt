@@ -1,0 +1,50 @@
+ins-mosher-total-guilt-scale: written [WebSearch - Mosher 1966/1968/1985, truncated score range noted] | badged: confirmed
+ins-mothers-awareness-of-learning-disabilities-programs-questionnaire: written [WebSearch - no exact Arabic instrument located] | badged: unverified
+ins-motivating-potential-score: written [WebSearch - Hackman Oldham JDS, no composite-level figure located] | badged: confirmed
+ins-motivation-analysis-test: written [WebSearch - Cattell MAT, Cooper Kline controversy, out of print] | badged: confirmed
+ins-motivation-assessment-scale: written [WebSearch - Durand Crimmins 1988, later studies not accessible] | badged: confirmed
+ins-motivation-for-treatment-questionnaire: written [WebSearch - MTQ-8, conflicting PD findings] | badged: confirmed
+ins-motivation-worksheet: written [WebSearch - no psychometric validation located, case-conceptualization tool] | badged: unverified
+ins-motivational-analysis-test: written [cross-linked to ins-motivation-analysis-test, same MAT instrument] | badged: confirmed
+ins-motivational-distortion-scale: written [WebSearch - CPI-MD, Ng 2002 thesis] | badged: confirmed
+ins-motivational-interviewing-treatment-integrity-scale: written [WebSearch - MITI, version differences in maturity] | badged: confirmed
+ins-motivational-persistence-scale: written [WebSearch - Constantin Holman Hojbota 2012, Persian/Spanish adaptations] | badged: confirmed
+ins-motivational-trait-questionnaire: written [WebSearch - Heggestad Kanfer 2000, no reliability figures located] | badged: confirmed
+ins-motives-for-online-gaming-questionnaire: written [WebSearch - MOGQ Demetrovics 2011, cross-cultural validations] | badged: confirmed
+ins-motives-values-preferences-inventory: written [WebSearch - MVPI Hogan, no specific coefficients located] | badged: confirmed
+ins-motor-imitation-scale: written [WebSearch - no exact match, related CAMI tool distinct] | badged: unverified
+ins-motto-suicide-risk-assessment: written [WebSearch - 1987 field test raised validity questions] | badged: confirmed
+ins-movement-assessment-battery-for-children-second-edition: written [WebSearch - MABC-2, Age Band 2 reliability contested] | badged: confirmed
+ins-movie-for-the-assessment-of-social-cognition: written [WebSearch - MASC, cross-cultural adaptations] | badged: confirmed
+ins-mrc-needs-for-care-assessment: written [WebSearch - Brewin 1987, community version kappa=0.75] | badged: confirmed
+ins-mullen-scales-of-early-learning: written [WebSearch - conflicting SAGE vs COA review evidence] | badged: confirmed
+ins-multi-attitude-suicide-tendency-scale-for-adolescents: written [WebSearch - MAST Orbach 1991, cross-cultural inconsistency] | badged: confirmed
+ins-multi-digit-memory-test: written [WebSearch - only patent filings, no independent validation] | badged: unverified
+ins-multi-factor-emotional-intelligence-scale: written [WebSearch - no MEIS-specific data, only MSCEIT successor found] | badged: unverified
+ins-multi-motive-grid: written [WebSearch - MMG Schmalt, implicit-motive construct validity disputed] | badged: confirmed
+ins-multi-scale-dissociation-inventory: written [WebSearch - MDI Briere 2002, 2023 replication study] | badged: confirmed
+ins-multicultural-awareness-knowledge-and-skills-scale: written [WebSearch - MAKSS, Awareness subscale weakness] | badged: confirmed
+ins-multicultural-counseling-awareness-scale: written [WebSearch - MCAS Ponterotto 1996, Awareness subscale weakness] | badged: confirmed
+ins-multicultural-counseling-inventory: written [WebSearch - MCI Sodowsky 1994, school counselor factor gap] | badged: confirmed
+ins-multicultural-organizational-assessment-inventory: written [WebSearch - no exact match located] | badged: unverified
+ins-multicultural-personality-questionnaire: written [WebSearch - MPQ Van der Zee 2001, cross-cultural invariance] | badged: confirmed
+ins-multicultural-supplement-to-the-manual-for-the-aseba-school-age-forms-and-profiles: written [WebSearch - ASEBA supplement, Africa gap noted] | badged: confirmed
+ins-multidimensional-anger-inventory: written [WebSearch - MAI Siegel 1986, inmate replication] | badged: confirmed
+ins-multidimensional-anxiety-scale-children: written [WebSearch - MASC March 1997, parent-child agreement low] | badged: confirmed
+ins-multidimensional-aptitude-battery: written [WebSearch - MAB-II Jackson, Kranzler construct validity caution] | badged: confirmed
+ins-multidimensional-assertiveness-scale: written [WebSearch - no exact Arabic instrument/author match located] | badged: unverified
+ins-multidimensional-assessment-of-preschool-disruptive-behavior: written [WebSearch - MAP-DB, renamed MAPS Scales] | badged: confirmed
+ins-multidimensional-emotional-empathy-scale: written [WebSearch - MDEES Caruso Mayer 1998, Czech adaptation] | badged: confirmed
+ins-multidimensional-health-locus-of-control-scale: written [WebSearch - MHLC Wallston 1978, Forms A/B non-equivalence] | badged: confirmed
+ins-multidimensional-inventory-of-black-identity: written [WebSearch - MIBI Sellers 1997, Public Regard subscale dropped] | badged: confirmed
+ins-multidimensional-inventory-of-dissociation-mid: written [WebSearch - MID Dell, MID-60 short form] | badged: confirmed
+ins-multidimensional-inventory-of-hypochondriacal-traits: written [WebSearch - MIHT Longley Watson Noyes 2005, cognitive/behavioral scale issues] | badged: confirmed
+ins-multidimensional-jealousy-scale: written [WebSearch - MJS Pfeiffer Wong 1989, item count variance] | badged: confirmed
+ins-multidimensional-measure-of-emotional-abuse: written [WebSearch - MMEA Murphy Hoover 1999, subscale reliability varies] | badged: confirmed
+ins-multidimensional-measure-of-religiousness-spirituality: written [WebSearch - Fetzer/NIA BMMRS, HIV study partial support] | badged: confirmed
+ins-multidimensional-mood-state-inventory: written [WebSearch - MDBF Steyer 1994, single-sample reliability] | badged: confirmed
+ins-multidimensional-pain-inventory-m: written [WebSearch - WHYMPI Kerns Turk Rudy 1985, German/Turkish adaptations] | badged: confirmed
+ins-multidimensional-perfectionism-scale: written [WebSearch - MPS Hewitt Flett 1991, naming confusion with Frost version] | badged: confirmed
+ins-multidimensional-personality-questionnaire-mpq: written [WebSearch - MPQ Tellegen, no reliability coefficients located] | badged: unverified
+ins-multidimensional-scale-for-rating-psychiatric-patients: written [WebSearch - MSRPP Lorr McNair, only BPRS lineage found] | badged: unverified
+ins-multidimensional-scale-of-independent-functioning: written [WebSearch - MSIF 2003, 98% group discrimination accuracy] | badged: confirmed

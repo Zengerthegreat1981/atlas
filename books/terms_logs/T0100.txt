@@ -1,0 +1,50 @@
+ins-african-american-acculturation-scale: written [https://en.wikipedia.org/wiki/Acculturation] | badged: specific instrument not independently located, Arabic source page not examined
+ins-africentrism-scale: written [https://en.wikipedia.org/wiki/Afrocentrism] | badged: specific instrument not independently located, Arabic source page not examined
+ins-africultural-coping-systems-inventory: written [https://en.wikipedia.org/wiki/Coping] | badged: specific instrument not independently located, Arabic source page not examined
+ins-age-equivalent-scale: written [https://en.wikipedia.org/wiki/Standardized_test] | badged: specific scoring method not directly addressed in source, general knowledge used, Arabic source page not examined
+ins-age-scale: written [https://en.wikipedia.org/wiki/Standardized_test] | badged: specific historical format not directly addressed in source, general knowledge used, Arabic source page not examined
+ins-ages-and-stages-questionnaires-social-emotional: written [https://www.cdc.gov/ncbddd/actearly/screening.html] | badged: specific instrument not independently located, relies on general developmental screening background, Arabic source page not examined
+ins-aggressive-acts-questionnaire: written [https://en.wikipedia.org/wiki/Aggression] | badged: specific instrument not independently located, Arabic source page not examined
+ins-aggressive-behavior-scale: written [] | badged: no web source located for this Arabic-origin instrument, Arabic source page not examined
+ins-aggressive-behavior-scale-adolescents-youth: written [] | badged: no web source located for this Arabic-origin instrument, Arabic source page not examined
+ins-aggressiveness-scale: written [https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory] | badged: identified with MMPI-2 PSY-5 AGGR scale by name match, not independently confirmed as same instrument, Arabic source page not examined
+ins-agitated-behavioral-scale: written [https://en.wikipedia.org/wiki/Psychomotor_agitation] | badged: specific instrument not independently located, Arabic source page not examined
+ins-agnew-relationship-measure-5: written [https://en.wikipedia.org/wiki/Therapeutic_alliance] | badged: specific instrument not named in source, relies on general alliance measurement background, Arabic source page not examined
+ins-agoraphobic-cognitions-questionnaire: written [https://en.wikipedia.org/wiki/Agoraphobia] | badged: specific instrument not named in source, Arabic source page not examined
+ins-aiming-test: written [https://en.wikipedia.org/wiki/Fine_motor_skill] | badged: specific instrument not named in source, relies on general psychomotor test category, Arabic source page not examined
+ins-ain-shams-primary-intelligence-test: written [] | badged: no web source located for this Arabic-origin instrument, Arabic source page not examined
+ins-al-bablawi-marital-satisfaction-scale: written [https://en.wikipedia.org/wiki/Marriage] | badged: specific instrument not independently located, Arabic source page not examined
+ins-al-darrajis-stress-coping-styles-scale: written [https://en.wikipedia.org/wiki/Coping] | badged: specific instrument not independently located, manifest citation metadata corrupted
+ins-al-faraj-marital-adjustment-scale: written [https://en.wikipedia.org/wiki/Marriage] | badged: specific instrument not independently located, Arabic source page not examined
+ins-al-hilalis-positive-thinking-scale: written [https://en.wikipedia.org/wiki/Optimism] | badged: specific instrument not independently located, manifest citation metadata corrupted
+ins-al-sartawi-learning-disabilities-scale: written [https://en.wikipedia.org/wiki/Learning_disability] | badged: specific instrument not independently located, manifest source citation generic/no page number
+ins-al-tariri-mental-abilities-test: written [https://en.wikipedia.org/wiki/Intelligence_quotient] | badged: specific instrument not independently located, manifest source citation generic/no page number
+ins-al-zayadi-school-adjustment-test: written [https://en.wikipedia.org/wiki/Student_engagement] | badged: specific instrument not independently located, construct relies on related student engagement background
+ins-alabama-parenting-questionnaire: written [https://en.wikipedia.org/wiki/Parenting_style] | badged: specific instrument not named in source, Arabic source page not examined
+ins-albany-panic-and-phobia-questionnaire: written [https://en.wikipedia.org/wiki/Panic_disorder] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alcohol-craving-questionnaire: written [https://en.wikipedia.org/wiki/Alcohol_dependence] | badged: specific instrument not named in source, craving not explicitly discussed as distinct symptom, Arabic source page not examined
+ins-alcohol-dependence-scale: written [https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alcohol-expectancy-questionnaire: written [https://en.wikipedia.org/wiki/Expectancy_theory] | badged: specific instrument not named in source, relies on general outcome expectancy concept, Arabic source page not examined
+ins-alcohol-metacognitive-monitoring-scale: written [https://en.wikipedia.org/wiki/Metacognition] | badged: specific instrument not named in source, relies on general metacognition/self-medication background, Arabic source page not examined
+ins-alcohol-severity-inventory: written [https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test] | badged: specific instrument not named in source, relationship to similarly-named instruments unconfirmed, Arabic source page not examined
+ins-alcohol-smoking-and-substance-involvement-screening-test: written [https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test] | badged: specific instrument (ASSIST) not confirmed by name in source, Arabic source page not examined
+ins-alcohol-treatment-outcome-measure: written [https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alcohol-use-disorder-and-associated-disabilities-interview-schedule-audadis-iv: written [https://en.wikipedia.org/wiki/National_Epidemiologic_Survey_on_Alcohol_and_Related_Conditions] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alcohol-use-inventory: written [https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alcoholic-abstinence-self-efficacy-scale: written [https://en.wikipedia.org/wiki/Self-efficacy] | badged: specific instrument not named in source, alcohol abstinence not specifically discussed in source, Arabic source page not examined
+ins-alexithymia-observation-scale-for-children: written [https://en.wikipedia.org/wiki/Alexithymia] | badged: specific child-focused instrument not named in source, Arabic source page not examined
+ins-alice-heim-series: written [https://en.wikipedia.org/wiki/Intelligence_quotient] | badged: specific test series not named in source, Arabic source page not examined
+ins-allen-cognitive-level-screen: written [https://en.wikipedia.org/wiki/Occupational_therapy] | badged: specific instrument not named in source, Arabic source page not examined
+ins-allen-lower-cognitive-level-test: written [https://en.wikipedia.org/wiki/Occupational_therapy] | badged: specific instrument not named in source, Arabic source page not examined
+ins-allens-diagnostic-module: written [https://en.wikipedia.org/wiki/Occupational_therapy] | badged: specific instrument not named in source, Arabic source page not examined
+ins-allport-odbert-trait-list: written [https://en.wikipedia.org/wiki/Lexical_hypothesis] | badged: well confirmed, directly opened source matches manifest topic closely
+ins-allport-vernon-lindzey-scale: written [https://en.wikipedia.org/wiki/Gordon_Allport] | badged: specific instrument not named in source, likely duplicate of Study of Values, Arabic source page not examined
+ins-allport-vernon-lindzey-study-of-values: written [https://en.wikipedia.org/wiki/Gordon_Allport] | badged: specific instrument structure not confirmed beyond general Allport values-scale background, Arabic source page not examined
+ins-almost-perfect-scale-revised: written [https://en.wikipedia.org/wiki/Perfectionism_(psychology)] | badged: well confirmed, source directly describes this instrument
+ins-alphabet-span: written [https://en.wikipedia.org/wiki/Working_memory] | badged: specific named task not mentioned in source, relies on general letter-span background, Arabic source page not examined
+ins-altemeyers-new-rigidity-scale: written [https://en.wikipedia.org/wiki/Right-wing_authoritarianism] | badged: specific scale not named in source, relies on Altemeyer's general methodological background via RWA scale, Arabic source page not examined
+ins-alternative-five-factor-model-measure-a-ffm: written [https://en.wikipedia.org/wiki/Zuckerman-Kuhlman_Personality_Questionnaire] | badged: identity with Zuckerman-Kuhlman Personality Questionnaire not independently confirmed, Arabic source page not examined
+ins-altman-self-rating-mania-scale: written [https://en.wikipedia.org/wiki/Mania] | badged: specific instrument not named in source, Arabic source page not examined
+ins-alzheimer-disease-assessment-scale: written [https://en.wikipedia.org/wiki/ADAS-Cog] | badged: well confirmed, manifest citation metadata incomplete ("Untitled98")
+ins-alzheimers-disease-assessment-scale: written [https://en.wikipedia.org/wiki/ADAS-Cog] | badged: well confirmed, duplicate of Alzheimer Disease Assessment Scale, manifest citation generic file identifier
+ins-ambiguity-scale: written [https://en.wikipedia.org/wiki/Need_for_cognitive_closure] | badged: specific instrument not named in source, relies on related ambiguity tolerance/need for closure background, Arabic source page not examined

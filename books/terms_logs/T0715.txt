@@ -1,0 +1,62 @@
+LIST T0715 CLAIMED. Starting processing (0/50). Self-advanced from completed T0714 per coordinator instruction.
+thk-robert-emde: confirmed, infant development, Colorado.
+thk-robert-f-krueger: confirmed, quantitative psychopathology, Minnesota/HiTOP.
+thk-robert-f-stahmann: unverified, premarital counseling, BYU.
+thk-robert-falconer: unverified, IFS practitioner, EMDR connection unconfirmed.
+thk-robert-firestone: confirmed, fantasy bond/critical inner voice, Glendon Association.
+LIST T0715 PROGRESS (5/50 processed through thk-robert-firestone). Continuing per coordinator instruction.
+thk-robert-fliess: confirmed, ambulatory psychosis, son of Wilhelm Fliess.
+thk-robert-gagne: confirmed, Conditions of Learning, instructional design.
+thk-robert-goulding: confirmed, redecision therapy.
+thk-robert-harper: confirmed, REBT collaborator with Albert Ellis.
+thk-robert-hinde: confirmed, ethology, Bowlby attachment theory influence.
+LIST T0715 PROGRESS (10/50 processed through thk-robert-hinde). Continuing per coordinator instruction.
+thk-robert-hinshelwood: confirmed, Kleinian theory, therapeutic communities.
+thk-robert-hobson: confirmed, Conversational Model psychotherapy.
+thk-robert-holt: confirmed, psychoanalytic theory, NYU mental health research.
+thk-robert-hopcke: confirmed, Jungian homosexuality/synchronicity theory.
+thk-robert-j-neborsky: confirmed, ISTDP.
+LIST T0715 PROGRESS (15/50 processed through thk-robert-j-neborsky). Continuing per coordinator instruction.
+thk-robert-j-sternberg: confirmed, triarchic theory of intelligence, Cornell.
+thk-robert-k-cooper: unverified, Executive EQ, EQ Map.
+thk-robert-karasek: confirmed, job demand-control model.
+thk-robert-kellner: confirmed, Illness Attitude Scales, hypochondriasis.
+thk-robert-knight: confirmed, popularized "borderline" term, Menninger/Austen Riggs.
+LIST T0715 PROGRESS (20/50 processed through thk-robert-knight). Continuing per coordinator instruction.
+thk-robert-l-williams: unverified, sleep EEG research, 1960s-70s.
+thk-robert-langs: confirmed, communicative-adaptive psychoanalysis, bipersonal field.
+thk-robert-liberman: confirmed, UCLA Social and Independent Living Skills Program.
+thk-robert-lindner: confirmed, Rebel Without a Cause (book).
+thk-robert-logie: confirmed, working memory, Edinburgh.
+LIST T0715 PROGRESS (25/50 processed through thk-robert-logie). Continuing per coordinator instruction.
+thk-robert-lundin: unverified, psychopathology textbook author.
+thk-robert-m-ogden: confirmed, Gestalt psychology pioneer in America, Cornell.
+thk-robert-mearns-yerkes: confirmed, Yerkes-Dodson law, primate research; gap on eugenics/racial pseudoscience controversy.
+thk-robert-mendelsohn: confirmed, three-factor model couples therapy, Adelphi.
+thk-robert-morrison: unverified, analogical reasoning development.
+LIST T0715 PROGRESS (30/50 processed through thk-robert-morrison). Continuing per coordinator instruction.
+thk-robert-o-friedel: confirmed, BPD expert, Virginia Commonwealth.
+thk-robert-ornstein: confirmed, left/right brain consciousness popularizer.
+thk-robert-pages: confirmed, French social psychology, Laboratoire de psychologie sociale.
+thk-robert-perloff: confirmed, APA president 1985-86.
+thk-robert-plutchik: confirmed, psychoevolutionary theory of emotion, wheel of emotions.
+LIST T0715 PROGRESS (35/50 processed through thk-robert-plutchik). Continuing per coordinator instruction.
+thk-robert-post: confirmed, kindling model bipolar disorder, NIMH.
+thk-robert-powers: confirmed, Adlerian psychology, Americas Institute of Adlerian Studies.
+thk-robert-r-mccrae: confirmed, Five-Factor Model with Costa.
+thk-robert-r-sears: confirmed, frustration-aggression hypothesis, child rearing research.
+thk-robert-rescorla: confirmed, Rescorla-Wagner model classical conditioning.
+LIST T0715 PROGRESS (40/50 processed through thk-robert-rescorla). Continuing per coordinator instruction.
+thk-robert-rosenthal: confirmed, experimenter expectancy effect, Pygmalion in the Classroom.
+thk-robert-samuels: unverified, Lacanian psychoanalysis commentator; affiliation discrepancy noted.
+thk-robert-serpell: confirmed, cross-cultural intelligence research, Zambia.
+thk-robert-stickgold: confirmed, sleep-memory consolidation, Harvard.
+thk-robert-stoller: confirmed, core gender identity theorist, UCLA Gender Identity Clinic.
+LIST T0715 PROGRESS (45/50 processed through thk-robert-stoller). Continuing per coordinator instruction.
+thk-robert-trivers: confirmed, reciprocal altruism, parental investment theory.
+thk-robert-tryon: confirmed, maze-bright/maze-dull selective breeding, behavioral genetics.
+thk-robert-ursano: confirmed, disaster psychiatry, Uniformed Services University.
+thk-robert-v-guthrie: confirmed, Even the Rat Was White, Black psychology history.
+thk-robert-vallerand: confirmed, dualistic model of passion, self-determination theory.
+LIST T0715 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

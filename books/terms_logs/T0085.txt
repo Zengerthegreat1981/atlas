@@ -1,0 +1,50 @@
+dis-paraphrenia: written [https://en.wikipedia.org/wiki/Paraphrenia] | badged: Arabic source page not examined
+dis-parasitophobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-paraskavedekatriaphobia: written [https://en.wikipedia.org/wiki/Friday_the_13th] | badged: etymology detail limited, Arabic source page not examined
+dis-parasomnia-disorders: written [https://en.wikipedia.org/wiki/Parasomnia] | badged: ICD-11 specific classification not directly confirmed, equivalence to parasomnias assumed, Arabic source page not examined
+dis-parasomnias: written [https://en.wikipedia.org/wiki/Parasomnia] | badged: Arabic source page not examined
+dis-paregasia: written [https://en.wiktionary.org/wiki/paregasia, https://en.wikipedia.org/wiki/Paragrammatism] | badged: term not located, Arabic source page not examined
+dis-parkinson-s-disease: written [https://en.wikipedia.org/wiki/Parkinson%27s_disease] | badged: Arabic source page not examined
+dis-parkinsonism: written [https://en.wikipedia.org/wiki/Parkinsonism] | badged: general treatment section not provided in source, Arabic source page not examined
+dis-parkinsons-disease-dementia: written [https://en.wikipedia.org/wiki/Parkinson%27s_disease_dementia] | badged: only CBT confirmed as treatment, Arabic source page not examined
+dis-parkinsons-disease-psychosis: written [https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/hallucinations-delusions] | badged: Arabic source page not examined
+dis-partial-dissociative-identity-disorder: written [https://en.wikipedia.org/wiki/Other_specified_dissociative_disorder] | badged: ICD-11 specific criteria not directly confirmed, DSM lineage used instead, Arabic source page not examined
+dis-partner-abuse: written [https://en.wikipedia.org/wiki/Domestic_violence] | badged: Management/Prevention sections truncated, Arabic source page not examined
+dis-passive-scopophilia: written [https://en.wikipedia.org/wiki/Scopophilia] | badged: passive/active distinction not directly confirmed, Arabic source page not examined
+dis-pathological-drunkenness: written [https://en.wikipedia.org/wiki/Alcohol_intoxication] | badged: Bleuler connection and detailed definition not fully confirmed, Arabic source page not examined
+dis-pathological-gambling: written [https://en.wikipedia.org/wiki/Gambling_disorder] | badged: Arabic source page not examined
+dis-pathological-lying: written [https://en.wikipedia.org/wiki/Pathological_lying] | badged: treatment not discussed in source, Arabic source page not examined
+dis-pathophobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-patroiophobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-peccatiphobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-pediaphobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-pediatric-acute-onset-neuropsychiatric-syndrome-pans: written [https://en.wikipedia.org/wiki/PANDAS] | badged: Arabic source page not examined
+dis-pediatric-bipolar-disorder: written [https://en.wikipedia.org/wiki/Pediatric_bipolar_disorder] | badged: Arabic source page not examined
+dis-pediculophobia: written [https://www.wordinfo.info/unit/2723/page:30] | badged: Arabic source page not examined
+dis-pedohebephilia: written [https://en.wikipedia.org/wiki/Hebephilia] | badged: Arabic source page not examined
+dis-peladophobia: written [https://en.wiktionary.org/wiki/peladophobia] | badged: term not in phobia dictionary, only brief dictionary definition found, Arabic source page not examined
+dis-pellagra: written [https://en.wikipedia.org/wiki/Niacin_deficiency] | badged: depression not specifically confirmed among symptoms, Arabic source page not examined
+dis-peniaphobia: written [https://www.wordinfo.info/unit/2723/page:31] | badged: Arabic source page not examined
+dis-penoscrotodynia: written [https://en.wikipedia.org/wiki/Chronic_pelvic_pain_syndrome] | badged: exact term not located, meaning inferred from related chronic pelvic pain syndrome, Arabic source page not examined
+dis-pentheraphobia: written [https://www.wordinfo.info/unit/2723/page:31] | badged: Arabic source page not examined
+dis-peotillomania: written [https://en.wikipedia.org/wiki/Trichotillomania] | badged: exact term not located, meaning inferred from trichotillomania/BFRB spectrum, Arabic source page not examined
+dis-peptic-ulcer: written [https://en.wikipedia.org/wiki/Peptic_ulcer_disease] | badged: Arabic source page not examined
+dis-perimenopausal-depression-and-anxiety: written [https://en.wikipedia.org/wiki/Menopause] | badged: source sections flagged for possible LLM text/citation issues, Arabic source page not examined
+dis-periodic-limb-movement-disorder: written [https://en.wikipedia.org/wiki/Periodic_limb_movement_disorder] | badged: Arabic source page not examined
+dis-periodic-limb-movements-in-sleep-plms: written [https://en.wikipedia.org/wiki/Periodic_limb_movement_disorder] | badged: Arabic source page not examined
+dis-peripheral-dyslexia: written [https://en.wikipedia.org/wiki/Dyslexia, https://en.wikipedia.org/wiki/Alexia_(acquired_dyslexia)] | badged: full subtype list and central dyslexia definition not confirmed, Arabic source page not examined
+dis-peripheral-neuropathy: written [https://en.wikipedia.org/wiki/Peripheral_neuropathy] | badged: specific psychiatric symptoms not confirmed, Arabic source page not examined
+dis-pernicious-anemia: written [https://en.wikipedia.org/wiki/Pernicious_anemia] | badged: Arabic source page not examined
+dis-persecutory-type-delusional-disorder: written [https://en.wikipedia.org/wiki/Delusional_disorder] | badged: subtype-specific causes not confirmed, Arabic source page not examined
+dis-persistent-complex-bereavement-disorder: written [https://en.wikipedia.org/wiki/Prolonged_grief_disorder] | badged: Arabic source page not examined
+dis-persistent-genital-arousal-disorder: written [https://en.wikipedia.org/wiki/Persistent_genital_arousal_disorder] | badged: Arabic source page not examined
+dis-persistent-motor-or-vocal-tic-disorder: written [https://en.wikipedia.org/wiki/Tic_disorder] | badged: full DSM-5 criteria not detailed, Arabic source page not examined
+dis-persistent-somatoform-pain-disorder: written [https://en.wikipedia.org/wiki/Somatic_symptom_disorder] | badged: exact ICD category not directly confirmed, Arabic source page not examined
+dis-persistent-tic-disorders: written [https://en.wikipedia.org/wiki/Tic_disorder] | badged: full DSM-5 criteria not detailed, Arabic source page not examined
+dis-personality-change-due-to-another-medical-condition: written [https://en.wikipedia.org/wiki/Personality_change_due_to_another_medical_condition] | badged: treatment not discussed in source, Arabic source page not examined
+dis-personality-disorder-not-otherwise-specified: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: exact historical DSM-IV term not directly confirmed, Arabic source page not examined
+dis-personality-disorder-trait-specified-pd-ts: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: detailed criteria not confirmed, Arabic source page not examined
+dis-personality-pattern-disturbances: written [https://en.wikipedia.org/wiki/DSM-I] | badged: specific subcategory not directly named in source, Arabic source page not examined
+dis-personality-trait-disturbances: written [https://en.wikipedia.org/wiki/DSM-I] | badged: specific subcategory not directly named in source, Arabic source page not examined
+dis-pervasive-developmental-disorder-not-otherwise-specified: written [https://en.wikipedia.org/wiki/Pervasive_developmental_disorder_not_otherwise_specified] | badged: source flagged as possibly outdated, Arabic source page not examined
+dis-pervasive-developmental-disorders: written [https://en.wikipedia.org/wiki/Pervasive_developmental_disorder] | badged: Arabic source page not examined

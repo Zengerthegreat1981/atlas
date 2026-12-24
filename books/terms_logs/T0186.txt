@@ -1,0 +1,50 @@
+ins-visual-reproduction-test: written [WebSearch - WMS Visual Reproduction, typo fixed] | badged: confirmed
+ins-visual-spatial-index: written [WebSearch - WISC-V VSI] | badged: confirmed
+ins-visual-verbal-self-other-referential-processing-task: written [WebSearch - VV-SORP-T Frewen Lundberg 2012] | badged: unverified
+ins-visual-working-memory-span-test: written [WebSearch - no exact match, related VWM capacity measures] | badged: unverified
+ins-visuoconstructive-test: written [WebSearch - general category, VVT/TVSC/Benton] | badged: confirmed
+ins-vivo-checklist-war-detention-torture: written [WebSearch - vivo NGO checklist, no psychometrics found] | badged: unverified
+ins-vocabulary-test: written [WebSearch - general category, review of 10 tests] | badged: confirmed
+ins-vocational-aptitude-test: written [WebSearch - general category, ASVAB/GATB] | badged: confirmed
+ins-vocational-preference-inventory: written [WebSearch - VPI Holland] | badged: confirmed
+ins-vocational-readiness-test: written [WebSearch - no single confirmed match, related VRS/JILPT] | badged: unverified
+ins-vogels-conflict-test: written [WebSearch - Vogel conflict test anxiety] | badged: confirmed
+ins-voices-topography-scale: written [WebSearch - no exact match, related PSYRATS/AVHRS, typo fixed] | badged: unverified
+ins-vulvar-pain-assessment-questionnaire-inventory: written [WebSearch - VPAQ] | badged: confirmed
+ins-wada-test: written [WebSearch - intracarotid amobarbital procedure, typo fixed] | badged: confirmed
+ins-walks-fear-thermometer: written [WebSearch - no psychometrics found] | badged: unverified
+ins-walker-mcconnell-scales-of-social-competence-and-school-adjustment: written [WebSearch - Walker McConnell 1988] | badged: confirmed
+ins-wallace-marital-adjustment-scale: written [WebSearch - Locke-Wallace 1959] | badged: confirmed
+ins-walmyr-assessment-scales: written [WebSearch - Hudson WALMYR, thin sourcing] | badged: unverified
+ins-wampold-worsham-test: written [WebSearch - statistical method, Wampold Worsham 1986] | badged: unverified
+ins-ward-atmosphere-scale: written [WebSearch - Moos WAS] | badged: confirmed
+ins-waring-intimacy-questionnaire: written [WebSearch - WIQ Waring Reddon 1983] | badged: confirmed
+ins-washington-university-sentence-completion-test: written [WebSearch - WUSCT Loevinger] | badged: confirmed
+ins-wason-selection-task: written [WebSearch - Wason 1966 reasoning] | badged: unverified
+ins-watson-glaser-critical-thinking-appraisal: written [WebSearch - WGCTA Pearson] | badged: confirmed
+ins-ways-of-coping-checklist: written [WebSearch - Folkman Lazarus 1980] | badged: confirmed
+ins-ways-of-coping-scale: written [WebSearch - Folkman Lazarus 1985 revised] | badged: confirmed
+ins-wechsler-adult-intelligence-scale-revised-wais-r: written [WebSearch - WAIS-R 1981] | badged: confirmed
+ins-wechsler-adult-intelligence-scale-third-edition: written [WebSearch - WAIS-III 1997] | badged: confirmed
+ins-wechsler-bellevue-intelligence-scale: written [WebSearch - Wechsler-Bellevue 1939, no specific coefficients] | badged: unverified
+ins-wechsler-individual-achievement-test: written [WebSearch - WIAT-III/4] | badged: confirmed
+ins-wechsler-intelligence-scale-for-children-fourth-edition: written [WebSearch - WISC-IV] | badged: confirmed
+ins-wechsler-intelligence-scales: written [WebSearch - general category, Wechsler family] | badged: confirmed
+ins-wechsler-memory-scale-logical-memory-test: written [WebSearch - WMS-IV Logical Memory] | badged: confirmed
+ins-wechsler-nonverbal-scale-of-ability: written [WebSearch - WNV Wechsler Naglieri 2006] | badged: unverified
+ins-wechsler-preschool-and-primary-scale-of-intelligence: written [WebSearch - WPPSI-III/IV] | badged: confirmed
+ins-wechsler-test-of-adult-reading: written [WebSearch - WTAR 2001] | badged: confirmed
+ins-wechsler-tests: written [WebSearch - general category, Wechsler family] | badged: confirmed
+ins-weighted-application-blanks: written [WebSearch - WAB personnel selection] | badged: unverified
+ins-weighted-core-experience-index: written [WebSearch - no exact match, NDE research context] | badged: unverified
+ins-weighted-test: written [WebSearch - general scoring convention term] | badged: confirmed
+ins-welsh-anxiety-scale: written [WebSearch - MMPI-derived, no coefficients found] | badged: unverified
+ins-welsh-figure-preference-test: written [WebSearch - Barron-Welsh Art Scale related, no coefficients found] | badged: unverified
+ins-werry-weiss-peters-activity-rating-scale: written [WebSearch - WWP Werry 1968] | badged: confirmed
+ins-west-haven-yale-multidimensional-pain-inventory: written [WebSearch - WHYMPI Kerns Turk Rudy 1985] | badged: confirmed
+ins-westen-object-relations-and-social-cognition-scale: written [WebSearch - SCORS-G Westen] | badged: confirmed
+ins-western-ontario-and-mcmaster-osteoarthritis-index: written [WebSearch - WOMAC 2015 systematic review] | badged: confirmed
+ins-wherrys-formula: written [WebSearch - Wherry Gaylord 1943, statistical method] | badged: unverified
+ins-white-bear-suppression-inventory-wbsi: written [WebSearch - WBSI Wegner Zanakos 1994] | badged: confirmed
+ins-white-racial-identity-attitude-scale: written [WebSearch - WRIAS Helms Carter 1990] | badged: confirmed
+ins-whiteley-index: written [WebSearch - WI Pilowsky, typo fixed] | badged: confirmed

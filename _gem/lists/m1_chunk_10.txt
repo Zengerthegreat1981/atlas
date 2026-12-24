@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-anselm-strauss.md
+FROM content/en/thinkers/thk-anselm-l-strauss.md
+NOTE Same person, same part, parallel entries; longer and linked.
+
+KEEP content/en/thinkers/thk-hochschild.md
+FROM content/en/thinkers/thk-arlie-russell-hochschild.md
+NOTE Same person, same part, parallel entries; linked.
+
+KEEP content/en/thinkers/thk-comte.md
+FROM content/en/thinkers/thk-auguste-comte.md
+NOTE Same person, same part, parallel entries; linked; merge fuller detail from the twin.
+
+KEEP content/en/thinkers/thk-bell-hooks.md
+FROM content/en/thinkers/thk-bhooks.md
+NOTE Same person, same part, parallel entries; longer.
+
+KEEP content/en/thinkers/thk-blumer.md
+FROM content/en/thinkers/thk-herbert-blumer.md
+NOTE Same person, same part, parallel entries; linked; merge detail from the longer twin.
+
+KEEP content/en/thinkers/thk-bourdieu.md
+FROM content/en/thinkers/thk-pierre-bourdieu.md
+NOTE Same person, same part, parallel entries; better linked; merge detail from the longer twin.
+

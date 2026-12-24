@@ -1,0 +1,50 @@
+ins-family-budget-management-skill-scale: written [National Endowment for Financial Education; Springer doi 10.1007/s10834-024-09977-5; University of Georgia Open Journals via WebSearch] | badged: unverified
+ins-family-climate-scale: written [PMC4015295; PMC7884108; PubMed 34340641 via WebSearch] | badged: none (confirmed)
+ins-family-cohesion-scale: written [PMC3131703; PMC9209570; DOAJ Revista Peruana de Medicina Experimental y Salud Publica 2016 via WebSearch] | badged: none (confirmed)
+ins-family-competence-scale: written [Springer doi 10.1007/s10826-023-02776-w; PMC9818399; Tehran Allameh Tabataba'i University Journal via WebSearch] | badged: unverified
+ins-family-coping-inventory: written [APA Coping Health Inventory for Parents CHIP; PMC7168940; PMC4346261 via WebSearch] | badged: none (confirmed)
+ins-family-crisis-oriented-personal-evaluation-scales: written [FRIENDS National Resource Center F-COPES summary; University of Coimbra Repository; Pontificia Universidad Catolica del Peru via WebSearch] | badged: none (confirmed)
+ins-family-disintegration-scale: written [PubMed 31841019 TBI-CareQOL Family Disruption; PMC5338927; King Saud University Faculty Repository via WebSearch] | badged: unverified
+ins-family-drawing-test: written [Wikipedia Kinetic Family Drawing; SAGE Knowledge Kinetic Family Drawing Test; Andrews University Digital Commons via WebSearch] | badged: unverified
+ins-family-empathy-scale: written [University of Hawaii ScholarSpace Family Empowerment Scale; BriefLands Turkish validation; PMC12129003 via WebSearch] | badged: unverified
+ins-family-environment-scale: written [Wikipedia Family Environment Scale; Florida International University; Carnegie Mellon University Common Cold Project via WebSearch] | badged: none (confirmed)
+ins-family-functioning-scale: written [NCTSN McMaster FAD measure review; Cambridge University Press European Psychiatry Greek FAD; International Family Nursing Association via WebSearch] | badged: none (confirmed)
+ins-family-genogram: written [Penn State Pure Family Genogram Interview; MDedge Journal of Family Practice 1988; PubMed 3692037 via WebSearch] | badged: unverified
+ins-family-happiness-index: written [Springer doi 10.1007/s11136-018-2019-9 SFHS-1; CUHK Social Work Family Wellbeing Index; PMC9077878 via WebSearch] | badged: unverified
+ins-family-hardiness-index: written [Springer doi 10.1007/s10826-017-0974-3; IPB University Journal Indonesian adaptation 2024; International Family Nursing Association via WebSearch] | badged: none (confirmed)
+ins-family-history-research-diagnostic-criteria: written [University of Iowa Research Output Repository; Cambridge University Press European Psychiatry meta-analysis; University of Otago Dunedin Study via WebSearch] | badged: none (confirmed)
+ins-family-history-screen: written [PMC3750954; University of Otago Dunedin Study Milne 2009; Columbia University Academic Commons via WebSearch] | badged: none (confirmed)
+ins-family-interaction-assessment: written [PMC3131707; Academia.edu Family Interaction Coding Systems Descriptive Review; University of Maryland GARD Lab SCIFF via WebSearch] | badged: none (confirmed)
+ins-family-interaction-code: written [OSLC Family Process Code Manual; Academia.edu Family Interaction Coding Systems Descriptive Review; PMC3131707 via WebSearch] | badged: unverified
+ins-family-interview-for-genetic-studies: written [McGill University MAPPRO; PhenX Toolkit Family History Multiple Mental Disorders; NIMH Genetics Initiative Mirror FIGS v1.0 1999 via WebSearch] | badged: unverified
+ins-family-o-gram: written [Penn State Pure Family Genogram Interview; Center for Evidence-Based Child Welfare FAM-III; Agency for Clinical Innovation NSW Health via WebSearch] | badged: unverified
+ins-family-of-origin-scale: written [Arab Psychology Database FOS; Springer doi 10.1007/BF02229303; Western Michigan University ScholarWorks via WebSearch] | badged: none (confirmed)
+ins-family-of-origin-inventory: written [Marquette University ePublications; Arab Psychology Database FOS; Springer doi 10.1007/BF02229303 via WebSearch] | badged: unverified
+ins-family-organization-scale: written [Arab Psychology Database Family Organized Cohesiveness Scale FOS; PMC5338927; PMC8793481 via WebSearch] | badged: unverified
+ins-family-questionnaire: written [PMC10377673; Frontiers in Public Health doi 10.3389/fpubh.2023.1200130; Cambridge University Press via WebSearch] | badged: none (confirmed)
+ins-family-relationship-inventory: written [PMC8650185; DOAJ Frontiers in Psychology Nov 2015 BFRI; Psicothema via WebSearch] | badged: unverified
+ins-family-ritual-interview: written [PubMed 1397251; PMC2860572; CORE.ac.uk Family Ritual Questionnaire via WebSearch] | badged: unverified
+ins-family-routines-inventory: written [EconPapers/Social Science & Medicine Jensen 1983; PubMed 6844952; NDACAN Measures Index via WebSearch] | badged: unverified
+ins-family-sense-of-coherence: written [PMC8793481; Frontiers in Psychology doi 10.3389/fpsyg.2021.762357; Arab Psychology Database FSOC via WebSearch] | badged: none (confirmed)
+ins-family-service-satisfaction-scale: written [Purdue University e-Pubs PFTSS dissertation; Universidad de Murcia PSS; Socialstyrelsen review via WebSearch] | badged: unverified
+ins-family-socio-economic-cultural-level-scale: written [University of Trento IRIS Balboni 2019 SCC; PMC12930555 Egyptian FSESS; PMC4958120 Family Affluence Scale via WebSearch] | badged: none (confirmed)
+ins-family-system-test: written [Hogrefe Italian edition FAST; University of Liege ORBi comparative review 2010; Routledge Gehring Debry Smith Smith via WebSearch] | badged: unverified
+ins-family-therapy-alliance-scale: written [Springer doi 10.1007/s10591-012-9221-7 Johnson Ketring Anderson 2013; BYU ScholarsArchive; PMC3647370 via WebSearch] | badged: unverified
+ins-family-therapy-alliance-scale-revised: written [Springer doi 10.1007/s10591-012-9221-7; PMC3647370; BYU ScholarsArchive via WebSearch] | badged: unverified
+ins-family-unpredictability-scale: written [PMC12350351; Frontiers in Psychology doi 10.3389/fpsyg.2025.1539693; Redalyc via WebSearch] | badged: none (confirmed)
+ins-family-upbringing-attitudes-scale: written [DergiPark Turkish PARI validation; DergiPark traditional modern parenting attitudes; PMC8199907 via WebSearch] | badged: unverified
+ins-family-violence-scale: written [OJP Italian CTS-2 validation; OJP CTS reliability validity prevalence; PMC6980226 Peruvian adaptation via WebSearch] | badged: none (confirmed)
+ins-fatigue-assessment-scale: written [PubMed 12670612 Michielsen de Vries Van Heck 2003; University of Pennsylvania CBTI FAS; Tilburg University Repository Croatian sarcoidosis via WebSearch] | badged: none (confirmed)
+ins-fatigue-checklist: written [PubMed 8229906 CIS original development; University of Sao Paulo Repository; University of Pennsylvania CBTI FSI via WebSearch] | badged: unverified
+ins-fatigue-severity-scale: written [University of Pennsylvania CBTI FSS; PMC7078014; Shirley Ryan AbilityLab via WebSearch] | badged: none (confirmed)
+ins-faux-pas-test: written [Autism Research Centre Faux Pas Recognition Test Adult; Masaryk University; DOAJ Specijalna Edukacija i Rehabilitacija 2015 via WebSearch] | badged: unverified
+ins-fayed-panic-scale: written [PMC9235095; PMC9565306; Australian National University NCEPH PADIS via WebSearch] | badged: unverified
+ins-fear-assessment-questionnaire: written [Cambridge University Press Fear Questionnaire; PMC9886064; Maastricht University Peters 2005 via WebSearch] | badged: unverified
+ins-fear-avoidance-beliefs-questionnaire: written [PMC3468043; Physiopedia FABQ; Shirley Ryan AbilityLab via WebSearch] | badged: none (confirmed)
+ins-fear-of-pain-questionnaire: written [Springer doi 10.1023/A:1018782831217 McNeil Rainwater 1998; PMC9886064; PMC5558568 via WebSearch] | badged: none (confirmed)
+ins-fear-of-spiders-questionnaire: written [Science Creative Quarterly arachnophobia; Hope University Repository Turkish FSQ 2016; PMC11169805 SpiDa dataset via WebSearch] | badged: none (confirmed)
+ins-fear-questionnaire: written [Cambridge University Press Fear Questionnaire; McGill University instrumentspsychometriques; PubMed 3255455 Van Zuuren 1988 via WebSearch] | badged: none (confirmed)
+ins-fear-questionnaire-social-phobia-scale: written [Cambridge University Press confirmatory factor analysis; Cambridge University Press differentiating agoraphobia social phobia; PubMed 10827888 SPIN via WebSearch] | badged: unverified
+ins-fear-survey-for-children: written [PMC4832529; Cambridge University Press Farsi FSSC; PMC9972891 FSSIP Brazilian via WebSearch] | badged: none (confirmed)
+ins-fear-survey-schedule-iii: written [Macquarie University Research Portal; University of Wisconsin ARC FSS; AcNP Search Klieger McCoy 1994 via WebSearch] | badged: unverified
+ins-feature-profile-test: written [IEEE TechNav psychometric testing; AIMPA Nexus; INFOCOP EFPA test review model via WebSearch] | badged: unverified

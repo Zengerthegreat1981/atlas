@@ -1,0 +1,50 @@
+ins-satisfaction-with-antipsychotic-medication-scale: written [WebSearch - SWAM, alpha .92/.84, two subscales] | badged: confirmed
+ins-satisfaction-with-life-domains-scale: written [WebSearch - SLDS Baker Intagliata, alpha .84-.93] | badged: confirmed
+ins-satisfaction-with-mental-health-care-scale: written [WebSearch - SMHC 170 outpatients, abstract only] | badged: unverified
+ins-saving-cognition-inventory: written [WebSearch - SCI Steketee Frost Kyrios 2003, Turkish alpha .91] | badged: confirmed
+ins-savings-inventory-revised: written [WebSearch - SI-R Frost 2004, cutoff 41, cross-cultural concerns] | badged: confirmed
+ins-savings-score: written [WebSearch - Ebbinghaus savings method, theoretical validity only] | badged: unverified
+ins-scale-for-assessing-emotional-disturbance: written [WebSearch - SAED-3, alpha .79-.96, SDQ correlations] | badged: confirmed
+ins-scale-for-assessing-suicide-risk: written [WebSearch - no exact match, related NGASR/SUAS-S/SASII] | badged: unverified
+ins-scale-for-suicide-ideation: written [WebSearch - SSI Beck, alpha .95, weak predictive validity] | badged: confirmed
+ins-scale-for-the-assessment-of-negative-symptoms: written [WebSearch - SANS Andreasen 1982, variable interrater .68-.93] | badged: confirmed
+ins-scale-for-the-assessment-of-positive-symptoms: written [WebSearch - SAPS Andreasen 1984, ICC >.75, factor structure mixed] | badged: confirmed
+ins-scale-for-the-assessment-of-thought-language-and-communication: written [WebSearch - TLC Andreasen 1986, Korean ICC .51] | badged: confirmed
+ins-scale-for-the-prediction-of-aggression-and-dangerousness-in-psychotic-patients: written [WebSearch - PAD Bjorkly 1993, n=10 pilot] | badged: confirmed
+ins-scale-of-differentiation: written [WebSearch - Bowen 1978 concept, DSI family alpha .77-.89] | badged: unverified
+ins-scale-of-hypnotic-depth: written [WebSearch - 57-subject original scale, no reliability data found] | badged: unverified
+ins-scale-of-positive-and-negative-experience: written [WebSearch - SPANE Diener, cross-cultural validation] | badged: confirmed
+ins-scale-of-prodromal-symptoms: written [WebSearch - SOPS/SIPS, ICC .92-.99, modest predictive value] | badged: confirmed
+ins-scale-of-racial-socialization: written [WebSearch - SORS-A Stevenson 1994, weak secondary sourcing] | badged: confirmed
+ins-scale-to-assess-unawareness-of-mental-disorder: written [WebSearch - SUMD, abbreviated alpha .85, wide ICC range] | badged: confirmed
+ins-scale-to-assess-worldview: written [WebSearch - no confirmed exact match, possible 45-item scale] | badged: unverified
+ins-scales-of-independent-behavior-revised: written [WebSearch - SIB-R Bruininks 1996, manual-only data] | badged: confirmed
+ins-scatter-quotient: written [WebSearch - no exact match, broader subtest scatter literature] | badged: unverified
+ins-schalling-sifneos-personality-scale: written [WebSearch - SSPS, inadequate psychometrics per Taylor 1985] | badged: confirmed
+ins-schedule-for-affective-disorders-and-schizophrenia: written [WebSearch - SADS 1978, K-SADS-PL reliability data] | badged: confirmed
+ins-schedule-for-affective-disorders-and-schizophrenia-change-version-with-psychosis-and-disorganization-scale: written [WebSearch - SADS-C+PD, no direct data, related K-SADS psychosis screen caution] | badged: unverified
+ins-schedule-for-affective-disorders-and-schizophrenia-for-school-age-children: written [WebSearch - K-SADS, 1997 Kaufman validation, small samples] | badged: confirmed
+ins-schedule-for-affective-disorders-and-schizophrenia-lifetime-version-sads-l: written [WebSearch - SADS-L 1975 Endicott Spitzer, no direct coefficients] | badged: unverified
+ins-schedule-for-assessment-of-insight-expanded-version: written [WebSearch - SAI-E, Brazilian ICC .54-.90, factor structure] | badged: confirmed
+ins-schedule-for-interviewing-borderlines-sib: written [WebSearch - SIB, only 52% cross-instrument agreement] | badged: unverified
+ins-schedule-for-nonadaptive-and-adaptive-personality-snap: written [WebSearch - SNAP Clark 1993, diagnostic scales reliability gap] | badged: confirmed
+ins-schedule-for-the-deficit-syndrome: written [WebSearch - SDS, kappa .88-.93 Turkish, cross-cultural adaptations] | badged: confirmed
+ins-schedule-of-compulsions-obsessions-and-pathological: written [WebSearch - SCOPI Watson Wu 2005, alpha .80+, retest .79-.82] | badged: confirmed
+ins-schedule-of-interpersonal-responses: written [WebSearch - SIR, no direct data, Kiesler circumplex tradition] | badged: unverified
+ins-schedule-of-racist-events: written [WebSearch - SRE Landrine Klonoff 1996, high internal consistency] | badged: confirmed
+ins-schedule-of-recent-events: written [WebSearch - SRE/SRRS Holmes Rahe, weak illness correlation +0.118] | badged: confirmed
+ins-schedule-of-sexist-events: written [WebSearch - SSE Klonoff Landrine 1995, alpha .90-.92] | badged: confirmed
+ins-schedules-for-clinical-assessment-in-neuropsychiatry: written [WebSearch - SCAN WHO, 2025 systematic review gaps] | badged: unverified
+ins-scheffe-test: written [WebSearch - Scheffe post hoc ANOVA test, conservative/low power] | badged: confirmed
+ins-schema-conceptualization-form: written [WebSearch - no direct data, distinct from YSQ] | badged: unverified
+ins-schema-mode-inventory-smi: written [WebSearch - SMI Lobbestael 2010, alpha .79-.96] | badged: confirmed
+ins-schema-questionnaire-for-children: written [WebSearch - SQC Stallard Rayner, related SIC/DISC data] | badged: unverified
+ins-schizoid-affective-rating-scale: written [WebSearch - no exact match, related Rorschach SCZI/RRS] | badged: unverified
+ins-schizophrenia-care-and-assessment-program-health-questionnaire: written [WebSearch - SCAP-HQ, abstract only, no coefficients] | badged: unverified
+ins-schizophrenia-cognition-rating-scale: written [WebSearch - SCoRS Keefe 2006, ICC >0.90 test-retest] | badged: confirmed
+ins-schizophrenia-communication-disorder-scale: written [WebSearch - Scale-SCD Bazin 2005, no coefficients retrieved] | badged: unverified
+ins-schizophrenia-detection-scale: written [WebSearch - Jordanian Arabic scale, no secondary source found] | badged: unverified
+ins-schizophrenia-index: written [WebSearch - SCZI/PTI, mixed cross-cultural and differential validity] | badged: confirmed
+ins-schizophrenia-proneness-interview-adult-version: written [WebSearch - SPI-A Schultze-Lutter 2007, Indonesian ICC .984] | badged: confirmed
+ins-schizophrenia-proneness-scale: written [WebSearch - SzP MMPI-2 derived, no reliability figures found] | badged: unverified
+ins-schizophrenia-change-mania-scale: written [WebSearch - no exact match, related SSPI mania item ICC .83] | badged: unverified

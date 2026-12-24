@@ -1,0 +1,50 @@
+ins-social-emotional-behavior-difficulties-rating-scales: written [WebSearch - Zayat battery, no exact match] | badged: unverified
+ins-social-cognitions-questionnaire: written [WebSearch - SCQ Wells Stopa Clark 1993, unpublished] | badged: unverified
+ins-social-communication-questionnaire: written [WebSearch - SCQ autism, Chandler 2007 sens .88] | badged: confirmed
+ins-social-discomfort-scale: written [WebSearch - MMPI-2 SOD scale, n=88 thesis] | badged: unverified
+ins-social-dominance-orientation: written [WebSearch - SDO Pratto Sidanius 1994] | badged: confirmed
+ins-social-dysfunction-index: written [WebSearch - SDI Munroe-Blum 1996, alpha .80] | badged: confirmed
+ins-social-dysfunction-rating-scale: written [WebSearch - SDRS Linn 1969, no coefficients] | badged: unverified
+ins-social-emotional-assessment-measure: written [WebSearch - SEAM, ongoing psychometric work] | badged: unverified
+ins-social-emotional-assets-and-resilience-scales: written [WebSearch - SEARS Merrell, alpha .98 SEARS-T] | badged: confirmed
+ins-social-emotional-scale: written [WebSearch - no exact match, generic name] | badged: unverified
+ins-social-fear-scale: written [WebSearch - Osman Jones Osman 1990, citation only] | badged: unverified
+ins-social-functioning-scale: written [WebSearch - SFS Birchwood 1990, cross-linked schedule] | badged: confirmed
+ins-social-functioning-schedule: written [WebSearch - Remington Tyrer 1979, cross-linked scale] | badged: confirmed
+ins-social-inhibition-scale: written [WebSearch - SIQ15 Tilburg, alpha .87-.95] | badged: confirmed
+ins-social-interaction-anxiety-scale: written [WebSearch - SIAS Mattick Clarke 1998] | badged: confirmed
+ins-social-interaction-code: written [WebSearch - no exact match, ABA coding] | badged: unverified
+ins-social-interaction-coding-system: written [WebSearch - no exact match, related SICS/PIMS] | badged: unverified
+ins-social-interaction-self-statement-test: written [WebSearch - SISST Glass 1982] | badged: confirmed
+ins-social-interaction-survey: written [WebSearch - no exact match, IPT context] | badged: unverified
+ins-social-maladjustment: written [WebSearch - no exact MMPI scale match] | badged: unverified
+ins-social-network-and-support-interview-tool: written [WebSearch - no exact match, related MAP-NET/IMIAS-SNSS] | badged: unverified
+ins-social-performance-rating-scale: written [WebSearch - SPRS Fydrich 1998] | badged: confirmed
+ins-social-phobia-and-anxiety-inventory: written [WebSearch - SPAI Turner Beidel, cross-linked SPAI-C] | badged: confirmed
+ins-social-phobia-and-anxiety-inventory-for-children: written [WebSearch - SPAI-C Beidel 1995, n=254, cross-linked SPAI] | badged: confirmed
+ins-social-phobia-rating-scale: written [WebSearch - no exact match, related CBQ/CTCS-SP] | badged: unverified
+ins-social-physique-anxiety-scale: written [WebSearch - SPAS Hart Leary Rejeski 1989] | badged: confirmed
+ins-social-problem-solving-inventory-revised: written [WebSearch - SPSI-R D'Zurilla Nezu] | badged: confirmed
+ins-social-problems-questionnaire: written [WebSearch - SPQ Corney Clare, Piccinelli 1997 n=100] | badged: confirmed
+ins-social-provisions-scale: written [WebSearch - SPS Cutrona Russell 1987] | badged: confirmed
+ins-social-readjustment-rating-scale: written [WebSearch - SRRS Holmes Rahe 1967] | badged: confirmed
+ins-social-relationship-scale: written [WebSearch - SRS McFarlane 1981] | badged: confirmed
+ins-social-responsibility-scale-for-adults: written [WebSearch - no exact match, Arabic] | badged: unverified
+ins-social-responsiveness-scale: written [WebSearch - SRS-2 Constantino, ADI-R r=.7] | badged: confirmed
+ins-social-reticence-scale: written [WebSearch - SRS Jones Russell 1982] | badged: confirmed
+ins-social-self-esteem-inventory: written [WebSearch - Lawson Marshall McGrath 1979] | badged: confirmed
+ins-social-skills-improvement-system: written [WebSearch - SSIS Gresham Elliott 2008] | badged: confirmed
+ins-social-skills-performance-assessment: written [WebSearch - SSPA Patterson 2001, n=83] | badged: confirmed
+ins-social-skills-rating-system: written [WebSearch - SSRS Gresham Elliott 1990, cross-linked SSIS] | badged: confirmed
+ins-social-stress-and-functioning-inventory: written [WebSearch - no exact match, closest HSSF] | badged: unverified
+ins-social-support-network-inventory: written [WebSearch - no Flaherty match, closest PSNI] | badged: unverified
+ins-social-support-questionnaire: written [WebSearch - SSQ Sarason 1983] | badged: confirmed
+ins-social-support-scale-based-on-attachment-theory: written [WebSearch - no exact match found] | badged: unverified
+ins-social-thoughts-and-beliefs-scale: written [WebSearch - STABS Turner 2003] | badged: confirmed
+ins-socio-economic-status-rating-guide: written [WebSearch - Arabic, no coefficients found] | badged: unverified
+ins-socioeconomic-cultural-level-scale-egyptian-family: written [WebSearch - Arabic, Benha 2018 review n=701] | badged: unverified
+ins-sociometric-test: written [WebSearch - Moreno sociometry, Pepinsky critique] | badged: unverified
+ins-sociomoral-reflection-measure: written [WebSearch - SRM-SF Gibbs Widaman Colby 1982] | badged: confirmed
+ins-sociosexual-orientation-inventory: written [WebSearch - SOI Simpson Gangestad 1991] | badged: confirmed
+ins-sociotropy-autonomy-scale: written [WebSearch - SAS Beck 1983] | badged: confirmed
+ins-sohn-grayson-rating-scale-asperger: written [WebSearch - no exact match found] | badged: unverified

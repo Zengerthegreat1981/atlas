@@ -1,0 +1,24 @@
+KEEP content/en/thinkers/thk-malinowski.md
+FROM content/en/thinkers/thk-bronislaw-malinowski.md
+NOTE Same person; far longer, slightly better linked.
+
+KEEP content/en/thinkers/thk-mbuber.md
+FROM content/en/thinkers/thk-buber.md
+NOTE Same person; BUBER_MERGE_PLAN prefers this slug (AR). Compare texts and retarget thk-buber links.
+
+KEEP content/en/thinkers/thk-judith-butler.md
+FROM content/en/thinkers/thk-butler.md
+NOTE Same person, same part, parallel entries; longer.
+
+KEEP content/en/thinkers/thk-claude-levi-strauss.md
+FROM content/en/thinkers/thk-levistrauss.md
+NOTE Same person and title; keep the linked slug, merge the longer thk-levistrauss text.
+
+KEEP content/en/thinkers/thk-coleman.md
+FROM content/en/thinkers/thk-james-s-coleman.md
+NOTE Same person, same part, parallel entries; linked; merge detail from the longer twin.
+
+KEEP content/en/thinkers/thk-crenshaw.md
+FROM content/en/thinkers/thk-kimberlé-crenshaw.md
+NOTE Same person, same part, parallel entries; linked; merge detail from the longer twin.
+

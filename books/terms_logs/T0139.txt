@@ -1,0 +1,50 @@
+ins-interpersonal-conflict-measure: written [https://en.wikipedia.org/wiki/Workplace_conflict] | badged: specific measure not named, relies on confirmed ICAWS/personality-conflict background
+ins-interpersonal-dependency-inventory-idi: written [https://en.wikipedia.org/wiki/Dependent_personality_disorder] | badged: IDI/Hirschfeld not named, relies on confirmed DPD diagnostic criteria background
+ins-interpersonal-inkblots: written [https://en.wikipedia.org/wiki/Rorschach_test] | badged: specific technique not named, relies on confirmed Rorschach interpersonal content background
+ins-interpersonal-measure-of-psychopathy: written [https://en.wikipedia.org/wiki/Psychopathy] | badged: IM-P/Kosson not named (page truncated before Other tools section), relies on confirmed Cooke-Michie/PCL-R interpersonal style background
+ins-interpersonal-measure-of-schizoid-personality-disorder: written [https://en.wikipedia.org/wiki/Schizoid_personality_disorder] | badged: specific measure not named, relies on confirmed schizoid diagnostic criteria/overt-covert distinction background
+ins-interpersonal-needs-questionnaire: written [https://en.wikipedia.org/wiki/Interpersonal_theory_of_suicide] | badged: well confirmed, Van Orden/Joiner, thwarted belongingness/perceived burdensomeness detailed, fixed typos
+ins-interpersonal-perception-method: written [https://en.wikipedia.org/wiki/Person-centered_therapy] | badged: specific method not named, relies on confirmed Rogers mutual-perception conditions background
+ins-interpersonal-therapy-depression-and-life-events-timeline: written [https://en.wikipedia.org/wiki/Interpersonal_psychotherapy] | badged: specific timeline tool not named as formal instrument, relies on confirmed IPT assessment phase/problem areas background, Arabic title in lede
+ins-interpersonal-trust-scale: written [https://en.wikipedia.org/wiki/Trust_(social_science)] | badged: Rotter not named, relies on confirmed generalized trust/trustworthiness background
+ins-interpersonal-understanding-interview: written [https://en.wikipedia.org/wiki/Social_cognition] | badged: specific interview not named, relies on confirmed social cognition/theory of mind background
+ins-interpretation-of-intrusions-inventory: written [https://en.wikipedia.org/wiki/Intrusive_thought] | badged: III/OCCWG not named, relies on confirmed intrusive thought assessment background
+ins-interpretive-and-supportive-technique-scale: written [https://en.wikipedia.org/wiki/Psychoanalytic_theory] | badged: specific scale not named, relies on confirmed interpretive technique background
+ins-intersept-scale-for-suicidal-thinking: written [https://en.wikipedia.org/wiki/Clozapine] | badged: ISST/InterSePT trial not named (page truncated), relies on confirmed clozapine suicide-risk approval background, fixed typos
+ins-interview-for-diagnosis-of-eating-disorders: written [https://en.wikipedia.org/wiki/Eating_disorder] | badged: IDED not named (page truncated before Diagnosis section), relies on confirmed eating disorder diagnostic criteria, fixed typos
+ins-interview-for-recent-life-events: written [] | badged: no web source found, honest-uncertainty page (dedicated life events checklist page 404)
+ins-interview-for-the-retrospective-assessment-of-the-onset-of-schizophrenia: written [https://en.wikipedia.org/wiki/Schizophrenia] | badged: IRAOS/Hafner not named, relies on confirmed onset/prodrome/gender background, fixed typos
+ins-interview-for-traumatic-events-in-childhood: written [https://en.wikipedia.org/wiki/Adverse_childhood_experiences] | badged: ITEC not named, relies on confirmed ACE study methodology background, fixed typos
+ins-interview-schedule-for-children: written [] | badged: no web source found (DISC page 404), honest-uncertainty page
+ins-interview-schedule-for-children-and-adolescents: written [] | badged: no web source found (DISC page 404), honest-uncertainty page, cross-ref to Interview Schedule for Children, fixed typos
+ins-interview-schedule-for-social-interaction: written [https://en.wikipedia.org/wiki/Social_isolation] | badged: ISSI/Henderson not named, relies on confirmed social support/isolation background
+ins-intimacy-genogram: written [https://en.wikipedia.org/wiki/Genogram] | badged: specific Adlerian adaptation not named, relies on confirmed standard genogram background
+ins-intimate-bonds-measure: written [https://en.wikipedia.org/wiki/Attachment_in_adults] | badged: IBM/Parker not named, relies on confirmed adult attachment working models background
+ins-intolerance-of-uncertainty-scale: written [https://en.wikipedia.org/wiki/Generalized_anxiety_disorder] | badged: IUS/Freeston not named, relies on confirmed IU/IUT background, fixed typos
+ins-intolerance-scale: written [https://en.wikipedia.org/wiki/Prejudice] | badged: specific scale not named, relies on confirmed Allport/IAT prejudice background, Arabic title in lede
+ins-intradimensional-extradimensional-shift-test: written [https://en.wikipedia.org/wiki/Cognitive_flexibility] | badged: ID/ED/CANTAB not named, relies on confirmed card-sorting/dimension-shift background
+ins-intrinsic-motivation-inventory: written [https://en.wikipedia.org/wiki/Self-determination_theory] | badged: IMI not named (dedicated page 404), relies on confirmed SDT measurement background
+ins-intrinsic-religious-motivation-scale: written [https://en.wikipedia.org/wiki/Religious_orientation] | badged: well confirmed, Allport & Ross 1967, intrinsic/extrinsic/quest orientation and prejudice research detailed
+ins-inventory-for-depressive-symptomatology: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: IDS/Rush not named, relies on confirmed depression severity rating background, fixed typos
+ins-inventory-of-callous-unemotional-traits-icu: written [] | badged: ICU/Frick not named (dedicated page 404), honest-uncertainty page
+ins-inventory-of-complicated-grief: written [https://en.wikipedia.org/wiki/Complicated_grief] | badged: well confirmed, Prigerson 1995, relationship to other grief tools detailed
+ins-inventory-of-drinking-situations: written [https://en.wikipedia.org/wiki/Relapse_prevention] | badged: IDS/Annis not named, relies on confirmed high-risk situation/relapse predictor background, fixed typos
+ins-inventory-of-drug-taking-situations: written [https://en.wikipedia.org/wiki/Relapse_prevention] | badged: IDTS/Annis not named, relies on confirmed relapse prevention background, cross-ref to Inventory of Drinking Situations
+ins-inventory-of-drug-use-consequences: written [https://en.wikipedia.org/wiki/Substance_use_disorder] | badged: InDUC not named, relies on confirmed Addiction Severity Index background, fixed typos
+ins-inventory-of-interpersonal-problems: written [https://en.wikipedia.org/wiki/Interpersonal_circumplex] | badged: well confirmed, Horowitz et al 2000, octant structure detailed
+ins-inventory-of-interpersonal-problems-big-five: written [https://en.wikipedia.org/wiki/Interpersonal_circumplex] | badged: Big Five variant specifics not named, relies on confirmed original IIP octant structure, cross-ref to IIP
+ins-inventory-of-interpersonal-problems-circumplex: written [https://en.wikipedia.org/wiki/Interpersonal_circumplex] | badged: well confirmed, IIP-C octant structure detailed, cross-ref to IIP
+ins-inventory-of-motivations-for-suicide-attempts: written [https://en.wikipedia.org/wiki/Suicide] | badged: specific inventory not named (page truncated), relies on confirmed suicide motivation categories, fixed typos
+ins-inventory-of-negative-thoughts-in-response-to-pain: written [https://en.wikipedia.org/wiki/Chronic_pain] | badged: INTRP not named, relies on confirmed pain catastrophizing/perceived injustice background
+ins-inventory-of-personality-characteristics: written [https://en.wikipedia.org/wiki/Trait_theory] | badged: specific inventory not named, relies on confirmed trait theory assessment background
+ins-inventory-of-personality-organization-ipo: written [https://en.wikipedia.org/wiki/Borderline_personality_disorder] | badged: IPO/Kernberg/Clarkin not named, relies on confirmed identity disturbance/splitting background (dedicated page 404)
+ins-inventory-of-specific-relationship-standards: written [] | badged: no web source found (one attempted source unrelated, one 404), honest-uncertainty page
+ins-inventory-of-work-relevant-abilities: written [https://en.wikipedia.org/wiki/Career_assessment] | badged: specific inventory not named, relies on confirmed career assessment methodology/validity-limitation background
+ins-inventory-to-diagnose-depression: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: IDD/Zimmerman not named, relies on confirmed DSM-5 diagnostic criteria background, fixed typos
+ins-investigators-assessment-questionnaire: written [] | badged: no web source found (ASI page 404), honest-uncertainty page
+ins-involvement-evaluation-questionnaire: written [https://en.wikipedia.org/wiki/Caregiver_burden] | badged: IEQ not named, relies on confirmed caregiver burden/ZBI background
+ins-iowa-attachment-behavioural-coding: written [https://en.wikipedia.org/wiki/Strange_situation] | badged: specific coding system not named, relies on confirmed Strange Situation background
+ins-iowa-communication-record: written [https://en.wikipedia.org/wiki/Self-disclosure] | badged: specific record not named (page truncated), relies on confirmed self-disclosure/daily-diary background
+ins-iowa-family-interaction-rating-scale: written [https://en.wikipedia.org/wiki/Family_therapy] | badged: IFIRS not named, relies on confirmed family systems/communication deviance background
+ins-iowa-gambling-task-igt: written [https://en.wikipedia.org/wiki/Iowa_gambling_task] | badged: well confirmed, Bechara et al 1994, full structure/findings/critiques detailed
+ins-iowa-personality-disorder-screen: written [https://en.wikipedia.org/wiki/Personality_disorder] | badged: specific screen not named, relies on confirmed SCID-II/screening background, fixed typos

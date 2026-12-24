@@ -1,0 +1,50 @@
+dis-morgellons-disease: written [Mayo Clinic; Wikipedia; Scientific American via WebSearch] | badged: none (confirmed)
+dis-morphine-addiction: written [CDC; PMC6590307; WSU DSM-5 OUD criteria via WebSearch; morphine-specific detail not found] | badged: unverified
+dis-morphinism: written [DicoPolHiS; PMC8389720; Berridge KCL via WebSearch] | badged: unverified
+dis-morphophilia: written [Merriam-Webster; MSD Manuals; Annual Reviews via WebSearch; term weakly confirmed] | badged: unverified
+dis-motility-psychosis: written [Wikipedia Catatonia; PMC2833121; Pfuhlmann & Stober 2001 via WebSearch] | badged: unverified
+dis-motor-aphasia: written [Cleveland Clinic; Healthline; Aphasia.com via WebSearch] | badged: none (confirmed)
+dis-motor-disorders: written [APA psychiatry.org; Wikipedia Tic Disorder; LibreTexts via WebSearch] | badged: none (confirmed)
+dis-motor-speech-disorder: written [Wikipedia; ASHA; PMC4191906 via WebSearch] | badged: none (confirmed)
+dis-motorphobia: written [Cleveland Clinic; Healthline; Optum via WebSearch; term used inconsistently] | badged: unverified
+dis-mottephobia: written [Klarity Health; Healthline Lepidopterophobia; Psicologia y Mente via WebSearch] | badged: unverified
+dis-multiphilia: written [Merck Manuals; Wikipedia Paraphilia; Johns Hopkins Guides via WebSearch; term not confirmed] | badged: unverified
+dis-multiple-personality-disorder: written [Wikipedia DID; HealthyPlace; Psychology Today via WebSearch] | badged: none (confirmed)
+dis-multiple-sclerosis: written [PMC10356956; Johns Hopkins Medicine; PMC6558141 via WebSearch] | badged: none (confirmed)
+dis-multiple-system-atrophy: written [AJP Neuropsychiatry; PMC11242406; PMC1736312 via WebSearch] | badged: none (confirmed)
+dis-muscle-dysmorphia: written [Psychiatry Online AJP Focus; IOCDF bdd.iocdf.org; PMC4948290 via WebSearch] | badged: none (confirmed)
+dis-muscle-dysmorphic-disorder: written [Psychiatry Online AJP Focus; IOCDF bdd.iocdf.org; PMC4948290 via WebSearch] | badged: none (confirmed)
+dis-mutism: written [NIH MeSH; MedlinePlus; Cleveland Clinic via WebSearch; akinetic mutism not confirmed] | badged: unverified
+dis-myalgic-encephalomyelitis: written [CDC; PubMed ME-ICC; NCBI NBK579530 via WebSearch] | badged: none (confirmed)
+dis-myasthenia-gravis: written [PMC9652470; PMC9847616; Scientific Reports nature.com via WebSearch] | badged: none (confirmed)
+dis-mycophobia: written [GroCycle.com; DoveMed; Mushroom-Appreciation.com via WebSearch] | badged: unverified
+dis-mycrophobia: written [Cleveland Clinic; DoveMed; Apollo Hospitals via WebSearch; term not confirmed, assumed microphobia] | badged: unverified
+dis-myctophobia: written [Merriam-Webster; Cleveland Clinic; Medical News Today via WebSearch; term not confirmed, assumed nyctophobia] | badged: unverified
+dis-myrmecophobia: written [Wikipedia; Merriam-Webster; Mentes Abiertas Psicologia via WebSearch] | badged: unverified
+dis-mysophilia: written [Dictionary.com; Wikipedia Mysophilia; Wikipedia Paraphilia via WebSearch] | badged: unverified
+dis-mysophobia: written [Cleveland Clinic; Wikipedia Germophobe; TreatMyOCD via WebSearch] | badged: none (confirmed)
+dis-mythomania: written [Wikipedia Pathological Lying; PMC9567703; WebMD via WebSearch] | badged: unverified
+dis-mythophobia: written [Hypnomanchester.co.uk; Wikipedia Myths; Taber's Medical Dictionary via WebSearch; term weakly confirmed] | badged: unverified
+dis-myxedema: written [Wikipedia; PMC11056817; PMC7327602 via WebSearch] | badged: none (confirmed)
+dis-myxophobia: written [Klarity Health Blennophobia; Mental Floss; Phrontistery.info via WebSearch] | badged: unverified
+dis-nail-biting: written [MSD Manuals; Psychology Today; PMC8953487 via WebSearch] | badged: none (confirmed)
+dis-narcissistic-behavior-disorder: written [AJP; NCBI NBK556001; BetterHelp via WebSearch; term assumed to be NPD] | badged: unverified
+dis-narcissistic-neurosis: written [Wikipedia Narcissistic Neurosis; Encyclopedia.com; Wikipedia On Narcissism via WebSearch] | badged: unverified
+dis-narcomania: written [Dictionary.com; Wiktionary; Berridge KCL via WebSearch] | badged: unverified
+dis-narcotic-addiction: written [CDC; PMC6590307; WSU DSM-5 OUD criteria via WebSearch] | badged: none (confirmed)
+dis-narrotophilia: written [Wikipedia Narratophilia; MSD Manuals; Merck Manuals via WebSearch; spelling assumed narratophilia] | badged: unverified
+dis-natural-environment-phobias: written [NCBI NBK519704; UPenn med.upenn.edu; Wikipedia Specific Phobia via WebSearch] | badged: none (confirmed)
+dis-nebulaphobia: written [Dictionary.com Homichlophobia; Phrontistery.info; Psicologia y Mente via WebSearch] | badged: unverified
+dis-necromania: written [Dictionary.com; Merriam-Webster; Encyclopedia.com via WebSearch] | badged: unverified
+dis-necrophilia: written [Merriam-Webster; MSD Manuals; Psychiatric Times via WebSearch] | badged: unverified
+dis-needy-clinging-narcissistic-disorder: written [Merck Manuals; Psychology Today; Psych Central via WebSearch; term assumed DPD] | badged: unverified
+dis-negative-exercise-addiction: written [Wikipedia; NEDA nationaleatingdisorders.org; PMC9869993 via WebSearch] | badged: none (confirmed)
+dis-negativistic-depressive-personality-disorder-historical-category: written [Wikipedia Depressive PD; PMC3328649; AJP via WebSearch] | badged: unverified
+dis-negativistic-personality-disorder: written [Wikipedia Passive-Aggressive PD; PMC3328649; PMC2862968 via WebSearch] | badged: none (confirmed)
+dis-nelophobia: written [Psicologia y Mente; Designing Buildings; Mental Floss via WebSearch] | badged: unverified
+dis-neonatal-adaptation-syndrome: written [PMC12172684; PMC7087396; AboutKidsHealth via WebSearch] | badged: none (confirmed)
+dis-neopharmaphobia: written [Wikipedia Pharmacophobia; Osmosis.org; Vocabulary.com Neophobia via WebSearch; term inferred] | badged: unverified
+dis-nephophobia: written [Healthline; Wiktionary; Primary Care Companion psychiatrist.com via WebSearch] | badged: unverified
+dis-nepiophilia: written [Wikipedia Chronophilia; Wikipedia Pedophilia; PubMed Male Chronophilias via WebSearch] | badged: none (confirmed)
+dis-neurasthenia: written [Wikipedia; PMC9472951; Encyclopedia.com via WebSearch] | badged: none (confirmed)
+dis-neurasthenic-neurosis: written [Wikipedia Neurasthenia; Wikipedia Neurosis; SciELO scielo.br via WebSearch] | badged: unverified

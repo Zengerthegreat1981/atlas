@@ -1,0 +1,60 @@
+thk-jan-dolezal: unverified, no individual confirmed, two searches.
+thk-jan-fleming: confirmed, mindfulness acceptance group therapy social anxiety.
+thk-jan-purkinje: confirmed, Purkinje cells, cardiac fibers.
+thk-jan-roubal: confirmed, Gestalt therapy relational depression framework.
+thk-jane-addams: confirmed, Hull House founder, social work.
+thk-jane-e-fisher: confirmed, evidence-based psychotherapy guide editor.
+thk-jane-griffiths: confirmed, real spelling Griffith, Adlerian lexicon author.
+thk-jane-loevinger: confirmed, ego development stages theory.
+thk-jane-peller: confirmed, solution-focused brief therapy with Walter.
+thk-jane-wheelwright: confirmed, Jungian analyst, animus theory women.
+LIST T0693 PROGRESS (10/50 processed through thk-jane-wheelwright). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-janet-hyde: confirmed, gender similarities hypothesis.
+thk-janet-kestenberg-amighi: confirmed, Kestenberg Movement Profile analyst.
+thk-janet-moursund: confirmed, integrative psychotherapy, statistics textbook.
+thk-janet-surrey: confirmed, relational-cultural theory co-founder.
+thk-janet-taylor-spence: confirmed, gender measurement, dual APA APS president.
+LIST T0693 PROGRESS (15/50 processed through thk-janet-taylor-spence). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-janet-treasure: confirmed, eating disorders researcher KCL.
+thk-janice-kiecolt-glaser: confirmed, psychoneuroimmunology stress inflammation.
+thk-janice-morse: confirmed, qualitative health research saturation.
+thk-janie-rhyne: confirmed, Gestalt art therapy pioneer.
+thk-janine-chasseguet-smirgel: confirmed, ego ideal, perversion theory.
+LIST T0693 PROGRESS (20/50 processed through thk-janine-chasseguet-smirgel). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-janis-fook: confirmed, real name Jan Fook, critical reflection social work.
+thk-janusz-reykowski: confirmed, Polish Academy psychology founder.
+thk-jason-stanley: confirmed, propaganda philosopher, epistemology.
+thk-jay-adams: confirmed, nouthetic counseling founder, contested.
+thk-jay-colker: confirmed, Adlerian psychologist organizational development.
+LIST T0693 PROGRESS (25/50 processed through thk-jay-colker). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-jay-l-lebow: confirmed, integrative couple family therapy.
+thk-jay-mcclelland: confirmed, connectionism parallel distributed processing.
+thk-jay-schulkin: confirmed, allostasis theory neuroscience.
+thk-jay-weiss: confirmed, learned helplessness stress ulcer model.
+thk-jean-baptiste-pussin: confirmed, Bicetre asylum moral treatment pioneer.
+LIST T0693 PROGRESS (30/50 processed through thk-jean-baptiste-pussin). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-jean-bertrand-pontalis: confirmed, Language of Psychoanalysis co-author.
+thk-jean-c-yi: unverified, no individual confirmed, two searches.
+thk-jean-clavreul: confirmed, Lacanian analyst, EFP founder.
+thk-jean-decety: confirmed, empathy cognitive neuroscience Chicago.
+thk-jean-etienne-esquirol: confirmed, monomania, Pinel successor.
+LIST T0693 PROGRESS (35/50 processed through thk-jean-etienne-esquirol). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-jean-guillaumin: confirmed, French psychoanalyst, death drive theory.
+thk-jean-hyppolite: confirmed, Hegel translator, Lacan influence.
+thk-jean-kilbourne: confirmed, Killing Us Softly media literacy.
+thk-jean-knox: confirmed, Jungian attachment theory integration.
+thk-jean-lhermitte: confirmed, French neurologist, Lhermitte's sign.
+LIST T0693 PROGRESS (40/50 processed through thk-jean-lhermitte). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-jean-m-twenge: confirmed, generational research, iGen, contested.
+thk-jean-marc-gaspard-itard: confirmed, Victor of Aveyron educator.
+thk-jean-marie-robine: confirmed, French Gestalt institute founder.
+thk-jean-michel-petot: confirmed, Melanie Klein scholar, two volumes.
+thk-jean-pierre-klotz: unverified, thin sourcing, one publication.
+LIST T0693 PROGRESS (45/50 processed through thk-jean-pierre-klotz). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-jeanne-ellis-ormrod: confirmed, educational psychology textbook author.
+thk-jeanne-lampl-de-groot: confirmed, Freud student, Dutch institute founder.
+thk-jeanne-marecek: confirmed, feminist psychology, Swarthmore.
+thk-jeanne-miranda: confirmed, depression care underserved populations.
+thk-jeanne-watson: confirmed, Emotion-Focused Therapy researcher.
+thk-jean-baptiste-pussin: confirmed, Bicetre moral treatment pioneer (file gap caught and fixed at verification).
+LIST T0693 COMPLETE (50/50): thk-jan-dolezal through thk-jeanne-watson.

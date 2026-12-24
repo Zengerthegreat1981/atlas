@@ -1,0 +1,50 @@
+ins-children-of-alcoholics-screening-test: written [WebSearch summary] | Jones CAST 30-item confirmed via search | badged: unverified
+ins-children-s-adaptive-behavior-scale: written [WebSearch only] | no exact match confirmed; adaptive behavior assessment models described | badged: unverified
+ins-children-s-attention-and-adjustment-survey: written [WebSearch summary] | Lambert/Hartsough/Sandoval 1990 CAAS confirmed via search | badged: unverified
+ins-children-s-auditory-verbal-learning-test: written [WebSearch summary] | Talley CAVLT/CAVLT-2 confirmed via search | badged: unverified
+ins-children-s-automatic-thoughts-scale: written [WebSearch summary] | Schniering/Rapee 40-item CATS confirmed via search | badged: unverified
+ins-children-s-behavior-questionnaire: written [WebSearch summary] | Rothbart 195-item CBQ confirmed via search | badged: unverified
+ins-children-s-depression-rating-scale: written [WebSearch summary] | Poznanski/Mokros 17-item CDRS-R confirmed via search | badged: unverified
+ins-children-s-eating-attitudes-test: written [WebSearch summary] | Maloney et al. 26-item ChEAT confirmed via search | badged: unverified
+ins-children-s-embedded-figures-test: written [WebSearch summary] | Witkin et al. 1971 CEFT confirmed via search | badged: unverified
+ins-children-s-hope-scale: written [WebSearch summary] | Snyder et al. 1997 6-item CHS confirmed via search | badged: unverified
+ins-children-s-impact-of-traumatic-events-scale-revised: written [WebSearch summary] | Wolfe et al. 1991/Chaffin-Shultz 2001 78-item CITES-R confirmed via search | badged: unverified
+ins-children-s-interview-for-psychiatric-syndromes: written [WebSearch summary] | Rooney/Fristad/Weller/Weller 1999 ChIPS confirmed via search | badged: unverified
+ins-children-s-motivation-analysis-test: written [WebSearch summary] | Cattell motivation-theory-based CMAT confirmed via search | badged: unverified
+ins-children-s-personality-questionnaire: written [WebSearch summary] | Porter/Cattell 14-scale CPQ confirmed via search | badged: unverified
+ins-children-s-posttraumatic-stress-reaction-index: written [WebSearch summary] | Frederick 1985/Pynoos et al. 1987 CPTS-RI confirmed via search | badged: unverified
+ins-children-s-ptsd-inventory: written [WebSearch summary] | Saigh 1987/2000 DSM-based CPTSD-I confirmed via search | badged: unverified
+ins-children-s-sleep-habits-questionnaire: written [WebSearch summary] | Owens/Spirito/McGuinn 2000 45-item CSHQ confirmed via search | badged: unverified
+ins-children-s-yale-brown-obsessive-compulsive-scale: written [WebSearch summary] | Scahill et al. 1997 10-item CY-BOCS confirmed via search | badged: unverified
+ins-childrens-acculturation-scale: written [WebSearch summary] | Franco 1983 10-item CAS confirmed via search | badged: unverified
+ins-childrens-affective-rating-scale: written [WebSearch only] | no exact match confirmed; related pediatric mood rating instruments described | badged: unverified
+ins-childrens-aggression-scale: written [WebSearch summary] | Halperin/McKay CAS parent/teacher version confirmed via search | badged: unverified
+ins-childrens-apperception-test-cat: written [WebSearch summary] | Bellak 1949 10-card CAT confirmed via search | badged: unverified
+ins-childrens-attributional-style-questionnaire: written [WebSearch summary] | Seligman 48-item CASQ confirmed via search | badged: unverified
+ins-childrens-depression-inventory: written [WebSearch summary] | Kovacs 27-item CDI confirmed via search | badged: unverified
+ins-childrens-depression-rating-scale-revised: written [WebSearch summary] | Poznanski/Mokros 1996 17-item CDRS-R confirmed via search; cross-linked to ins-children-s-depression-rating-scale | badged: unverified
+ins-childrens-emotion-management-scales: written [WebSearch summary] | Zeman et al. CAMS/CWMS/CSMS family confirmed via search | badged: unverified
+ins-childrens-global-assessment-scale: written [WebSearch summary] | Shaffer et al. 1983 1-100 CGAS confirmed via search | badged: unverified
+ins-childrens-impact-of-traumatic-events-scale: written [WebSearch summary] | Wolfe et al. 1991 original pre-revision version confirmed via search; cross-linked to revised version | badged: unverified
+ins-childrens-inventory-of-anger: written [WebSearch summary] | Nelson/Finch 2000 39-item ChIA confirmed via search | badged: unverified
+ins-childrens-machiavellianism-scale: written [WebSearch summary] | Kiddie Mach 20-item scale confirmed via search | badged: unverified
+ins-childrens-manifest-anxiety-scale: written [WebSearch summary] | Castaneda et al. 1956 CMAS/RCMAS confirmed via search | badged: unverified
+ins-childrens-negative-cognitive-error-questionnaire: written [WebSearch summary] | Leitenberg et al. 1986 CNCEQ confirmed via search | badged: unverified
+ins-childrens-organizational-skills-scale: written [WebSearch summary] | Abikoff/Gallagher 2009 COSS confirmed via search | badged: unverified
+ins-childrens-phobias-test: written [WebSearch only] | no exact match confirmed; FSSC-R fear-assessment tradition described | badged: unverified
+ins-childrens-posttraumatic-stress-disorder-inventory: written [WebSearch summary] | Saigh CPTSD-I/related confirmed via search; cross-linked to ins-children-s-ptsd-inventory | badged: unverified
+ins-childrens-psychiatric-rating-scale: written [WebSearch summary] | 63-item CPRS/BPRS-C lineage confirmed via search | badged: unverified
+ins-childrens-psychological-adjustment-scale: written [WebSearch only] | no exact match confirmed; Arabic-language source context described | badged: unverified
+ins-chimeric-figures-test: written [WebSearch summary] | Levy/Trevarthen/Sperry 1972 confirmed via search | badged: unverified
+ins-chinese-internet-addiction-inventory: written [WebSearch summary] | Huang et al. 2007 31-item CIAI confirmed via search | badged: unverified
+ins-chinese-personality-assessment-inventory: written [WebSearch summary] | Cheung et al. CPAI four-factor structure confirmed via search | badged: unverified
+ins-chinese-value-survey: written [WebSearch summary] | Chinese Culture Connection 1987 CVS four-factor structure confirmed via search | badged: unverified
+ins-chitling-test: written [WebSearch summary] | Dove 1966/1967 Chitling Test confirmed well via search | badged: unverified
+ins-choice-of-outcome-in-cbt-for-psychoses: written [WebSearch summary] | Greenwood et al. 2010 CHOICE confirmed via search | badged: unverified
+ins-cholecystokinin-challenge: written [WebSearch summary] | CCK-4 panic challenge paradigm confirmed well via search | badged: unverified
+ins-christian-values-rating-scale: written [WebSearch summary] | Free 2015 CBT and Christianity book appendix confirmed via search | badged: unverified
+ins-chronic-pain-coping-inventory: written [WebSearch summary] | Jensen et al. CPCI eight-subscale structure confirmed via search | badged: unverified
+ins-circumscribed-fear-measure: written [WebSearch summary] | CFM-MF 26-item structure confirmed via clinical trial registry | badged: unverified
+ins-claeson-dahl-verbal-learning-test: written [WebSearch summary] | Swedish CDT confirmed via search, compared to RAVLT | badged: unverified
+ins-claridge-magical-ideation: written [WebSearch summary] | no exact Claridge-specific scale confirmed; broader schizotypy model described; cross-linked to ins-claridge-paranoid-ideation | badged: unverified
+ins-claridge-paranoid-ideation: written [WebSearch summary] | no exact Claridge-specific scale confirmed; broader schizotypy model described; cross-linked to ins-claridge-magical-ideation | badged: unverified

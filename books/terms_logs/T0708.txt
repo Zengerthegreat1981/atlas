@@ -1,0 +1,62 @@
+LIST T0708 CLAIMED, starting processing (Thu Dec 24 04:34:58 EET 2026).
+thk-nadeen-kaufman: confirmed, K-ABC co-developer, Yale.
+thk-nancy-adler: confirmed, subjective social status scale, UCSF.
+thk-nancy-amendt-lyon: confirmed, Gestalt therapy creativity, Laura Perls archive.
+thk-nancy-bayley: confirmed, Bayley Scales of Infant Development.
+thk-nancy-betz: confirmed, career self-efficacy women, Ohio State.
+LIST T0708 PROGRESS (5/50 processed through thk-nancy-betz). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-nancy-boyd-franklin: confirmed, Multisystems Model, Black family therapy.
+thk-nancy-cantor: confirmed, social intelligence, Syracuse/Rutgers chancellor.
+thk-nancy-cartwright: confirmed, philosophy of science, causal capacities.
+thk-nancy-eisenberg: confirmed, empathy prosocial development, ASU.
+thk-nancy-felipe-russo: confirmed, psychology of women, abortion research.
+LIST T0708 PROGRESS (10/50 processed through thk-nancy-felipe-russo). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-nancy-kanwisher: confirmed, fusiform face area, MIT.
+thk-nancy-kline: confirmed, Thinking Environment, Time to Think.
+thk-nancy-knudsen: UNVERIFIED - only one 2006 EMDR/family systems conference presentation found; no fuller bio.
+thk-nancy-kocovski: confirmed, MAGT social anxiety, Laurier.
+thk-nancy-mcwilliams: confirmed, Psychoanalytic Diagnosis, personality structure.
+LIST T0708 PROGRESS (15/50 processed through thk-nancy-mcwilliams). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-naomi-eisenberger: confirmed, social pain neuroscience, UCLA.
+thk-naomi-feil: confirmed, validation therapy, dementia care.
+thk-naomi-golan: confirmed, crisis intervention three-phase model.
+thk-naomi-weisstein: confirmed, Psychology Constructs the Female, feminist psych founder.
+thk-narendra-keval: confirmed, Racist States of Mind, Tavistock.
+LIST T0708 PROGRESS (20/50 processed through thk-narendra-keval). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-narziss-ach: confirmed, determining tendency, Wurzburg School.
+thk-natalie-porter: confirmed, feminist multicultural supervision.
+thk-nathan-ackerman: confirmed, family therapy founder, Ackerman Institute.
+thk-nathan-consedine: confirmed, discrete emotions health psychology, Auckland.
+thk-nathan-fox: confirmed, behavioral inhibition longitudinal study, Maryland.
+LIST T0708 PROGRESS (25/50 processed through thk-nathan-fox). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-nathan-kogan: confirmed, cognitive styles, risky-shift effect.
+thk-nathaniel-branden: confirmed, self-esteem movement, Ayn Rand associate.
+thk-nathaniel-kleitman: confirmed, REM sleep discovery, Chicago.
+thk-nathaniel-raskin: confirmed, Carl Rogers collaborator, person-centered.
+thk-ned-block: confirmed, phenomenal/access consciousness, NYU.
+LIST T0708 PROGRESS (30/50 processed through thk-ned-block). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ned-cassem: confirmed, MGH consultation psychiatry, first US ethics committee.
+thk-ned-hallowell: confirmed, Driven to Distraction, ADHD psychiatrist.
+thk-ned-herrmann: confirmed, Whole Brain Model, HBDI.
+thk-ned-kalin: confirmed, primate anxiety neuroscience, Wisconsin.
+thk-neerja-chowdhary: confirmed, Sangath PREMIUM counselling manual.
+LIST T0708 PROGRESS (35/50 processed through thk-neerja-chowdhary). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-neil-altman: confirmed, Analyst in the Inner City, relational psychoanalysis race/class.
+thk-neil-fleming: confirmed, VARK learning styles model.
+thk-neil-malamuth: confirmed, Confluence Model sexual aggression, UCLA.
+thk-nelson-butters: confirmed, neuropsychology memory disorders.
+thk-nelson-cowan: confirmed, working memory capacity, Missouri.
+LIST T0708 PROGRESS (40/50 processed through thk-nelson-cowan). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-nemesius: confirmed, On the Nature of Man, soul-body philosophy.
+thk-neville-symington: confirmed, narcissism theory, Tavistock/Sydney.
+thk-newton-morton: confirmed, genetic epidemiology founder.
+thk-nicholas-cummings: confirmed, brief therapy, Kaiser Permanente, APA president 1979.
+thk-nicholas-ladany: confirmed, Critical Events Model of supervision (edge: thk-myrna-friedlander).
+LIST T0708 PROGRESS (45/50 processed through thk-nicholas-ladany). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-nicholas-tarrier: confirmed, CBT for schizophrenia/PTSD, Manchester.
+thk-nick-chater: confirmed, The Mind Is Flat, Warwick.
+thk-nico-frijda: confirmed, emotion theory/action tendency, Amsterdam.
+thk-nicola-petrocchi: confirmed, Compassion Focused Therapy Italy.
+thk-nicolas-abraham: confirmed, crypt/phantom theory with Maria Torok.
+LIST T0708 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

@@ -1,0 +1,50 @@
+ins-claridge-perceptual-aberration: written [WebSearch - attribution discrepancy Claridge vs Chapman] | badged: unverified
+ins-clarkbeck-obsessive-compulsive-inventory: written [WebSearch summary] | Clark-Beck CBOCI confirmed well via search | badged: confirmed
+ins-class-play: written [WebSearch summary] | Masten RCP confirmed well via search | badged: confirmed
+ins-classification-of-violence-risk: written [WebSearch summary] | Monahan COVR confirmed, notable validity limitations noted | badged: confirmed
+ins-classmaps: written [WebSearch summary] | Doll ClassMaps confirmed well via search | badged: confirmed
+ins-classroom-environment-scale: written [WebSearch summary] | Moos CES confirmed via cross-cultural adaptations | badged: confirmed
+ins-classroom-interaction-questionnaire-for-students-with-learning-disabilities: written [WebSearch - no exact match, closest Qatar study] | badged: unverified
+ins-client-attachment-to-therapist-scale: written [WebSearch summary] | Mallinckrodt CATS confirmed, pseudosecure limitation noted | badged: confirmed
+ins-client-emotional-arousal-scale: written [WebSearch summary] | Greenberg/Carryer CEAS confirmed via search | badged: confirmed
+ins-client-evaluation-of-counseling-inventory: written [WebSearch - no exact match, closest CEI] | badged: unverified
+ins-client-experiencing-scale: written [WebSearch summary] | Klein/Mathieu EXP confirmed via search | badged: confirmed
+ins-client-interaction-scale: written [WebSearch summary] | CIS confirmed via original 1990 study abstract | badged: confirmed
+ins-client-motivation-for-therapy-scale: written [WebSearch summary] | Pelletier CMOTS confirmed well via search | badged: confirmed
+ins-client-resistance-code: written [WebSearch - used in research but original source/coefficients not located] | badged: unverified
+ins-client-satisfaction-questionnaire: written [WebSearch summary] | Larsen Attkisson CSQ-8 confirmed well via search | badged: confirmed
+ins-client-satisfaction-with-counseling-inventory: written [WebSearch - no exact Arabic source located] | badged: unverified
+ins-client-vocal-quality-scale: written [WebSearch summary] | Rice/Kerr VQP coding system confirmed well via search | badged: confirmed
+ins-clients-assessment-of-strengths-interests-and-goals: written [WebSearch - CASIG found but no psychometric coefficients accessed] | badged: unverified
+ins-clinical-analysis-questionnaire: written [WebSearch summary] | Krug/Cattell CAQ confirmed well via search | badged: confirmed
+ins-clinical-anxiety-scale: written [WebSearch summary] | Snaith CAS confirmed well via search | badged: confirmed
+ins-clinical-assessment-interview-for-negative-symptoms: written [WebSearch summary] | Kring CAINS confirmed well via search | badged: confirmed
+ins-clinical-assessment-of-behavior: written [WebSearch summary] | Bracken CAB confirmed, mostly publisher data | badged: confirmed
+ins-clinical-assessment-of-the-level-of-personality-functioning-scale: written [WebSearch summary] | CALF 2016 pilot confirmed, weak reliability noted | badged: confirmed
+ins-clinical-assessment-scales-for-the-elderly: written [WebSearch summary] | Reynolds/Bigler CASE confirmed, mostly publisher data | badged: confirmed
+ins-clinical-characteristics-of-auditory-hallucinations: written [WebSearch - duplicate of CAHQ entry, cross-linked] | badged: unverified
+ins-clinical-dementia-rating: written [WebSearch summary] | Hughes/Morris CDR confirmed well via search | badged: confirmed
+ins-clinical-eating-disorder-rating-instrument: written [WebSearch summary] | Palmer CEDRI confirmed, validation study title confirmed | badged: confirmed
+ins-clinical-evaluation-of-language-fundamentals-4: written [WebSearch summary] | CELF-4 confirmed, independent validity critique noted | badged: confirmed
+ins-clinical-forensic-interview-schedule: written [WebSearch summary] | Gacono CFIS confirmed, publisher-sourced reliability noted | badged: confirmed
+ins-clinical-global-impression: written [WebSearch summary] | Guy CGI confirmed, validity/reliability limitations noted | badged: confirmed
+ins-clinical-global-impression-improvement-scale: written [WebSearch summary] | CGI-I confirmed, cross-linked to parent CGI | badged: confirmed
+ins-clinical-global-impression-schizophrenia-scale: written [WebSearch summary] | Haro CGI-SCH confirmed, cross-linked to parent CGI | badged: confirmed
+ins-clinical-global-impression-severity-scale: written [WebSearch summary] | CGI-S confirmed via CGI-SCH data, cross-linked | badged: confirmed
+ins-clinical-high-at-risk-mental-state: written [WebSearch summary] | CHARMS confirmed, preliminary predictive validity, no reliability data | badged: confirmed
+ins-clinical-impairment-assessment: written [WebSearch summary] | Bohn/Fairburn CIA confirmed well via search | badged: confirmed
+ins-clinical-institute-withdrawal-assessment-alcohol-revised: written [WebSearch summary] | Sullivan CIWA-Ar confirmed well via search | badged: confirmed
+ins-clinical-interview-adult-mental-disorders: written [WebSearch - no exact Arabic match, related interviews found] | badged: unverified
+ins-clinical-interview-for-separation-anxiety-symptoms: written [WebSearch - closest match SCI-SAS, no direct reliability data] | badged: unverified
+ins-clinical-monitoring-form: written [WebSearch - no direct confirmation of form in cited planner] | badged: unverified
+ins-clinical-opiate-withdrawal-scale: written [WebSearch summary] | Wesson/Ling COWS confirmed, original non-validation noted | badged: confirmed
+ins-clinical-outcomes-in-routine-evaluation: written [WebSearch summary] | CORE system confirmed, cross-linked to CORE-OM | badged: confirmed
+ins-clinical-outcomes-in-routine-evaluation-outcome-measure: written [WebSearch summary] | Evans/Barkham CORE-OM confirmed well via search | badged: confirmed
+ins-clinical-rating-of-adult-communication-scale: written [WebSearch - no exact match, related communication scales found] | badged: unverified
+ins-clinical-scales: written [WebSearch summary] | MMPI Clinical Scales confirmed, RC scales remediation noted | badged: confirmed
+ins-clinical-strategies-implementation-scale: written [WebSearch summary] | Falloon CSIS confirmed, specific coefficients not accessed | badged: confirmed
+ins-clinically-useful-depression-outcome-scale: written [WebSearch summary] | Zimmerman CUDOS confirmed well via search | badged: confirmed
+ins-clinician-administered-dissociative-states-scale-cadss: written [WebSearch summary] | Bremner CADSS confirmed, observer-item limitation noted | badged: confirmed
+ins-clinician-administered-ptsd-scale: written [WebSearch summary] | Blake/Weathers CAPS confirmed well via search | badged: confirmed
+ins-clinician-administered-ptsd-scale-for-children-and-adolescents: written [WebSearch summary] | Nader CAPS-CA confirmed, cross-linked to parent CAPS | badged: confirmed
+ins-clinician-administered-rating-scale-for-mania: written [WebSearch summary] | Altman CARS-M confirmed, in-use reliability gap noted | badged: confirmed

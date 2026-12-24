@@ -1,0 +1,50 @@
+ins-ambiguous-intentions-and-hostility-questionnaire: written [attempt failed: unreadable binary PDF UNC] | AIHQ origin, structure, reliability via WebSearch summary | badged: unverified
+ins-ambition-level-questionnaire-adults: written [WebSearch only] | no single instrument confirmed; related Arabic "level of aspiration" scales described | badged: unverified
+ins-ambivalence-toward-men-inventory: written [attempt failed: 404 Wikipedia] | AMI origin, structure, subscales via WebSearch summary | badged: unverified
+ins-ambivalent-sexism-inventory: written [https://en.wikipedia.org/wiki/Ambivalent_sexism] | ASI origin, structure, reliability confirmed via WebFetch; cross-linked with AMI | badged: unverified
+ins-amdp-system: written [https://pmc.ncbi.nlm.nih.gov/articles/PMC5383714/] | origin, structure, 9 syndrome scales, reliability/validity confirmed via WebFetch | badged: unverified
+ins-american-indian-depression-scale: written [WebSearch only] | no specific instrument found; Manson/Shore/Bloom 1985 context described | badged: unverified
+ins-ames-demonstrations: written [https://en.wikipedia.org/wiki/Ames_room] | Ames room origin, mechanism, use confirmed via WebFetch | badged: unverified
+ins-amoralism-scale: written [WebSearch only] | no specific scale found; related Machiavellian Amorality subscale described | badged: unverified
+ins-amphetamine-challenge: written [WebSearch summary] | paradigm, mechanism, schizophrenia findings confirmed via search | badged: unverified
+ins-amritsar-depression-inventory: written [WebSearch summary] | ADI use in 1983 Punjab survey and 2000 cross-cultural study confirmed via search | badged: unverified
+ins-amsterdam-short-term-memory-test: written [WebSearch summary] | ASTM origin, validation, cutoff, litigation use confirmed via search | badged: unverified
+ins-analogies-test: written [WebSearch summary] | general concept described; MAT used as representative example confirmed via search | badged: unverified
+ins-anderson-likability-q-sample: written [WebSearch summary] | Anderson 1968 origin, structure confirmed via search | badged: unverified
+ins-anger-disorder-scale: written [WebSearch summary] | ADS authors, structure, 18 subscales, reliability confirmed via search | badged: unverified
+ins-anger-irritability-and-assault-questionnaire: written [WebSearch only] | specific instrument not found; Coccaro-related research context described | badged: unverified
+ins-anger-map: written [WebSearch summary] | likely ACT worksheet from Eifert/McKay/Forsyth book; exact content not confirmed | badged: unverified
+ins-anger-out-scale: written [WebSearch summary] | Spielberger AX/STAXI-2 origin, structure, reliability confirmed via search | badged: unverified
+ins-anger-response-inventory: written [WebSearch summary] | Tangney/Wagner/Gramzow 1996 origin, structure confirmed via search | badged: unverified
+ins-anger-scale: written [WebSearch summary] | MMPI-2 ANG scale structure, reliability confirmed via search | badged: unverified
+ins-anger-scale-for-adolescents: written [WebSearch only] | no specific instrument found; related AARS, Arabic DAR-5, Ar-BITe described | badged: unverified
+ins-angry-hostility: written [https://en.wikipedia.org/wiki/Revised_NEO_Personality_Inventory] | NEO PI-R facet placement, reliability range confirmed via WebFetch | badged: unverified
+ins-anger-self-monitoring-diary: written [WebSearch summary] | general CBT self-monitoring tool structure confirmed via search | badged: unverified
+ins-anger-self-report-questionnaire: written [WebSearch summary] | ASR origin, 1994 revision, subscales confirmed via search | badged: unverified
+ins-angry-distress-scale: written [WebSearch only; attempt failed: SSL error on Guilford PDF] | no specific scale confirmed; AAP system general context described | badged: unverified
+ins-angry-thoughts-questionnaire: written [WebSearch summary] | no specific instrument confirmed; related Angry Cognitions Scale and ADS context described | badged: unverified
+ins-animal-naming-task: written [https://en.wikipedia.org/wiki/Verbal_fluency_test] | semantic fluency structure, dementia use confirmed via WebFetch | badged: unverified
+ins-annett-handedness-questionnaire: written [WebSearch summary] | Annett 1970 origin, structure confirmed via search | badged: unverified
+ins-ansell-casey-life-skills-assessment: written [WebSearch summary] | ACLSA domains, structure, current name confirmed via search | badged: unverified
+ins-antecedent-and-coping-interview: written [WebSearch only] | no specific instrument found; behavioral interview/CACI context described | badged: unverified
+ins-anti-femininity-in-men-scale: written [WebSearch summary] | no standalone scale found; Brannon Masculinity Scale/MRNI context described | badged: unverified
+ins-antidepressant-treatment-history-form: written [WebSearch summary] | ATHF Sackeim origin, revisions (SF, SF2) confirmed via search | badged: unverified
+ins-antidepressant-treatment-response-questionnaire: written [WebSearch summary] | ATRQ MGH origin, scoring confirmed via search | badged: unverified
+ins-anticipatory-event-processing-questionnaire: written [WebSearch summary] | AnEP construct, 2016 study confirmed via search; cross-linked with ASBQ | badged: unverified
+ins-anticipatory-social-behaviors-questionnaire: written [WebSearch summary] | ASBQ Hinrichsen/Clark 2003 origin confirmed via search; cross-linked with AnEP | badged: unverified
+ins-antipsychotic-and-sexual-functioning-questionnaire-245: written [WebSearch summary] | ASFQ de Boer 2013 origin, structure, validity confirmed via search | badged: unverified
+ins-antisocial-practices-scale: written [WebSearch summary] | ASP scale origin, subscales, Pd correlation confirmed via search | badged: unverified
+ins-antisocial-process-screening-device-apsd: written [WebSearch summary] | APSD Frick/Hare 2001 structure, ICU derivation confirmed via search | badged: unverified
+ins-antonym-test: written [WebSearch summary] | general concept described via search | badged: unverified
+ins-anxiety-and-related-disorders-interview-schedule-for-dsm-5-child-and-parent-version: written [WebSearch summary] | ADIS-5-C/P authors, structure, ASA addendum confirmed via search | badged: unverified
+ins-anxiety-control-questionnaire: written [WebSearch summary] | ACQ Rapee/Craske/Brown/Barlow 1996 origin, structure, validity confirmed via search | badged: unverified
+ins-anxiety-disorder-interview-schedule-for-dsm-5-adis-5: written [WebSearch summary] | ADIS-5 history, CSR structure confirmed via search; cross-linked with ADIS family | badged: unverified
+ins-anxiety-disorders-interview-schedule: written [WebSearch summary] | Silverman origin, DSM editions history confirmed via search; cross-linked with ADIS family | badged: unverified
+ins-anxiety-disorders-interview-schedule-children: written [WebSearch summary] | children's adaptation, parent/child structure confirmed via search; cross-linked with ADIS family | badged: unverified
+ins-anxiety-dimensional-observation-scale: written [WebSearch summary] | Anx-DOS Mian/Carter/Pine 2015 origin, validity confirmed via search | badged: unverified
+ins-anxiety-sensitivity-index: written [https://en.wikipedia.org/wiki/Anxiety_sensitivity] | ASI Reiss 1984/1986 origin, ASI-3 revision confirmed via WebFetch | badged: unverified
+ins-anxiety-status-inventory: written [WebSearch summary] | Zung 1971 ASI origin, structure, scoring, reliability confirmed via search | badged: unverified
+ins-anxiety-rating-for-children-revised: written [WebSearch summary] | likely PARS-R; structure, reliability, thresholds confirmed via search | badged: unverified
+ins-anxiety-introversion-aggression-scale: written [WebSearch only] | no combined instrument found; related Qatar 2025 study context described | badged: unverified
+ins-anxiety-disorders-interview-schedule-for-dsm-iv-child-and-parent-versions: written [WebSearch summary] | DSM-IV edition of ADIS children's version confirmed via search; cross-linked with ADIS family | badged: unverified
+ins-anxiety-disorders-interview-schedule-for-dsm-iv-social-phobia-clinicians-severity-scale: written [WebSearch summary] | CSR 0-8 scale, reliability kappa .64 confirmed via search; cross-linked with ADIS | badged: unverified

@@ -1,0 +1,50 @@
+ins-guilty-knowledge-test: written [OJP investigation GKT polygraph; Open University of Israel Ben-Shakhar legal admissibility; OJP history accuracy GKT peak tension via WebSearch] | badged: none (confirmed)
+ins-guttman-scale: written [Wikipedia Guttman scale; SAGE Methods Guttman scaling encyclopedia; SAGE Knowledge Guttman scaling research design via WebSearch] | badged: unverified
+ins-guttman-scaling: written [SAGE Knowledge Guttman scaling research design 2e; Wikipedia Guttman scale; SAGE Methods Guttman scaling encyclopedia via WebSearch] | badged: unverified
+ins-hachinski-ischemic-score: written [PubMed 2521061 construct validity; University of Nottingham Dening Berrios 1992 reevaluation; Zendy doi 10.1002/gps.930070808 Pantoni Inzitari 1993 via WebSearch] | badged: none (confirmed)
+ins-hall-occupational-orientation-inventory: written [SAGE Knowledge HOOI; iResearchNet HOOI career assessment; UNL Buros Marketplace HOOI via WebSearch] | badged: unverified
+ins-hall-van-de-castle-system: written [UCSC Dream Research Library Domhoff; NDSU Garcia thesis; International Journal of Dream Research convergent validity via WebSearch] | badged: unverified
+ins-halstead-category-test: written [Informa Healthcare doi 10.1080/13854049708407042 Choca 1997; University of Victoria dspace validity; University of Melbourne what does category test measure via WebSearch] | badged: none (confirmed)
+ins-halstead-reitan-battery: written [Wikipedia Halstead-Reitan Battery; Springer doi 10.1007/978-1-4757-9820-3_4; University of Manitoba Stambrook thesis via WebSearch] | badged: none (confirmed)
+ins-halstead-reitan-neuropsychological-test-battery: written [Wikipedia Halstead-Reitan Battery; Springer doi 10.1007/978-1-4757-9820-3_4; University of Manitoba Stambrook thesis via WebSearch] | badged: none (confirmed)
+ins-halstead-tactual-performance-test: written [Eastern Illinois University thekeep TPT veteran thesis; Oxford Academic ACN TPT contribution review; Springer doi 10.1007/978-3-319-56782-2_215-2 via WebSearch] | badged: none (confirmed)
+ins-hamburg-obsessive-compulsive-inventory: written [Heidelberg University archiv.ub.uni-heidelberg.de HZI-K; PubMed 12501574 OCI-R short version; PsyTests psytests.org HOCI via WebSearch] | badged: unverified
+ins-hamburg-pain-adjective-list: written [PubMed 15983473 McGill Pain Questionnaire; PubMed 1235985 McGill major properties; scilit children pain language via WebSearch] | badged: unverified
+ins-hamilton-anxiety-scale: written [PubMed 2963053 Maier 1988; Wikipedia HAM-A; PubMed 8169180 adolescent reliability validity via WebSearch] | badged: none (confirmed)
+ins-hamilton-rating-scale-for-depression: written [AJP doi 10.1176/appi.ajp.161.12.2163 Bagby 2004; University of Pennsylvania HAM-D; PubMed 28490031 HAM-D6 systematic review via WebSearch] | badged: none (confirmed)
+ins-hampstead-diagnostic-profile: written [UCL Discovery Schneider 1999 thesis; CAPMH doi 10.1186/1753-2000-8-14; UCL Discovery Fonagy Target Child Attachment Interview via WebSearch] | badged: unverified
+ins-hampstead-psychoanalytic-index: written [UCL Discovery Schneider 1999; PEP-Web Sandler 1962 bibliographic reference; UCL Discovery Zimmerman PIRAT via WebSearch] | badged: unverified
+ins-hand-clasp-test: written [PMC7055641 lateral postures; Informa Healthcare doi 10.1080/1357650X.2010.551126; University of Vienna method-psy via WebSearch] | badged: unverified
+ins-hand-test: written [Academia.edu split half reliability modified hand test; Arab Psychology Database Hand Test; UNL Buros Marketplace Hand Test Revised via WebSearch] | badged: unverified
+ins-hand-tool-dexterity-test: written [UNL Buros Marketplace Hand-Tool Dexterity Test; PubMed 19217254 dexterity assessments review; University of Bedfordshire hand tool dexterity test via WebSearch] | badged: unverified
+ins-handwriting-scale: written [SAGE Journals doi 10.2466/PR0.105.F.1255-1268 Tett Palmer 1997; Wikipedia Graphology; MDPI doi 10.3390/forensicsci10010027 via WebSearch] | badged: unverified
+ins-hanna-childrens-personality-test: written [SAGE Knowledge personality tests encyclopedia; Psychology Today child personality traits; DOAJ PPTQ-C 2016 via WebSearch] | badged: unverified
+ins-hansburg-separation-anxiety-test: written [BSL Spanish SAAS validation Hansburg 1972 citation; NCBI PMC4114485 CSAS; NovoPsych ASA review via WebSearch] | badged: unverified
+ins-hanson-sex-attitudes-questionnaire: written [ISPA repository Portuguese validation study; SearchWorks reference; UCSD EMERGE sexual attitudes context via WebSearch] | badged: unverified
+ins-happiness-wheel: written [NCBI PMC9405143 happiness tool validation; PMC3637073 Pemberton Happiness Index; SlideShare Oxford Happiness Questionnaire via WebSearch] | badged: unverified
+ins-hare-psychopathy-checklist-youth-version: written [PubMed 11911052 PCL:YV probation reliability validity; Springer doi 10.1007/s12144-022-03208-6 Spanish validation; PMC4038162 incarcerated girls study via WebSearch] | badged: none (confirmed)
+ins-hare-self-esteem-scale: written [Arab Psychology Database HSS; Psychology Roots Hare Area-Specific; scilit Shoemaker 1980 construct validity via WebSearch] | badged: unverified
+ins-hare-self-report-psychopathy-scale: written [Springer doi 10.1007/978-3-319-28099-8_83-1; KU Leuven Lirias Gordts Belgian study; Redalyc Sanchez-Bojorquez 2022 via WebSearch] | badged: none (confirmed)
+ins-harkavy-asnis-suicide-scale: written [PMC4584212 HASS youth risk utility; ResearchGate Harkavy Friedman Asnis 1989; UCLA Semel Institute HASS youth monitoring via WebSearch] | badged: none (confirmed)
+ins-harmon-s-diaphragm-test: written [National Academies Press Polygraph Lie Detection 2003; Wikipedia Polygraph; OJP NCJRS 1975 respiration report via WebSearch] | badged: unverified
+ins-harris-lingoes-subscales: written [CORE Winkleman 2010 dissertation; McMaster Experts Miller Streiner 1985; University of Minnesota MMPI report via WebSearch] | badged: none (confirmed)
+ins-hart-sentence-completion-test-for-children: written [Wikipedia Sentence Completion Test; PMC6592192 PRISMA review; CORE sentence completion tests via WebSearch] | badged: unverified
+ins-harter-self-perception-profile: written [Education Endowment Foundation measures database; University of Barcelona Spanish SPPC validation; DOAJ Psiholoska Obzorja Slovene validation via WebSearch] | badged: none (confirmed)
+ins-harvard-alumni-activity-survey: written [PMC2231851 Washburn 1991 Boston reliability; Springer doi 10.1007/s11524-007-9212-4 Rundle NYC validity; DOAJ Zhongguo Quanke Yixue Chinese adaptation via WebSearch] | badged: none (confirmed)
+ins-harvard-group-scale-of-hypnotic-susceptibility: written [PMC11323305 HGSHS-5:G; Frontiers doi 10.3389/fpsyg.2024.1422920 Zech 2024; Wikipedia Hypnotic Susceptibility via WebSearch] | badged: unverified
+ins-harvard-third-psychosociological-dictionary: written [ProQuest methodological note content analysis reliability; SAGE Knowledge content analysis; Wikipedia content analysis via WebSearch] | badged: unverified
+ins-harvard-trauma-questionnaire: written [University of Ottawa Repository HTQ reliability validity generalization; PubMed 24549491 Iraqi refugees; Region H Research Rasch-based validity study via WebSearch] | badged: none (confirmed)
+ins-hasegawa-dementia-scale: written [EASAP Imai Hasegawa 1994; PMC8251873 shortened HDS-R; BVS Salud K-HDS reliability validity via WebSearch] | badged: none (confirmed)
+ins-hassles-and-uplifts-scale: written [ISCTE-IUL Junca-Silva SDHUW; PubMed 7288876 Kanner 1981 comparison; Michigan State University regarding life events dissertation via WebSearch] | badged: unverified
+ins-haven-yale-multidimensional-pain-inventory: written [VA.gov WHYMPI; Shirley Ryan AbilityLab WHYMPI; DOAJ Persian WHYMPI validation via WebSearch] | badged: none (confirmed)
+ins-hayling-test: written [Cambridge Core Swedish Hayling Test validation; Wikipedia Hayling Brixton Tests; University of Rome La Sapienza Italian normative data via WebSearch] | badged: none (confirmed)
+ins-hazan-and-shaver-three-category-measure: written [University of Illinois Fraley Lab revised Hazan Shaver measure; UCSB Collins Lab Collins Read 1990; University of Illinois Fraley Lab self-report measures via WebSearch] | badged: unverified
+ins-headlines-test: written [PMC4860419 Yeung Apperly Devine 2024 ToM review; University of Turin IRIS Thomas validation; PMC3820595 Faux Pas test via WebSearch] | badged: unverified
+ins-headss-assessment: written [PubMed 22826567 HEADS-ED; University of Washington HEADSS assessment tool; headspace Australia psychosocial assessment interview via WebSearch] | badged: unverified
+ins-health-activities-questionnaire: written [NCBI PMC4029794 MDHAQ China; NCBI PMC6766162 CHAMPS COPD; NCBI PMC3079697 AQuAA PASE cancer via WebSearch] | badged: unverified
+ins-health-and-behavior-questionnaire: written [PMC11664886 HBQ development study; PMC2846098 HBQ DISC-IV validation; ProQuest MacArthur HBQ research record via WebSearch] | badged: none (confirmed)
+ins-health-anxiety-interview: written [PubMed 12171378 HAI related measures; PMC4672371 H-YBOCS-M validation; Cambridge Core hypochondriasis measures via WebSearch] | badged: unverified
+ins-health-anxiety-inventory: written [PMC7088052 SHAI meta-analysis; PubMed 12171378 original SHAI/HAI validation; University of Amsterdam DARE Dutch SHAI via WebSearch] | badged: none (confirmed)
+ins-health-care-climate-questionnaire: written [NCBI PMC10855044 Korean HCCQ cancer survivors; DOAJ Health Psychology Open 2017 brief 6-item HCCQ; Arab Psychology Database HCCQ via WebSearch] | badged: none (confirmed)
+ins-health-concerns-scale: written [Indiana University alcohol.iu.edu HCQ reliability; Indiana University ScholarWorks Engs 1997; DOAJ Iranian Journal Psychiatry 2013 Persian AHCI via WebSearch] | badged: unverified
+ins-health-dynamics-inventory: written [Marquette University ePublications Saunders Wojcik 2004; MHS Assessments HDI; Everybodywiki HDI via WebSearch] | badged: unverified

@@ -1,0 +1,62 @@
+LIST T0717 CLAIMED. Starting processing (0/50). Self-advanced from completed T0716 per coordinator instruction.
+thk-rudi-dallos: confirmed, Attachment Narrative Therapy.
+thk-rudolf-groner: confirmed, eye-movement research, JEMR founder.
+thk-rudolf-laban: confirmed, Labanotation, Laban Movement Analysis.
+thk-rudolf-meringer: confirmed, speech-error research pioneer.
+thk-rudolf-pintner: confirmed, intelligence testing for deaf populations.
+LIST T0717 PROGRESS (5/50 processed through thk-rudolf-pintner). Continuing per coordinator instruction.
+thk-rudolf-virchow: confirmed, cellular pathology founder.
+thk-rufus-may: confirmed, emancipatory hearing voices approach.
+thk-russell-barton: confirmed, Institutional Neurosis.
+thk-russell-fazio: confirmed, MODE model, attitude accessibility.
+thk-russell-gardner: unverified, evolutionary psychiatry, sociophysiology.
+LIST T0717 PROGRESS (10/50 processed through thk-russell-gardner). Continuing per coordinator instruction.
+thk-russell-grieger: confirmed, REBT co-editor with Ellis.
+thk-russell-meares: confirmed, Conversational Model, BPD.
+thk-russell-noyes: confirmed, hypochondriasis researcher, Iowa.
+thk-ruth-baer: confirmed, Five Facet Mindfulness Questionnaire.
+thk-ruth-borker: unverified, cultural approach to male-female miscommunication.
+LIST T0717 PROGRESS (15/50 processed through thk-ruth-borker). Continuing per coordinator instruction.
+thk-ruth-cohn: confirmed, Theme-Centered Interaction creator.
+thk-ruth-fassinger: confirmed, gay/lesbian identity development model.
+thk-ruth-howard: confirmed, early African American psychology PhD.
+thk-ruth-lanius: confirmed, dissociative PTSD subtype neuroscience.
+thk-ruth-mack-brunswick: confirmed, Wolf Man's second analyst; gap on opiate dependency.
+LIST T0717 PROGRESS (20/50 processed through thk-ruth-mack-brunswick). Continuing per coordinator instruction.
+thk-ruth-mcclendon: unverified, AGPA director, Ericksonian affiliation.
+thk-ruth-millikan: confirmed, teleosemantics philosopher.
+thk-ruth-smalley: confirmed, functional school social work.
+thk-ryan-niemiec: confirmed, Mindfulness-Based Strengths Practice.
+thk-s-h-foulkes: confirmed, group analysis founder.
+LIST T0717 PROGRESS (25/50 processed through thk-s-h-foulkes). Continuing per coordinator instruction.
+thk-s-i-hayakawa: confirmed, general semantics popularizer, US Senator.
+thk-s-r-slavson: confirmed, AGPA founder, children's group psychotherapy.
+thk-s-wegscheider-cruse: unverified, family roles model of addiction.
+thk-s-weir-mitchell: confirmed, rest cure; gap on serious ethical controversy.
+thk-safaa-al-aasar: unverified, Arabic psychological resilience scholarship.
+LIST T0717 PROGRESS (30/50 processed through thk-safaa-al-aasar). Continuing per coordinator instruction.
+thk-sakyo-kanda: unverified, no biographical data located.
+thk-salah-makhimar: confirmed, Egyptian psychology translator.
+thk-salamo-friedlaender: unverified, creative indifference philosopher.
+thk-salamon-rettig: confirmed, moral judgment/discursive psychology.
+thk-sally-satel: confirmed, addiction disease model critic; gap on Purdue funding controversy.
+LIST T0717 PROGRESS (35/50 processed through thk-sally-satel). Continuing per coordinator instruction.
+thk-salman-akhtar: confirmed, psychoanalyst, identity/immigration theory.
+thk-salvatore-maddi: confirmed, hardiness construct creator.
+thk-sam-glucksberg: confirmed, figurative language psycholinguist.
+thk-sam-goldstein: confirmed, childhood resilience/ADHD researcher.
+thk-sam-keen: confirmed, Fire in the Belly, personal mythology.
+LIST T0717 PROGRESS (40/50 processed through thk-sam-keen). Continuing per coordinator instruction.
+thk-samuel-gladding: confirmed, creativity in counseling.
+thk-samuel-guze: confirmed, Feighner Criteria diagnosis.
+thk-samuel-h-kraines: unverified, depression textbook author.
+thk-samuel-messick: confirmed, unified construct validity theory.
+thk-samuel-osipow: confirmed, Theories of Career Development.
+LIST T0717 PROGRESS (45/50 processed through thk-samuel-osipow). Continuing per coordinator instruction.
+thk-samuel-yochelson: confirmed, The Criminal Personality co-author.
+thk-sandor-abend: confirmed, modern conflict theory psychoanalyst.
+thk-sandra-buechler: confirmed, emotional experience in therapy.
+thk-sandra-hollander: unverified, no biographical data located.
+thk-sandra-leiblum: confirmed, Principles and Practice of Sex Therapy.
+LIST T0717 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

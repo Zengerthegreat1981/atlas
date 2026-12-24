@@ -1,0 +1,8 @@
+content/en/relations/rel-psychoanalysis-humanistic.md
+content/en/relations/rel-stoicism-cbt.md
+content/en/relations/rel-szasz-existential-freedom-guilt.md
+content/en/thinkers/thk-fechner.md
+content/en/concepts/con-justice-healthcare.md
+content/en/concepts/con-ahliyya-legal-capacity-usul.md
+content/en/concepts/con-gharar-in-contracts.md
+content/en/concepts/con-grundnorm-basic-norm-kelsen.md

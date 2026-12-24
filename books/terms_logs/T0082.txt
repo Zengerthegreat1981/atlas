@@ -1,0 +1,50 @@
+dis-neuroacanthocytosis: written [https://en.wikipedia.org/wiki/Neuroacanthocytosis] | badged: Arabic source page not examined
+dis-neurocirculatory-asthenia: written [https://en.wikipedia.org/wiki/Neurocirculatory_asthenia] | badged: Arabic source page not examined
+dis-neurocognitive-disorder-due-to-hiv-infection: written [https://en.wikipedia.org/wiki/HIV-associated_neurocognitive_disorder] | badged: Arabic source page not examined
+dis-neurocognitive-disorder-due-to-prion-disease: written [https://en.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob_disease] | badged: Arabic source page not examined
+dis-neurocognitive-disorder-due-to-traumatic-brain-injury: written [https://en.wikipedia.org/wiki/Traumatic_brain_injury] | badged: exact DSM-5 naming not directly confirmed, Arabic source page not examined
+dis-neurocognitive-disorder-with-lewy-bodies: written [https://medlineplus.gov/lewybodydementia.html] | badged: exact DSM-5 phrase not directly confirmed, Arabic source page not examined
+dis-neurocognitive-hypochondriasis: written [https://en.wikipedia.org/wiki/Illness_anxiety_disorder, https://en.wikipedia.org/wiki/Malingering] | badged: exact term not located, meaning inferred from components and citation context, Arabic source page not examined
+dis-neurocutaneous-disorders: written [https://en.wikipedia.org/wiki/Neurocutaneous_syndrome] | badged: Arabic source page not examined
+dis-neurocysticercosis-ncc: written [https://en.wikipedia.org/wiki/Neurocysticercosis] | badged: Arabic source page not examined
+dis-neurodevelopmental-disorders-of-relating-and-communicating: written [https://en.wikipedia.org/wiki/Multisystem_developmental_disorder] | badged: exact manifest term not located, related concept (MSDD) used instead, Arabic source page not examined
+dis-neurofibromatosis: written [https://en.wikipedia.org/wiki/Neurofibromatosis] | badged: Arabic source page not examined
+dis-neurogenic-communication-disorder: written [https://en.wikipedia.org/wiki/Communication_disorder] | badged: exact term not used in source, treatment detail limited, Arabic source page not examined
+dis-neurological-amnesia: written [https://en.wikipedia.org/wiki/Amnesia] | badged: Arabic source page not examined
+dis-neurologically-acquired-sociopathy: written [https://en.wikipedia.org/wiki/Ventromedial_prefrontal_cortex, https://en.wikipedia.org/wiki/Phineas_Gage] | badged: exact term and Damasio's original coinage not located, Arabic source page not examined
+dis-neurosyphilis: written [https://en.wikipedia.org/wiki/Neurosyphilis] | badged: Arabic source page not examined
+dis-neurotic-depression: written [https://en.wikipedia.org/wiki/Neurotic_depression] | badged: Arabic source page not examined
+dis-neurotic-disorder: written [https://en.wikipedia.org/wiki/Neurosis] | badged: Arabic source page not examined
+dis-niacin-deficiency: written [https://en.wikipedia.org/wiki/Niacin_deficiency] | badged: depression not specifically confirmed among symptoms, Arabic source page not examined
+dis-nicotine-addiction: written [https://en.wikipedia.org/wiki/Nicotine_dependence] | badged: terminology distinction from nicotine dependence not confirmed, Arabic source page not examined
+dis-nicotine-dependence: written [https://en.wikipedia.org/wiki/Nicotine_dependence] | badged: Arabic source page not examined
+dis-nicotine-related-disorders: written [https://en.wikipedia.org/wiki/Tobacco_use_disorder] | badged: unified category framing not fully confirmed in source, Arabic source page not examined
+dis-niemann-pick-disease: written [https://en.wikipedia.org/wiki/Niemann%E2%80%93Pick_disease] | badged: specific psychiatric symptoms beyond dementia/sleep not confirmed, Arabic source page not examined
+dis-night-terror-disorder: written [https://en.wikipedia.org/wiki/Night_terror] | badged: Arabic source page not examined
+dis-nmda-receptor-encephalitis: written [https://en.wikipedia.org/wiki/Anti-NMDA_receptor_encephalitis] | badged: Arabic source page not examined
+dis-nobel-prize-narcissistic-disorder: written [https://en.wikipedia.org/wiki/Nobel_disease, https://en.wikipedia.org/wiki/Narcissistic_personality_disorder] | badged: exact term not located, meaning inferred from closely related "Nobel disease" phenomenon, Arabic source page not examined
+dis-noctiphilia: written [https://www.wordinfo.info/unit/2723/page:28] | badged: term not located, meaning inferred from components, Arabic source page not examined
+dis-noctiphobia: written [https://www.wordinfo.info/unit/2723/page:28] | badged: term not located, related nyctophobia used instead, Arabic source page not examined
+dis-nocturnal-enuresis: written [https://en.wikipedia.org/wiki/Nocturnal_enuresis] | badged: Arabic source page not examined
+dis-nominal-aphasia: written [https://en.wikipedia.org/wiki/Anomic_aphasia] | badged: Arabic source page not examined
+dis-non-24-hour-sleep-wake-rhythm-disorder: written [https://en.wikipedia.org/wiki/Non-24-hour_sleep%E2%80%93wake_disorder] | badged: Arabic source page not examined
+dis-non-affective-remitting-psychosis: written [https://en.wikipedia.org/wiki/Brief_psychotic_disorder] | badged: exact term not used in source, equivalence to brief psychotic disorder assumed, Arabic source page not examined
+dis-non-epileptic-seizure: written [https://en.wikipedia.org/wiki/Psychogenic_non-epileptic_seizure] | badged: Arabic source page not examined
+dis-non-psychotic-organic-brain-syndrome: written [https://en.wikipedia.org/wiki/Organic_brain_syndrome] | badged: DSM-II's specific psychotic/non-psychotic distinction not directly confirmed, Arabic source page not examined
+dis-non-seasonal-depression: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | badged: cited Cochrane review itself not directly accessed, Arabic source page not examined
+dis-nondependent-drug-abuse: written [https://en.wikipedia.org/wiki/Substance_abuse] | badged: Arabic source page not examined
+dis-nongeneralized-social-anxiety-disorder: written [https://en.wikipedia.org/wiki/Social_anxiety_disorder] | badged: subtype-specific symptom distinctions not fully detailed, Arabic source page not examined
+dis-nongeneralized-social-phobia: written [https://en.wikipedia.org/wiki/Social_anxiety_disorder] | badged: terminology shift from social phobia to social anxiety disorder assumed equivalent, Arabic source page not examined
+dis-nonmelancholic-depression: written [https://en.wikipedia.org/wiki/Melancholic_depression] | badged: no dedicated symptom list for nonmelancholic depression specifically, Arabic source page not examined
+dis-nonorganic-sleep-disorders: written [https://en.wikipedia.org/wiki/Sleep_disorder] | badged: specific ICD category and subtype list not directly accessed, Arabic source page not examined
+dis-nonretentive-encopresis: written [https://en.wikipedia.org/wiki/Encopresis] | badged: Arabic source page not examined
+dis-nontropical-sprue: written [https://en.wikipedia.org/wiki/Coeliac_disease] | badged: psychiatric symptoms framed as diagnosis-adjustment effects not disease symptoms, Arabic source page not examined
+dis-nonverbal-learning-disability: written [https://en.wikipedia.org/wiki/Nonverbal_learning_disorder] | badged: treatment detail not described in source, Arabic source page not examined
+dis-noogenic-depression: written [https://en.wikipedia.org/wiki/Logotherapy] | badged: exact term not located, related "noogenic neurosis" used instead, Arabic source page not examined
+dis-normotic-personality: written [https://en.wikipedia.org/wiki/False_self, https://en.wikipedia.org/wiki/Christopher_Bollas] | badged: exact term not located, meaning inferred from closely related false self/anti-narcissist concepts, Arabic source page not examined
+dis-nosemaphobia: written [https://www.wordinfo.info/unit/2723/page:27] | badged: Arabic source page not examined
+dis-nosocomephobia: written [https://www.wordinfo.info/unit/2723/page:27] | badged: Arabic source page not examined
+dis-nosomania: written [https://en.wikipedia.org/wiki/Illness_anxiety_disorder] | badged: exact term not located, meaning inferred from related hypochondriasis concept, Arabic source page not examined
+dis-nosophobia: written [https://www.wordinfo.info/unit/2723/page:27, https://en.wikipedia.org/wiki/Illness_anxiety_disorder] | badged: Arabic source page not examined
+dis-novercaphobia: written [https://en.wiktionary.org/wiki/novercaphobia] | badged: term not in phobia dictionary, only brief dictionary definition found, Arabic source page not examined
+dis-nrem-sleep-arousal-disorders: written [https://en.wikipedia.org/wiki/Parasomnia] | badged: DSM-5 specific grouping not directly confirmed (source uses ICSD-3 framework), Arabic source page not examined

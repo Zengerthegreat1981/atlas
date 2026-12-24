@@ -1,0 +1,61 @@
+LIST T0185 CLAIMED. Starting processing (0/50). Instrument scope per coordinator instruction.
+ins-uwist-mood-adjective-checklist: written [World Database of Happiness; PsyTests.org UMACL] | badged: none (confirmed), reliability coefficients not located
+ins-vaginal-plethysmograph: written [PubMed 2009 validity study; UT Meston lab 2010 diagnostic sensitivity study] | badged: none (confirmed), not fully validated per own sources
+ins-vaillant-s-life-vignette-method: written [AJP personality disorder assessment background] | badged: unverified, method not located
+ins-validity-indicator-profile: written [OJP NCJRS abstract; Pearson Assessments VIP resources] | badged: none (confirmed), coefficients not located
+ins-validity-of-cognition-scale: written [EMDRIA VOC/SUDS temporality article; Springer EMDR journal] | badged: unverified, no dedicated reliability study located
+LIST T0185 PROGRESS (5/50 processed through ins-validity-of-cognition-scale). Continuing per coordinator instrument-scope instruction.
+ins-validity-scales: written [Wikipedia MMPI; SimplyPsychology MMPI] | badged: none (confirmed), coefficients not located
+ins-value-system-module: written [UBC DMIDI constructs listing; Wikipedia basic human values] | badged: unverified, exact instrument not located
+ins-valued-living-questionnaire-vlq: written [ACBS VLQ resource; Smout 2014 VQ development] | badged: none (confirmed)
+ins-values-assessment-ratings-form: written [PMC6905635 ACT values review; Goldsmiths WAAQ background] | badged: unverified, exact form not located
+ins-values-in-action-classification-of-strengths: written [VIA Institute VIA-IS; Hogrefe psychometric study] | badged: none (confirmed), original validation noted limited
+LIST T0185 PROGRESS (10/50 processed through ins-values-in-action-classification-of-strengths). Continuing per coordinator instrument-scope instruction.
+ins-values-in-action-inventory-of-strengths: written [VIA Institute; Hogrefe study] | badged: none (confirmed), duplicate cross-referenced
+ins-values-in-action-questionnaire: written [VIA Institute; Hogrefe study] | badged: none (confirmed), duplicate cross-referenced
+ins-values-in-action-survey-of-character-strengths: written [VIA Institute; Hogrefe study] | badged: none (confirmed), duplicate cross-referenced
+ins-values-scale: written [CJC-RCC Canadian review; SAGE Encyclopedia of Counseling] | badged: none (confirmed), unspecified psychometric concerns noted
+ins-vancouver-obsessional-compulsive-inventory: written [NovoPsych VOCI review; Cambridge Core summary] | badged: none (confirmed), Indecisiveness subscale discriminant validity concern
+LIST T0185 PROGRESS (15/50 processed through ins-vancouver-obsessional-compulsive-inventory). Continuing per coordinator instrument-scope instruction.
+ins-vanderbilt-adhd-parent-rating-scale: written [PubMed Wolraich 2003; Wikipedia Vanderbilt ADHD scale] | badged: none (confirmed)
+ins-vanderbilt-attention-deficit-hyperactivity-disorder-diagnostic-rating-scales: written [Wikipedia; PubMed] | badged: none (confirmed), cross-ref to parent rating scale
+ins-vanderbilt-psychotherapy-process-scale: written [ScienceGate APA PsycTESTS; Jena VPPS manual] | badged: none (confirmed), coefficients not located
+ins-vanderbilt-therapeutic-alliance-scales: written [uOttawa Tichenor & Hill study; Redalyc] | badged: none (confirmed), VTAS-specific coefficients not located
+ins-vanderbilt-therapeutic-strategies-scale: written [PMC5570429; PMC4355313] | badged: unverified, no dedicated psychometric study located
+LIST T0185 PROGRESS (20/50 processed through ins-vanderbilt-therapeutic-strategies-scale). Continuing per coordinator instrument-scope instruction.
+ins-vando-reducer-augmenter-scale: written [Scilit 1986 factor structure study; Wikipedia sensation seeking] | badged: none (confirmed)
+ins-variable-response-inconsistency-scale: written [UKY scholars random responding study; UMN Press MMPI-2 training slides] | badged: none (confirmed)
+ins-venereal-disease-research-laboratory-vdrl-test: written [PMC3355326 sensitivity/specificity study; CSIRO systematic review] | badged: none (confirmed), low sensitivity documented
+ins-verbal-ability-test: written [SAGE Ability Tests entry; Edinburgh UK Biobank study] | badged: unverified, no single named instrument confirmed
+ins-verbal-behavior-milestones-assessment-and-placement-program: written [AVB Press reliability FAQ; PMC7808702 validity study] | badged: none (confirmed), Barriers component weaker evidence
+LIST T0185 PROGRESS (25/50 processed through ins-verbal-behavior-milestones-assessment-and-placement-program). Continuing per coordinator instrument-scope instruction.
+ins-verbal-fluency-test: written [Wikipedia; PMC9775499 normative study] | badged: none (confirmed), category fluency lower test-retest reliability
+ins-verbal-rating-scale: written [PubMed 23157188; PMC3058886 SVT review] | badged: unverified, no VRS-specific malingering validation located
+ins-verona-coding-definitions-of-emotional-sequences: written [Lancaster research portal; EACH International] | badged: none (confirmed)
+ins-verona-coding-system: written [Lancaster research portal; EACH International] | badged: none (confirmed), duplicate cross-referenced
+ins-verona-expectations-for-care-scale: written [McGill MAP Pro VSSS page; Cambridge Core Italian validation] | badged: none (confirmed)
+LIST T0185 PROGRESS (30/50 processed through ins-verona-expectations-for-care-scale). Continuing per coordinator instrument-scope instruction.
+ins-verona-psychiatric-interview-classification-system: written [Cambridge Core VR-MICS reliability; Cambridge Core DIP validity] | badged: unverified, exact instrument not located, closest match VR-MICS
+ins-verona-service-satisfaction-scale: written [McGill MAP Pro; Cambridge Core Italian validation] | badged: none (confirmed)
+ins-victoria-symptom-validity-test: written [UVic DSpace Slick dissertation; Emory VSVT heterogeneous sample study] | badged: none (confirmed)
+ins-video-game-addiction-scale: written [PMC5529472 VASC; PMC7149960 Persian VAT] | badged: unverified, exact instrument not located
+ins-video-game-dependence-scale-ii: written [PMC5529472; PMC7149960] | badged: unverified, no primary source located
+LIST T0185 PROGRESS (35/50 processed through ins-video-game-dependence-scale-ii). Continuing per coordinator instrument-scope instruction.
+ins-vietnam-era-stress-inventory: written [AJP combat exposure measurement; AJP convergent validity Vietnam veterans] | badged: unverified, no primary source located
+ins-vineland-adaptive-behavior-scales-second-edition: written [PMC Norwegian validation study; Shirley Ryan AbilityLab] | badged: none (confirmed)
+ins-vineland-social-maturity-scale: written [Wikipedia VSMS; UMN Conservancy history] | badged: unverified, validity fundamentally unknown per sources
+ins-violence-risk-appraisal-guide: written [PMC3954801 Swiss replication; JAAPL VRAG-R systematic review] | badged: none (confirmed), calibration concerns and failed replication documented
+ins-violence-risk-assessment-guide: written [PMC3954801; JAAPL] | badged: none (confirmed), duplicate cross-referenced
+LIST T0185 PROGRESS (40/50 processed through ins-violence-risk-assessment-guide). Continuing per coordinator instrument-scope instruction.
+ins-violence-risk-scale-vrs: written [USask Harvest VRS-YV study; BJA VRS clearinghouse profile] | badged: none (confirmed)
+ins-violence-risk-scale-sexual-offender-version-vrs-so: written [McMaster experts portal; PMC9999272 community outpatient study] | badged: none (confirmed)
+ins-violent-risk-appraisal-guide: written [PMC3954801; JAAPL VRAG-R review] | badged: none (confirmed), third duplicate cross-referenced
+ins-virtues-scale: written [Purdue e-Pubs dissertation; Springer 2024 critique] | badged: none (confirmed), theoretical critique noted
+ins-visual-analogue-scale: written [PubMed critical review; Wikipedia VAS] | badged: none (confirmed), no gold standard for pain noted
+LIST T0185 PROGRESS (45/50 processed through ins-visual-analogue-scale). Continuing per coordinator instrument-scope instruction.
+ins-visual-apperception-test: written [SAGE Roberts Apperception entry; SciELO TAT validity] | badged: unverified, exact instrument not located
+ins-visual-form-discrimination-test: written [PAR product page; PMC10308504] | badged: none (confirmed), recent research noted sparse
+ins-visual-object-and-space-perception-battery: written [PMC3713013 Alzheimer's study; Springer diagnostic accuracy study] | badged: none (confirmed), visual acuity confound noted
+ins-visual-object-learning-test: written [Mount Sinai Scholars Glahn et al.; ClinicalTrials.gov protocol] | badged: none (confirmed)
+ins-visual-probe-task: written [PMC6296781 alcohol VPT reliability; Cardiff ORCA reliability/validity paper] | badged: none (confirmed), well-documented reliability problems
+LIST T0185 COMPLETE (50/50 ins- slugs). Verified via comm -23 against list file - zero missing slugs.

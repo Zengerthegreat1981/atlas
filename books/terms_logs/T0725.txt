@@ -1,0 +1,55 @@
+LIST T0725 CLAIMED. Starting processing (0/50). Self-advanced from completed T0724 per coordinator instruction.
+thk-william-keith-campbell: confirmed, cross-reference to thk-w-keith-campbell.
+thk-william-knaus: confirmed, REBT/procrastination specialist.
+thk-william-lycan: confirmed, representationalist philosopher of consciousness.
+thk-william-marslen-wilson: confirmed, Cohort model originator.
+thk-william-marston: confirmed, DISC theory/Wonder Woman creator.
+LIST T0725 PROGRESS (5/50 processed through thk-william-marston). Continuing per coordinator instruction.
+thk-william-mcdougall: confirmed, hormic psychology; gap notes Lamarckian/parapsychology controversies.
+thk-william-mcfarlane: confirmed, multifamily group treatment innovator.
+thk-william-pinsof: confirmed, Integrative Problem-Centered Therapy.
+thk-william-powers: confirmed, perceptual control theory, Glasser influence.
+thk-william-r-marchand: confirmed, mindfulness/bipolar disorder psychiatrist.
+LIST T0725 PROGRESS (10/50 processed through thk-william-r-marchand). Continuing per coordinator instruction.
+thk-william-reid-social-work: confirmed, task-centered practice originator.
+thk-william-revelle: confirmed, personality psychometrics, psych R package.
+thk-william-ronald-dodds-fairbairn: confirmed, cross-reference to thk-ronald-fairbairn.
+thk-william-rutherford: confirmed, telephone theory of hearing.
+thk-william-s-verplanck: confirmed, operant conditioning/verbal behavior researcher.
+LIST T0725 PROGRESS (15/50 processed through thk-william-s-verplanck). Continuing per coordinator instruction.
+thk-william-sargant: confirmed; gap documents serious deep sleep treatment controversy.
+thk-william-schwartz-social-work: confirmed, mutual aid model originator.
+thk-william-sheldon: confirmed; gap documents eugenicist views and consent issues.
+thk-william-steele: confirmed, trauma-informed practice/TLC founder.
+thk-william-stern: confirmed, personalistic psychology, IQ ratio.
+LIST T0725 PROGRESS (20/50 processed through thk-william-stern). Continuing per coordinator instruction.
+thk-william-styron: confirmed, Darkness Visible depression memoir.
+thk-william-swann: confirmed, self-verification theory.
+thk-william-t-odonohue: confirmed, evidence-based psychotherapy/behaviorism historian.
+thk-william-tuke: confirmed, York Retreat/moral treatment founder.
+thk-william-warren: unverified, optic flow researcher.
+LIST T0725 PROGRESS (25/50 processed through thk-william-warren). Continuing per coordinator instruction.
+thk-willibald-ruch: unverified, humor/character strengths researcher.
+thk-willy-apollon: unverified, GIFRIC co-founder, Lacanian psychosis treatment.
+thk-willy-baranger: confirmed, analytic field theory co-developer.
+thk-wilma-bucci: unverified, multiple code theory/referential activity.
+thk-wilse-webb: confirmed, sleep research pioneer.
+LIST T0725 PROGRESS (30/50 processed through thk-wilse-webb). Continuing per coordinator instruction.
+thk-wilson-bryan-key: confirmed; gap documents debunked subliminal advertising claims.
+thk-winthrop-kellogg: confirmed, Gua-Donald cross-fostering experiment.
+thk-wlodzimierz-szewczuk: unverified, no confirmable biography located.
+thk-wolfgang-loch: unverified, DPV chair, Tübingen psychoanalysis.
+thk-wolfgang-prinz: confirmed, common coding theory.
+LIST T0725 PROGRESS (35/50 processed through thk-wolfgang-prinz). Continuing per coordinator instruction.
+thk-wolfram-schultz: confirmed, dopamine reward prediction error discoverer.
+thk-wyndol-furman: unverified, adolescent romantic relationships researcher.
+thk-y-s-ben-porath: confirmed, MMPI-2-RF/MMPI-3 co-developer.
+thk-yvonne-agazarian: confirmed, systems-centered therapy originator.
+thk-zafra-cooper: confirmed, CBT-E co-developer.
+LIST T0725 PROGRESS (40/50 processed through thk-zafra-cooper). Continuing per coordinator instruction.
+thk-zahava-solomon: confirmed, longitudinal PTSD researcher.
+thk-zhong-ming-wang: unverified, Chinese organizational psychology.
+thk-zing-yang-kuo: confirmed, behavior epigenesis theorist.
+thk-zoltan-szabo: unverified, philosopher of language (descriptions/semantics).
+thk-zvi-lothane: confirmed, Schreber scholar/dramatology.
+LIST T0725 COMPLETE (45/45 thk- slugs; remaining 5 entries are wrk- type, out of thinkers-only scope). Verified via comm -23 against manifest - zero missing thk- slugs.

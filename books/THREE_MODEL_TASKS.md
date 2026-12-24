@@ -253,3 +253,47 @@ badge the page.
 Forbidden: git commands, running the build or phase2, downloads, touching content/ar, existing
 pages outside your list, books/TERMS_MANIFEST.csv, other lists' logs. Final reply under 80 words.
 ```
+
+---------------------------------------------------------------------------------------------
+
+## STATUS 2026-12-20 09:50 local (09:30 burst run, hard stop 09:55/10:00)
+
+Earlier today (04:15 run, same day): Sonnet Task 1 and Task 2 made progress on their normal
+stride lists (T0045, T0047, T0050, T0067, T0070, T0073, T0076 all reached 50/50 and were
+committed locally via phase2 — see git log). Task 2 is mid-T0053 (31/50 as of this status).
+Codex Task 4 (backward, T0776) hit a false "collision" stop on resume — the self-resuming
+prompt saw its OWN earlier log file for T0776 and mistakenly treated it as another task's
+work; T0776 is NOT actually complete and Task 4 is effectively stalled until a future run's
+prompt tells it explicitly that it already started T0776 itself. Gemini (Task 5) was never
+run — CLI is not authenticated for headless use.
+
+This 09:30 burst (strict 30-minute window, no stride resume — only untouched lists, to avoid
+any collision with the still-running 04:15 agents): weekly usage was at 85% at job start, so
+per the job's own override rule only 2 Sonnet agents were launched instead of the requested
+4-5, plus one background Codex process.
+
+Worked this burst (each an explicit single-list assignment, never a stride):
+- T0048 (Sonnet, several short rounds): 12/50 logged. Next slug: tec-double-questions.
+- T0051 (Sonnet, several short rounds): 11/50 logged. Next slug: tec-music-therapy-programs.
+- T0054 (Codex, one continuous background run): 50/50 — list fully logged.
+
+phase2 outcome: T0054 could NOT be committed. `python3 -I scripts/phase2_terms.py T0054`
+fails at the build step (`build_atlas.py en --strict`) with "118 unreadable frontmatter
+line(s)" — malformed `edges:` entries missing a `rel:` key, all in content/en/instruments/
+(e.g. ins-abuse-of-women-at-work-questionnaire.md, ins-age-scale.md, ins-allen-cognitive-
+level-screen.md and ~115 more). These are PRE-EXISTING files, not written by this burst or
+by tonight's other agents — T0054 is techniques/thinkers content only. This is a real,
+repo-wide blocker: no list can be committed via phase2 until the instruments `edges` format
+is fixed or build_atlas.py's strict check is relaxed for that field. T0054's 50 pages are
+fully written and logged on disk, just not yet committed. T0048 and T0051 remain partially
+logged (resume with the same list name + single-list prompt above; neither is eligible for
+phase2 yet since they're not at 50/50).
+
+Nothing was pushed to any remote. content/ar was not touched. books/TERMS_MANIFEST.csv was
+only read, never edited, by any agent this burst.
+
+No new CronCreate job was scheduled.
+
+Next free (never-logged) lists after this burst: T0057, T0060, T0063, T0066, T0069, T0072,
+T0074, T0075, T0077, T0078, T0080, T0081, ... (see books/terms_logs/ for the current full
+zero-log list — 697 lists had zero entries before this burst touched T0048/T0051/T0054).

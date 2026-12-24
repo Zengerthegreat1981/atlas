@@ -1,0 +1,50 @@
+dis-central-alveolar-hypoventilation: written [Wikipedia; MedlinePlus; Johns Hopkins Medicine via WebSearch] | badged: none (confirmed)
+dis-central-aphasia: written [University at Buffalo CDS history; PubMed 30725691; EBSCO via WebSearch; Goldstein's exact definition unconfirmed] | badged: unverified
+dis-central-dyslexia: written [Oxford Textbook Cognitive Neurology; Thieme Connect; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-central-sleep-apnea: written [NCBI NBK578199; Merck Manuals; MSD Manuals via WebSearch] | badged: none (confirmed)
+dis-ceraunophobia: written [Merriam-Webster keraunophobia; Wikipedia astraphobia; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-cerebral-embolism: written [Mayo Clinic; UTHealth Houston; Middlesex Health via WebSearch] | badged: none (confirmed)
+dis-cerebral-palsy: written [PMC9704040; PMC6439715; University of Michigan IHPI via WebSearch] | badged: none (confirmed)
+dis-cerebral-thrombosis: written [UTHealth Houston; Harvard Health; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-cerebrocardiac-neurosis: written [Wikipedia Da Costa's syndrome; DocCheck Flexikon via WebSearch; exact term unconfirmed] | badged: unverified
+dis-chaetophobia: written [Wiktionary; Healthline trichophobia; WikiDoc via WebSearch] | badged: unverified
+dis-chagas-disease: written [PMC10072003; PMC7710744; PMC11519696 via WebSearch] | badged: none (confirmed)
+dis-character-spectrum-dysphoria: written [Stony Brook Research Connect; AJP 155.8.1126a; AJP 140.1.11 via WebSearch; full criteria not confirmed] | badged: unverified
+dis-characterological-depression: written [PMC3518491; Wikipedia depressive personality disorder; Psychology Today via WebSearch; term unconfirmed in current literature] | badged: unverified
+dis-checking-ocd: written [Psychology Research and Behavior Management 2025 Guo et al.; TreatMyOCD; Rula via WebSearch] | badged: none (confirmed)
+dis-cheimaphobia: written [Wikiwand frigophobia; FindZebra; Medical Vocabulary via WebSearch] | badged: none (confirmed)
+dis-cherophobia: written [PositivePsychology.com; Healthline; GoodRx via WebSearch] | badged: none (confirmed)
+dis-child-or-adolescent-antisocial-behavior: written [NCBI NBK519712; StatPearls; Merck Manuals via WebSearch; specific V-code unconfirmed] | badged: unverified
+dis-childhood-disintegrative-disorder: written [Wikipedia; Patient.info; eMedicine via WebSearch] | badged: none (confirmed)
+dis-childhood-obsessive-compulsive-disorder: written [PubMed 10442225; Frontiers in Psychiatry 2021; PMC8269156 via WebSearch] | badged: none (confirmed)
+dis-childhood-onset-conduct-disorder: written [NCBI NBK519712; AAFP 2018; StatPearls via WebSearch; one source conflicts on threshold] | badged: none (confirmed)
+dis-childhood-onset-fluency-disorder: written [APA Monitor 2014; PsychDB; ASHA Practice Portal via WebSearch] | badged: none (confirmed)
+dis-childhood-onset-schizophrenia: written [PMC6526799; Frontiers in Psychiatry 2023; Wikipedia via WebSearch] | badged: none (confirmed)
+dis-childhood-phobias: written [Child Mind Institute; PMC3955257; Raising Children Network via WebSearch] | badged: none (confirmed)
+dis-childhood-psychosomatic-disorders: written [MSD Manuals; Merck Manuals; Cambridge Core via WebSearch] | badged: none (confirmed)
+dis-childhood-stealing: written [AACAP Facts for Families; Johns Hopkins Medicine; Cincinnati Children's via WebSearch] | badged: none (confirmed)
+dis-chionophobia: written [Cleveland Clinic; iCliniq; Medicover Hospitals via WebSearch] | badged: none (confirmed)
+dis-chorea: written [Wikipedia; MSD Manuals; Merck Manuals via WebSearch] | badged: none (confirmed)
+dis-choromania: written [Wikipedia dancing mania; National Geographic 2025; Cambridge University Press via WebSearch; spelling variant unconfirmed] | badged: unverified
+dis-chrematophobia: written [ChoosingTherapy.com; Credit.com; Medical Vocabulary via WebSearch] | badged: none (confirmed)
+dis-chronic-alcoholic-intoxication: written [NCBI MeSH D000437; Wikipedia alcohol dependency; Lecturio via WebSearch; formal distinct definition unconfirmed] | badged: unverified
+dis-chronic-depression: written [NIMH; NCBI NBK541052 StatPearls; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-chronic-epileptic-psychosis: written [PMC2632316; PMC11762389; Cambridge Core BJP via WebSearch] | badged: none (confirmed)
+dis-chronic-insomnia: written [PMC6942394; RACGP AJGP 2019; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-chronic-obstructive-pulmonary-disease-copd: written [PMC11546101 2024; PubMed 39704377; PMC12470185 via WebSearch] | badged: none (confirmed)
+dis-chronic-pain-complications-disorder: written [PMC4459242; PubMed 26174215; Wikipedia pain disorder via WebSearch; exact manifest term not a formal DSM category] | badged: unverified
+dis-chronic-traumatic-encephalopathy-cte: written [PMC4288217 2014; NINDS 2021 consensus criteria; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-chronophobia: written [Cleveland Clinic; Healthline; MentalHealth.com via WebSearch] | badged: unverified
+dis-cibophobia: written [Healthline; ChoosingTherapy.com; Osmosis via WebSearch] | badged: none (confirmed)
+dis-circadian-rhythm-sleep-wake-disorders: written [PsychDB; Psychiatric Times; NHLBI via WebSearch; jet lag inclusion discrepancy] | badged: none (confirmed)
+dis-circular-manic-depressive-illness: written [Wikipedia Kraepelin; Wikipedia Kraepelinian dichotomy; Pichot via WebSearch; verbatim Kraepelin quote unconfirmed] | badged: unverified
+dis-circular-psychosis: written [Wikipedia Jean-Pierre Falret; Academie Nationale de Medecine 2004; Cambridge Core European Psychiatry via WebSearch] | badged: none (confirmed)
+dis-circumscribed-social-phobia: written [Lumen Learning DSM-IV-TR; AAFP 1999; Encyclopedia.com via WebSearch; formal specifier status unconfirmed] | badged: unverified
+dis-cirrhosis: written [Primary Care Companion CNS Disorders 2011; PMC3604696; PMC7263656 via WebSearch] | badged: none (confirmed)
+dis-civilization-disorders: written [Cambridge Core Psychological Medicine 1984; PMC6060262; Cambridge Core European Psychiatry 2016 via WebSearch; no formal definition found] | badged: unverified
+dis-classroom-hyperactivity: written [APA ADHD; Child Mind Institute teacher's guide; Child Mind Institute ADHD symptoms via WebSearch; not a separate diagnostic entity] | badged: unverified
+dis-claustrophobia: written [NCBI NBK542327 StatPearls; Cleveland Clinic; Better Health Channel via WebSearch] | badged: none (confirmed)
+dis-cleptophobia: written [WikiDoc; Psicologia y Mente; TreatMyOCD via WebSearch] | badged: unverified
+dis-climacophobia: written [Cleveland Clinic bathmophobia; Cleveland Clinic acrophobia; Phobia Fandom Wiki via WebSearch; relation to bathmophobia disputed] | badged: unverified
+dis-clinical-oppression-disorder: written [Wikipedia list of mental disorders; Wikipedia abnormal psychology; Maricopa Open Digital Press via WebSearch; no established diagnosis found] | badged: unverified
+dis-clinophobia: written [Healthline somniphobia; Cleveland Clinic; Medical Vocabulary via WebSearch] | badged: none (confirmed)

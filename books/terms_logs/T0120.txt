@@ -1,0 +1,50 @@
+ins-cube-construction-test: written [WebSearch - no exact match found, Brazilian Cube Test closest related] | badged: unverified
+ins-cultural-assessment-of-risk-for-suicide: written [WebSearch summary] | Chu CARS confirmed well, adolescent validation noted | badged: confirmed
+ins-cultural-competence-assessment-tool: written [WebSearch - ambiguous name, multiple distinct CCAT instruments found] | badged: unverified
+ins-cultural-competence-survey: written [WebSearch - closest match Bernal & Froman CSES, validity thin] | badged: unverified
+ins-cultural-formulation-interview-cfi: written [WebSearch summary] | DSM-5 CFI confirmed, thin formal reliability/validity noted | badged: confirmed
+ins-cultural-identity-check-list-revised: written [WebSearch - no source found under this name] | badged: unverified
+ins-cultural-misorientation-scale: written [WebSearch - CMS validity attributed to Williams, Kambon attribution unconfirmed] | badged: unverified
+ins-cultural-mistrust-scale: written [WebSearch summary] | Terrell & Terrell CMI confirmed via Whaley 2002 study | badged: confirmed
+ins-cultural-perspectives-questionnaire: written [WebSearch - no source found] | badged: unverified
+ins-cultural-values-conflict-scale: written [WebSearch - no source found under this name] | badged: unverified
+ins-culturally-informed-functional-assessment-cifa: written [WebSearch - no direct source, training program catalog only] | badged: unverified
+ins-culture-fair-intelligence-test: written [WebSearch - Wikipedia, Journal of Intelligence, Indonesian psychometric studies] | badged: confirmed
+ins-culture-free-self-esteem-inventory: written [WebSearch - Battle 1981/2003, PRO-ED publisher, Iranian 2017 study] | badged: confirmed
+ins-culture-free-test: written [WebSearch - Encyclopedia.com, Michael Cole essay, cross-linked to CFIT] | badged: confirmed
+ins-cumulative-recorder: written [WebSearch - Smithsonian, PMC historical reviews, Todd attribution article] | badged: confirmed
+ins-curative-factors-scale: written [WebSearch - Sullivan 1993, Lese/MacNair-Semands TFI family] | badged: unverified
+ins-current-and-past-psychopathology-scales: written [WebSearch - Endicott & Spitzer 1972 original] | badged: confirmed
+ins-current-concerns-questionnaire-and-checklist: written [WebSearch - no source found] | badged: unverified
+ins-current-mood-questionnaire: written [WebSearch - no exact match, related mood scales found] | badged: unverified
+ins-current-opioid-misuse-measure: written [WebSearch - Butler 2007/2010, COMM-9, Spanish validation] | badged: confirmed
+ins-current-psychiatric-state-interview: written [WebSearch - no exact CPS-50 source, PSE/Wing 1967 family related] | badged: unverified
+ins-current-relationship-interview: written [WebSearch - Crowell & Owens 1996, CRI manual, Italian 2023 adaptation] | badged: confirmed
+ins-current-symptoms-scale: written [WebSearch - BAARS-IV Barkley publisher excerpt, rater agreement studies] | badged: unverified
+ins-cyberball-paradigm: written [WebSearch - Williams et al. 2000, 2015 meta-analysis of 120 studies] | badged: confirmed
+ins-cynicism-scale: written [WebSearch - Shelton 1993 dissertation, police academy comparison study] | badged: confirmed
+ins-d2-test-of-attention: written [WebSearch - Brickenkamp, Steinborn 2017, Hogrefe d2-R publisher data] | badged: confirmed
+ins-daily-assessment-symptoms-anxiety: written [WebSearch - Feltner et al. CNS Neuroscience & Therapeutics / J Psychiatric Research] | badged: confirmed
+ins-daily-events-and-life-stress-scale: written [WebSearch - Al-Hudaybi & Jaeis 2015 Arabic validation study] | badged: confirmed
+ins-daily-food-intake-record: written [WebSearch - self-monitoring/food diary literature, no standardized scale found] | badged: unverified
+ins-daily-mood-log: written [WebSearch - Burns/feelinggood.com materials, no psychometric validation found] | badged: unverified
+ins-daily-mood-scale: written [WebSearch - no direct source, Munoz manuals found but no scale confirmed] | badged: unverified
+ins-daily-problems-and-stress-inventory: written [WebSearch - no source found] | badged: unverified
+ins-daily-record-of-dysfunctional-thoughts: written [WebSearch - Beck DRDT, Padesky/Greenberger extension] | badged: confirmed
+ins-daily-record-of-physical-activity: written [WebSearch - Ecuador PA record study, time-use diary validations] | badged: confirmed
+ins-daily-record-of-severity-of-problems: written [WebSearch - Endicott et al. 2006, Japanese/Indonesian validations] | badged: confirmed
+ins-daily-spiritual-experiences-scale: written [WebSearch - Underwood 2002, cross-cultural validations] | badged: confirmed
+ins-daily-stress-inventory: written [WebSearch - Brantley, Waggoner, Jones & Rappaport 1987 original] | badged: confirmed
+ins-daiuto-treatment-questionnaire: written [WebSearch - no direct source, EPSCT/related couples instruments found] | badged: unverified
+ins-dallas-pain-questionnaire: written [WebSearch - French/Turkish/Spanish validations] | badged: confirmed
+ins-dallas-preschool-screening-test: written [WebSearch - Buros listing only, out of print] | badged: unverified
+ins-danish-adult-reading-test-dart: written [WebSearch - Hjorthoj et al. 2013, NART variants review] | badged: confirmed
+ins-darlington-family-assessment-system: written [WebSearch - Wilkinson & Stratton 1991 original paper] | badged: unverified
+ins-dartmouth-assessment-of-lifestyle-instrument: written [WebSearch - Rosenberg et al. 1998 original validation] | badged: confirmed
+ins-dartmouth-coop-charts: written [WebSearch - RAND summary, Perneger 2000, Kinnersley 1994] | badged: confirmed
+ins-das-naglieri-cognitive-assessment-system: written [WebSearch - Wikipedia CAS/PASS theory, publisher CAS2 data] | badged: confirmed
+ins-daubert-test: written [WebSearch - Cornell Law, Daubert trilogy cases] | badged: confirmed
+ins-davidson-trauma-scale: written [WebSearch - Davidson et al. 1997, Chilean earthquake validations] | badged: confirmed
+ins-davis-and-husband-scale: written [WebSearch - Davis & Husband 1931, hypnotic susceptibility history] | badged: unverified
+ins-de-jong-gierveld-loneliness-scale: written [WebSearch - Mexican/Dutch validations, 6-item short form] | badged: confirmed
+ins-dead-man-test: written [WebSearch - Lindsley, Critchfield & Shue 2018 field test] | badged: confirmed

@@ -1,0 +1,50 @@
+dis-visual-form-agnosia: written [https://en.wikipedia.org/wiki/Visual_agnosia] | badged: exact term appears only in reference title, relies on apperceptive agnosia category, Arabic source page not examined
+dis-visual-object-agnosia: written [https://en.wikipedia.org/wiki/Visual_agnosia] | badged: exact term appears only in reference title, relies on associative agnosia category, Arabic source page not examined
+dis-vitamin-b12-deficiency: written [https://en.wikipedia.org/wiki/Vitamin_B12_deficiency] | badged: Arabic source page not examined
+dis-vitricophobia: written [https://www.wordinfo.info/unit/2723/page:41, https://www.wordinfo.info/unit/2723/page:42] | badged: term not found in dictionary sources, Arabic source page not examined
+dis-voice-disorder: written [https://en.wikipedia.org/wiki/Voice_disorder, https://en.wikipedia.org/wiki/Dysphonia] | badged: Arabic source page not examined
+dis-von-recklinghausens-disease: written [https://en.wikipedia.org/wiki/Neurofibromatosis_type_I] | badged: Arabic source page not examined
+dis-vulvodynia: written [https://en.wikipedia.org/wiki/Vulvodynia] | badged: Arabic source page not examined
+dis-war-neurosis: written [https://en.wikipedia.org/wiki/Shell_shock] | badged: term mentioned only once in source caption, Arabic source page not examined
+dis-water-intoxication: written [https://en.wikipedia.org/wiki/Water_intoxication] | badged: treatment section flagged uncited in source, Arabic source page not examined
+dis-wernickes-encephalopathy: written [https://en.wikipedia.org/wiki/Wernicke_encephalopathy] | badged: Arabic source page not examined
+dis-western-aphasia-battery: written [https://en.wikipedia.org/wiki/Aphasia] | badged: battery itself not mentioned in source, relies on general aphasia content, Arabic source page not examined
+dis-wiccaphobia: written [https://www.wordinfo.info/unit/2723/page:42] | badged: found under variant spelling wicaphobia, Arabic source page not examined
+dis-wilsons-disease: written [https://en.wikipedia.org/wiki/Wilson_disease] | badged: Arabic source page not examined
+dis-withdrawing-reaction-of-childhood: written [https://en.wikipedia.org/wiki/Social_anxiety_disorder] | badged: exact DSM-II term not directly confirmed, Arabic source page not examined
+dis-word-blindness: written [https://en.wikipedia.org/wiki/Dyslexia] | badged: Arabic source page not examined
+dis-word-form-dyslexia: written [https://en.wikipedia.org/wiki/Dyslexia] | badged: exact subtype not directly confirmed, Arabic source page not examined
+dis-work-addiction: written [https://en.wikipedia.org/wiki/Workaholic] | badged: specific treatment approach not described in source, Arabic source page not examined
+dis-xenoglossophilia: written [https://dictionary.apa.org/xenoglossophilia] | badged: only brief dictionary definition available, Arabic source page not examined
+dis-xenophobia: written [https://en.wikipedia.org/wiki/Xenophobia] | badged: source discusses term as social/political phenomenon rather than clinical, Arabic source page not examined
+dis-xerophobia: written [https://www.wordinfo.info/unit/2723/page:43] | badged: dictionary source only, Arabic source page not examined
+dis-xylophobia: written [https://www.wordinfo.info/unit/2723/page:43] | badged: dictionary source only, Arabic source page not examined
+dis-younger-onset-dementia: written [https://en.wikipedia.org/wiki/Early-onset_Alzheimer%27s_disease] | badged: source focuses on Alzheimer's specifically, needs more reliable references per source notice, Arabic source page not examined
+dis-zemmiphobia: written [https://www.wordinfo.info/unit/2723/page:43] | badged: term not found in dictionary source, Arabic source page not examined
+dis-zoomania: written [https://en.wikipedia.org/wiki/Animal_hoarding] | badged: exact term not directly confirmed, relies on closely related animal hoarding concept, Arabic source page not examined
+dis-zoophilia: written [https://en.wikipedia.org/wiki/Zoophilia] | badged: Arabic source page not examined
+dis-zoophobia: written [https://www.wordinfo.info/unit/2723/page:43] | badged: Arabic source page not examined
+ins-15d-measure-of-quality-of-life: written [https://www.15d-instrument.net/15d] | badged: specific dimensions and detailed psychometrics not located, Arabic source page not examined
+ins-23-bipolar-big-five-self-report-questionnaire: written [https://en.wikipedia.org/wiki/Big_Five_personality_traits] | badged: specific instrument not independently located, relies on general bipolar-format Big Five background, Arabic source page not examined
+ins-3-vector-dependency-inventory: written [https://en.wikipedia.org/wiki/Dependent_personality_disorder] | badged: specific instrument and its three vectors not independently located, Arabic source page not examined
+ins-360-degree-assessment: written [https://en.wikipedia.org/wiki/360-degree_feedback] | badged: Arabic source page not examined
+ins-50-bipolar-self-rating-scale: written [https://en.wikipedia.org/wiki/Big_Five_personality_traits] | badged: specific instrument not independently located, Arabic source page not examined
+ins-6-item-screen: written [https://en.wikipedia.org/wiki/Neuropsychological_test] | badged: specific instrument not independently located, relies on general brief cognitive screening background, Arabic source page not examined
+ins-a-b-neuropsychological-assessment-schedule: written [https://en.wikipedia.org/wiki/Neuropsychological_test] | badged: specific instrument not independently located, Arabic source page not examined
+ins-aadprt-foundations-of-psychodynamic-psychotherapy: written [https://www.aadprt.org] | badged: specific tool not confirmed on AADPRT site, relies on general background, Arabic source page not examined
+ins-aadprt-milestone-assessment-of-psychotherapy: written [https://en.wikipedia.org/wiki/Accreditation_Council_for_Graduate_Medical_Education, https://www.aadprt.org] | badged: specific tool not confirmed on either source, relies on general milestone framework background, Arabic source page not examined
+ins-abbreviated-attitudes-and-belief-scale-2: written [https://en.wikipedia.org/wiki/Rational_emotive_behavior_therapy] | badged: specific instrument not independently located, Arabic source page not examined
+ins-abbreviated-loneliness-scale: written [https://en.wikipedia.org/wiki/Loneliness] | badged: specific instrument not independently located, Arabic source page not examined
+ins-abc-chart: written [https://en.wikipedia.org/wiki/Functional_behavior_assessment] | badged: exact layout/scoring not described in source, Arabic source page not examined
+ins-abel-assessment-for-sexual-interest: written [https://www.abelscreening.com, https://en.wikipedia.org/wiki/Penile_plethysmograph] | badged: detailed item content and psychometrics not located beyond publisher description, Arabic source page not examined
+ins-abel-becker-cognition-scale: written [https://en.wikipedia.org/wiki/Cognitive_distortion] | badged: specific instrument not independently located, Arabic source page not examined
+ins-aberrant-behavior-checklist-community: written [] | badged: no directly opened web source confirmed this instrument, manifest citation incomplete ("Copyright"), general ID/DD behavior-checklist background used instead
+ins-aberrant-experiences-scale: written [https://en.wikipedia.org/wiki/Minnesota_Multiphasic_Personality_Inventory] | badged: identified with MMPI-2-RF RC8 by name match, not independently confirmed as same instrument, Arabic source page not examined
+ins-ability-profiler: written [https://www.onetcenter.org/tools.html] | badged: specific content/structure not described, only retirement/archive status confirmed, Arabic source page not examined
+ins-abridged-big-five-dimensional-circumplex: written [https://en.wikipedia.org/wiki/Revised_NEO_Personality_Inventory] | badged: specific model not found in directly opened sources, Arabic source page not examined
+ins-absentmindedness-questionnaire: written [https://en.wikipedia.org/wiki/Cognitive_Failures_Questionnaire] | badged: relies on closely related Cognitive Failures Questionnaire, not confirmed as same instrument, manifest citation incomplete
+ins-absolute-neutrophil-count-anc: written [https://en.wikipedia.org/wiki/Neutropenia] | badged: specific clozapine monitoring schedule/thresholds not described in source, Arabic source page not examined
+ins-abstract-reasoning-test: written [https://en.wikipedia.org/wiki/Raven%27s_Progressive_Matrices] | badged: generic test category, relies on Raven's Progressive Matrices as representative example, Arabic source page not examined
+ins-abu-nashi-emotional-intelligence-scale: written [] | badged: no web source located for this Arabic-origin instrument, Arabic source page not examined
+ins-abuse-of-women-at-work-questionnaire: written [https://en.wikipedia.org/wiki/Workplace_bullying] | badged: specific instrument not found, relies on general workplace bullying/gender research, manifest citation incomplete
+ins-abuse-of-women-questionnaire: written [https://en.wikipedia.org/wiki/Domestic_violence] | badged: specific instrument not found, relies on general abuse-of-women background, manifest source page topic appears unrelated (possible citation discrepancy)

@@ -1,0 +1,50 @@
+ins-revised-childrens-manifest-anxiety-scale: written [WebSearch - RCMAS Reynolds Richmond 1978, KR20 .83-.85] | badged: confirmed
+ins-revised-cognitive-therapy-scale: written [WebSearch - CTS-R Blackburn, interrater reliability concerns] | badged: confirmed
+ins-revised-dyadic-adjustment-scale: written [WebSearch - RDAS Busby 1995, alpha .90, cross-cultural] | badged: confirmed
+ins-revised-fear-survey-schedule-children: written [WebSearch - FSSC-R Ollendick 1983, content validity critique] | badged: confirmed
+ins-revised-helping-alliance-questionnaire: written [WebSearch - HAq-II Luborsky 1996, contested factor structure] | badged: confirmed
+ins-revised-infant-temperament-questionnaire: written [WebSearch - RITQ Carey McDevitt 1978, superseded by IBQ-R] | badged: unverified
+ins-revised-padua-inventory: written [WebSearch - PI-R Van Oppen 1995, meta-analysis 118 studies] | badged: confirmed
+ins-revised-physical-anhedonia-scale: written [WebSearch - RPAS Chapman, Wisconsin Schizotypy Scales] | badged: confirmed
+ins-revised-shame-guilt-scale: written [WebSearch - no exact match, related TOSCA family, guilt scale criticism] | badged: unverified
+ins-revised-social-anhedonia-scale: written [WebSearch - RSAS Eckblad 1982, cross-cultural invariance concerns] | badged: confirmed
+ins-revised-ways-of-coping-checklist: written [WebSearch - Vitaliano 1985, Likert format, three distressed samples] | badged: confirmed
+ins-reward-probability-index: written [WebSearch - RPI Carvalho 2011, two-factor model, French/Colombian validation] | badged: confirmed
+ins-rey-15-item-memory-test: written [WebSearch - FIT malingering, variable cutoffs, no reliability data] | badged: confirmed
+ins-rey-auditory-verbal-learning-test: written [WebSearch - RAVLT Rey 1964, Mayo norms, variable test-retest] | badged: confirmed
+ins-rey-complex-figure-test: written [WebSearch - RCFT scoring system inconsistency, BQSS executive function] | badged: confirmed
+ins-rey-dot-counting-test: written [WebSearch - DCT Rey 1941, E-score cutoff, base-rate caveat] | badged: confirmed
+ins-rey-osterrieth-complex-figure-test: written [WebSearch - ROCF Tupler 1995, Osterrieth 36-point scoring] | badged: confirmed
+ins-rey-word-recognition-test: written [WebSearch - RWRT known-groups validation, sex differences in sensitivity] | badged: confirmed
+ins-reynell-zinkin-scales: written [WebSearch - RZS visually impaired children, no reliability data] | badged: unverified
+ins-reynolds-adolescent-depression-scale: written [WebSearch - RADS, RADS-2, RADS-SF, NZ sample 9567] | badged: confirmed
+ins-reynolds-child-depression-scale: written [WebSearch - RCDS Reynolds Graves 1989, Spanish test-retest discrepancy] | badged: confirmed
+ins-reynolds-intellectual-assessment-scales: written [WebSearch - RIAS Nelson Canivez 2012 validity critique] | badged: confirmed
+ins-rhine-cards: written [WebSearch - Zener cards, ESP parapsychology, widely discredited] | badged: unverified
+ins-richmond-agitation-sedation-scale: written [WebSearch - RASS ICU validation, pediatric and palliative adaptations] | badged: confirmed
+ins-riddle-scale: written [WebSearch - Riddle 1973-74, unpublished workshop tool, unknown psychometrics] | badged: unverified
+ins-riggio-social-skills-inventory: written [WebSearch - SSI Riggio 1986/2003, Mind Garden manual, no coefficients found] | badged: confirmed
+ins-right-and-wrong-test: written [WebSearch - no exact match, related DIT2/bDIT moral judgment measures] | badged: unverified
+ins-rihani-irrational-beliefs-scale: written [WebSearch - Arabic 13-item scale, Ellis+Rihani, no coefficients found] | badged: unverified
+ins-risk-factor-index: written [WebSearch - no exact match, related Jessor MPBI, PBT framework] | badged: unverified
+ins-risk-factors-identification-scale: written [WebSearch - Arabic scale, no psychometric data located] | badged: unverified
+ins-risk-rescue-scale: written [WebSearch - RRRS Weisman Worden 1972, 2025 Stangeland ICC .93] | badged: confirmed
+ins-ritvo-freeman-real-life-rating-scale: written [WebSearch - RLRS Freeman 1986, not RAADS-R, no coefficients found] | badged: unverified
+ins-rivermead-behavioural-memory-test: written [WebSearch - RBMT 1985, ecological validity, variable test-retest] | badged: confirmed
+ins-rivermead-post-concussion-symptoms-questionnaire: written [WebSearch - RPQ King 1995, weak for dynamic symptoms] | badged: confirmed
+ins-riverside-behavioral-q-sort: written [WebSearch - RBQ Funder Furr Colvin 2000, dyadic interaction coding] | badged: confirmed
+ins-riverside-situational-q-sort: written [WebSearch - RSQ, DIAMONDS dimensions, S8* derivative reliability] | badged: confirmed
+ins-riyadh-minnesota-personality-inventory: written [WebSearch - Arabic MMPI adaptation, no direct data located] | badged: unverified
+ins-roberts-apperception-test: written [WebSearch - Roberts projective test, contested reliability, Roberts-2] | badged: unverified
+ins-roberts-apperception-test-for-children: written [WebSearch - RATC, Bell Nagle 1999 norm critique] | badged: unverified
+ins-rochester-interaction-record: written [WebSearch - RIR Reis Wheeler 1991 diary methodology] | badged: unverified
+ins-rod-and-frame-test: written [WebSearch - RFT Witkin, frame-effect vs rod-effect scoring, contested validity] | badged: confirmed
+ins-rogers-criminal-responsibility-assessment-scales: written [WebSearch - R-CRAS Rogers, moderate alpha .60, forensic] | badged: confirmed
+ins-rokeach-dogmatism-scale: written [WebSearch - Rokeach 1960, multidimensionality, DOG Scale successor] | badged: confirmed
+ins-rokeach-values-survey: written [WebSearch - RVS 1973, ranking reliability limitations, Turkish adaptation] | badged: unverified
+ins-roland-morris-disability-questionnaire: written [WebSearch - RMDQ back pain, multiple versions, ICC variability] | badged: confirmed
+ins-role-conflict-and-role-ambiguity-inventory: written [WebSearch - Rizzo House Lirtzman 1970, item-wording critique] | badged: confirmed
+ins-role-construct-repertory-grid: written [WebSearch - Kelly 1955, no standard form, Nottingham thesis critique] | badged: unverified
+ins-role-construct-repertory-test: written [WebSearch - Kelly reptest, related to Rep Grid, no coefficients found] | badged: unverified
+ins-role-functioning-scale: written [WebSearch - RFS Goodman 1993, interrater .87, four domains] | badged: confirmed
+ins-romantic-attachment-categories: written [WebSearch - Hazan Shaver 1987, superseded by dimensional successors] | badged: unverified

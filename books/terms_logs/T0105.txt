@@ -1,0 +1,50 @@
+ins-battelle-developmental-inventory: written [WebSearch summary] | Newborg BDI-2/BDI-3 confirmed well via search | badged: confirmed
+ins-bayley-scales-of-infant-development: written [WebSearch summary] | Bayley-III/4 confirmed well via search | badged: confirmed
+ins-bead-tap-test: written [WebSearch only] | no instrument found by this name; related Beads Task (JTC reasoning) described | badged: unverified
+ins-beall-situational-upset-scale: written [WebSearch only] | no exact match; related Beall Shame-Guilt Test reference found | badged: unverified
+ins-bear-fedio-inventory: written [WebSearch summary] | Bear & Fedio BFI confirmed well via search, mixed validity evidence noted | badged: confirmed
+ins-beavers-interactional-scales: written [WebSearch summary] | Beavers Systems Model confirmed well via search | badged: confirmed
+ins-beavers-self-report-family-inventory: written [WebSearch summary] | Beavers SFI 1983 confirmed well via search | badged: confirmed
+ins-bech-rafaelsen-mania-scale: written [WebSearch summary] | Bech & Rafaelsen MAS confirmed well via search | badged: confirmed
+ins-bech-rafaelsen-melancholia-scale: written [WebSearch summary] | Bech & Rafaelsen MES confirmed well via search | badged: confirmed
+ins-beck-cognitive-insight-scale: written [WebSearch summary] | Beck BCIS confirmed well via search | badged: confirmed
+ins-beck-depression-inventory-bdi: written [WebSearch summary] | Beck BDI/BDI-II confirmed well via search | badged: confirmed
+ins-beck-depression-inventory-fastscreen: written [WebSearch summary] | BDI-FastScreen confirmed well via search | badged: confirmed
+ins-beck-depression-inventory-for-primary-care: written [WebSearch summary] | BDI-PC confirmed, relation to FastScreen unresolved | badged: confirmed
+ins-beck-hopelessness-scale: written [WebSearch summary] | Beck BHS confirmed well via search | badged: confirmed
+ins-beck-scale-for-suicidal-ideation: written [WebSearch summary] | Beck BSS confirmed well via search | badged: confirmed
+ins-beck-self-concept-test: written [WebSearch only] | no standalone instrument found; related Beck cognitive triad and BSCI-Y described | badged: unverified
+ins-beck-youth-inventories: written [WebSearch summary] | Beck BYI-2 confirmed well via search | badged: confirmed
+ins-beck-youth-inventory-depression-scales: written [WebSearch summary] | BDI-Y subscale of BYI-2 confirmed well via search | badged: confirmed
+ins-bedford-college-interview-schedule: written [WebSearch only] | likely Brown & Harris LEDS variant, exact name not confirmed | badged: unverified
+ins-beery-buktenica-developmental-test-of-visual-motor-integration: written [WebSearch summary] | Beery VMI confirmed well via search, reliability figures conflicting across sources | badged: confirmed
+ins-befindlichkeits-skala: written [WebSearch summary] | von Zerssen Bf-S/Bf-SR confirmed well via search | badged: confirmed
+ins-behavior-and-emotional-rating-scale: written [WebSearch summary] | Epstein & Sharma BERS confirmed well via search | badged: confirmed
+ins-behavior-and-symptom-identification-scale-basis-32: written [WebSearch summary] | BASIS-32 confirmed well via search | badged: confirmed
+ins-behavior-assessment-scale-for-children-3rd-edition-basc-3: written [WebSearch summary] | BASC-3 confirmed well via search | badged: confirmed
+ins-behavior-assessment-system-for-children: written [WebSearch summary] | BASC family confirmed well via search | badged: confirmed
+ins-behavior-assessment-system-for-children-second-edition: written [WebSearch summary] | BASC-2 confirmed via broader BASC family research | badged: confirmed
+ins-behavior-intervention-monitoring-assessment-system: written [WebSearch summary] | BIMAS-2 confirmed well via search | badged: confirmed
+ins-behavior-observation-scale-for-autism: written [WebSearch summary] | Freeman et al. BOS confirmed well via search | badged: confirmed
+ins-behavior-pathology-in-alzheimers-disease-rating-scale: written [WebSearch summary] | Reisberg BEHAVE-AD confirmed well via search | badged: confirmed
+ins-behavior-problems-inventory: written [WebSearch summary] | Rojahn BPI-01/BPI-S confirmed well via search | badged: confirmed
+ins-behavior-rating-inventory-of-executive-function: written [WebSearch summary] | Gioia BRIEF confirmed well via search | badged: confirmed
+ins-behavior-rating-inventory-of-executive-function-adult: written [WebSearch summary] | BRIEF-A confirmed well via search | badged: confirmed
+ins-behavior-restricting-fears-scale: written [WebSearch only] | no standalone instrument found; related gender fear scales described | badged: unverified
+ins-behavior-setting-assessment: written [WebSearch summary] | Barker-based BSA confirmed via 1991 article abstract | badged: confirmed
+ins-behavioral-acculturation-scale: written [WebSearch summary] | Szapocznik BAS confirmed well via search | badged: confirmed
+ins-behavioral-activation-for-depression-scale: written [WebSearch summary] | Kanter BADS confirmed well via search | badged: confirmed
+ins-behavioral-affective-rating-scale: written [WebSearch summary] | likely match to Conger BARS, naming correspondence not fully confirmed | badged: confirmed
+ins-behavioral-and-emotional-rating-scale: written [WebSearch summary] | duplicate manifest listing of Epstein & Sharma BERS | badged: confirmed
+ins-behavioral-and-emotional-screening-system: written [WebSearch summary] | BASC-3 BESS confirmed well via search | badged: confirmed
+ins-behavioral-assertiveness-test-for-children: written [WebSearch summary] | BAT-C confirmed well via search (Hobbs/Walle/Hammersly validation) | badged: confirmed
+ins-behavioral-assertiveness-test-revised: written [WebSearch summary] | BAT-R partially confirmed, scene/scoring detail not found | badged: unverified
+ins-behavioral-assessment-of-pain-questionnaire: written [WebSearch only] | no standalone instrument found; related BAPQ/BioPMovQ described | badged: unverified
+ins-behavioral-assessment-system-for-children: written [WebSearch summary] | duplicate manifest listing of Reynolds & Kamphaus BASC | badged: confirmed
+ins-behavioral-avoidance-tasks-bats: written [WebSearch summary] | Lang & Lazovik BAT tradition confirmed well via search | badged: confirmed
+ins-behavioral-avoidance-test: written [WebSearch summary] | Lang & Lazovik BAT tradition confirmed well via search | badged: confirmed
+ins-behavioral-commitment-worksheet: written [WebSearch only] | likely ACT clinical worksheet, not a standardized instrument | badged: unverified
+ins-behavioral-dyscontrol-scale: written [WebSearch summary] | Kaye/Grigsby BDS confirmed well via search | badged: confirmed
+ins-behavioral-externalizing-dysfunction: written [WebSearch summary] | MMPI-2-RF BXD confirmed well via search | badged: confirmed
+ins-behavioral-inhibition-scale: written [WebSearch summary] | Carver & White BIS/BAS confirmed well via search | badged: confirmed
+ins-behavioral-observation-of-students-in-schools: written [WebSearch summary] | Shapiro BOSS confirmed well via search | badged: confirmed

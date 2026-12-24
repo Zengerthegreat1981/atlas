@@ -1,0 +1,8 @@
+content/en/concepts/con-creolization.md
+content/en/debates/dbt-nature-culture-anthropology.md
+content/en/debates/dbt-substantivism-formalism-economic-anthropology.md
+content/en/studies/gain-of-function-ethics.md
+content/en/schools/sch-anthropological-political-economy.md
+content/en/studies/stu-evans-pritchard-the-nuer.md
+content/en/thinkers/thk-paul-rabinow.md
+content/en/works/wrk-kinship-village.md

@@ -1,0 +1,4 @@
+content/en/works/wrk-syntactic-structures.md
+content/en/works/wrk-talkhis-al-miftah-qazwini.md
+content/en/works/wrk-the-way-we-think-fauconnier-turner.md
+content/en/works/wrk-theses-1929-prague-circle.md

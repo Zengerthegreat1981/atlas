@@ -1,0 +1,50 @@
+ins-devereux-early-childhood-assessment: written [WebSearch - 2013 CFA study, UK measures database, UBC thesis] | badged: confirmed
+ins-devereux-scales-of-mental-disorders: written [WebSearch - Curry & Ilardi 2000, Smith et al. 2000] | badged: confirmed
+ins-devereux-student-strengths-assessment: written [WebSearch - Nickerson & Fishman 2009, Dutch adaptation] | badged: confirmed
+ins-dex-crh-test: written [WebSearch - chronic depression HPA studies, German/Nature studies] | badged: confirmed
+ins-dexamethasone-suppression-test: written [WebSearch - Carroll 1981, APA Task Force, Rush et al.] | badged: confirmed
+ins-diagnostic-adaptive-behavior-scale: written [WebSearch - Tasse et al. 2016, French DABS-F adaptation] | badged: confirmed
+ins-diagnostic-analysis-of-nonverbal-accuracy: written [WebSearch - Nowicki original, Booth et al. 2019 autism sample] | badged: confirmed
+ins-diagnostic-and-statistical-manual-of-mental-disorders-fourth-edition-dsm-iv: written [WebSearch - DSM-IV field trials, mood disorders/ADHD trials] | badged: confirmed
+ins-diagnostic-and-statistical-manual-of-mental-disorders-fourth-edition-text-revision-dsm-iv-tr: written [WebSearch - APA DSM-IV-TR correction material] | badged: confirmed
+ins-diagnostic-criteria-for-psychosomatic-research: written [WebSearch - Fava et al. 1995, Galeazzi et al. 2004] | badged: confirmed
+ins-diagnostic-infant-and-preschool-assessment: written [WebSearch - Scheeringa & Haslett 2010, Danish/Dutch validations] | badged: confirmed
+ins-diagnostic-interview-children-adolescents: written [WebSearch - Spanish DICA-R adaptation studies] | badged: confirmed
+ins-diagnostic-interview-for-adhd-in-adults: written [WebSearch - Ramos-Quiroga 2016, Korean/Farsi/Italian DIVA-5 validations] | badged: confirmed
+ins-diagnostic-interview-for-anxiety-mood-and-obsessive-compulsive-and-related-neuropsychiatric-disorders-diamond: written [WebSearch - Tolin et al. 2018, DIAMOND-KID] | badged: confirmed
+ins-diagnostic-interview-for-borderlines-revised-dib-r: written [WebSearch - Zanarini et al. 1989/2002, French/Chinese/Spanish validations] | badged: confirmed
+ins-diagnostic-interview-for-depressive-personality: written [WebSearch - Gunderson et al. 1994, Spanish validation] | badged: confirmed
+ins-diagnostic-interview-for-dsm-iv-personality-disorders-dipd-iv: written [WebSearch - CLPS 2000, Spanish S-DIPD-IV] | badged: confirmed
+ins-diagnostic-interview-for-gambling-schedule: written [WebSearch - DIGS/DIGS-S 2010 study, South African PGSI study] | badged: confirmed
+ins-diagnostic-interview-for-genetic-studies: written [WebSearch - Nurnberger et al. 1994, French/Croatian validations] | badged: confirmed
+ins-diagnostic-interview-for-narcissism: written [WebSearch - Gunderson/Ronningstam/Bodkin 1990, specific figures not accessible] | badged: unverified
+ins-diagnostic-interview-for-personality-pathology-in-icd-11-dipp-11: written [WebSearch - Hogrefe publisher only, 2025 release] | badged: unverified
+ins-diagnostic-interview-schedule-antisocial-section: written [WebSearch - Cottler et al. 1998, Robins et al. 1982] | badged: confirmed
+ins-diagnostic-interview-schedule-dis: written [WebSearch - Robins/Helzer 1981/1982 foundational papers] | badged: confirmed
+ins-diagnostic-interview-schedule-for-children: written [WebSearch - DISC-R/2.1/IV/5 studies, typo fixed] | badged: confirmed
+ins-diary-measures: written [WebSearch - EMA/diary coordinated analysis, 2025 scoping review] | badged: confirmed
+ins-dichotic-listening-task: written [WebSearch - Kimura foundational work, smartphone validation] | badged: confirmed
+ins-dickman-impulsiveness-scale: written [WebSearch - Dickman 1990, Italian/Portuguese validations, cross-linked duplicate] | badged: confirmed
+ins-dickman-impulsivity-inventory: written [WebSearch - same instrument as Dickman Impulsiveness Scale, cross-linked] | badged: confirmed
+ins-differential-abilities-scale: written [WebSearch - Elliott DAS-II, Trundt/Canivez studies, cross-linked duplicate] | badged: confirmed
+ins-differential-ability-scales: written [WebSearch - same instrument as Differential Abilities Scale, cross-linked] | badged: confirmed
+ins-differential-affect-scale: written [WebSearch - likely Izard DES, source mismatch noted] | badged: unverified
+ins-differential-aptitude-test: written [WebSearch - DAT fifth edition review, Dutch/Irish validity studies] | badged: confirmed
+ins-differential-aptitude-test-battery: written [WebSearch - same DAT instrument, cross-linked] | badged: confirmed
+ins-differential-aptitude-tests: written [WebSearch - same DAT instrument, cross-linked] | badged: confirmed
+ins-differential-emotions-scale: written [WebSearch - Izard DES, Boyle 1984 review] | badged: confirmed
+ins-differential-personality-inventory: written [WebSearch - Jackson & Carlson 1969/1973] | badged: confirmed
+ins-differential-values-inventory: written [WebSearch - no exact match found, possible Russian AVDS match] | badged: unverified
+ins-differentiation-analytical-inventory: written [WebSearch - assumed DSI/DSI-R, Skowron & Friedlander 1998] | badged: unverified
+ins-differentiation-of-self-inventory: written [WebSearch - Skowron & Friedlander 1998, confirmed DSI slug, cross-linked] | badged: confirmed
+ins-differentiation-relatedness-scale: written [WebSearch - Blatt object representations scale] | badged: confirmed
+ins-diffusion-tensor-imaging-dti: written [WebSearch - multimodal youth/Huntington's/multi-site studies, typo fixed] | badged: confirmed
+ins-digit-cancellation-test: written [WebSearch - Hatta D-CAT, Della Sala 1992, SMDCT 2024] | badged: confirmed
+ins-digit-symbol-substitution-test: written [WebSearch - 2023 digital DSST validation, cross-linked duplicate] | badged: unverified
+ins-digit-symbol-subtest: written [WebSearch - same WAIS task, cross-linked] | badged: unverified
+ins-dimensional-apathy-scale: written [WebSearch - Radakovic & Abrahams 2014/2016/2020, typo fixed] | badged: confirmed
+ins-dimensional-assessment-of-pathological-personality: written [WebSearch - Livesley & Jackson DAPP-BQ, typo fixed] | badged: confirmed
+ins-dimensional-assessment-of-personality-pathology-basic-questionnaire-dapp-bq: written [WebSearch - same DAPP-BQ, cross-linked duplicate] | badged: confirmed
+ins-dimensional-assessment-of-personality-pathology-dapp: written [WebSearch - same DAPP-BQ, cross-linked duplicate] | badged: confirmed
+ins-dimensional-clinical-personality-inventory-2-idcp-2: written [WebSearch - Carvalho IDCP-2, 2021 Colombian study] | badged: confirmed
+ins-dimensional-obsessive-compulsive-scale: written [WebSearch - Abramowitz et al 2010, Spanish/Persian/Norwegian versions] | badged: confirmed

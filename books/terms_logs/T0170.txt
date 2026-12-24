@@ -1,0 +1,50 @@
+ins-self-compassion-scale-short-form: written [WebSearch - SCS-SF Raes 2011, alpha .86, mixed replications] | badged: confirmed
+ins-self-concept-and-identity-measure-scim: written [WebSearch - SCIM Kaufman, alpha .89, Dutch/Swedish adaptations] | badged: confirmed
+ins-self-concept-scale-for-children-qasim: written [WebSearch - no exact coefficients found, Arabic] | badged: unverified
+ins-self-concept-scale-for-girls-al-nuaimi: written [WebSearch - no exact coefficients found, Arabic] | badged: unverified
+ins-self-confrontation-method: written [WebSearch - Hermans SCM, no specific coefficients found] | badged: unverified
+ins-self-conscious-affect-and-attribution-inventory: written [WebSearch - SCAAI Tangney 1990, TOSCA omega .77/.81] | badged: confirmed
+ins-self-control-scale-for-adolescents: written [WebSearch - no exact match, related Arab university scales] | badged: unverified
+ins-self-control-schedule: written [WebSearch - Rosenbaum 1980, Richards 1985 construct validity] | badged: confirmed
+ins-self-description-questionnaire: written [WebSearch - SDQ Marsh family I/II/III, Shavelson model] | badged: confirmed
+ins-self-directed-search-sds: written [WebSearch - SDS Holland RIASEC, KR-20 .90-.94] | badged: confirmed
+ins-self-disclosure-situations-survey: written [WebSearch - SDSS Chelune 1976, hypothetical situations only] | badged: unverified
+ins-self-efficacy-scales-for-agoraphobia: written [WebSearch - no confirmed source, Williams Kinney Falbo 1989] | badged: unverified
+ins-self-efficacy-to-control-a-panic-attack-questionnaire: written [WebSearch - no exact validation study found] | badged: unverified
+ins-self-harm-behavior-questionnaire: written [WebSearch - SHBQ Gutierrez 2001, adolescent n=1386] | badged: confirmed
+ins-self-injurious-thoughts-and-behaviors-interview: written [WebSearch - SITBI Nock 2007, strong interrater reliability] | badged: confirmed
+ins-self-injury-implicit-association-test: written [WebSearch - SI-IAT Nock Banaji 2007, contested predictive validity] | badged: confirmed
+ins-self-injury-questionnaire: written [WebSearch - SIQ Santa Mina 2006, alpha .83] | badged: confirmed
+ins-self-injury-trauma-scale: written [WebSearch - SIT Scale Iwata 1990, no formal reliability data] | badged: unverified
+ins-self-liking-self-competence-scale: written [WebSearch - SLCS-R Tafarodi Swann, Spanish/Turkish adaptations] | badged: confirmed
+ins-self-management-time-guide: written [WebSearch - no document found, VA brief CBT manual worksheet] | badged: unverified
+ins-self-monitoring-of-expressive-behavior-scale: written [WebSearch - Snyder 1974 SMS, bivariate model debate] | badged: confirmed
+ins-self-object-differentiation-and-mutuality-of-autonomy-scale: written [WebSearch - Urist MOA Scale, kappa .83] | badged: confirmed
+ins-self-ordered-pointing-task: written [WebSearch - SOPT Petrides Milner 1982, ICC .82 total errors] | badged: confirmed
+ins-self-perception-profile-for-adolescents: written [WebSearch - SPPA Harter 1988, Brazilian alpha .60-.88] | badged: confirmed
+ins-self-perception-profile-for-children: written [WebSearch - SPPC Harter, alpha .83-.95] | badged: confirmed
+ins-self-presentation-tactics-scale: written [WebSearch - SPTS Lee Quigley 1999, alpha .93 overall] | badged: confirmed
+ins-self-rated-emotional-intelligence-scale: written [WebSearch - Schutte SREIS, alpha .87] | badged: confirmed
+ins-self-rating-anxiety-scale: written [WebSearch - Zung SAS 1971, scoring criteria misuse] | badged: confirmed
+ins-self-rating-mania-inventory: written [WebSearch - likely SRMI, attribution unconfirmed] | badged: unverified
+ins-self-reflection-and-insight-scale-for-youth: written [WebSearch - SRIS-Y Sauter 2010, n=215] | badged: confirmed
+ins-self-report-family-instrument: written [WebSearch - SFI Beavers, alpha .84-.93] | badged: confirmed
+ins-self-report-jealousy-scale: written [WebSearch - SRJS Bringle 1979, no coefficients found] | badged: unverified
+ins-self-report-manic-inventory: written [WebSearch - SRMI Shugar 1992, two factors identified] | badged: confirmed
+ins-self-report-measure-of-family-functioning: written [WebSearch - McMaster FAD, GF6+ short form] | badged: confirmed
+ins-self-report-psychopathy-scale-iii-srp-iii: written [WebSearch - SRP-III Paulhus Neumann Hare, mixed factor fit] | badged: confirmed
+ins-self-stigma-of-mental-illness-scale: written [WebSearch - SSMIS Corrigan 2006, n=423 non-clinical] | badged: confirmed
+ins-semantic-differential-test: written [WebSearch - Osgood 1950s, no built-in reliability method] | badged: confirmed
+ins-semi-structured-interview-for-dsm-5-personality-functioning-stip-5-1: written [WebSearch - STiP-5.1 Hutsebaut 2017, Czech/German/Estonian] | badged: confirmed
+ins-semi-structured-interview-guide-stress-npd: written [WebSearch - no direct source found, Arabic] | badged: unverified
+ins-semistructured-clinical-interview-for-children-and-adolescents: written [WebSearch - SCICA ASEBA, test-retest .78] | badged: confirmed
+ins-semmes-body-placing-test: written [WebSearch - no direct source, related SWMT] | badged: unverified
+ins-senior-apperception-technique: written [WebSearch - SAT elderly variation, no coefficients found] | badged: unverified
+ins-sensation-seeking-and-anxiety-states-scales: written [WebSearch - no exact scale found, related SSS-V/BSSS-8] | badged: unverified
+ins-sensation-seeking-scales: written [WebSearch - Zuckerman SSS-V 1978, Arnett critique] | badged: confirmed
+ins-sensational-interests-questionnaire: written [WebSearch - SIQ Egan 1999, five dimensions] | badged: confirmed
+ins-sense-of-hyper-positive-self-scale: written [WebSearch - SHPSS Lam 2009, bipolar I] | badged: unverified
+ins-sense-of-mastery-scale: written [WebSearch - Pearlin Mastery Scale, 7-item vs 5-item debate] | badged: confirmed
+ins-sense-of-relatedness-scale: written [WebSearch - no exact match, related Relatedness-Exclusion Scale] | badged: unverified
+ins-sensitivity-to-punishment-and-sensitivity-to-reward-questionnaire: written [WebSearch - SPSRQ Torrubia 2001, factor structure debated] | badged: confirmed
+ins-sensitivity-to-rejection-scale: written [WebSearch - Arabic, Downey Feldman based, alpha ~.81] | badged: unverified

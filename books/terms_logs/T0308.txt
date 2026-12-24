@@ -1,0 +1,28 @@
+NOTE: T0308 is a mixed list (24 tec- rows out of scope for concepts task + 26 con- rows). Only con- rows processed/logged below.
+con-10-000-hour-rule: written [WebSearch - Ericsson 1993, Gladwell popularization] | badged: confirmed
+con-2-arachidonoylglycerol: written [WebSearch - 2-AG endocannabinoid, typo fixed] | badged: confirmed
+con-4e-cognition: written [WebSearch - embodied/embedded/enacted/extended] | badged: confirmed
+con-5-httlpr-ocr2267: written [WebSearch - serotonin transporter polymorphism, typo fixed] | badged: confirmed
+con-5-hydroxyindoleacetic-acid-5-hiaa: written [WebSearch - CSF 5-HIAA aggression, typo fixed] | badged: confirmed
+con-90-10-principle: written [WebSearch - Covey attribution, secondhand sourcing] | badged: unverified
+con-a-b-c-child-behavior-model: written [WebSearch - ABA three-term contingency] | badged: confirmed
+con-a-b-c-model: written [WebSearch - Ellis REBT ABC/ABCDE] | badged: confirmed
+con-a-o-b-c-paradigm: written [WebSearch - no exact label match, four-term contingency context] | badged: unverified
+con-ab-evaluation-design: written [WebSearch - single-subject AB design] | badged: confirmed
+con-abaissement-du-niveau-mental: written [WebSearch - Jung/Janet concept] | badged: confirmed
+con-abandoned-child-mode: written [WebSearch - schema therapy, no exact Young match] | badged: unverified
+con-abandonment: written [WebSearch - general concept] | badged: confirmed
+con-abandonment-anxiety: written [WebSearch - attachment theory link] | badged: confirmed
+con-abandonment-complex: written [WebSearch - Arabic term, no distinct English construct found] | badged: unverified
+con-abandonment-depression: written [WebSearch - Masterson object relations] | badged: confirmed
+con-abandonment-engulfment-cycle: written [WebSearch - BPD relational pattern, popular sources] | badged: unverified
+con-abandonment-instability-schema: written [WebSearch - Young EMS, Disconnection/Rejection domain] | badged: confirmed
+con-abandonment-reaction: written [WebSearch - general abandonment features, APA source not directly accessed] | badged: unverified
+con-abandonment-schema: written [WebSearch - Young EMS] | badged: confirmed
+con-abandonment-shock: written [WebSearch - Kathleen Adams, exact phrase unconfirmed, linked to chronic shock concept] | badged: unverified
+con-abandonment-wound: written [WebSearch - popular self-help framing, no clinical source] | badged: unverified
+con-abasement: written [WebSearch - Murray psychogenic needs] | badged: confirmed
+con-abasement-need: written [WebSearch - Murray psychogenic needs] | badged: confirmed
+con-abasia: written [WebSearch - astasia-abasia, conversion disorder] | badged: confirmed
+con-abbotts-formula: written [WebSearch - toxicology origin, psychometric application unconfirmed] | badged: unverified
+LIST T0308 (con- rows only) COMPLETE: 26/26 con- entries done. 24 tec- rows in this list are out of scope and untouched.

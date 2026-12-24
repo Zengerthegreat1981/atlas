@@ -1,0 +1,50 @@
+ins-negative-acts-questionnaire: written [WebSearch - NAQ-R Einarsen 2009, 40+ country use] | badged: confirmed
+ins-negative-affectivity-self-statement-questionnaire: written [WebSearch - NASSQ Ronan Kendall Rowe 1994, NASSQ-A cutoff] | badged: confirmed
+ins-negative-alcohol-metacognitions-scale: written [WebSearch - NAMS Spada Wells, French/Persian validations] | badged: confirmed
+ins-negative-beliefs-about-rumination-scale: written [WebSearch - NBRS, mixed factor structure findings] | badged: confirmed
+ins-negative-core-beliefs-inventory: written [WebSearch - Osmo 2018 NCBI dev, Urdu/Brazilian adaptations] | badged: confirmed
+ins-negative-expressivity-scale: written [WebSearch - Barchard NES conference poster, BEQ/ISEE context] | badged: unverified
+ins-negative-symptom-assessment: written [WebSearch - NSA-16 structure, clinical trial SAPs, NSA-4/NSA-15 validations] | badged: confirmed
+ins-negative-treatment-indicators-scale: written [WebSearch - MMPI-2 TRT scale, Clark 1996 chronic pain study] | badged: confirmed
+ins-negative-work-attitudes-scale: written [WebSearch - no direct source found; related constructs noted] | badged: unverified
+ins-negotiation-personality-style-perception-scale: written [WebSearch EN+AR - no exact match found; Arabic textbook source, contextual only] | badged: unverified
+ins-negotiation-process-style-scale: written [WebSearch EN - no exact match; dual-concerns/C-OAR-SE context noted] | badged: unverified
+ins-negotiator-ethical-level-scale: written [WebSearch EN+AR - no exact match; SINS scale noted as related but distinct] | badged: unverified
+ins-nelson-denny-reading-comprehension-test: written [WebSearch - NDRT Forms I/J publisher reliability, validity concerns 2013 passageless study] | badged: confirmed
+ins-neosexism-scale: written [WebSearch - Tougas Brown Beaton Joly 1995, British/Spanish validations] | badged: confirmed
+ins-network-or-relationships-inventory: written [WebSearch - Furman Buhrmester NRI versions 1985/2009] | badged: confirmed
+ins-neurobehavioral-evaluation-system: written [WebSearch - NES2/NES3 CDC validation studies, MS/Parkinson's sensitivity study] | badged: confirmed
+ins-neurobehavioral-rating-scale: written [WebSearch - Levin NRS, NRS-R TBI trial correlations, Turkish adaptation] | badged: confirmed
+ins-neurological-disorders-depression-inventory: written [WebSearch - NDDI-E 6-item screening, Persian/Thai validations, NDDI-E-Y] | badged: confirmed
+ins-neuropathic-pain-symptom-inventory: written [WebSearch - Bouhassira 2004 NPSI, Portuguese/Japanese validations] | badged: confirmed
+ins-neurophysiology-of-pain-questionnaire: written [WebSearch - original NPQ, Catley R-NPQ revision, Brazilian/Turkish adaptations] | badged: confirmed
+ins-neuropsi: written [WebSearch - Ostrosky Ardila Rosselli 1999, schizophrenia validation] | badged: confirmed
+ins-neuropsych-questionnaire: written [WebSearch - CNS Vital Signs NPQ 207-item adult/pediatric, NPQ-SF] | badged: confirmed
+ins-neuropsychiatric-inventory: written [WebSearch - Cummings NPI 1994/1997, NPI-Q, NPI-C international validation] | badged: confirmed
+ins-neuropsychological-assessment-battery: written [WebSearch - Stern White 2003 NAB, co-normed modules] | badged: confirmed
+ins-neuropsychological-status-examination: written [WebSearch - identified as RBANS, Randolph 1998, 12 subtests/5 domains] | badged: confirmed
+ins-neuropsychological-test: written [WebSearch - general concept term, APA/field context; no single instrument] | badged: unverified
+ins-neuropsychological-testing: written [WebSearch - general practice term, ICD-11 neurocognitive disorders context] | badged: unverified
+ins-neurotic-behavior-scale-for-university-students: written [WebSearch AR - no exact match found; related Arabic neuroticism/resilience studies noted] | badged: unverified
+ins-neuroticism-extroversion-openness-personality-inventory-revised: written [WebSearch - Costa McCrae NEO-PI-R structure, reliability, Widiger critique] | badged: confirmed
+ins-neurotriage: written [WebSearch - NeuroTriage pupillometry device, NCT03761641 pilot study] | badged: unverified
+ins-new-age-orientation-scale: written [WebSearch - no exact match; Doktor 18-item New Age scale noted as related] | badged: unverified
+ins-new-ecological-paradigm-scale: written [WebSearch - Dunlap Van Liere 1978/2000 NEP-R, dimensionality debate] | badged: confirmed
+ins-new-sexual-satisfaction-scale: written [WebSearch - Stulhofer 2010 NSSS, NSSS-S cross-cultural validations] | badged: confirmed
+ins-new-word-learning-test: written [WebSearch - no exact match; novel word learning paradigm context noted] | badged: unverified
+ins-new-york-teacher-rating-scale: written [WebSearch - no exact match; teacher rating scale category context noted] | badged: unverified
+ins-newcastle-diagnostic-scales: written [WebSearch - Carney Roth Garside 1965, Davidson 1984, Zimmerman 1986 validations] | badged: confirmed
+ins-nichols-internet-addiction-scale: written [WebSearch - Nichols Nicki 2004 IAS, Turkish/Polish adaptations] | badged: confirmed
+ins-nichq-vanderbilt-assessment-scale: written [WebSearch - NICHQ Vanderbilt parent/teacher forms, AAP scoring] | badged: confirmed
+ins-nida-modified-assist: written [WebSearch - WHO ASSIST 3.0 enhancement, Oga 2020 pregnancy validation] | badged: confirmed
+ins-nih-toolbox-for-the-assessment-of-neurological-and-behavioral-function: written [WebSearch - 4 batteries, Cognition Battery validation studies, Spanish version] | badged: confirmed
+ins-nimh-core-neuropsychological-battery: written [WebSearch - no exact match; MATRICS MCCB noted as closely related NIMH battery] | badged: unverified
+ins-nimh-trichotillomania-impairment-scale: written [WebSearch - small 22-person preliminary study, NIMH-TSS sibling scale reliability issues] | badged: unverified
+ins-nimh-trichotillomania-scales: written [WebSearch - combined NIMH-TSS/TIS overview, reliability concerns documented] | badged: unverified
+ins-nisonger-child-behavior-rating-form: written [WebSearch - NCBRF structure, Rowe 2010 reliability, 2011 validity study] | badged: confirmed
+ins-non-suicidal-self-injury-disorder-scale: written [WebSearch - Victor Davis Klonsky 2016 NSSIDS, DSM-5 NSSID context] | badged: confirmed
+ins-nonattachment-scale-short-form: written [WebSearch - NAS-7 Sahdra Shaver, NAS-SF Chio Lai Mak IRT version] | badged: confirmed
+ins-nonsexual-experience-seeking-scale: written [WebSearch - no exact match; Zuckerman SSS Experience Seeking subscale noted as related] | badged: unverified
+ins-nonverbal-accommodation-analysis-system: written [WebSearch - D'Agostino Bylund 2010 NAAS, CAT theory, oncology consultation study] | badged: confirmed
+ins-nonverbal-medical-symptom-validity-test: written [WebSearch - Green NV-MSVT, Armistead-Jehle Gervais 2011 TOMM comparison] | badged: confirmed
+ins-nonverbal-personality-questionnaire: written [WebSearch - Paunonen Jackson 2004 NPQ, 136-item picture-based, FF-NPQ short form] | badged: confirmed

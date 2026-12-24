@@ -1,0 +1,50 @@
+ins-trade-test: written [WebSearch - general category, no specific instrument] | badged: unverified
+ins-traditional-family-ideology-scale: written [WebSearch - TFI Levinson Huffman 1955] | badged: unverified
+ins-traditional-liberated-content-scale: written [WebSearch - no exact match, 1983 article] | badged: unverified
+ins-trainability-tests: written [WebSearch - general category] | badged: unverified
+ins-training-in-psychotherapy-tool: written [WebSearch - RAND TIP tool] | badged: unverified
+ins-trait-anger-expression-inventory: written [WebSearch - STAXI Spielberger] | badged: confirmed
+ins-trait-anger-scale: written [WebSearch - STAXI trait subscale, cross-linked] | badged: confirmed
+ins-trait-arousal-scale: written [WebSearch - no exact match, related STI-R Strelau] | badged: unverified
+ins-trait-emotional-intelligence-questionnaire: written [WebSearch - TEIQue Petrides] | badged: confirmed
+ins-trait-forgivingness-scale: written [WebSearch - TFS Berry 2005] | badged: confirmed
+ins-trait-meta-mood-scale: written [WebSearch - TMMS Salovey 1995] | badged: confirmed
+ins-trait-robustness-of-self-confidence-inventory: written [WebSearch - TROSCI Beattie 2011] | badged: confirmed
+ins-trait-sport-confidence-inventory: written [WebSearch - TSCI Vealey 1986] | badged: confirmed
+ins-transgender-adaptation-and-integration-measure: written [WebSearch - TGAIM Sjoberg] | badged: confirmed
+ins-transgression-narrative-test-of-forgivingness: written [WebSearch - TNTF Berry 2001] | badged: confirmed
+ins-transgression-related-interpersonal-motivations-inventory: written [WebSearch - TRIM McCullough] | badged: confirmed
+ins-transition-behavior-scale: written [WebSearch - TBS-2 McCarney Anderson 2000] | badged: confirmed
+ins-trauma-and-attachment-belief-scale: written [WebSearch - TABS Pearlman] | badged: confirmed
+ins-trauma-and-dissociation-symptoms-interview: written [WebSearch - TADS-I Boon, no psychometrics found, typo fixed] | badged: unverified
+ins-trauma-content-index: written [WebSearch - TCI Armstrong Loewenstein 1990] | badged: confirmed
+ins-trauma-event-screening-instrument-for-children: written [WebSearch - TESI-C, no psychometrics found, typo fixed] | badged: unverified
+ins-trauma-history-questionnaire: written [WebSearch - THQ Green 1996] | badged: confirmed
+ins-trauma-play-scale: written [WebSearch - TPS Myers Bratton Hagen Findling 2011] | badged: confirmed
+ins-trauma-screening-questionnaire: written [WebSearch - TSQ Brewin 2002, typo fixed] | badged: confirmed
+ins-trauma-symptom-checklist: written [WebSearch - TSC-40/33 Briere, cross-linked with TSCC/TSCYC/TSI] | badged: confirmed
+ins-trauma-symptom-checklist-for-children: written [WebSearch - TSCC Briere 1996, cross-linked, typo fixed] | badged: confirmed
+ins-trauma-symptom-checklist-for-young-children: written [WebSearch - TSCYC Briere 2001, cross-linked, typo fixed] | badged: confirmed
+ins-trauma-symptom-inventory: written [WebSearch - TSI/TSI-2 Briere, cross-linked with TSC] | badged: confirmed
+ins-trauma-symptoms-of-discrimination-scale: written [WebSearch - TSDS Williams 2018] | badged: confirmed
+ins-traumatic-events-screening-inventory: written [WebSearch - no exact match, cross-linked with TESI-C] | badged: unverified
+ins-traumatic-life-events-questionnaire: written [WebSearch - TLEQ Kubany 2000] | badged: confirmed
+ins-traumatic-memory-interview: written [WebSearch - no exact match, related MAI/ITEC/TMQQ/ITI, typo fixed] | badged: unverified
+ins-traumatic-stress-schedule: written [WebSearch - TSS Norris 1990] | badged: confirmed
+ins-treatment-ambivalence-questionnaire: written [WebSearch - TAQ Rowa 2014] | badged: confirmed
+ins-treatment-evaluation-inventory: written [WebSearch - TEI Kazdin French Sherick 1981] | badged: confirmed
+ins-treatment-misconception: written [WebSearch - therapeutic misconception concept, Appelbaum 1982] | badged: unverified
+ins-treatment-outcome-package: written [WebSearch - TOP Kraus Seligman Jordan 2005] | badged: confirmed
+ins-treatment-readiness-scale: written [WebSearch - general category, multiple related instruments] | badged: unverified
+ins-treatment-self-regulation-questionnaire: written [WebSearch - TSRQ Ryan Connell 1989] | badged: confirmed
+ins-tree-drawing-test: written [WebSearch - Baum Koch test] | badged: confirmed
+ins-treponemal-testing: written [WebSearch - Reeves 1996, Henning 2012, typo fixed] | badged: confirmed
+ins-triage-assessment-form-crisis-intervention: written [WebSearch - Myer 2006, no psychometrics found] | badged: unverified
+ins-triage-assessment-scale-for-students-in-learning-environments: written [WebSearch - no exact match, related TAS:O] | badged: unverified
+ins-triarchic-psychopathy-measure-tripm: written [WebSearch - TriPM Patrick 2010] | badged: confirmed
+ins-trichotillomania-diagnostic-interview: written [WebSearch - TDI/TDI-R Rothbaum Ninan 1994, typo fixed] | badged: confirmed
+ins-tridimensional-personality-questionnaire-tpq: written [WebSearch - TPQ Cloninger, Sher 1995] | badged: confirmed
+ins-trier-social-stress-task-tsst: written [WebSearch - TSST] | badged: confirmed
+ins-trimmed-machiavellianism-scale: written [WebSearch - MACH* trimmed MACH-IV] | badged: unverified
+ins-truax-relationship-questionnaire: written [WebSearch - no exact match, Truax 1966 critique, related B-L RI] | badged: unverified
+ins-true-response-inconsistency-scale: written [WebSearch - TRIN MMPI] | badged: confirmed

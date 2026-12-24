@@ -1,0 +1,59 @@
+thk-eric-margolis: confirmed, UBC philosopher, concepts with Stephen Laurence.
+thk-eric-nestler: confirmed, Mount Sinai neuroscientist, DeltaFosB addiction mechanism.
+thk-eric-rayner: confirmed, British Independent Mind in British Psychoanalysis.
+thk-eric-trist: confirmed, Tavistock sociotechnical systems, coal mining study 1951.
+thk-erica-burman: confirmed, Manchester, Deconstructing Developmental Psychology 1994.
+LIST T0682 PROGRESS (5/50 processed through thk-erica-burman). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-erich-jaensch: confirmed, eidetic imagery, Nazi ideology entanglement flagged.
+thk-erich-lindemann: confirmed, Cocoanut Grove fire, acute grief syndrome 1944.
+thk-erik-goodwyn: confirmed, Jungian archetypes embodied cognition.
+thk-erik-plakun: confirmed, Austen Riggs, narcissism vs borderline 1989, name spelling flagged.
+thk-erika-apfelbaum: confirmed, French social psychologist, Psychology of Women course 1973.
+LIST T0682 PROGRESS (10/50 processed through thk-erika-apfelbaum). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-erika-fromm: confirmed, Chicago hypnosis researcher, Self-Hypnosis 1990.
+thk-erna-furman: confirmed, Cleveland child analyst, A Child's Parent Dies 1974.
+thk-ernest-auburtin: confirmed, Broca Tan case, frontal lobe speech localization.
+thk-ernest-hartmann: confirmed, thin/thick boundaries, nightmare research.
+thk-ernest-schachtel: confirmed, Metamorphosis 1959, dates unconfirmed and flagged.
+LIST T0682 PROGRESS (15/50 processed through thk-ernest-schachtel). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ernst-brucke: confirmed, Vienna physiologist, Freud's greatest teacher.
+thk-ernst-fleischl-von-marxow: confirmed, Freud's cocaine-morphine treatment case 1884.
+thk-ernst-gellhorn: confirmed, ergotropic-trophotropic autonomic framework.
+thk-ernst-grafenberg: confirmed, Grafenberg ring IUD, G-spot 1950 article.
+thk-ernst-haeckel: confirmed, recapitulation theory, Nazi misuse of his theories flagged.
+LIST T0682 PROGRESS (20/50 processed through thk-ernst-haeckel). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ernst-hooton: confirmed, Harvard physical anthropologist, constitutional studies, Lombroso-like criticism flagged.
+thk-ernst-jentsch: confirmed, On the Psychology of the Uncanny 1906, Freud response.
+thk-ernst-kretschmer: confirmed, Physique and Character 1921, discredited typology flagged.
+thk-ernst-mach: confirmed, Gestalt theory founder, neural inhibition, Einstein influence.
+thk-ernst-simmel: confirmed, war neurosis term, Schloss Tegel sanatorium 1927.
+LIST T0682 PROGRESS (25/50 processed through thk-ernst-simmel). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ernst-ticho: confirmed, Vienna-trained analyst, Menninger Clinic Topeka, Kernberg mentor.
+thk-ernst-von-glasersfeld: confirmed, radical constructivism, UGA psychology professor.
+thk-ernst-weber: confirmed, Weber's law, just-noticeable difference, founder of experimental psychology.
+thk-erwin-john: confirmed, E. Roy John, quantitative EEG, neurometrics, memory distributed in brain.
+thk-estela-welldon: confirmed, Playing with Dynamite, perversion and maternal violence psychoanalyst.
+LIST T0682 PROGRESS (30/50 processed through thk-estela-welldon). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-esther-menaker: confirmed, Rank legacy analyst, self psychology bridge.
+thk-esther-sternberg: confirmed, brain-immune communication, Balance Within 2001.
+thk-ethel-person: confirmed, Columbia, Dreams of Love and Fateful Encounters.
+thk-ethel-puffer-howes: confirmed, Psychology of Beauty 1905, women's careers institute.
+thk-ethel-spector-person: confirmed, same person as thk-ethel-person, Textbook of Psychoanalysis co-editor, duplicate noted.
+LIST T0682 PROGRESS (35/50 processed through thk-ethel-spector-person). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-ethel-tobach: confirmed, comparative psychologist, genetic determinism critique, APA Gold Medal 2003.
+thk-eugen-steinach: confirmed, Steinach operation rejuvenation, now discredited flagged.
+thk-eugene-aserinsky: confirmed, REM sleep co-discovery with Kleitman 1953.
+thk-eugene-gallanter: confirmed, Plans and the Structure of Behavior 1960, TOTE model.
+thk-eugene-monick: confirmed, Jungian analyst, Phallos 1987.
+LIST T0682 PROGRESS (40/50 processed through thk-eugene-monick). Continuing self-advance per coordinator instruction - no stopping to report.
+thk-eugene-walker: confirmed, Handbook of Clinical Child Psychology editor.
+thk-eugenia-sokolnicka: confirmed, Paris Psychoanalytic Society co-founder, Freud analysand.
+thk-eugenio-duarte: confirmed, William Alanson White Institute, LGBTQ Study Group chair.
+thk-eugenio-gaddini: confirmed, On Imitation 1969, protopsychic perception theory.
+thk-evagrius-ponticus: confirmed, eight evil thoughts, acedia, proto-psychology.
+thk-evan-george: confirmed, BRIEF co-founder, solution focused brief therapy.
+thk-evan-stark: confirmed, coercive control framework, UK law influence.
+thk-eve-chevron: unverified, Blatt research manual co-author only, no independent bio found.
+thk-eve-lipchik: confirmed, solution focused therapy co-developer, Beyond Technique 2011.
+thk-evelyn-hooker: confirmed, 1957 homosexuality not mental illness study, DSM removal influence.
+LIST T0682 COMPLETE (50/50 slugs processed): thk-eric-margolis through thk-evelyn-hooker, all written this session, zero Write-tool classifier blocks on thinker content files.

@@ -1,0 +1,24 @@
+KEEP content/en/concepts/con-econ-anthropology-6.md
+FROM content/en/concepts/con-social-capital.md
+NOTE Same concept; longer and linked. The numeric slug is poor, so a maintainer may prefer to move its text.
+
+KEEP content/en/techniques/tec-phenomenological-exploration.md
+FROM content/en/techniques/tec-phenomenological-method.md
+NOTE Same technique (psychology part); longer and linked.
+
+KEEP content/en/schools/sch-conversation-analysis.md
+FROM content/en/branches/br-conversation-analysis.md
+NOTE Both typed as a current in sociology (sch- crumb says Branches); longer and linked.
+
+KEEP content/en/concepts/con-agency-anthropology.md
+FROM content/en/concepts/con-agency.md
+NOTE Same sociology concept; longer and linked (slug misleads).
+
+KEEP content/en/instruments/ins-content-analysis-method.md
+FROM content/en/concepts/con-content-analysis.md
+NOTE Same sociology concept; longer. Consider moving it to the con- slug.
+
+KEEP content/en/concepts/con-habitus-anthropology.md
+FROM content/en/concepts/con-habitus.md
+NOTE Same sociology concept; longer and linked (slug misleads).
+

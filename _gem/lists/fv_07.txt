@@ -1,0 +1,9 @@
+content/en/works/wrk-canon-ibn-sina.md
+content/en/works/wrk-diwan-rumi.md
+content/en/works/wrk-governance-mawardi.md
+content/en/works/wrk-ihya-ulum-al-din.md
+content/en/works/wrk-incoherence-incoherence.md
+content/en/works/wrk-kitab-sibawayhi.md
+content/en/works/wrk-liberation-women.md
+content/en/works/wrk-metaphysics-ibn-sina.md
+content/en/works/wrk-womens-liberation-saadawi.md

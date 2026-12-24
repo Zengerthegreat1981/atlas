@@ -1,11 +1,28 @@
 {
-  "total_files": 4966,
-  "parse_warnings": 0,
-  "parse_warning_examples": [],
+  "total_files": 6834,
+  "parse_warnings": 118,
+  "parse_warning_examples": [
+    "content/en/instruments/ins-abuse-of-women-at-work-questionnaire.md:17: edges: item without rel: id: \"ins-abuse-of-women-questionnaire\", title",
+    "content/en/instruments/ins-abuse-of-women-questionnaire.md:17: edges: item without rel: id: \"ins-abuse-of-women-at-work-questionnaire",
+    "content/en/instruments/ins-age-scale.md:17: edges: item without rel: id: \"ins-age-equivalent-scale\", title: \"Age-E",
+    "content/en/instruments/ins-aggressive-behavior-scale.md:17: edges: item without rel: id: \"ins-aggressive-behavior-scale-adolescent",
+    "content/en/instruments/ins-aggressive-behavior-scale-adolescents-youth.md:17: edges: item without rel: id: \"ins-aggressive-behavior-scale\", title: \"",
+    "content/en/instruments/ins-allen-lower-cognitive-level-test.md:18: edges: item without rel: id: \"ins-allen-cognitive-level-screen\", title",
+    "content/en/instruments/ins-allen-lower-cognitive-level-test.md:18: edges: item without rel: id: \"ins-allens-diagnostic-module\", title: \"A",
+    "content/en/instruments/ins-allen-cognitive-level-screen.md:18: edges: item without rel: id: \"ins-allen-lower-cognitive-level-test\", t",
+    "content/en/instruments/ins-allen-cognitive-level-screen.md:18: edges: item without rel: id: \"ins-allens-diagnostic-module\", title: \"A",
+    "content/en/instruments/ins-allens-diagnostic-module.md:18: edges: item without rel: id: \"ins-allen-cognitive-level-screen\", title",
+    "content/en/instruments/ins-allens-diagnostic-module.md:18: edges: item without rel: id: \"ins-allen-lower-cognitive-level-test\", t",
+    "content/en/instruments/ins-allport-vernon-lindzey-study-of-values.md:17: edges: item without rel: id: \"ins-allport-vernon-lindzey-scale\", title",
+    "content/en/instruments/ins-allport-vernon-lindzey-scale.md:17: edges: item without rel: id: \"ins-allport-vernon-lindzey-study-of-valu",
+    "content/en/instruments/ins-alzheimer-disease-assessment-scale.md:17: edges: item without rel: id: \"ins-alzheimers-disease-assessment-scale\"",
+    "content/en/instruments/ins-alzheimers-disease-assessment-scale.md:17: edges: item without rel: id: \"ins-alzheimer-disease-assessment-scale\","
+  ],
   "flag_counts": {
     "edge-target-by-name": 1104,
     "declared-gaps": 39,
-    "short": 5,
+    "short": 6,
+    "pending": 2,
     "duplicate-id-groups": 0
   },
   "flag_examples": {
@@ -45,16 +62,22 @@
     ],
     "short": [
       "con-limen",
+      "dis-egomania",
+      "dis-cathisophobia",
       "ins-spot-pattern-test",
       "sch-hormic-theory",
-      "sch-micropsychology",
-      "proc-criterion-analysis"
+      "sch-micropsychology"
+    ],
+    "pending": [
+      "dis-pervasive-developmental-disorders",
+      "dis-death-phobia"
     ]
   },
   "duplicate_ids": {},
   "status_counts": {
-    "review-candidate": 4961,
-    "draft-short": 5
+    "review-candidate": 6826,
+    "draft-short": 6,
+    "draft-pending": 2
   },
   "by_module": {
     "anthropology": {
@@ -85,11 +108,13 @@
       "review-candidate": 161
     },
     "psychiatry": {
-      "review-candidate": 750
+      "review-candidate": 1769,
+      "draft-short": 2,
+      "draft-pending": 2
     },
     "psychology": {
-      "review-candidate": 1839,
-      "draft-short": 5
+      "review-candidate": 2685,
+      "draft-short": 4
     },
     "religious-studies": {
       "review-candidate": 149
@@ -99,9 +124,9 @@
     }
   },
   "output_consistency": {
-    "data-en.json nodes": 4966,
-    "source nodes": 4966,
-    "missing from output": 0,
+    "data-en.json nodes": 5755,
+    "source nodes": 6834,
+    "missing from output": 1079,
     "stale in output (no source)": 0,
     "html lang/dir": "<html lang=\"en\" dir=\"ltr\">"
   }

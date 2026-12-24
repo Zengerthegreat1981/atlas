@@ -1,0 +1,117 @@
+فُحص 2801 ملفاً من 2801.
+❌ 115 مشكلة:
+   [en] fld-religious-studies: بند related بترتيبٍ يُهمله البناء: - id: "con-nag-hammadi-lost-christianities", title: "The Nag Hammadi L
+   [en] sch-ethnography-of-religion-fieldwork: بند related بترتيبٍ يُهمله البناء: - id: "dbt-colonial-vs-domestic-ethnography-lived-religion", title: "D
+   [en] sch-national-historiography-nation-building: بند related بترتيبٍ يُهمله البناء: - id: "sch-rankean-historical-positivism", title: "The Rankean School 
+   [en] sch-religionsgeschichtliche-schule: بند related بترتيبٍ يُهمله البناء: - id: "sch-founding-comparative-religion-science-of-religion", title: 
+   [en] sch-sociology-of-family-gender-intimacy: بند related بترتيبٍ يُهمله البناء: - id: "dbt-parsons-giddens-functionalist-family-vs-pure-relationship",
+   [en] stu-african-initiation-rituals: بند related بترتيبٍ يُهمله البناء: - id: con-rite-of-passage
+   [en] stu-african-initiation-rituals: بند related بترتيبٍ يُهمله البناء: - id: con-liminality
+   [en] stu-african-political-systems: بند related بترتيبٍ يُهمله البناء: - id: thk-evans-pritchard
+   [en] stu-african-political-systems: بند related بترتيبٍ يُهمله البناء: - id: thk-meyer-fortes
+   [en] stu-african-political-systems: بند related بترتيبٍ يُهمله البناء: - id: con-lineage
+   [en] stu-evans-pritchard-the-nuer: بند related بترتيبٍ يُهمله البناء: - id: thk-evans-pritchard
+   [en] stu-evans-pritchard-the-nuer: بند related بترتيبٍ يُهمله البناء: - id: con-kinship
+   [en] stu-asad-morocco-fieldwork: بند related بترتيبٍ يُهمله البناء: - id: thk-talal-asad
+   [en] stu-balinese-theater-geertz: بند related بترتيبٍ يُهمله البناء: - id: thk-clifford-geertz
+   [en] stu-balinese-theater-geertz: بند related بترتيبٍ يُهمله البناء: - id: con-performance
+   [en] stu-boas-ethnographic-methods: بند related بترتيبٍ يُهمله البناء: - id: thk-franz-boas
+   [en] stu-boas-ethnographic-methods: بند related بترتيبٍ يُهمله البناء: - id: con-ethnography
+   [en] stu-dumont-south-asian-kinship: بند related بترتيبٍ يُهمله البناء: - id: con-hierarchy
+   [en] stu-fortes-tallensi-descent: بند related بترتيبٍ يُهمله البناء: - id: thk-meyer-fortes
+   [en] stu-fortes-tallensi-descent: بند related بترتيبٍ يُهمله البناء: - id: con-lineage
+   [en] stu-interpretation-of-cultures-geertz: بند related بترتيبٍ يُهمله البناء: - id: thk-clifford-geertz
+   [en] stu-labor-migration-ethnography: بند related بترتيبٍ يُهمله البناء: - id: con-diaspora
+   [en] stu-leach-kachin-kinship: بند related بترتيبٍ يُهمله البناء: - id: thk-edmund-leach
+   [en] stu-leach-kachin-kinship: بند related بترتيبٍ يُهمله البناء: - id: con-kinship
+   [en] stu-melanesian-cosmology: بند related بترتيبٍ يُهمله البناء: - id: con-cosmology
+   [en] stu-potlatch-kwakwakawakw: بند related بترتيبٍ يُهمله البناء: - id: thk-franz-boas
+   [en] stu-ritual-process-turner: بند related بترتيبٍ يُهمله البناء: - id: thk-victor-turner
+   [en] stu-ritual-process-turner: بند related بترتيبٍ يُهمله البناء: - id: con-liminality
+   [en] stu-ritual-process-turner: بند related بترتيبٍ يُهمله البناء: - id: con-ritual
+   [en] stu-ritual-process-turner: بند related بترتيبٍ يُهمله البناء: - id: con-communitas
+   [en] stu-samoan-kinship-mead: بند related بترتيبٍ يُهمله البناء: - id: thk-margaret-mead
+   [en] stu-samoan-kinship-mead: بند related بترتيبٍ يُهمله البناء: - id: con-kinship
+   [en] stu-thai-spirit-possession: بند related بترتيبٍ يُهمله البناء: - id: con-spirit-possession
+   [en] stu-thai-spirit-possession: بند related بترتيبٍ يُهمله البناء: - id: con-cosmology
+   [en] stu-tonga-kinship-gifford: بند related بترتيبٍ يُهمله البناء: - id: con-kinship
+   [en] stu-yanomami-ethnography-chagnon: بند related بترتيبٍ يُهمله البناء: - id: con-ethnography
+   [en] stu-yanomami-ethnography-chagnon: بند related بترتيبٍ يُهمله البناء: - id: con-representation
+   [en] hst-appian: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-appian: بند related بترتيبٍ يُهمله البناء: - id: "hst-polybius", type: "مفكر"
+   [en] hst-appian: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-greek-roman-historiography", type: "مفكر"
+   [en] hst-appian: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] hst-dio-cassius: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-dio-cassius: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-dio-cassius: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-annalistic-tradition", type: "مفكر"
+   [en] hst-dio-cassius: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-authority-authentication", type: "مفكر"
+   [en] hst-diodorus-siculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-polybius", type: "مفكر"
+   [en] hst-diodorus-siculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-universal-history-ancient", type: "مفكر"
+   [en] hst-diodorus-siculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-source-criticism-ancient", type: "مفكر"
+   [en] hst-florus: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-florus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-annalistic-tradition", type: "مفكر"
+   [en] hst-florus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] hst-herodotus: بند related بترتيبٍ يُهمله البناء: - id: "hst-thucydides", type: "مفكر"
+   [en] hst-herodotus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-herodotean-inquiry", type: "مفكر"
+   [en] hst-herodotus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ethnography-classical", type: "مفكر"
+   [en] hst-herodotus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-source-criticism-ancient", type: "مفكر"
+   [en] hst-herodotus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ancient-historiographical-method", type: "مفكر"
+   [en] hst-josephus: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-josephus: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-josephus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ethnography-classical", type: "مفكر"
+   [en] hst-josephus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-authority-authentication", type: "مفكر"
+   [en] hst-livy: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-livy: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-annalistic-tradition", type: "مفكر"
+   [en] hst-livy: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-livy: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-authority-authentication", type: "مفكر"
+   [en] hst-lucan: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-lucan: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-lucan: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-manetho: بند related بترتيبٍ يُهمله البناء: - id: "hst-herodotus", type: "مفكر"
+   [en] hst-manetho: بند related بترتيبٍ يُهمله البناء: - id: "hst-strabo", type: "مفكر"
+   [en] hst-manetho: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ethnography-classical", type: "مفكر"
+   [en] hst-manetho: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-chronology-ancient", type: "مفكر"
+   [en] hst-pausanias: بند related بترتيبٍ يُهمله البناء: - id: "hst-strabo", type: "مفكر"
+   [en] hst-pausanias: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ethnography-classical", type: "مفكر"
+   [en] hst-pausanias: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-documentary-evidence", type: "مفكر"
+   [en] hst-plutarch: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-biography-history", type: "مفكر"
+   [en] hst-plutarch: بند related بترتيبٍ يُهمله البناء: - id: "hst-thucydides", type: "مفكر"
+   [en] hst-plutarch: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-plutarch: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-polybius: بند related بترتيبٍ يُهمله البناء: - id: "hst-thucydides", type: "مفكر"
+   [en] hst-polybius: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-universal-history-ancient", type: "مفكر"
+   [en] hst-polybius: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-greek-roman-historiography", type: "مفكر"
+   [en] hst-posidonius: بند related بترتيبٍ يُهمله البناء: - id: "hst-polybius", type: "مفكر"
+   [en] hst-posidonius: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ancient-historiographical-method", type: "مفكر"
+   [en] hst-sallust: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-sallust: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-sallust: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-strabo: بند related بترتيبٍ يُهمله البناء: - id: "hst-herodotus", type: "مفكر"
+   [en] hst-strabo: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ethnography-classical", type: "مفكر"
+   [en] hst-strabo: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-ancient-historiographical-method", type: "مفكر"
+   [en] hst-tacitus: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-tacitus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-authority-authentication", type: "مفكر"
+   [en] hst-tacitus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] hst-tacitus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-thucydides: بند related بترتيبٍ يُهمله البناء: - id: "hst-herodotus", type: "مفكر"
+   [en] hst-thucydides: بند related بترتيبٍ يُهمله البناء: - id: "hst-polybius", type: "مفكر"
+   [en] hst-thucydides: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-thucydidean-empiricism", type: "مفكر"
+   [en] hst-thucydides: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-source-criticism-ancient", type: "مفكر"
+   [en] hst-valerius-maximus: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-valerius-maximus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-narrative-techniques-ancient", type: "مفكر"
+   [en] hst-valerius-maximus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-authority-authentication", type: "مفكر"
+   [en] hst-velleius-paterculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-livy", type: "مفكر"
+   [en] hst-velleius-paterculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-tacitus", type: "مفكر"
+   [en] hst-velleius-paterculus: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] hst-xenophon: بند related بترتيبٍ يُهمله البناء: - id: "hst-thucydides", type: "مفكر"
+   [en] hst-xenophon: بند related بترتيبٍ يُهمله البناء: - id: "hst-herodotus", type: "مفكر"
+   [en] hst-xenophon: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] hst-xenophon: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-source-criticism-ancient", type: "مفكر"
+   [en] thk-arrian: بند related بترتيبٍ يُهمله البناء: - id: "hst-plutarch", type: "مفكر"
+   [en] thk-arrian: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-source-criticism-ancient", type: "مفكر"
+   [en] thk-arrian: بند related بترتيبٍ يُهمله البناء: - id: "hst-con-military-history-ancient", type: "مفكر"
+   [en] thk-arrian: بند related بترتيبٍ يُهمله البناء: - id: "hst-xenophon", type: "مفكر"
+   [en] thk-jonathan-z-smith: بند related بترتيبٍ يُهمله البناء: - id: "sch-founding-comparative-religion-science-of-religion", title: 
+   [en] thk-jonathan-z-smith: بند related بترتيبٍ يُهمله البناء: - id: "dbt-defining-religion-as-analytic-category", title: "The Questi
+   [en] thk-joseph-stiglitz: بند related بترتيبٍ يُهمله البناء: - id: "stu-akerlof-market-for-lemons-1970", title: "Akerlof's Study on
+   [en] thk-peter-novick: بند related بترتيبٍ يُهمله البناء: - id: "wrk-that-noble-dream-novick", title: "That Noble Dream: The \"O

@@ -1,0 +1,62 @@
+LIST T0723 CLAIMED. Starting processing (0/50). Self-advanced from completed T0722 per coordinator instruction.
+thk-ulric-neisser: confirmed, cognitive psychology founder.
+thk-ulrich-moser: confirmed, Swiss psychoanalyst, computer simulation pioneer.
+thk-university-of-wurzburg-history-of-psychology-at: confirmed, Kulpe's Wurzburg School, imageless thought.
+thk-urie-bronfenbrenner: confirmed, ecological systems theory originator.
+thk-ursula-delworth: confirmed, counselor supervision developmental model.
+LIST T0723 PROGRESS (5/50 processed through thk-ursula-delworth). Continuing per coordinator instruction.
+thk-ursula-m-staudinger: confirmed, wisdom/lifespan psychology, Berlin Wisdom Project co-founder.
+thk-usha-goswami: confirmed, dyslexia temporal sampling framework.
+thk-uta-frith: confirmed, theory of mind/autism pioneer.
+thk-v-mark-durand: confirmed, functional communication training co-developer.
+thk-v-walter-odajnyk: confirmed, Jungian analyst, archetype typology.
+LIST T0723 PROGRESS (10/50 processed through thk-v-walter-odajnyk). Continuing per coordinator instruction.
+thk-vaia-tsolas: confirmed, NYC psychoanalyst, Pulsion institute co-founder.
+thk-vamik-volkan: confirmed, large-group identity/chosen trauma theorist.
+thk-vernon-johnson: confirmed, Johnson Model intervention founder.
+thk-vernon-nordby: unverified, Jungian primer co-author, no biography found.
+thk-vernon-quinsey: confirmed, psychopathy/violence risk forensic researcher.
+LIST T0723 PROGRESS (15/50 processed through thk-vernon-quinsey). Continuing per coordinator instruction.
+thk-victor-henri: confirmed, Binet's memory collaborator, enzyme kinetics discoverer.
+thk-victor-lamme: confirmed, Recurrent Processing Theory of consciousness.
+thk-victor-raimy: unverified, misconception hypothesis, thin biography.
+thk-victor-vroom: confirmed, expectancy theory of motivation.
+thk-victoria-clarke: confirmed, thematic analysis co-developer.
+LIST T0723 PROGRESS (20/50 processed through thk-victoria-clarke). Continuing per coordinator instruction.
+thk-victoria-k-ngo: confirmed, mental health disparities researcher, CUNY/RAND.
+thk-vid-pecjak: confirmed, Slovenian psychologist/author.
+thk-vikram-patel: confirmed, global mental health leader, Harvard.
+thk-vincenzo-chiarugi: confirmed, father of Italian psychiatry.
+thk-viola-klein: confirmed, sociologist of gender ideology.
+LIST T0723 PROGRESS (25/50 processed through thk-viola-klein). Continuing per coordinator instruction.
+thk-violet-oaklander: confirmed, Oaklander Model, Gestalt child therapy.
+thk-virginia-axline: confirmed, non-directive play therapy pioneer.
+thk-virginia-braun: confirmed, thematic analysis co-developer.
+thk-virginia-goldner: confirmed, psychoanalytic gender studies pioneer.
+thk-virginia-prince: confirmed, Transvestia founder/editor.
+LIST T0723 PROGRESS (30/50 processed through thk-virginia-prince). Continuing per coordinator instruction.
+thk-virginia-staudt-sexton: confirmed, historian of psychology, APA centennial co-editor.
+thk-vittorio-benussi: confirmed, Graz school, Italian Gestalt founder.
+thk-vittorio-gallese: confirmed, mirror neurons co-discoverer.
+thk-vittorio-lingiardi: confirmed, Psychodynamic Diagnostic Manual co-editor.
+thk-vladan-starcevic: confirmed, hypochondriasis/health anxiety authority.
+LIST T0723 PROGRESS (35/50 processed through thk-vladan-starcevic). Continuing per coordinator instruction.
+thk-vladas-griskevicius: confirmed, evolutionary consumer psychology, Minnesota.
+thk-vladimir-m-bekhterev: confirmed, reflexology founder, father of objective psychology.
+thk-vladimir-myasishchev: confirmed, psychology of relations, Leningrad.
+thk-w-bruce-walsh: confirmed, vocational psychology leader, Ohio State.
+thk-w-gordon-lawrence: confirmed, social dreaming originator, Tavistock.
+LIST T0723 PROGRESS (40/50 processed through thk-w-gordon-lawrence). Continuing per coordinator instruction.
+thk-w-grant-dahlstrom: confirmed, MMPI world authority, UNC Chapel Hill.
+thk-w-john-livesley: confirmed, four-factor dimensional personality disorder model.
+thk-w-keith-campbell: confirmed, narcissism researcher, Georgia.
+thk-w-stewart-agras: confirmed, behavior therapy pioneer, eating disorders, Stanford.
+thk-wallace-friesen: confirmed, FACS co-developer with Ekman.
+LIST T0723 PROGRESS (45/50 processed through thk-wallace-friesen). Continuing per coordinator instruction.
+thk-wally-gingerich: confirmed, solution-focused brief therapy co-founder.
+thk-walter-b-pillsbury: confirmed, Michigan psychology chair, Attention (1906).
+thk-walter-bingham: confirmed, dean of industrial psychologists, Carnegie Tech.
+thk-walter-buckley: confirmed, general systems theory sociologist.
+thk-walter-cannon: confirmed, fight-or-flight/homeostasis originator.
+LIST T0723 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

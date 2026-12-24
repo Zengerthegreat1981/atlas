@@ -1,0 +1,24 @@
+KEEP content/en/studies/stu-evicted.md
+FROM content/en/studies/stu-evicted-desmond.md
+NOTE Same study entry; much longer, retarget the twin's links.
+
+KEEP content/en/studies/stu-gang-leader-for-a-day.md
+FROM content/en/studies/stu-gang-leader-for-a-day-venkatesh.md
+NOTE Same study entry; much longer, retarget links.
+
+KEEP content/en/studies/stu-middletown.md
+FROM content/en/studies/stu-middletown-lynd.md
+NOTE Same study entry; much longer, retarget links.
+
+KEEP content/en/studies/stu-street-corner-society-whyte.md
+FROM content/en/studies/stu-street-corner-society.md
+NOTE Two short study entries; this one is linked.
+
+KEEP content/en/studies/stu-whyte-street-corner-society.md
+FROM content/en/works/wrk-street-corner-society.md
+NOTE Both are work entries (crumb Works, type work) despite stu- prefix; longer. Consider the wrk- slug.
+
+KEEP content/en/thinkers/thk-ali-al-wardi.md
+FROM content/en/thinkers/thk-alwardi.md
+NOTE Same person, same part, parallel entries; longer.
+

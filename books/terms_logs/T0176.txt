@@ -1,0 +1,50 @@
+ins-stages-of-recovery-instrument: written [WebSearch - STORI Andresen Caputi Oades 2006] | badged: confirmed
+ins-standard-celeration-chart: written [WebSearch - SCC ABA precision teaching] | badged: unverified
+ins-standard-issue-moral-judgement: written [WebSearch - Kohlberg Colby 1987 manual] | badged: confirmed
+ins-standardized-assessment-of-personality-sap: written [WebSearch - SAP Mann 1981, Pilgrim 1993 n=52] | badged: confirmed
+ins-standardized-assessment-of-personality-abbreviated-scale: written [WebSearch - SAPAS Moran, Spanish n=59/107] | badged: confirmed
+ins-standardized-assessment-of-severity-of-personality-disorder-saspd: written [WebSearch - SASPD Olajide, Rek 2020 n=2000] | badged: confirmed
+ins-standardized-assessment-of-work-behaviour: written [WebSearch - no exact match found] | badged: unverified
+ins-standardized-experience-of-anger-measure: written [WebSearch - no exact match, closest STAXI-2] | badged: unverified
+ins-standardized-interview-to-assess-social-maladjustment: written [WebSearch - SIASM Clare Cairns 1978] | badged: confirmed
+ins-standardized-mini-mental-state-examination: written [WebSearch - SMMSE Molloy 1991] | badged: confirmed
+ins-standardized-polyvalent-psychiatric-interview: written [WebSearch - no exact match found] | badged: unverified
+ins-standardized-psychiatric-examination-spe: written [WebSearch - SPE interobserver study n=43] | badged: confirmed
+ins-standardized-test: written [WebSearch - general psychometric category] | badged: confirmed
+ins-stanford-achievement-tests: written [WebSearch - Stanford 9, Rogosa 1999] | badged: confirmed
+ins-stanford-acute-stress-reaction-questionnaire: written [WebSearch - SASRQ Cardena 2000] | badged: confirmed
+ins-stanford-binet-intelligence-scales-fifth-edition: written [WebSearch - SB5 Roid 2003] | badged: confirmed
+ins-stanford-binet-test: written [WebSearch - general term, current SB5] | badged: confirmed
+ins-stanford-hypnotic-clinical-scale: written [WebSearch - SHCS Morgan Hilgard 1978] | badged: confirmed
+ins-stanford-hypnotic-scale-for-children: written [WebSearch - SHCS:CHILD, no direct reliability found] | badged: unverified
+ins-stanford-hypnotic-susceptibility-scale: written [WebSearch - SHSS Weitzenhoffer Hilgard 1959] | badged: confirmed
+ins-stanford-profile-scales: written [WebSearch - SPSHS Weitzenhoffer Hilgard, no independent reliability found] | badged: unverified
+ins-stanford-shyness-survey: written [WebSearch - Zimbardo 1970s, no coefficients found] | badged: unverified
+ins-stanford-sleepiness-scale: written [WebSearch - SSS Hoddes 1973, r=0.88 test-retest] | badged: confirmed
+ins-star-mirror-tracing-task: written [WebSearch - no bipolar-specific data found] | badged: unverified
+ins-starvation-symptom-inventory: written [WebSearch - SSI Calugi 2017 n=150] | badged: confirmed
+ins-state-adult-attachment-measure: written [WebSearch - SAAM Gillath 2009] | badged: confirmed
+ins-state-scale-of-dissociation-ssd: written [WebSearch - SSD Kruger Mace 2002 n=130] | badged: confirmed
+ins-state-self-compassion-scale: written [WebSearch - SSCS Neff Toth-Kiraly 2020/2021] | badged: confirmed
+ins-state-self-forgiveness-scale: written [WebSearch - SSFS Wohl 2008, original paper not accessed] | badged: unverified
+ins-state-trait-anxiety-inventory-children: written [WebSearch - STAIC Spielberger 1973] | badged: confirmed
+ins-state-trait-curiosity-inventory: written [WebSearch - no exact match found] | badged: unverified
+ins-state-trait-depression-scale: written [WebSearch - ST-DEP Spielberger, Guillot-Valdes 2020 meta-analysis] | badged: confirmed
+ins-state-trait-personality-inventory: written [WebSearch - STPI Spielberger 1995, publisher claims only] | badged: confirmed
+ins-statement-validity-assessment: written [WebSearch - SVA/CBCA, Hauch 2017 meta-analysis] | badged: confirmed
+ins-statistical-package-for-the-social-sciences-spss: written [WebSearch - SPSS software history] | badged: confirmed
+ins-steinberg-dissociative-amnesia-questionnaire: written [WebSearch - SDAQ, no coefficients found] | badged: unverified
+ins-stereotypy-severity-scale: written [WebSearch - no exact match, closest SBS] | badged: unverified
+ins-sternbach-criteria: written [WebSearch - no exact match found] | badged: unverified
+ins-sternberg-thinking-styles-inventory: written [WebSearch - TSI Sternberg Wagner 1991] | badged: confirmed
+ins-stigmatizing-attitudes-believability-scale: written [WebSearch - SAB Hayes 2004, no coefficients found] | badged: unverified
+ins-stop-signal-task: written [WebSearch - SST, 2025 BPD meta-analysis] | badged: confirmed
+ins-stopp-start-system: written [WebSearch - STOPP/START 2008, Parodi Lopez 2022 re-test] | badged: confirmed
+ins-storm-fear-questionnaire: written [WebSearch - SFQ Nelson Vorstenbosch Antony 2014] | badged: confirmed
+ins-story-stem-assessment-profile: written [WebSearch - SSAP Hillman Cross Anderson 2020] | badged: confirmed
+ins-straightforward-incivility-scale: written [WebSearch - SIS Leiter Day 2013] | badged: confirmed
+ins-straightforwardness: written [WebSearch - NEO PI-R A2 facet, general facet ranges only] | badged: confirmed
+ins-strange-situation: written [WebSearch - Ainsworth 1970s, cross-linked to SSP] | badged: confirmed
+ins-strange-situation-procedure: written [WebSearch - Ainsworth SSP, cross-linked to Strange Situation] | badged: confirmed
+ins-strengths-based-cognitive-conceptualization-diagram: written [WebSearch - Beck Institute worksheet, no psychometrics found] | badged: unverified
+ins-stress-assessment-tool: written [WebSearch - generic name, no exact match found] | badged: unverified

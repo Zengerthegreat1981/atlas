@@ -1,0 +1,50 @@
+dis-irregular-sleep-wake-rhythm-disorder: written [PsychDB; PubMed 26568126; SleepFoundation.org via WebSearch] | badged: none (confirmed)
+dis-isolated-explosive-disorder: written [Johns Hopkins Psychiatry Guide; AJP doi 10.1176/appi.ajp.2012.11081259; Wikipedia via WebSearch; historical distinction not confirmed] | badged: unverified
+dis-isolophobia: written [Wikipedia Autophobia; WebMD; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-isophilia: written [Wikipedia Homophily; Wikipedia Attraction; Fiveable AP Psych via WebSearch; term not confirmed] | badged: unverified
+dis-isopterophobia: written [AnimalOfThings.com; WordInfo.info; Cleveland Clinic via WebSearch] | badged: unverified
+dis-ithyphallophobia: written [Wikipedia Phallophobia; Wiktionary; Wordtoolset.com via WebSearch] | badged: unverified
+dis-japanophobia: written [Wikipedia Anti-Japanese Sentiment; Merriam-Webster; Wikiwand via WebSearch] | badged: unverified
+dis-jargon-aphasia: written [Wikipedia; Cleveland Clinic; WebMD via WebSearch] | badged: none (confirmed)
+dis-judeophobia: written [Merriam-Webster; University of Oslo C-REX; Times of Israel commentary via WebSearch] | badged: unverified
+dis-juvenile-myoclonic-epilepsy: written [PMC11470160; PubMed 28025856; PMC9566982 via WebSearch] | badged: none (confirmed)
+dis-juvenile-paresis: written [MedlinePlus; JNCN doi 10.1176/jnp.23.4.jnpe41; Psychiatric Services doi 10.1176/appi.ps.55.7.830 via WebSearch; juvenile-specific detail not confirmed] | badged: unverified
+dis-kakorrhaphiophobia: written [Merriam-Webster Medical Dictionary; EBSCO; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-kallmann-syndrome: written [MedlinePlus Genetics; PMC3604460; NCBI NBK538210 via WebSearch; psychiatric link from single case report only] | badged: unverified
+dis-kanners-autism: written [Kanner 1943 Nervous Child; The Transmitter; PubMed 29667863 via WebSearch] | badged: none (confirmed)
+dis-katagelophobia: written [Wikipedia Gelotophobia; Wikipedia Katagelasticism; BPS bps.org.uk via WebSearch; exact spelling not confirmed] | badged: unverified
+dis-kathisophobia: written [Merriam-Webster; WordInfo.info; Taber's Medical Dictionary via WebSearch] | badged: unverified
+dis-kenophobia: written [Wiktionary; ScienceInsights.org; Phrontistery via WebSearch] | badged: unverified
+dis-keraunophobia: written [Wikipedia Astraphobia; Healthline; Cleveland Clinic via WebSearch] | badged: none (confirmed)
+dis-kidney-failure: written [PMC5720531; ASN Online geriatric nephrology; Psychiatric Times via WebSearch] | badged: none (confirmed)
+dis-klazomania: written [Wikipedia; McMaster experts.mcmaster.ca 2017; Arab Psychology scales via WebSearch] | badged: unverified
+dis-klismaphilia: written [Wikipedia; Denko 1973; AJP doi 10.1176/appi.psychotherapy.1982.36.4.554 via WebSearch] | badged: none (confirmed)
+dis-koinoniphobia: written [Cleveland Clinic; Apollo Hospitals; Klarity Health via WebSearch; conflicting definitions] | badged: unverified
+dis-kolpophobia: written [Wikipedia Eurotophobia; DoveMed; Wikipedia Sexual Phobias via WebSearch] | badged: unverified
+dis-koniophobia: written [Merriam-Webster Medical Dictionary; MedicalVocabulary.org; Merriam-Webster Top 10 via WebSearch] | badged: unverified
+dis-korsakoff-s-psychosis: written [PMC5708199; MSD Manuals; Merck Manuals via WebSearch] | badged: none (confirmed)
+dis-korsakoffs-syndrome: written [PMC5708199; NCBI NBK539854; Alzheimer's Association alz.org via WebSearch] | badged: none (confirmed)
+dis-kosmikophobia: written [WordSpy.com Cosmophobia; Klarity Health Astrophobia; Discover Magazine via WebSearch; term not confirmed] | badged: unverified
+dis-kuru: written [MedlinePlus; UCL Prion Unit; EBSCO via WebSearch; no psychiatric symptoms found] | badged: unverified
+dis-kwashiorkor: written [MedlinePlus; NCBI NBK507876; Merck Manuals via WebSearch] | badged: none (confirmed)
+dis-kymophobia: written [SurferToday.com; Mentes Abiertas Psicologia; Cleveland Clinic via WebSearch; usually spelled cymophobia] | badged: unverified
+dis-kynophobia: written [Wikipedia Cynophobia; Cleveland Clinic; Merriam-Webster via WebSearch] | badged: none (confirmed)
+dis-kyphophobia: written [Cleveland Clinic Kyphosis; EBSCO; Triage Method via WebSearch; term not confirmed, inferred] | badged: unverified
+dis-la-folie-circulaire: written [academie-medecine.fr; Wikipedia Jean-Pierre Falret; Wikipedia History of Bipolar Disorder via WebSearch] | badged: none (confirmed)
+dis-lachanophobia: written [Dictionary.com; e-counseling.com; Klarity Health via WebSearch] | badged: unverified
+dis-lacunar-amnesia: written [Yale Medicine; Wikipedia; Diccionario Medico cun.es via WebSearch] | badged: unverified
+dis-lafora-disease: written [NCBI NBK482229; PMC5777303; MedlinePlus Genetics via WebSearch] | badged: none (confirmed)
+dis-lalling: written [NIDCD glossary; ASHA; Wikipedia Lambdacism via WebSearch; term not directly confirmed] | badged: unverified
+dis-lalorrhea: written [Merriam-Webster Medical Dictionary; Wikipedia Logorrhea; Wiktionary via WebSearch; term not confirmed, assumed to be logorrhea] | badged: unverified
+dis-language-disorder: written [PsychDB; Theravive; Thriveworks via WebSearch] | badged: none (confirmed)
+dis-language-disorders-in-schizophrenia: written [Nature Index; PMC4466171; PMC5887725 via WebSearch] | badged: none (confirmed)
+dis-late-life-depression: written [PMC8475940; NCBI NBK551507; PMC4925309 via WebSearch] | badged: none (confirmed)
+dis-late-life-paraphrenia: written [Wikipedia Paraphrenia; PMC10478973; PMC9475997 via WebSearch] | badged: none (confirmed)
+dis-late-luteal-phase-dysphoric-disorder: written [PMC3462360; PMC10711063; psychiatryonline.org via WebSearch] | badged: none (confirmed)
+dis-late-onset-delusional-disorder: written [MSD Manuals; PMC2671775; PMC6796200 via WebSearch] | badged: none (confirmed)
+dis-late-onset-psychosis: written [Cambridge Core Int'l Psychogeriatrics; PMC6796200; The Carlat Report via WebSearch] | badged: none (confirmed)
+dis-late-onset-schizophrenia: written [AJP International Consensus; PMC4418466; PMC3939834 via WebSearch] | badged: none (confirmed)
+dis-latent-schizophrenia: written [PMC3725455; American Journal of Psychiatry; Scientific American via WebSearch] | badged: unverified
+dis-laxative-addiction: written [EBSCO; Journal of Eating Disorders 2021; PMC8567337 via WebSearch] | badged: unverified
+dis-lead-toxicity: written [PMC3909981; AAP aap.org; APA apa.org via WebSearch] | badged: none (confirmed)
+dis-learning-disability: written [APA psychiatry.org; Psychiatry Online DSM-5-TR; National Academies Press via WebSearch] | badged: none (confirmed)

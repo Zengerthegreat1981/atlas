@@ -1,0 +1,50 @@
+dis-shopping-addiction: written [https://en.wikipedia.org/wiki/Compulsive_buying_disorder] | definition, symptoms, causes, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-shyness-disorder: written [https://en.wikipedia.org/wiki/Social_anxiety_disorder] | social anxiety disorder content confirmed via WebFetch; "shyness disorder" name itself not confirmed | badged: unverified
+dis-sibling-rivalry-disorder: written [https://en.wikipedia.org/wiki/Sibling_rivalry] | ordinary sibling rivalry, management confirmed via WebFetch; formal diagnostic framing not found | badged: unverified
+dis-sickle-cell-disease: written [https://en.wikipedia.org/wiki/Sickle_cell_disease] | definition, cause, symptoms, treatment confirmed via WebFetch; psychological aspects partially confirmed | badged: unverified
+dis-siderodromophobia: written [https://en.wikipedia.org/wiki/List_of_phobias] | definition confirmed via WebFetch | badged: unverified, brief source only
+dis-siderophobia: written [attempt failed: 404 Wiktionary; not in List of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-simple-deteriorative-disorder: written [https://en.wikipedia.org/wiki/Simple-type_schizophrenia] | definition, criteria, history confirmed via WebFetch | badged: none (fully confirmed)
+dis-simple-phobia: written [https://en.wikipedia.org/wiki/Specific_phobia] | specific phobia content confirmed via WebFetch; "simple phobia" name itself not confirmed | badged: unverified
+dis-simple-schizophrenia: written [https://en.wikipedia.org/wiki/Simple-type_schizophrenia] | definition, criteria, history confirmed via WebFetch | badged: none (fully confirmed)
+dis-simultanagnosia: written [https://en.wikipedia.org/wiki/Simultanagnosia] | definition, types, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-single-episode-depression: written [https://en.wikipedia.org/wiki/Major_depressive_disorder] | ICD-11 single-episode classification, criteria confirmed via WebFetch | badged: none (fully confirmed)
+dis-single-gene-disorder: written [https://en.wikipedia.org/wiki/Genetic_disorder] | definition, inheritance patterns confirmed via WebFetch; psychiatric relevance limited in source | badged: unverified
+dis-sinistrophobia: written [attempt failed: 404 Wiktionary; not in List of phobias] | etymology-only definition, no confirming source found | badged: unverified
+dis-sinophobia: written [https://en.wikipedia.org/wiki/Sinophobia] | definition, history, manifestations confirmed via WebFetch; clinical-phobia framing not confirmed | badged: unverified
+dis-sitophobia: written [https://en.wiktionary.org/wiki/sitophobia] | definition, synonyms, etymology confirmed via WebFetch | badged: unverified, dictionary-only source
+dis-situational-depression: written [https://en.wikipedia.org/wiki/Reactive_depression] | adjustment disorder content reused, confirmed via WebFetch | badged: none (fully confirmed)
+dis-situational-phobias: written [https://en.wikipedia.org/wiki/Specific_phobia] | DSM-5 situational subtype confirmed via WebFetch | badged: none (fully confirmed)
+dis-situational-psychosis: written [https://en.wikipedia.org/wiki/Brief_psychotic_disorder] | brief reactive psychosis content confirmed via WebFetch; exact term not found | badged: unverified
+dis-skin-picking-disorder: written [https://en.wikipedia.org/wiki/Excoriation_disorder] | definition, symptoms, causes, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-apnea: written [https://en.wikipedia.org/wiki/Sleep_apnea] | definition, types, symptoms, causes, psychiatric comorbidities, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-bruxism: written [https://en.wikipedia.org/wiki/Bruxism] | definition, causes, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-disorders-in-children: written [https://en.wikipedia.org/wiki/Sleep_disorder] | child-specific prevalence, risk factors, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-onset-association-disorder: written [https://en.wikipedia.org/wiki/Sleep_training; attempt failed: 404 direct page] | infant sleep-dependency content confirmed via WebFetch; exact term/criteria not found | badged: unverified
+dis-sleep-phase-delay-night-owl-syndrome: written [https://en.wikipedia.org/wiki/Delayed_sleep_phase_disorder] | definition, symptoms, causes, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-related-eating-disorder: written [https://en.wikipedia.org/wiki/Parasomnia; attempt failed: 404 direct page] | definition, screening, treatment confirmed via WebFetch | badged: unverified, limited detail in source
+dis-sleep-related-hypoventilation: written [https://en.wikipedia.org/wiki/Hypoventilation] | general hypoventilation content confirmed via WebFetch; sleep-specific category not directly found | badged: unverified
+dis-sleep-related-movement-disorders: written [https://en.wikipedia.org/wiki/Rhythmic_movement_disorder] | general category, RLS/PLM distinction confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-related-rhythmic-movement-disorder: written [https://en.wikipedia.org/wiki/Rhythmic_movement_disorder] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-state-misperception: written [https://en.wikipedia.org/wiki/Paradoxical_insomnia] | definition, symptoms, causes, diagnosis, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-terror-disorder: written [https://en.wikipedia.org/wiki/Night_terror] | definition, symptoms, prevalence, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-terrors: written [https://en.wikipedia.org/wiki/Night_terror] | definition, symptoms, prevalence, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-wake-disorders: written [https://en.wikipedia.org/wiki/Sleep_disorder; https://en.wikipedia.org/wiki/Circadian_rhythm_sleep_disorder] | general category, circadian subtypes confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleep-wake-schedule-disorders: written [https://en.wikipedia.org/wiki/Circadian_rhythm_sleep_disorder] | circadian rhythm sleep-wake disorder content confirmed via WebFetch; exact alternate-name term only in reference title | badged: unverified
+dis-sleepwalking: written [https://en.wikipedia.org/wiki/Sleepwalking] | definition, symptoms, causes, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sleepwalking-disorder: written [https://en.wikipedia.org/wiki/Sleepwalking] | definition, symptoms, causes, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sluggish-cognitive-tempo-sct: written [https://en.wikipedia.org/wiki/Sluggish_cognitive_tempo] | definition, symptoms, ADHD relation, causes, treatment confirmed via WebFetch; DSM-5 status/controversy noted | badged: unverified
+dis-smiling-depression: written [https://en.wikipedia.org/wiki/Smiling_depression] | definition, symptoms, causes, risks, treatment confirmed via WebFetch; source itself flags reliability concerns | badged: unverified
+dis-snake-phobia: written [https://en.wikipedia.org/wiki/Ophidiophobia] | definition, prevalence, causes confirmed via WebFetch; symptoms/treatment not in source | badged: unverified
+dis-soceraphobia: written [attempt failed: 404 Wiktionary] | etymology-only definition, no confirming source found | badged: unverified
+dis-social-communication-disorder: written [https://en.wikipedia.org/wiki/Social_communication_disorder] | definition, symptoms, diagnosis, autism relation, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-social-emotional-learning-disabilities: written [https://en.wikipedia.org/wiki/Nonverbal_learning_disorder] | social/emotional deficits within NVLD confirmed via WebFetch; exact term not its own category | badged: unverified
+dis-social-imperception-disorder: written [https://en.wikipedia.org/wiki/Nonverbal_learning_disorder] | social-perception deficits within NVLD confirmed via WebFetch; exact term not its own category | badged: unverified
+dis-social-withdrawal-in-children: written [https://en.wikipedia.org/wiki/Social_withdrawal] | causes, presentation, consequences confirmed via WebFetch; treatment not in source | badged: unverified
+dis-socialized-aggressive-conduct-disorder: written [https://en.wikipedia.org/wiki/Conduct_disorder] | general conduct disorder content confirmed via WebFetch; DSM-III subtype not found | badged: unverified
+dis-socialized-nonaggressive-conduct-disorder: written [https://en.wikipedia.org/wiki/Conduct_disorder] | general conduct disorder content confirmed via WebFetch; DSM-III subtype not found | badged: unverified
+dis-sociopathic-disorder: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | definition, history, symptoms, treatment confirmed via WebFetch | badged: none (fully confirmed)
+dis-sociopathic-personality-disturbance-historical-category: written [https://en.wikipedia.org/wiki/Antisocial_personality_disorder] | DSM-I category, evolution confirmed via WebFetch | badged: none (fully confirmed)
+dis-sociotropic-depression: written [https://en.wikipedia.org/wiki/Sociotropy] | definition, Beck's theory, mechanism, associated features confirmed via WebFetch | badged: none (fully confirmed)
+dis-solo-phobia: written [https://en.wikipedia.org/wiki/Autophobia; attempt failed: 404 Wiktionary] | autophobia content confirmed via WebFetch; "solo phobia" name itself not confirmed | badged: unverified
+dis-solvent-abuse: written [https://en.wikipedia.org/wiki/Inhalant_abuse] | definition, symptoms, causes, prevalence, treatment confirmed via WebFetch | badged: none (fully confirmed)

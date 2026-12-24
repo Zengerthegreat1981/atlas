@@ -1,0 +1,14 @@
+content/en/thinkers/thk-gilles-fauconnier.md
+content/en/thinkers/thk-ibn-al-anbari.md
+content/en/thinkers/thk-ibn-jinni.md
+content/en/thinkers/thk-ibrahim-anis.md
+content/en/thinkers/thk-jacob-grimm.md
+content/en/thinkers/thk-joan-bresnan.md
+content/en/thinkers/thk-joan-bybee.md
+content/en/thinkers/thk-john-sinclair.md
+content/en/thinkers/thk-joshua-fishman.md
+content/en/thinkers/thk-leonard-bloomfield.md
+content/en/thinkers/thk-louis-hjelmslev.md
+content/en/thinkers/thk-michael-halliday.md
+content/en/thinkers/thk-michael-tomasello.md
+content/en/thinkers/thk-panini.md

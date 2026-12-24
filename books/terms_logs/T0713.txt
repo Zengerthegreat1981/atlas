@@ -1,0 +1,62 @@
+LIST T0713 CLAIMED. Starting processing (0/50). Self-advanced from completed T0712 per coordinator instruction.
+thk-randolph-nesse: confirmed, evolutionary medicine/psychiatry.
+thk-randolph-stone: confirmed, polarity therapy founder, gaps note no scientific validation.
+thk-randy-frost: confirmed, hoarding disorder research, Smith College.
+thk-randy-gerson: UNVERIFIED - thin biography, genogram co-developer.
+thk-randye-semple: confirmed, MBCT-C developer, USC.
+LIST T0713 PROGRESS (5/50 processed through thk-randye-semple). Continuing per coordinator instruction.
+thk-ranga-krishnan: confirmed, geriatric depression, Duke.
+thk-rawley-silver: confirmed, Silver Drawing Test art therapy.
+thk-ray-birdwhistell: confirmed, kinesics founder.
+thk-ray-blanchard: confirmed, fraternal birth order effect, gaps note autogynephilia controversy.
+thk-raymond-b-cattell: confirmed, 16PF/fluid-crystallized intelligence, gaps note 1997 eugenics controversy.
+LIST T0713 PROGRESS (10/50 processed through thk-raymond-b-cattell). Continuing per coordinator instruction.
+thk-raymond-damadian: confirmed, MRI pioneer, gaps note Nobel Prize dispute.
+thk-raymond-digiuseppe: confirmed, REBT, Albert Ellis Institute.
+thk-raymond-dingledine: confirmed, glutamate receptors/epilepsy, Emory.
+thk-raymond-dodge: confirmed, eye movement research pioneer.
+thk-raymond-fowler: confirmed, APA longest-serving CEO.
+LIST T0713 PROGRESS (15/50 processed through thk-raymond-fowler). Continuing per coordinator instruction.
+thk-raymond-gibbs: confirmed, embodied cognition/metaphor, edge to thk-rachel-giora.
+thk-raymond-h-wheeler: confirmed, organismic psychology/weather-behavior theory.
+thk-raymond-romanczyk: confirmed, ABA autism, Binghamton ICD founder.
+thk-remco-van-der-wijngaart: confirmed, schema therapy, Netherlands.
+thk-rena-repetti: confirmed, Risky Families, UCLA.
+LIST T0713 PROGRESS (20/50 processed through thk-rena-repetti). Continuing per coordinator instruction.
+thk-renata-salecl: confirmed, Ljubljana school psychoanalysis.
+thk-rene-dawis: confirmed, Theory of Work Adjustment, Minnesota.
+thk-rene-roussillon: confirmed, primary symbolization, Lyon.
+thk-rene-zazzo: confirmed, twin psychology, cryptophasie.
+thk-renos-papadopoulos: confirmed, refugee trauma, CTAR Essex.
+LIST T0713 PROGRESS (25/50 processed through thk-renos-papadopoulos). Continuing per coordinator instruction.
+thk-rensis-likert: confirmed, Likert scale, Michigan ISR.
+thk-reuven-bar-on: confirmed, EQ-i emotional intelligence inventory.
+thk-reuven-feuerstein: confirmed, structural cognitive modifiability, ICELP.
+thk-rex-cowdry: confirmed, NIMH acting director, BPD research.
+thk-rhazes: confirmed, Islamic Golden Age physician, Spiritual Physic.
+LIST T0713 PROGRESS (30/50 processed through thk-rhazes). Continuing per coordinator instruction.
+thk-rhoda-unger: confirmed, feminist psychology, gender social construction.
+thk-ricardo-f-munoz: confirmed, depression prevention CBT, UCSF.
+thk-ricardo-steiner: confirmed, psychoanalysis historian, Freud-Klein Controversies.
+thk-riccardo-dalle-grave: confirmed, CBT-E eating disorders, Villa Garda.
+thk-richard-alpert: confirmed, Ram Dass, Harvard Psilocybin Project.
+LIST T0713 PROGRESS (35/50 processed through thk-richard-alpert). Continuing per coordinator instruction.
+thk-richard-b-gartner: confirmed, male sexual abuse survivors, MaleSurvivor co-founder.
+thk-richard-bellman: unverified, dynamic programming mathematician, gap on direct psychology link.
+thk-richard-bentall: confirmed, psychosis psychosocial model, Madness Explained.
+thk-richard-blackmore: confirmed, 18th c. physician, Treatise of the Spleen and Vapours.
+thk-richard-clark-cabot: confirmed, medical social work pioneer, Harvard.
+LIST T0713 PROGRESS (40/50 processed through thk-richard-clark-cabot). Continuing per coordinator instruction.
+thk-richard-d-chessick: confirmed, psychoanalysis-philosophy, Northwestern.
+thk-richard-d-lane: confirmed, affective neuroscience, Arizona.
+thk-richard-depue: confirmed, dopamine/extraversion neurobiology, Cornell.
+thk-richard-e-heyman: confirmed, Rapid Marital Interaction Coding System.
+thk-richard-e-vatz: confirmed, Szasz advocate/rhetoric scholar, Towson.
+LIST T0713 PROGRESS (45/50 processed through thk-richard-e-vatz). Continuing per coordinator instruction.
+thk-richard-erskine: confirmed, integrative psychotherapy, relational theory.
+thk-richard-evans: confirmed, filmed interviews with major psychologists, UH.
+thk-richard-farson: confirmed, Management of the Absurd, humanistic psychology.
+thk-richard-feldstein: unverified, Lacan seminar co-editor/translator.
+thk-richard-green: confirmed, gender identity disorder term, gap on serious sissy-boy-syndrome controversy.
+LIST T0713 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.

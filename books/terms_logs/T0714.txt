@@ -1,0 +1,63 @@
+LIST T0714 CLAIMED. Starting processing (0/50). Self-advanced from completed T0713 per coordinator instruction.
+thk-richard-gregory: confirmed, perception hypothesis theory, Bristol.
+thk-richard-heimberg: confirmed, CBT social anxiety, Temple.
+thk-richard-koestner: confirmed, self-determination theory, McGill.
+thk-richard-kopp: confirmed, metaphor therapy, Adlerian.
+thk-richard-layard: confirmed, happiness economics, LSE.
+LIST T0714 PROGRESS (5/50 processed through thk-richard-layard). Continuing per coordinator instruction.
+thk-richard-lerner: confirmed, developmental systems theory, Tufts.
+thk-richard-m-elliott: confirmed, Minnesota psych dept chair, Yerkes successor.
+thk-richard-malott: confirmed, ABA/Principles of Behavior, gap on Judge Rotenberg Center controversy.
+thk-richard-marsh: confirmed, prospective memory/source monitoring, UGA.
+thk-richard-menary: confirmed, cognitive integration/extended mind, Macquarie.
+LIST T0714 PROGRESS (10/50 processed through thk-richard-menary). Continuing per coordinator instruction.
+thk-richard-moreland: confirmed, group socialization model, Pittsburgh.
+thk-richard-mowday: confirmed, Organizational Commitment Questionnaire, Oregon.
+thk-richard-nelson-jones: confirmed, Lifeskills counselling model.
+thk-richard-nisbett: confirmed, culture and cognition, Michigan.
+thk-richard-noll: confirmed, Jung Cult historian, gap on Shamdasani controversy.
+LIST T0714 PROGRESS (15/50 processed through thk-richard-noll). Continuing per coordinator instruction.
+thk-richard-p-kluft: confirmed, DID/dissociative disorders, gap on malpractice controversy.
+thk-richard-passingham: confirmed, prefrontal cortex/motor control, Oxford.
+thk-richard-petty: confirmed, Elaboration Likelihood Model, Ohio State.
+thk-richard-rawson: confirmed, methamphetamine addiction research, UCLA.
+thk-richard-s-lazarus: confirmed, cognitive appraisal theory, Berkeley.
+LIST T0714 PROGRESS (20/50 processed through thk-richard-s-lazarus). Continuing per coordinator instruction.
+thk-richard-solomon: confirmed, opponent-process theory of motivation.
+thk-richard-strozzi-heckler: confirmed, somatic coaching, Strozzi Institute.
+thk-richard-stuart: confirmed, behavioral marital therapy.
+thk-richard-summers: confirmed, evidence-based psychodynamic therapy, Penn.
+thk-richard-sutton: confirmed, reinforcement learning, Turing Award 2024.
+LIST T0714 PROGRESS (25/50 processed through thk-richard-sutton). Continuing per coordinator instruction.
+thk-richard-tafrate: unverified, anger management/REBT, name discrepancy noted (Raymond Chip Tafrate).
+thk-richard-thompson: confirmed, cerebellum eyeblink conditioning memory, USC.
+thk-richard-von-krafft-ebing: confirmed, Psychopathia Sexualis, gap on pathologizing homosexuality.
+thk-richard-w-sears: unverified, mindfulness-based therapy, Cincinnati.
+thk-richard-wessler: unverified, Cognitive Appraisal Therapy, REBT critic.
+LIST T0714 PROGRESS (30/50 processed through thk-richard-wessler). Continuing per coordinator instruction.
+thk-richard-wilcox: unverified, neuropharmacology/dopamine, UT Austin pharmacy.
+thk-rick-strassman: confirmed, DMT psychedelic research, UNM.
+thk-rita-charon: confirmed, narrative medicine, Columbia.
+thk-rita-sommers-flanagan: confirmed, clinical interviewing textbook, Montana.
+thk-ritch-savin-williams: confirmed, adolescent sexual development, Cornell.
+LIST T0714 PROGRESS (35/50 processed through thk-ritch-savin-williams). Continuing per coordinator instruction.
+thk-robert-ader: confirmed, psychoneuroimmunology founder, Rochester.
+thk-robert-archer: confirmed, MMPI-A adolescent assessment.
+thk-robert-b-zajonc: confirmed, mere-exposure effect, Michigan/Stanford.
+thk-robert-bjork: confirmed, desirable difficulties, UCLA.
+thk-robert-blair: unverified, psychopathy amygdala research, name discrepancy (James Blair).
+LIST T0714 PROGRESS (40/50 processed through thk-robert-blair). Continuing per coordinator instruction.
+thk-robert-blake: confirmed, Managerial Grid leadership theory.
+thk-robert-brooks: confirmed, resilience in children, Harvard.
+thk-robert-burton: confirmed, Anatomy of Melancholy.
+thk-robert-carkhuff: unverified, Carkhuff Helping Model.
+thk-robert-coles: confirmed, Children of Crisis, Pulitzer Prize.
+LIST T0714 PROGRESS (45/50 processed through thk-robert-coles). Continuing per coordinator instruction.
+thk-robert-d-hare: confirmed, PCL-R psychopathy checklist, UBC.
+thk-robert-desimone: confirmed, attention neuroscience, MIT McGovern.
+thk-robert-e-alberti: confirmed, Your Perfect Right assertiveness training.
+thk-robert-e-kendell: confirmed, psychiatric diagnosis nosology.
+thk-robert-e-thayer: confirmed, energy-tension mood theory.
+LIST T0714 PROGRESS (50/50 processed). Running completeness verification.
+LIST T0714 COMPLETE (50/50). Verified via comm -23 against manifest - zero missing slugs.
+Self-advancing to next unclaimed thinkers list per coordinator instruction.
