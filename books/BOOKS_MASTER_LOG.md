@@ -1,15 +1,15 @@
 # Atlas books log: every book scanned for new terms
 
-Single master record of the book-scanning project. Source of truth for status is `FINAL_BOOKS_QUEUE.csv`; this file is the readable list (generated 2026-12-09).
+Single master record of the book-scanning project. Source of truth for status is `FINAL_BOOKS_QUEUE.csv`; this file is the readable list (generated 2026-12-15).
 
 ## Totals
 
-- Books in queue: 6452 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`)
-- Done (scanned, terms written): 3277 (final: 784, 2022/other/unrenamed/need renaming/OCTOBER: 1634, NOV 26: 587, psych encyclopedia: 272)
-- Skipped: 3175
-- Pending: 0
+- Books in queue: 7015 (orders 1-1129 `final/`; 2001-5773 sibling folders `2022-extracted-archives`, `other`, `unrenamed`, `need renaming`, `OCTOBER`; 6001-7153 `NOV 26`; 8001-8035 `psych encyclopedia`; 9363-9828 `telegram NOV 26` batch of 2026-12-15, sorted into Arabic/English/French; 9829+ Gottman/marriage and IO folders of 2026-12-15)
+- Done (scanned, terms written): 3379 (final: 784, 2022/other/unrenamed/need renaming/OCTOBER: 1634, NOV 26: 587, psych encyclopedia: 272, telegram NOV 26 (2026-12-15): 78, new folders Gottman/IO (2026-12-15): 24)
+- Skipped: 3260
+- Pending: 376
 - Plus the first 20 books of the earlier phase (`NEW_TERMS_book01..20`), listed at the end.
-- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (39,181 terms, 3,132 files, 0 duplicates at last merge)
+- Master of new terms: `MASTER_NEW_TERMS.csv` / `.md` (39,391 terms, 3,169 files, 0 duplicates at last merge)
 
 ## How to continue
 
@@ -3301,10 +3301,112 @@ Single master record of the book-scanning project. Source of truth for status is
 | 9355 | Working Together in Clinical Supervision A Guide For Supervisors and Supervisees (Edward A. Johnson) - Edward A. Johnson.pdf | 18 | NEW_TERMS_final_9355.csv |
 | 9356 | Working With Traumatic Memories To Heal Adults With Unresolved Childhood Trauma - Neuroscience, Attachment Theory and Pesso Boyden System Psychomotor Psychotherapy.pdf | 17 | NEW_TERMS_final_9356.csv |
 | 9362 | Позитивные психологические вмешательства на практике.pdf | 7 | NEW_TERMS_final_9362.csv |
+| 9363 | 2016_Antoine_Bioy_etal_Manuel_visuel_de_psychologie_clinique_et.pdf | 0 |  |
+| 9366 | Acceptance+and+Commitment+Therapy+for+Couples+A+Clinician’s+Gui.pdf | 5 | NEW_TERMS_final_9366.csv |
+| 9370 | Alain_Lieury_Manuel_visuel_de_psychologie_cognitive_Dunod_2008.pdf | 0 |  |
+| 9371 | Alain_Lieury_Manuel_visuel_de_psychologie_pour_l'enseignant_2010.pdf | 0 |  |
+| 9373 | Arnoldo_Arntz_Hannie_Van_Genderen_Schema_therapy_for_borderline.pdf | 9 | NEW_TERMS_final_9373.csv |
+| 9375 | Clinical_Manual_to_Psychosomatic_Medicine_A_Guide_to_Consultation.pdf | 5 | NEW_TERMS_final_9375.csv |
+| 9379 | DSM 4 ARAB (2).pdf | 0 |  |
+| 9382 | DSM-5-Cas-cliniques.pdf | 0 |  |
+| 9383 | DSM-5.pdf | 0 |  |
+| 9384 | DSM-IV_manuel-diagnostique-troubles-mentaux (1).pdf | 0 |  |
+| 9385 | DSM.pdf | 0 |  |
+| 9386 | DSM5_diag_dif(1).pdf | 0 |  |
+| 9388 | DSM_5_Manuel_diagnostique_et_statistique_des_troubles_mentaux (2).pdf | 0 |  |
+| 9392 | Diagnostic_and_Statistical_Manual_of_Mental_Disorders_Fifth_Edition (1).pdf | 7 | NEW_TERMS_final_9392.csv |
+| 9395 | Dsm-5 - Diagnostics Differentiels.pdf | 0 |  |
+| 9400 | Fiches_Manuel_TCD.pdf | 0 |  |
+| 9403 | Henri_Ey,_Paul_Bernard,_Charles_Brisset_Manuel_de_psychiatrie_6e.pdf | 0 |  |
+| 9404 | Hélène_Harel_Biraud_Manuel_de_psychologie_`l'usage_des_soignants.pdf | 0 |  |
+| 9405 | John_Wright,_Yvan_Lussier,_Stéphane_Sabourin_Manuel_clinique_des.pdf | 0 |  |
+| 9422 | MANUEL D’ACCOMPAGNEMENT POUR UNE TCC(1).pdf | 0 |  |
+| 9423 | MMPI_&_MMPI_2_interpretation_manual_for_counselors_and_clinicians (1).pdf | 6 | NEW_TERMS_final_9423.csv |
+| 9424 | Manual_of_clinical_psychopharmacology_by_DeBattista,_Charles_Schatzberg.pdf | 13 | NEW_TERMS_final_9424.csv |
+| 9427 | Manuel de guérison à lusage des femmes.pdf | 0 |  |
+| 9428 | Manuel de psychiatrie (2012).pdf | 0 |  |
+| 9429 | Manuel de psychiatrie (4e édition) (1).pdf | 0 |  |
+| 9430 | Manuel de psychiatrie (4e édition).pdf | 0 |  |
+| 9432 | Manuel de psychiatrie Hanry Ey et autres.pdf | 0 |  |
+| 9433 | Manuel de psychiatrie-Elsevier Masson (2010) (1).pdf | 0 |  |
+| 9435 | Manuel de psychologie clinique de la périnatalité-2012.pdf | 0 |  |
+| 9437 | Manuel de psychologie et de psy - Roussillon, Rene (1).pdf | 0 |  |
+| 9438 | Manuel de psychologie et de psy - Roussillon, Rene.pdf | 1 | NEW_TERMS_final_9438.csv |
+| 9439 | Manuel de psychologie.pdf | 0 |  |
+| 9442 | Manuel de psychothérapie centrée sur la parentalité-2012.pdf | 0 |  |
+| 9443 | Manuel de réadaptation psychiatrique, 2e édition.pdf | 3 | NEW_TERMS_final_9443.csv |
+| 9444 | Manuel des troubles psychotraumatiques (1).pdf | 3 | NEW_TERMS_final_9444.csv |
+| 9446 | Manuel d’analyse cognitive des émotions.pdf | 0 |  |
+| 9447 | Manuel pour guérir dun traumatisme avec lEMDR.pdf | 0 |  |
+| 9448 | Manuel pratique dEntretien motivationnel.pdf | 0 |  |
+| 9449 | Manuel pratique dhypnose clinique.pdf | 0 |  |
+| 9450 | Manuel visuel de psychologie cognitive-2020.pdf | 0 |  |
+| 9451 | Manuel+de+psychiatrie+clinique+et+psychopathologique+de+l'adulte.pdf | 13 | NEW_TERMS_final_9451.csv |
+| 9452 | Manuel+de+réadaptation+psychiatrique+2eme+édition.pdf | 0 |  |
+| 9455 | Manuel_De_Psychologie_Clinique_De_la_Périnatalité_ELSEVIER_MASSON.pdf | 2 | NEW_TERMS_final_9455.csv |
+| 9457 | Manuel_d'éducation_thérapeutique_du_patient_Modèles,_méthodes.pdf | 1 | NEW_TERMS_final_9457.csv |
+| 9459 | Manuel_de_PSYCHOPATHOLOGIE_générale_Enfant_–_Adolescent_–_Adulte.pdf | 0 |  |
+| 9460 | Manuel_de_la_pratique_clinique_en_psychologie_et_psychopathologie.pdf | 2 | NEW_TERMS_final_9460.csv |
+| 9461 | Manuel_de_psychiatrie_3e_Edition_-_Elsevier_Masson.pdf | 1 | NEW_TERMS_final_9461.csv |
+| 9464 | Manuel_denseignement_de_psychomotricité_4_Sémiologie_et_nosographies.pdf | 0 |  |
+| 9465 | Manuel_denseignement_de_psychomotricité_5_Examen_psychomoteur_et.pdf | 0 |  |
+| 9466 | Manuel_des_pratiques_intégratives_À_l'usage_des_professionnels_intervenant.pdf | 0 |  |
+| 9467 | Manuel_des_troubles_psychotraumatiques_Théories_et_pratiques_cliniques.pdf | 0 |  |
+| 9470 | Manuel_pratique_des_urgences_psychiatriques_Les_principales_situations (1).pdf | 0 |  |
+| 9471 | Manuel_pratique_dhypnose_clinique_by_Jacques_Antoine_Malarewicz.pdf | 0 |  |
+| 9472 | Manuel_pratique_du_test_de_Rorschach_Marguerite_Loosli_Usteri_.pdf | 0 |  |
+| 9475 | Michael_Pichat_La_psychologie_stoïcienne_suivie_du_Manuel_d'Épictète.pdf | 0 |  |
+| 9476 | Mini DSM-5 Critères Diagnostiques.pdf | 0 |  |
+| 9492 | Nouveau Manuel de cotation des formes au Rorschach-2012.pdf | 0 |  |
+| 9496 | Premiers pas en psychothérapie Petit manuel du thérapeute.pdf | 0 |  |
+| 9497 | Premiers_pas_en_psychothérapie_petit_manuel_du_psychothérapeute.pdf | 0 |  |
+| 9499 | Psychodynamic_Diagnostic_Manual_PDM_2_2017,_The_Guilford_Press.pdf | 30 | NEW_TERMS_final_9499.csv |
+| 9504 | Santé+mentale+et+psychopathologie++une+approche+biopsychosocial.pdf | 0 |  |
+| 9505 | Santé_mentale_et_psychopathologie_une_approche_biopsychosociale.pdf | 0 |  |
+| 9508 | Shorter Oxford Textbook of Psychiatry 2017.pdf | 12 | NEW_TERMS_final_9508.csv |
+| 9512 | The Maudsley Prescribing Guidelines in Psychiatry, 15e.pdf | 13 | NEW_TERMS_final_9512.csv |
+| 9514 | Thérapie_de_couple_Manuel_pratique_Robert_Neuburger_2019_psychothérapie.pdf | 0 |  |
+| 9515 | Traitement_des_troubles_psychiatriques_selon_le_DSM_5_et_la_CIM.pdf | 0 |  |
+| 9528 | dsm4%2btr%5b1%5d.pdf | 0 |  |
+| 9534 | manual_diagnc3b3stico_y_estadc3adstico_de_los_trastornos_mentales (1).pdf | 0 |  |
+| 9544 | the_maudsley_prescribing_guidelines.pdf | 17 | NEW_TERMS_final_9544.csv |
+| 9668 | المعجم الموسوعي للتحليل النفسي 1.pdf [Arabic] | 10 | NEW_TERMS_final_9668.csv |
+| 9728 | دليل_الاختبارات_النفسية_و_التربوية_و_مقاييس_الصحة_و_الاضطرابات_ج.pdf [Arabic] | 7 | NEW_TERMS_final_9728.csv |
+| 9731 | دليل_المقاييس_و_الاختبارات_النفسية_و_التربوية_ج3.pdf [Arabic] | 6 | NEW_TERMS_final_9731.csv |
+| 9732 | دليل_المقاييس_و_الختبارات_النفسية_و_التربوية_2.pdf [Arabic] | 4 | NEW_TERMS_final_9732.csv |
+| 9817 | موسوعة+علم+النفس+_+إعداد+الدكتور+أسعد+رزوق.pdf [Arabic] | 0 |  |
+| 9818 | موسوعة_علم_النفس_التأهيلي_الجزء_الأول_المنطلقات_النظرية.pdf [Arabic] | 2 | NEW_TERMS_final_9818.csv |
+| 9819 | موسوعة_علم_النفس_التأهيلي_الجزء_الثالث_الإصابات.pdf [Arabic] | 0 |  |
+| 9820 | موسوعة_علم_النفس_التأهيلي_الجزء_الثاني_الإعاقات.pdf [Arabic] | 0 |  |
+| 9821 | موسوعة_علم_النفس_التأهيلي_الجزء_الرابع_الامراض_المزمنة.pdf [Arabic] | 1 | NEW_TERMS_final_9821.csv |
+| 9830 | 10 Principles of Efective Couples Therapy Gottman  .pdf | 8 | NEW_TERMS_final_9830.csv |
+| 9831 | 532376682-Avoid-the-Four-Horsemen-2017.pdf | 1 | NEW_TERMS_final_9831.csv |
+| 9832 | 7 Principles On The Road To Happily Ever After  .pdf | 2 | NEW_TERMS_final_9832.csv |
+| 9833 | Aftermath of A Failed Bid To Connect- FREE Worksheets  .pdf | 1 | NEW_TERMS_final_9833.csv |
+| 9841 | Copyright © 2000–2016 by Dr. John M. Gottman and Dr. Julie Schwartz Gottman. Distributed under license by The Gottman Institute, Inc. Gottman Method Couples TherapyLevel 1 Bridging the Couple Chasm OUTLINE.pdf | 1 | NEW_TERMS_final_9841.csv |
+| 9843 | Couples Therapy Activity Book 65 Creative Activities To Improve Communication and Strengthen Your Relationship  .pdf | 0 |  |
+| 9845 | Couples Therapy Skills and Models   .pdf | 0 |  |
+| 9846 | Couples Workbook   .pdf | 0 |  |
+| 9851 | Eight Dates PDF  .pdf | 1 | NEW_TERMS_final_9851.csv |
+| 9853 | Enhancing Emotional Connections in Relationships  .pdf | 0 |  |
+| 9854 | Fight Right How Successful Couples Turn Conflict Into Connection 5th Edition Julie Schwartz Gottman  .pdf | 2 | NEW_TERMS_final_9854.csv |
+| 9861 | Gottman Conflict Blueprint Guide  .pdf | 1 | NEW_TERMS_final_9861.csv |
+| 9862 | Gottman Conversation Hearts Activities  .pdf | 1 | NEW_TERMS_final_9862.csv |
+| 9864 | Gottman Emotional Abuse Questionare  .pdf | 1 | NEW_TERMS_final_9864.csv |
+| 9868 | Gottman Level 1 Training Manual   .pdf | 4 | NEW_TERMS_final_9868.csv |
+| 9869 | Gottman Level 1 Training Overview  .pdf | 0 |  |
+| 9874 | Gottman Method- Key Assessment Techniques  .pdf | 1 | NEW_TERMS_final_9874.csv |
+| 9877 | Gottman Relationship Assessment Summary   .pdf | 0 |  |
+| 9885 | Gottmans Couples and Addiction Recovery Manual  .pdf | 0 |  |
+| 9889 | Level 2 Training Manual   .pdf | 0 |  |
+| 9891 | Love Map Questionnaire for Couples  .pdf | 0 |  |
+| 9906 | The Man's Guide To Women PDF  .pdf | 0 |  |
+| 9909 | The Seven Principles For Making Marriage Work PDF  .pdf | 0 |  |
+| 9923 | Psychometric Methods_ Theory into Practice ( PDFDrive ).pdf | 13 | NEW_TERMS_final_9923.csv |
 
 ## Skipped: books not scanned, by reason
 
-### Not psychology / other (agent-judged) (2421)
+### Not psychology / other (agent-judged) (2506)
 
 | Order | Book | Note |
 |---|---|---|
@@ -5729,6 +5831,91 @@ Single master record of the book-scanning project. Source of truth for status is
 | 9359 | getHLP-Security-Review-2026-12-05.pdf | under 30 pages (leaflet/worksheet/article) |
 | 9360 | getHLP-owner-dashboard-independent-review.pdf | under 30 pages (leaflet/worksheet/article) |
 | 9361 | v.pdf | gap audit scan: no new terms or not psychology |
+| 9390 | De_la_pratique_Reiki_au_métier_de_thérapeute_manuel_de_formation.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9415 | Le Manuel Merck de diagnostic et thérapeutique ( PDFDrive ).pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9416 | Le manuel de survie de ladulte atypique.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9417 | Le petit manuel de la gestion de crise.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9418 | Le_Manuel_Du_Généraliste_Cardiologie_by_Collectif_z_lib_org.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9458 | Manuel_dEEG_de_ladulte_Veille_et_sommeil_by_Chantal_Hausser_Hauw.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9462 | Manuel_de_recherche_en_sciences_sociales_Luc_van_campenhoudt_et.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9463 | Manuel_de_recherche_en_sciences_socials,_Luc_Van_Compenhoudt_&_Raymon.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9500 | Psychologie_Christophe_Carré_Manuel_de_manipulation_à_l’usage_des.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9510 | Sunyata_Saraswati,_Bodhi_Avinasha_Manuel_de_sexualité_tantrique.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9518 | Vertiges++manuel+de+diagnostic+et+de+réhabilitation+by+Sauvage.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9541 | manuel_justiciere_lesbienne-80p-A4-fil.pdf | telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other) |
+| 9829 |  Negative Sentiment Override assesment gottman.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9834 | Aftermath of a Regrettable Incident  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9835 | Attachment Style Questionnaire PDF.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9836 | Avoid The Four Horsemen - 2017   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9837 | CDE Emotional Dependency Questionnaire.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9838 | Communication Patterns Questionnaire.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9839 | Communication Patterns Questionnaire (CPQ) scoring.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9840 | Compatibility Questionnaire for Couples   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9842 | Couples Satisfaction Index (CSI-16) Guide.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9844 | Couples Therapy For Repairing Stonewalling and Criticism 160046  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9847 | Dreams Within Conflict Exercise   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9848 | ECR Scale- Brennan, Clark & Shaver 1998  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9849 | ECR-R Questionnaire Overview  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9850 | ENRICH Marital Satisfaction Scale Overview.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9852 | Enhancing Connection- Gottman's Bids Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9855 | Flooding Conflict  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9856 | Fondness-and-Admiration Assessments-.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9857 | Gottman - Soft Start Up Handout  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9858 | Gottman 17-Areas Relationship Scale.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9859 | Gottman Assessment  (NO scoring).pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9860 | Gottman Booklet Fondness and Admiration 7 Week Challenge  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9863 | Gottman Conversation Starter Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9865 | Gottman Feelings Wheel Overview  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9866 | Gottman Harsh Startup Questionnaire  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9867 | Gottman Institute Copyright Notice  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9870 | Gottman Method Couples Therapy Bootcamp  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9871 | Gottman Method Questionnaires & Exercises  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9872 | Gottman Method Therapy- Empirical Insights  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9873 | Gottman Method for Couples Therapy   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9875 | Gottman Open Ended Questions   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9876 | Gottman Rapoport Intervention Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9878 | Gottman Relationship Bingo Activities  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9879 | Gottman Relationship Checkup Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9880 | Gottman Repair Checklist Overview  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9881 | Gottman Sound Relationship House Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9882 | Gottman's 7 Principles for Marriage Success  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9883 | Gottman's Four Horsemen Explained  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9884 | Gottman-Aftermath of A Fight  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9886 | Healthy Relationship Needs Checklist  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9887 | John Gottman's Relationship Research  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9888 | Kansas Marital Satisfaction Scale Overview  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9890 | Love Letter Guide for Renewing Relationships  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9892 | Love Maps White Paper  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9893 | Marital Satisfaction Inventory-R Revised.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9894 | Mastering The Gentle Start Up  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9895 | Maximizing Couples Counseling Benefits  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9896 | Merge GOTTMAN  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9897 | Navarra Gottman SRH Theory Relationship Marriage Education  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9898 | PAIR- Intimacy Assessment Questionnaire  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9899 | Predicting Divorce Timing and Factors  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9900 | Preventing Stonewalling in Relationships  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9901 | Relationship Expectations Assessment  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9902 | Relationship Expectations Worksheet  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9903 | Repairing After a Fight- A Guide  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9904 | Shared Meanings questionnaire.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9905 | Small Things for Strong Relationships  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9907 | The Marital Satisfaction Scale  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9908 | The Roles of Conflict Engagement, Escalation, and Avoidance in MaritalInteraction- A Longitudinal View of Five Types of Couple.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9910 | Understanding Bids for Connection.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9911 | Understanding Emotional Flooding  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9912 | Understanding Emotional Manipulation Tactics  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9913 | Understanding Emotionally Unavailable Partners  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9914 | Understanding Gottman's Magic Ratio   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9915 | Understanding Relationship Flooding  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9916 | Understanding Stonewalling in Relationships   .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9917 | Understanding the Gottman Method.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9918 | Understanding the Silent Treatment Abuse  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9919 | What Is Stonewalling  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9920 | locke wallace Relationship Self Assessment  .pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9921 | the sound relationship house questionanaire.pdf | new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files |
+| 9922 | Organizing Solutions for People with ADHD, 2nd Edition-Revised and Updated_ Tips and Tools to Help You Take Charge of Your Life and Get Organized ( PDFDrive ).pdf | new folders batch 2026-12-15 (IO psychology folder); not psychology (ADHD organizing self-help / organization management) |
+| 9924 | The Complete Adult Psychotherapy Treatment Planner_ Includes DSM-5 Updates ( PDFDrive ).pdf | new folders batch 2026-12-15 (IO psychology folder); treatment planner, no term index |
+| 9925 | Transforming Organizations - PDF Room.pdf | new folders batch 2026-12-15 (IO psychology folder); not psychology (ADHD organizing self-help / organization management) |
 
 ### Arabic / non-English (485)
 

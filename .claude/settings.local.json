@@ -8,7 +8,15 @@
       "mcp__claude-in-chrome__computer",
       "mcp__claude-in-chrome__get_page_text",
       "mcp__claude-in-chrome__tabs_close_mcp",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(date +%s > reports/.atlas_worker.lock && git status --short && wc -l reports/ATLAS_FINALIZATION_PLAN.md)",
+      "Bash(awk '{print $2}')",
+      "Bash(xargs stat -f '%Sm %N' -t '%H:%M')",
+      "Bash(rm reports/.atlas_worker.lock && echo \"tree dirty by another session, skipping\")",
+      "Bash(awk '{print $1}')",
+      "Bash(awk -F/ '{print $1\"/\"$2\"/\"$3}')",
+      "Bash(python3 scripts/check_content_integrity.py)",
+      "Bash(git status *)"
     ]
   }
 }

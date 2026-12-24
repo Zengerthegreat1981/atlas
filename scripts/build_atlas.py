@@ -49,6 +49,8 @@ ATLAS_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TEMPLATE_DIR = os.path.join(os.path.dirname(__file__), "template")
 _ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 STRICT = "--strict" in sys.argv[1:]
+# --split=<folder>: write the website build (parts that load when needed, see split_site.py) instead of data.json and index.html
+SPLIT = next((os.path.abspath(a[len("--split="):]) for a in sys.argv[1:] if a.startswith("--split=") and a != "--split="), None)
 LANG = _ARGS[0] if _ARGS else "ar"
 if LANG not in ("ar", "en"):
     raise SystemExit(f"لغة غير معروفة: {LANG!r} — استخدم ar أو en")
@@ -353,10 +355,11 @@ def build():
             raise SystemExit("--strict: refusing to build with silent data loss")
     placeholders = sum(1 for n in nodes.values() if any("[EN TRANSLATION NEEDED]" in str(v) for k, v in n.items() if k in ("title", "crumb", "en", "lede")))
 
-    with open(OUTPUT_JSON, "w", encoding="utf-8") as out:
-        json.dump({"nodes": nodes}, out, ensure_ascii=False, indent=2)
-    print(f"✅ [{LANG}] {os.path.basename(OUTPUT_JSON)}: {len(nodes)} عنصر"
-          + (f" — ⚠️ {placeholders} لسه placeholder مش متَرجَم" if placeholders else ""))
+    if not SPLIT:
+        with open(OUTPUT_JSON, "w", encoding="utf-8") as out:
+            json.dump({"nodes": nodes}, out, ensure_ascii=False, indent=2)
+        print(f"✅ [{LANG}] {os.path.basename(OUTPUT_JSON)}: {len(nodes)} عنصر"
+              + (f" — ⚠️ {placeholders} لسه placeholder مش متَرجَم" if placeholders else ""))
 
     extras_path = os.path.join(TEMPLATE_DIR, "data_extras.json")
     # النسخة الإنجليزية تستخدم data_extras-en.json إن وُجد، وإلا تسقط للعربي مع تحذير.
@@ -393,6 +396,12 @@ def build():
             head, sep, tail = prefix.partition("<body>")
             prefix = head + sep + mirror_arrows_en(apply_ui_strings(tail, pairs))
             suffix = mirror_arrows_en(apply_ui_strings(suffix, pairs))
+    if SPLIT:
+        from split_site import write_split
+        if not prefix.rstrip().endswith("<script>"):
+            raise SystemExit("shell_prefix.html must end with <script>")
+        write_split(SPLIT, LANG, full_data, prefix.rstrip()[:-len("<script>")], suffix, TEMPLATE_DIR)
+        return nodes
     data_js = json.dumps(full_data, ensure_ascii=False, separators=(",", ":"))
 
     # The data goes in a JSON block read once with JSON.parse (measured 30% faster to first screen than a
