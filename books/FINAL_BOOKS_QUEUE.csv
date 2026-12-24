@@ -6451,3 +6451,566 @@
 9360,English/Books/getHLP-owner-dashboard-independent-review.pdf,11,yes,170,,skipped,,,2026-12-09,under 30 pages (leaflet/worksheet/article)
 9361,English/Books/v.pdf,32,yes,45352,,skipped,,,2026-12-09,gap audit scan: no new terms or not psychology
 9362,English/Books/Позитивные психологические вмешательства на практике.pdf,272,yes,5975,,done,7,NEW_TERMS_final_9362.csv,2026-12-09,gap audit: txt pass queued 2026-12-09
+9363,French/Books/2016_Antoine_Bioy_etal_Manuel_visuel_de_psychologie_clinique_et.pdf,267,yes,18171,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9364,Arabic/Books/7المنهج_العلمى_لتشخيص_و_حل_المشكلات.pdf,30,yes,327,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9365,English/Forms and Reports/APA Certificate.pdf,1,yes,71,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9366,English/Books/Acceptance+and+Commitment+Therapy+for+Couples+A+Clinician’s+Gui.pdf,266,yes,3001,contents/index,done,5,NEW_TERMS_final_9366.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; scanned in this session (Atlas largely covered)
+9367,English/Books/Acupuncture_in_Manual_Therapy_by_Jennie_Longbottom_z_lib_org.pdf,237,yes,14695,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9368,Arabic/Books/Advanced NMS Q&A.pdf,11,yes,838,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9369,Arabic/Books/Advanced Suicide.pdf,14,yes,522,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9370,French/Books/Alain_Lieury_Manuel_visuel_de_psychologie_cognitive_Dunod_2008.pdf,419,yes,16771,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9371,French/Books/Alain_Lieury_Manuel_visuel_de_psychologie_pour_l'enseignant_2010.pdf,230,yes,8819,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9372,"English/Guides and Workbooks/Antisocial,_Borderline,_Narcissistic_and_Histrionic_Workbook_Treatment.pdf",243,yes,3080,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9373,English/Books/Arnoldo_Arntz_Hannie_Van_Genderen_Schema_therapy_for_borderline.pdf,275,yes,2946,index,done,9,NEW_TERMS_final_9373.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; scanned in this session (Atlas largely covered)
+9374,Arabic/Books/Career-Guidance-Manual-1-1.pdf,173,yes,2870,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9375,English/Guides and Workbooks/Clinical_Manual_to_Psychosomatic_Medicine_A_Guide_to_Consultation.pdf,352,yes,5493,"index (top-level headwords, filtered)",done,5,NEW_TERMS_final_9375.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9376,English/Books/Cognitive_Behavioral_Therapy_for_Body_Dysmorphic_Disorder_A_Treatment.pdf,338,yes,3953,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9377,"French/Books/Croissance_personnelle_Programmation_Neurolinguistique,_reprogrammez.pdf",80,yes,349,,pending,,,,telegram NOV 26 batch 2026-12-15; language French; converted from epub
+9378,English/Books/DOC-20221001-WA0018..pdf,523,yes,5410,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9379,English/Books/DSM 4 ARAB (2).pdf,183,yes,2026,index checked; DSM terms already in Atlas,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9380,English/Books/DSM 5 Autism.pdf,23,yes,272,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9381,English/Summaries/DSM 5 summary.pdf,17,yes,618,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9382,French/Books/DSM-5-Cas-cliniques.pdf,651,yes,3679,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9383,English/Books/DSM-5.pdf,970,yes,31216,index checked; DSM terms already in Atlas,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9384,French/Books/DSM-IV_manuel-diagnostique-troubles-mentaux (1).pdf,1082,yes,16888,checked: DSM edition,done,0,,2026-12-15,"telegram NOV 26 batch 2026-12-15; language French; reference-works pass: translation/edition of DSM, disorders already in Atlas via English DSM-5/DSM-5-TR"
+9385,French/Books/DSM.pdf,71,yes,15942,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9386,French/Books/DSM5_diag_dif(1).pdf,140,yes,9553,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9387,English/Guides and Workbooks/DSM_5_Casebook_and_Treatment_Guide_for_Child_Mental_Health_by_Cathryn.pdf,452,yes,4314,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9388,French/Books/DSM_5_Manuel_diagnostique_et_statistique_des_troubles_mentaux (2).pdf,1275,yes,9754,checked: DSM edition,done,0,,2026-12-15,"telegram NOV 26 batch 2026-12-15; language French; reference-works pass: translation/edition of DSM, disorders already in Atlas via English DSM-5/DSM-5-TR"
+9389,French/Books/Dans_le_dédale_des_thérapies_familiales_Un_manuel_systémique.pdf,212,NO - needs OCR,41141,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9390,French/Books/De_la_pratique_Reiki_au_métier_de_thérapeute_manuel_de_formation.pdf,395,yes,4798,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9391,"French/Books/Déconditionnement,_Changez_Votre_Schéma_de_Pensée_pour_Réussir.pdf",165,yes,10038,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9392,English/Books/Diagnostic_and_Statistical_Manual_of_Mental_Disorders_Fifth_Edition (1).pdf,1377,yes,8666,"index (top-level headwords, filtered)",done,7,NEW_TERMS_final_9392.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9393,English/Books/Drug induce disorder.pdf,2,yes,177,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9394,Arabic/Books/Dsm 5 بالعربي مازن الفقي.pdf,281,yes,3452,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9395,French/Books/Dsm-5 - Diagnostics Differentiels.pdf,332,yes,25417,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9396,English/Books/Emotional Schema Therapy by Robert L. Leahy PhD.pdf,402,yes,4410,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9397,English/Books/Emotional_Schema_Therapy_Distinctive_Features_by_Robert_L_Leahy_.pdf,176,yes,1281,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9398,English/Guides and Workbooks/Experiencing_Schema_Therapy_from_the_Inside_Out_A_Self_Practice.pdf,338,yes,19280,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9399,Arabic/Books/F-F-Participant-Manual-Arabic.pdf,117,yes,4973,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9400,French/Books/Fiches_Manuel_TCD.pdf,387,yes,2079,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9401,English/Summaries/First trimester revision 3 - solved v1.pdf,7,yes,1252,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9402,English/Books/Forensic Psychiatry Dr.Osama Kanaan.pdf,31,NO - needs OCR,2947,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9403,"French/Books/Henri_Ey,_Paul_Bernard,_Charles_Brisset_Manuel_de_psychiatrie_6e.pdf",597,yes,12104,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9404,French/Books/Hélène_Harel_Biraud_Manuel_de_psychologie_`l'usage_des_soignants.pdf,170,yes,1174,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9405,"French/Books/John_Wright,_Yvan_Lussier,_Stéphane_Sabourin_Manuel_clinique_des.pdf",861,yes,9846,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9406,English/Books/Judith Aron  Rubin-Child Art Therapy (2005).pdf,467,yes,7567,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9407,French/Books/La_Thérapie_des_schémas_en_pratique_Principes_et_outils_2021.pdf,265,yes,11549,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9408,French/Books/La_Tsarine_noire_et_autres_contes_Précédé_de_Puissances_du_masochisme.pdf,106,yes,990,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9409,French/Books/La_prise_en_charge_des_troubles_du_comportement_du_jeune_enfant.pdf,264,yes,10185,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9410,French/Books/La_reconsolidation_thérapeutique_de_la_mémoire_Transformer_les.pdf,295,yes,7543,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9411,French/Books/La_thérapie_des_schémas_Approche_cognitive_des_troubles_de_la (1).pdf,522,yes,7957,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9412,French/Books/La_thérapie_des_schémas_Approche_cognitive_des_troubles_de_la.pdf,523,NO - needs OCR,97218,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9413,French/Books/La_thérapie_des_schémas_Principes_et_outils_pratiques_2015.pdf,257,yes,12663,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9414,French/Books/La_thérapie_des_schémas_Principes_et_outils_pratiques_by_Pascal (1).pdf,256,yes,14007,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9415,French/Books/Le Manuel Merck de diagnostic et thérapeutique ( PDFDrive ).pdf,5900,yes,53006,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9416,French/Books/Le manuel de survie de ladulte atypique.pdf,366,yes,14465,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9417,French/Books/Le petit manuel de la gestion de crise.pdf,185,yes,6492,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9418,French/Books/Le_Manuel_Du_Généraliste_Cardiologie_by_Collectif_z_lib_org.pdf,157,yes,9538,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9419,English/Books/Learning_ACT_An_Acceptance_and_Commitment_Therapy_Skills_Training.pdf,709,yes,4894,,pending,,,,telegram NOV 26 batch 2026-12-15; language English; converted from epub
+9420,French/Books/Lentretien_clinique_à_distance_Manuel_de_visioconsultation.pdf,294,NO - needs OCR,49188,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9421,French/Books/Les_Thérapies_comportementales_et_cognitives_pour_les_Nuls_Rob_Willson.pdf,550,yes,4480,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9422,French/Books/MANUEL D’ACCOMPAGNEMENT POUR UNE TCC(1).pdf,130,yes,1658,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9423,English/Scales and Tests/MMPI_&_MMPI_2_interpretation_manual_for_counselors_and_clinicians (1).pdf,561,yes,31397,"index (top-level headwords, filtered)",done,6,NEW_TERMS_final_9423.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9424,"English/Books/Manual_of_clinical_psychopharmacology_by_DeBattista,_Charles_Schatzberg.pdf",796,yes,5087,"index (top-level headwords, filtered)",done,13,NEW_TERMS_final_9424.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9425,French/Books/Manuel d'Analyse existentielle et de Logothérapie-2018.pdf,410,NO - needs OCR,55614,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9426,French/Books/Manuel de gestion des émotions (Jacques Regard).pdf,207,NO - needs OCR,24539,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9427,French/Books/Manuel de guérison à lusage des femmes.pdf,215,yes,1352,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9428,French/Books/Manuel de psychiatrie (2012).pdf,429,yes,8046,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9429,French/Books/Manuel de psychiatrie (4e édition) (1).pdf,1046,yes,22016,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9430,French/Books/Manuel de psychiatrie (4e édition).pdf,1046,yes,17738,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9431,French/Books/Manuel de psychiatrie 3eme edition.pdf,2,yes,253,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9432,French/Books/Manuel de psychiatrie Hanry Ey et autres.pdf,597,yes,12108,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9433,French/Books/Manuel de psychiatrie-Elsevier Masson (2010) (1).pdf,1203,yes,106104,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9434,French/Books/Manuel de psychiatrie.pdf,2,yes,253,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9435,French/Books/Manuel de psychologie clinique de la périnatalité-2012.pdf,385,yes,7048,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9436,French/Books/Manuel de psychologie cognitive.pdf,257,NO - needs OCR,56199,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9437,"French/Books/Manuel de psychologie et de psy - Roussillon, Rene (1).pdf",490,yes,5684,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9438,"French/Books/Manuel de psychologie et de psy - Roussillon, Rene.pdf",935,yes,4914,TOC headings (bookmarks); French terms rendered in English with French note,done,1,NEW_TERMS_final_9438.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9439,French/Books/Manuel de psychologie.pdf,1073,yes,5200,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9440,French/Books/Manuel de psychopathologie générale.pdf,693,NO - needs OCR,7224,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9441,French/Books/Manuel de psychopthologie psychanalytique.pdf,397,NO - needs OCR,57672,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9442,French/Books/Manuel de psychothérapie centrée sur la parentalité-2012.pdf,225,yes,3262,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9443,"French/Books/Manuel de réadaptation psychiatrique, 2e édition.pdf",456,yes,5838,TOC headings (bookmarks); French terms rendered in English with French note,done,3,NEW_TERMS_final_9443.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9444,French/Books/Manuel des troubles psychotraumatiques (1).pdf,1009,yes,20104,TOC headings (bookmarks); French terms rendered in English with French note,done,3,NEW_TERMS_final_9444.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9445,English/Scales and Tests/Manuel du Test de Rorschach.pdf,274,yes,76163,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9446,French/Books/Manuel d’analyse cognitive des émotions.pdf,276,yes,2808,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9447,French/Books/Manuel pour guérir dun traumatisme avec lEMDR.pdf,212,yes,20129,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9448,French/Religion and Self-Development/Manuel pratique dEntretien motivationnel.pdf,359,yes,5521,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9449,French/Guides and Workbooks/Manuel pratique dhypnose clinique.pdf,278,yes,1809,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9450,French/Books/Manuel visuel de psychologie cognitive-2020.pdf,440,yes,39333,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9451,French/Books/Manuel+de+psychiatrie+clinique+et+psychopathologique+de+l'adulte.pdf,1199,yes,5603,"index (top-level headwords, filtered; French terms rendered in English with French note)",done,13,NEW_TERMS_final_9451.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9452,French/Books/Manuel+de+réadaptation+psychiatrique+2eme+édition.pdf,457,yes,67040,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9453,French/Books/Manuel.du.borderline.pdf,258,NO - needs OCR,106665,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9454,French/Scales and Tests/ManuelWAIS-IV.pdf,121,NO - needs OCR,89560,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9455,French/Books/Manuel_De_Psychologie_Clinique_De_la_Périnatalité_ELSEVIER_MASSON.pdf,384,yes,4601,TOC headings (bookmarks); French terms rendered in English with French note,done,2,NEW_TERMS_final_9455.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9456,"French/Books/Manuel_d'Éducation_Thérapeutique_du_Patient_Modèles,_méthodes,_pratiques.pdf",195,NO - needs OCR,29555,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9457,"French/Books/Manuel_d'éducation_thérapeutique_du_patient_Modèles,_méthodes.pdf",236,yes,3504,TOC headings (bookmarks); French terms rendered in English with French note,done,1,NEW_TERMS_final_9457.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9458,French/Books/Manuel_dEEG_de_ladulte_Veille_et_sommeil_by_Chantal_Hausser_Hauw.pdf,273,yes,17827,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9459,French/Books/Manuel_de_PSYCHOPATHOLOGIE_générale_Enfant_–_Adolescent_–_Adulte.pdf,209,yes,2046,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9460,French/Books/Manuel_de_la_pratique_clinique_en_psychologie_et_psychopathologie.pdf,162,yes,2941,TOC headings (bookmarks); French terms rendered in English with French note,done,2,NEW_TERMS_final_9460.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9461,French/Books/Manuel_de_psychiatrie_3e_Edition_-_Elsevier_Masson.pdf,830,yes,9954,TOC headings (bookmarks); French terms rendered in English with French note,done,1,NEW_TERMS_final_9461.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; reference-works pass
+9462,French/Books/Manuel_de_recherche_en_sciences_sociales_Luc_van_campenhoudt_et.pdf,273,yes,9798,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9463,"French/Books/Manuel_de_recherche_en_sciences_socials,_Luc_Van_Compenhoudt_&_Raymon.pdf",272,yes,10116,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9464,French/Books/Manuel_denseignement_de_psychomotricité_4_Sémiologie_et_nosographies.pdf,674,yes,50761,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9465,French/Books/Manuel_denseignement_de_psychomotricité_5_Examen_psychomoteur_et.pdf,336,yes,23733,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9466,French/Books/Manuel_des_pratiques_intégratives_À_l'usage_des_professionnels_intervenant.pdf,166,yes,4500,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9467,French/Books/Manuel_des_troubles_psychotraumatiques_Théories_et_pratiques_cliniques.pdf,734,yes,14264,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9468,French/Scales and Tests/Manuel_du_Rorschach_et_du_TAT_Interprétation_psychanalytique.pdf,377,NO - needs OCR,63513,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9469,"French/Books/Manuel_du_bipolaire_by_Desseilles,_Martin_Grosjean,_Bernadette_Perroud.pdf",265,NO - needs OCR,111798,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9470,French/Guides and Workbooks/Manuel_pratique_des_urgences_psychiatriques_Les_principales_situations (1).pdf,216,yes,5913,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9471,French/Guides and Workbooks/Manuel_pratique_dhypnose_clinique_by_Jacques_Antoine_Malarewicz.pdf,276,yes,1734,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9472,French/Scales and Tests/Manuel_pratique_du_test_de_Rorschach_Marguerite_Loosli_Usteri_.pdf,242,yes,12178,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9473,English/Books/Metacognitive+interpersonal+therapy+for+personality+disorders+A.pdf,278,yes,14823,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9474,"English/Books/Michael_P_Twohig,_Michael_E_Levin,_Clarissa_W_Ong_ACT_in_Steps_A.pdf",201,yes,82483,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9475,French/Books/Michael_Pichat_La_psychologie_stoïcienne_suivie_du_Manuel_d'Épictète.pdf,98,yes,2530,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9476,French/Books/Mini DSM-5 Critères Diagnostiques.pdf,405,yes,3581,checked: DSM edition,done,0,,2026-12-15,"telegram NOV 26 batch 2026-12-15; language French; reference-works pass: translation/edition of DSM, disorders already in Atlas via English DSM-5/DSM-5-TR"
+9477,English/Books/Minnesota_Drivers_Manual.pdf,106,yes,1695,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9478,Arabic/Books/Noor-Book.com  مهارات الحياة 3 .pdf,457,NO - needs OCR,6790,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9479,Arabic/Scales and Tests/Noor_Book_com_اختبار_مايكل_بست_لتشخيص_سعوبات_التعلم_3_ (1).pdf,66,yes,9346,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9480,Arabic/Books/Noor_Book_com_اضطراب_الانتباه_لدي_الاطفال_اسبابه_و_تشخيصه_و_علاجه.pdf,157,NO - needs OCR,2433,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9481,English/Guides and Workbooks/Noor_Book_com_التشخيص_السريري_دليل_الطرق_المعملية_2_.pdf,644,yes,25418,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9482,Arabic/Books/Noor_Book_com_التشخيص_النفسي_سامر_جميل_رضوان_3_ (1).pdf,529,yes,11078,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9483,English/Books/Noor_Book_com_الحمل_خارج_الرحم_مسبباته_وتصنيفه_وعلم_الأجنة_والتشخيص (1).pdf,376,yes,19551,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9484,Arabic/Guides and Workbooks/Noor_Book_com_الدليل_التشخيصي_للاضطرابات_النمائية_العصبية_3_.pdf,218,NO - needs OCR,16331,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9485,Arabic/Books/Noor_Book_com_ايذاء_الذات_التشخيص_والعلاج_آن_سكستون_ترجمة_حسن_مصطفي.pdf,170,NO - needs OCR,17793,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9486,Arabic/Books/Noor_Book_com_ايذاء_الذات_لدى_المعوقين_المفهوم_الاشكال_الاسباب_التشخيص.pdf,142,NO - needs OCR,20972,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9487,Arabic/Books/Noor_Book_com_أصول_الفحص_النفسي_ومبادئه_3_2024_04_16T140302_437.pdf,319,NO - needs OCR,5511,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9488,Arabic/Books/Noor_Book_com_أمراض_الجلد_وصفها_وعلم_الأمراض_والتشخيص_والعلاج_مع.pdf,787,NO - needs OCR,15101,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9489,Arabic/Books/Noor_Book_com_أورام_الغده_الدرقیة_بين_التشخيص_و_المعالجة_2_.pdf,273,NO - needs OCR,5810,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9490,Arabic/Books/Noor_Book_com_إضطراب_الإنتباه_لدى_الأطفال_أسبابه_وتشخيصه_وعلاجه.pdf,152,NO - needs OCR,2567,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9491,Arabic/Lectures and Presentations/Noor_Book_com_محاضرات_في_تقنيات_الفحص_العيادي_2_.pdf,102,yes,602,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9492,French/Scales and Tests/Nouveau Manuel de cotation des formes au Rorschach-2012.pdf,305,yes,4145,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9493,French/Scales and Tests/Nouveau+Manuel+de+cotation+des+formes+au+Rorschach.pdf,305,NO - needs OCR,26218,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9494,French/Books/PSYCHOTHÉRAPIE_SELON_L'APPROCHE_DES_SCHÉMAS_DE_YOUNG_Et_ANAL_YSE (1).pdf,154,yes,3546,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9495,English/Guides and Workbooks/Positive+Psychotherapy+for+Psychosis+A+Clinician’s+Guide+and+Ma.pdf,233,yes,4210,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9496,French/Books/Premiers pas en psychothérapie Petit manuel du thérapeute.pdf,182,yes,2858,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9497,French/Books/Premiers_pas_en_psychothérapie_petit_manuel_du_psychothérapeute.pdf,181,yes,2435,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9498,Arabic/Books/Professional_Registration_Classification_Manual_vr.6.pdf,42,yes,691,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9499,"English/Books/Psychodynamic_Diagnostic_Manual_PDM_2_2017,_The_Guilford_Press.pdf",1104,yes,51466,"index (top-level headwords, filtered)",done,30,NEW_TERMS_final_9499.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9500,French/Books/Psychologie_Christophe_Carré_Manuel_de_manipulation_à_l’usage_des.pdf,187,NO - needs OCR,1992,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9501,French/Books/Psychopathologie_Manuel_à_l'usage_du_médecin_et_du_psychothérapeute.pdf,1185,NO - needs OCR,156118,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9502,French/Books/René_Roussillant_Manuel_de_psychologie_et_psychopathologie_général.pdf,2,yes,256,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9503,Arabic/Books/SWRL_تشخيص_أمراض_القلب_باستخدام_الأنتولوجيا_وقواعد.pdf,116,yes,3446,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9504,French/Books/Santé+mentale+et+psychopathologie++une+approche+biopsychosocial.pdf,484,yes,18774,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9505,French/Books/Santé_mentale_et_psychopathologie_une_approche_biopsychosociale.pdf,484,yes,18749,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9506,English/Books/Schema Therapy for Borderline Personality Disorders.pdf,213,yes,749,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9507,"French/Books/Schéma_corporel,_image_du_corps,_image_spéculaire_Neurologie_et.pdf",207,NO - needs OCR,34296,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9508,English/Books/Shorter Oxford Textbook of Psychiatry 2017.pdf,897,yes,8729,"index (top-level headwords, filtered)",done,12,NEW_TERMS_final_9508.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9509,French/Books/Soigner_les_schemas_de_pensee_Une_approche_de_la_restructuration.pdf,200,yes,1299,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9510,"French/Books/Sunyata_Saraswati,_Bodhi_Avinasha_Manuel_de_sexualité_tantrique.pdf",224,yes,6975,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9511,French/Books/Sur la notion de schéma corporel.pdf,20,yes,115,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9512,"English/Guides and Workbooks/The Maudsley Prescribing Guidelines in Psychiatry, 15e.pdf",1053,yes,7841,index (top-level headwords),done,13,NEW_TERMS_final_9512.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9513,English/Guides and Workbooks/The_Practitioner’s_Guide_to_Child.pdf,224,yes,3359,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9514,French/Guides and Workbooks/Thérapie_de_couple_Manuel_pratique_Robert_Neuburger_2019_psychothérapie.pdf,209,yes,2975,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9515,French/Books/Traitement_des_troubles_psychiatriques_selon_le_DSM_5_et_la_CIM.pdf,82,yes,3304,TOC headings (bookmarks) checked,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; French reference pass: topics already in Atlas
+9516,French/Books/Troubles_du_Comportement_Alimentaire_De_L'enfant_Du_nourrisson_au.pdf,200,yes,3332,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9517,English/Books/V.S.pdf,22,yes,1940,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9518,French/Books/Vertiges++manuel+de+diagnostic+et+de+réhabilitation+by+Sauvage.pdf,238,yes,18987,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9519,English/Scales and Tests/WAIS_IV_Technical_and_Interpretive_Manual_by_David_Wechsler_z_lib.pdf,235,NO - needs OCR,16703,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9520,English/Scales and Tests/WISC-5 manuel d'interprétation-2016.pdf,190,NO - needs OCR,67153,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9521,French/Scales and Tests/Wisc_5_Echelle_d'intelligence_de_Wechsler_pour_enfants_Manuel_d'administration.pdf,382,NO - needs OCR,119931,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9522,Arabic/Books/Women02379_سيكولوجية_النمو_عند_الطفل_والمراهق_توما_جورج_خوري.pdf,224,NO - needs OCR,6489,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9523,Arabic/Books/_اضطرابات_النطق_لدى_الأطفال_ضعاف_السمع_التشخيص_العلاج_3_.pdf,380,NO - needs OCR,4829,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9524,Arabic/Books/_صعوبات_تعلم_القراءة_تشخيصها_و_علاجها_3_.pdf,184,NO - needs OCR,6317,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9525,Arabic/Books/_كتاب_نظرية_الذات_لكارل_روجرز_pdf_.pdf,96,yes,911,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9526,Arabic/Guides and Workbooks/dignity_field_manual_arabic_2016.pdf,520,yes,3389,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9527,English/Books/drug of choice.pdf,3,yes,823,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9528,English/Books/dsm4%2btr%5b1%5d.pdf,183,yes,1685,index checked; DSM terms already in Atlas,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9529,Arabic/Books/ethics_manual_arabic.pdf,46,yes,510,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9530,English/Books/examination notes.pdf,273,yes,1878,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9531,Arabic/Books/gju_manual_in_vision_rehabilitation_-_arabic_version.pdf,114,yes,4913,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9532,French/Guides and Workbooks/guide-schema-final-1.pdf,84,yes,1256,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9533,"Arabic/Books/iruadmin,+8.pdf",37,yes,551,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9534,French/Books/manual_diagnc3b3stico_y_estadc3adstico_de_los_trastornos_mentales (1).pdf,897,yes,9374,checked: DSM edition,done,0,,2026-12-15,"telegram NOV 26 batch 2026-12-15; language French; reference-works pass: translation/edition of DSM, disorders already in Atlas via English DSM-5/DSM-5-TR"
+9535,French/Scales and Tests/Compte-rendu Vineland - II.pdf,4,NO - needs OCR,1547,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9536,French/Scales and Tests/Manuel Vineland-II. Echelles de comportement adaptatif Vineland.pdf,263,NO - needs OCR,234958,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9537,French/Scales and Tests/Vineland-II - forme entretien.pdf,28,NO - needs OCR,20471,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9538,French/Scales and Tests/Vineland-II inventaire parents.pdf,25,NO - needs OCR,11750,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9539,French/Books/manuel psycho de soins.pdf,322,NO - needs OCR,38332,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9540,French/Books/manuel_de_psychologie_et_psychopathologie_clinique_gc3a9nc3a9rale.pdf,75,NO - needs OCR,8954,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9541,French/Books/manuel_justiciere_lesbienne-80p-A4-fil.pdf,80,yes,9288,,skipped,,,2026-12-15,telegram NOV 26 batch 2026-12-15; language French; not psychology (general medicine / self-help / other)
+9542,French/Books/manueldevperso(1).pdf,1,yes,59,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9543,English/Scales and Tests/monograph_xxii_manual_for_the_mn_satisfaction_questionnaire.pdf,125,NO - needs OCR,4250,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9544,English/Guides and Workbooks/the_maudsley_prescribing_guidelines.pdf,873,yes,3743,"index (top-level headwords, filtered)",done,17,NEW_TERMS_final_9544.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language English; reference-works pass
+9545,Arabic/Books/training-manual-ar.pdf,252,yes,12220,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9546,Arabic/Scales and Tests/اختبارات_تشخيصية_في_مادة_لغتي_القراة_و_الكتابة.pdf,28,yes,1478,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9547,Arabic/Scales and Tests/اختباركورنل_لتشخيص_ألاضطرابات_النفسية_والسيكوسوماتية.pdf,3,yes,107,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9548,Arabic/Books/استبيان_تشخيص_حالات_فرط_الحركة_ونقص_الانتباه.pdf,9,NO - needs OCR,824,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9549,Arabic/Books/استبیان_تشخیص_حالات_فرط_الحركة_ونقص_الانتباه_لدى_الاطفال.pdf,9,yes,662,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9550,Arabic/Books/استخدام_التحليل_العاملي_لتشخيص_اهم_التغيرات_المؤثرة_في_ولادات_الاطفال.pdf,9,yes,169,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9551,Arabic/Books/استخدام_تقنية_الاليزا_والالفا_لتشخيص_الاصابة_بفايروس_التهاب_الكبد.pdf,15,yes,256,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9552,Arabic/Books/استراتيجيات_اضطرابات_النطق_و_الكلام_التشخيص_و_العلاج_ل_أ_مروة_عادل.pdf,196,NO - needs OCR,10972,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9553,Arabic/Forms and Reports/استمارة دليل الفاحص.pdf,13,yes,1844,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9554,Arabic/Books/اسس تشخيص الاضطرابات السلوكية  (1).pdf,400,NO - needs OCR,10393,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9555,Arabic/Books/اشهر مدارس علم النفس.pdf,21,yes,633,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9556,Arabic/Books/اضطراب التوحد  التشخيص  والعلاج.pdf,217,yes,3137,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9557,Arabic/Books/اضطراب_التأتأه_رؤية_تشخيصية_علاجية_files.pdf,128,NO - needs OCR,1533,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9558,Arabic/Books/اضطراب_التأتأه_رؤيه_تشخيصيه_علاجية (1).pdf,128,NO - needs OCR,2787,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9559,Arabic/Guides and Workbooks/اضطراب_التوحد_دليل_المدرس_و_الاسرة_في_التشخيص_و_التدخل.pdf,175,yes,1422,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9560,French/Guides and Workbooks/اضطراب_التوحد_دليل_المعلم_والاسرة_في_التشخيص_والتدخل_2.pdf,175,yes,1189,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9561,Arabic/Books/اضطراب_العناد_المتحدي_أسبابه_وتشخيصه_وعلاجه.pdf,309,NO - needs OCR,3062,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9562,Arabic/Books/اضطراب_أم_مرض_نفسي_؟_أسباب،_عوارض،_علاج0000.pdf,139,yes,8246,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9563,Arabic/Books/اضطراب_فرط_الحركة_وتشتت_الانتباه_adhd_واقع_التشخيص_وسبل_التكفل_attention.pdf,19,yes,782,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9564,Arabic/Books/اضطرابات النوم.pdf,262,yes,34639,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9565,Arabic/Books/اضطرابات_التأتأة_رؤية_تشخيصية_علاجية.pdf,129,yes,3879,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9566,Arabic/Books/اضطرابات_التواصل_التشخيص_الأسباب_العلاج.pdf,304,NO - needs OCR,5130,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9567,Arabic/Books/اضطرابات_التواصل_اللغوى_التشخيص_والعلاج.pdf,219,NO - needs OCR,33536,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9568,Arabic/Books/اضطرابات_التوحد_الأسباب،_التشخيص_العلاج.pdf,361,NO - needs OCR,9580,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9569,Arabic/Books/اضطرابات_الكلام_واللغة_التشخيص_والعلاج.pdf,368,NO - needs OCR,21830,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9570,Arabic/Books/اضطرابات_النطق_لدى_الأطفال_ضعاف_السمع_التشخيص_العلاج.pdf,368,NO - needs OCR,4356,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9571,Arabic/Books/اضطرابات_النطق_والكلام_التشخيص_والعلاج_لــ_د_سهير_محمود_أمين.pdf,288,NO - needs OCR,18121,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9572,Arabic/Books/اضطرابات_النوم_المشكلة_الاسباب_العلاج_Compressed.pdf,393,NO - needs OCR,41306,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9573,Arabic/Books/اضطرابات_النوم_سلسلة_الطب_النفسي_سؤال_وجواب_اعداد_الدكتور_اسامة.pdf,71,yes,2061,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9574,Arabic/Books/اضطرابات_النوم_عند_الأطفال_والمراهقين (1).pdf,34,yes,1257,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9575,Arabic/Books/اضطرابات_طيف_التوحد_التشخيص_والتدخلات_العلاجية (1).pdf,332,NO - needs OCR,3332,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9576,Arabic/Books/الاتجاهات_الحديثة_في_تشخيص_و_تقويم_العاديين_و_ذوي_الاحتياجات_الخاصة.pdf,379,yes,2668,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9577,Arabic/Books/الاتصال_اللغوى_للطفل_التوحدى_التشخيص_البرامج_العلاجية.pdf,252,NO - needs OCR,8163,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9578,Arabic/Books/الاضطراب_التوحدي_مفهومه_تشخيصه_علاجه (1).pdf,188,NO - needs OCR,7836,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9579,Arabic/Books/الاضطرابات+الجنسية+تعريف+بالانحرافات،+التشخيص،+الأسباب،+الوقاية،+العلاج (1).pdf,260,NO - needs OCR,2746,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9580,Arabic/Books/الاطفال يتعلمون مايعيشونه.pdf,256,NO - needs OCR,4788,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9581,Arabic/Books/الاكتئاب_في_المراهقين_والاطفال_التشخيص_والعلاج.pdf,18,yes,337,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9582,Arabic/Books/الانضباط العصبي .pdf,218,yes,1687,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9583,Arabic/Religion and Self-Development/الأطفال_الأوتيستك_ماذا_تعرف_عن_اضطراب_الأوتيزم_دليل_إرشادي_للوالدين.pdf,170,yes,7955,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9584,Arabic/Books/الأطفال_التوحديون_دراسات_تشخيصية.pdf,433,NO - needs OCR,16163,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9585,Arabic/Books/الأطفال_التوحديون_دراسات_تشخيصية_وبرامجية.pdf,424,NO - needs OCR,22779,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9586,Arabic/Books/الأنواع_العشرة_لاضطرابات_الشخصية.pdf,35,yes,516,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9587,Arabic/Books/الإمتنان.pdf,153,yes,3380,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9588,Arabic/Books/البحث عن الوضع الطبيعي.pdf,398,yes,13524,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9589,Arabic/Books/التاثير_اصدمي_للام_على_طفلها_نتيجة_تشخيص_اضطراب_الاجترائية_و_امكانية.pdf,489,yes,3889,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9590,Arabic/Books/التشخيص والتقييم فى الإرشاد.pdf,242,NO - needs OCR,14627,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9591,Arabic/Scales and Tests/التشخيص_الاكلينيكى_دليل_الاختبار_النفسى_التشخيصى_تحليل_الشخصية_وكتابة.pdf,235,NO - needs OCR,28857,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9592,Arabic/Books/التشخيص_الاكلينيكي_والممارسة_العلاجية.pdf,133,yes,854,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9593,Arabic/Books/التشخيص_الاكلينيكي_والممارسة_العلاجية_د_محمد_سالم_القرنى.pdf,462,NO - needs OCR,10189,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9594,Arabic/Books/التشخيص_التكاملي_والفارقي_للاعاقة_العقلية.pdf,328,NO - needs OCR,5050,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9595,Arabic/Books/التشخيص_الفارقي_لاضطراب_التوحد_Diagnosis_of_Autism_Disorder.pdf,17,yes,234,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9596,Arabic/Books/التشخيص_المبكر_لعصوبات_التعلم_لدى_طفل_الروضة_من_وجهة_نظر_التربية.pdf,38,yes,360,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9597,Arabic/Books/التشخيص_النفسي_الإكلينيكي_الجزء_1_.pdf,547,yes,8321,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9598,Arabic/Books/التشخيص_النفسي_الإكلينيكي_الجزء_3_.pdf,376,yes,5202,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9599,Arabic/Research and Theses/التشخيص_و_التصنيف_في_علم_النفس_المرضي.pdf,17,yes,588,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9600,Arabic/Books/التشخيص_و_العلاج_عند_المعالججين_بالرقية.PDF,493,yes,9694,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9601,Arabic/Books/التصورات_الاجتماعية_عند_الطلبات_الجامعيات_المخطوبات_لسمات_شريك_الحياة.pdf,22,yes,1021,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9602,Arabic/Books/التقييم_والتشخيص_والقياس_فى_التربية_الخاصة_.pdf,323,NO - needs OCR,41621,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9603,Arabic/Books/التوحد السلوك والتشخيص والعلاج.pdf,484,NO - needs OCR,63988,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9604,Arabic/Books/التوحد_اسبابه_خصائصه_تشخيصه_علاجه.pdf,25,yes,445,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9605,Arabic/Books/التوحد_الاسباب_التشخيص_العلاج_لــ_د_أسامه_فاروق_مصطفى_،_د_السيد.pdf,322,NO - needs OCR,8672,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9606,Arabic/Books/التوحد_الاسباب_التشخيص_العلاج_٢٠١٤.pdf,306,NO - needs OCR,16512,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9607,Arabic/Books/التوحد_التشخيص_و_العلاج_في_ضوء_النضريات.pdf,76,yes,655,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9608,Arabic/Books/التوحد_التعريف_الأسباب_التشخيص_و_العلاج.pdf,332,NO - needs OCR,3273,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9609,Arabic/Books/التوحد_الطفولي_أسبابه_خصائصه_تشخيصه_علاجه (1).pdf,180,NO - needs OCR,2016,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9610,Arabic/Books/التوحد_الطفولي_أسبابه_خصائصه_تشخيصه_علاجه (2).pdf,180,NO - needs OCR,3995,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9611,Arabic/Books/التوحد_أسبابه_خصائصه_تشخيصه_علاجه.pdf,210,NO - needs OCR,6124,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9612,Arabic/Scales and Tests/الثالثة_علم_النفس_المدرسي_محاضرات_في_مقياس_تقنيات_الفحص_والكشف_د.pdf,28,yes,847,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9613,Arabic/Books/الحاجات والسلوك الإنساني.pdf,28,yes,237,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9614,Arabic/Scales and Tests/الخصائص_السيكومترية_للصورة_الفلسطينية_للإصدار_الثالث_لمقياس_جيليامGARS.pdf,40,yes,5151,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9615,Arabic/Books/الخوف_من_الشفقة_وعلاقته_بالالکسيثيميا_لدي_طلاب_المرحلة_الثانوية.pdf,68,yes,1203,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9616,Arabic/Religion and Self-Development/الدخان واللهب.pdf,346,NO - needs OCR,25520,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9617,Arabic/Scales and Tests/الدعن_البيداغوجي_في_مقياس_الفحص_النفسي (1).pdf,70,yes,1235,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9618,Arabic/Guides and Workbooks/الدليل التشخيصي للتوحد.pdf,60,NO - needs OCR,6677,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9619,Arabic/Guides and Workbooks/الدليل التشخيصي للتوحديين (1).pdf,61,NO - needs OCR,1448,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9620,Arabic/Guides and Workbooks/الدليل_التشخيصى_للإضطرابات_النمائية_العصبية.pdf,236,yes,17815,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9621,Arabic/Religion and Self-Development/الدليل_الكامل_لتشخيص_الاضطرابات_النفسية_للراشدين_والاطفال_مستمد (1).pdf,309,NO - needs OCR,36961,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9622,Arabic/Guides and Workbooks/الدليل_غير_البديهي_للذكاء_العاطفي_كيري_جويت.pdf,197,yes,2708,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9623,Arabic/Books/الدوافع النفسية - مصطفى فهمي.pdf,223,yes,8378,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9624,"Arabic/Books/الذكاء+الاجتماعي+في+ضوء+القرآن+الكريم+مفهومه+,واسسه+,وتطبيقاته_منضد.pdf",28,yes,997,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9625,Arabic/Books/الذكاء_الاجتماعي_ودوره_في_نجاح_المؤسسة_الاقتصادية.pdf,151,yes,8808,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9626,Arabic/Books/الذكاء_الاجتماعي_وعلاقته_بالصحة_النفسية_لدى_طلبة_كلية_العلوم_الاجتماعية.pdf,20,yes,1151,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9627,Arabic/Books/الذهان و الفصام.pdf,4,yes,150,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9628,Arabic/Books/الرسم من التشخيص الى العلاج.pdf,12,yes,353,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9629,Arabic/Scales and Tests/السنة_الثانية_علم_النفس_امتحان_السداسي_الثالث_الإجابة_النموذجية.pdf,4,yes,149,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9630,Arabic/Books/السيد_كامل_الشربيني_منصور_2011_الاتجاهات_الحديثة_في_تشخيص_و_تقويم.pdf,379,NO - needs OCR,1981,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9631,Arabic/Books/الصدمة_النفسية_عند_امهات_الاطفال_المتخلفين_عقليا_بعد_التشخيص_عن.pdf,124,yes,1573,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9632,Arabic/Books/الضغط_النفسي_مفهومه_تشخيصه_طرق_علاجه_ومقاومته (1).pdf,180,NO - needs OCR,2036,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9633,Arabic/Books/الطفل_التوحدى_تشخيص_وعلاج_لــ_د_ابراهيم_محمود_بدر.pdf,166,NO - needs OCR,19130,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9634,Arabic/Books/العقل_الانفعالي_الجذور_الوجدانية_للثقافة_والإدراك_المعرفي.pdf,385,yes,8616,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9635,Arabic/Books/العلاج السلوكي للطفل (2).pdf,305,yes,1487,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9636,Arabic/Books/العلاج المعرفي السلوكي المعاصر (3).pdf,250,NO - needs OCR,8799,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9637,Arabic/Books/العلاج النفسي السلوكي.pdf,201,NO - needs OCR,2456,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9638,Arabic/Books/العلاج بالقراءة ، بيجال شاه.pdf,300,NO - needs OCR,3763,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9639,Arabic/Books/العلاج-الأسري-النسقي-عايش-صباح.pdf,581,yes,2950,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9640,Arabic/Books/العلاج_الانساني،_عبد_الحميد_عقاقبة.pdf,51,yes,516,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9641,Arabic/Books/العلاج_بالموسيقى_فالتخفيف_من_سلوك_لعدواني.pdf,152,yes,6055,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9642,Arabic/Books/العنـف الأسـري وأثره على المعنفات.pdf,37,yes,1477,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9643,Arabic/Books/العنف_الأسري_الموجه_ضد_الطفل_بين_الأسباب_و_الأبعاد.pdf,15,yes,579,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9644,Arabic/Research and Theses/العنف_الأسري_ضد_الطفل_و_تفعيل_ميكانيزمات_الحماية_الاجتماعية_دراسة.pdf,18,yes,821,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9645,Arabic/Books/الفحص العصبي (1).pdf,27,yes,1664,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9646,Arabic/Books/الفحص العصبی المیسر (1).pdf,239,NO - needs OCR,4231,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9647,Arabic/Books/الفحص النفسي في المنهج العيادي (1).pdf,80,yes,2455,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9648,Arabic/Books/الفحص النفسي في المنهج العيادي.pdf,80,yes,2556,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9649,Arabic/Books/الفحص والتقييم النفسي (1).pdf,174,yes,4951,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9650,Arabic/Books/الفحص_الإكلينيكي_المجاضرة_المعدل_1 (1).pdf,12,yes,388,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9651,Arabic/Lectures and Presentations/الفحص_الإكلينيكي_المحاضرة_المعدل_3.pdf,11,yes,72,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9652,Arabic/Books/القتلة النفسيون - بات براون.pdf,154,yes,7554,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9653,Arabic/Books/القياس_و_التشخيص_لذوي_صعوبات_التعلم.pdf,202,yes,2181,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9654,Arabic/Books/القياس_و_التقييم_و_أساليب_القياس_و_التشخيص_في_التربية_الخاصة.pdf,223,NO - needs OCR,2222,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9655,Arabic/Scales and Tests/القيمة_التشخيصة_لاختبار_رسم_الرجل_في_تمييز_اضطراب_ما_بعد_الصدمة.pdf,175,yes,1755,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9656,Arabic/Scales and Tests/المحاضرة_الخامسة_التشخيص_الفارقي_للاضطرابات_السيكوسوماتية.pdf,3,yes,983,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9657,Arabic/Summaries/المختصر في فحص الدم.pdf,116,yes,4227,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9658,Arabic/Books/المخططات_المبكرة_غير_المتكيفية_في_ضوء_متغييري_الجنس_والسن_لديى_عينة.pdf,19,yes,511,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9659,Arabic/Books/المخططات_المعرفية_اللاتكيفية_كمتغير_وسيط_بين_الخبراتالنفسية_في_الطفولة.pdf,78,yes,579,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9660,Arabic/Books/المخططات_المعرفية_اللاتكيفية_وعلاقتها_باضطراب_الشخصية_الحدية.pdf,14,yes,910,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9661,Arabic/Books/المخططات_المعرفية_المبكرة_غير_التكيفية_لإضطراب_الإكتئاب_لدى_الناجيات.pdf,185,yes,3027,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9662,English/Books/المخططات_المعرفية_غير_المتكيفة_لدى_المدمن_على_المخدرات.pdf,126,yes,2054,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9663,Arabic/Books/المخططات_المعرفية_غير_المتكيفة_للوسواس_القهري.pdf,218,yes,5502,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9664,Arabic/Books/المدرسة الانسانية(مهم للالقاء).pdf,7,yes,208,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9665,Arabic/Guides and Workbooks/المرجع_السريع_إلى_الدليل_التشخيصي_والإحصائي_الرابع_المعدل_للاضطرابات.pdf,216,yes,1715,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9666,Arabic/Books/المرجع_في_الاضطرابات_الجنسية_التشخيص_وأساليب_العلاج#Fatma_AIMH.pdf,341,yes,4675,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9667,Arabic/Books/المعتقد الخاطىء - دان آريلي.pdf,331,yes,5109,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9668,Arabic/Dictionaries and Encyclopedias/المعجم الموسوعي للتحليل النفسي 1.pdf,238,NO - needs OCR,6124,headings with English glosses (E.) from full OCR,done,10,NEW_TERMS_final_9668.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: Hefny psychoanalysis dictionary vol 1; almost all headwords already in Atlas
+9669,Arabic/Books/المقاربة_السريرية_الفحص_والاستقصاء (1).pdf,233,NO - needs OCR,3103,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9670,French/Dictionaries and Encyclopedias/الموسوعة_الطبية_الشاملة_الأمراض_والتشخيص_والعلاج.pdf,316,yes,39921,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9671,Arabic/Books/النسيان - سكوت ايه سمول.pdf,262,yes,3078,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9672,Arabic/Books/النظرية البنائية (2).pdf,344,NO - needs OCR,12498,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9673,Arabic/Books/النظرية_البنائية_و_تطبيقاتها_التربوية.pdf,184,yes,33473,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9674,Arabic/Books/الهستيريا ورهاب الاطفال.pdf,428,NO - needs OCR,9279,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9675,Arabic/Books/اليقظة الذهنية - حمود العبري.pdf,169,yes,3222,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9676,Arabic/Books/انماط_الاتصال_التي_تتبعها_الاسرة_مع_اطفالها_.PDF,33,yes,444,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9677,Arabic/Books/اول 100 يوم بعد تشخيص اضطراب التحد.pdf,106,yes,5280,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9678,Arabic/Books/آليات_تشخيص_الصراع_النفسي_الاجتماعي_لدى_مترشحي_البكالوريا_و_آلية.pdf,17,yes,941,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9679,Arabic/Books/أثار_العنف_الأسري_على_الفرد_والأسرة_والمجتمع.pdf,11,yes,1057,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9680,Arabic/Books/أسرار النوم.pdf,257,yes,807,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9681,Arabic/Books/أشهر_50_خرافة_في_علم_النفس_لـ_مجموعة_من_المؤلفين_by_by_Scott_O_Lilienfeld.pdf,466,NO - needs OCR,9471,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9682,Arabic/Books/أصول الفحص النفسي (1).pdf,324,NO - needs OCR,7872,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9683,Arabic/Books/أصول الفحص النفسي ومبادئة (1).pdf,325,NO - needs OCR,3571,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9684,Arabic/Lectures and Presentations/إحصاء.pdf,41,yes,2091,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9685,Arabic/Books/إعادة_تشغيل_المخ_علاجات_جديدة_للشفاء_من_الاكتئاب_مايكل_هنري.pdf,302,yes,6905,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9686,Arabic/Research and Theses/بحث حول مرض الفصام الشيزوفرينيا.pdf,23,yes,484,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9687,Arabic/Scales and Tests/بطارية_مقياس_التقدير_التشخيصي_لصعوبات_التعلم_النمائية_والأكاديمية.pdf,46,yes,1043,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9688,Arabic/Books/بطاقة القراءة المدرسة الانسانية.pdf,4,yes,108,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9689,Arabic/Books/بطاقة قراءة كارل روجرز.pdf,9,yes,138,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9690,Arabic/Research and Theses/بناء_بروتوكول_تشخيصي_قياسي_من_خلال_دراسة_العلاقة_بين_الاضطرابات.pdf,20,yes,229,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9691,Arabic/Books/بناء_رائز_لتشخيص_صعوبات_تعلم_الحساب_لدى_تلاميذ_السنة_الرابعة_ابتدائي.pdf,106,yes,869,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9692,Arabic/Scales and Tests/بناء_مقياس_لتشخيص_اضطراب_ضعف_الانتباه_والنشاط_الزائد،_والتحقق_من.pdf,286,yes,3357,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9693,Arabic/Scales and Tests/بناء_مقياس_لتشخيص_حالات_متلازمة_توريت.pdf,38,yes,607,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9694,Arabic/Scales and Tests/بناء_مقياس_متعدد_الأبعاد_للقدرات_المعرفية_للتعرف_على_صعوبات_التعلم.pdf,170,yes,2193,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9695,Arabic/Books/تأثير_العنف_الاسري_على_عملية_التنشئة_الاجتماعية_1.pdf,13,yes,450,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9696,Arabic/Books/تشخيص الاضطرابات الشخصية.pdf,18,yes,516,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9697,Arabic/Books/تشخيص التوحد بين متلازمة داون.pdf,17,yes,210,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9698,Arabic/Religion and Self-Development/تشخيص اﻷمراض النفسية للراشدين (1).pdf,178,NO - needs OCR,14500,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9699,Arabic/Books/تشخيص مشكلات النطق والكلام.pdf,28,yes,2255,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9700,Arabic/Books/تشخيص_الصدمة_النفسية_لدى_الزوجة_المعنفة_من_خلال_تطبيق_سلم_كروك.pdf,104,yes,2128,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9701,Arabic/Books/تشخيص_بعض_ميارات_الإدراؾ_السمعيكالبصرم_بمساعدة_الكمبيكتر_لدلتلاميذ.pdf,275,yes,8021,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9702,Arabic/Books/تشخيص_صعوبات_التعلم_الأدوات_والإجراءات.pdf,354,NO - needs OCR,8064,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9703,Arabic/Books/تشخيص_صعوبات_التعلم_الإجراءات_و_الأدوات.pdf,355,NO - needs OCR,8203,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9704,Arabic/Books/تشخيص_وعلاج_صعوبات_الفهم_القرائي.pdf,37,yes,1622,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9705,Arabic/Books/تضخم_الجنين_داخل_الرح_الاسباب_التشخيص_ومضاعفات_الولادة.pdf,169,yes,918,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9706,Arabic/Books/تطبيق_إدارة_الجودة_الشاملة_دراسة_تحليلية_لمواقف_الأطباء_و_المرضى.pdf,384,yes,67136,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9707,Arabic/Books/تقنيات التشخيص pdf (1).pdf,99,yes,1701,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9708,Arabic/Books/تقنيات الفحص العيادي pdf 2024.pdf,103,yes,1227,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9709,French/Scales and Tests/تقنين_اختبار«_WOCCQ_«لتشخيص_الضغط_المهني_لدى_القابالت.pdf,185,yes,11013,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9710,Arabic/Scales and Tests/تقنين_مقياس_لتشخيص_اضطرابالتوحد_لدة_اطفال_دون_عمر_السادسة_في_اللاذقية.pdf,255,yes,7300,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9711,Arabic/Books/تقييم_الحالات_المرتبطة_بالضغط_النفسي_ومعالجتها.pdf,18,yes,1438,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9712,Arabic/Scales and Tests/تكييف_مقياس_جيميام_لتشخيص_اضطراب_التوحد.pdf,101,yes,3448,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9713,Arabic/Books/توصيف مقرر الفحص النفسي (1).pdf,6,yes,386,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9714,Arabic/Books/جهاز فحص مخاطر الانتحار.pdf,4,yes,359,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9715,Arabic/Books/حولَ_النّظَريَّة_الإنْسَانِيَّة_في_عِلم_النَّفس.pdf,12,yes,1015,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9716,Arabic/Books/خريطة المعرفة - فيوليت مولر.pdf,284,yes,10968,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9717,Arabic/Books/خطوات_ادارة_الجلسة_C_B_T_الاساسي_الداوودي_2023.pdf,1,yes,485,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9718,Arabic/Books/خفايــــا_التوحــــد_أشكالة_واسبابة_وتشخيصة_لـــ_وفاء_الشامى.pdf,438,NO - needs OCR,30446,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9719,Arabic/Books/در_المخطوطات_الاسترافية_غير_التلكلفية_المبكرة_كوسيط_في_اضراب_الشخصية.pdf,304,yes,8272,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9720,Arabic/Research and Theses/دراسة_تشخيصية_للعمليات_المعرفية_وير_المعرفية_لتلاميذ_المرحلة_الاتدائية.pdf,247,yes,5573,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9721,Arabic/Research and Theses/دراسة_تشخيصية_لواقع_الاستدراك_بالمدرسسة_الابتدائية_في_الاجزائر.pdf,163,yes,645,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9722,Arabic/Research and Theses/دراسة_تشخیصیة_لسببیة_العامل_النفسي_في_الإصابة_بقرحة_القولون_العصبي.pdf,106,yes,2825,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9723,Arabic/Research and Theses/دراسة_مقارنة_بين_الأشعة_السينية_العادية_والموجات_فوق_الصوتية_في.pdf,303,NO - needs OCR,37435,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9724,Arabic/Guides and Workbooks/دليل التعافي بعد الطلاق  (2).pdf,44,yes,7066,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9725,Arabic/Guides and Workbooks/دليل الفاحص.pdf,51,yes,8235,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9726,Arabic/Guides and Workbooks/دليل الممارسة للتشخيص والعلاج.pdf,130,yes,4253,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9727,Arabic/Guides and Workbooks/دليل إدارة التنافر المعرفي (2).pdf,2,yes,348,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9728,Arabic/Scales and Tests/دليل_الاختبارات_النفسية_و_التربوية_و_مقاييس_الصحة_و_الاضطرابات_ج.pdf,286,NO - needs OCR,7802,contents (list of scales) via partial OCR,done,7,NEW_TERMS_final_9728.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: 55 of 86 scales already in Atlas
+9729,Arabic/Guides and Workbooks/دليل_الباحث_إلى_الإقتباس_والتوثيق_من_الإنترنت_.pdf,199,NO - needs OCR,21670,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9730,Arabic/Guides and Workbooks/دليل_الفحص_الذاتي_لسرطان_الثدي_جمعية_الصحة_النفسية_بشار (1).pdf,17,yes,1143,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9731,Arabic/Scales and Tests/دليل_المقاييس_و_الاختبارات_النفسية_و_التربوية_ج3.pdf,256,NO - needs OCR,3806,contents (list of scales) via partial OCR,done,6,NEW_TERMS_final_9731.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: 55 of 86 scales already in Atlas
+9732,Arabic/Guides and Workbooks/دليل_المقاييس_و_الختبارات_النفسية_و_التربوية_2.pdf,260,NO - needs OCR,3709,contents (list of scales) via partial OCR,done,4,NEW_TERMS_final_9732.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: 55 of 86 scales already in Atlas
+9733,Arabic/Guides and Workbooks/دليل_الممارسة_للعلاح_بالمخططات_1.pdf,84,yes,1266,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9734,Arabic/Guides and Workbooks/دليل_تدخلات_برنامج_رأب_الفجوة_في_الصحة_النفسية.pdf,121,yes,8233,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9735,Arabic/Guides and Workbooks/دليلك للتخلص من اخطاء التفكير.pdf,33,NO - needs OCR,2168,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9736,Arabic/Forms and Reports/دور_الخدمة_الاجتماعية_في_الحد_من_المشكلات_الأسرية_العنف_الأسري_نموذجاً.pdf,22,yes,1637,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9737,Arabic/Books/دور_نظرية_السلوك_المخطط_في_تفسير_نية_المقاولة_لدى_طلبة_الماستر (1).pdf,14,yes,1223,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9738,Arabic/Books/سهير_محمد_سلامه_شاش_2007_اضطرابات_التواصل_التشخيص_الأسباب_العلاج.pdf,304,yes,16058,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9739,Arabic/Books/سيكولوجية_المقامر_التشخيص_التنبؤ_العلاج.pdf,179,NO - needs OCR,5124,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9740,Arabic/Books/سيكولوجية_النمو_و_النمو_النفسي_للعاديين.pdf,280,NO - needs OCR,7014,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9741,Arabic/Books/سيكولوجية_ذوي_الحاجات_الخاصّة_اساليب_التعرف_والتشخيص_2.pdf,332,NO - needs OCR,15121,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9742,Arabic/Books/شخصية المجرم ودوافع الجريمة.pdf,240,NO - needs OCR,2096,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9743,Arabic/Books/شفاء_المخططات_المعرفًُ_اللاتكًفًُ_المبكرَ_باستخدام_علاج_جًفرٍي_ينغ.pdf,78,yes,1286,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9744,Arabic/Books/صراعاتنا_الباطنية_،_نظرية_بناءة_عن_مرض_العصاب.pdf,299,NO - needs OCR,4218,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9745,Arabic/Books/صعوبات التعلم التشخيص والعلاج.pdf,312,NO - needs OCR,11379,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9746,Arabic/Books/صعوبات التعلم تشخيص وعلاج.pdf,10,yes,60,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9747,Arabic/Books/صعوبات_التعبير_الشفهى_التشخيص_و_العلاج.pdf,490,NO - needs OCR,4580,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9748,Arabic/Books/صعوبات_التعبير_الشفهى_التشخيص_والعلاج.pdf,488,NO - needs OCR,4598,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9749,Arabic/Books/صعوبات_التعلم_بين_التنظير_و_التشخيص_و_العلاج.pdf,172,yes,12846,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9750,Arabic/Books/طريقة_تهميش_المراجع_وفقا_لأسلوب_الجمعية_الأمريكية_السيكولوجية_A.pdf,11,yes,362,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9751,Arabic/Books/طفلك_و_مشكلاته_النفسية_التشخيص_و_العلاج.pdf,84,NO - needs OCR,778,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9752,Arabic/Books/طفلك_ومشكلاته_النفسية_التشخيص_والعلاج (1).pdf,98,NO - needs OCR,1942,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9753,Arabic/Books/ظاهرة_الانتحار_بين_التفسير_الاجتماعي_و_التشخيص_النفسي.pdf,15,yes,177,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9754,Arabic/Fiction and Biographies/عقل غير هادئ.pdf,240,NO - needs OCR,3853,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9755,Arabic/Books/علاج اضطرابات النوم.pdf,10,yes,824,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9756,Arabic/Books/علاج_القلق_سبع_خطوات_لمنع_القلق_من_إعاقة_حياتك_روبرت_أل_ليهي.pdf,303,NO - needs OCR,11410,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9757,Arabic/Books/علاقة_المخططات_المبكرة_غير_المتكيفة_بالتشوهات_المعرفية.pdf,12,yes,198,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9758,Arabic/Books/علاقة_كل_من_الكمالية_و_المخططات_الذاتية_باعراض_اطراب_التشور_الجسدي.pdf,174,yes,5830,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9759,Arabic/Books/علم إجتماع الفضائح.pdf,461,yes,3560,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9760,Arabic/Books/علم نفس الشخصية - حلمي المليجي.pdf,302,NO - needs OCR,3194,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9761,Arabic/Books/علم+نفس+عدلي+وأخصائي+نفسي+عدلي++من+التعريف+إلى+التشخيص+في+ساحات+الأمن+والقضاء.pdf,23,yes,259,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9762,Arabic/Books/علم_النفس_الاكلينيكي_التشخيص_و_التنبؤ.pdf,214,yes,2009,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9763,Arabic/Books/علم_النفس_الإكلينيكي_التشخيص_و_التنبؤ_فى_ميدان_الاضطرابات_النفسية.pdf,330,NO - needs OCR,4319,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9764,Arabic/Books/عيادة نفسية من داخل غرفتك .pdf,108,NO - needs OCR,6503,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9765,Arabic/Scales and Tests/فاعلية_بناء_مقياس_تشخيصي_لحالات_التوحد_على_عينة_سورية (1).pdf,198,yes,9463,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9766,English/Books/فاعلية_كريقة_التداعي_الحر_لتشخيص_الصور_الذهنية_ماجستير_.pdf,85,yes,10627,,pending,,,,telegram NOV 26 batch 2026-12-15; language English
+9767,Arabic/Scales and Tests/فاعلية_مقياس_للتشخيص_الفارقي_لحالات_التوحد_والإعاقة_العقلية_على.pdf,145,yes,1144,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9768,Arabic/Books/فعالية_الذكريات_الباكرة_في_تشخيص_بعض_الاضطرابات_النفسية_في_المجتمع (1).pdf,368,yes,6194,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9769,Arabic/Books/فعالية_الرسم_الإسقاطي_في_تشخيص_الاضطرابات_النفسية_لدى_الأطفال.pdf,256,yes,3084,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9770,Arabic/Books/فعالية_برنامج_علاجي_قائم_على_العلاج_بالمخطط_لجيفري_يونغ_في_تعديل.pdf,22,yes,345,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9771,Arabic/Books/فن المحادثات الواعية.pdf,201,yes,9629,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9772,Arabic/Books/قواعد التشخيص والعلاج النفسي.pdf,425,NO - needs OCR,35015,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9773,Arabic/Books/كامل_عويضة_علم_النفس_بين_الشخصية_و_الفكر.pdf,203,NO - needs OCR,6531,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9774,Arabic/Books/كبسولات تربوية تربية جنسية.pdf,248,yes,23693,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9775,Arabic/Books/كتاب الشخصية وبعض أنماطها.pdf,133,yes,1533,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9776,Arabic/Books/كتاب آفاق جديدة فى علم النفس.pdf,516,NO - needs OCR,26180,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9777,Arabic/Books/كتاب علم اجتماع الجندر .pdf,341,yes,3330,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9778,Arabic/Books/كتاب من التشخيص الى صياغة الحالة.pdf,338,NO - needs OCR,152308,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9779,Arabic/Books/كتاب_الاضطرابات_الجنسية_بين_المفهوم_والتشخيص_والعلاج (1).pdf,490,yes,4519,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9780,Arabic/Books/كتاب_العلاج_بالمخططات_#سيكوليرن_Fatma_Aimh.pdf,200,yes,8987,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9781,Arabic/Books/كتاب_المخدرات_والإدمانات_الأخرى.pdf,295,NO - needs OCR,38486,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9782,Arabic/Religion and Self-Development/كيف تسيطر على نوبات الهلع.pdf,4,yes,495,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9783,Arabic/Books/كيف تفهم القلق - ميتا ميستري.pdf,146,yes,1148,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9784,Arabic/Books/كيف تمرن ذاكرتك - فيل تشامبرز.pdf,236,yes,5672,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9785,Arabic/Books/كيف_تتحدث_فيصغي_اليك_المراهقون_Ahmed.pdf,265,yes,8723,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9786,Arabic/Books/كيف_تعيش_كل_ساعة_في_يومك_كما_ينبغي.pdf,116,NO - needs OCR,8301,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9787,Arabic/Forms and Reports/ليسانس_إرشاد_وتوجيه_الإجابة_النموذجية_لامتحان_السداسي_الأول_منهجية.pdf,2,yes,53,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9788,Arabic/Books/م1-ع-ن-مدرسي-تقنيات-جمع-البيانات.pdf,28,yes,1918,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9789,Arabic/Books/م2-إج-ع-ن-المدرسي-الاحصاء-المعمق.pdf,34,yes,1305,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9790,Arabic/Books/ما تحت الاقنعة .pdf,380,NO - needs OCR,6513,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9791,Arabic/Books/ما_هي_الاشارات_التي_تدل_على_حالة_القلق.pdf,7,yes,518,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9792,Arabic/Books/ما_وراء_الصدمة_بين_السيغما_والتوكسك.pdf,103,yes,1300,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9793,Arabic/Books/متلازمات_الإعاقة_الفكرية_الأسباب_،_التشخيص_،_العلاج_Compressed.pdf,245,NO - needs OCR,28737,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9794,French/Scales and Tests/مجبوعة_الدعم_البيداغوجي_في_مقياس_الفحص_النفسي (1).pdf,125,yes,469,,pending,,,,telegram NOV 26 batch 2026-12-15; language French
+9795,Arabic/Lectures and Presentations/محاضرات تقنيات التشخيص .pdf,119,yes,1183,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9796,Arabic/Scales and Tests/محاضرات_في_مقياس_الفحص_العيادية_امينة_بلحاج.pdf,18,yes,1802,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9797,Arabic/Scales and Tests/محاولة_تصميم_اختبار_لتشخيص_الادراك_البصري_عند_التلاميذ_الذين_يعانون.pdf,163,yes,2638,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9798,Arabic/Lectures and Presentations/مدخل إلى علم نفس الأدوية م1-2.pdf,20,yes,635,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9799,Arabic/Books/مدى_تطبيق_قواعد_وأسس_عملية_التقييم_والتشخيص_المنصوص_عليها_في_القواعد.pdf,45,yes,348,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9800,Arabic/Books/مرض الهيوفيليا التشخيص والعلاج.pdf,58,yes,3814,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9801,Arabic/Books/مرض_السكري_من_النوع_1_التشخيص_والعلاج_Mayo_Clinic_مايو_كلينك.pdf,1,yes,344,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9802,Arabic/Books/مشاهد_من_على_كرسي_الطبيب_النفسي_خليل_فاضل.pdf,146,yes,2452,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9803,Arabic/Books/مطبوعة_بيداغوجية_في_الفحص_العيادي2021 (1).pdf,102,yes,1532,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9804,Arabic/Books/مقاومة الخوف.pdf,26,yes,178,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9805,Arabic/Books/مقاييس تشخيص التوحد.pdf,36,yes,4840,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9806,Arabic/Books/مقاييس مخططات التشخيص النفسي .pdf,225,yes,7764,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9807,Arabic/Books/مقدمات في علم النفس - جاك كوسنييه.pdf,152,NO - needs OCR,3005,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9808,Arabic/Scales and Tests/مقياس التشخيص المبكر للتوحد.pdf,32,yes,1150,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9809,Arabic/Scales and Tests/مقياس الفحص النفسي (1).pdf,70,yes,1218,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9810,Arabic/Scales and Tests/مقياس الفحص النفسي المصغر.pdf,36,NO - needs OCR,538,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9811,Arabic/Scales and Tests/مقياس تصنيف الجلسة (1).pdf,1,yes,77,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9812,Arabic/Scales and Tests/مقياس_تشخيص_صعوبات_الفهم_القرأئي_للمسائل_الكلامية.pdf,31,yes,577,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9813,Arabic/Scales and Tests/مقياس_جيليام_التقديري_لتشخيص_اضطراب_التوحد_=_Gilliam_autism_rating.pdf,73,NO - needs OCR,2428,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9814,Arabic/Scales and Tests/مقياس_جيليام_لتشخيص_التوحد_–الطبعة_الثانيةGARS_2.pdf,218,yes,6571,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9815,Arabic/Summaries/ملخص_اضطراب_ضغط_ما_بعد_صدمة_الاغتصاب_عند_الأطفال_التشخيص_والعلاج.pdf,15,yes,4704,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9816,Arabic/Books/مناهج_البحث_فى_العلوم_التربوية_و_النفسية_و_الاجتماعية_.pdf,547,NO - needs OCR,14578,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9817,Arabic/Dictionaries and Encyclopedias/موسوعة+علم+النفس+_+إعداد+الدكتور+أسعد+رزوق.pdf,297,NO - needs OCR,7206,headwords via full OCR,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: OCR quality too poor (garbled Arabic and English headwords); no reliable terms; needs re-OCR or a better scan
+9818,Arabic/Dictionaries and Encyclopedias/موسوعة_علم_النفس_التأهيلي_الجزء_الأول_المنطلقات_النظرية.pdf,216,NO - needs OCR,4303,contents (chapter list) via full OCR,done,2,NEW_TERMS_final_9818.csv,2026-12-15,"telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: topical encyclopedia (rehabilitation psychology vol 1), not headword style"
+9819,Arabic/Dictionaries and Encyclopedias/موسوعة_علم_النفس_التأهيلي_الجزء_الثالث_الإصابات.pdf,269,NO - needs OCR,5901,contents (chapter list) via full OCR,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: rehabilitation psychology vol 3: chapter topics already in Atlas
+9820,Arabic/Dictionaries and Encyclopedias/موسوعة_علم_النفس_التأهيلي_الجزء_الثاني_الإعاقات.pdf,425,NO - needs OCR,9297,contents (chapter list) via full OCR,done,0,,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: rehabilitation psychology vol 2: chapter topics already in Atlas
+9821,Arabic/Dictionaries and Encyclopedias/موسوعة_علم_النفس_التأهيلي_الجزء_الرابع_الامراض_المزمنة.pdf,378,NO - needs OCR,8158,contents (chapter list) via full OCR,done,1,NEW_TERMS_final_9821.csv,2026-12-15,telegram NOV 26 batch 2026-12-15; language Arabic; reference-works pass: rehabilitation psychology vol 4
+9822,Arabic/Books/ناسا_بالعربي_أداة_تشخيصية_جديدة_بفضل_1800_سجين_سيكوباثي.pdf,4,yes,1670,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9823,Arabic/Books/‎⁨العلاج_المعرفي_الأسس_الأبعاد⁩.pdf,507,NO - needs OCR,9600,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9824,Arabic/Books/‎⁨القياس_والتقويم_في_علم_النفس⁩.pdf,312,NO - needs OCR,7156,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9825,Arabic/Books/‎⁨علم_النفس_النمو_الطفولة_و_المراهقة⁩.pdf,127,yes,5207,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9826,Arabic/Books/‎⁨علم_نفس_النمو_من_الجنين_الى_الشيخوخة⁩.pdf,718,NO - needs OCR,24062,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9827,Arabic/Religion and Self-Development/‎⁨في_العلاقات_الزوجية_السيد_هادي_المدرسي⁩.pdf,159,NO - needs OCR,3264,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9828,"Arabic/Books/○إتجاهات_العقل,_دراسة_في_مدارس_و_آراء_العقل_و_مناهج_التفكير_العقلي (1).pdf",578,NO - needs OCR,5385,,pending,,,,telegram NOV 26 batch 2026-12-15; language Arabic
+9829,English/Gottmann adn marriage/ Negative Sentiment Override assesment gottman.pdf,1,yes,214,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9830,English/Gottmann adn marriage/10 Principles of Efective Couples Therapy Gottman  .pdf,40,yes,989,targeted Gottman term search across all files (not a full read),done,8,NEW_TERMS_final_9830.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9831,English/Gottmann adn marriage/532376682-Avoid-the-Four-Horsemen-2017.pdf,16,yes,1716,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9831.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9832,English/Gottmann adn marriage/7 Principles On The Road To Happily Ever After  .pdf,1,yes,192,targeted Gottman term search across all files (not a full read),done,2,NEW_TERMS_final_9832.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9833,English/Gottmann adn marriage/Aftermath of A Failed Bid To Connect- FREE Worksheets  .pdf,9,yes,1413,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9833.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9834,English/Gottmann adn marriage/Aftermath of a Regrettable Incident  .pdf,5,yes,426,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9835,English/Gottmann adn marriage/Attachment Style Questionnaire PDF.pdf,10,yes,57,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9836,English/Gottmann adn marriage/Avoid The Four Horsemen - 2017   .pdf,16,yes,1716,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9837,English/Gottmann adn marriage/CDE Emotional Dependency Questionnaire.pdf,13,yes,97,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9838,English/Gottmann adn marriage/Communication Patterns Questionnaire.pdf,4,yes,54,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9839,English/Gottmann adn marriage/Communication Patterns Questionnaire (CPQ) scoring.pdf,15,yes,104,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9840,English/Gottmann adn marriage/Compatibility Questionnaire for Couples   .pdf,4,yes,359,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9841,"English/Gottmann adn marriage/Copyright © 2000–2016 by Dr. John M. Gottman and Dr. Julie Schwartz Gottman. Distributed under license by The Gottman Institute, Inc. Gottman Method Couples TherapyLevel 1 Bridging the Couple Chasm OUTLINE.pdf",2,yes,60,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9841.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9842,English/Gottmann adn marriage/Couples Satisfaction Index (CSI-16) Guide.pdf,9,yes,57,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9843,English/Gottmann adn marriage/Couples Therapy Activity Book 65 Creative Activities To Improve Communication and Strengthen Your Relationship  .pdf,169,yes,966,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9844,English/Gottmann adn marriage/Couples Therapy For Repairing Stonewalling and Criticism 160046  .pdf,7,yes,2060,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9845,English/Gottmann adn marriage/Couples Therapy Skills and Models   .pdf,31,yes,4990,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9846,English/Gottmann adn marriage/Couples Workbook   .pdf,30,yes,1103,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9847,English/Gottmann adn marriage/Dreams Within Conflict Exercise   .pdf,2,yes,53,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9848,"English/Gottmann adn marriage/ECR Scale- Brennan, Clark & Shaver 1998  .pdf",4,yes,76,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9849,English/Gottmann adn marriage/ECR-R Questionnaire Overview  .pdf,2,yes,63,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9850,English/Gottmann adn marriage/ENRICH Marital Satisfaction Scale Overview.pdf,2,yes,252,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9851,English/Gottmann adn marriage/Eight Dates PDF  .pdf,34,yes,1139,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9851.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9852,English/Gottmann adn marriage/Enhancing Connection- Gottman's Bids Guide  .pdf,2,yes,184,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9853,English/Gottmann adn marriage/Enhancing Emotional Connections in Relationships  .pdf,44,yes,3434,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9854,English/Gottmann adn marriage/Fight Right How Successful Couples Turn Conflict Into Connection 5th Edition Julie Schwartz Gottman  .pdf,81,yes,702,targeted Gottman term search across all files (not a full read),done,2,NEW_TERMS_final_9854.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9855,English/Gottmann adn marriage/Flooding Conflict  .pdf,2,yes,214,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9856,English/Gottmann adn marriage/Fondness-and-Admiration Assessments-.pdf,1,yes,213,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9857,English/Gottmann adn marriage/Gottman - Soft Start Up Handout  .pdf,7,NO - needs OCR,317,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9858,English/Gottmann adn marriage/Gottman 17-Areas Relationship Scale.pdf,13,yes,65,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9859,English/Gottmann adn marriage/Gottman Assessment  (NO scoring).pdf,12,NO - needs OCR,5048,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9860,English/Gottmann adn marriage/Gottman Booklet Fondness and Admiration 7 Week Challenge  .pdf,16,yes,3377,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9861,English/Gottmann adn marriage/Gottman Conflict Blueprint Guide  .pdf,1,yes,303,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9861.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9862,English/Gottmann adn marriage/Gottman Conversation Hearts Activities  .pdf,6,yes,192,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9862.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9863,English/Gottmann adn marriage/Gottman Conversation Starter Guide  .pdf,5,yes,164,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9864,English/Gottmann adn marriage/Gottman Emotional Abuse Questionare  .pdf,1,yes,34,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9864.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9865,English/Gottmann adn marriage/Gottman Feelings Wheel Overview  .pdf,1,yes,3998,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9866,English/Gottmann adn marriage/Gottman Harsh Startup Questionnaire  .pdf,3,yes,12,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9867,English/Gottmann adn marriage/Gottman Institute Copyright Notice  .pdf,9,yes,202,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9868,English/Gottmann adn marriage/Gottman Level 1 Training Manual   .pdf,352,yes,12962,targeted Gottman term search across all files (not a full read),done,4,NEW_TERMS_final_9868.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9869,English/Gottmann adn marriage/Gottman Level 1 Training Overview  .pdf,63,yes,801,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9870,English/Gottmann adn marriage/Gottman Method Couples Therapy Bootcamp  .pdf,10,yes,1843,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9871,English/Gottmann adn marriage/Gottman Method Questionnaires & Exercises  .pdf,19,yes,118,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9872,English/Gottmann adn marriage/Gottman Method Therapy- Empirical Insights  .pdf,11,yes,721,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9873,English/Gottmann adn marriage/Gottman Method for Couples Therapy   .pdf,10,yes,198,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9874,English/Gottmann adn marriage/Gottman Method- Key Assessment Techniques  .pdf,262,NO - needs OCR,15479,targeted Gottman term search across all files (not a full read),done,1,NEW_TERMS_final_9874.csv,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder)
+9875,English/Gottmann adn marriage/Gottman Open Ended Questions   .pdf,4,NO - needs OCR,680,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9876,English/Gottmann adn marriage/Gottman Rapoport Intervention Guide  .pdf,3,yes,40,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9877,English/Gottmann adn marriage/Gottman Relationship Assessment Summary   .pdf,57,yes,946,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9878,English/Gottmann adn marriage/Gottman Relationship Bingo Activities  .pdf,4,yes,146,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9879,English/Gottmann adn marriage/Gottman Relationship Checkup Guide  .pdf,4,yes,193,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9880,English/Gottmann adn marriage/Gottman Repair Checklist Overview  .pdf,1,yes,66,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9881,English/Gottmann adn marriage/Gottman Sound Relationship House Guide  .pdf,1,yes,163,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9882,English/Gottmann adn marriage/Gottman's 7 Principles for Marriage Success  .pdf,16,yes,398,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9883,English/Gottmann adn marriage/Gottman's Four Horsemen Explained  .pdf,7,yes,1396,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9884,English/Gottmann adn marriage/Gottman-Aftermath of A Fight  .pdf,2,NO - needs OCR,104,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9885,English/Gottmann adn marriage/Gottmans Couples and Addiction Recovery Manual  .pdf,186,yes,6548,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9886,English/Gottmann adn marriage/Healthy Relationship Needs Checklist  .pdf,4,yes,1465,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9887,English/Gottmann adn marriage/John Gottman's Relationship Research  .pdf,5,yes,29,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9888,English/Gottmann adn marriage/Kansas Marital Satisfaction Scale Overview  .pdf,12,yes,87,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9889,English/Gottmann adn marriage/Level 2 Training Manual   .pdf,734,yes,12138,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9890,English/Gottmann adn marriage/Love Letter Guide for Renewing Relationships  .pdf,4,yes,92,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9891,English/Gottmann adn marriage/Love Map Questionnaire for Couples  .pdf,38,yes,365,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9892,English/Gottmann adn marriage/Love Maps White Paper  .pdf,5,yes,212,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9893,English/Gottmann adn marriage/Marital Satisfaction Inventory-R Revised.pdf,9,yes,62,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9894,English/Gottmann adn marriage/Mastering The Gentle Start Up  .pdf,4,yes,279,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9895,English/Gottmann adn marriage/Maximizing Couples Counseling Benefits  .pdf,18,yes,351,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9896,English/Gottmann adn marriage/Merge GOTTMAN  .pdf,6,yes,550,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9897,English/Gottmann adn marriage/Navarra Gottman SRH Theory Relationship Marriage Education  .pdf,22,yes,422,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9898,English/Gottmann adn marriage/PAIR- Intimacy Assessment Questionnaire  .pdf,2,yes,302,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9899,English/Gottmann adn marriage/Predicting Divorce Timing and Factors  .pdf,9,yes,63,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9900,English/Gottmann adn marriage/Preventing Stonewalling in Relationships  .pdf,2,yes,16,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9901,English/Gottmann adn marriage/Relationship Expectations Assessment  .pdf,4,yes,4,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9902,English/Gottmann adn marriage/Relationship Expectations Worksheet  .pdf,4,yes,149,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9903,English/Gottmann adn marriage/Repairing After a Fight- A Guide  .pdf,12,yes,1143,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9904,English/Gottmann adn marriage/Shared Meanings questionnaire.pdf,3,yes,96,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9905,English/Gottmann adn marriage/Small Things for Strong Relationships  .pdf,12,yes,1259,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9906,English/Gottmann adn marriage/The Man's Guide To Women PDF  .pdf,162,yes,2366,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9907,English/Gottmann adn marriage/The Marital Satisfaction Scale  .pdf,11,yes,1726,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9908,"English/Gottmann adn marriage/The Roles of Conflict Engagement, Escalation, and Avoidance in MaritalInteraction- A Longitudinal View of Five Types of Couple.pdf",10,yes,1052,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9909,English/Gottmann adn marriage/The Seven Principles For Making Marriage Work PDF  .pdf,142,yes,2614,targeted Gottman term search across all files (not a full read),done,0,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); no new terms found by targeted search
+9910,English/Gottmann adn marriage/Understanding Bids for Connection.pdf,3,yes,55,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9911,English/Gottmann adn marriage/Understanding Emotional Flooding  .pdf,5,yes,308,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9912,English/Gottmann adn marriage/Understanding Emotional Manipulation Tactics  .pdf,20,yes,3576,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9913,English/Gottmann adn marriage/Understanding Emotionally Unavailable Partners  .pdf,1,yes,270,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9914,English/Gottmann adn marriage/Understanding Gottman's Magic Ratio   .pdf,1,yes,261,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9915,English/Gottmann adn marriage/Understanding Relationship Flooding  .pdf,19,yes,363,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9916,English/Gottmann adn marriage/Understanding Stonewalling in Relationships   .pdf,1,yes,127,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9917,English/Gottmann adn marriage/Understanding the Gottman Method.pdf,11,yes,68,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); converted from doc/docx; short handout/worksheet (<30 pages); Gottman terms searched across all files
+9918,English/Gottmann adn marriage/Understanding the Silent Treatment Abuse  .pdf,2,yes,78,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9919,English/Gottmann adn marriage/What Is Stonewalling  .pdf,2,NO - needs OCR,486,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9920,English/Gottmann adn marriage/locke wallace Relationship Self Assessment  .pdf,12,NO - needs OCR,783,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9921,English/Gottmann adn marriage/the sound relationship house questionanaire.pdf,20,NO - needs OCR,2627,,skipped,,,2026-12-15,new folders batch 2026-12-15 (Gottman/marriage folder); short handout/worksheet (<30 pages); Gottman terms searched across all files
+9922,"English/Books/Organizing Solutions for People with ADHD, 2nd Edition-Revised and Updated_ Tips and Tools to Help You Take Charge of Your Life and Get Organized ( PDFDrive ).pdf",225,yes,30176,,skipped,,,2026-12-15,new folders batch 2026-12-15 (IO psychology folder); not psychology (ADHD organizing self-help / organization management)
+9923,English/Books/Psychometric Methods_ Theory into Practice ( PDFDrive ).pdf,570,yes,80619,"index (top-level headwords, filtered)",done,13,NEW_TERMS_final_9923.csv,2026-12-15,new folders batch 2026-12-15 (IO psychology folder); reference-works pass
+9924,English/Guides and Workbooks/The Complete Adult Psychotherapy Treatment Planner_ Includes DSM-5 Updates ( PDFDrive ).pdf,602,NO - needs OCR,4626,,skipped,,,2026-12-15,"new folders batch 2026-12-15 (IO psychology folder); treatment planner, no term index"
+9925,English/Books/Transforming Organizations - PDF Room.pdf,433,yes,33148,,skipped,,,2026-12-15,new folders batch 2026-12-15 (IO psychology folder); not psychology (ADHD organizing self-help / organization management)

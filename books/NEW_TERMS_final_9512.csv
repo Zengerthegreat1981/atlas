@@ -1,0 +1,14 @@
+﻿number,english,arabic,slug,language,type,part,source_book,source_page,note
+1,BALANCE Study,,stu-balance-study,إنجليزي فقط,stu,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,lithium and valproate bipolar trial
+2,Barnes Akathisia Rating Scale,,ins-barnes-akathisia-rating-scale,إنجليزي فقط,ins,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,akathisia scale
+3,Bazett's Correction Formula,,con-bazett-s-correction-formula,إنجليزي فقط,con,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,QTc correction
+4,Benperidol,,tec-benperidol,إنجليزي فقط,tec,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,antipsychotic drug
+5,Blonanserin,,tec-blonanserin,إنجليزي فقط,tec,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,antipsychotic drug
+6,CATIE Study,,stu-catie-study,إنجليزي فقط,stu,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,antipsychotic trial
+7,Clotiapine,,tec-clotiapine,إنجليزي فقط,tec,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,antipsychotic drug
+8,Cockcroft-Gault Equation,,con-cockcroft-gault-equation,إنجليزي فقط,con,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,creatinine clearance estimate
+9,Cytisine,,tec-cytisine,إنجليزي فقط,tec,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,smoking cessation drug
+10,Fatal Toxicity Index,,con-fatal-toxicity-index,إنجليزي فقط,con,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,antidepressant overdose measure
+11,FRAMES Principles,,con-frames-principles,إنجليزي فقط,con,psychology,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,brief intervention elements
+12,Glasgow Antipsychotic Side-Effect Scale,,ins-glasgow-antipsychotic-side-effect-scale,إنجليزي فقط,ins,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,side-effect scale
+13,Hy's Rule,,con-hy-s-rule,إنجليزي فقط,con,psychiatry,"The Maudsley Prescribing Guidelines in Psychiatry, 15e",index,hepatotoxicity assessment

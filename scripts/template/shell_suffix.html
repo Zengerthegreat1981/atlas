@@ -8,6 +8,20 @@ const HOME='sch-existential';
 const ATLAS_HOME='atlas-root';
 let activeEntry=0;
 const layerOf=k=>DATA.layers.find(l=>l.k===k);
+/* تطبيعُ شكلِ البيانات قبل العرض (لا يُغيِّر المحتوى): 63 مدخلاً عربياً كُتبت فيها «gaps» نصّاً لا قائمةً
+   فكان فتحُها يرمي خطأً ويُبقي الصفحةَ السابقةَ أمام القارئ، و63 مدخلاً بلا «title» كانت ترويستُها «undefined». */
+(function normalizeNodes(){
+ Object.entries(DATA.nodes).forEach(([k,n])=>{
+  ['related','edges','sections'].forEach(f=>{ if(!Array.isArray(n[f])) n[f]=[]; });
+  if(!Array.isArray(n.gaps)){
+   const g=n.gaps; let list=[];
+   if(typeof g==='string'&&g.trim()){ try{ const v=JSON.parse(g); list=Array.isArray(v)?v.map(String):[g]; }catch(e){ list=[g]; } }
+   n.gaps=list;
+  }
+  if(!n.title){ n.title=n.en_name||n.en||n.name||k; n.title_missing=true; }
+ });
+})();
+function safeDecode(s){ try{ return decodeURIComponent(s); }catch(e){ return s; } }
 
 /* اسم مختصر لكل مفكر لمطابقته بصفوف جداول المفاهيم */
 const ALIAS={
@@ -19,8 +33,11 @@ const ALIAS={
  'thk-frankl':['فرانكل'],'thk-langle':['لانغله'],'thk-holzhey':['هولتسهي'],
  'thk-may':['رولو ماي','ماي'],'thk-bugental':['بوجنتال'],'thk-yalom':['يالوم'],
  'thk-becker':['بيكر'],'thk-schneider':['شنايدر'],'thk-wong':['وونغ'],'thk-vankaam':['فان كام'],
- 'thk-laing':['لاينغ'],'thk-vandeurzen':['فان دورزن'],'thk-spinelli':['سبينيللي'],'thk-cooper':['كوبر']
+ 'thk-laing':['لاينغ','رونالد لاينغ'],'thk-vandeurzen':['فان دورزن'],'thk-spinelli':['سبينيللي'],'thk-cooper':['كوبر'],'thk-william-ockham':['Ockham'],
+ 'thk-david-ricardo':['ريكاردو'],'thk-giordano-bruno':['جيوردانو برونو'],'thk-ganscombe':['إليزابيث أنسكومب']
 };
+/* أسماءٌ يحملها غيرُ صاحب الصفحة: «ابن إسحاق» كاتبُ السيرة لا حنينُ بنُ إسحاق، و«ابن الأثير» المؤرّخُ غيرُ ضياء الدين */
+const NOT_ONE_PERSON=new Set(['Ishaq','إسحاق','الأثير']);
 /* ============ الربط التلقائي لأسماء الكيانات داخل النص ============ */
 /* سياسة: أطول تطابق أولاً، بلا ربط ذاتي للصفحة الحالية، ومرة واحدة فقط لكل كيان في كل كتلة نص،
    وحدود كلمة عربية (غير حرف عربي قبل/بعد التطابق)، وتجاهل النص الواقع داخل وسم <a> موجود. */
@@ -38,7 +55,7 @@ function mdInline(t){
  /* وسمُ HTML حقيقيٌّ فقط: اسمٌ لاتينيّ. المتونُ تكتب أحياناً `wrk-<عمل>-<مؤلِّف>`
     وهذه ليست وسوماً فلا تُستثنى من التحويل. */
  return String(t).split(/(<\/?[a-zA-Z][a-zA-Z0-9-]*(?:\s[^>]*)?\/?>)/).map((seg,i)=>{
-  if(i%2) return seg;                       /* وسمُ HTML — يمرّ كما هو */
+  if(i%2) return /^<\/?(b|i|em|strong|br|sup|sub)\b/i.test(seg) ? seg.replace(/^(<\/?[a-z]+)[^>]*?(\/?>)$/i,'$1$2') : escHTML(seg); /* وسومٌ بسيطة فقط، بلا سمات؛ وما عداها نصّ */
   return seg
    .replace(/`([^`\n]+)`/g,'<code class="mdc">$1</code>')
    /* <https://…> صيغةُ ماركداون للرابط الصريح، و24 منها في المتون. والمتصفّحُ
@@ -91,6 +108,7 @@ function md(raw){
   if((m=ln.match(/^[-*+]\s+(.*)$/))){ flushPara(); if(list!=='ul'){ closeList(); out+='<ul class="mdl">'; list='ul'; } out+='<li>'+mdInline(m[1])+'</li>'; continue; }
   if((m=ln.match(/^\d+[.)]\s+(.*)$/))){ flushPara(); if(list!=='ol'){ closeList(); out+='<ol class="mdl">'; list='ol'; } out+='<li>'+mdInline(m[1])+'</li>'; continue; }
   if(/^>\s?/.test(ln)){ flushPara(); closeList(); out+='<blockquote class="mdq">'+mdInline(ln.replace(/^>\s?/,''))+'</blockquote>'; continue; }
+  if(/^(?:<\/(?!(?:b|i|em|strong|sup|sub)>)[a-z][a-z0-9-]*>\s*)+$/i.test(ln)) continue; /* وسمُ إغلاقٍ شارد من أداة كتابة (CONTENT-ISSUES §10) */
   closeList(); para.push(ln);
  }
  if(fence!==null) out+='<pre class="mdpre">'+fence.join('\n')+'</pre>';
@@ -100,9 +118,208 @@ function md(raw){
 /* نصٌّ سطريٌّ (خانةُ جدولٍ أو اقتباس): تحويلٌ سطريٌّ بلا فقراتٍ ولا قوائم */
 function mdLine(raw){ return raw==null?'':mdBareLinks(mdInline(String(raw))); }
 
+/* ===== أسماء الأشخاص في الربط التلقائي =====
+   اللقبُ وحده لا يكفي: «Research» كانت تفتح Linda Tuhiwai Smith لأنها آخرُ كلمةٍ في عنوان ملفّها الفرعيّ،
+   و«Victor Turner» تفتح Terence Turner، و«David Harvey» تفتح René David. */
+const nameKey=s=>String(s).replace(/[\u064B-\u0652\u0670\u0640]/g,'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036F]/g,'').normalize('NFC').replace(/œ/g,'oe').replace(/ł/g,'l').replace(/ø/g,'o').replace(/پ/g,'ب').replace(/چ/g,'ج').replace(/ڤ/g,'ف').replace(/[^\p{L}\p{N}]/gu,'');
+const NAME_NOT=new Set(['dr','prof','professor','sir','lord','mr','mrs','ms','saint','st','the','von','van','de','der','den','di','da','du','la','le','al','ibn','bin','ben','abu','بن','ابن','أبو','أبي','أبا','عبد']);
+const AR_NOT=new Set(['بين','دون','كنت','أنا','علي','عند','كان','هذا','غير','بعد','قبل','ملا','شمس','صدر','سير','كتاب','كتبة','دراسات','مؤرخو','ألف','رفيق','رضا','كاس']);
+/* ألقابٌ هي أيضاً كلماتٌ عاديّةٌ أو مدنٌ أو ألقابٌ شائعةٌ جداً: لا تُربط وحدها إلا في عنصرٍ يسمّي صاحبَ الصفحة باسمه أو يذكره في صلاته */
+const NEEDS_PROOF=new Set(('standing may david hassan marcel frances castro santos lincoln tilly halevi clark wilson moore davis thompson campbell lewis robinson watson friedman klein morgan sullivan cooper richards goldberg fraser butler hayes mills silva posner scott kennedy gardner goodwin rivers buchanan barker snyder siegel shapiro coleman turner douglas brown fisher marcus sutton chapman parry richardson goodale gough hicks watts wong '+
+ 'ديوان صانعي بلوغه كانون إشبيلية ألمان هيوستن مسعود منصور محفوظ مالكي إقبال أنطوني فيكتوريا نوراني كمالي ألبوم زميلته مقدسي عبادي زكريا دارسي هاينريش كولومبوس بونابرت إيفانز بدران روبرتس نيلسون هولمز إيمري أندرسن وارنر نادين فورييه تيلور شحادة أبرام نايتنغيل كارنيجي كريستي مارتي فوستر غارسيا كينيدي هوپكنز مانهايم والاس راينهارت أورتيز ميلون ستاندينغ هاربر بيكر جيبسون لوكاس إيلون').split(' ').map(nameKey));
+/* اسمُ الشخص وحده من عنوان ملفّه: بلا أقواسٍ ولا عنوانٍ فرعيّ */
+function personName(id,title){
+ let s=title.replace(/\([^)]*\)/g,' ').split(/[:\uFF1A\u060C]|,\s|\s[—–]\s|\sthe\s/)[0].replace(/\s+/g,' ').trim();
+ const m=/^(.+?)\sand\s.*?(\S+)$/.exec(s); /* «Judah Halevi and Poetic Historiography»: موضوعٌ لا شخصٌ ثانٍ */
+ if(m && !nameKey(id).includes(nameKey(m[2]))) s=m[1];
+ return s;
+}
+let __PEOPLE=null;
+/* own: كلماتُ كلِّ شخص؛ given/last: الأسماءُ الأولى والألقابُ المعروفة في الأطلس؛ ends: كم شخصاً يشترك في (أول + آخر) */
+function people(){
+ if(__PEOPLE) return __PEOPLE;
+ const own=new Map(), first=new Map(), firsts=new Set(), last=new Set(), ends=new Map(), inc=(m,k)=>m.set(k,(m.get(k)||0)+1);
+ Object.entries(DATA.nodes).forEach(([id,n])=>{
+  if(!/^thk-/.test(id)||!n.title||/إحالة/.test(n.title)||n.title[0]==='[') return;
+  const w=personName(id,n.title).split(' ').map(nameKey).filter(Boolean);
+  const all=(n.title+' '+id.slice(4)+' '+(ALIAS[id]||[]).join(' ')).split(/[\s\-()]+/).map(nameKey).filter(Boolean);
+  own.set(id,{words:new Set([...all,...all.filter(x=>/^و..../.test(x)).map(x=>x.slice(1))]),name:w,son:/-ibn-(?:al-)?[^-]+$/.test(id)});
+  if(w.length>1 && w[0].length>2 && !AR_NOT.has(w[0]) && !NAME_NOT.has(w[0]) && /\([A-Z][\p{L}.'’\-]+ [A-Z]/u.test(n.title)) firsts.add(w[0]); /* «ليزا مالكي (Liisa Malkki)»: الأولى اسمٌ يقيناً */
+  if(w.length>1){ inc(first,w[0]); last.add(w[w.length-1]); inc(ends,w[0]+' '+w[w.length-1]); }
+ });
+ const given=new Set([...first].filter(([k,c])=>!NAME_NOT.has(k)&&!AR_NOT.has(k)&&(/^[a-z]/.test(k)||(c>1&&k.length>2))).map(([k])=>k));
+ given.forEach(k=>firsts.add(k));
+ return __PEOPLE={own,given,firsts,last,ends};
+}
+/* اختلافُ تهجئةٍ لا اختلافُ شخص: «Mohammed/Muhammad»، «فرانز/فرانتز» */
+const SAME_NAME=['ويليام وليم وليام','بول باول','آرثر أرتور آرتور','هانس هانز','توماس توما','مايك مايكل','ياكوب ياك جاك'].map(x=>x.split(' '));
+function nearName(a,b){
+ if(a===b||SAME_NAME.some(g=>g.includes(a)&&g.includes(b))) return true;
+ const max=Math.min(a.length,b.length)>=7?2:Math.min(a.length,b.length)>=5?1:0;
+ if(!max||Math.abs(a.length-b.length)>max) return false;
+ let r=Array.from({length:b.length+1},(_,i)=>i);
+ for(let i=1;i<=a.length;i++){ const q=[i]; for(let j=1;j<=b.length;j++) q[j]=Math.min(q[j-1]+1,r[j]+1,r[j-1]+(a[i-1]===b[j-1]?0:1)); r=q; }
+ return r[b.length]<=max;
+}
+/* لمن هذا اللقبُ في هذا الموضع؟ 'mine' = صاحبُ الصفحة، 'other' = شخصٌ آخر، 'maybe' = جزءٌ من عبارةٍ أخرى، '' = لا دليل بجواره */
+function whoseName(id,text,pos,end){
+ const P=people(), me=P.own.get(id); if(!me) return '';
+ const key=nameKey(text.slice(pos,end));
+ if(me.name.filter(w=>!NAME_NOT.has(w)).length<2 && !P.given.has(key)) return ''; /* اسمٌ مفردٌ لا اسمَ أولَ له: Sibawayh */
+ const clean=w=>nameKey(w.replace(/['’]s$/,'')), part=w=>NAME_NOT.has(clean(w));
+ if(me.son && key===me.name[me.name.length-1]) return /(?:^|[^\p{L}])(?:[Ii]bn|[وفكلب]?ابن|بن) $/u.test(text.slice(Math.max(0,pos-24),pos).replace(/[\u064B-\u0652\u0670\u0640]/g,''))?'mine':'maybe'; /* «ابن منظور» لا «من منظور» */
+ const mine=w=>w.split('-').some(x=>{ const k=clean(x); return k&&k!==key&&!NAME_NOT.has(k)&&[...me.words].some(o=>o!==key&&nearName(o,k)); });
+ const initials=s=>{ const l=(s.match(/\p{Lu}/gu)||[]).map(nameKey), w=me.name; return l[0]===w[0][0] && (l.length<2||w.length<3||w.slice(1,-1).some(x=>x[0]===l[1])); };
+ const before=text.slice(Math.max(0,pos-60),pos), after=text.slice(end,end+40); let m;
+ if(key==='may' && (/^,? \d/.test(after)||/(?:\d|\b(?:[Ii]n|[Ss]ince|[Uu]ntil|[Ee]arly|[Ll]ate|[Mm]id)) $/.test(before))) return 'maybe'; /* شهرُ مايو */
+ if(P.given.has(key) && /^ (?:\p{Lu}\. ?)+\p{Lu}\p{L}/u.test(after)) return 'other'; /* «[James] C. Scott» */
+ /* «وكارل»، «لجيمس»، «كدونالد»: الاسمُ الأولُ بلا حرفه */
+ const bare=w=>{ const k=nameKey(w); return P.firsts.has(k)||k.length<4||!/^[وفبلك]/.test(k)?k:k.slice(1); };
+ if((m=/([\u0621-\u06D3\u064B-\u0652\u0670\u0640]+) $/.exec(before)) && me.name.length>1){ const w=bare(m[1]); if(w.length>2&&(nearName(me.name[0],w)||nearName(me.name[0],nameKey(m[1])))) return 'mine'; }
+ /* الاسمُ اللاتينيُّ بين قوسين يحسم: «أورسولا [فيرتز] (Ursula Wirtz)» ليست فريدريك فيرتز */
+ if(/^[\u0621-\u06D3]/.test(key) && (m=/^ ?\(([A-Z][\p{L}.'’\- ]+)/u.exec(after))){
+  const ws=m[1].trim().split(/[ \-]+/).filter(w=>w.length>2&&!/\.$/.test(w)).map(clean), lat=[...me.words].filter(o=>/^[a-z]{3}/.test(o));
+  if(ws.length && lat.length===1 && me.name.length>1){ const l=ws[ws.length-1]; /* المعرّفُ «depston» = D. Epston */
+   if(l===lat[0].slice(1)) return ws.length<2||ws[0][0]===lat[0][0]?'mine':'other';
+   if(l!==lat[0] && nearName(l,lat[0])) return 'maybe'; }
+  if(ws.length>1 && lat.length>1 && lat.some(o=>nearName(o,ws[ws.length-1]))) return ws.slice(0,-1).some(w=>lat.some(o=>nearName(o,w)||o.slice(0,3)===w.slice(0,3)))?'mine':'other';
+ }
+ /* «William H. Whyte» ليس «William F. Whyte» */
+ const mids=me.name.slice(1,-1).filter(x=>x.length===1), otherMid=s=>{ const x=/^\p{Lu}[\p{L}\p{M}'’\-]+ (\p{Lu})\./u.exec(s); return !!x&&mids.length>0&&!mids.includes(nameKey(x[1])); };
+ /* بعده: «[David] Harvey»، «[Scott], James C.»، «[Lewis], I. M.» */
+ if((m=/^([ -])([\p{L}\p{M}'’\-]+)/u.exec(after)) && !part(m[2])){
+  const w=clean(m[2]);
+  if(m[1]==='-' && P.last.has(w)){ /* «Duhem-Quine»: اسمان لا اسمٌ واحد */ }
+  else if(/^\p{Lu}[\p{L}\p{M}'’\-]/u.test(m[2])){ if(!mine(m[2])) return m[1]===' '&&(P.given.has(key)||P.last.has(w))?'other':'maybe'; }
+  else if(m[1]===' ' && /^[\u0621-\u06D3]/.test(m[2]) && w.length>3 && P.given.has(key) && P.last.has(w) && !mine(m[2])) return 'other';
+ }
+ if((m=/^, ((?:\p{Lu}\.[ -]?)+)/u.exec(after))) return initials(m[1])?'mine':'other';
+ if((m=/^, (\p{Lu}[\p{L}\p{M}'’\-]+)(?=[.,;:)]| \(| \p{Lu}\.| and | & |$)/u.exec(after))){ if(mine(m[1])) return otherMid(after.slice(2))?'other':'mine'; if(P.given.has(clean(m[1]))) return 'other';
+  /* «Fisher, Irving. The Purchasing…» في أول المرجع: اسمٌ أولُ لا نعرفه، لا «Locke, Berkeley» */
+  if(me.name.filter(w=>!NAME_NOT.has(w)).length>1 && !P.last.has(clean(m[1])) && /^, \S+?(?:[.,;]| \p{Lu}\.)/u.test(after) && /(?:^|[\n;&•]|\n(?:-|\d+\.))\s*$/.test(before)) return 'maybe';
+ }
+ /* مرجعٌ عربيّ: «[لايكوف]، جورج.» ليست روبن لايكوف */
+ if(/(?:^|[\n;•\-–—]|\d\.)\s*$/.test(before) && (m=/^\u060C ([\u0621-\u06D3\u064B-\u0652\u0670\u0640]+)(?=[.\u060C:\-]| \(| [\u0621-\u064A]\.)/.exec(after)) && P.firsts.has(nameKey(m[1]))) return mine(m[1])||nearName(me.name[0],nameKey(m[1]))?'mine':'other';
+ /* قبله: «Victor [Turner]»، «Lévi-[Strauss]»، «Geertz, [Clifford]» */
+ if((m=/(\p{Lu}[\p{L}\p{M}'’]*)-$/u.exec(before)) && !part(m[1]) && !P.last.has(clean(m[1]))) return mine(m[1])?'mine':'other';
+ if((m=/(\p{Lu}[\p{L}\p{M}'’\-]+), $/u.exec(before)) && P.given.has(key) && !mine(m[1])) return 'maybe';
+ if((m=/([\u0621-\u06D3\u064B-\u0652\u0670\u0640]+)-$/.exec(before)) && !P.last.has(clean(m[1]))) return mine(m[1])?'mine':'maybe'; /* «ماركيز-[أورتيز]»، لا «بروكا-[فيرنيكه]» */
+ if((m=/(?:^|[\s(«])(?:([\u0621-\u06D3\u064B-\u0652\u0670\u0640]{3,}) )?((?:[\u0621-\u064A]\. ?)+)$/.exec(before))){ /* «جون ف. [كينيدي]»، «إرفين د. [يالوم]»، «ج. ن. [موهانتي]» */
+  const w=m[1]?bare(m[1]):'', alef=c=>c.replace(/[أإآ]/,'ا').replace('غ','ج');
+  if(w&&(nearName(me.name[0],w)||mine(m[1]))) return 'mine';
+  if(w&&P.firsts.has(w)) return 'other';
+  return alef(m[2][0])===alef(me.name[0][0])?'mine':me.name[0].length<4?'':'maybe';
+ }
+ if((m=/([\u0621-\u06D3\u064B-\u0652\u0670\u0640]+) $/.exec(before))){
+  const w=bare(m[1]);
+  if(NAME_NOT.has(w)) return me.words.has(w)||(w==='ابن'&&me.words.has('بن'))?'':'other';
+  return mine(m[1])&&P.given.has(w)?'mine':P.firsts.has(w)&&!mine(m[1])?'other':'';
+ }
+ m=/(?:(?:(?:\p{Lu}\.)+|(?:Dr|Prof|Mr|Mrs|Ms|St)\.|\p{Lu}[\p{L}\p{M}'’\-]*|von|van|de|der|den|di|da|du|la|le|al|ibn|bin|ben) )+$/u.exec(before);
+ if(!m) return '';
+ const run=m[0].trim().split(' ').filter(w=>/^\p{Lu}/u.test(w)&&!part(w)); if(!run.length) return '';
+ const words=run.filter(w=>!/\.$/.test(w));
+ if(words.some(mine)) return otherMid(run.join(' '))?'other':'mine';
+ if(!words.length) return initials(run.join(''))?'mine':'other';
+ if(run.length>words.length||words.some(w=>P.given.has(clean(w)))) return 'other';
+ /* كلمةٌ واحدةٌ في أول الجملة («Unlike Weber») ليست اسماً أول */
+ return words.length===1 && /(?:^|[.!?:;•—–(«"“\n]\s*)$/.test(before.slice(0,m.index)) ? '' : 'maybe';
+}
+/* لقبٌ بلا اسمٍ أول («Lewis argued») في عنصرٍ يسمّي شخصاً آخر بهذا اللقب ولا يذكر صاحبَ الصفحة: لا يُربط.
+   ولا يُربط لقبٌ من NEEDS_PROOF حيث لا يُذكر صاحبُ الصفحة أصلاً */
+let __ELSE={cur:null,text:'',seen:new Map()};
+function namesSomeoneElse(term,cur){
+ const n=DATA.nodes[cur]; if(!n) return NEEDS_PROOF.has(nameKey(term.surface));
+ if(__ELSE.cur!==cur) __ELSE={cur,seen:new Map(),text:[n.lede,...(n.sections||[]).map(s=>s[1])].filter(Boolean).join('\n').replace(/[*_`\[\]]/g,'')};
+ const k=term.id+'|'+term.surface; if(__ELSE.seen.has(k)) return __ELSE.seen.get(k);
+ let other=false, mine=(n.related||[]).some(r=>r&&r[0]===term.id); const t=__ELSE.text, s=term.surface;
+ for(let i=t.indexOf(s);i>=0&&!mine;i=t.indexOf(s,i+s.length)){
+  if((i>0&&WORD_CHAR_RE.test(t[i-1]))||WORD_CHAR_RE.test(t[i+s.length]||' ')) continue;
+  const v=whoseName(term.id,t,i,i+s.length); if(v==='mine') mine=true; else if(v==='other') other=true;
+ }
+ const no=!mine&&(other||NEEDS_PROOF.has(nameKey(s))); __ELSE.seen.set(k,no); return no;
+}
+/* اسمٌ كاملٌ يتبعه لقبٌ آخر: «[Martin Luther] King» */
+function longerName(id,text,end){
+ const P=people(), me=P.own.get(id), m=/^ ([\p{L}\p{M}'’\-]+)/u.exec(text.slice(end,end+40)); if(!me||!m) return false;
+ const w=nameKey(m[1].replace(/['’]s$/,'')); return w.length>2&&!AR_NOT.has(w)&&P.last.has(w)&&!me.words.has(w)&&(/^\p{Lu}/u.test(m[1])||/^[\u0621-\u06D3]/.test(m[1]));
+}
+
+/* كلماتٌ عاديةٌ صادفت عنوانَ صفحةٍ أو اسمَ بلد: «[الطبقات] الاجتماعية» ليست كتابَ رايت، و«[مشهد] الرجل» ليس مدينةَ مشهد.
+   لا تُربط إلا بدليلٍ حولها (يُختبر النصُّ بلا تشكيل، والكلمةُ مكانها #)، أو حين تكون الصفحتان مرتبطتين */
+const FILTER_ONLY=/^(?:متعدد|عالمي|دولي|غير |عدة |دول متعدد)|والعالم$|^(?:multiple|international|global|multilingual)$/i;
+const PLACE_CUE='(?:^|[\\s(«"])[وفبل]?(?:قرب|بلاد|إقليم|جزيرة|جزر|مدينة|مملكة|ممالك|أراضي|جامعة|جامعات|مدرسة|طبعة|حاكم|أميرة|جنوب|شمال|شرق|غرب) [«"(]*#', IN_CUE='|(?:^|[\\s(«"])و?(?:في|إلى|من) [«"(]*#';
+const DBT_CUE='DBT|لينهان|العلاج الجدلي|السلوكي الجدلي';
+const PROOF_NEAR={
+ 'مشهد':PLACE_CUE,'النوبة':PLACE_CUE,'الرباط':'^(?!.*# (?:المزدوج|الوجداني)).*(?:'+PLACE_CUE+IN_CUE+'|#: (?:منشورات|دار|مطبعة)|\u060C #\u060C \\d{4})','قطر':PLACE_CUE+IN_CUE+'|(?:رأسها|بينها) #','رودس':PLACE_CUE+IN_CUE,'بيزا':PLACE_CUE+IN_CUE+'|محاضرات #','فارس':PLACE_CUE+IN_CUE+'|(?:حروب|عاصمة|حملته على) #|# والروم','ويلز':PLACE_CUE+IN_CUE+'|كارديف \\(#','بيرو':PLACE_CUE+IN_CUE,
+ 'كولومبيا':'^(?!.*(?:جامع\\S*|بريتش|نهر|مكوك|مقياس|حلقة|مركز|كلية) #|.*# البريطانية).*(?:بوغوتا|أنطيوكيا|بوليفيا|اللاتيني|الأصلية|الشامان|بوردا|فنزويلا|الإكوادور)',
+ 'البالية':'(?:في|الكلمة|اللغة|اللغتين|النصوص|الصيغة) #','الرومانية':'رومانيا|بوخارست|سيوران|إلياده|اللغة #','اللاتينية':'^(?!.*(?:أمريكا|أميركا|أوروبا) #)',
+ 'الطبقات':'رايت|Wright','الميتافيزيقا':'ابن سينا','في الذاكرة':'بنغهاوس|بنجهاوس|Ebbinghaus','الخصائص':'ابن جني','المخصص':'ابن سيده','المبسوط':'السرخسي',
+ 'الملاحظة':DBT_CUE,'المشاركة':DBT_CUE,'الفعالية':DBT_CUE,'الإيجابيات والسلبيات':DBT_CUE,'الإغراق':'Flooding|التعرض','الفيكتورية':'سانت فيكتور|سان فيكتور|sch-victorines',
+ 'الأحزاب السياسية':'ميشيلز|ميخلز|Michels','الرسائل النصية':'كريستال|Crystal','التعلم العميق':'غودفيلو|بنجيو|Goodfellow|Bengio','تحرير المرأة':'قاسم أمين','الرعايةُ':'نودين|Noddings','الجسد والروح':'فاكونت|واكان|Wacquant','الجسد والعالم':'توديس|Todes',
+ 'النسق الاجتماعي':'بارسونز|Parsons','الرصيف':'دوني?ير|Duneier','المتشرد':'أندرسون|Anderson','قياس الذكاء':'تيرمان|ترمان|Terman','المُغني':'قدامة'};
+const NEAR=new Map(Object.entries(PROOF_NEAR).map(([w,r])=>[w,new RegExp(r,'s')])), noMarks=s=>s.replace(/[\u064B-\u0652\u0670\u0640]/g,'');
+/* وعباراتٌ شائعةٌ تنفي المقصود ولو حضر الدليل: «[الفعالية] بين الأشخاص» وحدةٌ أخرى، و«استقرار [النسق الاجتماعي]» مفهومٌ لا كتاب */
+const NOT_HERE={'الفعالية':/#[\s-]*(?:بين|البين|الشخصية|الثلاث)|محدود #/,'النسق الاجتماعي':/^(?!.*#[»"]? ?(?:\((?:19|The)|عام 19))/s,'الميتافيزيقا':/^(?!.*[«"]#)/s,'الطبقات':/متعدد #/,'الملاحظة':/هذه #/,'الأحزاب السياسية':/اجتماع #/,'الرصيف':/على #/,'قياس الذكاء':/على #/,
+ /* وفي الصفحة الإنجليزية: جزءٌ من اسمٍ أطول، أو عنوانُ كتابٍ آخر */
+ 'Latin':/#[ -]Americ/,'England':/New #/,'Britain':/New #/,
+ 'Organization':/(?:World|Health|Labou?r|Trade|Family|Autism|Arab|Islamic|Book|Egyptian|Auditing|General) #|# for /,'Institution':/(?:Smithsonian|Brookings|Hoover|Royal|Carnegie) #|# Press/,'Presses':/# Universitaires/i,
+ 'Agency':/(?:Protection|Treatment|Development|States) #/,'Authority':/(?:Valley|Standards|Housing|Investment) #/,'Justice':/Chief #|# (?:Antonin|Felix|Jimmy)/,'Depression':/Great #|[Tt]he #(?! (?:and )?[A-Z])/,
+ 'Orientalism':/# in (?:Crisis|Reverse)|# and Orientalism|Platonic #|Question of #/,'Economy and Society':/Smelser(?:['’]s|\.)? #|# \(1956/,'Caring':/(?:On|and|Compassion:|Theory of) #|# (?:Democracy|relationships|about|and)/,'The Stranger':/Camus|L['’]Étranger/,
+ 'Totemism':/^(?!.*(?:Strauss|# \(1962))|Theory of #|# and /s,'Primitive Culture':/Music in #/,'Deep South':/in the #/,'Moral Development':/Empathy and #/,'Association Test':/Implicit #/,'Middletown':/^(?!.*(?:Lynd|#: A Study))/s,'Similarities':/# between/};
+let __PLACES=null;
+/* مكانٌ بجوار مكان: «النوبة ومصر»، «(بيرو والمكسيك» */
+function besidePlace(b,a){
+ const has=w=>{ const k=w.trim(); return !NEAR.has(k)&&__PLACES.has(k); };
+ let m=/^(?:\u060C | و)([\u0621-\u06D3]+(?: [\u0621-\u06D3]+)?)/.exec(a); if(m&&(has(m[1])||has(m[1].split(' ')[0]))) return true;
+ m=/([\u0621-\u06D3]+)(?:\u060C | و)$/.exec(b); return !!m&&(has(m[1])||has(m[1].replace(/^[وبل]/,'')));
+}
+/* اسمُ اللغة هو نفسُه اسمُ الأمّة: «الثورة الفرنسية» و«a German physician» لا يفتحان قائمة اللغة، ويفتحها «ترجمة فرنسية» و«in German».
+   الدليلُ كلمةٌ عن اللغة أو النصّ بجوار الاسم؛ وما لا دليل معه يبقى نصّاً بلا رابط */
+const LANG_EN='[A-Z][a-z]+(?:an|ese|ish|ic|ac|ch|eek|tin|rew|skrit)', LANG_EN_NEXT=new RegExp('^(?:(?:, (?:and |or )?| and | or |/|-|–)'+LANG_EN+'\\b)+'), LANG_EN_PREV=new RegExp('(?:'+LANG_EN+'(?:, (?:and |or )?| and | or |/))+(?:the )?$');
+const LANG_EN_NOUN=/^[- ]["“]?(?:[a-z][a-z-]* )?(?:language|speak|speech|deriv|translat|trans\b|edition|ed\.|original|dictionar|term|word|text|source|title|gramma|render|root|phrase|label|version|literature|poetry|prose|prosody|rhetoric|alphabet|script|letters|manuscript|heading|entry|encyclop|reference|linguist(?:ics?)\b|lexic|vocabular|verb|noun|pronoun|adjective|suffix|prefix|syntax|morpholog|phonolog|semantics|etymolog|dialect|idiom|vowel|consonant|numerals|gloss|forms?\b|names?\b|equivalent|plural|usage|pronunc|spelling|sentence|expression|reader|books?\b|publication|writings?\b|commentar|adaptation|selections|preface|one (?:cited|this)|(?:[a-z][a-z-]* ){0,3}(?:textbook|handbook|manual|guide|sources?\b|dictionar|texts?\b))/i;
+const LANG_EN_END=/^(?:\s*$|\s*[.;:,)\]"”'’!?—–(]| (?:by|in|as|for|from|to|and|or|is|was|at|has|with|under|that|which|on|into|through|until|than|rather|then|only|\d))/;
+const LANG_EN_CUE=/(?:^|[^A-Za-z])(?:in|into|(?:from|into)(?: the)?|via|between|among|study(?:ing)?|studied|(?:study|grammar|professor|teacher|forms|use|speakers) of|fluent in|recourse to|speaks?|spoke|speaking|spoken|written|learn(?:ed|ing|s)?|read|taught|teach(?:es|ing)?|knew|know(?:s|ledge of)|master(?:ed|y of)|vernacular|colloquial|creole|standard|original|early|modern|classical|old|middle|medieval|ancient|american|british|egyptian|than|whereas|unlike)\s+["“'(]*$/i;
+const LANG_AR_TEXT='لغ(?:ة|ات|تين|ته|تها)|ترجم(?:ة|ات|ته|تها|اته|اتها|تهما|تين)|طبع(?:ة|ات|ته|تها|اته|اتها)|نسخ(?:ة|ته|تها|ها|ه)?|نص(?:وص|وصه|وصها)|كلم(?:ة|ات)|مفرد(?:ة|ات)|لفظة|ألفاظ|عبار(?:ة|ات)|صيغ(?:ة|ته|تها)?|صياغت(?:ه|ها)|تسمي(?:ة|ات|ته|تها)|جملة?|حروف|أحرف|أصوات|أفعال|أسماء|ضمائر|مصطلحات|مقابلات|مرادفات|جذور|لهج(?:ة|ات)|أبجدية|قواعد|معاجم|قواميس|بلاغة|كتاب(?:ة|ات)|أدبيات|مصادر|مراجع|مخطوطات|كتب(?:ه|ها)?|مؤلفات(?:ه|ها)?|أعماله|أعمالها|شروح|رواية|روايات';
+const LANG_AR_NOUN=new RegExp('(?:^|[\\s(«"\\[])[وف]?(?:[بلك]?(?:ال)?|لل)(?:'+LANG_AR_TEXT+') ["«(]?$');
+/* «النصوص النحوية العربية»، «ترجمة أميو الفرنسية»، «كلمة «الفيض» العربية»: صفةٌ واحدةٌ أو اسمُ المترجم أو الكلمةُ نفسُها بين الاسم واللغة */
+const LANG_AR_ADJ=new RegExp('(?:^|[\\s(«"\\[])(?:(?:[وف]?(?:[بلك]?ال|لل)(?:'+LANG_AR_TEXT+')|[وف]?[بل]?(?:'+LANG_AR_TEXT+')(?<=ه|ها)) ال[\\u0621-\\u064A]+[ةى]|[وف]?[بل]?(?!ال)(?:'+LANG_AR_TEXT+') (?!ال)[\\u0621-\\u064A]+ة|[وف]?[بل]?ترجم(?:ة|ات)(?: (?!ال)[\\u0621-\\u06D3-]+){1,2}|(?:كلمة|لفظة|لفظ|عبارة|مصطلح) [«"][^»"]{1,30}[»"]) $');
+const LANG_AR_CUE=/(?:^|[\s(«"\[—–])[وف]?[بلك]?(?:إلى|عن|من|في|بين|عبر|سوى|نحو|أن|إن|كانت|كتب|يكتب|تعلم|تعليم|يتعلم|متعلمي|اكتساب|إتقان|أتقن|يتقن|يتقنون|إجادة|أجاد|يجيد|يجيدون|يتحدث|متحدثي|متكلمي|ناطقي|تدريس|نحاة|مؤلفي|يقرأ|بدل|معالجة|هيمنة|إحياء|مثل|(?:ال)?(?:نحوية|لغوية|صرفية|معجمية|لسانية|صوتية|بلاغية)) ["«(]?$/;
+const LANG_AR_PREV=/(?:^|[\s(«"])(?:و?(ال[\u0621-\u064A]+ية)|([وف]?[بل])(ال[\u0621-\u064A]+ية))(?:\u060C ثم|\u060C| أو| ثم| لا|\/) ?$/;
+/* وهذه تعني الشعبَ أو الدولةَ غالباً («الفلسفة الهندية»)، فلا يكفيها إلا ذكرُ اللغة صراحةً */
+const LANG_MOSTLY_NATION=/^(?:الهندية|هندية|العثمانية|عثمانية|الزولو|السوتو|الخوسا|البالي|الماورية|الهاوائية|الساموية|الفلبينية)$/, LANG_AR_SURE=/(?:لغة|لغتين|كلم(?:ة|ات)|ترجم\S*|مفردة|لفظة|صيغة|تسمية|نسخة|نحو|جذر|إلى|معاجم|قواميس|تعلم|تعليم) ["«(]?$/;
+/* أسماءٌ لا تسمّي أمّةً: Arabic لغةٌ والأمّةُ Arab، والسنسكريتيةُ لغةٌ وحدها. واللاتينيةُ لغةٌ إلا في «الغرب اللاتيني» وأمريكا اللاتينية */
+const LANG_ONLY=/^(?:Arabic|Sanskrit|السنسكريتية|سنسكريتية)$/, LANG_LATIN=/^ (?:West|East|Church|Christ|[Ww]orld|Europe|Quarter|Kingdom|Empire|Averro|and (?:Teutonic|Islamic))/, LANG_AR_LATIN=/(?:قراءة|نقوش|قصائد|قصائده|المدرسية|السكولاستية) $/;
+let __LANGS=null;
+function meansLanguage(w,b,a){
+ if(LANG_ONLY.test(w)) return true;
+ if(w==='Latin') return !LANG_LATIN.test(a);
+ if(w==='اللاتينية'&&LANG_AR_LATIN.test(b)) return true;
+ const opens=/[(\[] ?$/.test(b), dated=/^,? \(?\d{4}/.test(a);
+ if(/^[A-Z]/.test(w)){
+  const next=a.replace(LANG_EN_NEXT,''), prev=b.replace(LANG_EN_PREV,'');
+  if(LANG_EN_NOUN.test(next)||/^:|^ \//.test(a)||/language: $/i.test(b)||opens&&/^\s*[:;,)]/.test(a)||dated&&/[;(,] ?$/.test(b)||/\([^()]*; $/.test(b)||/(?:^|["“.] ?)$/.test(b)&&/^ (?:is|has|as an?) /.test(a)) return true;
+  return LANG_EN_END.test(next)&&LANG_EN_CUE.test(prev);
+ }
+ if(/فلسفة اللغة $/.test(b)) return false;
+ if(LANG_MOSTLY_NATION.test(w)) return LANG_AR_SURE.test(b);
+ if(/^ ?الفصحى|^ (?:هي )?لغة /.test(a)) return true;
+ if(!/ثور(?:ة|ات) /.test(b)&&(opens&&/^\s*[:)]/.test(a)||dated&&/[(\u060C\u061B—] ?$/.test(b))||/^\s*$/.test(b)&&/^\s*:/.test(a)) return true;
+ for(let i=0,m;i<4&&(m=LANG_AR_PREV.exec(b))&&__LANGS.has(m[1]||m[3]);i++){ if(m[2]) return true; b=b.slice(0,m.index+1); }
+ return LANG_AR_NOUN.test(b)||LANG_AR_ADJ.test(b)||LANG_AR_CUE.test(b);
+}
+function meansThisPage(term,cur,b,a){
+ const n=DATA.nodes[cur], f=/^facet:(country|language):(.*)$/.exec(term.id), near=noMarks(b).split('\n').pop()+'#'+noMarks(a).split('\n')[0], x=NEAR.get(term.surface);
+ if(NOT_HERE[term.surface]&&NOT_HERE[term.surface].test(near)) return false;
+ if(f&&f[1]==='language') return (!x||x.test(near))&&meansLanguage(term.surface,noMarks(b).split('\n').pop(),noMarks(a).split('\n')[0]);
+ if(!x||x.test(near)) return true;
+ if(!f) return !!n&&((n.related||[]).some(r=>r&&r[0]===term.id)||(DATA.nodes[term.id].related||[]).some(r=>r&&r[0]===cur));
+ return !/المزدوج|جامع\S* #|بريتش #|نصف #|نيويورك/.test(near)&&besidePlace(...near.split('#'));
+}
+
 function autoLinkTable(){
  if(__AUTOLINK_TABLE) return __AUTOLINK_TABLE;
- const seen=new Map(); const collide=new Set();
+ const seen=new Map(); const collide=new Set(); const surnames=new Set(), late=[];
  const push=(surface,id)=>{
   if(!surface||surface.length<2) return;
   if(seen.has(surface)&&seen.get(surface)!==id){collide.add(surface);return;}
@@ -118,7 +335,7 @@ function autoLinkTable(){
      غير قابلين للربط التلقائي بأسمائهم الشائعة زي "بوبر" أو "تيليش" أو "مرلو-بونتي" رغم وجود
      صفحاتهم. حماية التصادم (collide) تحت بتستبعد تلقائياً أي لقب مشترك بين أكتر من شخص. */
   if(n.type==='مفكر' && n.title){
-   const clean=n.title.replace(/\([^)]*\)/g,'').trim();
+   const plain=n.title.replace(/\([^)]*\)/g,'').trim(), clean=personName(id,n.title);
    const parts=clean.split(/\s+/);
    const last=parts[parts.length-1];
    /* الحدُّ كان 4 حروفٍ فثبت أنه لا يكفي: «لِمّا» كانت تربط 2,714 ملفاً بـ`thk-alemma`،
@@ -129,7 +346,16 @@ function autoLinkTable(){
       «ال» — فالأعلامُ المنقولةُ صوتياً لا تحملها («فرويد»، «هايدجر»، «كابتشُك» تمرّ،
       و«العالم» و«الفيلسوف» و«الثاني» تسقط). */
    const bare=last?last.replace(/[ً-ْٰـ]/g,''):'';
-   if(bare.length>=5 && !/^ال/.test(bare)) push(last,id);
+   /* لا لقبَ في: صفحةِ إحالةٍ، ولا مكانٍ («Hafiz of Shiraz»)، ولا معطوفٍ («العلم والدين»)، ولا اسمِ أبٍ («حنين بن إسحاق») */
+   const prev=parts[parts.length-2]||'', son=/^(?:بن|ابن|ibn)$/.test(nameKey(prev));
+   /* ولا اسمٍ أولَ شائعٍ بالعربية («موريس»، «ألبرت»): لا حرفَ كبيراً يميّز اللقبَ من الاسم */
+   const no=son||/^(?:أبو|أبي|abu)$/.test(nameKey(prev))||(/^[\u0621-\u06D3]/.test(last)&&people().given.has(nameKey(last)))||/إحالة/.test(n.title)||/\s(?:of|من)\s\S+$/.test(clean)||(/^وال/.test(bare)&&/^ال/.test(prev));
+   if(bare.length>=5 && !/^ال/.test(bare) && !no){ if(clean===plain){ if(!seen.has(last)) surnames.add(last); push(last,id); } else late.push([last,id,false]); }
+   if(son && /-ibn-(?:al-)?[^-]+$/.test(id) && !NOT_ONE_PERSON.has(last)) (/^[a-z]/i.test(last)?['Ibn ','ibn ']:['ابن ']).concat(bare.length>=5?['']:[]).forEach(p=>late.push([p+last,id,!!p]));
+  }
+  if(/^thk-/.test(id) && n.title && !/إحالة/.test(n.title)){
+   const nm=personName(id,n.title), w=nm.split(' ').map(nameKey);
+   if(nm!==n.title && w.length>1 && people().ends.get(w[0]+' '+w[w.length-1])===1) late.push([nm,id,true]);
   }
  });
  /* أسماء البلاد واللغات كمان بتتحوّل تلقائياً — مفيش صفحة عنصر مستقلة لبلد أو لغة، فبتودّي
@@ -139,22 +365,33 @@ function autoLinkTable(){
   if(n.country) facetParts(n.country,'country').forEach(c=>countrySet.add(c));
   if(n.language) facetParts(n.language,'language').forEach(l=>langSet.add(l));
  });
- countrySet.forEach(c=>push(c,'facet:country:'+c));
- langSet.forEach(l=>push(l,'facet:language:'+l));
+ /* «فرنسا، الولايات المتحدة» في النص مكانان لا مكانٌ واحد: يُربط كلٌّ منهما وحده */
+ const oneOnly=x=>!/\u060C/.test(x)&&!FILTER_ONLY.test(noMarks(x)); __PLACES=new Set([...countrySet].filter(oneOnly)); __LANGS=langSet;
+ [...countrySet].filter(oneOnly).forEach(c=>push(c,'facet:country:'+c));
+ [...langSet].filter(oneOnly).forEach(l=>push(l,'facet:language:'+l));
+ /* الأسماءُ المستخرجةُ من عنوانٍ فيه أقواسٌ أو عنوانٌ فرعيّ: العنوانُ الصريحُ يسبقها، واشتراكُ شخصين في لقبٍ يُسقطه */
+ late.forEach(([s,id,full])=>{ const o=seen.get(s);
+  if(!full && people().given.has(nameKey(s)) && personName(id,DATA.nodes[id].title)===s) return; /* «ألفريد» وحدها اسمٌ أولُ لكثيرين */
+  if(o===undefined){ seen.set(s,id); surnames.add(s); }
+  else if(o!==id && surnames.has(s) && (full||personName(o,DATA.nodes[o].title)!==personName(id,DATA.nodes[id].title))) collide.add(s);
+ });
  const table=[...seen.entries()].filter(([s])=>!collide.has(s))
-   .map(([surface,id])=>({surface,id}));
+   .map(([surface,id])=>({surface,id,part:/^thk-/.test(id)&&!/\s/.test(surface)&&surface!==DATA.nodes[id].title,check:/^facet:language:/.test(id)||NEAR.has(surface)||surface in NOT_HERE}));
  table.sort((a,b)=>b.surface.length-a.surface.length);
  __AUTOLINK_TABLE=table;
+ const byFirst=new Map(); table.forEach(t=>{ const c=t.surface[0]; if(!byFirst.has(c)) byFirst.set(c,[]); byFirst.get(c).push(t); });
+ table.byFirst=byFirst;
  return table;
 }
-const ARABIC_WORD_CHAR_RE=/[؀-ۿ]/;
+/* حرفُ كلمةٍ بأيِّ كتابة: كان للعربية وحدها، فكان الرابطُ يقصُّ الكلمةَ الإنجليزية («Austria» داخل «Austrian»، و«Id» داخل «Ideas») */
+const WORD_CHAR_RE=/[\p{L}\p{M}\p{N}]/u;
 /* localAliases: أزواج {surface,id} خاصة بكتلة النص دي بس (زي روابط links[] يدوية مكتوبة أصلاً
    لعنصر معيّن في خط تطوّر المدرسة) — بتتفحص قبل الجدول العام، فبتحل تصادم اسم مشترك (زي "كوبر"
    بين "ميك كوبر" و"ديفيد كوبر") لأن المؤلف نفسه حدّد المقصود هنا صراحة، من غير ما نغيّر الجدول
    العام ونخاطر بربط "كوبر" غلط في مكان تاني مالوش نفس السياق */
 function autoLink(html,currentNodeId,localAliases){
  if(!html) return html;
- const table=localAliases&&localAliases.length?localAliases.concat(autoLinkTable()):autoLinkTable();
+ const global=autoLinkTable(), locals=localAliases&&localAliases.length?localAliases:[], NONE=[];
  const tagRe=/<[^>]+>/g;
  let lastIndex=0,m; const segs=[];
  while((m=tagRe.exec(html))!==null){
@@ -164,25 +401,38 @@ function autoLink(html,currentNodeId,localAliases){
  }
  segs.push({t:'x',s:html.slice(lastIndex)});
  let anchorDepth=0; const usedThisBlock=new Set(); let out='';
- const isWord=ch=>ch!==undefined&&ARABIC_WORD_CHAR_RE.test(ch);
- const linkify=text=>{
-  let res='',pos=0;
+ const isWord=ch=>ch!==undefined&&WORD_CHAR_RE.test(ch);
+ /* الجمعُ الإنجليزيُّ بـ s يُربط كلُّه («Mental Disorders») إلا للأشخاص والبلاد واللغات، فـ«Strauss» ليس جمعَ «Straus» */
+ const pluralS=(term,text,end)=>IS_EN&&text[end]==='s'&&!isWord(text[end+1])&&!/^(?:thk-|facet:)/.test(term.id);
+ /* ما حول الكلمة في فقرتها، ولو فصلت بينهما وسوم */
+ let plain=null; const around=(seg,pos,end)=>{
+  if(plain===null){ plain=''; segs.forEach(g=>{ g.at=plain.length; plain+=g.t==='x'?g.s:/^<\/?(?:p|li|ul|ol|div|br|blockquote|t[drh]|table|h\d)\b/i.test(g.s)?'\n':''; }); }
+  const i=seg.at+pos, j=seg.at+end; return [plain.slice(Math.max(0,i-90),i),plain.slice(j,j+60)];
+ };
+ const linkify=(text,seg)=>{
+  let res='',pos=0,cover=0;
   while(pos<text.length){
-   let hit=null;
-   for(const term of table){
-    if(term.id===currentNodeId) continue;
-    if(usedThisBlock.has(term.id)) continue;
-    const s=term.surface;
-    if(text.startsWith(s,pos)){
-     const before=pos>0?text[pos-1]:undefined;
-     const after=pos+s.length<text.length?text[pos+s.length]:undefined;
-     if(!isWord(before)&&!isWord(after)){hit=term;break;}
-    }
+   let hit=null, end=pos;
+   if(pos>0&&isWord(text[pos-1])){res+=text[pos];pos++;continue;}
+   const cands=locals.length?locals.concat(global.byFirst.get(text[pos])||NONE):(global.byFirst.get(text[pos])||NONE);
+   for(const term of cands){
+    if(!text.startsWith(term.surface,pos)) continue;
+    end=pos+term.surface.length;
+    if(isWord(text[end])){ if(!pluralS(term,text,end)) continue; end++; }
+    if(term.check&&!meansThisPage(term,currentNodeId,...around(seg,pos,end))) continue;
+    /* اسمٌ أطولُ لا يُربط هنا (صفحتُه الحالية أو رُبط قبلاً): لا يُربط جزءٌ منه بشخصٍ آخر («[Marcel] Mauss») */
+    if(term.id===currentNodeId||usedThisBlock.has(term.id)){ if(end>cover) cover=end; continue; }
+    if(term.part){
+     if(end<=cover) continue;
+     const who=whoseName(term.id,text,pos,end);
+     if(who==='other'||who==='maybe'||(!who&&namesSomeoneElse(term,currentNodeId))) continue;
+    }else if(/^thk-/.test(term.id)&&longerName(term.id,text,end)) continue;
+    hit=term; break;
    }
    if(hit){
     usedThisBlock.add(hit.id);
-    res+='<a class="autolink" data-go="'+hit.id+'">'+text.slice(pos,pos+hit.surface.length)+'</a>';
-    pos+=hit.surface.length;
+    res+='<a class="autolink" data-go="'+hit.id+'">'+text.slice(pos,end)+'</a>';
+    pos=end;
    }else{res+=text[pos];pos++;}
   }
   return res;
@@ -194,7 +444,7 @@ function autoLink(html,currentNodeId,localAliases){
    out+=seg.s;
    return;
   }
-  out+= anchorDepth>0 ? seg.s : linkify(seg.s);
+  out+= anchorDepth>0 ? seg.s : linkify(seg.s,seg);
  });
  return out;
 }
@@ -217,7 +467,8 @@ function edgeTargetHTML(text,currentNodeId){
  return autoLink(text,currentNodeId);
 }
 
-const CONCEPTS=Object.entries(DATA.nodes).filter(([k,n])=>n.type==='مفهوم');
+/* «المفاهيم الكبرى» للوحدة الوجودية: العشرةُ التي لها جدولٌ مقارن — لا كلُّ مفاهيم الأطلس (3,116) */
+const CONCEPTS=Object.entries(DATA.nodes).filter(([k,n])=>n.type==='مفهوم'&&n.table);
 function conceptRowsFor(key){
  const al=ALIAS[key]; if(!al)return [];
  const out=[];
@@ -266,6 +517,7 @@ function openLayer(k){
 /* ============ الصفحة الرئيسية ============ */
 function schoolBranchNodes(){ return Object.entries(DATA.nodes).filter(([,n])=>n.type==='تيار'); }
 function renderSchool(){
+ const neighbors=neighborRows(DATA.edges,HOME);
  const isSchoolEntry=(activeEntry==='school');
  const isConceptEntry=(activeEntry==='concept');
  const e=(isSchoolEntry||isConceptEntry)?null:DATA.entries[activeEntry];
@@ -311,12 +563,11 @@ function renderSchool(){
  '<div class="unknown"><h3>ما لا نعرفه بعد</h3>'+
  '<ul>'+DATA.unknowns.map(u=>'<li>'+autoLink(u,HOME)+'</li>').join('')+'</ul></div>'+
 
- '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">العناصر المجاورة</div>'+
- DATA.edges.map(x=>'<div class="edge"><span class="rel">'+x[0]+'</span><span class="to">'+edgeTargetHTML(x[1],HOME)+'</span>'+
-   '<span style="color:var(--muted);font-size:12px">· '+x[2]+'</span></div>').join('')+'</div>'+
+ (neighbors.length?inlineBlock(HOME,neighbors,false,NEIGHBORS):'')+
 
  '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">سجل المصادر</div>'+srcHTML(null)+'</div>'+ footer();
 
+ mountInline(neighbors,NEIGHBORS);
  const L=document.getElementById('layers');
  DATA.layers.forEach(l=>{
   const d=document.createElement('div');
@@ -477,14 +728,22 @@ function renderGantt(){
 let G=null;
 function renderGraphHost(){
  const h=document.getElementById('graphHost'); if(!h)return;
- h.innerHTML='<p>شبكة العلاقات بين أربعة وأربعين اسماً: من أثّر في من، ومن خاصم من، ومن انشقّ عن من. الألوان بحسب التيار. مرّر فوق أي اسم ليضيء هو وجيرانه وينطفئ الباقي، واضغطه لتفتح عنصره إن وُجد.</p>'+
-  '<div class="glegend">'+DATA.groups.map(g=>'<span class="lg gtog" data-g="'+g.g+'"><i style="background:'+g.c+'"></i>'+g.t+'</span>').join('')+'</div>'+
-  '<div class="graphwrap"><canvas id="gcv"></canvas>'+
+ h.innerHTML='<p>شبكة العلاقات بين '+DATA.gnodes.length+' اسماً: من أثّر في من، ومن خاصم من، ومن انشقّ عن من. الألوان بحسب التيار. '+(matchMedia('(hover:none)').matches?'اضغط أيَّ اسمٍ لتفتح عنصره إن وُجد.':'مرّر فوق أي اسم ليضيء هو وجيرانه وينطفئ الباقي، واضغطه لتفتح عنصره إن وُجد.')+' والشبكةُ نفسها مكتوبةً قائمةً تحت المخطط.</p>'+
+  '<div class="glegend">'+DATA.groups.map(g=>'<button type="button" class="lg gtog" aria-pressed="true" data-g="'+escHTML(g.g)+'"><i style="background:'+g.c+'"></i>'+escHTML(g.t)+'</button>').join('')+'</div>'+
+  '<div class="graphwrap"><canvas id="gcv" role="img" aria-label="شبكة العلاقات بين الأسماء — القائمة المكتوبة تحت المخطط تحمل المعلومات نفسها"></canvas>'+
    '<div class="gtools"><button class="tbtn" id="gReset">إعادة الترتيب</button>'+
-   '<span class="ghint">اسحب أي اسم · عجلة الفأرة للتكبير</span></div>'+
-   '<div class="gtip" id="gtip"></div></div>';
+   (matchMedia('(hover:none)').matches?'':'<span class="ghint">اسحب أي اسم · عجلة الفأرة للتكبير</span>')+'</div>'+
+   '<div class="gtip" id="gtip"></div></div>'+
+  '<details class="glist" id="gListBox"><summary>الشبكة قائمةً مكتوبة: '+DATA.gnodes.length+' اسماً و'+DATA.glinks.length+' علاقة</summary><div id="gList"></div></details>';
  h.querySelectorAll('.gtog').forEach(t=>t.onclick=ev=>{ev.stopPropagation();
-   t.classList.toggle('off'); if(G)G.mutedGroups=[...h.querySelectorAll('.gtog.off')].map(x=>x.dataset.g), G.draw();});
+   t.classList.toggle('off'); t.setAttribute('aria-pressed',t.classList.contains('off')?'false':'true'); if(G)G.mutedGroups=[...h.querySelectorAll('.gtog.off')].map(x=>x.dataset.g), G.draw();});
+ /* البديل النصي: كل اسم، تياره، وعلاقاته المسجّلة بكلمتها (لا باللون وحده) — يُبنى عند الفتح */
+ document.getElementById('gListBox').addEventListener('toggle',function(){ const box=document.getElementById('gList'); if(!this.open||box.childElementCount) return;
+  const by={}; DATA.gnodes.forEach(n=>by[n.id]=n); const grp=g=>(DATA.groups.find(x=>x.g===g)||{}).t||'';
+  const name=n=>n.k&&DATA.nodes[n.k]?'<a class="chip link" href="#'+encodeURIComponent(n.k)+'" data-go="'+escHTML(n.k)+'">'+escHTML(n.l)+'</a>':'<span>'+escHTML(n.l)+'</span>';
+  box.innerHTML='<ul class="glul">'+DATA.gnodes.slice().sort((a,b)=>String(a.l).localeCompare(String(b.l),'ar')).map(n=>{
+   const rel=DATA.glinks.filter(l=>l.s===n.id||l.t===n.id&&by[l.s]).map(l=>l.s===n.id?(by[l.t]?escHTML(l.r)+' ← '+escHTML(by[l.t].l):''):escHTML(by[l.s].l)+' — '+escHTML(l.r)+' — '+escHTML(n.l)).filter(Boolean);
+   return '<li><b>'+name(n)+'</b> <span class="lat">· '+escHTML(grp(n.g))+'</span>'+(rel.length?'<div class="lat">'+rel.join(' · ')+'</div>':'')+'</li>'; }).join('')+'</ul>'; });
  document.getElementById('gReset').onclick=ev=>{ev.stopPropagation();G=null;drawGraph();};
 }
 function drawGraph(){
@@ -569,6 +828,58 @@ function drawGraph(){
   nodes.forEach((n,i)=>{const d=(n.x-p.x)**2+(n.y-p.y)**2; if(d<bd){bd=d;best=i;}});
   return bd<520?best:-1;}
  const tip=document.getElementById('gtip');
+ const L=(a,e)=>IS_EN?e:a;
+ let controls=document.getElementById('gNav');
+ if(!controls){
+  controls=document.createElement('div');controls.id='gNav';wrap.before(controls);
+  const label=L('اختر اسماً في الشبكة','Select a name in the network');
+  controls.innerHTML='<select aria-label="'+label+'"><option value="">'+label+'</option>'+
+   nodes.map((n,i)=>'<option value="'+i+'">'+escHTML(n.l)+'</option>').join('')+'</select>'+
+   '<button class="tbtn" disabled>'+L('افتح العنصر','Open entry')+'</button>'+
+   '<button class="tbtn" aria-label="'+L('تكبير','Zoom in')+'">+</button>'+
+   '<button class="tbtn" aria-label="'+L('تصغير','Zoom out')+'">−</button>'+
+   '<small>'+L('اسحب للتحريك وقرّب بإصبعين','Drag to move and pinch to zoom')+'</small>';
+ }
+ const [select,open,plus,minus]=controls.children;
+ select.value='';open.disabled=true;
+ select.onchange=()=>{
+  G.hover=select.value===''?-1:Number(select.value);const n=nodes[G.hover];
+  open.disabled=!n?.k||!DATA.nodes[n.k];
+  if(n){G.ox=W/2-n.x*G.scale;G.oy=H/2-n.y*G.scale;}
+  else{G.scale=1;G.ox=G.oy=0;}
+  G.draw();
+ };
+ open.onclick=()=>{if(!open.disabled)go(nodes[Number(select.value)].k);};
+ function zoom(f,x,y){
+  const scale=Math.max(.5,Math.min(5,G.scale*f));f=scale/G.scale;
+  G.ox=x-(x-G.ox)*f;G.oy=y-(y-G.oy)*f;G.scale=scale;G.draw();
+ }
+ plus.onclick=()=>zoom(1.25,W/2,H/2);minus.onclick=()=>zoom(.8,W/2,H/2);
+ let fingers=new Map(),drag=-1,moved=false;
+ const gap=()=>{const [a,b]=fingers.values();return Math.hypot(a.x-b.x,a.y-b.y)||1;};
+ cv.onpointerdown=e=>{
+  if(e.pointerType==='mouse')return;
+  e.preventDefault();cv.setPointerCapture(e.pointerId);
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  moved=fingers.size>1;drag=moved?-1:pick(pos(e));
+ };
+ cv.onpointermove=e=>{
+  const prev=fingers.get(e.pointerId);if(!prev)return;
+  const dx=e.clientX-prev.x,dy=e.clientY-prev.y;
+  if(!moved&&Math.hypot(dx,dy)<5)return;
+  moved=true;const old=fingers.size===2?gap():0;
+  fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(old){
+   const [a,b]=fingers.values(),r=cv.getBoundingClientRect();
+   zoom(gap()/old,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);
+  }else if(drag>=0){Object.assign(nodes[drag],pos(e));G.draw();}
+  else{G.ox+=dx;G.oy+=dy;G.draw();}
+ };
+ cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=e=>{
+  if(!fingers.delete(e.pointerId))return;
+  if(e.type==='pointerup'&&!moved&&nodes[drag]?.k)go(nodes[drag].k);
+  drag=-1;
+ };
  cv.onmousemove=ev=>{
   const p=pos(ev);
   if(G.drag>=0){nodes[G.drag].x=p.x;nodes[G.drag].y=p.y;nodes[G.drag].vx=0;nodes[G.drag].vy=0;draw();return;}
@@ -587,11 +898,11 @@ function drawGraph(){
  cv.onmousedown=ev=>{const p=pos(ev);const h=pick(p); if(h>=0)G.drag=h;};
  window.addEventListener('mouseup',()=>{G&&(G.drag=-1);});
  cv.onmouseleave=()=>{G.hover=-1;tip.style.display='none';draw();};
- cv.onclick=ev=>{const h=pick(pos(ev)); if(h>=0&&nodes[h].k)go(nodes[h].k);};
+ cv.onclick=ev=>{if(ev.pointerType&&ev.pointerType!=="mouse")return;const h=pick(pos(ev)); if(h>=0&&nodes[h].k)go(nodes[h].k);};
  cv.onwheel=ev=>{ev.preventDefault();
   const f=ev.deltaY<0?1.12:0.89; const r=cv.getBoundingClientRect();
   const mx=ev.clientX-r.left,my=ev.clientY-r.top;
-  G.ox=mx-(mx-G.ox)*f; G.oy=my-(my-G.oy)*f; G.scale*=f; draw();};
+  zoom(f,mx,my);};
 }
 
 /* ============ خط الزمن مع الخيوط ============ */
@@ -650,11 +961,13 @@ function renderTimeline(L){
 const TYPE_CLASS={'تيار':'br','مفكر':'thk','مفهوم':'con','عمل / كتاب':'wrk','جدل':'dbt','علاقة بين مدرستين':'rel',
  'سياق/تقليد':'ctx','أداة قياس':'ins','اضطراب/حالة إكلينيكية':'dis','تقنية/تدخل علاجي':'tec','دراسة وبحث':'stu',
  'حدث تاريخي':'evt','مصطلح لغوي متنازع عليه':'trm','نقد خارجي موثَّق':'crt','خبرة معيشة':'exp','استعارة/مجاز مؤسِّس':'met',
- 'بديهية/مبدأ تأسيسي':'axm','سؤال مولِّد':'que','حوار مع مدرسة مجاورة':'dia','متلازمة':'syn'};
+ 'بديهية/مبدأ تأسيسي':'axm','سؤال مولِّد':'que','حوار مع مدرسة مجاورة':'dia','متلازمة':'syn',
+ 'مدرسة':'br','فرع':'br','عمل':'wrk','عمل / مقالة':'wrk','عمل / سلسلة':'wrk','مؤسسة':'ctx','إجراء':'tec',
+ 'أداة':'ins','أداة بحثية':'ins','منهج/أداة بحث':'ins','نظام تصنيف تشخيصي':'dis'};
 function typeClass(t){return TYPE_CLASS[t]||'rel';}
 function typeBadge(n,withId){
  const c=typeClass(n.type);
- return '<span class="tbadge t-'+c+'">'+n.type+(withId!==false?' <span class="id">· '+n.id+'</span>':'')+'</span>';
+ return '<span class="tbadge t-'+c+'">'+escHTML(n.type)+(withId!==false?' <span class="id">· '+escHTML(n.id)+'</span>':'')+'</span>';
 }
 function wordCount(s){return String(s||'').replace(/<[^>]+>/g,' ').trim().split(/\s+/).filter(Boolean).length;}
 /* ---------- محور زمني: كيف تطوّر فهم كل مفهوم عبر مدارس وأفكار مختلفة (يُطبَّق على كل عقد مفهوم) ---------- */
@@ -951,7 +1264,13 @@ function removeHighlight(key,mark){
 /* ---------- حجم الخط ---------- */
 function applyFontScale(){
  const body=document.getElementById('studyBody');
- if(body) body.style.fontSize=(14.5*ST.fontScale)+'px';
+ if(body) {
+  body.style.fontSize=ST.fontScale+'rem';
+  const lede=app.querySelector('.hero .lede');if(lede)lede.style.fontSize=ST.fontScale+'rem';
+  for(const [id,end] of [['fontPlusBtn',1.4],['fontMinusBtn',.75]]){
+   const button=document.getElementById(id);if(button)button.disabled=ST.fontScale===end;
+  }
+ }
 }
 function changeFontScale(delta){
  ST.fontScale=Math.min(1.4,Math.max(0.75,+(ST.fontScale+delta).toFixed(2)));
@@ -965,28 +1284,24 @@ function studyModeToggle(key){
  body.classList.toggle('studymode');
  wireStudyModeClicks(key);
 }
+/* القسم = عنوان .sub ثم كتلته التالية (div.mdbody أو بطاقات الاقتباس)، لا <p> — لذا كان الوضع لا يُخفي شيئاً. */
+function studySubs(body){ return [...body.querySelectorAll('.sub')].filter(sub=>sub.nextElementSibling&&!sub.nextElementSibling.classList.contains('sub')); }
+function studySet(sub,show){ sub.classList.toggle('revealed',show); sub.nextElementSibling.classList.toggle('revealed',show); sub.setAttribute('aria-expanded',show?'true':'false'); }
 function wireStudyModeClicks(key){
  const body=document.getElementById('studyBody');
  if(!body) return;
- body.querySelectorAll('.sub').forEach(sub=>{
-  sub.onclick=function(){
-   if(!body.classList.contains('studymode')) return;
-   const p=sub.nextElementSibling;
-   if(!p||p.tagName!=='P') return;
-   sub.classList.toggle('revealed');
-   p.classList.toggle('revealed');
-  };
+ const on=body.classList.contains('studymode');
+ studySubs(body).forEach(sub=>{
+  if(on){ sub.removeAttribute('aria-level'); sub.setAttribute('role','button'); sub.tabIndex=0; sub.setAttribute('aria-expanded',sub.classList.contains('revealed')?'true':'false'); }
+  else { sub.setAttribute('role','heading'); sub.setAttribute('aria-level','2'); sub.removeAttribute('tabindex'); sub.removeAttribute('aria-expanded'); }
+  sub.onclick=function(){ if(body.classList.contains('studymode')) studySet(sub,!sub.classList.contains('revealed')); };
+  sub.onkeydown=function(e){ if(body.classList.contains('studymode')&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); sub.click(); } };
  });
 }
 function studyRevealAll(show){
  const body=document.getElementById('studyBody');
  if(!body) return;
- body.querySelectorAll('.sub').forEach(sub=>{
-  const p=sub.nextElementSibling;
-  if(!p||p.tagName!=='P') return;
-  sub.classList.toggle('revealed',show);
-  p.classList.toggle('revealed',show);
- });
+ studySubs(body).forEach(sub=>studySet(sub,show));
 }
 /* ---------- نسخة مختصرة / كاملة ---------- */
 function shortModeToggle(key){
@@ -1128,11 +1443,11 @@ function factsHTML(n,key,localAlias){
 function redirectHTML(n){
  const t=n.redirect_to; if(!t||!DATA.nodes[t]) return '';
  return '<div class="node redirectbox">'+
-  '<div class="rdxhead">↪ هذا المدخلُ محالٌ إلى مدخلٍ آخر</div>'+
+  '<div class="rdxhead">↪ هذا العنصرُ محالٌ إلى عنصرٍ آخر</div>'+
   '<div class="rdxbody">المتنُ القانونيُّ الكاملُ لهذا الموضوع في '+
    '<a class="autolink" data-go="'+t+'">«'+DATA.nodes[t].title+'»</a>. '+
    'ما دونَه هنا مُبقًى للسجلّ وللإحالات القديمة.</div>'+
-  '<button type="button" class="rdxgo" data-go="'+t+'">انتقل إلى المدخل القانوني ←</button></div>';
+  '<button type="button" class="rdxgo" data-go="'+t+'">انتقل إلى العنصر الأصلي ←</button></div>';
 }
 
 /* ===== حالُ التوثيق =====
@@ -1162,10 +1477,72 @@ function qualityBadge(n){
  if(!n.quality)return '';
  const en=document.documentElement.lang==='en';
  const L={unverified:en?['Unverified by a specialist','Some statements on this page could not be confirmed and no specialist has reviewed it.']:['غير مؤكد من متخصص','بعض ما في الصفحة لم يتأكد ولم يراجعه متخصص.'],
-  incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['مدخل غير مكتمل','المدخل ضعيف أو فيه نواقص معروفة.']};
+  incomplete:en?['Incomplete entry','This entry is thin or has known omissions.']:['عنصر غير مكتمل','هذا العنصر موجز أو فيه نواقص معروفة.']};
  return String(n.quality).split(/\s+/).filter(q=>L[q]).map(q=>'<span class="tag qbadge" title="'+L[q][1]+'">⚠ '+L[q][0]+'</span>').join('');
 }
-function renderNode(key){
+// Keep each recorded link and its local caption. The target's indexed type is
+// consistent across aliases, locales and the single-file and split builds.
+function relatedRows(n){
+ return n.related.map(([id,label,type])=>[id,{
+  title:label||DATA.nodes[id]?.title||id,
+  type:DATA.nodes[id]?.type||type||(IS_EN?'Other':'أخرى')
+ }]);
+}
+// An edge can point to a slug, a plain caption or several inline links.
+// Keep each relationship intact, and sort by what the reader sees.
+function neighborRows(edges,key){
+ return edges.map(([relation,target,label])=>{
+  const node=DATA.nodes[target.trim()];
+  return [target,{title:node?.title||target,type:node?.type||label,
+   relation,label,html:edgeTargetHTML(target,key)}];
+ });
+}
+function relationLabel(code){
+ const names={
+  evolved_from:['تطوّر من','evolved from'], founded_by:['أسّسه','founded by'],
+  related:['مرتبط بـ','related'], related_to:['مرتبط بـ','related to'], relates_to:['يرتبط بـ','relates to'],
+  part_of_section:['ضمن قسم','part of section'], formulated_by:['صاغه','formulated by'],
+  connects:['يربط','connects'], developed:['طوّر','developed'], founded:['أسّس','founded'],
+  founder_of:['مؤسّس','founder of'], developed_method:['طوّر منهجًا','developed method']
+ };
+ return names[code]?.[IS_EN?1:0]||relAr(code);
+}
+function neighborCard([,row]){
+ const raw=escHTML(row.relation),relation=relationLabel(row.relation);
+ return '<div class="edge"><div class="edgeMeta"><span class="rel" data-done="1" data-raw="'+raw+'" title="'+raw+'">'+
+  escHTML(relation)+'</span><bdi>'+escHTML(row.label)+'</bdi></div><div class="to" dir="auto">'+row.html+'</div></div>';
+}
+function readNextCard([id,r]){
+ const rc=typeClass(r.type),raw=escHTML(r.reason);
+ return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-card="'+escHTML(id)+'">'+
+  '<div class="rnhead"><h4><button class="cardTitle" type="button" data-go="'+escHTML(id)+'">'+escHTML(r.title)+'</button></h4>'+
+  typeBadge(r,false)+'</div>'+
+  (r.reason?'<span class="rnrel" data-raw="'+raw+'" title="'+raw+'">'+escHTML(relationLabel(r.reason))+'</span>':'')+
+  (r.tgtLede?'<div class="mdbody">'+md(r.tgtLede)+'</div>':'')+'</div>';
+}
+function inlineBlock(key,rows,forPrint,{name,prefix,title,card}){
+ const heading='<div class="relatedTitle"><strong>'+title+'</strong><span>'+entryCount(rows.length)+'</span></div>';
+ if(forPrint){
+  const groups=facetGroups(rows).map(([type,items])=>{
+   const letters=directoryLetters(items,row=>row[1].title,type==='مفكر');
+   return '<h3>'+escHTML(facetTypeName(type))+'</h3>'+Array.from(letters,([letter,links])=>{
+    if(!links.length)return '';
+    if(card)return '<h4>'+letter+'</h4>'+links.map(card).join('');
+    return '<p><b>'+letter+'</b> · '+links.map(([,n])=>'<bdi>'+escHTML(n.title)+'</bdi>').join(' · ')+'</p>';
+   }).join('');
+  }).join('');
+  return '<section class="node '+name+'Print">'+heading+groups+'</section>';
+ }
+ const id=(prefix||'related-')+escHTML(key);
+ const size=rows.length===1?' single compact':rows.length<=5?' compact':'';
+ return '<section class="inlineDirectory '+name+'Entries'+size+'" id="'+id+'" aria-label="'+title+'">'+heading+
+  directoryFrame(prefix)+'<div id="'+prefix+'tiList"></div></div></div></section>';
+}
+function mountInline(rows,view){
+ if(rows.length)mountGroupedResults(rows,new Map(),view);
+}
+
+function renderNode(key,forPrint=false){
  const n=DATA.nodes[key];
  const tc=typeClass(n.type);
  /* related[] العنصر ده بيدّينا سياق موثوق لحل تصادم اسم مشترك (زي "كوبر") داخل نص نفس الصفحة —
@@ -1177,33 +1554,37 @@ function renderNode(key){
  const gapCount=(n.gaps||[]).length;
  let h='<div class="crumbs2">'+
   '<a onclick="goAtlasHome()">الأطلس</a> ← '+
-  '<a class="ctype t-'+tc+'" style="background:var(--type-'+tc+'-soft);color:var(--type-'+tc+')" onclick="goTypeIndex(\''+n.type+'\')">'+n.type+'</a> ← '+
-  '<span class="cnow">'+n.title+'</span></div>';
+  '<a class="ctype t-'+tc+'" style="background:var(--type-'+tc+'-soft);color:var(--type-'+tc+')" data-type="'+escHTML(n.type)+'" onclick="goTypeIndex(this.dataset.type)">'+escHTML(n.type)+'</a> ← '+
+  '<span class="cnow">'+bidiT(n.title)+'</span></div>';
 
- h+='<div class="node hero"><div class="tbar t-'+tc+'"></div><div class="heromain">'+
+ h+='<div id="hero-'+key+'" class="node hero"><div class="tbar t-'+tc+'"></div><div class="heromain">'+
  '<div class="nodetop">'+typeBadge(n)+'</div>'+
- '<div class="nodetop" style="margin-top:8px"><h1>'+n.title+levelBadge(n)+'</h1><div class="en">'+(n.en||'')+'</div></div>'+
+ '<div class="nodetop" style="margin-top:8px"><h1>'+bidiT(n.title)+levelBadge(n)+'</h1>'+(n.en&&String(n.en).trim()!==String(n.title).trim()?'<div class="en" dir="auto">'+escHTML(n.en)+'</div>':'')+'</div>'+
  '<div class="meta">'+
-   (n.dates?'<span class="tag">'+n.dates+'</span>':'')+
-   (n.country?'<span class="tag link" onclick="goFacetIndex(\'country\',\''+n.country.replace(/'/g,"\\'")+'\')" title="تصفّح كل عناصر هذا البلد">🌍 '+n.country+'</span>':'')+
-   (n.language?'<span class="tag link" onclick="goFacetIndex(\'language\',\''+n.language.replace(/'/g,"\\'")+'\')" title="تصفّح كل عناصر هذه اللغة">🗣 '+n.language+'</span>':'')+
-   '<span class="tag draft">الحالة: مسودة تحريرية</span>'+qualityBadge(n)+'</div>'+
+   (n.dates?'<span class="tag">'+escHTML(n.dates)+'</span>':'')+
+   (n.country?'<span class="tag link" data-v="'+escHTML(n.country)+'" onclick="goFacetIndex(\'country\',this.dataset.v)" title="تصفّح كل عناصر هذا البلد">🌍 '+escHTML(n.country)+'</span>':'')+
+   (n.language?'<span class="tag link" data-v="'+escHTML(n.language)+'" onclick="goFacetIndex(\'language\',this.dataset.v)" title="تصفّح كل عناصر هذه اللغة">🗣 '+escHTML(n.language)+'</span>':'')+
+   '<span class="tag draft">الحالة: مسودة تحريرية</span>'+qualityBadge(n)+(n.title_missing?'<span class="tag draft">لا عنوانَ عربياً مكتوباً لهذا العنصر بعد</span>':'')+'</div>'+
  '<div class="lede">'+autoLink(md(n.lede),key,localAlias)+'</div>'+
  '<div class="herometa">'+
   '<span class="hm">⏱ وقت قراءة تقديري: <b>'+mins+'</b> د <span class="est">(تقدير آلي بمعدل ٢٠٠ كلمة/د)</span></span>'+
   '<span class="hm">⇄ علاقات مسجّلة: <b>'+relCount+'</b></span>'+
   (gapCount?'<span class="hm">▢ فجوات معرفية: <b>'+gapCount+'</b></span>':'')+
   (sourceState(n)==='none'
-    ? '<span class="hm nosrc" title="لا قسمَ مصادرَ خارجيةً موثَّقةً في هذا المدخل بعد — ما فيه مكتوبٌ من معرفةٍ عامةٍ لم تُراجَع على مرجعٍ مُسمّى">⚠ بلا مصادرَ موثَّقة</span>'
+    ? '<span class="hm nosrc" title="لا قسمَ مصادرَ خارجيةً موثَّقةً في هذا العنصر بعد — ما فيه مكتوبٌ من معرفةٍ عامةٍ لم تُراجَع على مرجعٍ مُسمّى">⚠ بلا مصادرَ موثَّقة</span>'
     : '<span class="hm hassrc">✓ له قسمُ مصادر</span>')+
  '</div></div></div>';
 
+ const linked=relatedRows(n),neighbors=neighborRows(n.edges,key);
+ // Select recommendations before grouping. Never replace them with the full related list.
+ const recommendations=readNextFor(key).map(r=>[r.id,r]);
  const secToc=n.sections.map((s,i)=>({id:'sec-'+key+'-'+i,t:s[0]}));
  const tocItems=[{id:'hero-'+key,t:'مقدّمة'}].concat(secToc)
    .concat(n.table?[{id:'tbl-'+key,t:'الجدول المقارن'}]:[])
    .concat((n.edges&&n.edges.length)?[{id:'edg-'+key,t:'العناصر المجاورة'}]:[])
+   .concat(linked.length?[{id:'related-'+key,t:IS_EN?'Related entries':'العناصر المرتبطة'}]:[])
    .concat(gapCount?[{id:'gap-'+key,t:'ما ينقص'}]:[])
-   .concat(readNextFor(key).length?[{id:'rn-'+key,t:'اقرأ بعد كذلك'}]:[]);
+   .concat(recommendations.length?[{id:'rn-'+key,t:READ_NEXT.title}]:[]);
 
  const isConcept=n.type==='مفهوم';
  const studybarHTML='<div class="studybar">'+
@@ -1224,7 +1605,7 @@ function renderNode(key){
   (isConcept?('<span class="sep"></span><button class="sbtn" id="shortModeBtn">'+(ST.shortMode[key]?'نسخة كاملة':'نسخة مختصرة')+'</button>'):'')+
   '</div>'+
   '</div>';
- let main='<div id="hero-'+key+'"></div>'+studybarHTML+'<div id="studyBody">'+redirectHTML(n)+factsHTML(n,key,localAlias);
+ let main=studybarHTML+'<div id="studyBody">'+redirectHTML(n)+factsHTML(n,key,localAlias);
  if(n.table){
   main+='<div class="node" id="tbl-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:8px">المفهوم عند كل واحد منهم</div>'+
    '<table><tr>'+n.table.head.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+
@@ -1233,8 +1614,8 @@ function renderNode(key){
  }
  main+='<div class="node'+(isConcept?' fullonly':'')+'">'+n.sections.map((s,i)=>
    (s[0]==='اقتباسات مختارة'
-     ? '<div class="sub" id="sec-'+key+'-'+i+'" style="font-size:14px">'+s[0]+'</div>'+renderQuoteCards(s[1],n.title)
-     : '<div class="sub" id="sec-'+key+'-'+i+'" style="font-size:14px">'+s[0]+'</div><div class="mdbody">'+autoLink(md(s[1]),key,localAlias)+'</div>')
+     ? '<div class="sub" role="heading" aria-level="2" id="sec-'+key+'-'+i+'" style="font-size:14px">'+escHTML(s[0])+'</div>'+renderQuoteCards(s[1],n.title)
+     : '<div class="sub" role="heading" aria-level="2" id="sec-'+key+'-'+i+'" style="font-size:14px">'+escHTML(s[0])+'</div><div class="mdbody">'+autoLink(md(s[1]),key,localAlias)+'</div>')
    ).join('')+'</div>';
  const rows=conceptRowsFor(key);
  if(rows.length){
@@ -1246,41 +1627,28 @@ function renderNode(key){
      '<td>'+r.row[1]+'</td><td>'+r.row[2]+'</td><td>'+r.row[3]+'</td></tr>').join('')+
    '</table></div>';
  }
- if(n.edges&&n.edges.length)
-  main+='<div class="node" id="edg-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:10px">العناصر المجاورة</div>'+
-   n.edges.map(x=>'<div class="edge"><span class="rel">'+x[0]+'</span><span class="to">'+edgeTargetHTML(x[1],key)+'</span>'+
-   '<span style="color:var(--muted);font-size:12px">· '+x[2]+'</span></div>').join('')+
-   '<div style="font-weight:700;font-size:14px;margin:16px 0 8px">انتقل إلى</div><div class="chips">'+
-   (n.related||[]).map(r=>'<span class="chip link" data-go="'+r[0]+'">'+r[1]+' <span class="lat">· '+r[2]+'</span></span>').join('')+
-   '</div></div>';
+ if(neighbors.length)main+=inlineBlock(key,neighbors,forPrint,NEIGHBORS);
+ if(linked.length)main+=inlineBlock(key,linked,forPrint,RELATED);
  if(gapCount)
   main+='<div class="node" id="gap-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:8px">ما ينقص هذا العنصر</div>'+
    n.gaps.map(g=>'<div class="ph">'+mdLine(g)+'</div>').join('')+'</div>';
 
- const rn=readNextFor(key);
- if(rn.length){
-  main+='<div class="node" id="rn-'+key+'"><div style="font-weight:700;font-size:16px;margin-bottom:10px">اقرأ بعد كذلك</div>'+
-   '<div class="rnext">'+rn.map(r=>{
-    const rc=typeClass(r.type);
-    return '<div class="rncard t-'+rc+'" style="border-inline-start-color:var(--type-'+rc+')" data-go="'+r.id+'">'+
-     (r.reason?'<span class="rnrel">'+r.reason+'</span>':'')+
-     '<div style="margin-bottom:6px">'+typeBadge({type:r.type,id:''},false)+'</div>'+
-     '<h6>'+r.title+'</h6>'+
-     (r.tgtLede?'<div class="mdbody">'+md(r.tgtLede)+'</div>':'')+
-     '</div>';
-   }).join('')+'</div></div>';
- }
+ if(recommendations.length)main+=inlineBlock(key,recommendations,forPrint,READ_NEXT);
  if(CONCEPT_TIMELINES[key]) main+=renderConceptTimeline(key);
  if(isConcept) main+=renderQuiz(n,key);
  main+='</div>';
 
- const tocHTML='<nav class="toc" id="tocNav"><h6>في هذه الصفحة</h6><ul>'+
-   tocItems.map(t=>'<li><a href="#" data-tocid="'+t.id+'">'+t.t+'</a></li>').join('')+'</ul></nav>';
+ const tocHTML='<nav class="toc" id="tocNav"><h6 role="heading" aria-level="2">في هذه الصفحة</h6><ul>'+
+   tocItems.map(t=>'<li><a href="#" data-tocid="'+escHTML(t.id)+'">'+escHTML(t.t)+'</a></li>').join('')+'</ul></nav>';
 
- h+='<button class="tocToggle" id="tocToggleBtn">☰ محتويات الصفحة</button>'+
+ h+='<button class="tocToggle" id="tocToggleBtn" aria-controls="tocNav" aria-expanded="false">☰ محتويات الصفحة</button>'+
     '<div class="pagegrid"><div>'+tocHTML+'</div><div>'+main+'</div></div>';
 
+ if(forPrint)return h+footer();
  app.innerHTML=h+footer();
+ mountInline(neighbors,NEIGHBORS);
+ mountInline(linked,RELATED);
+ mountInline(recommendations,READ_NEXT);
  setupToc(tocItems);
  applyFontScale();
  applyHighlights(key);
@@ -1354,33 +1722,45 @@ function wireStudyControls(n,key){
  };
 }
 
-function footer(){return '<footer><b>نقطة البداية:</b> لا يوجد مدخل واحد صحيح لهذه الوحدة. زرّ «نقطة بداية» في الأعلى يعيدك إلى الصفحة الأم، والقائمة المنسدلة تنقلك إلى أي طبقة أو عنصر مباشرةً — من الفلسفة، أو من التيار، أو من المفهوم، أو من الاسم، أو من الكتاب.'+
- '<div style="margin-top:10px">أطلس النفس البشرية · وحدة المدرسة الوجودية · مسودة تحريرية لم تمرّ بمراجعة مختص · لا تُستخدم للتشخيص ولا للاستشارة.</div></footer>';}
+function footer(){return '<footer><b>نقطة البداية:</b> اضغط اسم الأطلس للعودة إلى الرئيسية، أو افتح قائمة ⋯ للتصفّح حسب النوع أو البلد أو اللغة أو الزمن.'+
+ '<div style="margin-top:10px">أطلس النفس البشرية · مسودة تحريرية لم تمرّ بمراجعة مختص · لا تُستخدم للتشخيص ولا للاستشارة.</div></footer>';}
 /* ---------- TOC تفاعلي بالتمرير ---------- */
 let __tocObserver=null;
 function setupToc(items){
  const nav=document.getElementById('tocNav');
  const btn=document.getElementById('tocToggleBtn');
  if(!nav)return;
- if(btn)btn.onclick=()=>nav.classList.toggle('open');
+ const expand=on=>{nav.classList.toggle('open',on);btn.setAttribute('aria-expanded',String(on));};
+ if(btn)btn.onclick=()=>expand(!nav.classList.contains('open'));
  nav.querySelectorAll('a[data-tocid]').forEach(a=>{
   a.onclick=ev=>{
    ev.preventDefault();
    const el=document.getElementById(a.dataset.tocid);
-   if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
-   if(window.innerWidth<=900)nav.classList.remove('open');
+   if(!el)return;
+   if(btn.offsetWidth)expand(false);
+   if(el.closest('.shortmode .fullonly'))document.getElementById('shortModeBtn')?.click();
+   if(el.matches('.studymode .sub')&&el.nextElementSibling)studySet(el,true);
+   el.style.scrollMarginTop=(document.querySelector('.topbar').offsetHeight+12)+'px';
+   if(!el.hasAttribute('tabindex'))el.tabIndex=-1;
+   el.focus({preventScroll:true});
+   el.scrollIntoView({behavior:'smooth',block:'start'});
+
   };
  });
  if(__tocObserver){__tocObserver.disconnect();__tocObserver=null;}
  if(!('IntersectionObserver' in window))return;
  const links=nav.querySelectorAll('a[data-tocid]');
- const setActive=id=>{links.forEach(l=>l.classList.toggle('on',l.dataset.tocid===id));};
+ const setActive=id=>{links.forEach(l=>{
+  const on=l.dataset.tocid===id;l.classList.toggle('on',on);
+  if(on)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current');
+ });};
+ if(items.length)setActive(items[0].id);
  const visible=new Map();
  __tocObserver=new IntersectionObserver(entries=>{
   entries.forEach(e=>{visible.set(e.target.id,e.isIntersecting?e.intersectionRatio:0);});
   let best=null,bestR=0;
   visible.forEach((r,id)=>{if(r>bestR){bestR=r;best=id;}});
-  if(best)setActive(best);
+  if(window.scrollY<2&&items.length)setActive(items[0].id);else if(best)setActive(best);
  },{root:null,rootMargin:'-90px 0px -60% 0px',threshold:[0,0.1,0.3,0.6,1]});
  items.forEach(t=>{const el=document.getElementById(t.id); if(el)__tocObserver.observe(el);});
 }
@@ -1390,7 +1770,7 @@ function setupToc(items){
 function go(k){ if(k===ATLAS_HOME){location.hash='#'+k;route();return;}
  /* الروابط التلقائية لأسماء البلاد/اللغات (autoLink) بتوّلد معرّفات مركّبة زي "facet:country:فرنسا"
     بدل معرّف عنصر حقيقي — route() أصلاً عارف يفسّرها، فبس بيعدّوا هنا من غير فحص DATA.nodes */
- if(k.indexOf('facet:')===0){location.hash='#'+k;route();return;}
+ if(k.indexOf('facet:')===0||k.startsWith('school:')||(IS_EN&&k.indexOf('module:')===0)){location.hash='#'+k;route();return;}
  if(!DATA.nodes[k]&&k!==HOME)return; location.hash='#'+k; route(); }
 function goTypeIndex(type){ location.hash='#type:'+encodeURIComponent(type); route(); }
 function goFacetIndex(field,value){ location.hash='#facet:'+field+':'+encodeURIComponent(value); route(); }
@@ -1409,25 +1789,25 @@ function goTimeline(){
 window.goTimeline=goTimeline;
 
 /* ===== الصفحة الحقيقية لجذر الأطلس — أول ما يفتح، وأول ما ترجع له من "أطلس"/"نقطة بداية" ===== */
+const PART_AR={'psychology':'علم النفس','philosophy':'الفلسفة','sociology':'علم الاجتماع','anthropology':'الأنثروبولوجيا','linguistics':'اللسانيات',
+ 'political-economy':'الاقتصاد السياسي','historiography':'التاريخ وكتابته','religious-studies':'دراسات الأديان','legal-theory':'النظرية القانونية',
+ 'ethics':'الأخلاق','psychiatry':'الطب النفسي','arab-thought':'الفكر العربي','bridge':'جسور بين التخصصات','economic-anthropology':'الأنثروبولوجيا الاقتصادية'};
 function renderAtlasHome(){
  const relCount=Object.entries(DATA.nodes).filter(([,n])=>n.type==='علاقة بين مدرستين');
+ const partCounts={}; Object.values(DATA.nodes).forEach(n=>{ if(n.part) partCounts[n.part]=(partCounts[n.part]||0)+1; });
  const body=
-  '<div class="crumbs2"><span class="cnow">أطلس النفس البشرية</span></div>'+
-  '<div class="node hero"><div class="heromain">'+
+  ''+
+  '<div class="node hero welcome"><div class="heromain">'+
   '<div class="nodetop"><h1>أطلس النفس البشرية</h1></div>'+
-  '<p class="lede">مرجع مفتوح لمدارس العلاج النفسي، مبنيّ ليضمّ عدة مدارس مع الوقت. اختر مدرسة لتبدأ.</p>'+
+  '<p class="lede">مرجعٌ منظَّم للمفكّرين والمدارس والمفاهيم والدراسات والصلات بينها، في علم النفس والفلسفة والعلوم الإنسانية. عدد العناصر المنشورة: '+Object.keys(DATA.nodes).length+'.</p>'+
+  '</div></div>'+browseBar()+startHereHTML()+
+  '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">أقسام الأطلس</div><div class="schoolgrid">'+
+  Object.entries(partCounts).sort((a,b)=>b[1]-a[1]).map(([p,c])=>'<div class="schoolcard ready" data-go="facet:part:'+escHTML(p)+'" role="button" tabindex="0" style="cursor:pointer"><b>'+escHTML(PART_AR[p]||p)+'</b><span class="st">العدد: '+c+'</span></div>').join('')+
   '</div></div>'+
-  '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">المدارس</div>'+
-  '<div class="schoolgrid">'+SCHOOLS.map(s=>{
-    const ready=s.st==='ready';
-    return '<div class="schoolcard '+s.st+'"'+(ready?' data-go="'+HOME+'" role="button" tabindex="0" style="cursor:pointer"':'')+'>'+
-      '<b>'+escHTML(s.t)+'</b>'+
-      '<span class="st">'+(ready?'جاهزة · ':'لم تُضف بعد · ')+escHTML(s.note)+'</span>'+
-      (ready?'<span class="chip link" data-go="'+HOME+'">ادخل ←</span>':'')+
-      '</div>';
-  }).join('')+'</div>'+
-  (relCount.length?('<h6>ما الذي يربطها الآن</h6><div class="chips">'+
-    relCount.map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+'</div>'):'')+
+  '<div class="node"><h2 class="therapyHeading">'+therapyHeading()+'</h2>'+therapyCards()+
+  (relCount.length?('<h6 aria-level="2">ما الذي يربطها الآن</h6><div class="chips">'+
+    relCount.slice(0,12).map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+
+    (relCount.length>12?'<span class="chip link" onclick="goTypeIndex(\'علاقة بين مدرستين\')">كل العلاقات بين المدارس ('+relCount.length+') ←</span>':'')+'</div>'):'')+
   '</div>'+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">تصفّح سريع عبر كل المدارس</div>'+
   '<div class="chips">'+
@@ -1448,6 +1828,10 @@ window.renderAtlasHome=renderAtlasHome;
 
 /* ===== English locale: module-driven home, module pages, explicit not-found (audit §5) ===== */
 const IS_EN=(document.documentElement.lang==='en');
+// Each embedded directory owns its jump targets, type controls and letter rail.
+const NEIGHBORS={name:'neighbor',prefix:'edg-',title:'العناصر المجاورة',card:neighborCard};
+const RELATED={name:'related',prefix:'',title:IS_EN?'Related entries':'العناصر المرتبطة'};
+const READ_NEXT={name:'readNext',prefix:'rn-',title:'اقرأ بعد كذلك',card:readNextCard};
 const EN_MODULES=[
  ['psychology','Psychology','Mind, behaviour, development, assessment and clinical practice.'],
  ['philosophy','Philosophy','Logic, knowledge, mind, ethics and the major traditions of thought.'],
@@ -1466,7 +1850,7 @@ const EN_MODULES=[
 const EN_CRUMB_MOD={'psychology':'psychology','philosophy':'philosophy','sociology':'sociology','anthropology':'anthropology','linguistics':'linguistics','historiography':'historiography','history':'historiography','political economy':'political-economy','religious studies':'religious-studies','legal theory':'legal-theory','ethics':'ethics','psychiatry':'psychiatry','arab thought':'arab-thought','bridges':'bridges'};
 function nodeModule(n){
  if(n.part) return n.part;
- const head=String(n.crumb||'').split('←')[0].trim().toLowerCase();
+ const head=String(n.crumb||'').split('\u2190')[0].trim().toLowerCase();
  return EN_CRUMB_MOD[head]||'unclassified';
 }
 function isPlaceholderNode(n){ return String(n.title||'').indexOf('[EN TRANSLATION NEEDED]')>-1; }
@@ -1485,13 +1869,14 @@ function renderEnHome(){
   const c=(st[key]||[]).length;
   return '<div class="schoolcard '+(c?'ready':'planned')+'"'+(c?' data-go="module:'+key+'" role="button" tabindex="0" style="cursor:pointer"':'')+'>'+
    '<b>'+escHTML(name)+'</b><span class="st">'+escHTML(desc)+' · '+(c?c+' entries':'in preparation')+'</span>'+
-   (c?'<span class="chip link" data-go="module:'+key+'">Browse →</span>':'')+'</div>';
+   (c?'<span class="chip link" data-go="module:'+key+'">Browse \u2192</span>':'')+'</div>';
  }).join('');
  app.innerHTML=
-  '<div class="crumbs2"><span class="cnow">Atlas of the Human Mind</span></div>'+
-  '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>Atlas of the Human Mind</h1></div>'+
-  '<p class="lede">A structured reference to thinkers, schools, concepts, studies and the connections between them across psychology, philosophy and the human sciences. '+total+' published entries.</p></div></div>'+
+  ''+
+  '<div class="node hero welcome"><div class="heromain"><div class="nodetop"><h1>Atlas of the Human Mind</h1></div>'+
+  '<p class="lede">A structured reference to thinkers, schools, concepts, studies and the connections between them across psychology, philosophy and the human sciences. '+total+' published entries.</p></div></div>'+browseBar()+startHereHTML()+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">Browse by discipline</div><div class="schoolgrid">'+cards+'</div></div>'+
+  '<div class="node"><h2 class="therapyHeading">'+therapyHeading()+'</h2>'+therapyCards()+'</div>'+
   '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:10px">Browse across all disciplines</div><div class="chips">'+
    '<span class="chip link" onclick="typesDrawer()">By type</span>'+
    '<span class="chip link" onclick="goTypeIndex(\'مفهوم\')">Concepts</span>'+
@@ -1504,58 +1889,182 @@ function renderEnHome(){
 function renderEnModule(key){
  const st=enModuleStats(); const list=st[key]||[];
  const meta=EN_MODULES.find(m=>m[0]===key); const name=meta?meta[1]:(key==='unclassified'?'Unclassified':key);
- const byType={};
- list.forEach(([k,n])=>{(byType[n.type]=byType[n.type]||[]).push([k,n]);});
- app.innerHTML=
-  '<div class="crumbs2"><span class="chip link" data-go="'+ATLAS_HOME+'">Home</span> ← <span class="cnow">'+escHTML(name)+'</span></div>'+
-  '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>'+escHTML(name)+'</h1></div>'+
-  '<p class="lede">'+escHTML(meta?meta[2]:'')+' '+list.length+' entries.</p>'+
-  (DATA.nodes['fld-'+key]?'<p><span class="chip link" data-go="fld-'+key+'">Start here: introduction and reading paths →</span></p>':'')+'</div></div>'+
-  Object.entries(byType).map(([t,items])=>'<div class="node"><h6>'+escHTML(t)+' ('+items.length+')</h6><div class="chips">'+
-    items.sort((a,b)=>String(a[1].title).localeCompare(String(b[1].title))).map(([k,n])=>'<span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>').join('')+'</div></div>').join('')+
-  footer();
- window.scrollTo({top:0});
+ const intro=(meta?'<p class="lede">'+escHTML(meta[2])+'</p>':'')+
+  (DATA.nodes['fld-'+key]?'<p><span class="chip link" data-go="fld-'+key+'">Start here: introduction and reading paths \u2192</span></p>':'');
+ renderGroupedFacet(null,name,list,intro);
 }
-function renderNotFound(k){
+function renderNotFound(k,why){
  const en=IS_EN;
- app.innerHTML='<div class="node hero"><div class="heromain"><div class="nodetop"><h1>'+(en?'Page not found':'الصفحة غير موجودة')+'</h1></div>'+
-  '<p class="lede">'+(en?'No entry matches':'لا يوجد مدخل بالمعرّف')+' <code>'+escHTML(k)+'</code>.</p>'+
-  '<p><span class="chip link" data-go="'+ATLAS_HOME+'">'+(en?'Back to home':'العودة للرئيسية')+'</span></p></div></div>';
+ /* أقربُ المداخل إلى المعرّف المطلوب: الرابطُ القديمُ أو المكتوبُ بخطأٍ ليس طريقاً مسدوداً */
+ const words=String(k).replace(/^(type|facet|module):/,'').replace(/^[a-z]{2,5}-/,'').replace(/[-_:]+/g,' ').trim();
+ let sug=words?searchIdx(words).filter(it=>it.kind==='node').slice(0,8):[];
+ if(!sug.length&&words) sug=searchIdx(words.split(' ').map(w=>w.length>5?w.slice(0,w.length-2):w).join(' ')).filter(it=>it.kind==='node').slice(0,8);
+ app.innerHTML='<div class="crumbs2"><a data-go="'+ATLAS_HOME+'">'+(en?'Atlas':'الأطلس')+'</a> ← <span class="cnow">'+(en?'Not found':'غير موجود')+'</span></div>'+
+  '<div class="node hero"><div class="heromain"><div class="nodetop"><h1>'+(en?'Page not found':'الصفحة غير موجودة')+'</h1></div>'+
+  '<p class="lede">'+(why||((en?'No entry matches':'لا يوجد عنصر بالمعرّف')+' <code>'+escHTML(k)+'</code>.'))+'</p>'+
+  (sug.length?'<h6>'+(en?'Did you mean':'ربما تقصد')+'</h6><div class="chips">'+sug.map(it=>'<span class="chip link" data-go="'+escHTML(it.k)+'">'+escHTML(it.t)+' <span class="lat">· '+escHTML(it.grp)+'</span></span>').join('')+'</div>':'')+
+  '<p style="margin-top:14px"><span class="chip link" data-go="'+ATLAS_HOME+'">'+(en?'Back to home':'العودة للرئيسية')+'</span> '+
+  '<span class="chip link" onclick="document.getElementById(\'q\').focus()">'+(en?'Search the atlas':'ابحث في الأطلس')+'</span></p></div></div>'+footer();
  window.scrollTo({top:0});
+ renderProg();
 }
 
-function route(){ const k=(location.hash||'#'+ATLAS_HOME).slice(1);
- if(k===ATLAS_HOME){ if(IS_EN) renderEnHome(); else renderAtlasHome(); return; }
- if(IS_EN && k.indexOf('module:')===0){ renderEnModule(k.slice(7)); return; }
- if(k.indexOf('type:')===0){ renderTypeIndex(decodeURIComponent(k.slice(5))); return; }
- if(k.indexOf('facet:')===0){
-   const rest=k.slice(6); const sep=rest.indexOf(':');
-   renderFacetIndex(rest.slice(0,sep), decodeURIComponent(rest.slice(sep+1))); return;
+let ROUTED_HASH=null;
+function updateStart(id){
+ const b=document.getElementById('homeBtn'),last=ST.lastNode&&DATA.nodes[ST.lastNode];
+ b.textContent=!last?(IS_EN?'Home':'الرئيسية'):id===ST.lastNode?(IS_EN?'Page top':'أعلى الصفحة'):(IS_EN?'Last entry':'آخر عنصر');
+ b.title=last?b.textContent+' · '+last.title:b.textContent;
+}
+function route(){ updateStart(safeDecode(location.hash.slice(1))); ROUTED_HASH=location.hash; const k=(location.hash||'#'+ATLAS_HOME).slice(1);
+ const query=k.startsWith('search:')?safeDecode(k.slice(7)).trim():'';
+ const input=document.getElementById('q');
+ if(query||input.dataset.results){
+  qClose();
+  input.value=query;
+  document.getElementById('qClear').hidden=!query;
+  if(query){input.dataset.results='1';renderSearchResults(query);return;}
+  delete input.dataset.results;
  }
- if(k==='timeline'){ renderGlobalTimeline(); return; }
- if(DATA.nodes[k])renderNode(k);
- else if(IS_EN) renderNotFound(k);
- else renderSchool(); }
-window.addEventListener('hashchange',route);
+ if(k===ATLAS_HOME||k===''){ if(IS_EN) renderEnHome(); else renderAtlasHome(); return; }
+ if(IS_EN && k.indexOf('module:')===0){ const m=k.slice(7); if(EN_MODULES.some(x=>x[0]===m)||m==='unclassified') renderEnModule(m); else renderNotFound(k); return; }
+ if(k.startsWith('school:')){renderTherapyDirectory(k.slice(7));return;}
+ if(k.indexOf('type:')===0){ const t=safeDecode(k.slice(5)); if(t&&Object.values(DATA.nodes).some(n=>n.type===t)) renderTypeIndex(t); else renderNotFound(t||k); return; }
+ if(k==='countries'||k==='languages'){renderFacetDirectory(k==='countries'?'country':'language');return;}
+ if(k.indexOf('facet:')===0){
+   const rest=k.slice(6); const sep=rest.indexOf(':'); const field=sep>0?rest.slice(0,sep):'';
+   if(!FACET_TITLES[field]||!rest.slice(sep+1)){ renderNotFound(k); return; }
+   renderFacetIndex(field, safeDecode(rest.slice(sep+1))); return;
+ }
+ if(k==='timeline'){ renderGlobalTimeline(timelineView?.filters); return; }
+ if(k==='gaps'){ renderGapsIndex(); return; }
+ if(k.indexOf('saved:')===0){ renderSavedLink(k.slice(6)); return; }
+ if(k.indexOf('compare:')===0){ const pr=k.slice(8).split('|').map(safeDecode); if(pr.length===2&&DATA.nodes[pr[0]]&&DATA.nodes[pr[1]]) renderCompareEntries(pr[0],pr[1]); else renderNotFound(k); return; }
+ if(k===HOME&&!IS_EN){ renderSchool(); return; }
+ const id=safeDecode(k);
+ if(DATA.nodes[id]) renderNode(id);
+ else renderNotFound(id); }
+/* go() يغيّر العنوان ثم يرسم؛ فكان حدثُ hashchange يرسم الصفحةَ نفسَها مرّةً ثانية. الآن يُرسم مرّةً واحدة،
+   وما يصل عبر hashchange وحده (زرّ الرجوع/التقدّم أو رابط #) يعود إلى الموضع الذي تركه القارئ في تلك الصفحة. */
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+const SCROLLS={};
+window.addEventListener('scroll',()=>{ SCROLLS[location.hash]=window.scrollY; },{passive:true});
+window.addEventListener('hashchange',()=>{
+  if(location.hash===ROUTED_HASH) return;
+  const y=SCROLLS[location.hash];
+  route();
+  if(y>0) requestAnimationFrame(()=>window.scrollTo({top:y,behavior:'instant'}));
+});
 window.go=go;
 window.goTypeIndex=goTypeIndex;
 window.goFacetIndex=goFacetIndex;
 
 /* ===== فهرس حسب سمة عامة (بلد أو لغة) — نفس منطق فهرس النوع، لكن مفتوح على أي حقل نصي بسيط ===== */
-const FACET_TITLES={country:'بلد',language:'لغة'};
+const FACET_TITLES={country:'بلد',language:'لغة',part:IS_EN?'Part':'قسم'};
+// Atlas sections, countries and languages share the same type labels, cards and initials as the type index.
+function facetTypeName(type){
+ if(type==='section')return IS_EN?'Sections':'الأقسام';
+ const title=TYPE_INDEX_TITLE[type];
+ if(!title)return type;
+ if(!IS_EN)return type==='مفكر'?'المفكرون':title.replace(/^كل /,'');
+ const name=title.replace(/^All /,'');
+ return name.charAt(0).toUpperCase()+name.slice(1);
+}
+function facetGroups(items){
+ const groups=new Map();
+ for(const item of items){
+  const type=item[1].type;
+  if(!groups.has(type))groups.set(type,[]);
+  groups.get(type).push(item);
+ }
+ return [...groups].sort((a,b)=>b[1].length-a[1].length);
+}
+// Keep expanded letters in memory for Back from an entry. Never store reader data on disk.
+let lastFacetExpansion;
+function renderGroupedFacet(directory,value,items,intro='',options={}){
+ if(lastFacetExpansion?.directory!==directory||lastFacetExpansion.value!==value)
+  lastFacetExpansion={directory,value,shown:new Map()};
+ const count=options.count||entryCount;
+ app.innerHTML=directoryStart(value,directory,count(items.length))+intro+directoryEnd();
+ window.scrollTo({top:0,behavior:'instant'});
+ if(items.length)mountGroupedResults(items,lastFacetExpansion.shown,options);
+}
+// Share the same type navigation, alphabet rail and expansion behavior across result views.
+function mountGroupedResults(items,expanded,{card=directoryCard,count=entryCount,prefix=''}={}){
+ const groups=facetGroups(items), many=groups.length>1;
+ const names=groups.map(([type])=>escHTML(facetTypeName(type)));
+ const jump=IS_EN?'Jump to type':'انتقل إلى النوع';
+ const controls=many?'<nav class="typeJumps" aria-label="'+jump+'">'+
+  '<div class="typeTrack">'+groups.map(([,rows],i)=>
+   '<button type="button" aria-controls="'+prefix+'kind-'+i+'" data-kind-index="'+i+'" title="'+names[i]+'"><span>'+names[i]+'</span> <bdi>'+rows.length+'</bdi></button>').join('')+'</div>'+
+  '<label class="typePicker"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 5h1m4 0h9M3 10h1m4 0h9M3 15h1m4 0h9"/></svg>'+
+  '<span>'+(IS_EN?'Types':'الأنواع')+'</span><select aria-label="'+jump+'" title="'+jump+'">'+
+  groups.map(([,rows],i)=>'<option value="'+i+'">'+names[i]+' ('+rows.length+')</option>').join('')+'</select></label></nav>':'';
+ const host=document.getElementById(prefix+'tiList');
+ if(controls)host.insertAdjacentHTML('beforebegin',controls);
+ host.classList.add('facetSections');
+ host.innerHTML=groups.map(([type,rows],i)=>{
+  const tone=typeClass(type);
+  return '<section class="facetSection" id="'+prefix+'kind-'+i+'" data-entry-type="'+escHTML(type)+'" aria-labelledby="'+prefix+'kind-label-'+i+'" style="--kind:var(--type-'+tone+');--kindSoft:var(--type-'+tone+'-soft)">'+
+   '<h2 tabindex="-1" id="'+prefix+'kind-label-'+i+'">'+names[i]+'<small>'+count(rows.length)+'</small></h2><div class="kindLetters"></div></section>';
+ }).join('');
+ const sections=Array.from(host.children);
+ const rails=sections.map((section,i)=>{
+  const [type,rows]=groups[i];
+  if(!expanded.has(type))expanded.set(type,{});
+  return renderLetterGroups(section.lastElementChild,rows,{title:row=>row[1].title,card,count,
+   keepArticle:type==='مفكر',shown:expanded.get(type)},prefix+'kind-'+i+'-');
+ });
+ const rail=document.getElementById(prefix+'letterRail'),bar=host.parentElement.querySelector('.typeJumps');
+ const track=bar?.querySelector('.typeTrack'),picker=bar?.querySelector('select');
+ let current=-1;
+ function sync(top){
+  let index=0;
+  while(index+1<sections.length&&sections[index+1].getBoundingClientRect().top<=top+10)index++;
+  if(current===index)return;
+  current=index;
+  rail.innerHTML=rails[index];
+  rail.setAttribute('aria-label',(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+' · '+facetTypeName(groups[index][0]));
+  if(!bar)return;
+  picker.selectedIndex=index;
+  track.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const button=track.children[index];
+  button.setAttribute('aria-current','true');
+  const a=button.getBoundingClientRect(),b=track.getBoundingClientRect();
+  if(a.left<b.left||a.right>b.right)track.scrollLeft+=a.left+a.width/2-b.left-b.width/2;
+ }
+ if(bar){
+  function goToType(i){
+   const heading=sections[i].firstElementChild;
+   heading.focus({preventScroll:true});
+   heading.scrollIntoView({block:'start',behavior:'instant'});
+   markInitial();
+  }
+  track.onclick=e=>{
+   const button=e.target.closest('button');
+   if(button)goToType(+button.dataset.kindIndex);
+  };
+  picker.onchange=()=>goToType(picker.selectedIndex);
+ }
+ rail.syncType=sync;
+ rail.hidden=false;
+ rail.onclick=jumpToInitial;
+ markInitial();
+}
+
 function renderFacetIndex(field,value){
  const items=Object.entries(DATA.nodes).filter(([,n])=>n[field]&&facetParts(n[field],field).includes(value));
  const label=FACET_TITLES[field]||field;
- const title='كل عناصر '+label+': '+value;
+ const shown=field==='part'?((IS_EN?(EN_MODULES.find(m=>m[0]===value)||[])[1]:PART_AR[value])||value):value;
+ const directory=facetDirectories[field]||null;
+ if(items.length)return renderGroupedFacet(directory,shown,items);
+ const title='كل عناصر '+label+': '+shown;
  app.innerHTML='<div class="crumbs2">'+
    '<a onclick="goAtlasHome()">الأطلس</a> ← '+
+   (directory?'<a href="'+directory.hash+'">'+directory.title+'</a> ← ':'')+
    '<span class="cnow">'+escHTML(title)+'</span></div>'+
   '<div class="node"><div class="nodetop"><h1>'+escHTML(title)+'</h1></div>'+
-  '<div class="meta"><span class="tag">'+escHTML(label)+': <b>'+escHTML(value)+'</b></span><span class="tag">العدد: <b>'+items.length+'</b></span></div>'+
-  '<div class="chips" style="margin-top:14px">'+
-  items.map(([id,n])=>'<span class="chip link" data-go="'+id+'">'+escHTML(n.title)+' <span class="lat">· '+escHTML(n.type)+'</span></span>').join('')+
-  '</div>'+
-  (items.length?'':'<p class="lede">لا عناصر بهذه القيمة بعد.</p>')+
+  '<div class="meta"><span class="tag">'+escHTML(label)+': <b>'+escHTML(shown)+'</b></span><span class="tag">العدد: <b>'+items.length+'</b></span></div>'+
+  '<p class="lede">لا عناصر بهذه القيمة بعد.</p>'+
   '</div>'+footer();
  window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -1666,7 +2175,7 @@ function timelineItems(){
   .filter(([,n])=>typeof n.active_start==='number')
   .sort((a,b)=>a[1].active_start-b[1].active_start);
 }
-function nodeEffectiveEnd(n){ return n.active_end==='مستمر' ? Infinity : (typeof n.active_end==='number' ? n.active_end : n.active_start); }
+function nodeEffectiveEnd(n){ return (n.active_end==='\u0645\u0633\u062a\u0645\u0631'||n.active_end==='Ongoing') ? Infinity : (typeof n.active_end==='number' ? n.active_end : n.active_start); }
 function timelineFilter(items,f){
  return items.filter(([k,n])=>{
   if(f.country && !splitCountries(n.country).includes(f.country)) return false;
@@ -1701,58 +2210,78 @@ function timelineGroups(items){
  return groups;
 }
 
-/* ===== المخطط الشامل (Grand Chart) — رسم Gantt أفقي لكل عنصر معروض حالياً في الخط الزمني،
-   عنصر لكل صف، شريط من active_start لـ active_end (نقطة لو مفيش نهاية)، على نفس محور السنين،
-   ومتفق تماماً مع الفلاتر الحالية لأنه بيتبني من نفس مصفوفة items تلقائياً مع كل إعادة رسم ===== */
-function ganttChartSVG(items,zoom){
- if(!items.length) return '<p class="lede">لا عناصر بهذا الفلتر بعد.</p>';
- zoom = zoom||1;
- const now=new Date().getFullYear();
- const spans=items.map(([,n])=>{ const e=nodeEffectiveEnd(n); return [n.active_start, e===Infinity?now:e]; });
- const minY=Math.min(...spans.map(s=>s[0])), maxY=Math.max(...spans.map(s=>s[1]));
- const span=Math.max(1,maxY-minY);
- /* التكبير/التصغير بيضرب في كثافة البكسل/سنة الأساسية — ده اللي بيتحكم في المسافات بين تواريخ متباعدة */
- const pxPerYear = (span>800?3 : span>400?5 : span>150?9 : span>60?16 : span>20?26 : 40) * zoom;
- const rowH=22, rowGap=5, leftPad=10, topPad=34, labelPad=8, textReserve=260;
- const chartW=Math.ceil(span*pxPerYear)+leftPad+textReserve;
- const chartH=topPad+items.length*(rowH+rowGap)+14;
- const xOf=y=>leftPad+(y-minY)*pxPerYear;
-
- const tickStep= span>800?100 : span>300?50 : span>100?20 : span>40?10 : 5;
- const ticks=[]; for(let t=Math.ceil(minY/tickStep)*tickStep;t<=maxY;t+=tickStep) ticks.push(t);
- const gridSVG=ticks.map(t=>{
-  const xx=xOf(t);
-  return '<line x1="'+xx+'" y1="'+(topPad-8)+'" x2="'+xx+'" y2="'+(chartH-8)+'" stroke="var(--line)" stroke-width="1" stroke-dasharray="2,3"/>'+
-   '<text x="'+xx+'" y="'+(topPad-14)+'" font-size="10" fill="var(--muted)" text-anchor="middle" font-family="inherit">'+(t<0?Math.abs(t)+' ق.م':t)+'</text>';
- }).join('');
-
- const rowsSVG=items.map(([k,n],i)=>{
-  const y=topPad+i*(rowH+rowGap);
-  const e=nodeEffectiveEnd(n); const endY=e===Infinity?now:e;
-  const x1=xOf(n.active_start), x2=Math.max(x1+6,xOf(endY));
-  const color='var(--type-'+typeClass(n.type)+')';
-  return '<g data-go="'+k+'" style="cursor:pointer">'+
-   '<title>'+escHTML(n.title)+' — '+escHTML(n.type)+'</title>'+
-   '<rect x="'+x1+'" y="'+y+'" width="'+(x2-x1)+'" height="'+rowH+'" rx="4" fill="'+color+'" opacity="0.88"/>'+
-   '<text x="'+(x2+labelPad)+'" y="'+(y+rowH-6)+'" font-size="11" fill="var(--fg)" font-family="inherit">'+escHTML(n.title)+'</text>'+
-   '</g>';
- }).join('');
-
- const legendTypes=[...new Set(items.map(([,n])=>n.type))];
- const legendHTML='<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:11px">'+
-  legendTypes.map(t=>'<span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:3px;background:var(--type-'+typeClass(t)+');display:inline-block"></span>'+escHTML(t)+'</span>').join('')+
-  '</div>';
-
- return legendHTML+
-  /* dir="ltr" ضروري هنا: المخطط بيستخدم إحداثيات زمن قياسية (يسار=الأقدم)، ولو ورث اتجاه الصفحة RTL
-     المتصفح بيحسب scrollLeft=0 كأقصى اليمين مش اليسار فيظهر أول العناصر خارج الشاشة تماماً */
-  '<div dir="ltr" style="overflow:auto;max-height:640px;border:1px solid var(--line);border-radius:10px;padding:6px 0">'+
-   '<svg width="'+chartW+'" height="'+chartH+'" style="display:block;min-width:100%">'+gridSVG+rowsSVG+'</svg>'+
-  '</div>';
+function yearText(y){
+ if(y===Infinity)return IS_EN?'Present':'مستمر';
+ return Math.abs(y)+(y<0?(IS_EN?' BCE':' ق.م'):'');
+}
+function dateSpan(n){
+ const from=n.active_start, to=nodeEffectiveEnd(n);
+ const stamp=y=>'<bdi dir="ltr">'+yearText(y)+'</bdi>';
+ return '<bdi dir="ltr">'+stamp(from)+(from===to?'':' – '+stamp(to))+'</bdi>';
+}
+/* An overview sized to the filtered range. A separate sticky label column keeps names
+   visible when zooming. Append rows on demand without changing the time scale. */
+function mountChart(host,items){
+ const L=(a,e)=>IS_EN?e:a;
+ const now=new Date().getFullYear(), end=n=>nodeEffectiveEnd(n)===Infinity?now:nodeEffectiveEnd(n);
+ const min=items[0][1].active_start,max=Math.max(min+1,...items.map(([,n])=>Math.max(n.active_start,end(n))));
+ const pos=y=>100*(y-min)/(max-min);
+ let zoom=1,shown=0;
+ host.innerHTML='<div class="chartHelp"><p>'+L('من الأقدم يسارًا إلى الأحدث يمينًا. النقطة لتاريخ واحد، والشريط لفترة نشاط.','Time runs left to right. A dot marks one date and a bar spans a period of activity.')+'</p>'+
+  '<div><button id="tlZoomOut" aria-label="'+L('تصغير','Zoom out')+'">−</button><button id="tlZoomReset" title="'+L('إعادة الضبط','Reset')+'">100%</button><button id="tlZoomIn" aria-label="'+L('تكبير','Zoom in')+'">+</button></div></div>'+
+  '<div class="chartPan" dir="ltr" tabindex="0" role="region" aria-label="'+L('المخطط الزمني','Time chart')+'"><div class="chartCanvas"><div class="chartScale"><b>'+L('العنصر','Entry')+'</b><div class="track"></div></div></div></div>';
+ const canvas=host.querySelector('.chartCanvas'), pan=canvas.parentElement, scale=canvas.querySelector('.track');
+ function drawAxis(){
+  const steps=Math.min(max-min,Math.max(1,Math.floor(scale.clientWidth/90)));
+  scale.innerHTML=Array.from({length:steps+1},(_,i)=>{
+   const y=Math.round(min+i*(max-min)/steps);
+   return '<span style="left:'+pos(y)+'%">'+yearText(y)+'</span>';
+  }).join('');
+  canvas.style.setProperty('--tick',100/steps+'%');
+ }
+ function resize(factor){
+  const center=(pan.scrollLeft+(pan.clientWidth-canvas.querySelector('b').offsetWidth)/2)/Math.max(1,scale.clientWidth);
+  zoom=Math.max(1,Math.min(128,factor));
+  canvas.style.width=(100*zoom)+'%';
+  document.getElementById('tlZoomReset').textContent=Math.round(100*zoom)+'%';
+  document.getElementById('tlZoomOut').disabled=zoom===1;
+  document.getElementById('tlZoomIn').disabled=zoom===128;
+  pan.scrollLeft=zoom===1?0:center*scale.clientWidth-(pan.clientWidth-canvas.querySelector('b').offsetWidth)/2;
+  drawAxis();
+ }
+ function append(){
+  const rows=items.slice(shown,shown+100);
+  const old=host.querySelector('.indexMore');old?.remove();
+  canvas.insertAdjacentHTML('beforeend',rows.map(([id,n])=>{
+   const start=pos(n.active_start),width=Math.max(0,pos(end(n))-start);
+   return '<button type="button" class="chartRow" data-go="'+escHTML(id)+'" style="--tone:var(--type-'+typeClass(n.type)+')">'+
+    '<span dir="'+(IS_EN?'ltr':'rtl')+'"><bdi>'+escHTML(n.title)+'</bdi><small>'+dateSpan(n)+'</small></span>'+
+    '<span class="track"><i style="left:'+start+'%;width:'+width+'%"></i></span></button>';
+  }).join(''));
+  if(old)canvas.children[shown+1].focus({preventScroll:true});
+  shown+=rows.length;
+  if(shown<items.length){
+   host.insertAdjacentHTML('beforeend',moreButton(items.length-shown,'chartMore'));
+   host.querySelector('.indexMore').onclick=append;
+  }
+ }
+ append();resize(1);
+ document.getElementById('tlZoomOut').onclick=()=>resize(zoom/2);
+ document.getElementById('tlZoomIn').onclick=()=>resize(zoom*2);
+ document.getElementById('tlZoomReset').onclick=()=>resize(1);
+ new ResizeObserver(drawAxis).observe(scale);
 }
 
+// Keep the current time selection in memory when the reader opens an entry and goes Back.
+let timelineView;
+function periodCard([id,n]){
+ const context=[n.person_subtype,n.country].filter(Boolean).map(t=>'<bdi>'+escHTML(t)+'</bdi>').join(' · ');
+ return '<button class="chip link person periodCard" type="button" data-go="'+escHTML(id)+'">'+
+  '<span class="periodDate">'+dateSpan(n)+'</span><bdi>'+escHTML(n.title)+'</bdi>'+
+  (context?'<span class="periodMeta">'+context+'</span>':'')+'</button>';
+}
 function renderGlobalTimeline(filters){
- const f=Object.assign({country:'',continent:'',language:'',school:'',personType:'',period:'',era:'',yearFrom:'',yearTo:'',zoom:1},filters||{});
+ const f=Object.assign({country:'',continent:'',language:'',school:'',personType:'',period:'',era:'',yearFrom:'',yearTo:'',chart:0,band:null},filters||{});
  const all = timelineItems();
  const totalNodes = Object.keys(DATA.nodes).length;
 
@@ -1765,33 +2294,41 @@ function renderGlobalTimeline(filters){
  const erasPresent=new Set(all.map(([,n])=>eraOf(n.active_start)));
  const eras=ERAS.filter(e=>erasPresent.has(e.key)); /* ترتيب زمني ثابت، مش أبجدي */
 
- const preItems = timelineFilter(all,Object.assign({},f,{period:''}));
+ const L=(a,e)=>IS_EN?e:a;
+ const spans=[[-Infinity,0,L('قبل الميلاد','BCE')],[0,500,'0–499'],[500,1400,'500–1399'],[1400,1800,'1400–1799'],[1800,1900,'1800–1899'],[1900,2000,'1900–1999'],[2000,Infinity,L('من 2000','2000 onwards')]];
+ const pool=timelineFilter(all,f);
+ const band=spans[f.band];
+ const preItems=band?pool.filter(([,n])=>n.active_start>=band[0]&&n.active_start<band[1]):pool;
  const allGroups = timelineGroups(preItems);
  const items = f.period ? preItems.filter(([,n])=>timeTopBucket(n.active_start).topKey===f.period) : preItems;
  const groups = f.period ? allGroups.filter(g=>g.topKey===f.period) : allGroups;
 
- const tc=t=>typeClass(t);
  const rowHTML=([k,n])=>{
-  const endLabel = n.active_end==='مستمر' ? 'مستمر' : (typeof n.active_end==='number' ? n.active_end : n.active_start);
-  const yearLabel = n.active_start===endLabel ? String(n.active_start) : (n.active_start+'–'+endLabel);
-  return '<div class="edge" style="border-inline-start:3px solid var(--type-'+tc(n.type)+')">'+
-   '<span class="chip link" data-go="'+k+'" style="font-weight:600">'+escHTML(n.title)+'</span>'+
-   '<span class="rel">'+escHTML(n.type)+(n.person_subtype?' · '+escHTML(n.person_subtype):'')+'</span>'+
-   (n.country?'<span style="color:var(--muted);font-size:12px">🌍 '+escHTML(n.country)+'</span>':'')+
-   '<span style="color:var(--muted);font-size:12px;margin-inline-start:auto">'+yearLabel+'</span>'+
-   '</div>';
+  const tc=typeClass(n.type);
+  return '<button class="timeEntry" type="button" data-go="'+escHTML(k)+'" style="--tone:var(--type-'+tc+');--tint:var(--type-'+tc+'-soft)">'+
+    '<span class="timeDate">'+dateSpan(n)+'</span>'+
+    '<span class="timeInfo"><bdi>'+escHTML(n.title)+'</bdi><span><em>'+escHTML(n.type)+'</em>'+
+    (n.person_subtype?'<bdi>'+escHTML(n.person_subtype)+'</bdi>':'')+
+    (n.country?'<bdi>'+escHTML(n.country)+'</bdi>':'')+'</span></span></button>';
  };
- const groupsHTML=groups.map(g=>
-  '<div class="node" style="margin-bottom:14px"><div style="font-weight:700;font-size:15px;margin-bottom:10px;color:var(--accent)">'+g.topLabel+'</div>'+
-  (g.isDecadeMode
-   ? g.subs.map((s,i)=>
-      (i>0?'<div style="border-top:1px dashed var(--line);margin:10px 0"></div>':'')+
-      '<div style="font-weight:600;font-size:12px;color:var(--muted);margin-bottom:6px">'+s.label+'</div>'+
-      s.items.map(rowHTML).join('')
-     ).join('')
-   : g.items.map(rowHTML).join('')
-  )+'</div>').join('');
+ const CAP=32, more=[];
+ const capRows=arr=>{
+  const rows=arr.slice(0,CAP).map(rowHTML).join('');
+  if(arr.length<=CAP)return rows;
+  const id=more.push(arr.slice(CAP))-1;
+  return rows+moreButton(arr.length-CAP,'timelineMore'+id,'data-more="'+id+'"');
+ };
+ const groupsHTML=()=>groups.map(g=>{
+  const count=g.items.length+g.subs.reduce((sum,d)=>sum+d.items.length,0);
+  return '<section class="timeGroup"><h2><bdi dir="ltr">'+g.topLabel+'</bdi><small>'+entryCount(count)+'</small></h2>'+
+   (g.isDecadeMode?g.subs.map(s=>'<h3><bdi dir="ltr">'+s.label+'</bdi></h3>'+capRows(s.items)).join(''):capRows(g.items))+'</section>';
+ }).join('');
 
+ const ribbon='<div class="timeRibbon" role="group" aria-label="'+L('بداية النشاط','Start of activity')+'">'+
+  spans.map(([a,b,label],i)=>{
+   const count=pool.reduce((c,[,n])=>c+(n.active_start>=a&&n.active_start<b),0);
+   return '<button type="button" data-band="'+i+'" aria-pressed="'+(f.band===i)+'"'+(count?'':' disabled')+'><bdi dir="auto">'+label+'</bdi><i></i><small>'+entryCount(count)+'</small></button>';
+  }).join('')+'</div>';
  const opt=(v,label,cur)=>'<option value="'+escHTML(v)+'"'+(v===cur?' selected':'')+'>'+escHTML(label)+'</option>';
  const selectField=(id,label,allLabel,list,cur)=>
   '<label style="display:inline-flex;align-items:center;gap:6px;font-size:13px">'+label+': '+
@@ -1802,11 +2339,26 @@ function renderGlobalTimeline(filters){
  const periodOptions='<option value="">كل الفترات</option>'+
    allGroups.map(g=>opt(g.topKey,g.topLabel,f.period)).join('');
 
- app.innerHTML='<div class="crumbs2"><a onclick="goAtlasHome()">الأطلس</a> ← <span class="cnow">الخط الزمني الشامل</span></div>'+
-  '<div class="node"><div class="nodetop"><h1>الخط الزمني الشامل</h1></div>'+
-  '<p class="lede">كل عناصر الأطلس (من أي نوع ومن أي مدرسة) اللي ليها فترة نشاط موثّقة (active_start/active_end)، مرتبة زمنياً. عناصر لسه محتاجة تحديد فترتها الزمنية ('+(totalNodes-all.length)+' من أصل '+totalNodes+') مش ظاهرة هنا لحد ما تُوثَّق.</p>'+
-  '<div class="meta" style="margin:10px 0;display:flex;flex-wrap:wrap;gap:10px">'+
-   '<span class="tag">العدد المعروض: <b>'+items.length+'</b></span>'+
+ const selectedTime=!!(band||f.period||f.era||f.yearFrom!==''||f.yearTo!=='');
+ const grouped=selectedTime&&!f.chart&&items.length>0;
+ const modes=[selectedTime?L('حسب النوع','By type'):L('الخط الزمني','Timeline'),L('مخطط الفترات','Duration chart')];
+ const keys=['school','personType','language','country','continent','era','period','yearFrom','yearTo','band'];
+ const on=keys.filter(k=>f[k]!==''&&f[k]!=null).length;
+ const sameSelection=timelineView&&keys.every(k=>timelineView.filters[k]===f[k]);
+ timelineView={filters:f,expanded:sameSelection?timelineView.expanded:new Map()};
+ const range=f.yearFrom!==''&&f.yearTo!==''?yearText(+f.yearFrom)+' – '+yearText(+f.yearTo):
+  f.yearFrom!==''?L('من ','From ')+yearText(+f.yearFrom):f.yearTo!==''?L('حتى ','To ')+yearText(+f.yearTo):'';
+ const activeDates=[f.period&&groups[0]?.topLabel,f.era&&eraLabel(f.era),range].filter(Boolean)
+  .map(label=>'<bdi dir="auto">'+escHTML(label)+'</bdi>').join(' · ');
+ const header='<div class="crumbs2"><a onclick="goAtlasHome()">الأطلس</a> ← <span class="cnow">الخط الزمني الشامل</span></div>'+
+  '<div class="chronicle"><header><h1>'+L('تصفّح عبر الزمن','Browse through time')+'</h1>'+
+   '<p>'+L('اختر فترة حسب بداية النشاط.','Choose a period by start date.')+' '+
+   L('لا تظهر العناصر غير المؤرخة','Undated entries are excluded')+' ('+(totalNodes-all.length)+' '+L('من','of')+' '+totalNodes+').</p></header>'+
+  ribbon+'<small class="timeHint">'+L('اسحب الشريط لعرض فترات أخرى','Swipe for more periods')+'</small></div><div class="timeControls">'+
+  '<div class="timeModes">'+modes.map((title,i)=>'<button type="button" data-chart="'+i+'" aria-pressed="'+(!!f.chart===!!i)+'">'+title+'</button>').join('')+'</div>'+
+  '<b role="status">'+entryCount(items.length)+'</b>'+
+  (on?'<button type="button" id="tlReset">'+L('إعادة ضبط','Reset filters')+'</button>':'')+
+  '<details class="tlfbox"'+(f.open?' open':'')+'><summary>'+L('تصفية','Filters')+'</summary><div class="tlfgrid">'+
    selectField('tlSchoolFilter','المدرسة','كل المدارس',schools,f.school)+
    selectField('tlPersonTypeFilter','نوع الشخص','كل الأنواع',personTypes,f.personType)+
    selectField('tlLanguageFilter','اللغة','كل اللغات',languages,f.language)+
@@ -1820,56 +2372,70 @@ function renderGlobalTimeline(filters){
     '<select id="tlPeriodFilter" style="padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+periodOptions+'</select>'+
    '</label>'+
    '<label style="display:inline-flex;align-items:center;gap:6px;font-size:13px">بحث بمدى سنوات: '+
-    '<input id="tlYearFrom" type="number" placeholder="من سنة" value="'+(f.yearFrom===''?'':f.yearFrom)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
+    '<input id="tlYearFrom" aria-label="من سنة" type="number" placeholder="من سنة" value="'+(f.yearFrom===''?'':f.yearFrom)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
     '<span style="color:var(--muted)">–</span>'+
-    '<input id="tlYearTo" type="number" placeholder="لحد سنة" value="'+(f.yearTo===''?'':f.yearTo)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
+    '<input id="tlYearTo" aria-label="لحد سنة" type="number" placeholder="لحد سنة" value="'+(f.yearTo===''?'':f.yearTo)+'" style="width:90px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit">'+
     '<button id="tlYearGo" class="chip link" type="button">تطبيق</button>'+
    '</label>'+
-  '</div></div>'+
-  (groups.length?groupsHTML:'<p class="lede">لا عناصر بهذا الفلتر بعد.</p>')+
-  '<div class="node" style="margin-top:14px"><div class="nodetop" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">'+
-   '<h2 style="font-size:17px;margin:0">المخطط الشامل (Grand Chart)</h2>'+
-   '<div style="display:inline-flex;align-items:center;gap:6px">'+
-    '<button id="tlZoomOut" class="chip link" type="button" title="تصغير">－</button>'+
-    '<span style="font-size:12px;color:var(--muted);min-width:42px;text-align:center">'+Math.round(f.zoom*100)+'٪</span>'+
-    '<button id="tlZoomIn" class="chip link" type="button" title="تكبير">＋</button>'+
-    '<button id="tlZoomReset" class="chip link" type="button" title="إعادة الضبط">↺</button>'+
-   '</div></div>'+
-  '<p class="lede" style="margin-bottom:12px">نفس '+items.length+' عنصر أعلاه، مرسومين كأشرطة على محور سنة واحد — بداية كل شريط ونهايته من active_start/active_end الفعلية. يتحدّث تلقائياً مع أي فلتر تغيّره فوق. لو المسافات بين تواريخ متباعدة زادت أوي، استخدم － للتصغير أو ＋ للتكبير.</p>'+
-  ganttChartSVG(items,f.zoom)+
-  '</div>'+
-  footer();
-
- const bind=(id,key)=>{ document.getElementById(id).onchange=ev=>{ f[key]=ev.target.value; renderGlobalTimeline(f); }; };
+  '</div></details></div>'+
+  (activeDates?'<div class="timeSelection">'+activeDates+'</div>':'');
+ if(grouped){
+  app.innerHTML=header+directoryFrame()+'<div class="node">'+directoryEnd();
+  mountGroupedResults(items,timelineView.expanded,{card:periodCard});
+  app.querySelector('.tlfbox').ontoggle=ev=>{
+   f.open=ev.currentTarget.open;
+   markInitial();
+  };
+ }else{
+  app.innerHTML=header+(!items.length?'<p class="lede" role="status">لا عناصر بهذا الفلتر بعد.</p>':
+   f.chart?'<div class="node" id="tlChart"></div>':'<div class="timeStream">'+groupsHTML()+'</div>')+footer();
+ }
+ function refresh(changes,focus){
+  const fromRibbon=changes.band!=null;
+  const fromDates=!!(changes.era||changes.period||changes.yearFrom||changes.yearTo);
+  const choosingTime=fromRibbon||fromDates;
+  renderGlobalTimeline({...f,open:!choosingTime&&app.querySelector('.tlfbox').open,...changes});
+  if(fromDates)focus='.tlfbox summary';
+  if(focus)app.querySelector(focus)?.focus({preventScroll:true});
+  if(choosingTime){
+   // Keep the selected control visible together with the first results on short screens.
+   app.querySelector(fromRibbon?'.timeRibbon':'.timeControls').scrollIntoView({block:'start',behavior:'instant'});
+   markInitial();
+  }
+ }
+ app.querySelectorAll('[data-chart]').forEach(b=>b.onclick=()=>refresh({chart:+b.dataset.chart},'[data-chart="'+b.dataset.chart+'"]'));
+ app.querySelectorAll('[data-band]').forEach(b=>b.onclick=()=>refresh({period:'',band:f.band===+b.dataset.band?null:+b.dataset.band},'[data-band="'+b.dataset.band+'"]'));
+ const strip=app.querySelector('.timeRibbon'),selected=strip.querySelector('[aria-pressed=true]');
+ if(selected){
+  const center=()=>{const a=selected.getBoundingClientRect(),b=strip.getBoundingClientRect();
+   strip.scrollLeft+=a.left+a.width/2-b.left-b.width/2;
+  };
+  center();new ResizeObserver(center).observe(strip);
+ }
+ const reset=document.getElementById('tlReset');
+ if(reset)reset.onclick=()=>renderGlobalTimeline({chart:f.chart});
+ const bind=(id,key)=>{document.getElementById(id).onchange=ev=>refresh({[key]:ev.target.value,...(key==='period'?{}:{period:''})},'#'+id);};
  bind('tlSchoolFilter','school'); bind('tlPersonTypeFilter','personType'); bind('tlLanguageFilter','language');
  bind('tlCountryFilter','country'); bind('tlContinentFilter','continent'); bind('tlPeriodFilter','period'); bind('tlEraFilter','era');
- const ZOOM_MIN=0.25, ZOOM_MAX=8, ZOOM_STEP=1.4;
- /* أزرار الزووم بترجّع نفس مكان المخطط بعد إعادة الرسم بدل ما ترجعك لأول الصفحة — لازم نمنع
-    الـ scrollTo(top) الافتراضي بتاع renderGlobalTimeline (آخر سطر فيها) وإلا animation الصعود
-    للأعلى بيكمّل ويلغي تصحيحنا لأنه بياخد وقت أطول من setTimeout(0) */
- const rezoom=()=>{ f.__skipScroll=true; renderGlobalTimeline(f);
-  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.includes('Grand Chart'));
-  /* block:'center' مش 'start' — 'start' كان بيحط العنوان وزراير الزووم تحت الشريط العلوي الثابت
-     تماماً (مستخبيين)، فتضطر تعمل scroll يدوي كل مرة بعد كل ضغطة عشان توصلهم تاني */
-  if(h) h.scrollIntoView({block:'center'});
- };
- document.getElementById('tlZoomIn').onclick=()=>{ f.zoom=Math.min(ZOOM_MAX,f.zoom*ZOOM_STEP); rezoom(); };
- document.getElementById('tlZoomOut').onclick=()=>{ f.zoom=Math.max(ZOOM_MIN,f.zoom/ZOOM_STEP); rezoom(); };
- document.getElementById('tlZoomReset').onclick=()=>{ f.zoom=1; rezoom(); };
- const applyYearRange=()=>{
-  const fromV=document.getElementById('tlYearFrom').value, toV=document.getElementById('tlYearTo').value;
-  f.yearFrom = fromV===''?'':parseInt(fromV,10); f.yearTo = toV===''?'':parseInt(toV,10);
-  renderGlobalTimeline(f);
- };
- document.getElementById('tlYearGo').onclick=applyYearRange;
- ['tlYearFrom','tlYearTo'].forEach(id=>{
-  document.getElementById(id).onkeydown=ev=>{ if(ev.key==='Enter'){ ev.preventDefault(); applyYearRange(); } };
+ const from=document.getElementById('tlYearFrom'),to=document.getElementById('tlYearTo');
+ function applyYears(){
+  to.setCustomValidity(from.value&&to.value&&from.valueAsNumber>to.valueAsNumber?L('اختر سنة نهاية تلي البداية','End year must not precede start year'):'');
+  if(from.reportValidity()&&to.reportValidity())refresh({yearFrom:from.value,yearTo:to.value,period:''},'#tlYearGo');
+ }
+ document.getElementById('tlYearGo').onclick=applyYears;
+ for(const el of [from,to])el.onkeydown=e=>{if(e.key==='Enter')applyYears();};
+ if(f.chart&&items.length)mountChart(document.getElementById('tlChart'),items);
+ app.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
+  const rest=more[+b.dataset.more],rows=rest.splice(0,64);
+  b.insertAdjacentHTML('beforebegin',rows.map(rowHTML).join(''));
+  let first=b;for(const row of rows)first=first.previousElementSibling;
+  first.focus({preventScroll:true});
+  if(rest.length)b.querySelector('span').innerHTML=remainingCount(rest.length);else b.remove();
  });
- if(!f.__skipScroll) window.scrollTo({top:0,behavior:'smooth'});
- f.__skipScroll=false; /* علامة لمرة واحدة بس — أي إعادة رسم تانية بعدها (مش عن طريق أزرار الزووم) ترجع تعمل scroll لفوق زي العادة */
+ if(!filters)window.scrollTo({top:0,behavior:'instant'});
 }
 window.renderGlobalTimeline=renderGlobalTimeline;
-function goGlobalTimeline(){ location.hash='#timeline'; route(); }
+function goGlobalTimeline(){ timelineView=null; location.hash='#timeline'; route(); }
 window.goGlobalTimeline=goGlobalTimeline;
 
 /* ===== فهرس حسب النوع (مثلاً: كل المفكرين) ===== */
@@ -1878,26 +2444,369 @@ const TYPE_INDEX_TITLE={'مفكر':'كل المفكرين','مفهوم':'كل ا
  'تقنية/تدخل علاجي':'كل التقنيات والتدخلات العلاجية','دراسة وبحث':'كل الدراسات والأبحاث','حدث تاريخي':'كل الأحداث التاريخية',
  'مصطلح لغوي متنازع عليه':'كل المصطلحات اللغوية المتنازع عليها','نقد خارجي موثَّق':'كل النقد الخارجي الموثَّق','خبرة معيشة':'كل الخبرات المعيشة',
  'استعارة/مجاز مؤسِّس':'كل الاستعارات والمجازات المؤسِّسة','بديهية/مبدأ تأسيسي':'كل البديهيات والمبادئ التأسيسية','سؤال مولِّد':'كل الأسئلة المولِّدة',
- 'حوار مع مدرسة مجاورة':'كل الحوارات مع مدارس مجاورة','متلازمة':'كل المتلازمات'};
+ 'حوار مع مدرسة مجاورة':'كل الحوارات مع مدارس مجاورة','متلازمة':'كل المتلازمات',
+ 'مدرسة':'كل المدارس','مؤسسة':'كل المؤسسات','فرع':'كل الفروع','إجراء':'كل الإجراءات','عمل':'كل الأعمال الأخرى'};
+/* Alphabetical groups expand independently so all initials remain reachable. */
+function entryCount(n){
+ const k='<bdi>'+n.toLocaleString('en-US')+'</bdi>';
+ if(!IS_EN&&n===1)return 'عنصر واحد';
+ if(!IS_EN&&n===2)return 'عنصران';
+ return k+(IS_EN?(n===1?' entry':' entries'):(n%100>=3&&n%100<=10?' عناصر':n%100>=11?' عنصرًا':' عنصر'));
+}
+function remainingCount(n){return IS_EN?entryCount(n)+' left':'المتبقي '+n.toLocaleString('en-US');}
+function moreButton(rest,id,attrs=''){
+ return '<button class="indexMore" type="button" id="'+id+'" '+attrs+'><strong>'+(IS_EN?'Show more':'اعرض المزيد')+'</strong><span>'+remainingCount(rest)+'</span><i aria-hidden="true"></i></button>';
+}
+function directoryInitial(title){
+ const c=norm(title.normalize('NFKD')).replace(/^\P{L}+/u,'').charAt(0).toUpperCase();
+ return ({'پ':'ب','چ':'ج','ڤ':'ف','گ':'ك'})[c]||c;
+}
+const facetDirectories={
+ country:{hash:'#countries',title:'كل البلدان',search:IS_EN?'Search countries':'ابحث عن بلد'},
+ language:{hash:'#languages',title:'كل اللغات',search:IS_EN?'Search languages':'ابحث عن لغة'}
+};
+function directoryFrame(prefix=''){
+ return '<div class="directory"><nav class="letterRail" id="'+prefix+'letterRail" aria-label="'+(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+'" hidden></nav>'+
+  '<div class="directoryMain">';
+}
+function directoryStart(title,parent,summary){
+ return directoryFrame()+'<div class="crumbs2"><a href="#'+ATLAS_HOME+'">الأطلس</a> ← '+
+  (parent?'<a href="'+parent.hash+'">'+parent.title+'</a> ← ':'')+
+  '<span class="cnow">'+escHTML(title)+'</span></div>'+
+  '<div class="node"><div class="nodetop"><h1 tabindex="-1">'+escHTML(title)+'</h1>'+
+   (summary?'<span class="facetSummary">'+summary+'</span>':'')+'</div>';
+}
+function directoryEnd(){
+ return '<div class="chips" id="tiList" style="margin-top:14px"></div></div></div></div>'+footer();
+}
+// Keep the drawer and the full directory on exactly the same set of facet values.
+function facetValues(field){
+ const counts=new Map();
+ for(const n of Object.values(DATA.nodes)){
+  if(!n[field])continue;
+  for(const v of new Set(facetParts(n[field],field)))counts.set(v,(counts.get(v)||0)+1);
+ }
+ return Array.from(counts,([title,count])=>({title,count}));
+}
+function facetCard(field,{title,count}){
+ return '<button type="button" class="typecard facetCard" data-facet-field="'+field+'" data-facet-value="'+escHTML(title)+'">'+
+  '<bdi class="typetitle">'+escHTML(title)+'</bdi><span class="typecount">'+entryCount(count)+'</span></button>';
+}
+function facetCount(n){
+ const count='<bdi>'+n.toLocaleString('en-US')+'</bdi>';
+ if(IS_EN)return count+(n===1?' result':' results');
+ if(n===1)return 'نتيجة واحدة';
+ if(n===2)return 'نتيجتان';
+ return count+(n%100>=3&&n%100<=10?' نتائج':' نتيجة');
+}
+// The directory remembers a visit only while this reader is open.
+let previousFacetList=null;
+function renderFacetDirectory(field){
+ const {title,search}=facetDirectories[field];
+ const rows=facetValues(field), state=previousFacetList?.field===field?previousFacetList:{field,query:'',shown:{}};
+ app.innerHTML=directoryStart(title)+
+  '<div class="facetSearch"><input type="search" id="tiQ" aria-label="'+search+'" placeholder="'+search+'…">'+
+  '<button type="button" id="tiClear" hidden>'+(IS_EN?'Clear':'مسح البحث')+'</button>'+
+  '<span id="tiCount" role="status"></span></div>'+directoryEnd();
+ const host=document.getElementById('tiList'),input=document.getElementById('tiQ');
+ const clear=document.getElementById('tiClear'),count=document.getElementById('tiCount');
+ input.value=state.query;
+ function draw(){
+  const q=norm(input.value);
+  const list=q?rows.filter(row=>norm(row.title).includes(q)):rows;
+  count.innerHTML=facetCount(list.length);
+  clear.hidden=!input.value;
+  alphabeticalDirectory(host,list,{title:row=>row.title,card:row=>facetCard(field,row),
+   count:facetCount,shown:state.shown,facets:true});
+ }
+ input.oninput=()=>{state.query=input.value;state.shown={};draw();};
+ clear.onclick=()=>{input.value='';input.oninput();input.focus();};
+ host.addEventListener('click',e=>{if(e.target.closest('[data-facet-value]'))previousFacetList=state;});
+ draw();
+ window.scrollTo({top:0,behavior:'instant'});
+ app.querySelector('h1').focus({preventScroll:true});
+}
+function directoryCard([id,n]){
+ const parts=!IS_EN&&n.title.match(/^(.+?)\s*\(([A-Za-zÀ-ž][^()]*)\)$/);
+ return '<button class="chip link person" type="button" data-go="'+escHTML(id)+'"><bdi>'+escHTML(parts?parts[1]:n.title)+'</bdi>'+
+  (parts?'<small lang="en" dir="ltr">'+escHTML(parts[2])+'</small>':'')+'</button>';
+}
+function directoryKey(title,keepArticle){
+ // Strip only literal alif-lam, before normalising hamza. Names such as ألمانيا keep their initial.
+ if(IS_EN||keepArticle)return title;
+ return title.normalize('NFKC').replace(/[ً-ْٰـ]/g,'').replace(/^[^\p{L}]*ال(?=\p{L})/u,'');
+}
+function alphabeticalDirectory(host,list,options){
+ const rail=document.getElementById('letterRail');
+ if(!list.length){
+  rail.hidden=true;
+  rail.onclick=host.onclick=null;
+  host.innerHTML='<p class="lede">'+(IS_EN?'Nothing matches this choice.':'لا عنصر يطابق هذا الاختيار.')+'</p>';
+  return;
+ }
+ rail.innerHTML=renderLetterGroups(host,list,options);
+ rail.hidden=false;
+ rail.onclick=jumpToInitial;
+ markInitial();
+}
+function directoryLetters(list,title,keepArticle){
+ const letters=[...(IS_EN?'ABCDEFGHIJKLMNOPQRSTUVWXYZ':'ابتثجحخدذرزسشصضطظعغفقكلمنهوي')];
+ const groups=new Map(letters.map(c=>[c,[]]));
+ const coll=new Intl.Collator(IS_EN?'en':'ar');
+ const keyed=list.map(item=>({item,key:directoryKey(title(item),keepArticle)}));
+ keyed.sort((a,b)=>coll.compare(a.key,b.key));
+ for(const {item,key} of keyed){
+  const c=directoryInitial(key);
+  if(!groups.has(c)&&!groups.has('#'))groups.set('#',[]);
+  groups.get(groups.has(c)?c:'#').push(item);
+ }
+ return groups;
+}
+function renderLetterGroups(host,list,{title,card,count=entryCount,shown={},facets=false,keepArticle=false},prefix=''){
+ const heading=prefix?'h3':'h2';
+ const groups=directoryLetters(list,title,keepArticle);
+ const L=(a,e)=>IS_EN?e:a;
+ const label=c=>c==='#'?L('أسماء أخرى','Other names'):IS_EN?c:'حرف '+({ا:'الألف',ب:'الباء',ت:'التاء',ث:'الثاء',ج:'الجيم',ح:'الحاء',خ:'الخاء',د:'الدال',ذ:'الذال',ر:'الراء',ز:'الزاي',س:'السين',ش:'الشين',ص:'الصاد',ض:'الضاد',ط:'الطاء',ظ:'الظاء',ع:'العين',غ:'الغين',ف:'الفاء',ق:'القاف',ك:'الكاف',ل:'اللام',م:'الميم',ن:'النون',ه:'الهاء',و:'الواو',ي:'الياء'})[c];
+ const batch=36, sections=[];
+ const buttons=Array.from(groups,([c,rows],i)=>{
+  const id=prefix+'initial-'+i, limit=shown[c]||batch;
+  if(rows.length)sections.push('<section class="letterGroup" id="'+id+'" aria-labelledby="'+id+'-heading">'+
+   '<'+heading+' tabindex="-1" id="'+id+'-heading"><b aria-hidden="true">'+c+'</b>'+label(c)+'<small>'+count(rows.length)+'</small></'+heading+'>'+
+   '<div class="'+(facets?'facetGrid':'people')+'">'+rows.slice(0,limit).map(card).join('')+'</div>'+
+   (rows.length>limit?moreButton(rows.length-limit,prefix+'more-'+i,'data-letter="'+c+'" aria-describedby="'+id+'-heading"'):'')+'</section>');
+  return '<button type="button" data-target="'+id+'" aria-label="'+label(c)+'" '+(rows.length?'':'disabled')+'>'+c+'</button>';
+ }).join('');
+ host.innerHTML=sections.join('');
+ host.onclick=e=>{
+  const b=e.target.closest('[data-letter]');if(!b)return;
+  const grid=b.previousElementSibling, rows=groups.get(b.dataset.letter),first=grid.childElementCount;
+  grid.insertAdjacentHTML('beforeend',rows.slice(first,first+batch*2).map(card).join(''));
+  shown[b.dataset.letter]=grid.childElementCount;
+  const left=rows.length-grid.childElementCount;
+  if(left)b.querySelector('span').innerHTML=remainingCount(left);else b.remove();
+  grid.children[first].focus({preventScroll:true});
+  grid.children[first].scrollIntoView({block:'nearest'});
+ };
+ return buttons;
+}
+function jumpToInitial(e){
+  const key=e.target.closest('button');if(!key||key.disabled)return;
+  const h=document.getElementById(key.dataset.target+'-heading');
+  h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:'instant'});
+  markInitial();
+}
+function markInitial(){
+ for(const rail of app.querySelectorAll('.letterRail:not([hidden])'))markRail(rail);
+}
+function markRail(rail){
+ const directory=rail.closest('.directory');
+ const header=document.querySelector('.topbar').offsetHeight;
+ if(!rail.closest('.inlineDirectory')){
+  const offset=Math.ceil(Math.max(rail.getBoundingClientRect().top,header+10));
+  if(rail.dataset.offset!==String(offset)){
+   rail.dataset.offset=offset;
+   rail.style.setProperty('--railTop',Math.max(0,offset)+'px');
+  }
+ }
+ let top=header+12;
+ if(rail.syncType){
+  const bar=directory.querySelector('.typeJumps'),height=bar?.offsetHeight||0;
+  const host=directory.querySelector('.facetSections');
+  if(host.style.getPropertyValue('--typeBar')!==height+'px')host.style.setProperty('--typeBar',height+'px');
+  top+=height;
+  // At the bottom of an article a short final group cannot reach the sticky bar.
+  // Use the heading picked by the reader while the scroll position is clamped.
+  const focus=document.activeElement;
+  if(host.contains(focus)&&focus.matches('h2,h3')&&window.scrollY+innerHeight>=document.documentElement.scrollHeight-1){
+   top=Math.max(top,focus.getBoundingClientRect().top);
+  }
+  rail.syncType(top);
+ }
+ let active=rail.querySelector('button:enabled');
+ for(const key of rail.children){
+  if(key.disabled)continue;
+  if(document.getElementById(key.dataset.target).getBoundingClientRect().top>top+12)break;
+  active=key;
+ }
+ const old=rail.querySelector('[aria-current]');
+ if(active&&old!==active){
+  old?.removeAttribute('aria-current');active.setAttribute('aria-current','location');
+  const bottom=active.offsetTop+active.offsetHeight;
+  if(active.offsetTop<rail.scrollTop||bottom>rail.scrollTop+rail.clientHeight)
+   rail.scrollTop=active.offsetTop-rail.clientHeight/2;
+ }
+}
+window.addEventListener('resize',markInitial);
+new ResizeObserver(([entry])=>{
+ document.documentElement.style.setProperty('--readerTop',Math.ceil(entry.target.getBoundingClientRect().height)+10+'px');
+ markInitial();
+}).observe(document.querySelector('.topbar'));
+window.addEventListener('scroll',markInitial,{passive:true});
+
 function renderTypeIndex(type){
  const items=Object.entries(DATA.nodes).filter(([,n])=>n.type===type);
  const title=TYPE_INDEX_TITLE[type]||('كل عناصر: '+type);
- const tc=typeClass(type);
- app.innerHTML='<div class="crumbs2">'+
-   '<a onclick="goAtlasHome()">الأطلس</a> ← '+
-   '<span class="cnow">'+title+'</span></div>'+
-  '<div class="node"><div class="nodetop"><h1>'+title+'</h1></div>'+
-  '<div class="meta"><span class="tag">النوع: <b>'+type+'</b></span><span class="tag">العدد: <b>'+items.length+'</b></span></div>'+
-  '<div class="chips" style="margin-top:14px">'+
-  items.map(([id,n])=>'<span class="chip link" style="border-inline-start:3px solid var(--type-'+tc+')" data-go="'+id+'">'+n.title+'</span>').join('')+
-  '</div>'+
-  (items.length?'':'<p class="lede">لا عناصر من هذا النوع بعد.</p>')+
-  '</div>'+footer();
+ const tc=typeClass(type), L=(a,e)=>IS_EN?e:a, deg=inDegree();
+ const cent=n=>{ const y=typeof n.active_start==='number'?n.active_start:parseInt(n.active_start,10); return isNaN(y)?'':String(Math.floor(y/100)); };
+ const centLabel=c=>{ const k=+c; return k<0?L('القرن '+(-k)+' ق.م',(-k*100)+'s BCE'):L('القرن '+(k+1),(k*100)+'s'); };
+ const cc={}, cs={};
+ items.forEach(([,n])=>{ if(n.country) facetParts(n.country,'country').forEach(c=>cc[c]=(cc[c]||0)+1); const c=cent(n); cs[c]=(cs[c]||0)+1; });
+ const opt=(v,l)=>'<option value="'+escHTML(v)+'">'+escHTML(l)+'</option>';
+ const sel=(id,label,html)=>'<label class="tifl">'+label+' <select id="'+id+'">'+html+'</select></label>';
+ const f={q:'',country:'',cent:'',sort:'az',shown:300};
+ app.innerHTML=directoryStart(title)+
+  '<div class="meta"><span class="tag">النوع: <b>'+escHTML(type)+'</b></span><span class="tag">العدد: <b id="tiCount" dir="ltr" role="status">'+items.length+'</b></span></div>'+
+  (items.length>30?'<div class="tifilters"><input id="tiQ" type="search" placeholder="'+L('صفِّ هذه القائمة…','Filter this list…')+'" aria-label="'+L('صفِّ هذه القائمة','Filter this list')+'">'+
+   (Object.keys(cc).length?sel('tiCountry',L('البلد','Country'),opt('',L('كل البلدان','All countries'))+Object.entries(cc).sort((a,b)=>b[1]-a[1]).map(([c,k])=>opt(c,c+' ('+k+')')).join('')):'')+
+   (Object.keys(cs).some(Boolean)?sel('tiCent',L('الفترة','Period'),opt('',L('كل الفترات','All periods'))+Object.keys(cs).filter(Boolean).sort((a,b)=>a-b).map(c=>opt(c,centLabel(c)+' ('+cs[c]+')')).join('')+(cs['']?opt('none',L('بلا تاريخ','Undated')+' ('+cs['']+')'):'')):'')+
+   sel('tiSort',L('الترتيب','Sort'),opt('az',L('أبجدياً','A–Z'))+opt('links',L('الأكثر ارتباطاً','Most linked')))+
+   '<button type="button" class="tbtn" id="tiClear" hidden>'+L('إعادة ضبط','Reset filters')+'</button></div>':'')+
+  directoryEnd();
+ const reset=document.getElementById('tiClear');
+ if(reset)reset.onclick=()=>{
+  Object.assign(f,{q:'',country:'',cent:'',sort:'az',shown:300});
+  app.querySelectorAll('.tifilters select').forEach(el=>el.selectedIndex=0);
+  const q=document.getElementById('tiQ');q.value='';q.focus();draw();
+ };
+ const draw=()=>{ const qn=norm(f.q);
+  if(reset)reset.hidden=!(f.q||f.country||f.cent||f.sort!=='az');
+  const list=items.filter(([,n])=>(!f.country||(n.country&&facetParts(n.country,'country').includes(f.country)))&&(!f.cent||(f.cent==='none'?cent(n)==='':cent(n)===f.cent))&&(!qn||norm(n.title+' '+(n.en||'')).indexOf(qn)>=0));
+  const host=document.getElementById('tiList');
+  document.getElementById('tiCount').textContent=list.length===items.length?items.length:list.length+' / '+items.length;
+  if(f.sort==='az'){
+   alphabeticalDirectory(host,list,{title:row=>row[1].title,card:directoryCard,keepArticle:type==='مفكر'});
+   return;
+  }
+  document.getElementById('letterRail').hidden=true;
+  host.onclick=null;
+  list.sort((a,b)=>(deg.get(b[0])||0)-(deg.get(a[0])||0));
+  host.innerHTML=list.slice(0,f.shown).map(([id,n])=>'<span class="chip link" style="border-inline-start:3px solid var(--type-'+tc+')" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</span>').join('')+
+   (list.length>f.shown?moreButton(list.length-f.shown,'tiMore'):'')+
+   (list.length||!items.length?'':'<p class="lede">'+L('لا عنصر يطابق هذا الاختيار.','Nothing matches this choice.')+'</p>');
+  a11yPass(host);
+  const m=document.getElementById('tiMore'); if(m) m.onclick=()=>{ const first=f.shown; f.shown+=600; draw(); document.querySelectorAll('#tiList [data-go]')[first]?.focus(); };
+ };
+ const on=(id,ev,key)=>{ const el=document.getElementById(id); if(el) el.addEventListener(ev,()=>{ f[key]=el.value; f.shown=300; draw(); }); };
+ on('tiQ','input','q'); on('tiCountry','change','country'); on('tiCent','change','cent'); on('tiSort','change','sort');
+ draw();
  window.scrollTo({top:0,behavior:'smooth'});
 }
 window.renderTypeIndex=renderTypeIndex;
 
+/* «ما ينقص»: كان الزرّ يلوّن الخانات الفارغة في صفحة المدرسة الوجودية وحدها، بينما 11,834 مدخلاً تسجّل 36,744 فجوة.
+   هذه الصفحة تعدّها كلَّها من البيانات المنشورة، حسب النوع، وتفتح قائمةَ كلِّ خانة. */
+function renderGapsIndex(){
+ const L=(a,e)=>IS_EN?e:a, rows={}, tot={n:0,g:0,gs:0,ns:0,nl:0,nt:0};
+ Object.entries(DATA.nodes).forEach(([k,n])=>{ const r=rows[n.type]=rows[n.type]||{t:n.type,n:0,g:0,gs:0,ns:0,nl:0,nt:0}; const g=(n.gaps||[]).length;
+  [r,tot].forEach(x=>{ x.n++; if(g){x.g++;x.gs+=g;} if(sourceState(n)==='none') x.ns++; if(!(n.related||[]).length) x.nl++; if(n.title_missing) x.nt++; }); });
+ const test={g:n=>(n.gaps||[]).length>0, ns:n=>sourceState(n)==='none', nl:n=>!(n.related||[]).length, nt:n=>!!n.title_missing};
+ const cell=(t,kind,v,of)=>v?'<button class="chip link" type="button" data-gk="'+kind+'" data-gt="'+escHTML(t)+'">'+v+' <span class="lat">('+(100*v/of<1?'<1':Math.round(100*v/of))+'%)</span></button>':'<span class="lat">0</span>';
+ const head=[L('النوع','Type'),L('العناصر','Entries'),L('تسجّل فجوات','Record gaps'),L('بلا قسم مصادر','No sources section'),L('بلا روابط','No related links')];
+ app.innerHTML='<div class="crumbs2"><a onclick="goAtlasHome()">'+L('الأطلس','Atlas')+'</a> ← <span class="cnow">'+L('ما ينقص','What is missing')+'</span></div>'+
+  '<div class="node" id="gapsIndex"><div class="nodetop"><h1>'+L('ما ينقص الأطلس','What the atlas is missing')+'</h1></div>'+
+  '<p class="lede">'+L('لصاحب الأطلس ولمن يراجعه: الفجواتُ التي تسجّلها العناصر عن نفسها، وما ليس له قسمُ مصادر، وما لا يرتبط بغيره. تُعدّ من البيانات المنشورة عند فتح الصفحة.','For the owner and reviewers: gaps the entries record about themselves, entries with no sources section, and entries linked to nothing. Counted from the published data when this page opens.')+'</p>'+
+  '<div class="meta"><span class="tag">'+L('عناصر تسجّل فجوات','Entries recording gaps')+': <b>'+tot.g+'</b> / '+tot.n+'</span><span class="tag">'+L('الفجوات المسجّلة','Gaps recorded')+': <b>'+tot.gs+'</b></span>'+
+  '<span class="tag">'+L('بلا قسم مصادر','No sources section')+': <b>'+tot.ns+'</b></span><span class="tag">'+L('بلا روابط','No related links')+': <b>'+tot.nl+'</b></span>'+
+  (tot.nt?'<span class="tag">'+cell('*','nt',tot.nt,tot.n)+' '+L('بلا عنوان عربي','no Arabic title')+'</span>':'')+'</div>'+
+  '<div class="gaptable" style="overflow-x:auto;margin-top:14px"><table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+
+  Object.values(rows).sort((a,b)=>b.n-a.n).map(r=>'<tr><td>'+escHTML(r.t)+'</td><td>'+r.n+'</td><td>'+cell(r.t,'g',r.g,r.n)+'</td><td>'+cell(r.t,'ns',r.ns,r.n)+'</td><td>'+cell(r.t,'nl',r.nl,r.n)+'</td></tr>').join('')+
+  '</tbody></table></div><div id="gapList" style="margin-top:16px"></div></div>'+footer();
+ app.querySelectorAll('[data-gk]').forEach(b=>b.onclick=()=>{ const kind=b.dataset.gk, t=b.dataset.gt;
+  const list=Object.entries(DATA.nodes).filter(([,n])=>(t==='*'||n.type===t)&&test[kind](n)).sort((a,b)=>(b[1].gaps||[]).length-(a[1].gaps||[]).length);
+  const box=document.getElementById('gapList');
+  const KL={g:head[2],ns:head[3],nl:head[4],nt:L('بلا عنوان عربي','No Arabic title')};
+  box.innerHTML='<h2 style="font-size:16px">'+(t==='*'?'':escHTML(t)+' · ')+KL[kind]+' — '+list.length+'</h2>'+
+   smallIndex(list,([k,n])=>'<div class="edge"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span>'+(kind==='g'?'<span class="lat">'+(n.gaps||[]).length+' · '+escHTML(String(n.gaps[0]||'').slice(0,110))+'</span>':'')+'</div>');
+  box.scrollIntoView({behavior:'smooth',block:'start'}); });
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+window.renderGapsIndex=renderGapsIndex;
+/* #saved:أ,ب,ج — قائمة محفوظات تأتي من رابط. تُضاف إلى محفوظات هذه الجلسة؛ لا يُخزَّن شيء على الجهاز. */
+// Each letter appears once. Prefer its group in the type currently being read.
+let smallIndexSerial=0;
+function smallIndex(items,card){
+ if(!items.length)return '<span class="lat">—</span>';
+ const uid='small-'+(++smallIndexSerial),groups=facetGroups(items),targets=new Map();
+ let body='';
+ groups.forEach(([type,rows],i)=>{
+  const letters=directoryLetters(rows,r=>r[1].title,type===(IS_EN?'Thinker':'مفكر'));
+  let content='';
+  for(const [letter,list] of letters){
+   if(!list.length)continue;
+   const id=uid+'-'+i+'-'+letter.codePointAt(0);
+   if(!targets.has(letter))targets.set(letter,id);
+   content+='<section id="'+id+'" class="smallLetter" data-small-letter="'+escHTML(letter)+'"><h4 tabindex="-1">'+escHTML(letter)+' <small>'+entryCount(list.length)+'</small></h4><div class="smallCards">'+list.map(card).join('')+'</div></section>';
+  }
+  body+='<section class="smallType"><h3>'+escHTML(facetTypeName(type))+' <small>'+entryCount(rows.length)+'</small></h3>'+content+'</section>';
+ });
+ const alphabet=[...(IS_EN?'ABCDEFGHIJKLMNOPQRSTUVWXYZ':'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'),'#'];
+ const nav=alphabet.filter(letter=>targets.has(letter)).map(letter=>
+  '<button type="button" data-small-target="'+targets.get(letter)+'" data-small-letter="'+escHTML(letter)+'" aria-label="'+escHTML((IS_EN?'Go to letter ':'انتقل إلى حرف ')+letter)+'" title="'+escHTML((IS_EN?'Go to letter ':'انتقل إلى حرف ')+letter)+'">'+escHTML(letter)+'</button>').join('');
+ return '<div class="smallIndex"><nav class="smallRail" aria-label="'+(IS_EN?'Alphabetical index':'الفهرس الأبجدي')+'">'+nav+'</nav><div class="smallMain">'+body+'</div></div>';
+}
+document.addEventListener('click',e=>{
+ const button=e.target.closest('.smallRail [data-small-target]');if(!button)return;
+ const index=button.closest('.smallIndex'),types=[...index.querySelectorAll('.smallType')];
+ const top=button.closest('.smallRail').getBoundingClientRect().top+12;
+ let current=types[0];
+ for(const type of types)if(type.getBoundingClientRect().top<=top)current=type;
+ const preferred=[...current.querySelectorAll('.smallLetter')].find(group=>group.dataset.smallLetter===button.dataset.smallLetter);
+ const group=preferred||document.getElementById(button.dataset.smallTarget);
+ const h=group?.querySelector('h4');
+ if(h){h.focus({preventScroll:true});h.scrollIntoView({block:'start',behavior:'instant'});}
+});
+
+function renderSavedLink(raw){
+ const L=(a,e)=>IS_EN?e:a, ids=raw.split(',').map(safeDecode).filter(Boolean), ok=ids.filter(k=>DATA.nodes[k]), miss=ids.length-ok.length;
+ ok.forEach(k=>{ if(ST.pins.indexOf(k)<0) ST.pins.push(k); });
+ app.innerHTML='<div class="crumbs2"><a onclick="goAtlasHome()">'+L('الأطلس','Atlas')+'</a> ← <span class="cnow">'+L('محفوظات من رابط','Saved list from a link')+'</span></div>'+
+  '<div class="node"><div class="nodetop"><h1>'+L('محفوظاتك','Your saved entries')+' ('+ok.length+')</h1></div>'+
+  '<p class="lede">'+L('هذه القائمة محمولةٌ في الرابط نفسه، وأُضيفت إلى «رحلتي» لهذه الجلسة. أضِف الرابط إلى المفضّلة لتعود إليها.','This list is carried in the link itself and was added to My journey for this session. Bookmark the link to come back to it.')+'</p>'+
+  (miss?'<p class="lat">'+L('عناصر في الرابط لم تعد في هذه النسخة: ','Entries in the link not in this edition: ')+miss+'</p>':'')+
+  smallIndex(ok.map(k=>[k,DATA.nodes[k]]),([k,n])=>'<div class="minerow"><span class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</span><span class="mk">'+escHTML(n.type)+'</span></div>')+'</div>'+footer();
+ window.scrollTo({top:0});
+}
+
+/* «قارن»: أيُّ مدخلَين جنباً إلى جنب — المعطيات المسجّلة لكلٍّ منهما، والروابط المشتركة وما ينفرد به كلٌّ منهما،
+   وعناوين أقسامهما. لا يُكتب هنا حكمٌ على الفرق؛ تُعرض البيانات فقط. الرابط #compare:أ|ب قابلٌ للمشاركة. */
+function compareDrawer(a){
+ const L=(x,e)=>IS_EN?e:x, n=DATA.nodes[a];
+ drawerOpen('<input id="cmpQ" type="search" class="cmpq" placeholder="'+L('اكتب اسم العنصر الثاني…','Type the second entry…')+'" aria-label="'+L('العنصر الثاني','Second entry')+'" style="width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit"><div id="cmpRes" style="margin-top:10px"></div>',
+  '', L('قارن بـ…','Compare with…'), n?n.title:'');
+ const q=document.getElementById('cmpQ'), box=document.getElementById('cmpRes');
+ const show=()=>{ const res=q.value.trim()?searchIdx(q.value).filter(it=>it.kind==='node'&&it.k!==a).slice(0,12):[];
+  box.innerHTML=res.length?smallIndex(res.map(it=>[it.k,{...DATA.nodes[it.k],title:it.t,grp:it.grp}]),([k,n])=>'<button class="chip link" type="button" data-cmp="'+escHTML(k)+'">'+escHTML(n.title)+' <span class="lat">· '+escHTML(n.grp)+'</span></button>'):(q.value.trim()?'<p class="lat">'+L('لا نتيجة.','No result.')+'</p>':'');
+  box.querySelectorAll('[data-cmp]').forEach(bn=>bn.onclick=()=>{ drawerClose(); location.hash='#compare:'+encodeURIComponent(a)+'|'+encodeURIComponent(bn.dataset.cmp); route(); }); };
+ q.addEventListener('input',show); setTimeout(()=>q.focus(),50);
+}
+function renderCompareEntries(a,b){
+ const L=(x,e)=>IS_EN?e:x, A=DATA.nodes[a], B=DATA.nodes[b];
+ const rel=n=>new Set((n.related||[]).map(r=>r&&r[0]).filter(k=>k&&DATA.nodes[k]));
+ const ra=rel(A), rb=rel(B), both=[...ra].filter(k=>rb.has(k)), onlyA=[...ra].filter(k=>!rb.has(k)), onlyB=[...rb].filter(k=>!ra.has(k));
+ const chips=ks=>smallIndex(ks.map(k=>[k,DATA.nodes[k]]),([k,n])=>'<button class="chip link" type="button" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</button>');
+ const val=v=>v==null||v===''?'<span class="lat">'+L('غير مسجَّل','not recorded')+'</span>':escHTML(String(v));
+ const facts=[[L('النوع','Type'),n=>n.type],[L('التواريخ','Dates'),n=>n.dates||n.active_start],[L('البلد','Country'),n=>n.country],[L('اللغة','Language'),n=>n.language],
+  [L('القسم','Part'),n=>n.part&&(IS_EN?n.part:(PART_AR[n.part]||n.part))],[L('علاقات مسجّلة','Recorded links'),n=>(n.related||[]).length],[L('فجوات مسجّلة','Recorded gaps'),n=>(n.gaps||[]).length],
+  [L('قسم المصادر','Sources section'),n=>sourceState(n)==='none'?L('لا','no'):L('نعم','yes')]];
+ const col=(k,n)=>'<div class="cmpcol"><span class="tbadge t-'+typeClass(n.type)+'">'+escHTML(n.type)+'</span><h2 style="font-size:19px;margin:8px 0 4px"><a class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</a></h2>'+
+  (n.en?'<div class="lat">'+escHTML(n.en)+'</div>':'')+'<div class="lede" style="font-size:14px">'+md(n.lede||'')+'</div>'+
+  '<table class="cmpfacts">'+facts.map(([l,f])=>'<tr><th>'+l+'</th><td>'+val(f(n))+'</td></tr>').join('')+'</table>'+
+  '<h3 style="font-size:14px">'+L('أقسام العنصر','Sections')+'</h3><ol class="lat" style="padding-inline-start:18px">'+(n.sections||[]).map(s=>'<li>'+escHTML(s[0])+'</li>').join('')+'</ol></div>';
+ app.innerHTML='<div class="crumbs2"><a onclick="goAtlasHome()">'+L('الأطلس','Atlas')+'</a> ← <span class="cnow">'+L('مقارنة','Comparison')+'</span></div>'+
+  '<div class="node"><div class="nodetop"><h1>'+bidiT(A.title)+' ⇄ '+bidiT(B.title)+'</h1></div>'+
+  '<div class="chips"><a class="chip link" href="#compare:'+encodeURIComponent(b)+'|'+encodeURIComponent(a)+'">'+L('اعكس الترتيب','Swap')+'</a><button class="chip link" type="button" id="cmpChange">'+L('غيّر العنصر الثاني','Change the second entry')+'</button></div>'+
+  '<div class="cmpgrid">'+col(a,A)+col(b,B)+'</div></div>'+
+  '<div class="node"><h2 style="font-size:16px">'+L('روابط مشتركة','Links they share')+' ('+both.length+')</h2>'+chips(both)+''+
+  '<h2 style="font-size:16px">'+L('يرتبط بها الأول وحده','Linked from the first only')+' ('+onlyA.length+')</h2>'+chips(onlyA)+''+
+  '<h2 style="font-size:16px">'+L('يرتبط بها الثاني وحده','Linked from the second only')+' ('+onlyB.length+')</h2>'+chips(onlyB)+'</div>'+footer();
+ document.getElementById('cmpChange').onclick=()=>compareDrawer(a);
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+window.renderCompareEntries=renderCompareEntries;
+
 document.addEventListener('click',ev=>{
+ const card=ev.target.closest('[data-card]');
+ if(card&&!ev.target.closest('a,button,[data-go],[role=button]')&&!String(getSelection())){go(card.dataset.card);return;}
  const g=ev.target.closest('[data-go]'); if(g){ev.stopPropagation();go(g.dataset.go);}
 });
 document.getElementById('homeBtn').onclick=()=>{
@@ -1908,7 +2817,8 @@ document.getElementById('homeBtn').onclick=()=>{
  window.scrollTo({top:0,behavior:'smooth'});
 };
 const gb=document.getElementById('gapsBtn');
-gb.onclick=()=>{document.body.classList.toggle('showgaps');gb.classList.toggle('on');
+gb.onclick=()=>{ if(!document.body.classList.contains('showgaps')&&location.hash!=='#gaps'){ document.body.classList.add('showgaps'); gb.classList.add('on'); location.hash='#gaps'; route(); return; }
+ document.body.classList.toggle('showgaps');gb.classList.toggle('on');
  if(document.body.classList.contains('showgaps'))document.querySelectorAll('.layer').forEach(l=>l.classList.add('open'));};
 const tb=document.getElementById('themeBtn');
 tb.onclick=()=>{const h=document.documentElement,d=h.getAttribute('data-theme')==='dark';
@@ -1943,7 +2853,7 @@ function todayKey() { const d = new Date(); return d.getFullYear() + '-' + (d.ge
 function recordVisit(k) {
   if (!k) return;
   ST.visits[k] = Date.now();
-  ST.lastNode = k;
+  ST.lastNode = k; updateStart(k);
   stSave();
 }
 /* هل تمت قراءة هذا العنصر فعلاً اليوم؟ — فحص حقيقي مقابل طابع زمني مخزَّن لا ادّعاء ثابت */
@@ -1955,7 +2865,7 @@ function readToday(k) {
 }
 /* مسح كامل لسجل القراءة والتقدّم */
 function clearReadingHistory() {
-  ST.pins = []; ST.hist = []; ST.opened = []; ST.visits = {}; ST.lastNode = null; ST.seen = 0;
+  ST.pins = []; ST.hist = []; ST.opened = []; ST.visits = {}; ST.lastNode = null; updateStart(); ST.seen = 0;
   stSave();
   try { renderPinBadge(); renderProg(); } catch (e) { }
 }
@@ -1967,6 +2877,8 @@ function norm(s) {
     .replace(/[أإآٱ]/g, 'ا')
     .replace(/ى/g, 'ي').replace(/ة/g, 'ه')
     .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+    .replace(/ک/g, 'ك').replace(/[یے]/g, 'ي')
+    .replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 0x660)).replace(/[۰-۹]/g, d => String(d.charCodeAt(0) - 0x6F0))
     .replace(/[«»"'،.,:;()\[\]—–\-]/g, ' ')
     .replace(/\s+/g, ' ').toLowerCase().trim();
 }
@@ -1989,6 +2901,11 @@ const SYN_RAW = {
   'سارتغ': 'سارتر', 'كامي': 'كامو', 'يالم': 'يالوم', 'رولو ماى': 'رولو ماي'
 };
 const SYN = {}; Object.keys(SYN_RAW).forEach(k => { SYN[norm(k)] = norm(SYN_RAW[k]); });
+/* عنوانٌ فيه اسمٌ بين قوسين بالحرف الآخر (لاتيني في العربية، عربي في الإنجليزية): يُعزل اتجاهه كي لا تنقلب الأقواس عند التفاف السطر */
+function bidiT(t) {
+  return escHTML(t).replace(IS_EN ? /\(([^()]*[\u0600-\u06FF][^()]*)\)/g : /\(([^()\u0600-\u06FF]*[A-Za-z][^()\u0600-\u06FF]*)\)/g,
+    (m, x) => '<bdi dir="' + (IS_EN ? 'rtl" lang="ar' : 'ltr') + '">(' + x + ')</bdi>');
+}
 function escHTML(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -2059,13 +2976,79 @@ const GLOSS = {};
 
 /* ---------- 4. سجل المدارس + قالب المدرسة (الموجة 3) ---------- */
 const SCHOOLS = [
-  { id: 'existential', t: 'الوجودية', st: 'ready', note: 'هذه الوحدة' },
-  { id: 'psychoanalysis', t: 'التحليل النفسي', st: 'planned', note: 'الجار الأقدم — عنصر العلاقة مكتوب' },
-  { id: 'humanistic', t: 'الإنسانية', st: 'planned', note: 'القرابة الملتبسة — عنصر العلاقة مكتوب' },
-  { id: 'cbt', t: 'المعرفية السلوكية', st: 'planned', note: 'لم يُفتح بعد' },
-  { id: 'act', t: 'القبول والالتزام', st: 'planned', note: 'الجار المحرِج — عنصر العلاقة مكتوب' },
-  { id: 'systemic', t: 'النَّسَقية والأسرية', st: 'planned', note: 'لم يُفتح بعد' }
+  { id: 'existential', root: 'sch-existential-therapy', t: 'الوجودية', st: 'ready', note: 'هذه الوحدة' },
+  { id: 'psychoanalysis', root: 'sch-psychoanalysis', t: 'التحليل النفسي', st: 'planned', note: 'الجار الأقدم — عنصر العلاقة مكتوب' },
+  { id: 'humanistic', root: 'sch-humanistic', t: 'الإنسانية', st: 'planned', note: 'القرابة الملتبسة — عنصر العلاقة مكتوب' },
+  { id: 'cbt', root: 'sch-cognitive-behavioral', t: 'المعرفية السلوكية', st: 'planned', note: 'لم يُفتح بعد' },
+  { id: 'act', root: 'sch-act', t: 'القبول والالتزام', st: 'planned', note: 'الجار المحرِج — عنصر العلاقة مكتوب' },
+  { id: 'systemic', root: 'sch-systemic-family', t: 'النَّسَقية والأسرية', st: 'planned', note: 'لم يُفتح بعد' }
 ];
+// Only follow recorded relationships. Keep the legacy layer unit and article URLs intact.
+let schoolDirectories;
+function therapyDirectories(){
+ if(schoolDirectories)return schoolDirectories;
+ const nodes=DATA.nodes,children=new Map();
+ // Some English edges use a school title instead of its ID.
+ const titles=new Map();
+ if(IS_EN){
+  for(const school of SCHOOLS){
+   const title=nodes[school.root]?.title;
+   if(title)titles.set(title,school.root);
+  }
+  titles.set('Cognitive Behavioral Therapy','sch-cognitive-behavioral');
+  titles.set('Cognitive-Behavioral Therapy','sch-cognitive-behavioral');
+  titles.set('Systemic/Family Therapy','sch-systemic-family');
+ }
+ const roots=new Set(SCHOOLS.map(s=>s.root));
+ for(const [id,node] of Object.entries(nodes)){
+  for(const [kind,target] of node.edges){
+   const parent=titles.get(target)||target;
+   if(kind!=='belongs_to'&&kind!=='part_of'&&
+      !(roots.has(parent)&&['discussed_in','occurs_within','neighbour_of','connects'].includes(kind)))continue;
+   if(!children.has(parent))children.set(parent,[]);
+   children.get(parent).push(id);
+  }
+ }
+ schoolDirectories=new Map();
+ for(const school of SCHOOLS){
+  const root=nodes[school.root];
+  if(!root)continue;
+  const ids=new Set([school.root]);
+  // Set iteration visits newly added descendants once, including in cyclic data.
+  for(const key of ids){
+   for(const id of children.get(key)||[])ids.add(id);
+  }
+  for(const [kind,target] of root.edges){
+   if((kind==='founded_by'||kind==='split_into')&&nodes[target])ids.add(target);
+  }
+  ids.delete(school.root);
+  // The English existential psychotherapy article has related links but no membership edges.
+  const relatedOnly=!ids.size;
+  if(relatedOnly){
+   for(const [id] of root.related)if(nodes[id]&&id!==school.root)ids.add(id);
+  }
+  const items=Array.from(ids,id=>[id,nodes[id]]);
+  schoolDirectories.set(school.id,{...school,title:IS_EN?root.title:school.t,items,relatedOnly});
+ }
+ return schoolDirectories;
+}
+function therapyCards(){
+ return '<div class="schoolgrid therapyGrid">'+Array.from(therapyDirectories().values(),s=>
+  '<button type="button" class="schoolcard therapyCard" data-go="school:'+s.id+'"><b>'+escHTML(s.title)+'</b>'+
+   '<span>'+entryCount(s.items.length)+'</span></button>').join('')+'</div>';
+}
+function therapyHeading(){
+ return IS_EN?'Schools of psychotherapy':'مدارس العلاج النفسي';
+}
+function renderTherapyDirectory(id){
+ const school=therapyDirectories().get(id);
+ if(!school)return renderNotFound('school:'+id);
+ const intro='<div class="therapyLinks"><a href="#'+school.root+'">'+(IS_EN?'Read about this school':'اقرأ عن المدرسة')+'</a>'+
+  (!IS_EN&&id==='existential'?'<a href="#'+HOME+'">افتح وحدة الطبقات الوجودية</a>':'')+'</div>'+
+  (!school.items.length?'<p class="lede">'+(IS_EN?'No linked entries yet.':'لا توجد عناصر مرتبطة بعد.')+'</p>':
+   school.relatedOnly?'<p class="lede">'+(IS_EN?'These entries are linked from the school article.':'هذه العناصر مرتبطة بصفحة المدرسة.')+'</p>':'');
+ renderGroupedFacet(null,school.title,school.items,intro);
+}
 /* القالب الموحّد: خانات كل مدرسة. core = لا تُفتح مدرسة بدونها */
 const TEMPLATE = [
   ['what', 'ما هي أصلاً', 'core'], ['phil', 'الأساس الفلسفي أو النظري', 'core'],
@@ -2090,31 +3073,110 @@ function buildIndex() {
     kind: 'node', k: k, t: n.title, sub: n.en || '', grp: n.type,
     hay: norm(n.title + ' ' + (n.en || '') + ' ' + (n.lede || '') + ' ' + (n.dates || ''))
   }));
+  if (!IS_EN) IDX.push({ kind: 'node', k: 'sch-existential', t: 'المدرسة الوجودية في العلاج النفسي', sub: 'Existential school — layers unit', grp: 'مدرسة',
+    hay: norm('المدرسة الوجودية في العلاج النفسي العلاج الوجودي existential school existential therapy') });
   Object.keys(GLOSS).forEach(t => {
     const g = GLOSS[t];
     IDX.push({ kind: 'gloss', k: t, t: t, sub: g.en, grp: 'مصطلحات المعجم', hay: norm(t + ' ' + g.en + ' ' + g.mean) });
   });
 }
-function searchIdx(qs) {
+let IDX_READY = false;
+function ensureIndex() { if (!IDX_READY) { IDX_READY = true; buildIndex(); nameMap(); } }
+/* الاسم المختصر للمفكّر (آخر كلمة من اسمه: «فرويد»، «Freud») وأسماؤه البديلة: من يكتبه يقصد الشخص،
+   لا كلَّ عنوانٍ يبدأ بالكلمة. كان «فرويد» يضع سيغموند فرويد عاشراً. */
+let NAMEMAP = null, INDEG = null;
+function inDegree() {
+  if (INDEG) return INDEG; INDEG = new Map();
+  const inc = id => INDEG.set(id, (INDEG.get(id) || 0) + 1);
+  Object.values(DATA.nodes).forEach(n => { (n.related || []).forEach(r => r && inc(r[0])); (n.edges || []).forEach(e => e && inc(e[1])); });
+  return INDEG;
+}
+/* «ابدأ من هنا»: العناصر التي يشير إليها أكبر عددٍ من العناصر الأخرى — معيارٌ يُحسب من البيانات لا اختيارٌ تحريري */
+function browseBar(){
+ const L=(a,e)=>IS_EN?e:a;
+ const items=[
+  ['timelineBtn',L('تصفّح عبر الزمن','Timeline'),'M3 12h4m4 0h10M9 9v-5m0 11v5M17 9v-2m0 8v2M6.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0'],
+  ['people',L('كل المفكرين','All thinkers'),'M8 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8M2 21v-2a6 5 0 0 1 12 0v2M15 4a4 4 0 0 1 0 7m2 3q5 1 5 7'],
+  ['countriesBtn',L('حسب البلد','By country'),'M2 12h20M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20M12 2q-9 10 0 20 9-10 0-20'],
+  ['languagesBtn',L('حسب اللغة','By language'),'M2 6h12M8 3v3m3 0Q10 14 3 17M5 9q2 4 6 6m2 6 4-11 4 11m-6-4h4']
+ ];
+ return '<nav class="browseBar" aria-label="'+L('تصفّح الأطلس','Browse the atlas')+'">'+items.map(([id,name,path])=>
+  '<button type="button" onclick="'+(id==='people'?"goTypeIndex(\'مفكر\')":id==='timelineBtn'?'goGlobalTimeline()':id==='countriesBtn'?'countriesDrawer()':'languagesDrawer()')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>'+name+'</button>').join('')+'</nav>';
+}
+
+function startHereHTML() {
+  const top = [...inDegree().entries()].filter(([k]) => DATA.nodes[k] && !DATA.nodes[k].redirect_to).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  return '<section class="node starthere"><h2>ابدأ من هنا</h2>' +
+    '<p class="pvlede" style="margin:0 0 10px">أكثرُ العناصر ارتباطاً ببقية الأطلس؛ كلٌّ منها يقود إلى عشرات العناصر الأخرى.</p><div class="chips">' +
+    top.map(([k],i) => '<button type="button" class="schoolcard ready launch" data-go="' + escHTML(k) + '" data-start="1"><bdi>' + escHTML(DATA.nodes[k].title) + '</bdi><small>' + escHTML(DATA.nodes[k].type) + (i?'':' · '+(IS_EN?'Read now':'اقرأ الآن')) + '</small></button>').join('') + '</div></section>';
+}
+function nameMap() {
+  if (NAMEMAP) return NAMEMAP; NAMEMAP = new Map(); inDegree();
+  const add = (s, id) => { const k = norm(s); if (k.length < 3) return; if (!NAMEMAP.has(k)) NAMEMAP.set(k, new Set()); NAMEMAP.get(k).add(id); };
+  Object.entries(DATA.nodes).forEach(([id, n]) => {
+    if (!n.title) return; add(n.title, id); (ALIAS[id] || []).forEach(a => add(a, id));
+    if (n.type === 'مفكر' || n.type === 'Thinker') { const w = n.title.replace(/\([^)]*\)/g, '').trim().split(/\s+/); if (w.length > 1) add(w[w.length - 1], id); }
+  });
+  return NAMEMAP;
+}
+/* إن لم يطابق شيءٌ حرفياً: أقرب الكلمات بفارق حرفٍ (أو حرفين في الكلمات الطويلة) — «فريود»، «frued»، «سيجموند» */
+let WORDIDX = null;
+function osa(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  const d = []; for (let i = 0; i <= a.length; i++) { d[i] = [i]; }
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) { let rowMin = 1e9;
+    for (let j = 1; j <= b.length; j++) { const c = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+      rowMin = Math.min(rowMin, d[i][j]); }
+    if (rowMin > max) return max + 1; }
+  return d[a.length][b.length];
+}
+function fuzzyIdx(toks) {
+  if (!WORDIDX) { WORDIDX = new Map(); IDX.forEach(it => { if (it.kind !== 'node') return; norm(it.t + ' ' + (it.sub || '')).split(' ').forEach(w => { if (w.length < 3) return; if (!WORDIDX.has(w)) WORDIDX.set(w, []); WORDIDX.get(w).push(it); }); }); }
+  let pool = null; const dist = new Map();
+  for (const tk of toks) {
+    const max = tk.length >= 7 ? 2 : tk.length >= 4 ? 1 : 0; const hit = new Map();
+    WORDIDX.forEach((its, w) => { const dd = w === tk ? 0 : max ? osa(tk, w, max) : 9; if (dd <= max) its.forEach(it => { if (!hit.has(it) || hit.get(it) > dd) hit.set(it, dd); }); });
+    pool = pool ? new Map([...pool].filter(([it]) => hit.has(it)).map(([it, v]) => [it, v + hit.get(it)])) : hit;
+    if (!pool.size) return [];
+  }
+  nameMap(); const deg = it => INDEG.get(it.k) || 0;
+  return [...pool].sort((a, b) => a[1] - b[1] || deg(b[0]) - deg(a[0]) || norm(a[0].t).length - norm(b[0].t).length).slice(0, 12).map(x => x[0]);
+}
+function searchIdx(qs,limit=26) {
+  ensureIndex();
   let q = norm(qs); if (!q) return [];
   if (SYN[q]) q = SYN[q];
   const toks = q.split(' ').filter(Boolean).map(t => SYN[t] || t);
+  const named = nameMap().get(q) || nameMap().get(toks.join(' '));
   const out = [];
-  for (const it of IDX) {
-    let sc = 0, ok = true;
+  const pass = (toks, pen, seen, q) => { for (const it of IDX) {
+    if (seen && seen.has(it)) continue;
+    let sc = -pen, ok = true;
     for (const tk of toks) {
       const p = it.hay.indexOf(tk);
       if (p < 0) { ok = false; break; }
       sc += p === 0 ? 55 : (p < 60 ? 26 : 9);
     }
     if (!ok) continue;
-    const nt = norm(it.t);
-    if (nt.indexOf(q) === 0) sc += 140; else if (nt.indexOf(q) >= 0) sc += 70;
+    const nt = norm(it.t), wt = ' ' + nt + ' ';
+    if (nt === q || norm(String(it.t).replace(/\([^)]*\)/g, '')) === q) sc += 400; else if (nt.indexOf(q) === 0) sc += 140; else if (nt.indexOf(q) >= 0) sc += 70;
+    toks.forEach(tk => { if (wt.indexOf(' ' + tk + ' ') >= 0) sc += 40; });
+    if (named && it.kind === 'node' && named.has(it.k)) sc += 300;
+    if (it.kind === 'node') sc += Math.min(40, Math.log2(1 + (INDEG.get(it.k) || 0)) * 5);
+    sc -= Math.min(30, nt.length / 5);
     if (it.kind === 'node') sc += 10; else if (it.kind === 'layer') sc += 6;
     out.push({ it: it, sc: sc });
-  }
+  } };
+  pass(toks, 0, null, q);
+  /* «يونج/يونغ»، «هايدغر/هايدجر»: الـG الأجنبية تُكتب بالحرفين. يُجرَّب الحرف الآخر حين تقلّ النتائج، بعد المطابقات الحرفية */
+  if (!IS_EN && out.length < 5 && /[جغ]/.test(q)) [toks.map(t => t.replace(/ج/g, 'غ')), toks.map(t => t.replace(/غ/g, 'ج'))].forEach(v => {
+    if (v.join(' ') !== toks.join(' ')) pass(v, 60, new Set(out.map(x => x.it)), v.join(' ')); });
   out.sort((a, b) => b.sc - a.sc);
-  return out.slice(0, 26).map(x => x.it);
+  if (!out.length) { const fz = fuzzyIdx(toks); fz.fuzzy = fz.length > 0; return fz; }
+  return Object.assign(out.slice(0,limit).map(x => x.it), {total:out.length});
 }
 function hl(text, qs) {
   const q = norm(qs).split(' ').filter(Boolean);
@@ -2129,39 +3191,118 @@ function hl(text, qs) {
 }
 
 /* ---------- 6. لوحة البحث ---------- */
+// Keep the ranked shortlist for suggestions. The directory uses the same matches without truncation.
+function searchRows(items){
+ return items.map(hit=>[hit.k,{type:hit.grp,title:hit.t,hit}]);
+}
+function spellingNote(qs){
+ return IS_EN?'No exact match for “'+escHTML(qs)+'”. Showing close spellings.':'لا تطابق تام لـ«'+escHTML(qs)+'». نعرض أقرب الكتابات المتاحة.';
+}
+function emptySearch(qs){
+ return IS_EN?'No results for “'+escHTML(qs)+'”. Try a name or a different term.':'لا نتيجة لـ«'+escHTML(qs)+'». جرّب اسماً، أو مفهوماً، أو مصطلحاً من المعجم.';
+}
+function searchCard(it,qs){
+ const gloss=it.kind==='gloss';
+ const attr=gloss?'data-g':it.kind==='layer'?'data-layer':'data-go';
+ const sub=it.sub&&it.sub!==it.t&&!it.t.includes('('+it.sub+')');
+ return '<button class="chip link person searchHit'+(gloss?' gloss':'')+'" type="button" '+attr+'="'+escHTML(it.k)+'">'+
+  '<bdi>'+hl(it.t,qs)+'</bdi>'+(sub?'<small dir="auto">'+hl(it.sub,qs)+'</small>':'')+'</button>';
+}
+function topMatch(hits){
+ if(hits.length<2||hits[0].kind!=='node')return '';
+ return '<span>'+(IS_EN?'Best match':'أقرب تطابق')+'</span><bdi>'+escHTML(hits[0].t)+'</bdi>';
+}
+function renderSearchResults(qs){
+ const hits=searchIdx(qs,Infinity);
+ const title=(IS_EN?'Search results for “':'نتائج البحث عن «')+qs+(IS_EN?'”':'»');
+ const note=hits.fuzzy?spellingNote(qs):!hits.length?emptySearch(qs):'';
+ const best=topMatch(hits);
+ const intro=(note?'<p class="lede" role="status">'+note+'</p>':'')+
+  (best?'<button type="button" class="bestMatch" data-go="'+escHTML(hits[0].k)+'">'+best+'</button>':'');
+ renderGroupedFacet(null,title,searchRows(hits),intro,
+  {count:facetCount,card:([,row])=>searchCard(row.hit,qs)});
+ app.querySelector('h1').focus({preventScroll:true});
+ qSay(app.querySelector('.facetSummary').textContent);
+}
+function openSearchResults(){
+ const input=document.getElementById('q'),qs=input.value.trim();
+ if(!qs)return;
+ qClose();input.blur();
+ location.hash='#search:'+encodeURIComponent(qs);
+ route();
+}
+
 let QCUR = -1, QLIST = [];
-function qRender(items, qs) {
-  const box = document.getElementById('qres');
-  if (!items.length) {
-    box.innerHTML = '<div class="qempty">لا نتيجة لـ«' + escHTML(qs) + '». جرّب اسماً، أو مفهوماً، أو مصطلحاً من المعجم.</div>';
-    box.classList.add('on'); QLIST = []; QCUR = -1; return;
+function qRender(items,qs){
+ const input=document.getElementById('q'),box=document.getElementById('qres');
+ input.removeAttribute('aria-activedescendant');
+ box.scrollTop=0;
+ box.classList.add('on');
+ QLIST=[];QCUR=-1;
+ if(!items.length){
+  box.innerHTML='<div class="qempty">'+emptySearch(qs)+'</div>';
+  qSay(IS_EN?'No results':'لا نتيجة');
+  return;
+ }
+ const total=items.total||items.length;
+ const partial=window.__parts&&!window.__parts.textReady();
+ const status=partial?(IS_EN?'Partial index':'الفهرس غير مكتمل'):
+  items.fuzzy?spellingNote(qs):total>items.length?(IS_EN?'Top matches':'أقرب النتائج'):'';
+ const action=IS_EN?'View all results':'عرض كل النتائج';
+ let head='<div id="qAll" role="option" aria-selected="true"><span>'+action+' <bdi>'+total.toLocaleString('en-US')+'</bdi></span><kbd>Enter</kbd></div>';
+ let h='';
+ if(status)h+='<div class="qstatus">'+status+(total>items.length?' · '+items.length:'')+'</div>';
+ for(const [type,rows] of facetGroups(searchRows(items))){
+  const name=escHTML(facetTypeName(type));
+  const tone=typeClass(type);
+  h+='<div role="group" aria-label="'+name+'" style="--kind:var(--type-'+tone+');--kindSoft:var(--type-'+tone+'-soft)">'+
+   '<div class="qgrouphead" aria-hidden="true">'+name+' <bdi>'+rows.length+'</bdi></div>';
+  for(const [letter,group] of directoryLetters(rows,row=>row[1].title,type==='مفكر')){
+   group.forEach(([,row],j)=>{
+    const it=row.hit,i=QLIST.push(it)-1;
+    h+='<div class="qitem" role="option" aria-selected="false" id="qopt-'+i+'" data-i="'+i+'">'+
+     (j?'':'<b class="qinitial">'+letter+'</b>')+
+     '<span class="qt">'+hl(it.t,qs)+'</span>'+
+     (it.sub&&it.sub!==it.t?'<span class="qs" dir="auto">'+hl(it.sub,qs)+'</span>':'')+'</div>';
+   });
   }
-  let h = '', last = '';
-  items.forEach((it, i) => {
-    if (it.grp !== last) { h += '<div class="qgrouphead">' + escHTML(it.grp) + '</div>'; last = it.grp; }
-    h += '<div class="qitem" role="option" data-i="' + i + '">' +
-      '<span class="qt">' + hl(it.t, qs) + '</span>' +
-      '<span class="qs">' + hl(it.sub || '', qs) + '</span>' +
-      '<span class="qk">' + (it.kind === 'layer' ? 'طبقة' : it.kind === 'gloss' ? 'مصطلح' : 'عنصر') + '</span></div>';
-  });
-  h += '<div class="qhint">↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق</div>';
-  box.innerHTML = h; box.classList.add('on'); QLIST = items; QCUR = -1;
+  h+='</div>';
+ }
+ const best=topMatch(items);
+ if(best)head+='<div class="bestMatch" role="option" id="qBest" aria-selected="false" data-i="'+QLIST.indexOf(items[0])+'">'+best+'</div>';
+ box.innerHTML=head+h+'<div class="qhint">'+(IS_EN?'↑ ↓ Select · Enter Open · Esc Close':'↑ ↓ للتنقل · Enter للفتح · Esc للإغلاق')+'</div>';
+ input.setAttribute('aria-activedescendant','qAll');
+ qSay((partial?status+' · ':'')+action+' '+total);
+}
+function qSay(t) {
+  let el = document.getElementById('qlive');
+  if (!el) { el = document.createElement('span'); el.id = 'qlive'; el.className = 'srlive'; el.setAttribute('aria-live', 'polite'); document.body.appendChild(el); }
+  el.textContent = t;
 }
 function qClose() {
+  const clear=document.getElementById('qClear');if(clear)clear.hidden=!document.getElementById('q').value;
   const box = document.getElementById('qres');
   box.classList.remove('on'); box.innerHTML = '';
-  document.getElementById('q').setAttribute('aria-expanded', 'false');
+  document.getElementById('q').setAttribute('aria-expanded', 'false'); document.getElementById('q').removeAttribute('aria-activedescendant');
   QLIST = []; QCUR = -1;
 }
-function qMove(d) {
-  if (!QLIST.length) return;
-  QCUR = (QCUR + d + QLIST.length) % QLIST.length;
-  const box = document.getElementById('qres');
-  box.querySelectorAll('.qitem').forEach(e => e.classList.toggle('cur', +e.dataset.i === QCUR));
-  const cur = box.querySelector('.qitem.cur'); if (cur) cur.scrollIntoView({ block: 'nearest' });
+function qMove(d){
+ if(!QLIST.length)return;
+ const box=document.getElementById('qres');
+ const options=Array.from(box.querySelectorAll('[role=option]'));
+ const old=box.querySelector('[aria-selected=true]');
+ const cur=options[(options.indexOf(old)+d+options.length)%options.length];
+ old.setAttribute('aria-selected','false');
+ old.classList.remove('cur');
+ cur.setAttribute('aria-selected','true');
+ cur.classList.add('cur');
+ QCUR=cur.id==='qAll'?-1:+cur.dataset.i;
+ if(QCUR===-1)box.scrollTop=0;
+ else cur.scrollIntoView({block:'nearest'});
+ document.getElementById('q').setAttribute('aria-activedescendant',cur.id);
 }
 function qOpen(it) {
-  qClose(); const inp = document.getElementById('q'); inp.value = ''; inp.blur();
+  const inp = document.getElementById('q'); inp.value = ''; qClose(); inp.blur();
   if (it.kind === 'node') { go(it.k); }
   else if (it.kind === 'layer') {
     if (location.hash.slice(1) !== HOME) { location.hash = '#' + HOME; setTimeout(() => openLayer(it.k), 80); }
@@ -2170,7 +3311,14 @@ function qOpen(it) {
 }
 function initSearch() {
   const inp = document.getElementById('q');
+  const clear=document.createElement('button');
+  clear.id='qClear';clear.type='button';clear.hidden=true;
+  clear.textContent='×';clear.setAttribute('aria-label',IS_EN?'Clear search':'مسح البحث');
+  inp.after(clear);
+  clear.onclick=()=>{inp.value='';qClose();inp.focus();};
+  inp.addEventListener('focus',()=>{if(inp.value.trim())inp.dispatchEvent(new Event('input'));});
   inp.addEventListener('input', () => {
+    clear.hidden=!inp.value;
     const v = inp.value.trim();
     if (v.length < 1) { qClose(); return; }
     inp.setAttribute('aria-expanded', 'true');
@@ -2179,12 +3327,19 @@ function initSearch() {
   inp.addEventListener('keydown', ev => {
     if (ev.key === 'ArrowDown') { ev.preventDefault(); qMove(1); }
     else if (ev.key === 'ArrowUp') { ev.preventDefault(); qMove(-1); }
-    else if (ev.key === 'Enter') { ev.preventDefault(); if (QLIST.length) qOpen(QLIST[QCUR < 0 ? 0 : QCUR]); }
+    else if (ev.key === 'Enter'&&!ev.isComposing) {
+      ev.preventDefault();
+      if(QCUR>=0)qOpen(QLIST[QCUR]);else openSearchResults();
+    }
     else if (ev.key === 'Escape') { qClose(); inp.blur(); }
   });
-  document.getElementById('qres').addEventListener('mousedown', ev => {
-    const t = ev.target.closest('.qitem'); if (!t) return;
-    ev.preventDefault(); qOpen(QLIST[+t.dataset.i]);
+  const box=document.getElementById('qres');
+  box.addEventListener('mousedown',ev=>ev.preventDefault());
+  box.addEventListener('click',ev=>{
+    ev.stopPropagation();
+    if(ev.target.closest('#qAll'))return openSearchResults();
+    const item=ev.target.closest('[data-i]');
+    if(item)qOpen(QLIST[+item.dataset.i]);
   });
   document.addEventListener('click', ev => {
     if (!ev.target.closest('.searchbox')) qClose();
@@ -2251,21 +3406,46 @@ function hideGlossPop() { const p = document.getElementById('glosspop'); if (p) 
 
 /* ---------- 8. اللوح الجانبي ---------- */
 function drawerOpen(html, foot, title, en, openKey) {
+  document.getElementById('pvBrowseAll')?.remove();
   const titleEl = document.getElementById('pvTitle');
   titleEl.innerHTML = escHTML(title) + (en ? '<span class="pven">' + escHTML(en) + '</span>' : '');
   if (openKey) { titleEl.classList.add('pvhtitle'); titleEl.setAttribute('data-open', openKey); titleEl.title = 'افتح الصفحة كاملة'; }
   else { titleEl.classList.remove('pvhtitle'); titleEl.removeAttribute('data-open'); titleEl.removeAttribute('title'); }
   document.getElementById('pvBody').innerHTML = html;
   document.getElementById('pvFoot').innerHTML = foot || '';
-  document.getElementById('pv').classList.add('on');
+  const pv = document.getElementById('pv');
+  if (!pv.classList.contains('on')) PV_OPENER = document.activeElement.closest('#moreMenu') ? document.getElementById('moreBtn') : document.activeElement;
+  pv.classList.add('on'); pv.removeAttribute('aria-hidden'); pv.removeAttribute('inert');
   document.getElementById('pvbd').classList.add('on');
   const c = document.getElementById('pvClose'); if (c) c.focus();
   a11yPass(document.getElementById('pv'));
+  PV_HASH = location.hash;
+}
+let PV_HASH = null;
+window.addEventListener('hashchange', () => { if (document.getElementById('pv').classList.contains('on') && location.hash !== PV_HASH) drawerClose(); });
+let PV_OPENER = null;
+/* «تقليل الحركة» في النظام: لا تمرير متحرّك */
+if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const plain = o => (o && typeof o === 'object' && o.behavior === 'smooth') ? Object.assign({}, o, { behavior: 'auto' }) : o;
+  const ws = window.scrollTo.bind(window); window.scrollTo = (a, b) => typeof a === 'object' ? ws(plain(a)) : ws(a, b);
+  const si = Element.prototype.scrollIntoView; Element.prototype.scrollIntoView = function (o) { return si.call(this, plain(o)); };
 }
 function drawerClose() {
-  document.getElementById('pv').classList.remove('on');
+  const pv = document.getElementById('pv'), was = pv.classList.contains('on');
+  pv.classList.remove('on'); pv.setAttribute('aria-hidden', 'true'); pv.setAttribute('inert', '');
   document.getElementById('pvbd').classList.remove('on');
+  /* يعود التركيز إلى الزر الذي فتح اللوحة */
+  if (was && PV_OPENER && document.contains(PV_OPENER) && PV_OPENER.focus) PV_OPENER.focus({ preventScroll: true });
 }
+/* داخل اللوحة المفتوحة يدور Tab بين عناصرها ولا يخرج إلى الصفحة خلفها */
+document.addEventListener('keydown', ev => {
+  const pv = document.getElementById('pv'); if (ev.key !== 'Tab' || !pv || !pv.classList.contains('on')) return;
+  const f = [...pv.querySelectorAll('a[href],button,input,select,textarea,summary,[tabindex]:not([tabindex="-1"]),[data-go]')].filter(e => e.offsetParent !== null);
+  if (!f.length) return; const first = f[0], last = f[f.length - 1];
+  if (!pv.contains(document.activeElement)) { ev.preventDefault(); first.focus(); }
+  else if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+  else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+});
 
 /* معاينة عنصر — تحافظ على مكان القارئ بدل استبدال الصفحة */
 function preview(key) {
@@ -2290,14 +3470,39 @@ function preview(key) {
 }
 
 /* رحلتي */
+async function printSaved(button){
+ const ids=ST.pins.filter(k=>DATA.nodes[k]);
+ if(!ids.length||button.disabled)return;
+ const label=button.textContent;
+ button.disabled=true;
+ button.textContent=IS_EN?'Preparing pages…':'جارٍ تجهيز الصفحات…';
+ const pages=document.createElement('div');pages.id='savedPrint';
+ try{
+  if(window.__parts)for(let i=0;i<ids.length;i+=6)await Promise.all(ids.slice(i,i+6).map(window.__parts.entry));
+  if(!button.isConnected||!document.getElementById('pv').classList.contains('on'))return;
+  for(const key of ids){
+   const item=document.createElement('article');
+   item.innerHTML=_renderNode(key,true);
+   item.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+   const url=document.createElement('p');url.dir='ltr';
+   url.textContent=location.href.split('#')[0]+'#'+encodeURIComponent(key)+' · '+new Date().toISOString().slice(0,10);
+   item.append(url);pages.append(item);
+  }
+  document.body.append(pages);
+  document.body.classList.add('printSaved');
+  window.print();
+  button.textContent=label;
+ }catch(e){button.textContent=IS_EN?'Could not prepare pages. Try again':'تعذّر التجهيز. أعد المحاولة';}
+ finally{document.body.classList.remove('printSaved');pages.remove();button.disabled=false;}
+}
 function mineDrawer() {
   const row = (k, kind) => {
     const n = DATA.nodes[k];
     const t = n ? n.title : (layerOf(k) ? layerOf(k).t : k);
     const ty = n ? n.type : 'طبقة';
-    return '<div class="minerow"><span class="mt" data-mine="' + escHTML(k) + '">' + escHTML(t) + '</span>' +
+    return '<div class="minerow"><button type="button" class="mt" data-mine="' + escHTML(k) + '">' + escHTML(t) + '</button>' +
       '<span class="mk">' + escHTML(ty) + '</span>' +
-      (kind === 'pin' ? '<button class="mx" data-unpin="' + escHTML(k) + '" aria-label="احذف">✕</button>' : '') + '</div>';
+      (kind === 'pin' ? '<button class="mx" data-unpin="' + escHTML(k) + '" aria-label="' + (IS_EN?'Remove ':'حذف ') + escHTML(t) + '">✕</button>' : '') + '</div>';
   };
   const pct = Math.round(ST.opened.length / DATA.layers.length * 100);
   const body =
@@ -2305,34 +3510,33 @@ function mineDrawer() {
     '<div class="minebar"><i style="width:' + pct + '%"></i></div>' +
     '<div style="font-size:12.5px;color:var(--muted)">فتحت ' + ST.opened.length + ' من ' + DATA.layers.length + ' طبقة</div></div>' +
     '<div class="mineblock"><h6>المحفوظات (' + ST.pins.length + ')</h6>' +
-    (ST.pins.length ? '<div class="minelist">' + ST.pins.map(k => row(k, 'pin')).join('') + '</div>'
+    (ST.pins.length ? smallIndex(ST.pins.map(k=>[k,DATA.nodes[k]||{title:layerOf(k)?.t||k,type:IS_EN?'Layer':'طبقة'}]),([k])=>row(k,'pin'))
       : '<div class="mineempty">لم تحفظ شيئاً بعد. زرّ «☆ احفظ» موجود أعلى كل عنصر وفي كل معاينة.</div>') + '</div>' +
     '<div class="mineblock"><h6>آخر ما زرت</h6>' +
     (ST.hist.length ? '<div class="minelist">' + ST.hist.slice(0, 8).map(k => row(k, 'h')).join('') + '</div>'
       : '<div class="mineempty">لا تاريخ بعد.</div>') + '</div>';
   const foot = ST.pins.length || ST.hist.length
-    ? '<button class="tbtn" id="mineClear">امسح رحلتي</button>' : '';
-  drawerOpen(body, foot, 'رحلتي', 'ما حفظته وما زرته — محفوظ على جهازك وحده');
+    ? (ST.pins.length ? '<button type="button" id="savedPrintBtn" class="tbtn">'+(IS_EN?'Print saved entries':'طباعة المحفوظات')+'</button><button class="tbtn" data-share="saved:' + ST.pins.map(encodeURIComponent).join(',') + '" title="رابطٌ يحمل قائمة محفوظاتك: افتحه أو أضِفه إلى المفضّلة لتعود إليها في أي وقت">⧉ انسخ رابط محفوظاتك</button>' : '') +
+      '<button class="tbtn" id="mineClear">امسح رحلتي</button>' : '';
+  drawerOpen('<div class="sessnote" role="note">هذه الصفحة لا تخزّن شيئاً على جهازك. ما تحفظه وتظلّله، وحجمُ الخط والوضعُ الليلي ووضعُ القراءة، يبقى ما دامت الصفحة مفتوحة، ويُمسح عند إعادة تحميلها أو إغلاقها. لتعود إلى عنصرٍ لاحقاً انسخ رابطه أو أضِفه إلى مفضّلة المتصفح، ولتعود إلى كل محفوظاتك انسخ «رابط محفوظاتك» أسفل هذه اللوحة.</div>' + body, foot, 'رحلتي', 'ما حفظته وما زرته — لهذه الجلسة فقط');
+  const print=document.getElementById('savedPrintBtn');
+  if(print) print.onclick=()=>printSaved(print);
 }
 
 /* المدارس */
 function schoolsDrawer() {
-  const body = '<p class="pvlede">الأطلس مبنيّ ليضمّ عدة مدارس. هذه الوحدة هي الأولى، والخانات الأخرى مفتوحة في البنية ولم يُكتب محتواها بعد.</p>' +
-    '<div class="schoolgrid">' + SCHOOLS.map(s =>
-      '<div class="schoolcard ' + s.st + '"><b>' + escHTML(s.t) + '</b>' +
-      '<span class="st">' + (s.st === 'ready' ? 'جاهزة · ' : 'لم تُضف بعد · ') + escHTML(s.note) + '</span></div>').join('') + '</div>' +
-    '<h6>ما الذي يربطها الآن</h6>' +
-    '<div class="chips">' + Object.entries(DATA.nodes).filter(([k, n]) => n.type === 'علاقة بين مدرستين')
-      .map(([k, n]) => '<span class="chip link" data-go="' + escHTML(k) + '">' + escHTML(n.title) + '</span>').join('') + '</div>';
-  drawerOpen(body, '', 'المدارس', 'حالة الأطلس متعدد المدارس');
+  const rels=Object.entries(DATA.nodes).filter(([,n])=>n.type==='علاقة بين مدرستين');
+  const body=therapyCards()+(rels.length?'<h6 aria-level="2">ما الذي يربطها الآن</h6>'+
+    smallIndex(rels,([k,n])=>'<button type="button" class="chip link" data-go="'+escHTML(k)+'">'+escHTML(n.title)+'</button>'):'');
+  drawerOpen(body,'',therapyHeading(),'');
 }
 
 /* تصفح حسب النوع */
 function typesDrawer() {
   const counts = {};
   Object.values(DATA.nodes).forEach(n => { counts[n.type] = (counts[n.type] || 0) + 1; });
-  const types = Object.keys(TYPE_CLASS);
-  const body = '<p class="pvlede">تصفّح كل أنواع العناصر العشرين في الأطلس، مع عدد العناصر الفعلي لكل نوع.</p>' +
+  const types = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+  const body = '<p class="pvlede">كل أنواع العناصر الموجودة في الأطلس، مرتّبةً بعددها الفعلي. النوعُ المكتوب بأكثر من صيغة مجمَّعٌ هنا تحت اسم واحد.</p>' +
     '<div class="typesgrid">' + types.map(t => {
       const cls = typeClass(t);
       const n = counts[t] || 0;
@@ -2342,7 +3546,7 @@ function typesDrawer() {
         '<span class="typecount">' + n + ' عنصراً</span>' +
         '<span class="typetitle">' + escHTML(title) + '</span></div>';
     }).join('') + '</div>';
-  drawerOpen(body, '', 'الأنواع', 'تصفّح كل أنواع العناصر العشرين في الأطلس');
+  drawerOpen(body, '', 'الأنواع', types.length + ' نوعاً · ' + Object.keys(DATA.nodes).length + ' عنصراً');
 }
 
 /* بعض القيم مركّبة (مثلاً "ألمانيا / أمريكا" لمفكر انتقل بين بلدين مؤثّرين في مساره)،
@@ -2358,20 +3562,25 @@ function facetParts(v, field) {
 
 /* ===== فهرس عام حسب سمة (بلد/لغة) — نفس فكرة typesDrawer، معمّم على أي حقل نصي بسيط ===== */
 function facetDrawer(field, drawerTitle, drawerSub) {
-  const counts = {};
-  Object.values(DATA.nodes).forEach(n => {
-    const v = n[field]; if (!v) return;
-    facetParts(v, field).forEach(p => { counts[p] = (counts[p] || 0) + 1; });
-  });
-  const values = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'ar'));
-  const body = '<p class="pvlede">' + escHTML(drawerSub) + '</p>' +
-    '<div class="typesgrid">' + values.map(v => {
-      return '<div class="typecard" data-facet-field="' + escHTML(field) + '" data-facet-value="' + escHTML(v) + '" role="button" tabindex="0">' +
-        '<span class="typecount">' + counts[v] + ' عنصراً</span>' +
-        '<span class="typetitle">' + escHTML(v) + '</span></div>';
-    }).join('') + '</div>' +
-    (values.length ? '' : '<p class="lede">لا توجد عناصر موسومة بهذا الحقل بعد.</p>');
-  drawerOpen(body, '', drawerTitle, drawerSub);
+ const values=facetValues(field).sort((a,b)=>a.title.localeCompare(b.title,IS_EN?'en':'ar'));
+ const body='<div class="typesgrid facetGrid">'+values.map(row=>facetCard(field,row)).join('')+'</div>'+
+  (values.length?'':'<p class="lede">لا توجد عناصر موسومة بهذا الحقل بعد.</p>');
+ drawerOpen(body,'',drawerTitle,drawerSub);
+ const link=document.createElement('a');
+ link.id='pvBrowseAll';
+ link.href=facetDirectories[field].hash;
+ link.textContent=IS_EN?'Browse all':'تصفّح الكل';
+ link.setAttribute('aria-label',link.textContent+' · '+drawerTitle);
+ link.onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  drawerClose();
+  previousFacetList=null;
+  location.hash=facetDirectories[field].hash;
+  route();
+ };
+ document.getElementById('pvTitle').after(link);
+ document.getElementById('pvBody').scrollTop=0;
 }
 function countriesDrawer() {
   facetDrawer('country', 'البلدان', 'تصفّح المفكرين والتيارات حسب البلد المرتبط بهم.');
@@ -2393,7 +3602,8 @@ function tplDrawer() {
 
 /* ---------- 9. الإتاحة ---------- */
 function a11yPass(root) {
-  root.querySelectorAll('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl')
+  root.querySelectorAll('h6:not([aria-level])').forEach(h => h.setAttribute('aria-level', '2'));
+  root.querySelectorAll('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind]')
     .forEach(el => {
       if (!el.hasAttribute('tabindex')) el.tabIndex = 0;
       if (!el.hasAttribute('role')) el.setAttribute('role', 'button');
@@ -2403,7 +3613,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key !== 'Enter' && ev.key !== ' ') return;
   const t = ev.target;
   if (!t || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.tagName === 'BUTTON') return;
-  if (t.matches('[data-go], .entry, .jump, .lhead, .cmpq, .concard, .relcard, .gtog, .rl, .gloss')) {
+  if (t.matches('#brandBtn, [data-typego], [data-mine], [data-go], .entry, .jump, .lhead, .cmpq, .concard, .gtog, .rl[data-kind], .gloss')) {
     ev.preventDefault(); t.click();
   }
   if (ev.key === 'Escape') { drawerClose(); hideGlossPop(); }
@@ -2414,13 +3624,19 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { drawerCl
 function renderProg() {
   const s = document.getElementById('progstrip'); if (!s) return;
   const curKey = (location.hash || '#' + ATLAS_HOME).slice(1);
-  const home = curKey === HOME || (curKey !== ATLAS_HOME && !DATA.nodes[curKey]);
+  const home = !IS_EN && curKey === HOME;
   s.style.display = home ? '' : 'none';
   if (!home) return;
+  const label=IS_EN?'Choose a layer':'اختر طبقة';
   s.innerHTML = '<div class="wrap"><span class="plabel">قرأت ' + ST.opened.length + ' من ' + DATA.layers.length + ' طبقة</span>' +
     '<span class="pbar">' + DATA.layers.map(l =>
       '<button class="pseg' + (ST.opened.indexOf(l.k) >= 0 ? ' done' : '') + '" data-layer="' + l.k +
-      '" title="' + escHTML(l.n + '. ' + l.t) + '" aria-label="' + escHTML(l.n + '. ' + l.t) + '"></button>').join('') + '</span></div>';
+      '" title="' + escHTML(l.n + '. ' + l.t) + '" aria-label="' + escHTML(l.n + '. ' + l.t) + '"></button>').join('') + '</span>'+
+    '<select id="layerPick" aria-label="'+label+'"><option value="">'+label+'</option>'+
+    DATA.layers.map(l=>'<option value="'+escHTML(l.k)+'">'+(ST.opened.includes(l.k)?'✓ ':'')+escHTML(l.n+'. '+l.t)+'</option>').join('')+'</select></div>';
+  const pick=document.getElementById('layerPick');
+  pick.onchange=()=>{const k=pick.value;if(!k)return;pick.value='';openLayer(k);
+    const head=document.querySelector('#layer-'+layerOf(k).n+' .lhead');head?.focus({preventScroll:true});};
 }
 function markOpened(k) {
   if (!k || ST.opened.indexOf(k) >= 0) return;
@@ -2460,20 +3676,20 @@ function nextStep(key) {
   if (!pick) return '';
   const why = relMap[pick[0]] || relMap[DATA.nodes[pick[0]].title] || relMap[pick[1]];
   const rest = n.related.filter(r => r[0] !== pick[0] && DATA.nodes[r[0]]).slice(0, 4);
-  return '<div class="nextcard"><h5>الخطوة التالية</h5>' +
+  return '<div class="nextcard"><h5 aria-level="2">الخطوة التالية</h5>' +
     '<div class="why2">' +
     (why ? 'لأن هذا العنصر تربطه بـ«' + escHTML(n.title) + '» علاقة <b>' + escHTML(relAr(why)) + '</b>'
       : 'أقرب عنصر لم تفتحه بعد من العناصر المرتبطة بـ«' + escHTML(n.title) + '»') +
     (unseen.length ? '، ولم تزره بعد.' : '.') + '</div>' +
     '<div class="chips"><span class="chip link" data-go="' + escHTML(pick[0]) + '" style="border-color:var(--accent);color:var(--accent);font-weight:600">' +
     escHTML(pick[1]) + ' ←</span>' +
-    rest.map(r => '<span class="chip link" data-go="' + escHTML(r[0]) + '">' + escHTML(r[1]) + '</span>').join('') +
-    '</div></div>';
+    '</div>'+(rest.length?smallIndex(rest.map(r=>[r[0],{...DATA.nodes[r[0]],title:r[1]}]),([id,n])=>'<button type="button" class="chip link" data-go="'+escHTML(id)+'">'+escHTML(n.title)+'</button>'):'')+'</div>';
 }
 
 /* ---------- 13. عدسات المدارس داخل المفهوم (الموجة 3) ---------- */
 function lensesHTML(key) {
-  const n = DATA.nodes[key]; if (!n || n.type !== 'مفهوم') return '';
+  /* العدساتُ تخصّ مفاهيم الوحدة الوجودية العشرة وحدها؛ كانت تُلصق متنَ أيّ مفهوم تحت «الوجودية» */
+  const n = DATA.nodes[key]; if (!n || n.type !== 'مفهوم' || !n.table) return '';
   const rels = Object.entries(DATA.nodes).filter(([k, x]) => x.type === 'علاقة بين مدرستين');
   return '<div class="node"><div style="font-weight:700;font-size:16px;margin-bottom:4px">هذا المفهوم عبر المدارس</div>' +
     '<div style="font-size:12.5px;color:var(--muted);margin-bottom:6px">' +
@@ -2500,7 +3716,7 @@ function crossSchoolHTML() {
     '<div style="font-size:12.5px;color:var(--muted)">أربعة عناصر مكتوبة تصف أين تلتقي هذه المدرسة بغيرها وأين تفترق. ' +
     'وهي الخانة التي سيتوسّع منها الأطلس إلى بقية المدارس.</div>' +
     '<div class="relgrid">' + rels.map(([k, n]) =>
-      '<div class="relcard" data-go="' + escHTML(k) + '"><h5>' + escHTML(n.title) + '</h5><p>' + plain(n.lede) + '</p></div>').join('') +
+      '<div class="relcard" data-card="' + escHTML(k) + '"><h5><button class="cardTitle" type="button" data-go="' + escHTML(k) + '">' + escHTML(n.title) + '</button></h5><p>' + plain(n.lede) + '</p></div>').join('') +
     '</div></div>';
 }
 
@@ -2565,8 +3781,8 @@ renderSchool = function () {
   const app0 = document.getElementById('app');
   if (app0 && !app0.querySelector('.v2-simplehint'))
     app0.insertAdjacentHTML('afterbegin',
-      '<div class="v2-simplehint">وضع القراءة <b>مبسّط</b>: أُخفيت سجلات المصادر والتحذيرات التحريرية والفجوات. ' +
-      'بدّله من زرّ ⋯ لترى الوحدة كاملة.</div>');
+      '<div class="v2-simplehint">'+(IS_EN?'Simplified reading keeps draft notices, sources and gaps visible.':'وضع القراءة المبسّط يقرّب النص ويُبقي تنبيهات المسودة والمصادر والفجوات ظاهرة.')+'</div>');
+
   v2After('school');
 };
 
@@ -2576,13 +3792,16 @@ renderNode = function (key) {
   const root = document.getElementById('app');
   const cr = root.querySelector('.crumbs');
   if (cr) cr.outerHTML = journeyHTML(key);
-  const first = root.querySelector('.node');
+  const first = root.querySelector('.node.hero .heromain') || root.querySelector('.node');
   if (first) {
     const pinned = ST.pins.indexOf(key) >= 0;
     first.insertAdjacentHTML('beforeend',
-      '<div class="nodeacts"><button class="pinbtn' + (pinned ? ' on' : '') + '" data-pin="' + escHTML(key) + '">' +
+      '<div class="nodeacts"><button class="pinbtn' + (pinned ? ' on' : '') + '" data-pin="' + escHTML(key) + '" title="يبقى ما دامت الصفحة مفتوحة، ويُمسح عند إعادة التحميل">' +
       (pinned ? '✓ محفوظ في رحلتي' : '☆ احفظ في رحلتي') + '</button>' +
-      '<button class="pinbtn" data-share="' + escHTML(key) + '">⧉ انسخ الرابط</button></div>');
+      '<button class="pinbtn" data-share="' + escHTML(key) + '">⧉ انسخ الرابط</button>' +
+      '<button class="pinbtn" id="compareBtn" data-compare="' + escHTML(key) + '">⇄ ' + (IS_EN ? 'Compare' : 'قارن') + '</button></div>' +
+      '<div class="printurl"></div>');
+    document.getElementById('compareBtn').onclick = () => compareDrawer(key);
   }
   const lens = lensesHTML(key);
   if (lens) {
@@ -2725,9 +3944,10 @@ document.addEventListener('click', ev => {
   const sh = ev.target.closest('[data-share]');
   if (sh) {
     ev.stopPropagation(); ev.preventDefault();
-    const url = location.origin + location.pathname + '#' + sh.dataset.share;
-    const done = () => { sh.textContent = '✓ نُسخ'; setTimeout(() => sh.textContent = '⧉ انسخ الرابط', 1600); };
-    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, done); else done();
+    const url = location.origin + location.pathname + '#' + sh.dataset.share, label = sh.textContent;
+    const done = () => { sh.textContent = '✓ نُسخ'; setTimeout(() => sh.textContent = label, 1600); };
+    const fail = () => { window.prompt(IS_EN ? 'Copy this link:' : 'انسخ هذا الرابط:', url); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fail); else fail();
     return;
   }
   const qc = ev.target.closest('[data-quote-copy]');
@@ -2782,7 +4002,7 @@ document.addEventListener('click', ev => {
   /* المعاينة: للرقائق داخل المتن فقط. البطاقات والقفزات تفتح مباشرة. */
   const g = ev.target.closest('[data-go]');
   if (g && !ev.metaKey && !ev.ctrlKey) {
-    const inline = g.matches('.chip.link, .nlink') && !g.closest('.pv, .nextcard, .journey, .cbar');
+    const inline = g.matches('.chip.link, .nlink, .timeEntry, .chartRow') && !g.closest('.pv, .nextcard, .journey, .cbar');
     if (inline && DATA.nodes[g.dataset.go]) {
       ev.stopPropagation(); ev.preventDefault(); hideGlossPop(); preview(g.dataset.go); return;
     }
@@ -2819,8 +4039,10 @@ document.addEventListener('click', ev => {
 /* ---------- 19. الإقلاع ---------- */
 function initV2() {
   stLoad();
-  buildIndex();
   initSearch();
+  /* the index (14k entries) used to be built before the first screen; now it is built when the browser is idle */
+  document.getElementById('q').addEventListener('focus', ensureIndex);
+  (window.requestIdleCallback || (f => setTimeout(f, 200)))(ensureIndex, { timeout: 700 });
 
   document.getElementById('brandBtn').onclick = () => goAtlasHome();
   document.getElementById('mineBtn').onclick = () => mineDrawer();
@@ -2831,27 +4053,63 @@ function initV2() {
   document.getElementById('typesBtn').onclick = () => typesDrawer();
   document.getElementById('countriesBtn').onclick = () => countriesDrawer();
   document.getElementById('languagesBtn').onclick = () => languagesDrawer();
-  document.getElementById('timelineBtn').onclick = () => goTimeline();
+  document.getElementById('timelineBtn').onclick = () => goGlobalTimeline();
 
   /* تعبئة القائمة الفرعية للمدارس — تظهر عند مرور الفأرة أو التركيز */
   const flyout = document.getElementById('schoolsFlyout');
   if (flyout) {
-    flyout.innerHTML = SCHOOLS.map(s =>
-      '<button type="button" class="flyitem" data-school="' + s.id + '" data-ready="' + (s.st === 'ready' ? '1' : '0') + '">' +
-      '<b>' + escHTML(s.t) + '</b><span>' + (s.st === 'ready' ? 'جاهزة الآن' : 'لم تُضف بعد') + '</span></button>').join('');
+    flyout.innerHTML=Array.from(therapyDirectories().values(),s=>
+      '<button type="button" class="flyitem" data-school="'+s.id+'"><b>'+escHTML(s.title)+'</b><span>'+entryCount(s.items.length)+'</span></button>').join('');
     flyout.querySelectorAll('.flyitem').forEach(b => b.onclick = ev => {
       ev.stopPropagation();
       document.getElementById('moreMenu').classList.remove('on');
       document.getElementById('moreBtn').setAttribute('aria-expanded', 'false');
-      if (b.dataset.school === 'existential') go(HOME); else schoolsDrawer();
+      go('school:'+b.dataset.school);
     });
   }
 
   const mb = document.getElementById('moreBtn'), mm = document.getElementById('moreMenu');
+
+  /* مبدّلُ اللغة: يفتح المدخلَ نفسَه في النسخة الأخرى إن كان فيها، وإلا يقول ذلك بدل أن يرمي القارئَ في صفحةٍ فارغة */
+  const ALT = new Set(DATA.alt || []);
+  const otherFile = IS_EN ? 'index.html' : 'index-en.html';
+  const langBtn = document.createElement('a');
+  langBtn.id = 'langBtn'; langBtn.className = 'tbtn langbtn';
+  langBtn.setAttribute('hreflang', IS_EN ? 'ar' : 'en'); langBtn.setAttribute('lang', IS_EN ? 'ar' : 'en');
+  langBtn.textContent = IS_EN ? '\u0627\u0644\u0639\u0631\u0628\u064a\u0629' : 'English';
+  const altTarget = () => { const k = safeDecode((location.hash || '').slice(1));
+    if (DATA.nodes[k]) return ALT.has(k) ? '#' + encodeURIComponent(k) : null;
+    if(k.startsWith('school:')&&therapyDirectories().has(k.slice(7)))return '#'+k;
+    return ['timeline','countries','languages'].includes(k) ? '#'+k : '#' + ATLAS_HOME; };
+  const syncLang = () => { langBtn.href = otherFile + (altTarget() || '#' + ATLAS_HOME); };
+  langBtn.onclick = ev => {
+    const t = altTarget();
+    if (t !== null) { langBtn.href = otherFile + t; return; }
+    ev.preventDefault();
+    const n = DATA.nodes[safeDecode(location.hash.slice(1))];
+    const home = '<a class="tbtn pri" href="' + otherFile + '#' + ATLAS_HOME + '" hreflang="' + (IS_EN ? 'ar' : 'en') + '">' + (IS_EN ? 'Open the Arabic edition' : 'افتح النسخة الإنجليزية') + '</a>';
+    drawerOpen('<p class="pvlede">' + (IS_EN
+      ? 'This entry is not in the Arabic edition yet. ' + ALT.size + ' entries exist in both editions; the Arabic edition also has many entries that are not in English.'
+      : 'هذا العنصر غير موجود في النسخة الإنجليزية بعد. ' + ALT.size + ' عنصراً موجودةٌ في النسختين، وبقيةُ العناصر العربية لم تُترجَم.') + '</p>',
+      home + '<button class="tbtn" type="button" onclick="drawerClose()">' + (IS_EN ? 'Stay here' : 'ابقَ هنا') + '</button>',
+      IS_EN ? 'Not in the Arabic edition' : 'غير متاح بالإنجليزية', n ? n.title : '');
+  };
+  window.addEventListener('hashchange', syncLang); syncLang();
+  mb.parentNode.insertBefore(langBtn, document.getElementById('modeBtn'));
   mb.onclick = ev => {
     ev.stopPropagation(); mm.classList.toggle('on');
     mb.setAttribute('aria-expanded', mm.classList.contains('on') ? 'true' : 'false');
   };
+  document.addEventListener('keydown',e=>{
+    if(!mm.classList.contains('on'))return;
+    if(e.key==='Escape'){mm.classList.remove('on');mb.setAttribute('aria-expanded','false');mb.focus();return;}
+    if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;
+    const items=[...mm.querySelectorAll('[role=menuitem]')].filter(b=>b.offsetWidth);
+    const i=items.indexOf(document.activeElement),n=items.length;
+    e.preventDefault();
+    items[e.key==='Home'?0:e.key==='End'?n-1:e.key==='ArrowUp'?(i<0?n-1:(i+n-1)%n):(i+1)%n]?.focus();
+  });
+  mm.addEventListener('click', ev => { if (ev.target.closest('[role=menuitem]')) { mm.classList.remove('on'); mb.setAttribute('aria-expanded', 'false'); } });
 
   /* وضع القراءة المبسّط — زرّ مستقل بجانب مشغّل القائمة، لا داخلها */
   const modeBtn = document.getElementById('modeBtn');
@@ -2866,6 +4124,12 @@ function initV2() {
   applyMode();
 
   /* طباعة الصفحة الحالية */
+  /* الصفحة المطبوعة تذكر رابطها وتاريخ طباعتها */
+  window.addEventListener('beforeprint', () => { const d = new Date().toISOString().slice(0, 10);
+    document.querySelectorAll('.printurl').forEach(el => { el.textContent = location.href + ' · ' + (IS_EN ? 'printed ' : 'طُبعت ') + d; }); });
+  /* «تجاوز إلى المحتوى»: كان يغيّر العنوان إلى #app فيظهر «الصفحة غير موجودة» */
+  const skip = document.querySelector('.v2-skip');
+  if (skip) skip.addEventListener('click', ev => { ev.preventDefault(); const a = document.getElementById('app'); a.focus(); a.scrollIntoView(); });
   const printBtn = document.getElementById('printBtn');
   if (printBtn) printBtn.onclick = () => { mm.classList.remove('on'); mb.setAttribute('aria-expanded', 'false'); window.print(); };
 
@@ -2890,6 +4154,10 @@ function initV2() {
   /* الوضع الليلي محفوظ */
   const tb = document.getElementById('themeBtn');
   if (ST.theme === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); tb.textContent = 'الوضع النهاري'; }
+  /* لا اختيار بعد ← اتّبع إعداد النظام (ليلي/نهاري)، ويتغيّر معه حتى يختار القارئ بنفسه */
+  const sysDark = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+  const followSys = () => { if (ST.theme || !sysDark) return; document.documentElement.setAttribute('data-theme', sysDark.matches ? 'dark' : 'light'); tb.textContent = sysDark.matches ? 'الوضع النهاري' : 'الوضع الليلي'; if (G) G.draw(); };
+  followSys(); if (sysDark && sysDark.addEventListener) sysDark.addEventListener('change', followSys);
   const prevTheme = tb.onclick;
   tb.onclick = () => {
     prevTheme && prevTheme();
